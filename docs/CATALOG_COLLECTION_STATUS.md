@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 接續日本 TV 季度名冊，補齊長篇續播、原播換曲、特別話及各曲的正版錄音與發行曲序。 |
-| 下批位置 | 第 737 批核對2018春《MEGALOBOX》與《東京喰種:re》首季度的原播片頭片尾、具證據的插曲及各平台版本。 |
+| 下批位置 | 第 744 批續查 2018 冬《搖曳露營△》《擅長捉弄人的高木同學》《龍王的工作！》及《續 刀劍亂舞 -花丸-》。先核對逐話輪替、翻唱、角色錄音及發行曲序。 |
 | 完成條件 | 各季有來源支持的作品及歌曲用途清單，核對新作、續播與已知輪替；基本資料經公開JSON、頁面及必要檢查驗證，歌單與詳情保持易瀏覽；每筆用途保存現有欄位狀態、未記錄項目及已知續查條件，與完整收齊及來源日期分開。詳細欄位缺少不阻擋基本資料。作品聯集未閉合或仍有必需缺口時不稱整季齊備；兩輪未明欄位保留續查條件；2020–2026基本盤點及缺口對帳完成後，按季度倒序接續2019–2007，再依已登記缺口分階段深化詳細欄位。未解必要缺口仍標示未完成，不宣稱所有動畫種類或詳細資料齊備 |
-| 執行狀態 | 日本 TV 歌曲目錄執行中。第 736 批已在本機驗收，相對第 727 批正式基線有 118 個不同用途，達集中發布門檻。 |
-| 接續位置 | 正式基線 `a189325d5600e86392c2579b6ce72640a87b49e3`／[batch727-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch727-japanese-tv)。本機資料驗收到第 736 批。 |
-| 發布提交 | [PR #323](https://github.com/kyeunga25/anisonary/pull/323) 固定候選 `31d5ad7`。正式 Workers 版本 `8cf8a1d4-62e2-43d5-a251-462a9b426d4b`，預覽版本 `8ff96601-c238-470a-801a-c03134057cc8`。 |
+| 執行狀態 | 日本 TV 歌曲目錄執行中。第 728–736 批共 118 個用途已在正式站驗收。第 737–743 批有 106 個已在本機驗收的不同用途，進入下一組集中發布驗證。 |
+| 接續位置 | 正式基線 `f645a87c11369a10f5b5e5577bc9863a63197af6`／[batch736-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch736-japanese-tv)。本機資料驗收到第 743 批。 |
+| 發布提交 | [PR #324](https://github.com/kyeunga25/anisonary/pull/324) 固定候選 `a64555a`，正式提交 `f645a87`。正式 Workers 建置 `6698bf62-40d6-49d1-baae-1d0bfd4eb209`，預覽建置 `92eb14e2-dc36-419a-bc1d-df97082107f7`。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -20654,3 +20654,76 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 尚未能判定表現者的其他場景、播出記錄差異或沒有合法可核音軌的曲段，待日本正片與掛字、唱片逐一配對。其中〈小犬のワルツ〉第5及6話錄音、一ノ瀬海與阿字野第1話〈茶色の小瓶〉演出剪輯另待續查。
 - 本批用途：`piano-no-mori-op-1`、`piano-no-mori-ed-1`、`piano-no-mori-in-1`、`piano-no-mori-in-2`、`piano-no-mori-in-3`、`piano-no-mori-in-4`、`piano-no-mori-in-5`、`piano-no-mori-in-6`、`piano-no-mori-in-7`、`piano-no-mori-in-8`、`piano-no-mori-in-9`、`piano-no-mori-in-10`、`piano-no-mori-in-11`、`piano-no-mori-in-12`、`piano-no-mori-in-13`、`piano-no-mori-in-14`、`piano-no-mori-in-15`、`piano-no-mori-in-16`、`piano-no-mori-in-17`、`piano-no-mori-in-18`、`piano-no-mori-in-19`、`piano-no-mori-in-20`、`piano-no-mori-in-21`、`piano-no-mori-in-22`、`piano-no-mori-in-23`、`piano-no-mori-in-24`、`piano-no-mori-in-25`。
 - 批次驗證與9項建置版E2E通過。另驗收27個公開JSON用途、作品頁與用途錨點、來源、香港及日本平台、跨季與季內搜尋、手機無JS海報牆與鍵盤導覽。本機備份已還原及逐檔比對。相對上一正式基線共118筆不同用途，進入集中發布驗證。
+
+## 第737批　《機甲拳擊》與《東京喰種:re》第一季度
+
+- 本批新增 2 部日本原TV作品及 8 個用途，對應 8 首歌、17 個已登記音源版本和 52 個發行或地區版 ID。作品頁與公開JSON分列播放用途、創作者、平台及曲序。
+- 《機甲拳擊》TBS第一輪由4月5日週四25:28起，至6月28日25:35，為實際曆日4月6日至6月29日。〈Bite〉第2–13話片頭，第1話沒有片頭曲；同曲分列動畫剪輯、先行單曲及專輯原錄音與 Studio Live。〈かかってこいよ〉第1–12話片尾，另有純伴奏版。〈The Ending〉第13話器樂片尾。第11話サチオ的〈We are Bangaichi feat. Sachio〉由村瀬迪与饒舌，CD及數位版軌序不同。香港、台灣與日本Apple Music曲目、日本OTOTOY下載及原聲帶Spotify外連各自保留。
+- 《東京喰種:re》第一季度於TOKYO MX 4月3日至6月19日週二23:00首播，日本Netflix4月4日起配信。〈asphyxia〉及〈HALF〉為12話常規片頭片尾。保存中村未来與アヴちゃん等署名、兩曲的TV剪輯及Sony單曲與合輯；香港平台另列〈asphyxia〉THE FIRST TAKE鋼琴現場和2022網上演出版，以及〈HALF〉動畫剪輯。第2話〈Remembering〉保存作詞、作曲、編曲、Tate McRae演唱、原聲帶第1碟第7軌及作曲者官方AMV。第6話〈unravel〉保留歌曲身分與已發行原曲、TV剪輯及聲學版；待日本原播正片與掛字確認該話實際使用音源。
+- 《機甲拳擊》COMA-CHI原聲歌曲等候原播片段及掛字配對曲名與話數。《東京喰種:re》其餘未能定位的原聲人聲曲等候正片或原製作音樂表；〈Remembering〉仍欠香港授權串流曲目。官方影片在本輪以權利方說明及平台中繼資料核對。
+- 公開用途 ID：`megalo-box-op-1`、`megalo-box-ed-1`、`megalo-box-ed-2`、`megalo-box-in-1`、`tokyo-ghoul-re-op-1`、`tokyo-ghoul-re-ed-1`、`tokyo-ghoul-re-in-1`、`tokyo-ghoul-re-in-2`。
+- 批次驗證、9 項建置版E2E、8個用途的公開JSON、作品頁及錨點、香港平台、跨季及季度搜尋、手機無JS海報牆與鍵盤導覽通過。本機備份已還原逐檔比對。第 737 批獨立保存在工作分支；[PR #324](https://github.com/kyeunga25/anisonary/pull/324) 的第 728–736 批發布範圍已固定。
+
+## 第738批　2018春三部日本TV動畫的片頭、片尾及劇中演唱
+
+- 新增 20 個用途，共 17 首歌、19 個已登記音源版本和 23 個發行或地區版 ID。第 737–738 批合計 28 個不同用途留待下一組集中發布。
+- 《老子是魔法少女》把3月25日AT-X先行兩話和4月2日每週22:00正規編成分開；記錄第9話特別片尾、同歌第4話插曲、マジカルツイン歌曲在第7話的增唱、PRISMA各身分演唱、旅館歌及逐話記錄支持的童謠。兩首常規主題曲的TV Size各收錄於原聲帶第43及44軌，日本有已核原曲下載。先行版實際片尾與童謠演出名義等候日本原播掛字及錄音續核。
+- 《甜心戰士 Universe》只列4月至6月的12話原期。〈愛がなくちゃ戦えない〉同一歌 ID 連到A応P原唱與第12話Misty Honey（田村ゆかり）重編，保留兩版各自編曲及發行品。香港、台灣與日本Apple Music僅核到〈OVER HEAT,OVER HEART〉原唱與伴奏可播；CD另收重編及伴奏。第8話的〈OVER HEAT,OVER HEART〉有一致記錄，第12話的額外使用留待原TV影像確認。
+- 《DEVILSLINE 惡魔戰線》核對AT-X原期12話片頭、片尾及King Records官方影片。〈Eclipse〉原唱與TV Size分開，日本有串流或下載；〈そっと溶けてゆくように〉列日本數位單曲及香港、台灣與日本合輯第2碟第15軌。
+- 公開用途 ID：`mahou-shoujo-ore-op-1`、`mahou-shoujo-ore-ed-1`、`mahou-shoujo-ore-ed-2`、`mahou-shoujo-ore-in-1`、`mahou-shoujo-ore-in-2`、`mahou-shoujo-ore-in-3`、`mahou-shoujo-ore-in-4`、`mahou-shoujo-ore-in-5`、`mahou-shoujo-ore-in-6`、`mahou-shoujo-ore-in-7`、`mahou-shoujo-ore-in-8`、`mahou-shoujo-ore-in-9`、`mahou-shoujo-ore-in-10`、`mahou-shoujo-ore-in-11`、`cutie-honey-universe-op-1`、`cutie-honey-universe-ed-1`、`cutie-honey-universe-in-1`、`cutie-honey-universe-in-2`、`devils-line-op-1`、`devils-line-ed-1`。
+- 批次驗證、9 項建置版E2E、20個用途的公開JSON、作品錨點、共享歌曲、地區曲目、跨季及季內搜尋、手機無JS海報牆與鍵盤導覽通過。本機備份已還原逐檔比對。
+
+## 第739批　2018春藍海少女、鬼燈的冷徹及 Butlers 歌曲
+
+- 新增 10 個用途，共 9 首歌、18 個音源版本和 31 個發行或地區版 ID。第 737–739 批合計 38 個不同用途留待下一組集中發布。
+- 《藍海少女～advance～》核對 AT-X 原播 12 話、〈Crosswalk〉第 1–11 話片頭及第 12 話片尾、〈ハロー、ハロー〉第 1–11 話片尾。另登記第 7–9 話〈Tieleusha〉及第 9 話〈DIVE feat. GONTITI〉。〈DIVE feat. GONTITI〉使用既有錄音，列香港、台灣及日本 Apple Music。〈Tieleusha〉有 Spotify 曲目，個別地區可播狀態待當地 Storefront 確認。
+- 《鬼燈的冷徹》第二期後半依 TOKYO MX 首播核對第 14–26 話。片頭列八位角色演出和 YOUR SONG IS GOOD，保留 King Records 兩種 CD 版及各自伴奏曲序。片尾列原唱專輯、2024 年合輯曲目及 2019 年活動影像的現場編成。
+- 《Butlers～千年百年物語～》核對日本 SILVER LINK. 製作的 TV 版、TOKYO MX／KBS 京都原播與兩首主題曲的原聲帶 TV Size。權利方列第 12 話〈＝”Equal”〉為插曲，同期曲目記錄列作特別片尾，已記錄第 12 話使用並保留原播掛字續查。
+- 公開用途 ID：`amanchu-advance-op-1`、`amanchu-advance-ed-1`、`amanchu-advance-ed-2`、`amanchu-advance-in-1`、`amanchu-advance-in-2`、`hoozuki-no-reitetsu-2-part-2-op-1`、`hoozuki-no-reitetsu-2-part-2-ed-1`、`butlers-chitose-momotose-monogatari-op-1`、`butlers-chitose-momotose-monogatari-ed-1`、`butlers-chitose-momotose-monogatari-in-1`。
+- 批次驗證、9 項建置版 E2E、3 部作品的公開 JSON、錨點、搜尋、季內海報牆、手機無 JS 瀏覽、鍵盤導航及影片同意檢查通過。本機備份已還原逐檔比對。
+
+## 第728–736批　集中發布與正式驗收
+
+- [PR #324](https://github.com/kyeunga25/anisonary/pull/324) 包含 12 部日本 TV 動畫、118 個相對第 727 批正式基線的不同實質變更用途。固定候選 `a64555aecbc97895258dcec5b2fd68a697412bd5` 的 GitHub CI、Workers 預覽及公開候選驗收均通過。
+- 正式提交 `f645a87c11369a10f5b5e5577bc9863a63197af6` 的 [GitHub CI](https://github.com/kyeunga25/anisonary/actions/runs/46940140021) 和 Workers 建置 `6698bf62-40d6-49d1-baae-1d0bfd4eb209` 均通過。Worker 帳戶版本 UUID 尚未取得，部署來源由同一正式提交的 Workers 建置檢查及正式站內容和 CI 產物比對確認。
+- 正式站 143 個路徑通過比對，涵蓋新增或更新的作品頁、公開 JSON、用途錨點、搜尋索引、季度海報牆、靜態資源、快取與錯誤路徑。瀏覽器核對 12 部作品的跨季度搜尋、手機無 JS 海報牆、鍵盤導覽、作品歌曲錨點及 YouTube 連線同意。
+- [batch736-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch736-japanese-tv) 標籤已驗證指向同一正式提交。第 737–739 批另存本機，待下一次集中發布。
+
+## 第740批　2018春四部日本TV動畫歌曲與地區音源
+
+- 新增 12 個用途，涉及 10 個歌曲 ID、23 個音源版本和 47 個發行或地區版 ID。第 737–740 批合計 50 個不同用途留待下一組集中發布。
+- 《錢進球場》第一期核對 BSスカパー! 週五 22:30 JST 的 12 話原播。〈メリゴ feat. SKY-HI〉及〈SHADOW MONSTER〉沿用第二期的歌曲與音源 ID，保留已查來源、正式發行和地區串流記錄。
+- 《Lostorage conflated WIXOSS》核對 TOKYO MX 與 BS11 同時開播的 12 話 TV 版。〈UNLOCK〉動畫版 CD 的 TV Size 與原唱、伴奏分開。〈“I”〉的單曲與 AWA 日本各列三種音源。香港及台灣的地區可播證據仍待查。
+- 《美男高校地球防衛部HAPPY KISS!》核對第 1、12 話以〈絶対最幸☆HAPPY KISS☆〉作特別片尾及第 1 話〈HAPPY READY?????〉插曲。原唱與卡拉 OK 版在香港、台灣、日本 Apple Music 有曲目，另列活動實演。
+- 《冷然之天秤》按 TOKYO MX 台表及作品現行公告採 4 月 8 日首播。第 12 話用〈耽溺ミラアジュイズム〉作片尾，〈焔の鳥〉作插曲。原作遊戲的原唱及伴奏已有發行證據，插曲實際播出音軌的長度及剪輯仍待正版影像比對。〈Black Thunder〉2018 原版與 2026 交響搖滾混音分列，香港及台灣已核混音版曲目。
+- 公開用途 ID：`gurazeni-op-1`、`gurazeni-ed-1`、`lostorage-conflated-wixoss-op-1`、`lostorage-conflated-wixoss-ed-1`、`binan-koukou-chikyuu-boueibu-happy-kiss-op-1`、`binan-koukou-chikyuu-boueibu-happy-kiss-ed-1`、`binan-koukou-chikyuu-boueibu-happy-kiss-ed-2`、`binan-koukou-chikyuu-boueibu-happy-kiss-in-1`、`nil-admirari-no-tenbin-op-1`、`nil-admirari-no-tenbin-ed-1`、`nil-admirari-no-tenbin-ed-2`、`nil-admirari-no-tenbin-in-1`。
+- 批次驗證、9 項建置版 E2E、4 部作品公開 JSON、歌曲錨點、來源及地區曲目、跨季度及季內搜尋、手機無 JS 海報牆、鍵盤導覽與 YouTube 連線同意檢查通過。本機備份已還原逐檔比對。
+
+## 第741批　2018春四部日本TV動畫的特別用途與正版發行
+
+- 新增 15 個用途，涉及 11 個歌曲 ID、21 個音源版本和 44 個發行或地區版 ID。第 737–741 批合計 65 個不同用途留待下一組集中發布。
+- 《魔法少女網站》核對 TBS 正規時段及第 12 話調整，收錄第 3 話芹澤優實拍特別片尾、第 8 話大野柚布子插曲、第 10 話中尾隆聖角色片頭。第 10 話與 i☆Ris 原唱沿用同一歌曲 ID，角色演唱獨立發行待查。
+- 《最終休止符》核對第 6 話〈Shining!〉及第 1 卷附贈原聲帶、第 9 話〈ワイズマンのテーマ〉劇中使用與第 12 話〈欲張りDreamer〉特別片尾。香港、台灣、日本有兩首主題歌的原唱及伴奏，片尾單曲另收 feat.IWAZARU?。〈Shining!〉的曲序、編曲及地區串流待原聲帶內頁或權利方曲目頁。
+- 《罪人與龍共舞》記錄第 5、7 話無常規片頭，及第 7 話使用〈divine criminal〉作特別片尾。香港、台灣、日本的兩首主題歌各列原唱和伴奏。《食戟之靈 餐之皿 遠月列車篇》按 TOKYO MX、BS11 原播記第 13–24 話，兩首歌保留唱片原文、詞曲編及三地正版曲目。
+- 公開用途 ID：`mahou-shoujo-site-op-1`、`mahou-shoujo-site-op-2`、`mahou-shoujo-site-ed-1`、`mahou-shoujo-site-ed-2`、`mahou-shoujo-site-in-1`、`last-period-owarinaki-rasen-no-monogatari-op-1`、`last-period-owarinaki-rasen-no-monogatari-ed-1`、`last-period-owarinaki-rasen-no-monogatari-ed-2`、`last-period-owarinaki-rasen-no-monogatari-in-1`、`last-period-owarinaki-rasen-no-monogatari-in-2`、`saredo-tsumibito-wa-ryuu-to-odoru-op-1`、`saredo-tsumibito-wa-ryuu-to-odoru-ed-1`、`saredo-tsumibito-wa-ryuu-to-odoru-ed-2`、`shokugeki-no-souma-san-no-sara-totsuki-ressha-hen-op-1`、`shokugeki-no-souma-san-no-sara-totsuki-ressha-hen-ed-1`。
+- 批次驗證、9 項建置版 E2E、4 部作品公開 JSON、用途錨點、共享歌曲、正版曲目、全站和季度搜尋、手機無 JS 海報牆、鍵盤導覽及 YouTube 連線同意檢查通過。本機備份已還原逐檔比對。
+
+## 第742批　2018春四部日本TV動畫的逐話用途與跨季版本
+
+- 新增 16 個用途，涉及 14 個歌曲 ID、25 個音源版本和 55 個發行或地區版 ID。第 737–742 批合計 81 個不同用途留待下一組集中發布。
+- 《奴隸區 The Animation》核對 BS11 原播、Netflix 日本後配信，收錄片頭、片尾及第 6、8、11 話插曲〈520〉。Pile 〈BJ〉原唱、伴奏及 TV Version 分開，TV 版已有香港正版曲目。《Future Card Buddyfight X All-Star Fight》以東京電視台首、末話及同期記錄核對全 8 話的常規主題曲。〈B.O.F〉收錄原唱、實體伴奏、地區串流及後來發行的純伴奏合輯。
+- 《惡魔高校D×D HERO》區分 AT-X 原播、AbemaTV 地上波先行配信、特別篇第 0 話及正篇第 1–12 話。〈SWITCH〉和〈モテないくせに(｀；ω；´)〉整理各自的唱片原唱、伴奏及官方原聲帶的鋼琴編曲、TV Size。第 0 話插曲與第三期已發行錄音已核對歌曲身分，本話是否使用同一母帶待授權正片比對。末話於 7 月原播，作品及兩首主題曲同時保留春夏季度。
+- 《重神機潘多拉》核對日本寫作及動畫共同製作署名、Netflix 日本先行及日本 TV 26 話。〈シリウス〉分別記常規片頭、首話片尾及末話插曲，共用同一歌曲 ID。收錄各插曲的實際季度、地區原唱、〈悲しみと共に〉原唱及附贈伴奏，並核對第 15 話〈ギリギリDESTINY〉創作者及 Blu-ray BOX 弐收錄，曲序與數位供應待原聲碟冊或權利方曲表。作品續播及歌曲適用季度跨春夏。
+- [Production I.G 作品資料](https://www.production-ig.co.jp/works/flcl2/index.html)明載《フリクリ プログレ》美國首播為六話，日本初期發行是合併的劇場版。2018 春標準日本 TV 清單不採美國首播資料，另保留春季續播及疑似遺漏項目的對帳。
+- 公開用途 ID：`dorei-ku-the-animation-op-1`、`dorei-ku-the-animation-ed-1`、`dorei-ku-the-animation-in-1`、`future-card-buddyfight-x-all-star-fight-op-1`、`future-card-buddyfight-x-all-star-fight-ed-1`、`high-school-dxd-hero-op-1`、`high-school-dxd-hero-ed-1`、`high-school-dxd-hero-in-1`、`juushinki-pandora-op-1`、`juushinki-pandora-ed-1`、`juushinki-pandora-ed-2`、`juushinki-pandora-in-1`、`juushinki-pandora-in-2`、`juushinki-pandora-in-3`、`juushinki-pandora-in-4`、`juushinki-pandora-in-5`。
+- 批次驗證、9 項建置版 E2E、4 部作品公開 JSON、用途錨點、同歌曲關係和正版曲目、全站及季度搜尋、春夏海報牆、手機無 JS、鍵盤導覽及 YouTube 連線同意檢查通過。本機備份已還原逐檔比對。
+
+## 第743批　2018冬六部日本TV動畫的逐話用途與跨平台音源
+
+- 新增 25 個用途，涉及 24 個歌曲 ID、58 個音源版本和 82 個發行或地區版 ID。第 737–743 批合計 106 個不同用途，相對最近正式驗收基線進入集中發布。
+- 《比宇宙更遠的地方》核對 AT-X 及同步日本配信、第 12 話〈またね〉特別片尾及第 5、10 話劇中用途，共用同一歌曲 ID。依官網勘誤把〈ここから、ここから〉原聲帶第 22 軌記為 Acoustic Version；列香港、台灣、日本 Apple Music，另附 Amazon Music 日本的原唱或伴奏曲目。白石結月〈フォローバックが止まらない〉第 3 話及影碟第 4 卷特典 CD 已核，創作者、曲序及疑似第 10 話短段待掛字或實物。
+- 《百變小櫻Clear咭》按 NHK BS Premium 原播分冬、春，第 13 話替換片頭及片尾。收錄 4 首主題曲的唱片版、TV 剪輯，及第 5、6、15 話插曲，按地區列出確切正版曲目。〈Jewelry〉單曲第 3 軌按歌手官網記 TV EDIT，第 4 軌為伴奏。〈約束の空〉已核到前傳 OAD 曲目，待日本 TV 正篇逐話證據。
+- 《紫羅蘭永恆花園》核對〈Believe in...〉第 9 話特別片尾與〈Violet Snow〉第 13 話插曲。末話按 4 月 5 日實際曆日歸入春季，作品跨冬春。〈Violet Snow〉同一歌曲下保留五個市場演唱錄音、短版及管弦樂，按實際地區曲目列正版連結。Extra Episode 待日本 TV 特殊編成核對。
+- 《愛吃拉麵的小泉同學》查得兩首主題曲的日本單曲原唱、伴奏、詞曲編與香港正版原唱。《伊藤潤二驚選集》區分首播、台灣正片及後發 OVA，分開原版、Short Ver. 與現場錄音。《學園奶爸》核對日本 TV 原播、正篇 12 話，分開兩首歌的單曲、TV 剪輯和原聲帶鋼琴／音樂盒編曲。影碟第 13 話列 OVA。
+- 公開用途 ID：`sora-yori-mo-tooi-basho-op-1`、`sora-yori-mo-tooi-basho-ed-1`、`sora-yori-mo-tooi-basho-ed-2`、`sora-yori-mo-tooi-basho-in-1`、`sora-yori-mo-tooi-basho-in-2`、`sora-yori-mo-tooi-basho-in-3`、`sora-yori-mo-tooi-basho-in-4`、`sora-yori-mo-tooi-basho-in-5`、`cardcaptor-sakura-clear-card-hen-op-1`、`cardcaptor-sakura-clear-card-hen-op-2`、`cardcaptor-sakura-clear-card-hen-ed-1`、`cardcaptor-sakura-clear-card-hen-ed-2`、`cardcaptor-sakura-clear-card-hen-in-1`、`cardcaptor-sakura-clear-card-hen-in-2`、`cardcaptor-sakura-clear-card-hen-in-3`、`violet-evergarden-op-1`、`violet-evergarden-ed-1`、`violet-evergarden-ed-2`、`violet-evergarden-in-1`、`ramen-daisuki-koizumi-san-op-1`、`ramen-daisuki-koizumi-san-ed-1`、`itou-junji-collection-op-1`、`itou-junji-collection-ed-1`、`gakuen-babysitters-op-1`、`gakuen-babysitters-ed-1`。
+- 批次驗證、9 項建置版 E2E、6 部作品公開 JSON、用途錨點、同歌曲關係與正版曲目、全站及季度搜尋、冬春海報牆、手機無 JS、鍵盤導覽及 YouTube 連線同意檢查通過。本機備份已還原逐檔比對。
