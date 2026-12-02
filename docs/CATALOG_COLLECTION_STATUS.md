@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 接續日本 TV 季度名冊，補齊長篇續播、原播換曲、特別話及各曲的正版錄音與發行曲序。 |
-| 下批位置 | 第 728 批繼續核對《見習神仙精靈》2018年劇中曲及第139話，再對照2018春日本TV名冊。 |
+| 下批位置 | 第 737 批核對2018春《MEGALOBOX》與《東京喰種:re》首季度的原播片頭片尾、具證據的插曲及各平台版本。 |
 | 完成條件 | 各季有來源支持的作品及歌曲用途清單，核對新作、續播與已知輪替；基本資料經公開JSON、頁面及必要檢查驗證，歌單與詳情保持易瀏覽；每筆用途保存現有欄位狀態、未記錄項目及已知續查條件，與完整收齊及來源日期分開。詳細欄位缺少不阻擋基本資料。作品聯集未閉合或仍有必需缺口時不稱整季齊備；兩輪未明欄位保留續查條件；2020–2026基本盤點及缺口對帳完成後，按季度倒序接續2019–2007，再依已登記缺口分階段深化詳細欄位。未解必要缺口仍標示未完成，不宣稱所有動畫種類或詳細資料齊備 |
-| 執行狀態 | 日本 TV 歌曲目錄執行中。第 727 批已在本機驗收，相對第 711 批正式基線有 101 個不同用途待集中發布。 |
-| 接續位置 | 正式基線 `b64bd0e710f83f146291e2d862067eeac6038179`／[batch711-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch711-japanese-tv)。本機資料驗收到第 727 批。 |
-| 發布提交 | [PR #322](https://github.com/kyeunga25/anisonary/pull/322) 固定候選 `de4438c`。正式 Workers 版本 `0d972208-e478-4fba-84d0-2c04acd9cafa`，預覽版本 `43b35d20-3b33-4b97-b15a-674369c744ca`。 |
+| 執行狀態 | 日本 TV 歌曲目錄執行中。第 736 批已在本機驗收，相對第 727 批正式基線有 118 個不同用途，達集中發布門檻。 |
+| 接續位置 | 正式基線 `a189325d5600e86392c2579b6ce72640a87b49e3`／[batch727-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch727-japanese-tv)。本機資料驗收到第 736 批。 |
+| 發布提交 | [PR #323](https://github.com/kyeunga25/anisonary/pull/323) 固定候選 `31d5ad7`。正式 Workers 版本 `8cf8a1d4-62e2-43d5-a251-462a9b426d4b`，預覽版本 `8ff96601-c238-470a-801a-c03134057cc8`。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -20573,3 +20573,84 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 第139話劇中〈ここたまハッピ～パラダイス！〉待授權原片或音樂使用表補證。2015–2017年專屬用途留待其季度登記，作品頁保留已確認的跨年曲序及首末集資料。
 - 本批用途：`kamisama-minarai-himitsu-no-cocotama-op-2`、`kamisama-minarai-himitsu-no-cocotama-op-3`、`kamisama-minarai-himitsu-no-cocotama-op-4`、`kamisama-minarai-himitsu-no-cocotama-ed-1`、`kamisama-minarai-himitsu-no-cocotama-ed-3`、`kamisama-minarai-himitsu-no-cocotama-ed-4`。
 - 本機通過批次測試、靜態建置、統計及公開邊界檢查，另核對作品 JSON、用途錨點、來源連結、搜尋及相關季度海報牆。待集中發布。
+
+## 第728批　《刀劍神域外傳 Gun Gale Online》第一季原播與神崎エルザ逐話插曲
+
+- 木棉花授權繁中名稱。正篇第1–12話於4月7日至6月30日週六24:00 JST原播，Abema同步，第12話為曆日7月1日零時。第5.5話是5月12日總集篇，官方證實〈Independence〉完整播放，與第5、11話正篇使用分列。
+- 核對〈流星〉、〈To see the future〉和六首已確認的插曲，兩個〈Independence〉用途共用歌曲及發行曲目ID。〈ピルグリム〉第2、3話有證，仍待授權版逐段核對第1話交叉表格的合併儲存格及未標剪輯。ELZA的〈レプリカ〉無第一季逐話證據，留待原片或使用表。
+- OP動畫限定盤有TV剪輯，初回與通常盤另有伴奏。ED有完整、伴奏、TV剪輯。香港及台灣Apple Music核對OP單曲、EP、2020演出及ED同名發行；日本另有原EP及下載版本。ELZA正版專輯、AWA及Spotify曲序與原創署名同列，另補《Prologue》Acoustic Live。Spotify曲頁可識別，地區播放待平台確認。
+- 《見習神仙精靈》第139話的授權dアニメストア索引和東京電視台可確認片名日期，回顧資料提及祭典段的〈ここたまハッピ～パラダイス！〉。仍待授權正片或使用表確認段落聲音、錄音及實際長度。精選第14–20軌無演唱署名，暫按配樂待核。
+- 本批用途：`sword-art-online-alternative-gun-gale-online-op-1`、`sword-art-online-alternative-gun-gale-online-ed-1`、`sword-art-online-alternative-gun-gale-online-in-1`、`sword-art-online-alternative-gun-gale-online-in-2`、`sword-art-online-alternative-gun-gale-online-in-3`、`sword-art-online-alternative-gun-gale-online-in-4`、`sword-art-online-alternative-gun-gale-online-in-5`、`sword-art-online-alternative-gun-gale-online-in-6`、`sword-art-online-alternative-gun-gale-online-in-7`。
+- 本機通過批次測試、靜態建置、統計及公開邊界檢查，另核對作品 JSON、用途錨點、來源連結、搜尋及相關季度海報牆。待集中發布。
+
+## 第729批　《賽馬娘 Pretty Derby》第一季逐話用曲、角色演唱與再母帶
+
+- 日本原播2018年4月1日週日24:00 JST起，初回一小時連播第1、2R，全13話至6月17日深夜。Abema日本4月3日起配信。首話和EXTRA R無常規片頭，〈Make debut!〉分列第1R片尾與EXTRA R劇中用途，三筆共用歌曲ID。
+- 本批13個用途。逐話確認第5R〈ありがとう、神様〉、第7R〈Silent Star〉、第12R〈Find My Only Way〉、EXTRA R〈うまぴょい伝説〉等替換片尾，及〈七色の景色〉、〈ENDLESS DREAM!!〉、〈恋はダービー☆〉、〈SEVEN〉與〈Special Record!〉。第2R的〈ENDLESS DREAM!!〉及第10R的〈SEVEN〉以逐話劇中曲記錄保留，實際剪輯待授權正片。
+- 對照日本Lantis原CD的長版、TV Size、TV Edit、Short Size與伴奏，以及香港／台灣／日本Apple Music正式標示的2021再母帶。〈ENDLESS DREAM!!〉三人原版及三位角色獨唱有不同錄音。〈Special Record!〉EXTRA R十八人版及三張七人組合，〈うまぴょい伝説〉EXTRA R三十二人版及三位角色獨唱分列。正篇連播和後出的《BNWの誓い》版次分開，後者的日本TV播出及逐話音樂另核。
+- 本批用途：`uma-musume-pretty-derby-op-1`、`uma-musume-pretty-derby-ed-1`、`uma-musume-pretty-derby-ed-2`、`uma-musume-pretty-derby-ed-3`、`uma-musume-pretty-derby-ed-4`、`uma-musume-pretty-derby-ed-5`、`uma-musume-pretty-derby-ed-6`、`uma-musume-pretty-derby-in-1`、`uma-musume-pretty-derby-in-2`、`uma-musume-pretty-derby-in-3`、`uma-musume-pretty-derby-in-4`、`uma-musume-pretty-derby-in-5`、`uma-musume-pretty-derby-in-6`。
+- 本機通過批次測試、靜態建置、統計及公開邊界檢查，另核對作品 JSON、用途錨點、來源連結、搜尋及相關季度海報牆。待集中發布。
+
+## 第730批　《多田君不戀愛》與《Comic Girls》的日本原播、特殊話及錄音版本
+
+- 本批8個用途。兩作都於2018年4月5日日本AT-X首播。《多田君不戀愛》日本dアニメストア及AbemaTV晚於AT-X，先於TOKYO MX。《Comic Girls》AT-X於6月21日播畢，日本dアニメストア自4月6日週五中午配信。
+- 《多田君不戀愛》〈オトモダチフィルム〉第1–12話片頭及第13話片尾為同曲。〈ラブソング〉分開テレサ片尾、光良於第11話的劇中演唱、原唱サンボマスター及伴奏。光良另收第四卷首版特典CD。大石昌良作品、2018年原聲單曲、以及不同會場和日期的現場錄音分開列出。木棉花授權影片只核對頁面資訊，原播剪輯長度待查。
+- 《Comic Girls》第2–11話使用〈Memories〉及〈涙はみせない〉為片頭及片尾。第12話分別改為片尾及插曲。香港、台灣、日本Apple Music可見組合錄音及伴奏。四位角色個唱見第1、2、4、5卷特典，個別曲序及TV剪輯關係尚待特典盤及正片對照。
+- 本批用途：`tada-kun-wa-koi-wo-shinai-op-1`、`tada-kun-wa-koi-wo-shinai-ed-1`、`tada-kun-wa-koi-wo-shinai-ed-2`、`tada-kun-wa-koi-wo-shinai-in-1`、`comic-girls-op-1`、`comic-girls-ed-1`、`comic-girls-ed-2`、`comic-girls-in-1`。
+- 本機通過批次測試、靜態建置、統計及公開邊界檢查，另核對作品 JSON、用途錨點、來源連結、搜尋及相關季度海報牆。待集中發布。
+
+## 第 727 批正式驗收
+
+第 712–727 批涵蓋 17 部日本電視作品與 101 筆不同歌曲用途。預覽候選 `31d5ad7` 及正式提交 `a189325` 的 CI、Workers 建置均通過。兩個環境各有 4,756 個 CI 產物與固定候選逐位元一致，各驗收 254 個公開路徑、歌曲搜尋與用途錨點、手機無 JavaScript 季度海報牆。正式搜尋收錄 7,083 個用途。[PR #323](https://github.com/kyeunga25/anisonary/pull/323) · [正式發布](https://github.com/kyeunga25/anisonary/releases/tag/batch727-japanese-tv)
+
+## 第731批　《飛龍女孩》的雙片頭、法語片尾與插曲
+
+- 本批7個用途。《飛龍女孩》為BONES原創日本TV，2018年4月12日至6月28日週四24:00 JST於TOKYO MX及BSフジ播出；Netflix日本週五配信。香港Netflix正式繁中名及日本U-NEXT集數均可核對。
+- 〈少女はあの空を渡る〉用於第2–7話片頭及第12話片尾。〈少女はあの空に惑う〉用於第8–11話片頭。原聲帶另外有鋼琴、合奏與合唱版本。第12話確定片尾曲名，未把發行的合唱版指定成該話音軌。
+- 法語片尾使用於第2–11話，含第2話的左右分聲道、第3話的同組混音及第11話卡拉OK形式。2018年單曲的十條角色演唱或伴奏、日本iTunes Store與AWA的原聲帶，以及France Gall原唱和官方再母帶影片各自記錄。單曲曲序沒有當作逐話曲序；其他混音及地區供應仍有待查。
+- 第4話〈岐阜県民の歌〉及第5話〈燃えろよ燃えろ〉有逐話紀錄及歌曲權利方／出版資料。第3話的縣民歌記錄不一致，原播音訊或掛字可補證。獨立演奏和發行翻唱與實際劇中錄音分開。
+- 本批用途：`hisone-to-maso-tan-op-1`、`hisone-to-maso-tan-op-2`、`hisone-to-maso-tan-ed-1`、`hisone-to-maso-tan-ed-2`、`hisone-to-maso-tan-ed-3`、`hisone-to-maso-tan-in-1`、`hisone-to-maso-tan-in-2`。
+- 本機通過批次測試、靜態建置、統計及公開邊界檢查，另核對作品 JSON、用途錨點、來源連結、搜尋及相關季度海報牆。待集中發布。
+
+## 第732批　《阿宅的戀愛太難》與《極道超女》的原播主題曲、特殊話與錄音
+
+- 本批9個用途。《阿宅的戀愛太難》富士電視台2018年4月12日至6月21日原播11話。日本Prime Video首話先行，第二話起跟隨地面波約一小時。常規ED為〈キミの隣〉，第9話改〈明日もまた〉，halca於播出同期確認，另有逐話播出資料交叉核對。2018年單曲、ヲタ恋盤TV版、伴奏、數碼專輯、混音及現場分列；Poppin’Party翻唱未當成原播錄音。
+- 《極道超女》2018年4月6日至6月22日週五21:00 JST於AT-X原播12話，23:00日本先行配信晚於AT-X。第6話〈写真帖〉及第12話〈初めてのキモチ〉為特殊片尾；第4話〈エンジェル～翼は砕けてもまた生える～〉及第12話〈たいせつなひと〉為劇中用曲。日本哥倫比亞產品頁列有各CD曲序及明示的TV剪輯；另連日本正版數位項目，分開串流與下載。
+- 動畫原聲帶同時發行角色單曲。〈麺屋人生〉、〈新田とヒナの物語〉及〈たそがれてLittle Song〉的具體集數或位置未有足夠證據，取得原播掛字或權利方逐話曲目後再核。
+- 本批用途：`wotaku-ni-koi-wa-muzukashii-op-1`、`wotaku-ni-koi-wa-muzukashii-ed-1`、`wotaku-ni-koi-wa-muzukashii-ed-2`、`hinamatsuri-op-1`、`hinamatsuri-ed-1`、`hinamatsuri-ed-2`、`hinamatsuri-ed-3`、`hinamatsuri-in-1`、`hinamatsuri-in-2`。
+- 本機通過批次測試、靜態建置、統計及公開邊界檢查，另核對作品 JSON、用途錨點、來源連結、搜尋及相關季度海報牆。待集中發布。
+
+## 第733批　《黃金神威》第一期與《和風喫茶鹿楓堂》的原播用曲及音源
+
+- 本批7個用途。《黃金神威》第一期於2018年4月9日至6月25日在TOKYO MX等日本電視台播出。TOKYO MX為週一23:00，FOD自23:30配信。〈Winding Road〉第2–12話片頭與第1話片尾共用同一歌曲。〈Hibana〉是第2–12話片尾。〈旅の幕開け〉出現在第1話及第12話的結尾場景，屬合唱配樂。
+- 《黃金神威》核對香港、台灣及日本Apple Music曲目。〈Hibana〉日語、英語與伴奏分列，唱片原版、數碼版、官方影片及無字幕動畫片尾各按證據記載。尚待官方原播音軌或唱片資料確認TV剪輯與戲中合唱的個別演出名義。
+- 《和風喫茶鹿楓堂》AT-X從2018年4月10日到6月26日週二24:30原播，GYAO!週三日本配信。〈桜色クリシェ〉第2–12話片頭。第1–7及9–11話使用〈Clover〉Jazzy版片尾，第8話無片尾主題曲，第12話改用四位角色演唱。〈Clover〉CD另含獨立伴奏，〈桜色クリシェ〉日本Apple Music可查。香港及台灣串流須待唱片公司配信公告或對應地區可用曲目。
+- 本批用途：`golden-kamuy-op-1`、`golden-kamuy-ed-1`、`golden-kamuy-ed-2`、`golden-kamuy-in-1`、`rokuhoudou-yotsuiro-biyori-op-1`、`rokuhoudou-yotsuiro-biyori-ed-1`、`rokuhoudou-yotsuiro-biyori-ed-2`。
+- 批次驗證與9項建置版E2E通過。另驗收以上7個JSON用途及頁面錨點、來源、香港及日本曲目、跨季與季內搜尋、手機無JS海報牆與鍵盤導覽。本機備份已還原及逐檔比對。待集中發布。
+
+## 第734批　《Caligula -カリギュラ-》原播用曲、動畫重編與遊戲原版
+
+- 本批18個用途、15首不同歌曲。サテライト製作的日本TV動畫於2018年4月8日至6月24日週日23:30在TOKYO MX原播。日本GYAO!在當日24:00開始配信。官方及授權平台可核對12話與約24分鐘篇幅。
+- 〈パラダイムボックス〉為第2–12話片頭，第1話改放於本篇後。第1話開場有〈レネット〉，同一歌曲亦用於第2、5、6話劇中及第12話片尾。〈HYPNO〉是第2–11話常規片尾。日本原聲帶列有〈パラダイムボックス〉及〈HYPNO〉TV Size，與單曲、伴奏和官方試聽分列。
+- 九首動畫重編插曲各自保存原播集數、編曲及小專輯曲序。同一歌曲下接回2016年遊戲原唱、混音及伴奏、2018年《Overdose》發行品，以及香港、台灣、日本Apple Music的遊戲版。日本iTunes Store有動畫重編的下載曲目，原聲帶另有日本Apple Music的TV Size和〈ローレライ〉。OTOTOY的歷史條目及仍可購的〈レネット〉高音質單曲按供應證據分列。官方試聽核對到發行頁與影片資訊。
+- 〈juːˈtoʊpiə〉和〈Tír na nÓg〉的第6話用曲已核。第12話的逐話來源互有出入，待取得合法日本原播聲軌或掛字。香港、台灣的動畫重編和主題曲供應仍待唱片方公告或各區平台正式上架。
+- 本批用途：`caligula-op-1`、`caligula-op-2`、`caligula-ed-1`、`caligula-ed-2`、`caligula-ed-3`、`caligula-in-1`、`caligula-in-2`、`caligula-in-3`、`caligula-in-4`、`caligula-in-5`、`caligula-in-6`、`caligula-in-7`、`caligula-in-8`、`caligula-in-9`、`caligula-in-10`、`caligula-in-11`、`caligula-in-12`、`caligula-in-13`。
+- 批次驗證與9項建置版E2E通過。另驗收18個公開JSON用途、頁面錨點與來源、香港及日本曲目、跨季與季內搜尋、手機無JS海報牆與鍵盤導覽。本機備份已還原及逐檔比對。待集中發布。
+
+## 第735批　《LOST SONG》的日本TV主題曲、角色演唱及版本
+
+- 本批20個用途、12首不同歌曲。LIDENFILMS與ドワンゴ共同製作。TOKYO MX及サンテレビ於2018年4月7日至6月23日週六25:30 JST原播全12話，Netflix日本由3月31日先行。香港Netflix正版名稱為《LOST SONG》。
+- 第1話無常規片頭。第8話開場用〈TEARS ECHO〉、片尾用〈歌えばそこに君がいるから〉，有同期播出記錄及活動報道支持。〈終滅の歌〉在第7話為特殊片尾、第12話為插曲；第12話片尾再次使用〈歌えばそこに君がいるから〉，同話另有リン與フィーニス合唱的插曲〈LOST SONG〉。
+- 逐首連接演唱、作詞、作曲及編曲。主題曲的2018年單曲、伴奏、AnimeJapan會場CD、TV Size及原聲帶分列。香港、台灣與日本Apple Music有原單曲錄音，日本iTunes有TV Size，Spotify列可定位的曲目。BOX原聲分3碟，按角色演唱、伴奏與店舖附送全長音源保存。官方試聽核對到逐話公告、影片名稱與上載方。
+- 〈風の理〉第5話追加獨唱、第9話的獨唱、〈癒やしの歌〉第12話是否有獨立唱段，以及第8、12話片尾所用錄音，待正版正片與原聲帶交叉比對。各區獨立串流與特典高音質的母帶關係仍有待核欄位。
+- 本批用途：`lost-song-op-1`、`lost-song-op-2`、`lost-song-ed-1`、`lost-song-ed-2`、`lost-song-ed-3`、`lost-song-in-1`、`lost-song-in-2`、`lost-song-in-3`、`lost-song-in-4`、`lost-song-in-5`、`lost-song-in-6`、`lost-song-in-7`、`lost-song-in-8`、`lost-song-in-9`、`lost-song-in-10`、`lost-song-in-11`、`lost-song-in-12`、`lost-song-in-13`、`lost-song-in-14`、`lost-song-in-15`。
+- 批次驗證與9項建置版E2E通過。另驗收20個公開JSON用途、頁面錨點及來源、各地區曲目、跨季與季內搜尋、手機無JS海報牆與鍵盤導覽。本機備份已還原及逐檔比對。待集中發布。
+
+## 第736批　《琴絃森林》第一系列主題曲、逐話鋼琴演奏及正版音源
+
+- 本批27個用途。日本NHK總合於2018年4月8日至7月1日週日24:10 JST原播第1–12話，民用曆日為4月9日至7月2日，日本Netflix自4月9日配信。香港及台灣保留各自官方譯名。
+- 〈海へ〉第2–12話片頭，沿用第二系列的歌曲及錄音ID。第一話開場的蕭邦練習曲作品10-1為劇中鋼琴獨奏。富貴晴美管弦改編片頭、Piano Selection及原聲TV Size各按發行資料保存。〈帰る場所があるということ〉由悠木碧演唱、hisakuni作詞作曲編曲，為第1–12話片尾。香港、台灣及日本Apple Music有併列的單曲演唱及伴奏，日本原聲帶另有TV Size。
+- 收錄已核實的角色演奏及第7話小林由美子演唱〈ヤツらに捧げるバラード〉。實際鋼琴家按唱片公開名義標示，作品與樂章、同一曲目不同角色、獨奏與管弦改編及同一錄音的高音質和串流發行各自保留。〈茶色の小瓶〉沿用第二系列已有歌曲ID。兩系列資料、2007年劇場動畫及其歌曲保持各自的位置。
+- 尚未能判定表現者的其他場景、播出記錄差異或沒有合法可核音軌的曲段，待日本正片與掛字、唱片逐一配對。其中〈小犬のワルツ〉第5及6話錄音、一ノ瀬海與阿字野第1話〈茶色の小瓶〉演出剪輯另待續查。
+- 本批用途：`piano-no-mori-op-1`、`piano-no-mori-ed-1`、`piano-no-mori-in-1`、`piano-no-mori-in-2`、`piano-no-mori-in-3`、`piano-no-mori-in-4`、`piano-no-mori-in-5`、`piano-no-mori-in-6`、`piano-no-mori-in-7`、`piano-no-mori-in-8`、`piano-no-mori-in-9`、`piano-no-mori-in-10`、`piano-no-mori-in-11`、`piano-no-mori-in-12`、`piano-no-mori-in-13`、`piano-no-mori-in-14`、`piano-no-mori-in-15`、`piano-no-mori-in-16`、`piano-no-mori-in-17`、`piano-no-mori-in-18`、`piano-no-mori-in-19`、`piano-no-mori-in-20`、`piano-no-mori-in-21`、`piano-no-mori-in-22`、`piano-no-mori-in-23`、`piano-no-mori-in-24`、`piano-no-mori-in-25`。
+- 批次驗證與9項建置版E2E通過。另驗收27個公開JSON用途、作品頁與用途錨點、來源、香港及日本平台、跨季與季內搜尋、手機無JS海報牆與鍵盤導覽。本機備份已還原及逐檔比對。相對上一正式基線共118筆不同用途，進入集中發布驗證。
