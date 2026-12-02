@@ -1,4 +1,17 @@
 import type { CuratedCatalogAnimeSeed } from "@/data/curated-seeds/types";
+import { overlordIi } from "@/data/curated-seeds/2018/overlord-ii";
+import { nanatsuNoTaizaiImashimeNoFukkatsu } from "@/data/curated-seeds/2018/nanatsu-no-taizai-imashime-no-fukkatsu";
+import { gintamaShiroganeNoTamashiiHen } from "@/data/curated-seeds/2018/gintama-shirogane-no-tamashii-hen";
+import { hakyuuHoushinEngi } from "@/data/curated-seeds/2018/hakyuu-houshin-engi";
+import { tojiNoMiko } from "@/data/curated-seeds/2018/toji-no-miko";
+import { basiliskOukaNinpouchou } from "@/data/curated-seeds/2018/basilisk-ouka-ninpouchou";
+import { yowamushiPedalGloryLine } from "@/data/curated-seeds/2018/yowamushi-pedal-glory-line";
+import { grancrestSenki } from "@/data/curated-seeds/2018/grancrest-senki";
+import { darlingInTheFranxx } from "@/data/curated-seeds/2018/darling-in-the-franxx";
+import { zokuToukenRanbuHanamaru } from "@/data/curated-seeds/2018/zoku-touken-ranbu-hanamaru";
+import { karakaiJouzuNoTakagiSan } from "@/data/curated-seeds/2018/karakai-jouzu-no-takagi-san";
+import { ryuuouNoOshigoto } from "@/data/curated-seeds/2018/ryuuou-no-oshigoto";
+import { yuruCamp } from "@/data/curated-seeds/2018/yuru-camp";
 import { gakuenBabysitters } from "@/data/curated-seeds/2018/gakuen-babysitters";
 import { itouJunjiCollection } from "@/data/curated-seeds/2018/itou-junji-collection";
 import { ramenDaisukiKoizumiSan } from "@/data/curated-seeds/2018/ramen-daisuki-koizumi-san";
@@ -35028,4 +35041,17 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
   ramenDaisukiKoizumiSan,
   itouJunjiCollection,
   gakuenBabysitters,
+  yuruCamp,
+  ryuuouNoOshigoto,
+  karakaiJouzuNoTakagiSan,
+  zokuToukenRanbuHanamaru,
+  darlingInTheFranxx,
+  grancrestSenki,
+  yowamushiPedalGloryLine,
+  basiliskOukaNinpouchou,
+  tojiNoMiko,
+  hakyuuHoushinEngi,
+  gintamaShiroganeNoTamashiiHen,
+  nanatsuNoTaizaiImashimeNoFukkatsu,
+  overlordIi,
 ];
