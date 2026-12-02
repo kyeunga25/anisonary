@@ -1,4 +1,24 @@
 import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
+import { juushinkiPandora } from "@/data/curated-seeds/2018/juushinki-pandora";
+import { highSchoolDxDHero } from "@/data/curated-seeds/2018/high-school-dxd-hero";
+import { futureCardBuddyfightXAllStarFight } from "@/data/curated-seeds/2018/future-card-buddyfight-x-all-star-fight";
+import { doreiKuTheAnimation } from "@/data/curated-seeds/2018/dorei-ku-the-animation";
+import { shokugekiNoSoumaSanNoSaraTotsukiResshaHen } from "@/data/curated-seeds/2018/shokugeki-no-souma-san-no-sara-totsuki-ressha-hen";
+import { saredoTsumibitoWaRyuuToOdoru } from "@/data/curated-seeds/2018/saredo-tsumibito-wa-ryuu-to-odoru";
+import { lastPeriodOwarinakiRasenNoMonogatari } from "@/data/curated-seeds/2018/last-period-owarinaki-rasen-no-monogatari";
+import { mahouShoujoSite } from "@/data/curated-seeds/2018/mahou-shoujo-site";
+import { nilAdmirariNoTenbin } from "@/data/curated-seeds/2018/nil-admirari-no-tenbin";
+import { binanKoukouChikyuuBoueibuHappyKiss } from "@/data/curated-seeds/2018/binan-koukou-chikyuu-boueibu-happy-kiss";
+import { lostorageConflatedWixoss } from "@/data/curated-seeds/2018/lostorage-conflated-wixoss";
+import { gurazeni } from "@/data/curated-seeds/2018/gurazeni";
+import { butlersChitoseMomotoseMonogatari } from "@/data/curated-seeds/2018/butlers-chitose-momotose-monogatari";
+import { hoozukiNoReitetsu2Part2 } from "@/data/curated-seeds/2018/hoozuki-no-reitetsu-2-part-2";
+import { amanchuAdvance } from "@/data/curated-seeds/2018/amanchu-advance";
+import { devilsLine } from "@/data/curated-seeds/2018/devils-line";
+import { cutieHoneyUniverse } from "@/data/curated-seeds/2018/cutie-honey-universe";
+import { mahouShoujoOre } from "@/data/curated-seeds/2018/mahou-shoujo-ore";
+import { tokyoGhoulRe } from "@/data/curated-seeds/2018/tokyo-ghoul-re";
+import { megaloBox } from "@/data/curated-seeds/2018/megalo-box";
 import { pianoNoMoriSpring2018 } from "@/data/curated-seeds/2018/piano-no-mori";
 import { lostSongSpring2018 } from "@/data/curated-seeds/2018/lost-song";
 import { caligulaSpring2018 } from "@/data/curated-seeds/2018/caligula";
@@ -151348,6 +151368,26 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
   caligulaSpring2018,
   lostSongSpring2018,
   pianoNoMoriSpring2018,
+  megaloBox,
+  tokyoGhoulRe,
+  mahouShoujoOre,
+  cutieHoneyUniverse,
+  devilsLine,
+  amanchuAdvance,
+  hoozukiNoReitetsu2Part2,
+  butlersChitoseMomotoseMonogatari,
+  gurazeni,
+  lostorageConflatedWixoss,
+  binanKoukouChikyuuBoueibuHappyKiss,
+  nilAdmirariNoTenbin,
+  mahouShoujoSite,
+  lastPeriodOwarinakiRasenNoMonogatari,
+  saredoTsumibitoWaRyuuToOdoru,
+  shokugekiNoSoumaSanNoSaraTotsukiResshaHen,
+  doreiKuTheAnimation,
+  futureCardBuddyfightXAllStarFight,
+  highSchoolDxDHero,
+  juushinkiPandora,
 ];
 
 export const curated2018SpringAnimeIds = curated2018SpringSeeds.map(({ anilistId }) => anilistId);

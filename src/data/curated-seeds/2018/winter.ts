@@ -1,4 +1,10 @@
 import type { CuratedCatalogAnimeSeed } from "@/data/curated-seeds/types";
+import { gakuenBabysitters } from "@/data/curated-seeds/2018/gakuen-babysitters";
+import { itouJunjiCollection } from "@/data/curated-seeds/2018/itou-junji-collection";
+import { ramenDaisukiKoizumiSan } from "@/data/curated-seeds/2018/ramen-daisuki-koizumi-san";
+import { violetEvergarden } from "@/data/curated-seeds/2018/violet-evergarden";
+import { cardcaptorSakuraClearCardHen } from "@/data/curated-seeds/2018/cardcaptor-sakura-clear-card-hen";
+import { soraYoriMoTooiBasho } from "@/data/curated-seeds/2018/sora-yori-mo-tooi-basho";
 
 export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
   {
@@ -35016,4 +35022,10 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
       }
     ]
   },
+  soraYoriMoTooiBasho,
+  cardcaptorSakuraClearCardHen,
+  violetEvergarden,
+  ramenDaisukiKoizumiSan,
+  itouJunjiCollection,
+  gakuenBabysitters,
 ];
