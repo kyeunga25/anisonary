@@ -1,4 +1,20 @@
 import type { CuratedCatalogAnimeSeed } from "@/data/curated-seeds/types";
+import { ginNoGuardian2 } from "@/data/curated-seeds/2018/gin-no-guardian-2";
+import { saikiKusuoNoPsinan2 } from "@/data/curated-seeds/2018/saiki-kusuo-no-psinan-2";
+import { poputepipikku } from "@/data/curated-seeds/2018/poputepipikku";
+import { slowStart } from "@/data/curated-seeds/2018/slow-start";
+import { sanrioDanshi } from "@/data/curated-seeds/2018/sanrio-danshi";
+import { killingBites } from "@/data/curated-seeds/2018/killing-bites";
+import { hakumeiToMikochi } from "@/data/curated-seeds/2018/hakumei-to-mikochi";
+import { hakataTonkotsuRamens } from "@/data/curated-seeds/2018/hakata-tonkotsu-ramens";
+import { damepriAnimeCaravan } from "@/data/curated-seeds/2018/damepri-anime-caravan";
+import { citrusAnime } from "@/data/curated-seeds/2018/citrus";
+import { mitsuboshiColors } from "@/data/curated-seeds/2018/mitsuboshi-colors";
+import { miiraNoKaikata } from "@/data/curated-seeds/2018/miira-no-kaikata";
+import { deathMarchKaraHajimaruIsekaiKyousoukyoku } from "@/data/curated-seeds/2018/death-march-kara-hajimaru-isekai-kyousoukyoku";
+import { kokkoku } from "@/data/curated-seeds/2018/kokkoku";
+import { koiWaAmeagariNoYouNi } from "@/data/curated-seeds/2018/koi-wa-ameagari-no-you-ni";
+import { idolish7SeasonOne } from "@/data/curated-seeds/2018/idolish7";
 import { overlordIi } from "@/data/curated-seeds/2018/overlord-ii";
 import { nanatsuNoTaizaiImashimeNoFukkatsu } from "@/data/curated-seeds/2018/nanatsu-no-taizai-imashime-no-fukkatsu";
 import { gintamaShiroganeNoTamashiiHen } from "@/data/curated-seeds/2018/gintama-shirogane-no-tamashii-hen";
@@ -35054,4 +35070,20 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
   gintamaShiroganeNoTamashiiHen,
   nanatsuNoTaizaiImashimeNoFukkatsu,
   overlordIi,
+  idolish7SeasonOne,
+  koiWaAmeagariNoYouNi,
+  kokkoku,
+  deathMarchKaraHajimaruIsekaiKyousoukyoku,
+  miiraNoKaikata,
+  mitsuboshiColors,
+  citrusAnime,
+  damepriAnimeCaravan,
+  hakataTonkotsuRamens,
+  hakumeiToMikochi,
+  killingBites,
+  sanrioDanshi,
+  slowStart,
+  poputepipikku,
+  saikiKusuoNoPsinan2,
+  ginNoGuardian2,
 ];
