@@ -86,7 +86,8 @@ export const seasonSnapshotVerifiedAt = {
   "2018-fall": "2026-11-19",
   "2018-summer": "2026-11-20",
   "2018-winter": "2026-11-20",
-  "2018-spring": "2026-11-16"
+  "2018-spring": "2026-11-16",
+  "2017-fall": "2026-12-03"
 } as const;
 
 function annictQuarterName(quarter: Quarter): Quarter | "autumn" {
