@@ -243,6 +243,20 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.elov-label.jp/s/el/news/detail/22534",
+          "label": "ELOV-Label｜2025年5月5日全球數位首發",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://kinkikids-0721.jp/",
+          "label": "KinKi Kids官方｜配信清單包含雙A面單曲和 O album",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -352,7 +366,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393763&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -379,7 +395,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393763&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -406,7 +424,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393763&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -447,7 +467,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393770&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -474,7 +496,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393770&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -501,7 +525,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393770&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -542,7 +568,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393771&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -569,7 +597,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393771&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -596,7 +626,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393771&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -866,10 +898,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "HK",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "香港串流版",
+          "edition": "香港串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -898,10 +930,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "TW",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "台灣串流版",
+          "edition": "台灣串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -930,10 +962,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "JP",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "日本串流版",
+          "edition": "日本串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -1114,6 +1146,20 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "zh-Hans",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.elov-label.jp/s/el/news/detail/22534",
+          "label": "ELOV-Label｜2025年5月5日全球數位首發",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://kinkikids-0721.jp/",
+          "label": "KinKi Kids官方｜配信清單包含雙A面單曲和 O album",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -1208,7 +1254,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393763&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -1235,7 +1283,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393763&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -1262,7 +1312,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393763&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -1303,7 +1355,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393770&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -1330,7 +1384,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393770&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -1357,7 +1413,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393770&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -1398,7 +1456,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393771&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -1425,7 +1485,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393771&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -1452,7 +1514,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393771&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -1737,10 +1801,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "HK",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "香港串流版",
+          "edition": "香港串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -1769,10 +1833,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "TW",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "台灣串流版",
+          "edition": "台灣串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -1801,10 +1865,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "JP",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "日本串流版",
+          "edition": "日本串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -1985,6 +2049,20 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "zh-Hans",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.elov-label.jp/s/el/news/detail/22534",
+          "label": "ELOV-Label｜2025年5月5日全球數位首發",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://kinkikids-0721.jp/",
+          "label": "KinKi Kids官方｜配信清單包含雙A面單曲和 O album",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -2079,7 +2157,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393763&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -2106,7 +2186,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393763&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -2133,7 +2215,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393763&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393763&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -2174,7 +2258,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393770&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -2201,7 +2287,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393770&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -2228,7 +2316,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393770&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393770&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -2269,7 +2359,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393771&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -2296,7 +2388,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393771&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -2323,7 +2417,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393771&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393771&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -2608,10 +2704,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "HK",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "香港串流版",
+          "edition": "香港串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -2640,10 +2736,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "TW",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "台灣串流版",
+          "edition": "台灣串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -2672,10 +2768,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "JP",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "日本串流版",
+          "edition": "日本串流版（2025年配信）",
           "tracks": [
             {
               "title": "DESTINY",
@@ -2831,6 +2927,20 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.elov-label.jp/s/el/news/detail/22534",
+          "label": "ELOV-Label｜2025年5月5日全球數位首發",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://kinkikids-0721.jp/",
+          "label": "KinKi Kids官方｜配信清單包含雙A面單曲和 O album",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -2937,7 +3047,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393762&country=hk"
+            "https://itunes.apple.com/lookup?id=1810393762&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810393761"
@@ -2964,7 +3076,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393762&country=tw"
+            "https://itunes.apple.com/lookup?id=1810393762&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810393761"
@@ -2991,7 +3105,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810393762&country=jp"
+            "https://itunes.apple.com/lookup?id=1810393762&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810393761"
@@ -3018,7 +3134,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810384451&country=hk"
+            "https://itunes.apple.com/lookup?id=1810384451&country=hk",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-hk-1810384434"
@@ -3045,7 +3163,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810384451&country=tw"
+            "https://itunes.apple.com/lookup?id=1810384451&country=tw",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-tw-1810384434"
@@ -3072,7 +3192,9 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
             "tracklist"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1810384451&country=jp"
+            "https://itunes.apple.com/lookup?id=1810384451&country=jp",
+            "https://www.elov-label.jp/s/el/news/detail/22534",
+            "https://kinkikids-0721.jp/"
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "apple-jp-1810384434"
@@ -3275,10 +3397,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "HK",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "香港串流版",
+          "edition": "香港串流版（2025年配信）",
           "tracks": [
             {
               "title": "Topaz Love",
@@ -3295,10 +3417,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "TW",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "台灣串流版",
+          "edition": "台灣串流版（2025年配信）",
           "tracks": [
             {
               "title": "Topaz Love",
@@ -3315,10 +3437,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "single",
           "region": "JP",
           "date": {
-            "value": "2018-01-24",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "日本串流版",
+          "edition": "日本串流版（2025年配信）",
           "tracks": [
             {
               "title": "Topaz Love",
@@ -3335,10 +3457,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "album",
           "region": "HK",
           "date": {
-            "value": "2020-12-23",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "香港串流版",
+          "edition": "香港串流版（2025年配信）",
           "tracks": [
             {
               "title": "Topaz Love",
@@ -3355,10 +3477,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "album",
           "region": "TW",
           "date": {
-            "value": "2020-12-23",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "台灣串流版",
+          "edition": "台灣串流版（2025年配信）",
           "tracks": [
             {
               "title": "Topaz Love",
@@ -3375,10 +3497,10 @@ export const timeBokanGyakushuuNoSanAkunin: CuratedAnimeSeed = {
           "type": "album",
           "region": "JP",
           "date": {
-            "value": "2020-12-23",
+            "value": "2025-05-05",
             "precision": "day"
           },
-          "edition": "日本串流版",
+          "edition": "日本串流版（2025年配信）",
           "tracks": [
             {
               "title": "Topaz Love",

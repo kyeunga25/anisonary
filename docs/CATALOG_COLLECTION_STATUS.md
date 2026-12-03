@@ -20857,7 +20857,7 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 新增兩部跨季日本 TV 作品、20 個用途、17 個歌曲 ID、34 個音源與 53 個發行或地區版 ID。2017 秋入口先收這兩部 2018 冬續播作品，整季名冊續查。2018 冬目前公開49部，含已核對的冬季新作與續播。
 - 《魔法使的新娘》核對首末播、跨午夜時段與 AbemaTV 週日 23:00 配信，以及 2018 年 1 月第13話換曲。〈Here〉第12話劇中使用與片頭共用歌曲 ID。第24話 Jessica 特別片尾及〈花数え〉關係分開；新居昭乃的原聲與智世哼唱的逐話分界、末話片尾剪輯待原片聲軌或配樂表。
 - 四首常規主題分列單曲、伴奏及唱片標示 TV-EDIT。〈Here〉補專輯版本；八首插曲補原聲及 Complete Best 各碟曲序，保存香港、台灣、日本 Apple Music，原聲2另有日本 Qobuz。未核對原片正片內容。
-- 《時間飛船》確認讀賣電視台17:30原播與第13話換曲。〈DESTINY〉第1–4、5–8、9–12話分列光一獨唱、剛獨唱與合唱，保留各 CD 曲序、伴奏與香港串流。〈WANTED GIRL〉動畫盤第3曲 TV Ver.、第4曲伴奏與數位版第3曲伴奏分開；〈20xx〉約93秒 Anime Mix 仍待原播聲軌核對。
+- 《時間飛船》確認讀賣電視台17:30原播與第13話換曲。〈DESTINY〉第1–4、5–8、9–12話分列光一獨唱、剛獨唱與合唱，保留各 CD 曲序、伴奏與香港串流；按唱片公司公告，Apple 的雙A面 EP 與《O album》數位版本從 2025 年 5 月 5 日起供應。〈WANTED GIRL〉動畫盤第3曲 TV Ver.、第4曲伴奏與數位版第3曲伴奏分開；〈20xx〉約93秒 Anime Mix 仍待原播聲軌核對。
 - 相對 PR #326 固定候選的 CI 公開 JSON，第 750–756 批新增 18 部作品的 103 個不同用途，舊用途無移除。PR #326 仍是同一候選，GitHub CI 已通過，Workers 預覽仍失敗。兩組發布驗證分立。
 - 公開用途 ID：`mahoutsukai-no-yome-op-1`、`mahoutsukai-no-yome-op-2`、`mahoutsukai-no-yome-ed-1`、`mahoutsukai-no-yome-ed-2`、`mahoutsukai-no-yome-ed-3`、`mahoutsukai-no-yome-in-1`、`mahoutsukai-no-yome-in-2`、`mahoutsukai-no-yome-in-3`、`mahoutsukai-no-yome-in-4`、`mahoutsukai-no-yome-in-5`、`mahoutsukai-no-yome-in-6`、`mahoutsukai-no-yome-in-7`、`mahoutsukai-no-yome-in-8`、`mahoutsukai-no-yome-in-9`、`time-bokan-gyakushuu-no-san-akunin-op-1`、`time-bokan-gyakushuu-no-san-akunin-op-2`、`time-bokan-gyakushuu-no-san-akunin-op-3`、`time-bokan-gyakushuu-no-san-akunin-op-4`、`time-bokan-gyakushuu-no-san-akunin-ed-1`、`time-bokan-gyakushuu-no-san-akunin-ed-2`。
 - 通過批次驗證、9 項建置版 E2E、20 個公開 JSON 用途、錄音與發行曲序、網站錨點、搜尋、冬秋手機無 JS 海報牆、鍵盤導覽及 YouTube 連線同意。本機備份逐檔還原比對。
