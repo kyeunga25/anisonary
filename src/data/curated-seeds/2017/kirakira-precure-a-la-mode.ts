@@ -9,16 +9,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
   "titleRomaji": "Kirakira☆Precure a la Mode",
   "titleZhHant": "光之美少女：食尚甜心",
   "seasonIds": [
+    "2017-winter",
+    "2017-spring",
+    "2017-summer",
     "2017-fall",
     "2018-winter"
   ],
   "startDate": "2017-02-05",
   "editorialWeekday": 7,
   "broadcastTimeJst": "08:30",
-  "broadcastLabel": "東映動畫製作，ABC、朝日電視台系自2017/2/5至2018/1/28週日08:30 JST首播，全49話。2017秋第34–45話，2018冬第46–49話。",
+  "broadcastLabel": "日本 TV 首播 ABC・朝日電視台 2017-02-05 至 2018-01-28，週日 08:30 JST。冬第 1–8 話、春第 9–20 話、夏第 21–33 話、秋第 34–45 話、2018 冬第 46–49 話。",
   "officialSiteUrl": "https://www.toei-anim.co.jp/tv/precure_alamode/",
-  "verifiedAt": "2026-12-04",
-  "metadataVerifiedAt": "2026-12-04",
+  "verifiedAt": "2026-12-05",
+  "metadataVerifiedAt": "2026-12-05",
   "status": "finished",
   "sourceReferenceUrls": [
     "https://www.toei-anim.co.jp/tv/precure_alamode/episode/list.php",
@@ -27,7 +30,8 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
     "https://www.marv.jp/titles/mc/9209/",
     "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9%E2%98%86%E3%83%97%E3%83%AA%E3%82%AD%E3%83%A5%E3%82%A2%E3%82%A2%E3%83%A9%E3%83%A2%E3%83%BC%E3%83%89",
     "https://zh.wikipedia.org/wiki/%E5%85%89%E4%B9%8B%E7%BE%8E%E5%B0%91%E5%A5%B3%EF%BC%9A%E9%A3%9F%E5%B0%9A%E7%94%9C%E5%BF%83",
-    "https://www.youtube.com/watch?v=50eDvzDu9B8"
+    "https://www.youtube.com/watch?v=50eDvzDu9B8",
+    "https://www.asahi.co.jp/precure/kirakira/story/index.html"
   ],
   "metadataSources": [
     {
@@ -85,6 +89,13 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+      "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-05"
     }
   ],
   "themes": [
@@ -96,10 +107,13 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "titleJa": "SHINE!! キラキラ☆プリキュアアラモード",
       "artistDisplayName": "駒形友梨",
       "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer",
         "2017-fall",
         "2018-winter"
       ],
-      "usageLabel": "日本原 TV 第 1–49 話片頭，2017 秋第 34–45 話、2018 冬第 46–49 話。第 24 話片頭畫面更新。",
+      "usageLabel": "日本原 TV 第 1–49 話片頭，冬第 1–8 話、春第 9–20 話、夏第 21–33 話、秋第 34–45 話、2018 冬第 46–49 話。第 24 話畫面更新。",
       "credits": [
         {
           "role": "vocals",
@@ -118,7 +132,7 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "name": "大竹智之"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-05",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -330,6 +344,27 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -996,6 +1031,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1309005351"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-op-1"
         }
       ],
       "links": [
@@ -1709,6 +1757,1548 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       ]
     },
     {
+      "id": "kirakira-precure-a-la-mode-ed-1",
+      "songId": "kirakira-precure-a-la-mode-ed-1-song",
+      "type": "ED",
+      "sequence": 1,
+      "titleJa": "レッツ・ラ・クッキン☆ショータイム",
+      "artistDisplayName": "宮本佳那子",
+      "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "第 1–22 話原播片尾，橫跨 2017 冬、春、夏。各角色及六人錄音另外發行。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "宮本佳那子"
+        },
+        {
+          "role": "lyrics",
+          "name": "Nostalgic Orchestra"
+        },
+        {
+          "role": "composition",
+          "name": "Nostalgic Orchestra"
+        },
+        {
+          "role": "arrangement",
+          "name": "Nostalgic Orchestra"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/mc/8929/",
+          "label": "Marvelous｜前期片頭、片尾、原唱及伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/av/9105/",
+          "label": "Marvelous｜後期主題曲、片尾銜接及第 17 話插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/9039/",
+          "label": "Marvelous｜原聲盤 1 含片尾 TV 尺寸與岬あやね插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/8927/",
+          "label": "Marvelous｜前期主題曲 CD＋DVD 含旋律卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/9099/",
+          "label": "Marvelous｜角色主唱合輯及第 14 話插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/9015/",
+          "label": "Marvelous｜角色單曲含原唱與伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1221898394&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1221898394&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1221898394&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1221898396&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1221898396&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1221898396&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1203121090&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1203121090&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1203121090&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839582&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839582&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839582&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494426&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494426&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494426&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845821&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845821&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845821&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8929/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8929/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8929/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.marv.jp/titles/mc/8929/",
+            "https://www.marv.jp/titles/av/9105/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8929/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1-song-original"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8929/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1-song-karaoke"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8927/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1-song-melody-karaoke"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9099/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-1-song-cure-whip"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898394&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1221898021"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898394&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1221898394"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898394&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1221898021"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898394&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1221898394"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898394&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1221898021"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898394&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1221898394"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898396&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1221898021"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898396&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1221898396"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898396&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1221898021"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898396&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1221898396"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898396&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1221898021"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1221898396&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1221898396"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1203121090&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1203121064"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1203121090&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/album/%E3%83%AC%E3%83%83%E3%83%84-%E3%83%A9-%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0-tv%E3%82%B5%E3%82%A4%E3%82%BA/1203121064?i=1203121090&app=itunes"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1203121090&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1203121064"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1203121090&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/album/%E3%83%AC%E3%83%83%E3%83%84-%E3%83%A9-%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0-tv%E3%82%B5%E3%82%A4%E3%82%BA/1203121064?i=1203121090&app=itunes"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1203121090&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1203121064"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1203121090&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%83%E3%83%84-%E3%83%A9-%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0-tv%E3%82%B5%E3%82%A4%E3%82%BA/1203121064?i=1203121090&app=itunes"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839582&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839582&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1490839582"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839582&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839582&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1490839582"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839582&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839582&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1490839582"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494426&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494426&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1276494426"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494426&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494426&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1276494426"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494426&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494426&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1276494426"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845821&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845821&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1352845821"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845821&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845821&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1352845821"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845821&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845821&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1352845821"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8929/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "mjss-09186"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/8927/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "mjss-09184"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "mjss-09193"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1221898394",
+          "label": "香港｜レッツ・ラ・クッキン☆ショータイム",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+          "releaseId": "apple-hk-1221898021"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1221898394",
+          "label": "台灣｜レッツ・ラ・クッキン☆ショータイム",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+          "releaseId": "apple-tw-1221898021"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1221898394",
+          "label": "日本｜レッツ・ラ・クッキン☆ショータイム",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+          "releaseId": "apple-jp-1221898021"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1221898396",
+          "label": "香港｜レッツ・ラ・クッキン☆ショータイム(オリジナル・カラオケ)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+          "releaseId": "apple-hk-1221898021"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1221898396",
+          "label": "台灣｜レッツ・ラ・クッキン☆ショータイム(オリジナル・カラオケ)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+          "releaseId": "apple-tw-1221898021"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1221898396",
+          "label": "日本｜レッツ・ラ・クッキン☆ショータイム(オリジナル・カラオケ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+          "releaseId": "apple-jp-1221898021"
+        },
+        {
+          "platform": "iTunes Store",
+          "url": "https://music.apple.com/hk/album/%E3%83%AC%E3%83%83%E3%83%84-%E3%83%A9-%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0-tv%E3%82%B5%E3%82%A4%E3%82%BA/1203121064?i=1203121090&app=itunes",
+          "label": "香港｜レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+          "region": "HK",
+          "linkType": "digital_purchase",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+          "releaseId": "apple-hk-1203121064"
+        },
+        {
+          "platform": "iTunes Store",
+          "url": "https://music.apple.com/tw/album/%E3%83%AC%E3%83%83%E3%83%84-%E3%83%A9-%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0-tv%E3%82%B5%E3%82%A4%E3%82%BA/1203121064?i=1203121090&app=itunes",
+          "label": "台灣｜レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+          "region": "TW",
+          "linkType": "digital_purchase",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+          "releaseId": "apple-tw-1203121064"
+        },
+        {
+          "platform": "iTunes Store",
+          "url": "https://music.apple.com/jp/album/%E3%83%AC%E3%83%83%E3%83%84-%E3%83%A9-%E3%82%AF%E3%83%83%E3%82%AD%E3%83%B3-%E3%82%B7%E3%83%A7%E3%83%BC%E3%82%BF%E3%82%A4%E3%83%A0-tv%E3%82%B5%E3%82%A4%E3%82%BA/1203121064?i=1203121090&app=itunes",
+          "label": "日本｜レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+          "releaseId": "apple-jp-1203121064"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1490839582",
+          "label": "香港｜レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+          "releaseId": "apple-hk-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1490839582",
+          "label": "台灣｜レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+          "releaseId": "apple-tw-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1490839582",
+          "label": "日本｜レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+          "releaseId": "apple-jp-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1276494426",
+          "label": "香港｜レッツ・ラ・クッキン☆ショータイム~キラキラ☆パティスリー・バージョン~",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie",
+          "releaseId": "apple-hk-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1276494426",
+          "label": "台灣｜レッツ・ラ・クッキン☆ショータイム~キラキラ☆パティスリー・バージョン~",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie",
+          "releaseId": "apple-tw-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1276494426",
+          "label": "日本｜レッツ・ラ・クッキン☆ショータイム~キラキラ☆パティスリー・バージョン~",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie",
+          "releaseId": "apple-jp-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1352845821",
+          "label": "香港｜レッツ・ラ・クッキン☆ショータイム",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+          "releaseId": "apple-hk-1352845788"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1352845821",
+          "label": "台灣｜レッツ・ラ・クッキン☆ショータイム",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+          "releaseId": "apple-tw-1352845788"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1352845821",
+          "label": "日本｜レッツ・ラ・クッキン☆ショータイム",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+          "releaseId": "apple-jp-1352845788"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kirakira-precure-a-la-mode-ed-1-song-original",
+          "title": "レッツ・ラ・クッキン☆ショータイム",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-ed-1-song-tv",
+          "title": "レッツ・ラ・クッキン☆ショータイム（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+          "title": "レッツ・ラ・クッキン☆ショータイム（オリジナル・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-ed-1-song-melody-karaoke",
+          "title": "レッツ・ラ・クッキン☆ショータイム（オリジナル・メロディ・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie",
+          "title": "レッツ・ラ・クッキン☆ショータイム ～キラキラ☆パティスリー・バージョン～",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "美山加恋"
+            },
+            {
+              "role": "vocals",
+              "name": "福原遥"
+            },
+            {
+              "role": "vocals",
+              "name": "村中知"
+            },
+            {
+              "role": "vocals",
+              "name": "藤田咲"
+            },
+            {
+              "role": "vocals",
+              "name": "森なな子"
+            },
+            {
+              "role": "vocals",
+              "name": "水瀬いのり"
+            }
+          ]
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-ed-1-song-cure-whip",
+          "title": "レッツ・ラ・クッキン☆ショータイム（キュアホイップ・バージョン）",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "美山加恋"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1221898021",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル【通常盤】OP:SHINE!! キラキラ☆プリキュアアラモード/ED:レッツ・ラ・クッキン☆ショータイム - EP",
+          "artistDisplayName": "Various Artists",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(オリジナル・カラオケ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1221898021",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル【通常盤】OP:SHINE!! キラキラ☆プリキュアアラモード/ED:レッツ・ラ・クッキン☆ショータイム - EP",
+          "artistDisplayName": "Various Artists",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(オリジナル・カラオケ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1221898021",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル【通常盤】OP:SHINE!! キラキラ☆プリキュアアラモード/ED:レッツ・ラ・クッキン☆ショータイム - EP",
+          "artistDisplayName": "Various Artists",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(オリジナル・カラオケ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1203121064",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル【通常盤】OP:SHINE!! キラキラ☆プリキュアアラモード/ED:レッツ・ラ・クッキン☆ショータイム(TVサイズ) - Single",
+          "artistDisplayName": "Various Artists",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "香港下載版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1203121064",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル【通常盤】OP:SHINE!! キラキラ☆プリキュアアラモード/ED:レッツ・ラ・クッキン☆ショータイム(TVサイズ) - Single",
+          "artistDisplayName": "Various Artists",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "台灣下載版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1203121064",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル【通常盤】OP:SHINE!! キラキラ☆プリキュアアラモード/ED:レッツ・ラ・クッキン☆ショータイム(TVサイズ) - Single",
+          "artistDisplayName": "Various Artists",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+              "position": 38,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "TW",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+              "position": 38,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム(TVサイズ)",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-tv",
+              "position": 38,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム~キラキラ☆パティスリー・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム~キラキラ☆パティスリー・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム~キラキラ☆パティスリー・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-kirakira-patisserie",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 17,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 17,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 17,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "mjss-09186",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル",
+          "artistDisplayName": "駒形友梨、宮本佳那子",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          },
+          "edition": "日本通常 CD",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム（オリジナル・カラオケ）",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "MJSS-09186"
+        },
+        {
+          "id": "mjss-09184",
+          "title": "「キラキラ☆プリキュアアラモード」主題歌シングル",
+          "artistDisplayName": "駒形友梨、宮本佳那子",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          },
+          "edition": "日本 CD＋DVD",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム（オリジナル・メロディ・カラオケ）",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-melody-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "MJSS-09184～09185"
+        },
+        {
+          "id": "mjss-09193",
+          "title": "sweet etude 1 キュアホイップ",
+          "artistDisplayName": "キュアホイップ（美山加恋）",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "レッツ・ラ・クッキン☆ショータイム（キュアホイップ・バージョン）",
+              "recordingId": "kirakira-precure-a-la-mode-ed-1-song-cure-whip",
+              "position": 2,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "MJSS-09193"
+        }
+      ]
+    },
+    {
       "id": "kirakira-precure-a-la-mode-ed-2",
       "songId": "kirakira-precure-a-la-mode-ed-2-song",
       "type": "ED",
@@ -1716,10 +3306,11 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "titleJa": "シュビドゥビ☆スイーツタイム",
       "artistDisplayName": "宮本佳那子",
       "seasonIds": [
+        "2017-summer",
         "2017-fall",
         "2018-winter"
       ],
-      "usageLabel": "日本原 TV 第 23–36、39–49 話片尾。第 37、38 話原播另用〈トレビアンサンブル!!〉；日本影碟與配信的替換依版本區分。",
+      "usageLabel": "日本原 TV 第 23–36、39–49 話片尾。2017 夏第 23–33 話。第 37、38 話原播另用〈トレビアンサンブル!!〉，日本影碟與配信另見後期通用片尾。",
       "credits": [
         {
           "role": "vocals",
@@ -1738,7 +3329,7 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "name": "R・O・N"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-05",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1922,6 +3513,27 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -2480,6 +4092,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1299587215"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-ed-2"
         }
       ],
       "links": [
@@ -4112,6 +5737,639 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       ]
     },
     {
+      "id": "kirakira-precure-a-la-mode-in-1",
+      "songId": "kirakira-precure-a-la-mode-in-1-song",
+      "type": "IN",
+      "sequence": 1,
+      "titleJa": "ダイスキにベリーを添えて",
+      "artistDisplayName": "キュアホイップ（美山加恋）",
+      "seasonIds": [
+        "2017-winter",
+        "2017-summer"
+      ],
+      "usageLabel": "第 1、8、21 話插曲。東映公開了第 1 話選段；另有角色原唱、伴奏及旋律器樂版。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "美山加恋"
+        },
+        {
+          "role": "lyrics",
+          "name": "Nostalgic Orchestra"
+        },
+        {
+          "role": "composition",
+          "name": "板垣祐介"
+        },
+        {
+          "role": "arrangement",
+          "name": "板垣祐介"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/mc/9015/",
+          "label": "Marvelous｜角色單曲含原唱與伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1tRvHyB91pQ",
+          "label": "東映動畫｜第 1 話角色插曲選段",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/av/9189/",
+          "label": "Marvelous｜角色合輯 2 聯唱及旋律伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845805&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845805&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845805&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632824&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632824&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632824&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=1tRvHyB91pQ",
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-1"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-1-song-character"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-1-song-karaoke"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9189/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9015/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "mjss-09193"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845805&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845805&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1352845805"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845805&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845805&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1352845805"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845805&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845805&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1352845805"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632824&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632824&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1334632824"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632824&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632824&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1334632824"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632824&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632824&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1334632824"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=1tRvHyB91pQ"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "1tRvHyB91pQ"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1352845805",
+          "label": "香港｜ダイスキにベリーを添えて",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-1-song-character",
+          "releaseId": "apple-hk-1352845788"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1352845805",
+          "label": "台灣｜ダイスキにベリーを添えて",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-1-song-character",
+          "releaseId": "apple-tw-1352845788"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1352845805",
+          "label": "日本｜ダイスキにベリーを添えて",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-1-song-character",
+          "releaseId": "apple-jp-1352845788"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1334632824",
+          "label": "香港｜ダイスキにベリーを添えて (オリジナル・メロディ・インスト)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental",
+          "releaseId": "apple-hk-1334632299"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1334632824",
+          "label": "台灣｜ダイスキにベリーを添えて (オリジナル・メロディ・インスト)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental",
+          "releaseId": "apple-tw-1334632299"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1334632824",
+          "label": "日本｜ダイスキにベリーを添えて (オリジナル・メロディ・インスト)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental",
+          "releaseId": "apple-jp-1334632299"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kirakira-precure-a-la-mode-in-1-song-character",
+          "title": "ダイスキにベリーを添えて",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-in-1-song-karaoke",
+          "title": "ダイスキにベリーを添えて（オリジナル・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental",
+          "title": "ダイスキにベリーを添えて（オリジナル・メロディ・インスト）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "mjss-09193",
+          "title": "sweet etude 1 キュアホイップ",
+          "artistDisplayName": "キュアホイップ（美山加恋）",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ダイスキにベリーを添えて",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-character",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "ダイスキにベリーを添えて（オリジナル・カラオケ）",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-karaoke",
+              "position": 3,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "MJSS-09193"
+        },
+        {
+          "id": "apple-hk-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "ダイスキにベリーを添えて",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-character",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "ダイスキにベリーを添えて",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-character",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ダイスキにベリーを添えて",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-character",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "ダイスキにベリーを添えて (オリジナル・メロディ・インスト)",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "ダイスキにベリーを添えて (オリジナル・メロディ・インスト)",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ダイスキにベリーを添えて (オリジナル・メロディ・インスト)",
+              "recordingId": "kirakira-precure-a-la-mode-in-1-song-melody-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "kirakira-precure-a-la-mode-in-2",
       "songId": "kirakira-precure-a-la-mode-in-2-song",
       "type": "IN",
@@ -4119,9 +6377,12 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "titleJa": "プティ＊パティ∞サイエンス",
       "artistDisplayName": "キュアカスタード（CV：福原遥）",
       "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 插曲。逐話資料列第 2、13、28、43 話，已登記 2017 秋的第 43 話使用。",
+      "usageLabel": "日本 TV 第 2、13、28、43 話插曲，分屬 2017 冬、春、夏、秋。",
       "credits": [
         {
           "role": "lyrics",
@@ -4141,7 +6402,7 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "groupName": "キュアカスタード"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-05",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4213,6 +6474,27 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -4391,6 +6673,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "mjsa-01226"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-2"
         }
       ],
       "links": [
@@ -4568,6 +6863,806 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       ]
     },
     {
+      "id": "kirakira-precure-a-la-mode-in-3",
+      "songId": "kirakira-precure-a-la-mode-in-3-song",
+      "type": "IN",
+      "sequence": 3,
+      "titleJa": "Soul Believer",
+      "artistDisplayName": "岬あやね（Machico）",
+      "seasonIds": [
+        "2017-winter"
+      ],
+      "usageLabel": "第 3 話，ガナッシュ樂隊插曲，唱片收錄岬あやね全長錄音。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "Machico"
+        },
+        {
+          "role": "lyrics",
+          "name": "ミズノゲンキ"
+        },
+        {
+          "role": "composition",
+          "name": "睦月周平"
+        },
+        {
+          "role": "arrangement",
+          "name": "睦月周平"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/mc/9039/",
+          "label": "Marvelous｜原聲盤 1 含片尾 TV 尺寸與岬あやね插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/9099/",
+          "label": "Marvelous｜角色主唱合輯及第 14 話插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/av/9189/",
+          "label": "Marvelous｜角色合輯 2 聯唱及旋律伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839593&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839593&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839593&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494420&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494420&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494420&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632821&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632821&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632821&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv",
+          "label": "Spotify｜ミサキVSあおい聯唱及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song-misaki"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9099/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song-wild-azur"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9189/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song-duet"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1490839593"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1490839593"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1490839593"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1276494420"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1276494420"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1276494420"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1334632821"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1334632821"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1334632821"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1490839593",
+          "label": "香港｜Soul Believer",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "releaseId": "apple-hk-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1490839593",
+          "label": "台灣｜Soul Believer",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "releaseId": "apple-tw-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1490839593",
+          "label": "日本｜Soul Believer",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "releaseId": "apple-jp-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1276494420",
+          "label": "香港｜Soul Believer ~ワイルド・アジュール・バージョン~",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "releaseId": "apple-hk-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1276494420",
+          "label": "台灣｜Soul Believer ~ワイルド・アジュール・バージョン~",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "releaseId": "apple-tw-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1276494420",
+          "label": "日本｜Soul Believer ~ワイルド・アジュール・バージョン~",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "releaseId": "apple-jp-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1334632821",
+          "label": "香港｜Soul Believer~ミサキVSあおい バージョン~",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "releaseId": "apple-hk-1334632299"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1334632821",
+          "label": "台灣｜Soul Believer~ミサキVSあおい バージョン~",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "releaseId": "apple-tw-1334632299"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1334632821",
+          "label": "日本｜Soul Believer~ミサキVSあおい バージョン~",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "releaseId": "apple-jp-1334632299"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv",
+          "label": "聯唱版｜ミサキVSあおい",
+          "region": "UNKNOWN",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "title": "Soul Believer（岬あやねver.）",
+          "kind": "character",
+          "format": "full",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "Machico"
+            }
+          ]
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "title": "Soul Believer ～ワイルド・アジュール・バージョン～",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "村中知"
+            }
+          ]
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "title": "Soul Believer ～ミサキVSあおい バージョン～",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "Machico"
+            },
+            {
+              "role": "vocals",
+              "name": "村中知"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+              "position": 44,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "TW",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+              "position": 44,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+              "position": 44,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer ~ワイルド・アジュール・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer ~ワイルド・アジュール・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer ~ワイルド・アジュール・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer~ミサキVSあおい バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer~ミサキVSあおい バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer~ミサキVSあおい バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "kirakira-precure-a-la-mode-in-4",
       "songId": "kirakira-precure-a-la-mode-in-4-song",
       "type": "IN",
@@ -4575,9 +7670,12 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "titleJa": "青空Alright",
       "artistDisplayName": "キュアジェラート（CV：村中知）",
       "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 插曲。逐話資料列第 3、14、27、42 話，已登記 2017 秋的第 42 話使用。",
+      "usageLabel": "日本 TV 第 3、14、42 話插曲；第 27 話兩份逐話資料不一致，待原播核對。",
       "credits": [
         {
           "role": "lyrics",
@@ -4597,7 +7695,7 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "groupName": "キュアジェラート"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-05",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4669,6 +7767,27 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -4847,6 +7966,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "mjsa-01226"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-4"
         }
       ],
       "links": [
@@ -5020,6 +8152,14 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "note": "角色錄音及作品逐話記錄可核，原播用了完整短剪、哼唱或商品版聲軌哪一段待比對。",
           "resumeWhen": "取得相關日本原播片段、字幕或配樂提示表。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "basic_evidence"
+          ],
+          "note": "逐話表及歌曲資料庫對第 27 話的記錄有出入。",
+          "resumeWhen": "可核對第 27 話日本 TV 原播掛字及音軌。",
+          "checkedAt": "2026-12-05"
         }
       ]
     },
@@ -5031,9 +8171,12 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "titleJa": "CAT MEETS SWEETS",
       "artistDisplayName": "キュアマカロン（CV：藤田咲）",
       "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 插曲。逐話資料列第 5、16、29、45 話，已登記 2017 秋的第 45 話使用。",
+      "usageLabel": "日本 TV 第 5、16、29、45 話插曲；另有第 19 話紀錄，待原播核對。",
       "credits": [
         {
           "role": "lyrics",
@@ -5053,7 +8196,7 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "groupName": "キュアマカロン"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-05",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5125,6 +8268,27 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -5303,6 +8467,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "mjsa-01226"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-5"
         }
       ],
       "links": [
@@ -5476,6 +8653,14 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "note": "角色錄音及作品逐話記錄可核，原播用了完整短剪、哼唱或商品版聲軌哪一段待比對。",
           "resumeWhen": "取得相關日本原播片段、字幕或配樂提示表。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "basic_evidence"
+          ],
+          "note": "逐話表及歌曲資料庫對第 19 話的記錄有出入。",
+          "resumeWhen": "可核對第 19 話日本 TV 原播掛字及音軌。",
+          "checkedAt": "2026-12-05"
         }
       ]
     },
@@ -5487,9 +8672,12 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "titleJa": "ショコラ・エトワール",
       "artistDisplayName": "キュアショコラ（CV：森なな子）",
       "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 插曲。逐話資料列第 6、15、30、44 話，已登記 2017 秋的第 44 話使用。",
+      "usageLabel": "日本 TV 第 6、15、30、44 話插曲，分屬 2017 冬、春、夏、秋。",
       "credits": [
         {
           "role": "lyrics",
@@ -5509,7 +8697,7 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "groupName": "キュアショコラ"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-05",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5581,6 +8769,27 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -5759,6 +8968,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "mjsa-01226"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-6"
         }
       ],
       "links": [
@@ -5936,6 +9158,678 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       ]
     },
     {
+      "id": "kirakira-precure-a-la-mode-in-7",
+      "songId": "kirakira-precure-a-la-mode-in-7-song",
+      "type": "IN",
+      "sequence": 7,
+      "titleJa": "勇気が君を待ってる",
+      "artistDisplayName": "駒形友梨",
+      "seasonIds": [
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "第 17、31 話插曲。後期片尾單曲另收原唱及旋律伴奏。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "駒形友梨"
+        },
+        {
+          "role": "lyrics",
+          "name": "Motokiyo"
+        },
+        {
+          "role": "composition",
+          "name": "Motokiyo"
+        },
+        {
+          "role": "arrangement",
+          "name": "菊谷知樹"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/av/9105/",
+          "label": "Marvelous｜後期主題曲、片尾銜接及第 17 話插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1299587214&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1299587214&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1299587214&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1299587216&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1299587216&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1299587216&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845818&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845818&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1352845818&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9105/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9105/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9105/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9105/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-7-song-original"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9105/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587214&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1299587212"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587214&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1299587214"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587214&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1299587212"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587214&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1299587214"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587214&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1299587212"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587214&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1299587214"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587216&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1299587212"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587216&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1299587216"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587216&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1299587212"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587216&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1299587216"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587216&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1299587212"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1299587216&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1299587216"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845818&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845818&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1352845818"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845818&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845818&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1352845818"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845818&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1352845788"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1352845818&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1352845818"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1299587214",
+          "label": "香港｜勇気が君を待ってる",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+          "releaseId": "apple-hk-1299587212"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1299587214",
+          "label": "台灣｜勇気が君を待ってる",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+          "releaseId": "apple-tw-1299587212"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1299587214",
+          "label": "日本｜勇気が君を待ってる",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+          "releaseId": "apple-jp-1299587212"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1299587216",
+          "label": "香港｜勇気が君を待ってる (オリジナル・メロディ・カラオケ)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke",
+          "releaseId": "apple-hk-1299587212"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1299587216",
+          "label": "台灣｜勇気が君を待ってる (オリジナル・メロディ・カラオケ)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke",
+          "releaseId": "apple-tw-1299587212"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1299587216",
+          "label": "日本｜勇気が君を待ってる (オリジナル・メロディ・カラオケ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke",
+          "releaseId": "apple-jp-1299587212"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1352845818",
+          "label": "香港｜勇気が君を待ってる",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+          "releaseId": "apple-hk-1352845788"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1352845818",
+          "label": "台灣｜勇気が君を待ってる",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+          "releaseId": "apple-tw-1352845788"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1352845818",
+          "label": "日本｜勇気が君を待ってる",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+          "releaseId": "apple-jp-1352845788"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kirakira-precure-a-la-mode-in-7-song-original",
+          "title": "勇気が君を待ってる",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke",
+          "title": "勇気が君を待ってる（オリジナル・メロディ・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1299587212",
+          "title": "「キラキラ☆プリキュアアラモード」後期主題歌シングルED:シュビドゥビ☆スイーツタイム/挿入歌:勇気が君を待ってる - EP",
+          "artistDisplayName": "歌:宮本佳那子/駒形友梨",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "勇気が君を待ってる",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "勇気が君を待ってる (オリジナル・メロディ・カラオケ)",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1299587212",
+          "title": "「キラキラ☆プリキュアアラモード」後期主題歌シングルED:シュビドゥビ☆スイーツタイム/挿入歌:勇気が君を待ってる - EP",
+          "artistDisplayName": "歌:宮本佳那子/駒形友梨",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "勇気が君を待ってる",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "勇気が君を待ってる (オリジナル・メロディ・カラオケ)",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1299587212",
+          "title": "「キラキラ☆プリキュアアラモード」後期主題歌シングルED:シュビドゥビ☆スイーツタイム/挿入歌:勇気が君を待ってる - EP",
+          "artistDisplayName": "歌:宮本佳那子/駒形友梨",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "勇気が君を待ってる",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "勇気が君を待ってる (オリジナル・メロディ・カラオケ)",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-melody-karaoke",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "勇気が君を待ってる",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+              "position": 15,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "勇気が君を待ってる",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+              "position": 15,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1352845788",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルベストアルバム スイート☆エチュード☆アラモード",
+          "artistDisplayName": "Various Artist",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "勇気が君を待ってる",
+              "recordingId": "kirakira-precure-a-la-mode-in-7-song-original",
+              "position": 15,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "kirakira-precure-a-la-mode-in-8",
       "songId": "kirakira-precure-a-la-mode-in-8-song",
       "type": "IN",
@@ -5943,9 +9837,10 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
       "titleJa": "虹色エスポワール",
       "artistDisplayName": "キュアパルフェ（CV：水瀬いのり）",
       "seasonIds": [
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 插曲。逐話資料列第 23、26、41 話，已登記 2017 秋的第 41 話使用。",
+      "usageLabel": "日本 TV 第 23、26、41 話插曲，分屬 2017 夏、秋。",
       "credits": [
         {
           "role": "lyrics",
@@ -5965,7 +9860,7 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "groupName": "キュアパルフェ"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-05",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6037,6 +9932,27 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4461",
+          "label": "原播插曲曲名、角色及集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -6215,6 +10131,19 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "mjsa-01226"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://cal.syoboi.jp/tid/4461"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-8"
         }
       ],
       "links": [
@@ -7772,6 +11701,837 @@ export const kirakiraPrecureALaMode: CuratedAnimeSeed = {
               "title": "Aile",
               "recordingId": "kirakira-precure-a-la-mode-in-12-song-studio",
               "position": 14,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kirakira-precure-a-la-mode-in-13",
+      "songId": "kirakira-precure-a-la-mode-in-3-song",
+      "type": "IN",
+      "sequence": 13,
+      "titleJa": "Soul Believer",
+      "artistDisplayName": "立神あおい（村中知）",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "第 14 話由立神あおい演唱。另有以ワイルド・アジュール命名的唱片軌。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "村中知"
+        },
+        {
+          "role": "lyrics",
+          "name": "ミズノゲンキ"
+        },
+        {
+          "role": "composition",
+          "name": "睦月周平"
+        },
+        {
+          "role": "arrangement",
+          "name": "睦月周平"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/mc/9039/",
+          "label": "Marvelous｜原聲盤 1 含片尾 TV 尺寸與岬あやね插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+          "label": "同期逐話片頭、片尾及插曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/9099/",
+          "label": "Marvelous｜角色主唱合輯及第 14 話插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.marv.jp/titles/av/9189/",
+          "label": "Marvelous｜角色合輯 2 聯唱及旋律伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839593&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839593&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1490839593&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494420&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494420&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1276494420&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632821&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632821&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1334632821&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv",
+          "label": "Spotify｜ミサキVSあおい聯唱及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.asahi.co.jp/precure/kirakira/story/index.html",
+          "label": "ABC 朝日放送｜全 49 話原播日期及季別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9039/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song-misaki"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9099/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song-wild-azur"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9189/"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song-duet"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1490839593"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1490839593"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1490838817"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1490839593&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1490839593"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1276494420"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1276494420"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1276493607"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1276494420&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1276494420"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1334632821"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/tw/song/1334632821"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1334632299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1334632821&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/jp/song/1334632821"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9099/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd",
+            "https://www.asahi.co.jp/precure/kirakira/story/index.html"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-13"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9099/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "kirakira-precure-a-la-mode-in-3-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9099/",
+            "https://www.mau2.com/anime/kirakiraprecurealamode?cast=scd"
+          ],
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1490839593",
+          "label": "香港｜Soul Believer",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "releaseId": "apple-hk-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1490839593",
+          "label": "台灣｜Soul Believer",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "releaseId": "apple-tw-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1490839593",
+          "label": "日本｜Soul Believer",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "releaseId": "apple-jp-1490838817"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1276494420",
+          "label": "香港｜Soul Believer ~ワイルド・アジュール・バージョン~",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "releaseId": "apple-hk-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1276494420",
+          "label": "台灣｜Soul Believer ~ワイルド・アジュール・バージョン~",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "releaseId": "apple-tw-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1276494420",
+          "label": "日本｜Soul Believer ~ワイルド・アジュール・バージョン~",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "releaseId": "apple-jp-1276493607"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1334632821",
+          "label": "香港｜Soul Believer~ミサキVSあおい バージョン~",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "releaseId": "apple-hk-1334632299"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1334632821",
+          "label": "台灣｜Soul Believer~ミサキVSあおい バージョン~",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "releaseId": "apple-tw-1334632299"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1334632821",
+          "label": "日本｜Soul Believer~ミサキVSあおい バージョン~",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "releaseId": "apple-jp-1334632299"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/3nxD5o2cZXsqihI8rY8Qiv",
+          "label": "聯唱版｜ミサキVSあおい",
+          "region": "UNKNOWN",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kirakira-precure-a-la-mode-in-3-song-misaki",
+          "title": "Soul Believer（岬あやねver.）",
+          "kind": "character",
+          "format": "full",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "Machico"
+            }
+          ]
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+          "title": "Soul Believer ～ワイルド・アジュール・バージョン～",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "村中知"
+            }
+          ]
+        },
+        {
+          "id": "kirakira-precure-a-la-mode-in-3-song-duet",
+          "title": "Soul Believer ～ミサキVSあおい バージョン～",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "Machico"
+            },
+            {
+              "role": "vocals",
+              "name": "村中知"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+              "position": 44,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "TW",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+              "position": 44,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1490838817",
+          "title": "「キラキラ☆プリキュアアラモード」オリジナル・サウンドトラック1 プリキュア・サウンド・デコレーション!!",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-05-31",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-misaki",
+              "position": 44,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer ~ワイルド・アジュール・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer ~ワイルド・アジュール・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1276493607",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム キュアラモード☆アラカルト",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer ~ワイルド・アジュール・バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-wild-azur",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer~ミサキVSあおい バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer~ミサキVSあおい バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1334632299",
+          "title": "「キラキラ☆プリキュアアラモード」ボーカルアルバム2 苺坂物語",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Soul Believer~ミサキVSあおい バージョン~",
+              "recordingId": "kirakira-precure-a-la-mode-in-3-song-duet",
+              "position": 8,
               "disc": 1
             }
           ]

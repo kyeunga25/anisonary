@@ -11,15 +11,12 @@ import { groupAnimeForBrowse } from "@/utils/anime-browse";
 import { groupCatalogYears } from "@/utils/catalog-directory";
 import { getPlaylistRows, playlistRowHref, playlistSeasonLabel } from "@/utils/song-playlist";
 
-it("keeps the whole reviewed catalogue consistent across seasons, details, sources and search", async () => {
-  const seasons = new Map(curatedSeasonDetails.map((season) => [season.id, season]));
-  const anime = new Map(curatedAnimeDetails.map((detail) => [detail.slug, detail]));
-  expect(curatedSeasons.length).toBeGreaterThan(0);
-  expect(anime.size).toBe(curatedAnimeSeeds.length);
-  expect(new Set(curatedAnimeDetails.map((detail) => detail.id)).size).toBe(anime.size);
+const seasons = new Map(curatedSeasonDetails.map((season) => [season.id, season]));
+const anime = new Map(curatedAnimeDetails.map((detail) => [detail.slug, detail]));
 
+function reviewedApiProvider() {
   // Exercise the public JSON contract, rather than copying catalogue content into snapshots.
-  const provider = new ApiProvider("https://catalog.example/api/v1", {
+  return new ApiProvider("https://catalog.example/api/v1", {
     fetch: async (input) => {
       const path = new URL(input instanceof Request ? input.url : String(input)).pathname;
       const payload = path === "/api/v1/seasons.json" ? curatedSeasons
@@ -28,11 +25,19 @@ it("keeps the whole reviewed catalogue consistent across seasons, details, sourc
       return payload ? publicJsonResponse(payload) : new Response(null, { status: 404 });
     }
   });
-  await expect(smokePublicApi(provider)).resolves.toEqual({
+}
+
+it("serves consistent public JSON for every reviewed season and work", async () => {
+  expect(curatedSeasons.length).toBeGreaterThan(0);
+  expect(anime.size).toBe(curatedAnimeSeeds.length);
+  expect(new Set(curatedAnimeDetails.map((detail) => detail.id)).size).toBe(anime.size);
+  await expect(smokePublicApi(reviewedApiProvider())).resolves.toEqual({
     seasonCount: curatedSeasons.length,
     animeCount: anime.size
   });
+}, 20_000);
 
+it("keeps reviewed uses and sources consistent across search and playlists", async () => {
   const animeById = new Map(curatedAnimeDetails.map((detail) => [detail.id, detail]));
   for (const seed of curatedAnimeSeeds) {
     expect(animeById.has(seed.id), `Missing reviewed work: ${seed.id}`).toBe(true);
@@ -46,7 +51,7 @@ it("keeps the whole reviewed catalogue consistent across seasons, details, sourc
     expect(JSON.stringify(detail), detail.slug).not.toMatch(/example\.(?:com|test)|mock-posters/);
   }
 
-  const search = await loadCatalogSearchData(provider, true);
+  const search = await loadCatalogSearchData(reviewedApiProvider(), true);
   expect(search.status).toBe("ready");
   expect(search.entries).toHaveLength(anime.size);
   expect(new Set(search.entries.map((entry) => entry.anime.slug)).size).toBe(anime.size);

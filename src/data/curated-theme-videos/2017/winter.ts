@@ -413,5 +413,90 @@ export const curated2017WinterThemeVideos = {
       "embedAvailability": "unknown",
       "recordingId": "eldlive-op-1-song-original"
     }
-  ]
+  ],
+  "97665:ED:3": [
+    {
+      "youtubeVideoId": "A6RteBMN-VY",
+      "title": "渡りの詩｜Key 公式音源",
+      "channelName": "ビジュアルアーツ【公式】",
+      "type": "official_audio",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "rewrite-2nd-season-ed-3-song-game-original"
+    }
+  ],
+  "97665:ED:5": [
+    {
+      "youtubeVideoId": "r6DPd_wONyY",
+      "title": "CANOE｜Key 公式音源",
+      "channelName": "ビジュアルアーツ【公式】",
+      "type": "official_audio",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "rewrite-2nd-season-ed-5-song-game-original"
+    }
+  ],
+  "97730:OP:1": [
+    {
+      "youtubeVideoId": "UByj6Web-ws",
+      "title": "キミの花｜Pony Canyon 單曲正式音源",
+      "channelName": "奥華子 Official YouTube Channel",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "seiren-op-1-song-original"
+    }
+  ],
+  "21407:OP:2": [
+    {
+      "youtubeVideoId": "9iVU2arpUBs",
+      "title": "トランジット (Short Ver.)",
+      "channelName": "TOHO animation チャンネル",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21407:ED:2": [
+    {
+      "youtubeVideoId": "P9fmVajtr4k",
+      "title": "タカイトコロ (Short Ver.)",
+      "channelName": "TOHO animation チャンネル",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21701:OP:1": [
+    {
+      "youtubeVideoId": "RB22WeImKPg",
+      "title": "嘘の火花｜唱片公司正式音源",
+      "channelName": "96neko - Topic",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "kuzu-no-honkai-op-1-song-original"
+    }
+  ],
+  "21701:ED:1": [
+    {
+      "youtubeVideoId": "o9ol4uGatIg",
+      "title": "平行線｜Sony Music 官方短版 MV",
+      "channelName": "酸欠少女さユり",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "98059:ED:2": [{"youtubeVideoId": "uFfsTeExwbQ", "title": "キラキラ☆プリキュアアラモード 後期エンディング「シュビドゥビ☆スイーツタイム」", "channelName": "プリキュア公式YouTubeチャンネル", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "98059:IN:1": [{"youtubeVideoId": "1tRvHyB91pQ", "title": "ダイスキにベリーを添えて｜東映動畫第 1 話選段", "channelName": "プリキュア公式YouTubeチャンネル", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "97889:OP:1": [{"youtubeVideoId": "JgpSEpAnbEM", "title": "カゲロウ｜官方短版 MV", "channelName": "ЯeaL official YouTube channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "97889:ED:1": [{"youtubeVideoId": "q_2CWEdFJfk", "title": "SILVER｜Sony Music 官方短版 MV", "channelName": "Sony Music Japan", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;
