@@ -9,12 +9,13 @@ export const youkaiApartment: CuratedAnimeSeed = {
   "titleRomaji": "Youkai Apartment no Yuuga na Nichijou",
   "titleZhHant": "妖怪公寓的優雅日常",
   "seasonIds": [
-    "2017-fall"
+    "2017-fall",
+    "2017-summer"
   ],
   "startDate": "2017-07-03",
   "editorialWeekday": 1,
   "broadcastTimeJst": "23:00",
-  "broadcastLabel": "シンエイ動画製作。TOKYO MX 從 2017/7/3 週一 23:00 JST 開始播，共 26 話。2017 秋續播第 14–26 話，兩首主題均更動，終回再用前半歌曲。2017 夏入口與用途接續另核。",
+  "broadcastLabel": "シンエイ動画製作。TOKYO MX 2017/7/3 週一 23:00 JST 首播，共 26 話。夏季第 1–13 話使用首組歌曲，秋季第 14–26 話續播，終回第 26 話將前半兩首歌換位使用。",
   "officialSiteUrl": "https://youapa-anime.jp/",
   "verifiedAt": "2026-12-04",
   "metadataVerifiedAt": "2026-12-04",
@@ -25,7 +26,8 @@ export const youkaiApartment: CuratedAnimeSeed = {
     "https://youapa-anime.jp/sp/bd-dvd/",
     "https://youapa-anime.jp/sp/news/?%22=&cPage=1",
     "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou",
-    "https://zh.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E5%85%AC%E5%AF%93%E7%9A%84%E5%84%AA%E9%9B%85%E6%97%A5%E5%B8%B8"
+    "https://zh.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E5%85%AC%E5%AF%93%E7%9A%84%E5%84%AA%E9%9B%85%E6%97%A5%E5%B8%B8",
+    "https://acgsecrets.hk/bangumi/201707/"
   ],
   "metadataSources": [
     {
@@ -76,9 +78,659 @@ export const youkaiApartment: CuratedAnimeSeed = {
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://acgsecrets.hk/bangumi/201707/",
+      "label": "香港同期 2017 夏日本 TV 季度名冊",
+      "role": "broadcast_cross_check",
+      "language": "zh-Hant",
+      "verifiedAt": "2026-12-04"
     }
   ],
   "themes": [
+    {
+      "id": "youkai-apartment-no-yuuga-na-nichijou-op-1",
+      "songId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song",
+      "type": "OP",
+      "sequence": 1,
+      "titleJa": "Good Night Mare",
+      "artistDisplayName": "ロザリーナ",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "第 1–13 話常規片頭。第 26 話終回另用於片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "ロザリーナ"
+        },
+        {
+          "role": "lyrics",
+          "name": "ロザリーナ"
+        },
+        {
+          "role": "composition",
+          "name": "ロザリーナ"
+        },
+        {
+          "role": "arrangement",
+          "name": "渡辺拓也"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://youapa-anime.jp/sp/cast/",
+          "label": "製作委員會｜四首主題、角色演唱及製作名單",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://lozareena.com/musics/14393",
+          "label": "ロザリーナ｜唱片 UXCL-136、兩曲曲序及 Spotify",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou",
+          "label": "逐話記錄｜第 14–25 話與終回換位",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1293012145&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1293012145&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1293012145&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://open.spotify.com/album/2JUDuMQzmxjYGjTxRmeg8a",
+          "label": "Spotify｜ロザリーナ《音色》官方專輯",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://youapa-anime.jp/sp/onair/",
+          "label": "製作委員會｜日本電視台首播編成",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.animatetimes.com/news/details.php?id=1497485683",
+          "label": "同期宣傳、兩首前期歌及製作署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uD7DrF_tm_4",
+          "label": "ロザリーナ OFFICIAL CHANNEL｜Good Night Mare",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538284211&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538284211&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538284211&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://youapa-anime.jp/sp/cast/",
+            "https://lozareena.com/musics/14393",
+            "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://youapa-anime.jp/sp/cast/",
+            "https://lozareena.com/musics/14393"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://youapa-anime.jp/sp/cast/",
+            "https://lozareena.com/musics/14393"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://lozareena.com/musics/14393"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "uxcl-136"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1293012145&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1293012143"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1293012145&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1293012145"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1293012145&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1293012143"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1293012145&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1293012145"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1293012145&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1293012143"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1293012145&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1293012145"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/2JUDuMQzmxjYGjTxRmeg8a",
+            "https://lozareena.com/musics/14393"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://open.spotify.com/album/2JUDuMQzmxjYGjTxRmeg8a"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://youapa-anime.jp/sp/cast/",
+            "https://youapa-anime.jp/sp/onair/",
+            "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou",
+            "https://www.animatetimes.com/news/details.php?id=1497485683"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-op-1"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=uD7DrF_tm_4"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "uD7DrF_tm_4"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538284211&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538284210"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538284211&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538284211"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538284211&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538284210"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538284211&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538284211"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538284211&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538284210"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538284211&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538284211"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1293012145",
+          "label": "香港｜Good Night Mare",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-hk-1293012143"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1293012145",
+          "label": "台灣｜Good Night Mare",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-tw-1293012143"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1293012145",
+          "label": "日本｜Good Night Mare",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-jp-1293012143"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/album/2JUDuMQzmxjYGjTxRmeg8a",
+          "label": "Spotify｜音色（收錄本曲）",
+          "region": "UNKNOWN",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538284211",
+          "label": "香港｜Good Night Mare",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-hk-1538284210"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538284211",
+          "label": "台灣｜Good Night Mare",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-tw-1538284210"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538284211",
+          "label": "日本｜Good Night Mare",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-jp-1538284210"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1293012145",
+          "label": "香港｜Good Night Mare",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-hk-1293012143"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1293012145",
+          "label": "台灣｜Good Night Mare",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-tw-1293012143"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1293012145",
+          "label": "日本｜Good Night Mare",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "releaseId": "apple-jp-1293012143"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "title": "Good Night Mare",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "uxcl-136",
+          "title": "音色",
+          "artistDisplayName": "ロザリーナ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-03",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "UXCL-136"
+        },
+        {
+          "id": "apple-hk-1293012143",
+          "title": "音色 - Single",
+          "artistDisplayName": "Lozareena",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-10-03",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1293012143",
+          "title": "音色 - Single",
+          "artistDisplayName": "Lozareena",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-10-03",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1293012143",
+          "title": "音色 - Single",
+          "artistDisplayName": "ロザリーナ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-03",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1538284210",
+          "title": "INNER UNIVERSE",
+          "artistDisplayName": "Lozareena",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2020-01-29",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1538284210",
+          "title": "INNER UNIVERSE",
+          "artistDisplayName": "Lozareena",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2020-01-29",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1538284210",
+          "title": "INNER UNIVERSE",
+          "artistDisplayName": "ロザリーナ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2020-01-29",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "youkai-apartment-no-yuuga-na-nichijou-op-2",
       "songId": "youkai-apartment-no-yuuga-na-nichijou-op-2-song",
@@ -1762,6 +2414,534 @@ export const youkaiApartment: CuratedAnimeSeed = {
           ],
           "note": "第 26 話逐話表把本曲與前半片頭列於片尾欄，現有來源未釐清各段起點。",
           "resumeWhen": "取得第 26 話可播放日語正片與掛字。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "youkai-apartment-no-yuuga-na-nichijou-ed-3",
+      "songId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song",
+      "type": "ED",
+      "sequence": 3,
+      "titleJa": "日常識Broken down",
+      "artistDisplayName": "稲葉夕士（阿部敦）、長谷泉貴（中村悠一）",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "第 1–13 話常規片尾。第 26 話另使用同曲作片頭。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "阿部敦",
+          "groupName": "稲葉夕士"
+        },
+        {
+          "role": "vocals",
+          "name": "中村悠一",
+          "groupName": "長谷泉貴"
+        },
+        {
+          "role": "lyrics",
+          "name": "Q-MHz"
+        },
+        {
+          "role": "composition",
+          "name": "Q-MHz"
+        },
+        {
+          "role": "arrangement",
+          "name": "Q-MHz"
+        },
+        {
+          "role": "arrangement",
+          "name": "eba"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://youapa-anime.jp/sp/cast/",
+          "label": "製作委員會｜四首主題、角色演唱及製作名單",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou",
+          "label": "逐話記錄｜第 14–25 話與終回換位",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E5%85%AC%E5%AF%93%E7%9A%84%E5%84%AA%E9%9B%85%E6%97%A5%E5%B8%B8",
+          "label": "中文譯名及集數和播出",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://youapa-anime.jp/sp/onair/",
+          "label": "製作委員會｜日本電視台首播編成",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.animatetimes.com/news/details.php?id=1497485683",
+          "label": "同期宣傳、兩首前期歌及製作署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1265714080",
+          "label": "Apple Music 香港｜第 1 片尾歌的歌唱及伴奏版本",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265714691&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265714691&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265714691&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265714692&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265714692&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265714692&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://youapa-anime.jp/sp/cast/",
+            "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou",
+            "https://zh.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E5%85%AC%E5%AF%93%E7%9A%84%E5%84%AA%E9%9B%85%E6%97%A5%E5%B8%B8"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://youapa-anime.jp/sp/cast/",
+            "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://youapa-anime.jp/sp/cast/",
+            "https://youapa-anime.jp/sp/onair/",
+            "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou",
+            "https://www.animatetimes.com/news/details.php?id=1497485683"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-ed-3"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1265714080",
+            "https://youapa-anime.jp/sp/cast/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1265714080"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714691&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1265714080"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714691&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1265714691"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714691&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1265714080"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714691&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1265714691"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714691&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1265714080"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714691&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1265714691"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714692&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1265714080"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714692&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1265714692"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714692&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1265714080"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714692&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1265714692"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714692&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1265714080"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265714692&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1265714692"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1265714691",
+          "label": "香港｜Nichijoushiki Broken Down",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original",
+          "releaseId": "apple-hk-1265714080"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1265714691",
+          "label": "台灣｜Nichijoushiki Broken Down",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original",
+          "releaseId": "apple-tw-1265714080"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1265714691",
+          "label": "日本｜日常識Broken down",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original",
+          "releaseId": "apple-jp-1265714080"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1265714692",
+          "label": "香港｜Nichijoushiki Broken Down (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental",
+          "releaseId": "apple-hk-1265714080"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1265714692",
+          "label": "台灣｜Nichijoushiki Broken Down (Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental",
+          "releaseId": "apple-tw-1265714080"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1265714692",
+          "label": "日本｜日常識Broken down -Instrumental-",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental",
+          "releaseId": "apple-jp-1265714080"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original",
+          "title": "日常識Broken down",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental",
+          "title": "日常識Broken down -Instrumental-",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1265714080",
+          "title": "Nichijoushiki Broken Down - Single",
+          "artistDisplayName": "稲葉夕士(CV:阿部敦)、長谷泉貴(CV:中村悠一)",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-08-09",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Nichijoushiki Broken Down",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Nichijoushiki Broken Down (Instrumental)",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1265714080",
+          "title": "Nichijoushiki Broken Down - Single",
+          "artistDisplayName": "稲葉夕士(CV:阿部敦)、長谷泉貴(CV:中村悠一)",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-08-09",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Nichijoushiki Broken Down",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Nichijoushiki Broken Down (Instrumental)",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1265714080",
+          "title": "Nichijoushiki Broken Down - Single",
+          "artistDisplayName": "稲葉夕士(CV:阿部敦)、長谷泉貴(CV:中村悠一)",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-09",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "日常識Broken down",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "日常識Broken down -Instrumental-",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-ed-1-song-instrumental",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "香港、日本串流項目確認歌唱及伴奏。",
+          "resumeWhen": "比對日本第 1–13 話授權片尾、無字幕版與數碼錄音，確認 TV 剪輯。",
           "checkedAt": "2026-12-04"
         }
       ]

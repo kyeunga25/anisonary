@@ -1,3 +1,4 @@
+import { curated2017SummerSeeds } from "@/data/curated-seeds/2017/summer";
 import { curated2017FallSeeds } from "@/data/curated-seeds/2017/fall";
 import { curated2018SummerSeeds } from "@/data/curated-seeds/2018/summer";
 import { curated2018WinterSeeds } from "@/data/curated-seeds/2018/winter";
@@ -546,7 +547,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2018年冬アニメ",
     coverageNote: "本季先收錄已核對的日本TV作品與歌曲，其餘作品及用途仍待盤點。",
     seeds: curated2018WinterSeeds,
-    animeIds: [...curated2018WinterSeeds.map(curatedAnimeKey), 235, 966, 6149, 1960, 2406, 21237, 98436, 98521, 98565, -201723701, 98231, 98059, 98107, 98542, 98289, 98378, 21644, 98421, 98297, 98229, 19157, 99733, 98478, 97933, 97769, 99796, 98546]
+    animeIds: [...curated2018WinterSeeds.map(curatedAnimeKey), 98872, 235, 966, 6149, 1960, 2406, 21237, 98436, 98521, 98565, -201723701, 98231, 98059, 98107, 98542, 98289, 98378, 21644, 98421, 98297, 98229, 19157, 99733, 98478, 97933, 97769, 99796, 98546]
   },
   {
     id: "2017-fall",
@@ -556,7 +557,17 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2017年秋アニメ",
     coverageNote: "本季先收錄已核對的日本TV作品與歌曲，其餘作品及用途仍待盤點。",
     seeds: curated2017FallSeeds,
-    animeIds: [...curated2017FallSeeds.map(curatedAnimeKey), -201723701, 21175, 98231, 21237]
+    animeIds: [...curated2017FallSeeds.map(curatedAnimeKey), ...curated2017SummerSeeds.filter((seed) => seed.seasonIds.includes("2017-fall")).map(curatedAnimeKey), -201723701, 21175, 98231, 21237]
+  },
+  {
+    id: "2017-summer",
+    year: 2017,
+    quarter: "summer",
+    titleZhHant: "夏季動畫",
+    titleJa: "2017年夏アニメ",
+    coverageNote: "本季先收錄已核對的跨季日本TV作品，其餘作品及用曲仍待盤點。",
+    seeds: curated2017SummerSeeds,
+    animeIds: [...curated2017SummerSeeds.map(curatedAnimeKey), 98005, 98501]
   }
 ] as const);
 

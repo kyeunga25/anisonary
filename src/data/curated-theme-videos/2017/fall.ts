@@ -99,4 +99,9 @@ export const curated2017FallThemeVideos = {
   "98607:ED:1": [{"youtubeVideoId": "4oaybh34w4g", "title": "グッドラック ライラック｜GATALIS 官方試聽", "channelName": "アニメガタリズ", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "98607:IN:3": [{"youtubeVideoId": "xR9MEm3JSUI", "title": "Lost Eden", "channelName": "Tower Records Japan Inc.", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "21555:OP:1": [{"youtubeVideoId": "PcGls0kXNxM", "title": "Kadenz (カデンツァ)", "channelName": "Yui Sakakibara - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "dies-irae-op-1-song-original"}],
+  "98951:ED:1": [{"youtubeVideoId": "L3aZnVv5xMM", "title": "恋のヒミツ", "channelName": "日本コロムビア 公式YouTubeチャンネル", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "98526:OP:1": [{"youtubeVideoId": "9CiH3yDl2jc", "title": "super nova｜アニメ「ロボマスターズ」OPテーマ", "channelName": "ロボマスターズ公式", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "98526:ED:1": [{"youtubeVideoId": "ctIyBCfoutw", "title": "Higher Maker｜アニメ「ロボマスターズ」EDテーマ", "channelName": "ロボマスターズ公式", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "98501:OP:1": [{"youtubeVideoId": "uD7DrF_tm_4", "title": "Good Night Mare", "channelName": "ロザリーナ OFFICIAL CHANNEL", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "98005:OP:1": [{"youtubeVideoId": "4yQN8Dt0nWQ", "title": "10% roll, 10% romance", "channelName": "UNISON SQUARE GARDEN", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;
