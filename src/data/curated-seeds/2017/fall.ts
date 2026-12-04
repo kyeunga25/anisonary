@@ -1,4 +1,6 @@
+import { robomasters2017 } from "@/data/curated-seeds/2017/robomasters-the-animated-series";
 import { dreamFestivalR2017 } from "@/data/curated-seeds/2017/dream-festival-r";
+import { shobitch2017 } from "@/data/curated-seeds/2017/my-girlfriend-is-shobitch";
 import { diesIrae2017 } from "@/data/curated-seeds/2017/dies-irae";
 import { urahara2017 } from "@/data/curated-seeds/2017/urahara";
 import { animegataris2017 } from "@/data/curated-seeds/2017/animegataris";
@@ -105,4 +107,6 @@ export const curated2017FallSeeds: CuratedAnimeSeed[] = [
   urahara2017,
   diesIrae2017,
   dreamFestivalR2017,
+  shobitch2017,
+  robomasters2017,
 ];
