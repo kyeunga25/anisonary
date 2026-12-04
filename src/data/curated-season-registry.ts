@@ -546,7 +546,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2018年冬アニメ",
     coverageNote: "本季先收錄已核對的日本TV作品與歌曲，其餘作品及用途仍待盤點。",
     seeds: curated2018WinterSeeds,
-    animeIds: [...curated2018WinterSeeds.map(curatedAnimeKey), 235, 966, 6149, 1960, 2406, 21237, 98436, 98521, 98565, -201723701, 98231, 98059, 98107, 98542, 98289, 98378, 21644, 98421, 98297, 98229, 19157, 99733]
+    animeIds: [...curated2018WinterSeeds.map(curatedAnimeKey), 235, 966, 6149, 1960, 2406, 21237, 98436, 98521, 98565, -201723701, 98231, 98059, 98107, 98542, 98289, 98378, 21644, 98421, 98297, 98229, 19157, 99733, 98478, 97933, 97769]
   },
   {
     id: "2017-fall",
