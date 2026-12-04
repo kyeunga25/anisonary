@@ -161,6 +161,12 @@ test("playlist browsing opens all anime songs and preserves sources, media conse
   await expect(page.locator(".theme-card")).toHaveCount(0);
 });
 
+const tanyaSearchResultUrls = [
+  "/anime/youjo-senki-2/#theme-youjo-senki-2-op-1",
+  "/anime/youjo-senki/#theme-youjo-senki-op-1",
+  "/anime/youjo-senki/#theme-youjo-senki-ed-3"
+];
+
 test("song library and local search combine quarters, sorting, multilingual input and pagination", async ({ page }, testInfo) => {
   await page.setViewportSize({ width: 390, height: 844 });
   const externalRequests: string[] = [];
@@ -205,7 +211,9 @@ test("song library and local search combine quarters, sorting, multilingual inpu
   await expect(page).toHaveTitle(/跨季度搜尋/);
   const input = page.getByRole("searchbox", { name: "搜尋動畫、歌曲或創作者" });
   await input.fill("幼女 myth");
-  await expect(results).toHaveCount(1);
+  await expect(results).toHaveCount(tanyaSearchResultUrls.length);
+  expect(await results.getByRole("link").evaluateAll((links) => links.map((link) => link.getAttribute("href"))))
+    .toEqual(tanyaSearchResultUrls);
   await expect(page.locator("#catalog-search-results")).toContainText("Why? RED induction");
   await input.fill("幼女戰記");
   await expect(page.locator("#catalog-search-results")).toContainText("幼女戦記Ⅱ");
@@ -473,8 +481,10 @@ test.describe("independent search index delivery", () => {
       await firstRequest;
       await input.fill("幼女 myth");
     } finally { release(); }
-    await expect(results).toHaveCount(1);
-    await expect(results).toContainText("Why? RED induction");
+    await expect(results).toHaveCount(tanyaSearchResultUrls.length);
+    expect(await results.getByRole("link").evaluateAll((links) => links.map((link) => link.getAttribute("href"))))
+      .toEqual(tanyaSearchResultUrls);
+    await expect(results.first()).toContainText("Why? RED induction");
     await expect(root).toHaveAttribute("data-search-state", "ready");
     expect(requests.every((url) => new URL(url).origin === origin && /^\/search-index\/[a-f0-9]{64}\.json$/.test(new URL(url).pathname) && !new URL(url).search)).toBe(true);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

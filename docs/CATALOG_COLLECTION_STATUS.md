@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 接續日本 TV 季度名冊，補齊長篇續播、原播換曲、特別話及各曲的正版錄音與發行曲序。 |
-| 下批位置 | 固定並集中發布第 792–799 批。同時第 800 批續查 2017 冬的《ACCA13區監察課》、《小魔女學園》、《幼女戰記》與《青之驅魔師 京都不淨王篇》，先核第 25 話回用與原播先行，再補各平台音源。 |
+| 下批位置 | 固定第 800–804 批集中發布候選。第 805 批接續 2017 冬《Schoolgirl Strikers Animation Channel》、《Rewrite》第二期與《CHAOS;CHILD》，先對帳冬季首播、重播與特別話。 |
 | 完成條件 | 各季有來源支持的作品及歌曲用途清單，核對新作、續播與已知輪替；基本資料經公開JSON、頁面及必要檢查驗證，歌單與詳情保持易瀏覽；每筆用途保存現有欄位狀態、未記錄項目及已知續查條件，與完整收齊及來源日期分開。詳細欄位缺少不阻擋基本資料。作品聯集未閉合或仍有必需缺口時不稱整季齊備；兩輪未明欄位保留續查條件；2020–2026基本盤點及缺口對帳完成後，按季度倒序接續2019–2007，再依已登記缺口分階段深化詳細欄位。未解必要缺口仍標示未完成，不宣稱所有動畫種類或詳細資料齊備 |
-| 執行狀態 | 日本 TV 歌曲目錄執行中。第 792–799 批共 102 個新增用途已完成本機驗收，達集中發布門檻。 |
-| 接續位置 | 最後已驗收正式基線為 `e56e4ebb98e3129901674a3fd53451e87402099c`／[batch791-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch791-japanese-tv)。本機資料已驗收到第 799 批。 |
-| 發布提交 | [PR #334](https://github.com/kyeunga25/anisonary/pull/334) 固定候選 `d6d089c2`，正式提交 `e56e4ebb`，正式 Workers 版本 `e00d47e2-9e40-4a1c-848e-7f39ba23e763`。 |
+| 執行狀態 | 日本 TV 歌曲目錄執行中。最近正式驗收為第 799 批。第 800–804 批累積 102 個不同新增用途，已完成本機驗收與可還原備份。 |
+| 接續位置 | 最後已驗收正式基線為 `cecdc96784a701d39cdafbc277ecd0c9d5231b2d`／[batch799-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch799-japanese-tv)。本機資料已驗收到第 804 批。 |
+| 發布提交 | [PR #335](https://github.com/kyeunga25/anisonary/pull/335) 固定候選 `e00c7c54`，正式提交 `cecdc967`，正式 Workers 版本 `d59e6374-b76f-4cbc-9b80-55fbdbaff7c4c`。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -21299,3 +21299,54 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 《昭和元祿落語心中-助六再臨篇》新增 `shouwa-genroku-rakugo-shinjuu-sukeroku-futatabi-hen-op-1`、`ed-1`、`ed-2`。日本 TBS 首話 1/6 週五延至 26:40，常態 26:25，Amazon 另有同期日本配信。片頭〈今際の死神〉作詞、作曲為椎名林檎，斎藤ネコ編曲；第 4–10 話與終話片尾依序登記〈ひこばゆる〉及〈かは、たれどき～渡し船の上で〉。 [日本配信公告](https://www.deen.co.jp/news/20161221) · [唱片署名](https://king-cr.jp/artist/hayashi/news/2017/0120_04.html) · [配樂作家最終話記錄](https://kana-shibue.hatenablog.com/entry/2017/03/26/020252)
 - 《亞人醬有話要說》新增 `demi-chan-wa-kataritai-op-1`、`ed-1`。整理 TrySail 三種單曲版和日本限定盤的 OP size，及三月のパンタシア香港完整版、TV 尺寸及伴奏。首話、末話或其他版的逐話例外仍待日本原播核對。 [Aniplex 作品](https://www.aniplex.co.jp/lineup/demichan/) · [TrySail 發行](https://online.aniplex.co.jp/itemgjOomEJW.html) · [Sony 片尾 TV 尺寸](https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/477303)
 - 共 5 部、15 個新增用途、12 首。2017 冬入口 5 部，2017 春入口 42 部。通過 `npm run verify:batch`、29 個單元測試、2,555 頁、5,168 個公開產物及 9 個 E2E。預覽核對 15 個主題錨點及公開 JSON、香港和日本平台、兩季入口、搜尋及手機無 JavaScript 鍵盤導覽。相對 batch791 的固定正式 CI 產物，22 部作品共新增 102 個不同用途 ID。
+
+
+## 第800批　2017 冬及跨春日本 TV 用曲
+
+- 《ACCA 13 區監察課》新增 `acca-13-ku-kansatsu-ka-op-1`、`ed-1` 至 `ed-2`、`in-1`。1/10 TOKYO MX 週二 23:00 JST 首播。〈Shadow and Truth〉及〈ペールムーンがゆれてる〉覆蓋第 1–11 話。第 8 話劇中〈It's my life〉與第 12 話片尾〈Our Place〉有製作委員會來源。四首的日本單曲、伴奏及香港原聲動畫尺寸可分別查找。香港原單曲串流曲位待權利方或平台登記。 [原播表](https://www.acca-anime.com/onair/) · [原聲曲序](https://acca-anime.com/goods/cd/soundtrack.php) · [製作方記錄](https://acca-anime.com/special/170806_rodoku.php)
+- 《小魔女學園》新增 `little-witch-academia-tv-op-1` 至 `op-2`、`ed-1` 至 `ed-3`、`in-1`。1/8 TOKYO MX 週日 24:00 JST 首播，Netflix 日本自 1/9 跟播。第 13 話跨入春季，第 14 話更換片頭及片尾。第 25 話〈Shiny Ray〉劇中版與片頭共用歌曲，原聲第 2 碟第 38 曲為獨立音軌；終話〈星を辿れば〉片尾沿用第一季歌曲，精確剪輯待原播比對。四首另有香港單曲、伴奏及 TV 尺寸。 [原播及配信](https://littlewitchacademia.jp/tv1st/onair/) · [第 25 話用曲](https://www.mau2.com/anime/littlewitchacademia-r2/ep/25) · [四碟原聲](https://littlewitchacademia.jp/tv1st/music/ost.html)
+- 《幼女戰記》新增 `youjo-senki-op-1`、`ed-1` 至 `ed-3`、`in-1`。1/6 AT-X 週五 22:00 JST 首播，當晚 TOKYO MX 及 AbemaTV 接續。〈JINGO JUNGLE〉於第 2、12 話用作片尾，與片頭共用歌曲 ID，香港另有 HBB Remix 和伴奏。〈戦線のリアリズム〉是第 8 話片尾與第 9 話插曲，使用同一歌曲 ID，香港可查新菜まこ原唱及伴奏。第 6.5 話原播掛字或公開音樂表待查。 [開播公告](https://youjo-senki.jp/tv/news/index_1.html) · [逐話曲表](https://www.mau2.com/anime/youjosenki) · [創作者事務所](https://tokyologic.info/archives/creators_list/heartscry/) · [混音品番](https://mythandroid.com/musics/15586)
+- 《青之驅魔師 京都不淨王篇》新增 `ao-no-exorcist-kyoto-fujouou-hen-op-1`、`ed-1` 至 `ed-2`。1/6 TBS 週五 25:55 JST（曆日週六）開播，第 11 話延後 30 分鐘，日本 Amazon Prime 同晚配信。〈一滴の影響〉於第 1 話片尾及第 2–12 話片頭，香港有原版、短版、專輯版及伴奏；首話剪輯與發行短版的關係待核。〈コノ手デ〉第 2–10、12 話片尾，動畫盤 TV edit 為第 2 軌，港日數位 EP 為第 5 軌。確認台灣正版分集標題，平台播放需登入，逐話位置另據同期曲表。 [原播表](https://ao-ex.com/tv2017/onair/) · [分集曲表](https://www.mau2.com/anime/aonoexorcist-2) · [片尾實體](https://ao-ex.com/tv2017/sp/music/ending.html) · [MyVideo 分集](https://myvideo.net.tw/details/3/3387)
+- 共 4 部、18 個新增用途、13 個不同歌曲 ID。2017 冬及春入口分別為 9 及 43 部。29 個單元測試、2,559 頁、5,176 個公開產物、公開邊界及 9 個 E2E 通過。用實際靜態預覽驗收全部 18 個用曲錨點、來源、跨地音源、版本曲序、全站與季度搜尋及手機無 JavaScript 鍵盤海報牆。既有跨語言搜尋 E2E 保留同一查詢，核對兩季共三個精確用途錨點。
+
+
+## 第792–799批　日本 TV 歌曲正式發布與驗收
+
+- 相對第 791 批正式基線，22 部作品新增 102 個不同用途 ID，涵蓋 2017 冬、春、夏、秋及 2018 冬。第 800 批另計。
+- [PR #335](https://github.com/kyeunga25/anisonary/pull/335) 固定候選 `e00c7c54b84db924f4676c52ccebdc68b0089eb5` 通過 [GitHub CI](https://github.com/kyeunga25/anisonary/actions/runs/47384176455) 及 Workers 預覽建置 `c77de231-28e5-4cdc-a03e-c33dc7aaf5f1`（版本 `41d17301-1e74-4c69-ba5e-56cd6f64e101`）。候選 CI 產物 `15865482023` 的 SHA-256 為 `d83c2ba2be86d45b89724bb37077ca986ff90adf1da2bd4b7f8e7dbfdcc8222a`，179 條預覽路徑相符。
+- 主分支 `cecdc96784a701d39cdafbc277ecd0c9d5231b2d` 通過 [正式 CI](https://github.com/kyeunga25/anisonary/actions/runs/47385601768) 及 Workers 正式建置 `de75e36b-0f81-426c-a2c1-564b9ac274f6`（版本 `d59e6374-b76f-4cbc-9b80-55fbdbaff7c4c`）。正式 CI 產物 `15868661037` 的 SHA-256 為 `fa4f4e4c919658bf7805105c45074d0327f09a0778263efff5948390f288763c`。以該產物比對 [正式站](https://anisonary.k-y.cc/) 的 179 條 HTML、JSON、搜尋索引和靜態資產路徑，並核對 404、快取和安全標頭。
+- 瀏覽器驗收 102 個實質變更用途的錨點和來源、22 部作品的全站及季度搜尋、五個季度海報牆、無 JavaScript 手機鍵盤導覽及 YouTube 同意流程。[正式標籤 batch799-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch799-japanese-tv) 指向已驗收的正式提交。
+
+
+## 第801批　2017 冬的地上波、AT-X 與活動上映剪輯
+
+- 《政宗君的復仇》新增 `masamune-kun-no-revenge-op-1`、`ed-1` 至 `ed-2`、`in-1` 至 `in-6`。1/5 TOKYO MX 週四 22:30 JST 首播，AT-X 1/7 起播獨立片尾。〈まなざしサイレント〉保存原聲 TV 尺寸、三種雙人版本、愛姫與寧子獨唱及伴奏；AT-X 各話所用版本待原播片尾。第 12 話的主題曲劇中演唱沿用歌曲 ID，四首角色唱段另有附錄 CD，香港有片頭混音、現場及片尾單曲。 [原播與 AT-X](https://masamune-tv.com/1st/onair/) · [原聲曲序](https://masamune-tv.com/1st/music/) · [附錄曲序](https://masamune-tv.com/1st/news/685.php) · [終話曲表](https://www.mau2.com/anime/masamunekunnorevenge/ep/12)
+- 《烏菈菈迷路帖》新增 `urara-meirochou-op-1`、`ed-1`。1/5 TBS 週四 25:58 JST（曆日週五）首播。香港 Apple Music 收錄〈夢路らびりんす〉四人原唱、四個角色獨唱與伴奏；〈go to Romance>>>>>〉兩種數位版皆有 TV 尺寸及伴奏。角色單曲是否用於正片待 TBS 或授權分集掛字。 [TBS 播出與跟播](https://www.tbs.co.jp/anime/urara/onair/) · [片頭四角色曲序](https://www.tbs.co.jp/anime/urara/disc/cd01.html) · [片尾三種盤](https://www.tbs.co.jp/anime/urara/disc/cd02.html)
+- 《鎖鏈戰記 ～赫克瑟塔斯之光～》新增 `chain-chronicle-haecceitas-no-hikari-op-1`、`ed-1`、`in-1` 至 `in-2`。ABC 1/7 週六 26:19 JST 首話，常態 26:29。日本 TV 原播主題曲〈MY LIBERATION〉及〈True Destiny〉收錄香港原唱和日本實體伴奏，另核對〈風空花人〉動畫盤第 3 曲及〈真実の詩〉原聲第 37 曲。TV 和活動上映版歌曲依權利方曲表核對，第 9 話個別插曲原播位置尚待正版 TV 分集。 [TV 編成](https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0485.html) · [首話實際時段](https://cal.syoboi.jp/tid/4432/time) · [唱片公司插曲公告](https://www.jvcmusic.co.jp/flyingdog/-/News2/Z0485/1.html)
+- 《風夏》新增 `fuuka-op-1`、`ed-1` 至 `ed-3`、`in-1` 至 `in-5`。WOWOW 1/6 週五 22:00 JST 連播第 1、2 話，常態 22:30。片頭與 The fallen moon 劇中版本共用歌曲 ID。〈雪花火〉是第 6 話片尾，原唱與 Piano TV 尺寸均有香港曲位。〈星の降る町〉第 2、8、10 話分開登記演唱名義，香港原聲可查樂團版。第 8 話雙人段及作品曲目表的第 9 話回用待原版比較。 [日本原播](https://www.wowow.co.jp/anime/ap/fuuka.html) · [首日連播](https://www.animatetimes.com/news/details.php?id=1483089810) · [原聲曲表](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60446.html) · [逐話用曲](https://www.mau2.com/anime/fuuka)
+- 共 4 部、24 個新增用途、21 首歌曲。2017 冬入口 13 部。通過 `npm run verify:batch`、29 個單元測試、2,563 頁、5,184 個公開產物及 9 個 E2E。靜態預覽核對 24 個用曲錨點、公開 JSON、跨地曲位、搜尋與無 JavaScript 手機鍵盤海報牆。第 800–801 批相對最新正式基線共 8 部、42 個不同新增用途。
+
+
+## 第802批　2017 冬輪替片尾、AT-X 特別篇及 2016 秋跨季
+
+- 《秋葉原之旅 -THE ANIMATION-》新增 `akibas-trip-the-animation-op-1`、`ed-1` 至 `ed-11`、`in-1` 至 `in-2`。1/4 AT-X 週三 22:30 JST 首播，官方當年公告 dアニメストア 1/6 12:00 起配信。日本首發 KICA-3267 確認十首片尾與曲序；第 4 話片尾的角色團演出與第 3、12 話及劇中演唱共用〈サンキトウセン！〉歌曲 ID。第 11 話角色團片段及具體音源關係待日本正片掛字。原唱、伴奏與再版按發行標示，香港可查 i☆Ris 第 11 話片尾的 2024 remaster。 [GONZO](https://www.gonzo.co.jp/works/akibas-trip/index.html) · [片尾發行](https://earphones-official.com/discography/) · [逐話曲表](https://www.mau2.com/anime/akibastrip)
+- 《南鎌倉高校女子自行車社》新增 `minami-kamakura-koukou-joshi-jitensha-bu-op-1`、`ed-1`。AT-X 1/6 週五 24:00 JST 首播，1/10 AbemaTV 開始網路配信。第 13 話特別篇於 4/30 19:35 AT-X 放送，5/15 22:00 上 AbemaTV，沿用兩首原唱。日本角色盤收錄兩首個別角色組合的 TV Edit；香港可查 A応P 原唱，原片尾演唱的香港曲位待平台上架。 [當年日本編成](https://www.youtube.com/watch?v=wLTo7InIp7o) · [特別篇編成](https://cal.syoboi.jp/tid/4428/time) · [木棉花第 13 話](https://www.youtube.com/watch?v=Rtcc02WcJLw) · [角色盤](https://www.youtube.com/watch?v=vnwwKequebM)
+- 《タイムボカン24》新增 `time-bokan-24-op-1`、`op-2`、`ed-1`、`ed-2`。讀賣電視台／日本電視網 10/1 週六 17:30 JST 首播，第 13 話 12/24 採秋季歌曲，第 14 話 1/7 換冬季歌曲。四首原唱有香港曲位，〈TRUE LOVE〉及〈激ヤバ∞ボッカーン!!〉分列動畫發行版及實體曲序。正式繁中動畫題名待授權方節目頁。 [製作公司](https://tatsunoko.co.jp/works/time-bokan-24/) · [讀賣第 13 話](https://www.ytv.co.jp/timebokan24/story/13.html) · [讀賣第 14 話](https://www.ytv.co.jp/timebokan24/story/14.html) · [日本唱片曲位](https://www.sonymusic.co.jp/artist/mosocalibration/discography/buy/SRCL-9341)
+- 《政宗君的復仇》`masamune-kun-no-revenge-op-1`、`in-5` 沿用〈ワガママMIRROR HEART〉歌曲與音源 ID，補原唱香港數位合輯的第 5 曲。 [香港 Apple Music](https://music.apple.com/hk/album/6819993658)
+- 本批 3 部作品新增 20 個用途及 18 首歌曲，另有一部作品的 2 個既有用途補香港原唱。2017 冬入口 16 部，2016 秋入口先收 1 部跨季。通過 `npm run verify:batch`、29 個單元測試、2,569 頁、5,195 個公開產物及 9 個 E2E。靜態預覽核對 22 個變更用途的錨點、公開 JSON、錄音曲位、搜尋及無 JavaScript 手機鍵盤海報牆。第 800–802 批相對最新正式基線累積 62 個不同新增用途。補錄的 2 個用途已包含在這 62 個內。
+
+
+## 第803批　2017 冬偶像片尾、春季終話與《動物朋友》
+
+- 《MARGINAL#4 KISSから創造るBig Bang》新增 `marginal-4-kiss-kara-tsukuru-big-bang-op-1`、`ed-1` 至 `ed-11`、`in-1`、`in-2`。TOKYO MX 1/12 週四 23:30 JST 與 AbemaTV 同步首播。第 2–11 話輪替片尾分列演唱名義，第 1、12 話用〈WeMe!!!!〉作片尾並共用歌曲 ID。Rejet 將〈KISSから創造(つく)るBig Bang〉列作片尾企畫；日本同期逐話紀錄列作第 12 話劇中曲。已核對正版分集列表，播放及片尾掛字仍待查。第 1 話插曲唱片與逐話曲表的題名異字待原播掛字。Rejet 首發盤區分原唱、動畫版及伴奏，日本 Apple Music 有已核實的單曲曲位。 [日本首播](https://rejetweb.jp/marginalnumber4/archive/2017/01/tvmarginal4-kissbig-bang1.php) · [終話唱片](https://marginal4.net/discography/post-51/) · [正版分集](https://www.b-ch.com/titles/5475/) · [逐話終話紀錄](https://www.mau2.com/anime/marginalnumber4/ep/12)
+- 《Tales of Zestiria the X》第二期新增 `tales-of-zestiria-the-x-2-op-1`、`op-2`、`ed-1`。TOKYO MX 1/8 週日 23:00 JST 首播，終話 #25（通算 26 話）4/29 週六 21:30 特別播出，作品於冬、春各有入口。〈illuminate〉收錄日本下載版、實體伴奏及短 MV。〈INNOSENSE〉香港可查原唱、TV 尺寸、伴奏；終話回用〈風ノ唄〉另收香港現場版。首話 #13 實際片尾仍待正片掛字。 [日本首播](https://s.mxtv.jp/jyushin/9tone/17winter.pdf#page=12) · [權利方集數](https://www.bnfw.co.jp/eye/works/562/) · [終話時間](https://thetv.jp/news/detail/104695/) · [片尾 TV 尺寸](https://www.flow-official.jp/news/detail.php?bu=live.php&id=738)
+- 《動物朋友》新增 `kemono-friends-op-1`、`ed-1`、`ed-2`、`in-1` 至 `in-3`。東京電視台 1/10 週二 25:35 JST 首播，香港正式譯名有 ViuTV 編成。〈ようこそジャパリパークへ〉常規片頭、第 1 話片尾與第 12 話劇中共用歌曲 ID，收錄 19 個官方音源，區分角色、TV 尺寸、伴奏、管弦、音樂盒及作家版本。〈ぼくのフレンド〉有原唱和角色組合；〈大空ドリーマー〉第 8 話劇中演唱，另有預告短片段和伴奏。第 12 話〈二人でお茶を〉原作已核，TV 演奏及原盤待掛字。 [東京電視台首話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201701/24327_201701102535.html) · [Victor 唱片特設](https://www.jvcmusic.co.jp/kemono-friends/cd/) · [終話曲目](https://www.mau2.com/anime/kemonofriends/ep/12)
+- 本批 3 部、23 個新增用途、20 首歌曲。2017 冬入口 19 部，2017 春入口 44 部。批次驗證 29 個單元測試及 E2E 9 項通過，靜態預覽查核 23 個錨點、公開 JSON、香港及日本曲位、跨季海報牆、搜尋與無 JavaScript 鍵盤瀏覽。第 800–803 批相對正式基線共 85 個不同新增用途。
+
+
+## 第804批　2017 冬原播與《BanG Dream!》的重播片尾
+
+- 《BanG Dream!》第一期新增 `bang-dream-op-1`、`ed-1` 至 `ed-3`、`in-1` 至 `in-8`。日本 AbemaTV 1/21 22:00 JST 先行，TOKYO MX／AT-X 等 22:30 首播。首輪作品跨 2017 冬、春；2018 冬重播從第 2 話起以〈ティアドロップス〉作片尾。第 8 話劇中〈STAR BEAT!～ホシノコドウ～〉與第 13 話片尾〈夢みるSunflower〉按原播分列。Glitter*Green 的原聲短錄音及 2018 首次全長重錄保留同歌曲 ID。香港可查 Poppin’Party 的原唱、TV 尺寸、伴奏與不插電重新錄製。第 1、3 話原播片頭的版本及位置，以及重播終話的曲目待完整正片掛字。 [日本首播](https://bushiroad.co.jp/media/333#page=1) · [官方原聲曲序](https://bushiroad-music.com/musics/brmm-10079/) · [重播公告](https://bang-dream.com/news/98/) · [香港正版終話](https://www.youtube.com/watch?v=5vCeZPz9JWc)
+- 《Hand Shakers》新增 `hand-shakers-op-1`、`ed-1`。TOKYO MX 1/10 週二 24:30 JST 首播，第 2–12 話使用〈One Hand Message〉與〈ユメミル雨〉。兩首各有香港原唱與伴奏，數位片尾盤與日本實體盤的其他收錄曲不同。 [片頭唱片試聽及署名](https://www.youtube.com/watch?v=FkeuEGnqyfE) · [Frontier Works 片尾](https://www.fwinc.co.jp/cd/35736/) · [原播曲表](https://cal.syoboi.jp/tid/4440/goods)
+- 《ēlDLIVE》新增 `eldlive-op-1`、`ed-1`、`in-1`。1/8 TOKYO MX 週日 22:00 JST 首播，1/11 起在日本配信。日本 Studio Pierrot 製作，JETRO 收錄於日中共同製作；本輪登記日本 TV 版。〈Our sympathy〉第 12 話改用於劇中，與片頭共用歌曲 ID。兩首均核對日版原唱、TV 尺寸及伴奏；香港可播放的音源曲位待權利方區域配信。 [日本原播及配信](https://eldlive.tv/broad.html) · [合作製作資料](https://www.jetro.go.jp/ext_images/_Reports/02/2018/ab0ab7636de81fe2/animation.pdf#page=39) · [日本逐話用途](https://www.mau2.com/anime/eldlive)
+- 本批 3 部、17 個新增用途、15 首不同歌曲。2017 冬入口 22 部、2017 春 45 部及 2018 冬 74 部。通過批次驗證、29 個單元測試、2,575 頁、5,207 個公開產物、9 個 E2E、公開 JSON 與 17 個個別用曲的手機、搜尋及海報牆 preview。第 803 批經壓縮的 Git 快照還原 503 個檔案逐檔比對。相對第 799 批正式基線，第 800–804 批累積 17 部、102 個不同新增用途。
