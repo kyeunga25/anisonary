@@ -1,3 +1,4 @@
+import { diesIraeContinuation2018 } from "@/data/curated-seeds/2018/dies-irae-to-the-ring-reincarnation";
 import type { CuratedCatalogAnimeSeed } from "@/data/curated-seeds/types";
 
 export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
@@ -154950,4 +154951,5 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
       }
     ]
   },
+  diesIraeContinuation2018,
 ];

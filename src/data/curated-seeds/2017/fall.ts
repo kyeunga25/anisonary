@@ -1,4 +1,10 @@
+import { dreamFestivalR2017 } from "@/data/curated-seeds/2017/dream-festival-r";
+import { diesIrae2017 } from "@/data/curated-seeds/2017/dies-irae";
+import { urahara2017 } from "@/data/curated-seeds/2017/urahara";
+import { animegataris2017 } from "@/data/curated-seeds/2017/animegataris";
 import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
+import { dynamicChord2017 } from "@/data/curated-seeds/2017/dynamic-chord";
+import { classicaloidSecondSeries } from "@/data/curated-seeds/2017/classicaloid-2";
 import { tsukiproTheAnimation } from "@/data/curated-seeds/2017/tsukipro-the-animation";
 import { infiniTForce } from "@/data/curated-seeds/2017/infini-t-force";
 import { loveLiveSunshineSecondSeason } from "@/data/curated-seeds/2017/love-live-sunshine-2nd-season";
@@ -93,4 +99,10 @@ export const curated2017FallSeeds: CuratedAnimeSeed[] = [
   loveLiveSunshineSecondSeason,
   infiniTForce,
   tsukiproTheAnimation,
+  classicaloidSecondSeries,
+  dynamicChord2017,
+  animegataris2017,
+  urahara2017,
+  diesIrae2017,
+  dreamFestivalR2017,
 ];

@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 接續日本 TV 季度名冊，補齊長篇續播、原播換曲、特別話及各曲的正版錄音與發行曲序。 |
-| 下批位置 | 第 772 批續查 2017 秋日本 TV 名冊，優先《ClassicaLoid》第二期 NHK 首播、2018 冬續播、輪替片尾、TV size 及香港正版音源。第 768–771 批進入集中發布驗收。 |
+| 下批位置 | 第 776 批續查 2017 秋日本 TV 名冊，優先《Fate/Apocrypha》、《將國戡亂記》及《魔法陣グルグル》兩季交界，再查《マーベル フューチャー・アベンジャーズ》與有日本動畫製作和原播證據的合作作品。 |
 | 完成條件 | 各季有來源支持的作品及歌曲用途清單，核對新作、續播與已知輪替；基本資料經公開JSON、頁面及必要檢查驗證，歌單與詳情保持易瀏覽；每筆用途保存現有欄位狀態、未記錄項目及已知續查條件，與完整收齊及來源日期分開。詳細欄位缺少不阻擋基本資料。作品聯集未閉合或仍有必需缺口時不稱整季齊備；兩輪未明欄位保留續查條件；2020–2026基本盤點及缺口對帳完成後，按季度倒序接續2019–2007，再依已登記缺口分階段深化詳細欄位。未解必要缺口仍標示未完成，不宣稱所有動畫種類或詳細資料齊備 |
-| 執行狀態 | 日本 TV 歌曲目錄執行中。以第 767 批正式版本為基線，第 768–771 批共 105 個新用途已完成本機驗證，涵蓋 13 部作品，達集中發布門檻。 |
-| 接續位置 | 最後驗收正式基線為 `c5137f246bfcf596ff6045b81f8a42c5c24ea233`／[batch767-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch767-japanese-tv)。本機資料驗收到第 771 批。 |
-| 發布提交 | [PR #329](https://github.com/kyeunga25/anisonary/pull/329) 固定候選 `73496944`，正式提交 `c5137f24`；正式 Workers 版本 `06daab38-5633-40c1-9aed-0f24523a0e91`。 |
+| 執行狀態 | 日本 TV 歌曲目錄執行中。第 772–775 批相對第 771 批正式基線新增 109 個不重複用途，已完成本機驗證，進入集中發布。 |
+| 接續位置 | 最後驗收正式基線為 `66b36183989012fea5259ae099468e10c6c6e2e2`／[batch771-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch771-japanese-tv)。本機資料驗收到第 775 批。 |
+| 發布提交 | [PR #330](https://github.com/kyeunga25/anisonary/pull/330) 固定候選 `75cea705`，正式提交 `66b36183`，正式 Workers 版本 `24b2b0f0-b268-43dd-9b2a-84cd2b3f9d4f`。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -21031,3 +21031,46 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 第 12 話使用其他話的〈Above the best〉和〈運命を越える“Venga”〉，另核首三話起的六首舊曲。〈東京LOVEジャンキー〉保存活動混音，〈マクガフィン〉和〈エリアル -ALIEL-〉另有 2019 年真人電影演員錄音。舊曲其餘用途、終回其他片尾曲再演與正片剪輯仍待正片逐段比對。
 - 公開用途 ID：`tsukipro-the-animation-op-1`、`tsukipro-the-animation-op-2`、`tsukipro-the-animation-op-3`、`tsukipro-the-animation-op-4`、`tsukipro-the-animation-ed-1`、`tsukipro-the-animation-ed-2`、`tsukipro-the-animation-ed-3`、`tsukipro-the-animation-ed-4`、`tsukipro-the-animation-ed-5`、`tsukipro-the-animation-ed-6`、`tsukipro-the-animation-ed-7`、`tsukipro-the-animation-ed-8`、`tsukipro-the-animation-ed-9`、`tsukipro-the-animation-ed-10`、`tsukipro-the-animation-ed-11`、`tsukipro-the-animation-ed-12`、`tsukipro-the-animation-ed-13`、`tsukipro-the-animation-in-1`、`tsukipro-the-animation-in-2`、`tsukipro-the-animation-in-3`、`tsukipro-the-animation-in-4`、`tsukipro-the-animation-in-5`、`tsukipro-the-animation-in-6`、`tsukipro-the-animation-in-7`、`tsukipro-the-animation-in-8`、`tsukipro-the-animation-in-9`、`tsukipro-the-animation-in-10`、`tsukipro-the-animation-in-11`、`tsukipro-the-animation-in-12`。
 - 批次驗證及 9 項 E2E 通過；本機逐筆核對公開 JSON、29 個錨點、來源、香港曲目、搜尋與季度入口，並核對手機無 JS 海報牆、鍵盤導覽及 YouTube 同意。集中發布的 CI、預覽及正式站驗收另記。
+
+
+## 第768–771批　集中發布與正式驗收
+
+- 2026-12-04，與第 767 批正式 GitHub CI 公開 JSON 逐筆比對，13 部作品新增 105 個用途，所有既有用途 ID 保留。
+- [PR #330](https://github.com/kyeunga25/anisonary/pull/330) 固定候選 `75cea7059532cfa3d1e4f54cebd09158aedb73da` 通過 [GitHub CI](https://github.com/kyeunga25/anisonary/actions/runs/47319267291)。Workers 預覽建置 `f94b7cb8-c318-430b-b210-9809d0ad0831`、版本 `ba2ccd62-2e13-4bf9-a3c1-fe21edd6b30d`。固定預覽的 152 條公開路徑和候選 CI 產物逐一雜湊一致，並驗收 13 部作品的搜尋、錨點、兩季海報牆與 YouTube 連線同意。
+- 正式提交 `66b36183989012fea5259ae099468e10c6c6e2e2` 通過[正式 GitHub CI](https://github.com/kyeunga25/anisonary/actions/runs/47320643538)。同一提交的 Workers 正式建置 `7f770ee1-a183-470f-9897-3694153ef69d` 成功，版本為 `24b2b0f0-b268-43dd-9b2a-84cd2b3f9d4f`。正式站的 152 條 HTML、JSON、搜尋與靜態資產路徑和正式 CI 產物一致，另驗收 13 部作品的搜尋、歌曲錨點與來源、兩季手機無 JavaScript 海報牆、鍵盤導覽、YouTube 連線同意、安全與快取標頭及 404。[正式標籤 batch771-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch771-japanese-tv) 指向同一提交。
+- 第 772–773 批的 49 個新用途起算下一輪。本機第 773 批提交 `340243b2` 的備份還原與 399 個公開專案檔逐檔一致。
+
+## 第772批　ClassicaLoid 第二期片頭及片尾
+
+- NHK、Bandai Namco Pictures 製作，NHK Eテレ 週六 17:35 JST。第 1–13 話於 2017 秋，第 14–25 話於 2018 冬。兩季都可從海報牆及季度 API 找到。2017 秋現有 51 部，2018 冬現有 69 部；季度名冊與歌曲繼續對帳。
+- 新增 25 個用途，含第 2–25 話片頭和逐話第 1–24 話片尾。首話無片頭，終回逐話表未列歌曲片尾。第 14、20 話〈GOING SWEET HOME〉共歌曲 ID；第一期曾使用的歌曲保留可供較舊季度沿用的歌曲 ID。
+- SUNRISE Music 第一、二期 CD 曲序、伴奏、全長、原聲 TV Size 與當年日本平台 90 秒入口分開保存。內置瀏覽器開啟 BN Pictures 無字幕片尾集，核對簡介及權利方各角色串流索引。逐話位置另外採原播逐話表和發行方資料。Apple Music 原唱與伴奏已核對台灣、日本可用曲目；香港區查不到同一套合輯及抽核指定曲目。Spotify 保存唱片方的專輯入口，香港播放狀態待地區證據。
+- 〈小犬のカーニバル〉保存動畫的全長、90 秒與伴奏，及 Universal 2023 年收錄的 EHAMIC、仙台菲爾室內編制版。劇中曲分集、重播版本及首尾聲軌差異繼續以掛字、正版原片和唱片資料核對。
+- 公開用途 ID：`classicaloid-2-op-1`、`classicaloid-2-ed-1`、`classicaloid-2-ed-2`、`classicaloid-2-ed-3`、`classicaloid-2-ed-4`、`classicaloid-2-ed-5`、`classicaloid-2-ed-6`、`classicaloid-2-ed-7`、`classicaloid-2-ed-8`、`classicaloid-2-ed-9`、`classicaloid-2-ed-10`、`classicaloid-2-ed-11`、`classicaloid-2-ed-12`、`classicaloid-2-ed-13`、`classicaloid-2-ed-14`、`classicaloid-2-ed-15`、`classicaloid-2-ed-16`、`classicaloid-2-ed-17`、`classicaloid-2-ed-18`、`classicaloid-2-ed-19`、`classicaloid-2-ed-20`、`classicaloid-2-ed-21`、`classicaloid-2-ed-22`、`classicaloid-2-ed-23`、`classicaloid-2-ed-24`。
+- 批次驗證及 9 項 E2E 通過；本機驗收公開 JSON、25 個用途錨點、來源、曲序、平台外連、搜尋及跨季度頁面。手機無 JS 海報牆、鍵盤導覽與 YouTube 同意通過。
+
+## 第773批　ClassicaLoid 第二期劇中用曲與香港音源
+
+- 新增 24 個劇中用途，另補 24 個既有片尾的香港 Apple Music 指定曲目。香港發行 ID 與日台數位盤不同，已逐軌比對演出、排序、伴奏及香港供應欄位。該作品現有 49 個用途，其中 47 個有香港正版曲目；相對下輪基線的新增用途仍只計 49 個不重複 ID。
+- 第 13 話依紅白ムジーク合戰與逐話表定位重用曲及〈ぼくフツウ〉。由片尾改作劇中使用的曲目共用歌曲 ID，片尾、舞台及重用段落的剪輯另有續查條件。
+- 〈光の旅人〉和〈But I still love you forever〉採動畫官網與 SUNRISE Music 共同確認的第 24 話，分開全長、伴奏及日本 90 秒版。逐話表另記第 23 話，待正版正片確認是否亦有重用。〈やってらんない気分♪〉的第二期月元しょうこ與第一期佐藤栞兩組人聲分錄，保存同曲與香港指定音源。
+- 終回個別重唱或短段落仍待日語正版終回與掛字；片尾與插曲在同一播放段落的資料不重複計數。2017 秋名冊繼續核對。
+- 新增公開用途 ID：`classicaloid-2-in-1`、`classicaloid-2-in-2`、`classicaloid-2-in-3`、`classicaloid-2-in-4`、`classicaloid-2-in-5`、`classicaloid-2-in-6`、`classicaloid-2-in-7`、`classicaloid-2-in-8`、`classicaloid-2-in-9`、`classicaloid-2-in-10`、`classicaloid-2-in-11`、`classicaloid-2-in-12`、`classicaloid-2-in-13`、`classicaloid-2-in-14`、`classicaloid-2-in-15`、`classicaloid-2-in-16`、`classicaloid-2-in-17`、`classicaloid-2-in-18`、`classicaloid-2-in-19`、`classicaloid-2-in-20`、`classicaloid-2-in-21`、`classicaloid-2-in-22`、`classicaloid-2-in-23`、`classicaloid-2-in-24`。
+- 更新公開用途 ID：`classicaloid-2-ed-1`、`classicaloid-2-ed-2`、`classicaloid-2-ed-3`、`classicaloid-2-ed-4`、`classicaloid-2-ed-5`、`classicaloid-2-ed-6`、`classicaloid-2-ed-7`、`classicaloid-2-ed-8`、`classicaloid-2-ed-9`、`classicaloid-2-ed-10`、`classicaloid-2-ed-11`、`classicaloid-2-ed-12`、`classicaloid-2-ed-13`、`classicaloid-2-ed-14`、`classicaloid-2-ed-15`、`classicaloid-2-ed-16`、`classicaloid-2-ed-17`、`classicaloid-2-ed-18`、`classicaloid-2-ed-19`、`classicaloid-2-ed-20`、`classicaloid-2-ed-21`、`classicaloid-2-ed-22`、`classicaloid-2-ed-23`、`classicaloid-2-ed-24`。
+- 本機批次與 9 項 E2E 通過；公開 JSON、49 個錨點、來源、香港曲目、搜尋、兩季入口、無 JS 海報牆與鍵盤導覽均已驗收。
+
+## 第774批　DYNAMIC CHORD 日本 TV 逐話歌曲
+
+- 2026-12-04，本機新增 `dynamic-chord` 共 24 個用途，含 1 首片頭、4 個輪替片尾及 19 個劇中曲用途。公開 ID 為 `dynamic-chord-op-1`、`dynamic-chord-ed-1` 至 `ed-4`、`dynamic-chord-in-1` 至 `in-19`。21 個歌曲 ID、38 個錄音 ID、37 個發行 ID、7 個官方影片 ID。2017 秋公開名冊現有 52 部。
+- 核對 TBS 正片全 12 話的首播編成。名目週四深夜 25:58 為週五 01:58 JST，終回延至 02:08。首話ニコニコ動画與 Amazon ビデオ在同日 06:00 配信。第 10、11 話重用前三首片尾作劇中曲，保留獨立用途及共同歌曲、錄音 ID。終回四首劇中曲對應 `COCX-40237` 第 2–5 軌。第 11 話 TBS 公開頁以內置瀏覽器核對文字歌單。
+- 核對官方唱片初回、通常盤及原聲帶的日本下載版，沿用同一首歌下的歌唱、伴奏與發行曲序。四首劇中曲已核對香港 Apple Music；〈this song is dedicated to you.〉的香港／台灣／日本 Apple Music 及日本 AWA 連到紀錄 CD 的短現場版，並保存新舊唱片的歌唱版和伴奏。
+- TBS 第 1 話〈silent sun〉作曲署 TOKIHARU，原權利方為 YUU。待第 1 話原片歌曲掛字、播出 cue sheet 或勘誤，釐清實際錄音與署名。第 3 話未取得具名劇中曲證據；各常規片頭／片尾的實播剪輯與單曲母帶仍待比對。日本コロムビア五張電視相關發行的香港及台灣平台曲目待取得當地目錄或權利方上架公告。
+- `npm run verify:batch` 通過 28 個測試、Astro 靜態建置、公開邊界及統計更新；9 個 E2E 通過。另檢查全部 24 筆 JSON 與實際頁面錨點、終回曲序、香港錄音連結、歌曲搜尋及 2017 秋手機無 JavaScript 海報牆、鍵盤導覽和 YouTube 同意。相對正式基線新增 73 個用途，無移除或重編號；集中發布尚未達門檻。
+
+## 第775批　動畫同好會、URAHARA、Dies irae 兩段及ドリフェス！Ｒ
+
+- 2026-12-04，本機新增 36 個用途。《動畫同好會》`animegataris`，`op-1`、`ed-1–2`、`in-1–5`；《URAHARA》`urahara-op-1`、`urahara-ed-1`；《Dies irae》`dies-irae-op-1`、`ed-1–2`，以及續篇 `dies-irae-to-the-ring-reincarnation-op-1`、`ed-1`；《ドリフェス！Ｒ》`dream-festival-r`，`op-1`、`ed-1–5`、`in-1–15`。2017 秋有 56 部，2018 夏有 84 部。
+- 《動畫同好會》TV 版為日本 WAO World 與日本權利方參與的日中共同製作。第 12 話把片頭曲用於片尾，第 8 話學生會演出另存同歌版本。香港區核對 GATALIS 四種音源及 AZLiGHTZ 曲目。GATALIS 實體為 11 月 22 日，Apple 保留年份精度；第 8 話完整片尾排列、〈鼓動、カタルシス〉原聲特典曲序待原片或唱片第一方曲表。
+- 《URAHARA》為白組、EMT 共同製作，東京地上波與日本先行、海外配信分開。片頭日本 Apple Music 有歌唱與伴奏，片尾香港 Apple Music 有歌唱、伴奏，日版動畫盤另含 TV Size。《Dies irae》分開 2017 秋第 0–11 話與 2018 夏 AT-X 續篇。第 0 話片尾與常規片頭共用〈Kadenz〉，保存港澳台正版作品頁、香港音源、日本 A／B 下載版。AT-X 與 AbemaTV 的剪輯及第 17 話歌曲位置待原片比對。
+- 《ドリフェス！Ｒ》拆開 8 月先行配信與 10 月東京地上波。〈ALL FOR SMILE!〉四組輪替片尾及兩個劇中用途共用一個歌曲 ID，保留單曲各演唱編成。劇中曲保留適用專輯、短版與各自演唱名義。第 12 話〈2032〉實用版本及〈Whole New World〉是否再現待授權原片掛字，唱片授權方的香港曲目仍待核實。
+- `npm run verify:batch` 通過 28 個測試、Astro 靜態建置、公開邊界及統計更新；9 個 E2E 通過。另逐筆核對 36 個 JSON 與網頁錨點、各區音源、搜尋、兩季手機無 JavaScript 海報牆、鍵盤與 YouTube 同意。與第 771 批正式 CI 產物比較，第 772–775 批七個作品頁共 109 個新用途，原有用途 ID 保存，達集中發布門檻。
