@@ -1,3 +1,11 @@
+import { senkiZesshouSymphogearAxz } from "@/data/curated-seeds/2017/senki-zesshou-symphogear-axz";
+import { dive2017 } from "@/data/curated-seeds/2017/dive-2017";
+import { tenshiNo3p } from "@/data/curated-seeds/2017/tenshi-no-3p";
+import { hitorijimeMyHero } from "@/data/curated-seeds/2017/hitorijime-my-hero";
+import { hinalogicFromLuckAndLogic } from "@/data/curated-seeds/2017/hinalogic-from-luck-and-logic";
+import { actionHeroineCheerFruits } from "@/data/curated-seeds/2017/action-heroine-cheer-fruits";
+import { jigokuShoujoYoiNoTogi } from "@/data/curated-seeds/2017/jigoku-shoujo-yoi-no-togi";
+import { hajimeteNoGal } from "@/data/curated-seeds/2017/hajimete-no-gal";
 import { eighteenIf } from "@/data/curated-seeds/2017/18if";
 import { nanamaruSanbatsu } from "@/data/curated-seeds/2017/nanamaru-sanbatsu";
 import { vaticanKisekiChousakan } from "@/data/curated-seeds/2017/vatican-kiseki-chousakan";
@@ -51,4 +59,12 @@ export const curated2017SummerSeeds: readonly CuratedAnimeSeed[] = [
   nanamaruSanbatsu,
   vaticanKisekiChousakan,
   konbiniKareshi,
+  actionHeroineCheerFruits,
+  jigokuShoujoYoiNoTogi,
+  hajimeteNoGal,
+  tenshiNo3p,
+  hitorijimeMyHero,
+  hinalogicFromLuckAndLogic,
+  senkiZesshouSymphogearAxz,
+  dive2017,
 ];
