@@ -4,9 +4,10 @@ import { buildAnimeSearchText, buildThemeSearchText, matchesCatalogSearchTokens,
 import { creditRoleLabel } from "@/utils/theme";
 
 function compactSearchText(normalized: string): string {
-  // Search matches individual space-delimited tokens, including substrings.
-  // Repeated words contribute no additional matches or routing features.
-  return [...new Set(normalized.split(" "))].join(" ");
+  // Queries match within space-delimited words. A word already covered by a
+  // longer word in this field contributes no additional matches or routing features.
+  const words = [...new Set(normalized.split(" "))];
+  return words.filter((word) => !words.some((other) => other.length > word.length && other.includes(word))).join(" ");
 }
 
 export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
@@ -20,7 +21,7 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
     editorialWeekday: anime.editorialWeekday,
     season,
     seasons,
-    searchText: normalizeCatalogSearchText(seasons.map((membership) => buildAnimeSearchText(anime, membership)).join(" ")),
+    searchText: compactSearchText(normalizeCatalogSearchText(seasons.map((membership) => buildAnimeSearchText(anime, membership)).join(" "))),
     themes: anime.themes.map((theme) => ({
       id: theme.id,
       ...(theme.seasonIds ? { seasonIds: theme.seasonIds } : {}),

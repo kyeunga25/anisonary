@@ -607,5 +607,491 @@ export const curated2017SpringThemeVideos = {
       "embeddable": false,
       "embedAvailability": "unknown"
     }
+  ],
+  "21830:OP:1": [
+    {
+      "youtubeVideoId": "9UN15OgcXno",
+      "title": "解読不能｜官方 MV",
+      "channelName": "まふまふちゃんねる",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "rKXiea-9uB4",
+      "title": "解読不能｜動畫官方片頭影像",
+      "channelName": "NBCUniversal Anime/Music",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21830:ED:1": [
+    {
+      "youtubeVideoId": "RAModOkm_WI",
+      "title": "光のはじまり｜南條愛乃官方完整 MV",
+      "channelName": "南條愛乃 Official YouTube Channel",
+      "type": "full_music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21865:OP:1": [
+    {
+      "youtubeVideoId": "RU_smg_JdVg",
+      "title": "ラブって♡ジュエリー♪えんじぇる☆ブレイク!!｜官方主題歌 PV",
+      "channelName": "KADOKAWAanime",
+      "type": "pv",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21860:OP:1": [
+    {
+      "youtubeVideoId": "94W5nENM0iM",
+      "title": "DEAREST DROP｜田所あずさ官方 MV",
+      "channelName": "Lantis Channel",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21860:OP:2": [
+    {
+      "youtubeVideoId": "dKStPAmch8E",
+      "title": "Scarborough Fair｜山田タマル官方影片",
+      "channelName": "山田タマル / Yamadatamaru",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21860:ED:1": [
+    {
+      "youtubeVideoId": "qk0L3P3hSv4",
+      "title": "フロム｜TRUE 官方完整 MV",
+      "channelName": "TRUE Official Channel",
+      "type": "full_music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21851:OP:1": [
+    {
+      "youtubeVideoId": "0KE_tvC0Atk",
+      "title": "Shocking Blue｜日本 Columbia 官方 MV",
+      "channelName": "日本コロムビア 公式YouTubeチャンネル",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21851:ED:1": [
+    {
+      "youtubeVideoId": "b2_PdhvxjYg",
+      "title": "DECIDE｜日本 Columbia 官方試聽",
+      "channelName": "日本コロムビア 公式YouTubeチャンネル",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97682:OP:1": [
+    {
+      "youtubeVideoId": "T4uYb3D3WeA",
+      "title": "発見者はワタシ｜Lantis 官方 MV",
+      "channelName": "Lantis Channel",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "87517:OP:1": [
+    {
+      "youtubeVideoId": "y1HqM6sTjLg",
+      "title": "あ・え・い・う・え・お・あお!!｜KADOKAWA 官方試聽",
+      "channelName": "KADOKAWAanime",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "87517:ED:1": [
+    {
+      "youtubeVideoId": "eFGqCO1tnRM",
+      "title": "かーてんこーる!!!!!｜KADOKAWA 官方試聽",
+      "channelName": "KADOKAWAanime",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97983:OP:1": [
+    {
+      "youtubeVideoId": "EJ6nbL0ZwUU",
+      "title": "フローリア -TVアニメサイズ-｜作品官方推薦 MV",
+      "channelName": "佐香智久",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "natsume-yuujinchou-roku-op-1-song-tv"
+    }
+  ],
+  "97983:ED:1": [
+    {
+      "youtubeVideoId": "YvlA5XBuXYA",
+      "title": "きみのうた｜Sony Music 官方片尾 MV",
+      "channelName": "安田レイ Official YouTube Channel",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97642:OP:1": [
+    {
+      "youtubeVideoId": "M5_GAffDW2k",
+      "title": "成るがまま騒ぐまま｜milktub 官方 MV",
+      "channelName": "Lantis Channel",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "9M45V4QHBEA",
+      "title": "成るがまま騒ぐまま｜動畫主題特別編集",
+      "channelName": "有頂天家族",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97642:ED:1": [
+    {
+      "youtubeVideoId": "wgvR_Tc6kUY",
+      "title": "ムーンリバー｜fhána 官方 MV",
+      "channelName": "Lantis Channel",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "GYZOs_qqo_c",
+      "title": "ムーンリバー｜動畫主題特別編集",
+      "channelName": "有頂天家族",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97820:OP:1": [
+    {
+      "youtubeVideoId": "wqmlaIOH6dg",
+      "title": "SHOW MUST GO ON!!｜本季官方片頭",
+      "channelName": "NBCUniversal Anime/Music",
+      "type": "creditless_op",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97820:ED:1": [
+    {
+      "youtubeVideoId": "jvr2lBCKxH0",
+      "title": "Gift｜team鳳 官方片尾",
+      "channelName": "NBCUniversal Anime/Music",
+      "type": "creditless_ed",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97820:ED:2": [
+    {
+      "youtubeVideoId": "m_YYjM7xzuE",
+      "title": "☆☆永遠★STAGE☆☆｜第 12 幕官方片尾",
+      "channelName": "NBCUniversal Anime/Music",
+      "type": "creditless_ed",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97625:OP:1": [
+    {
+      "youtubeVideoId": "xWUPHH8Hr60",
+      "title": "METAMORISER｜官方 MV",
+      "channelName": "ponycanyon",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97625:ED:1": [
+    {
+      "youtubeVideoId": "9cXNdBuPoNw",
+      "title": "I4U｜Pony Canyon 短版 MV",
+      "channelName": "ぽにきゃん-Anime PONY CANYON",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97643:OP:1": [
+    {
+      "youtubeVideoId": "CVNy1p3CrVM",
+      "title": "サクリファイス｜9mm Parabellum Bullet 官方 MV",
+      "channelName": "9mm Parabellum Bullet",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97643:ED:1": [
+    {
+      "youtubeVideoId": "nerZBOagcg4",
+      "title": "一切は物語｜唱片公司官方 TV SPOT",
+      "channelName": "NBCUniversal Anime/Music",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "0PEcDpQ7sl8",
+      "title": "一切は物語｜唱片公司原唱音源",
+      "channelName": "南條愛乃 Official YouTube Channel",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "berserk-2017-ed-1-song-original"
+    },
+    {
+      "youtubeVideoId": "j3Il1Lr2xhY",
+      "title": "一切は物語｜唱片公司伴奏音源",
+      "channelName": "南條愛乃 Official YouTube Channel",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "berserk-2017-ed-1-song-instrumental"
+    }
+  ],
+  "97643:IN:1": [
+    {
+      "youtubeVideoId": "fCnqcpE4ugI",
+      "title": "Ash Crow｜平沢進官方原聲集試聽合輯",
+      "channelName": "hirasawasusumu",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97643:IN:2": [
+    {
+      "youtubeVideoId": "fCnqcpE4ugI",
+      "title": "Ash Crow｜平沢進官方原聲集試聽合輯",
+      "channelName": "hirasawasusumu",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "98239:OP:1": [
+    {
+      "youtubeVideoId": "CicnGW43Ukw",
+      "title": "Don't｜日本コロムビア官方 MV",
+      "channelName": "日本コロムビア 公式YouTubeチャンネル",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "87500:OP:1": [
+    {
+      "youtubeVideoId": "05pZyP5izCk",
+      "title": "Running High｜Pony Canyon 官方試聽 PV",
+      "channelName": "ぽにきゃん-Anime PONY CANYON",
+      "type": "pv",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "ZTA5ndE35J4",
+      "title": "Running High｜Pony Canyon 官方完整版 MV",
+      "channelName": "ぽにきゃん-Anime PONY CANYON",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "87500:ED:1": [
+    {
+      "youtubeVideoId": "gjGLzIH_-8M",
+      "title": "お江戸-O・EDO-｜唱片公司短版 MV",
+      "channelName": "ぽにきゃん-Anime PONY CANYON",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21773:OP:1": [
+    {
+      "youtubeVideoId": "rKhgZ4a0JZ0",
+      "title": "ハイスクール [ANIME SIDE] -Bootleg-｜Warner 官方試聽",
+      "channelName": "ワーナー ブラザース 公式チャンネル",
+      "type": "official_audio",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21773:IN:3": [
+    {
+      "youtubeVideoId": "iZBfElcHlHY",
+      "title": "スパイラル｜Warner 官方試聽或單曲廣告",
+      "channelName": "ワーナー ブラザース 公式チャンネル",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21773:IN:4": [
+    {
+      "youtubeVideoId": "paS5J8hyAYc",
+      "title": "ウェンズデイビューティー｜Warner 官方試聽或單曲廣告",
+      "channelName": "ワーナー ブラザース 公式チャンネル",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "21773:IN:5": [
+    {
+      "youtubeVideoId": "EZjEsUcnRj8",
+      "title": "カナリヤ｜Warner 官方錄音試聽（2017-09-30 現場）",
+      "channelName": "ワーナー ブラザース 公式チャンネル",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "fukumenkei-noise-in-5-song-live-2017-09-30"
+    }
+  ],
+  "21773:IN:7": [
+    {
+      "youtubeVideoId": "QAp1Svom3Lw",
+      "title": "ノイズ｜Warner 官方試聽或單曲廣告",
+      "channelName": "ワーナー ブラザース 公式チャンネル",
+      "type": "other",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "98077:OP:1": [
+    {
+      "youtubeVideoId": "AX0zP9oMeHQ",
+      "title": "ワチャ-ガチャ！｜唱片公司正式音源",
+      "channelName": "SUPER DRAGON OFFICIAL",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "drive-head-kidou-kyuukyuu-keisatsu-op-1-song-original"
+    },
+    {
+      "youtubeVideoId": "xCq9HGs-FuI",
+      "title": "ワチャ-ガチャ！ (Remix Ver.)｜SDR 正式音源",
+      "channelName": "SUPER DRAGON OFFICIAL",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "drive-head-kidou-kyuukyuu-keisatsu-op-1-song-remix"
+    }
+  ],
+  "98077:OP:2": [
+    {
+      "youtubeVideoId": "_0r2TiGKzTA",
+      "title": "ヘルプ ユー｜藝人官方 MV",
+      "channelName": "ONE N' ONLY TV",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "98077:ED:2": [
+    {
+      "youtubeVideoId": "_MDItCfU1AU",
+      "title": "あやまリズム｜藝人官方 MV",
+      "channelName": "Sakurashimeji",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "98077:ED:3": [
+    {
+      "youtubeVideoId": "sfqt2nhARcM",
+      "title": "マイ・フレンド｜藝人官方 MV",
+      "channelName": "ONE N' ONLY TV",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "Qc37udVCuCI",
+      "title": "マイ・フレンド｜藝人官方 60 秒廣告",
+      "channelName": "ONE N' ONLY TV",
+      "type": "pv",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "98751:ED:1": [
+    {
+      "youtubeVideoId": "PN6faEJfji4",
+      "title": "ぴょんぴょんぷにょぷにょのうた｜朝花美穂新錄版映像",
+      "channelName": "徳間ジャパン 演歌・歌謡曲チャンネル",
+      "type": "official_audio",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "pyon-pyon-punyo-punyo-no-uta-song-asaka-miho-cover"
+    }
   ]
 } satisfies CuratedThemeVideoOverrideMap;

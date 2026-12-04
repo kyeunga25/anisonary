@@ -6,6 +6,7 @@ import { curatedAnimeSeeds } from "@/data/curated-seeds";
 import { loadCatalogSearchData } from "@/data/page-data";
 import { publicJsonResponse } from "@/data/public-api-assets";
 import { buildCatalogSearchIndex, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
+import { buildAnimeSearchText, buildThemeSearchText } from "@/utils/catalog-search";
 import { groupAnimeForBrowse } from "@/utils/anime-browse";
 import { groupCatalogYears } from "@/utils/catalog-directory";
 import { getPlaylistRows, playlistRowHref, playlistSeasonLabel } from "@/utils/song-playlist";
@@ -118,6 +119,21 @@ it("keeps the whole reviewed catalogue consistent across seasons, details, sourc
   for (const season of curatedSeasonDetails) {
     const cards = groupAnimeForBrowse(season.anime).flatMap((group) => group.cards);
     expect(cards.map(({ anime }) => anime.slug).sort(), season.id).toEqual(season.anime.map((anime) => anime.slug).sort());
+  }
+  // Every original word remains searchable, including all of its substrings.
+  for (const [position, entry] of search.entries.entries()) {
+    const work = index[position]!;
+    const originalFields = [
+      entry.seasons.map((season) => buildAnimeSearchText(entry.anime, season)).join(" "),
+      ...entry.anime.themes.map(buildThemeSearchText)
+    ];
+    const indexedFields = [work.searchText, ...work.themes.map((theme) => theme.searchText)];
+    for (const [field, original] of originalFields.entries()) {
+      const indexed = indexedFields[field]!;
+      const dropped = original.split(" ").find((word) => !indexed.includes(word));
+      const introduced = indexed.split(" ").find((word) => !original.includes(word));
+      expect(dropped ?? introduced, work.slug).toBeUndefined();
+    }
   }
   const serialized = serializeCatalogSearchIndex(index);
   expect(JSON.parse(serialized)).toHaveLength(anime.size);
