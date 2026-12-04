@@ -1,4 +1,17 @@
 import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
+import { tsukiproTheAnimation } from "@/data/curated-seeds/2017/tsukipro-the-animation";
+import { infiniTForce } from "@/data/curated-seeds/2017/infini-t-force";
+import { loveLiveSunshineSecondSeason } from "@/data/curated-seeds/2017/love-live-sunshine-2nd-season";
+import { idolmasterSideM } from "@/data/curated-seeds/2017/idolmaster-sidem";
+import { sengokuNightBlood } from "@/data/curated-seeds/2017/sengoku-night-blood";
+import { codeRealizeSouseiNoHimegimi } from "@/data/curated-seeds/2017/code-realize-sousei-no-himegimi";
+import { ballroomEYoukoso } from "@/data/curated-seeds/2017/ballroom-e-youkoso";
+import { youkaiApartment } from "@/data/curated-seeds/2017/youkai-apartment-no-yuuga-na-nichijou";
+import { ousamaGameTheAnimation } from "@/data/curated-seeds/2017/ousama-game-the-animation";
+import { uqHolder } from "@/data/curated-seeds/2017/uq-holder-mahou-sensei-negima-2";
+import { garoVanishingLine } from "@/data/curated-seeds/2017/garo-vanishing-line";
+import { shokugekiNoSoumaSanNoSara } from "@/data/curated-seeds/2017/shokugeki-no-souma-san-no-sara";
+import { gintamaPororiHen } from "@/data/curated-seeds/2017/gintama-porori-hen";
 import { hoozukiNoReitetsu2 } from "@/data/curated-seeds/2017/hoozuki-no-reitetsu-2";
 import { twoCar } from "@/data/curated-seeds/2017/two-car";
 import { imoutoSaeIrebaIi } from "@/data/curated-seeds/2017/imouto-sae-ireba-ii";
@@ -67,4 +80,17 @@ export const curated2017FallSeeds: CuratedAnimeSeed[] = [
   imoutoSaeIrebaIi,
   twoCar,
   hoozukiNoReitetsu2,
+  gintamaPororiHen,
+  shokugekiNoSoumaSanNoSara,
+  garoVanishingLine,
+  uqHolder,
+  ousamaGameTheAnimation,
+  youkaiApartment,
+  ballroomEYoukoso,
+  codeRealizeSouseiNoHimegimi,
+  sengokuNightBlood,
+  idolmasterSideM,
+  loveLiveSunshineSecondSeason,
+  infiniTForce,
+  tsukiproTheAnimation,
 ];
