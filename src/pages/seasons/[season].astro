@@ -54,7 +54,7 @@ const otherAnime = index.filter((anime) => !songAnime.has(anime.slug));
       <a href="/catalog/">其他年份</a>
     </nav>
     <SeasonViewNav season={season} current="songs" />
-    <SongPlaylist index={index} manifest={manifest} mode="season" initialSeason={season} initialSort="anime" />
+    <SongPlaylist index={index} manifest={manifest} mode="season" initialSeason={season} seasonAnime={season.anime} initialSort="anime" />
     {otherAnime.length > 0 && <section class="season-other" aria-labelledby="other-anime-title">
       <h2 id="other-anime-title">其他已收錄動畫</h2><p>以下作品尚未列出本季已確認的歌曲用途；可進入作品頁查看全部已收錄歌曲、狀態與來源。</p>
       <ul>{otherAnime.map((anime) => <li><a href={`/anime/${anime.slug}/`}><strong>{anime.titleZhHant ?? anime.titleJa}</strong><small>{anime.availability === "not_used" ? "不設獨立 OP／ED" : anime.themes.length ? "本季歌曲用途待核對" : "主題曲資料待補充"}</small><span aria-hidden="true">→</span></a></li>)}</ul>

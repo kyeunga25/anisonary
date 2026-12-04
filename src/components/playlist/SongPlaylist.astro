@@ -3,7 +3,7 @@ import SongRow from "@/components/playlist/SongRow.astro";
 import type { CatalogSearchIndex } from "@/utils/catalog-search-index";
 import { serializeSearchIndexManifest, type SearchIndexManifest } from "@/utils/catalog-search-manifest";
 import { getPlaylistRows, PLAYLIST_PAGE_SIZE, type PlaylistOptions, type PlaylistSort } from "@/utils/song-playlist";
-import type { PublicSeasonSummary } from "@/types/public-api";
+import type { PublicSeasonDetail, PublicSeasonSummary } from "@/types/public-api";
 import { editorialWeekdays } from "@/utils/weekday";
 import "@/styles/playlist.css";
 
@@ -13,20 +13,25 @@ interface Props {
   mode?: "home" | "season" | "library" | "search";
   initialSeason?: PublicSeasonSummary | undefined;
   quickSeasons?: PublicSeasonSummary[];
+  seasonAnime?: PublicSeasonDetail["anime"];
   initialSort?: PlaylistSort;
 }
-const { index, manifest, mode = "library", initialSeason, quickSeasons = [], initialSort = "newest" } = Astro.props;
+const { index, manifest, mode = "library", initialSeason, quickSeasons = [], seasonAnime = [], initialSort = "newest" } = Astro.props;
 const fullFilters = mode === "library" || mode === "search";
 const options: PlaylistOptions = {
   query: "", scope: "all", type: "all", year: initialSeason ? String(initialSeason.year) : "",
   quarter: initialSeason?.quarter ?? "", sort: initialSort, videoOnly: false, weekday: "", includeEmpty: mode === "search"
 };
+const weekdayBySlug = initialSeason && Object.fromEntries(seasonAnime.flatMap((anime) => {
+  const schedule = anime.broadcastBySeason?.[initialSeason.id];
+  return schedule ? [[anime.slug, schedule.editorialWeekday]] : [];
+}));
 const rows = getPlaylistRows(index, options);
 const years = [...new Set(index.flatMap((anime) => anime.seasons.map((season) => season.year)))].sort((a, b) => b - a);
 const initialRows = mode === "season" ? rows : rows.slice(0, PLAYLIST_PAGE_SIZE);
 const animeCount = new Set(rows.map((row) => row.anime.slug)).size;
 ---
-<section class="playlist" data-catalog-search data-playlist-mode={mode} data-initial-year={options.year} data-initial-quarter={options.quarter} data-initial-sort={initialSort} data-initial-total={rows.length} aria-label="歌曲列表">
+<section class="playlist" data-catalog-search data-playlist-mode={mode} data-initial-year={options.year} data-initial-quarter={options.quarter} data-initial-sort={initialSort} data-initial-total={rows.length} data-season-weekdays={weekdayBySlug && Object.keys(weekdayBySlug).length ? JSON.stringify(weekdayBySlug) : undefined} aria-label="歌曲列表">
   {quickSeasons.length > 0 && <nav class="playlist-tabs" aria-label="首頁季度歌單">
     {quickSeasons.map((season) => <a href={`/seasons/${season.id}/`} data-playlist-season={season.id} data-year={season.year} data-quarter={season.quarter} aria-current={season.id === initialSeason?.id ? "true" : undefined}>{season.year} {season.titleZhHant.replace("動畫", "")}</a>)}
     <a href="/songs/">所有季度</a>

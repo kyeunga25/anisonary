@@ -38,3 +38,20 @@ it("keeps TV weekday grouping and the existing unknown-time fallback", () => {
   expect(toAnimeBrowseCard(unknown).category).toBe("unclassified");
   expect(groupAnimeForBrowse([unknown]).map(({ id }) => id)).toEqual(["unscheduled"]);
 });
+
+it("groups a continuing anime by its schedule in the requested quarter", () => {
+  const label = "日本東京電視台週四 18:55 JST。其後在あにてれ配信。";
+  const continuing = {
+    ...base,
+    broadcastLabel: "日本TV 週五 01:58 JST",
+    broadcastBySeason: {
+      "2017-spring": { editorialWeekday: 4, broadcastTimeJst: "18:55", broadcastLabel: label }
+    }
+  };
+  const [spring] = groupAnimeForBrowse([continuing], "2017-spring");
+  expect(spring?.id).toBe("weekday-4");
+  expect(spring?.cards[0]?.broadcastLabel).toBe(label);
+  expect(spring?.cards[0]?.anime.broadcastTimeJst).toBe("18:55");
+  expect(groupAnimeForBrowse([continuing], "2017-summer")[0]?.id).toBe("weekday-5");
+  expect(continuing.editorialWeekday).toBe(5);
+});

@@ -89,4 +89,6 @@ export const curated2018WinterThemeVideos = {
   "98034:IN:2": [{"youtubeVideoId": "5l0VYe3M21k", "title": "エンジェルウインク Official Audio", "channelName": "日本コロムビア", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-studio"}],
   "99148:OP:1": [{"youtubeVideoId": "CBdQJn-4Vv4", "title": "マモリツナグ Music Video（YouTube ver.）", "channelName": "暁月凛", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "99148:ED:1": [{"youtubeVideoId": "H42syQQ9--I", "title": "君 君 君 MUSIC VIDEO", "channelName": "crownrecord", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21175:ED:8": [{"youtubeVideoId": "gqNJvJdTcNI", "title": "井上実優「Boogie Back」Music Video", "channelName": "Victor Entertainment", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21175:ED:9": [{"youtubeVideoId": "abn4S9AMCOc", "title": "遥｜唱片公司正式音源", "channelName": "LACCO TOWER", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "dragon-ball-super-ed-9-song-studio"}],
 } satisfies CuratedThemeVideoOverrideMap;

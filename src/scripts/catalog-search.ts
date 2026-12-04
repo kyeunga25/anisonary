@@ -38,6 +38,8 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
     if (fallback) fallback.hidden = false;
     continue;
   }
+  const weekdayBySlug = root.dataset.seasonWeekdays
+    ? JSON.parse(root.dataset.seasonWeekdays) as Record<string, number> : {};
   const initialRows = Array.from(results.children);
   const initialTotal = Number(root.dataset.initialTotal ?? initialRows.length);
   const initialThemeCount = themeCount?.textContent ?? "0";
@@ -148,7 +150,7 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
       query: input.value, scope: (scope?.value ?? "all") as PlaylistOptions["scope"],
       year: year?.value ?? selectedYear, quarter: quarter?.value ?? selectedQuarter,
       type: type as PlaylistOptions["type"], sort: sort.value as PlaylistOptions["sort"],
-      weekday: weekday?.value ?? "", videoOnly: video?.checked ?? false, includeEmpty: root.dataset.playlistMode === "search"
+      weekday: weekday?.value ?? "", weekdayBySlug, videoOnly: video?.checked ?? false, includeEmpty: root.dataset.playlistMode === "search"
     };
     const initial = !options.query && options.year === initialYear && options.quarter === initialQuarter
       && options.scope === "all" && options.type === "all" && !options.videoOnly && !options.weekday && options.sort === root.dataset.initialSort;

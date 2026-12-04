@@ -286,6 +286,21 @@ function parseAnimeCard(value: unknown): PublicAnimeCard {
   if (editorialWeekday !== undefined) card.editorialWeekday = editorialWeekday;
   if (broadcastTimeJst !== undefined) card.broadcastTimeJst = broadcastTimeJst;
   if (broadcastLabel !== undefined) card.broadcastLabel = broadcastLabel;
+  if (item.broadcastBySeason !== undefined) {
+    const entries = Object.entries(record(item.broadcastBySeason));
+    if (!entries.length || entries.length > 100) invalidContract();
+    card.broadcastBySeason = Object.fromEntries(entries.map(([seasonId, value]) => {
+      if (!seasonIdPattern.test(seasonId)) invalidContract();
+      const schedule = record(value);
+      const broadcastTimeJst = text(schedule.broadcastTimeJst, 5);
+      if (!broadcastTimePattern.test(broadcastTimeJst)) invalidContract();
+      return [seasonId, {
+        editorialWeekday: integer(schedule.editorialWeekday, 1, 7),
+        broadcastTimeJst,
+        broadcastLabel: text(schedule.broadcastLabel, 1_000)
+      }];
+    }));
+  }
   return card;
 }
 

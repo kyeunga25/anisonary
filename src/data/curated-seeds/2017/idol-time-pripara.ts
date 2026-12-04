@@ -10,12 +10,14 @@ export const idolTimePripara: CuratedAnimeSeed = {
   "titleZhHant": "偶像時間星光樂園",
   "seasonIds": [
     "2017-fall",
-    "2018-winter"
+    "2018-winter",
+    "2017-spring",
+    "2017-summer"
   ],
   "startDate": "2017-04-04",
   "editorialWeekday": 2,
   "broadcastTimeJst": "17:55",
-  "broadcastLabel": "Tatsunoko Production 與 DONGWOO A&E 共同製作。日本東京電視台系 2017/4/4 至 2018/3/27 首播，週二常規 17:55 JST，第 39 話 12 月 26 日提早至 17:25。香港翡翠台另以《星光樂園IV》播出。全 51 話。",
+  "broadcastLabel": "Tatsunoko Production 與 DONGWOO A&E 共同製作。日本東京電視台系 2017/4/4 至 2018/3/27 首播，週二常規 17:55 JST，第 39 話 12 月 26 日提早至 17:25。4 月 4 日原播第 1 話自 4 月 14 日由「あにてれ」提供免費播後配信。香港翡翠台另以《星光樂園IV》播出。全 51 話。",
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/anime/ipp/",
   "verifiedAt": "2026-12-04",
   "metadataVerifiedAt": "2026-12-04",
@@ -28,7 +30,11 @@ export const idolTimePripara: CuratedAnimeSeed = {
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201803/21577_201803271755.html",
     "https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E6%99%82%E9%96%93%E6%98%9F%E5%85%89%E6%A8%82%E5%9C%92",
     "https://en.wikipedia.org/wiki/List_of_Idol_Time_PriPara_episodes",
-    "https://img.tvb.com/ti_img/event/static/programmeconnect2020/pdf/file_path_20200527161846000_79568807.pdf"
+    "https://img.tvb.com/ti_img/event/static/programmeconnect2020/pdf/file_path_20200527161846000_79568807.pdf",
+    "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+    "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+    "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+    "https://www.tv-tokyo.co.jp/anime/ipp/streaming/"
   ],
   "metadataSources": [
     {
@@ -92,6 +98,34 @@ export const idolTimePripara: CuratedAnimeSeed = {
       "label": "香港無綫翡翠台｜「星光樂園IV」51 話香港播出預告",
       "role": "localized_cross_check",
       "language": "zh-Hant",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+      "label": "東京電視台｜2017/4/4 第 1 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+      "label": "東京電視台｜第 13、14 話跨季",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+      "label": "東京電視台｜第 25–27 話與換曲前後",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/ipp/streaming/",
+      "label": "東京電視台｜4 月 14 日起登記首集免費播後配信",
+      "role": "first_party",
+      "language": "ja",
       "verifiedAt": "2026-12-04"
     }
   ],
@@ -5297,10 +5331,12 @@ export const idolTimePripara: CuratedAnimeSeed = {
       "titleJa": "チクタク・Magicaる・アイドルタイム！",
       "artistDisplayName": "夢川ゆい（CV：伊達朱里紗）",
       "seasonIds": [
+        "2017-spring",
+        "2017-summer",
         "2017-fall",
         "2018-winter"
       ],
-      "usageLabel": "日本原 TV 插曲。逐話資料列第 1、3、5、6、12、18、20、25、29、31、45 話演出。",
+      "usageLabel": "日本原 TV 第 1、3、5、6、12、18、20、25、29、31、45 話夢川ゆい演出版。",
       "credits": [
         {
           "role": "lyrics",
@@ -5390,6 +5426,34 @@ export const idolTimePripara: CuratedAnimeSeed = {
           "url": "https://itunes.apple.com/lookup?id=1442071544&country=jp",
           "label": "Apple Music 日本｜角色混音 Extended Mix",
           "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+          "label": "東京電視台｜2017 春第 2–11 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+          "label": "逐話對照｜春夏片頭片尾與角色歌",
+          "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-04"
         }
@@ -5576,6 +5640,22 @@ export const idolTimePripara: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1442071544"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-3"
         }
       ],
       "links": [
@@ -5765,10 +5845,12 @@ export const idolTimePripara: CuratedAnimeSeed = {
       "titleJa": "チクタク・Magicaる・アイドルタイム！",
       "artistDisplayName": "ファララ（CV：佐藤あずさ）",
       "seasonIds": [
+        "2017-spring",
+        "2017-summer",
         "2017-fall",
         "2018-winter"
       ],
-      "usageLabel": "日本原 TV 插曲。逐話資料列第 12、14、17、18、19、20、26、28、29、31、37、43–46 話。",
+      "usageLabel": "日本原 TV 第 12、14、17、18、19、20、26、28、29、31、37、43–46 話ファララ演出版。",
       "credits": [
         {
           "role": "lyrics",
@@ -5844,6 +5926,34 @@ export const idolTimePripara: CuratedAnimeSeed = {
           "url": "https://itunes.apple.com/lookup?id=1398686857&country=jp",
           "label": "Apple Music 日本｜曲目、碟次與串流供應",
           "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+          "label": "東京電視台｜2017 春第 2–11 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+          "label": "逐話對照｜春夏片頭片尾與角色歌",
+          "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-04"
         }
@@ -5961,6 +6071,22 @@ export const idolTimePripara: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1398686857"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-4"
         }
       ],
       "links": [
@@ -6402,9 +6528,11 @@ export const idolTimePripara: CuratedAnimeSeed = {
       "titleJa": "Giraギャラティック・タイトロープ",
       "artistDisplayName": "WITH",
       "seasonIds": [
+        "2017-spring",
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本原 TV 插曲。逐話資料列第 1、3、6、7、9、10、12、15、17、19、20、25、27、32、39 話。",
+      "usageLabel": "日本原 TV 第 1、3、6、7、9、10、12、15、17、19、20、25、27、32、39 話 WITH 舞台歌曲。",
       "credits": [
         {
           "role": "lyrics",
@@ -6504,6 +6632,34 @@ export const idolTimePripara: CuratedAnimeSeed = {
           "url": "https://itunes.apple.com/lookup?id=1442071548&country=jp",
           "label": "Apple Music 日本｜角色混音 Extended Mix",
           "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+          "label": "東京電視台｜2017 春第 2–11 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+          "label": "逐話對照｜春夏片頭片尾與角色歌",
+          "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-04"
         }
@@ -6690,6 +6846,22 @@ export const idolTimePripara: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1442071548"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-6"
         }
       ],
       "links": [
@@ -7205,6 +7377,4544 @@ export const idolTimePripara: CuratedAnimeSeed = {
           ],
           "note": "角色音源已按唱片分版，原播以逐話資料與播出表交叉核對。",
           "resumeWhen": "取得有同一角色聲軌的原話片段，查實際使用的商售剪輯。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "idol-time-pripara-op-1",
+      "songId": "idol-time-pripara-op-1-song",
+      "type": "OP",
+      "sequence": 1,
+      "titleJa": "Just be yourself",
+      "artistDisplayName": "わーすた",
+      "seasonIds": [
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "日本原 TV 第 1–26 話片頭。第 1–13 話在春季，第 14–26 話在夏季。另作同期《プリパラ》電影主題歌。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "坂元葉月"
+        },
+        {
+          "role": "vocals",
+          "name": "廣川奈々聖"
+        },
+        {
+          "role": "vocals",
+          "name": "松田美里"
+        },
+        {
+          "role": "vocals",
+          "name": "小玉梨々華"
+        },
+        {
+          "role": "vocals",
+          "name": "三品瑠香"
+        },
+        {
+          "role": "lyrics",
+          "name": "鈴木まなか"
+        },
+        {
+          "role": "composition",
+          "name": "Kon-K"
+        },
+        {
+          "role": "arrangement",
+          "name": "Kon-K"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/news/index_3.html",
+          "label": "東京電視台｜わーすた演唱原播片頭",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://wa-suta.world/discography/detail.php?id=1014810",
+          "label": "わーすた官網｜電影與 TV 主題、同名單曲兩版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=zgDKPrd_m_w",
+          "label": "iDOL Street｜作詞、作曲與正式音源",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.takaratomy-arts.co.jp/company/pdf/R_IPP0304.pdf#page=2",
+          "label": "製作委員會｜片頭、首播日與當期 5 位成員",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+          "label": "東京電視台｜2017/4/4 第 1 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+          "label": "東京電視台｜第 25–27 話與換曲前後",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://mediaarts-db.artmuseums.go.jp/id/C16108",
+          "label": "日本媒體藝術資料庫｜原播片頭、片尾製作署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015737",
+          "label": "avex｜原聲與角色歌、TV 尺寸及無字幕 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1014769",
+          "label": "avex｜電影尺寸作原聲第 15 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015219",
+          "label": "avex｜2017 夏季公演官方 Blu-ray 及 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1223342128&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1223342128&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1223342128&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1502697950&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1502697950&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1502697950&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1223342133&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1223342133&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1223342133&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1I29Px9I0jg",
+          "label": "WASUTA わーすた｜わーすた「Just be yourself」Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/album/704f24d741d80f3c4450",
+          "label": "AWA 日本｜わーすたBEST 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/5151ced0c7832ae94010",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/news/index_3.html",
+            "https://wa-suta.world/discography/detail.php?id=1014810",
+            "https://www.youtube.com/watch?v=zgDKPrd_m_w",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPP0304.pdf#page=2",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-op-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/news/index_3.html",
+            "https://wa-suta.world/discography/detail.php?id=1014810",
+            "https://www.youtube.com/watch?v=zgDKPrd_m_w",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPP0304.pdf#page=2",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-op-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/news/index_3.html",
+            "https://wa-suta.world/discography/detail.php?id=1014810",
+            "https://www.youtube.com/watch?v=zgDKPrd_m_w",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPP0304.pdf#page=2",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wa-suta.world/discography/detail.php?id=1014810"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-op-1-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wa-suta.world/discography/detail.php?id=1014810"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-op-1-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-op-1-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1014769"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-op-1-song-movie"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-op-1-song-live-toyosu-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342128&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1223342127"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342128&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1223342128"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342128&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1223342127"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342128&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1223342128"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342128&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1223342127"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342128&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1223342128"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1502697950&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1502697944"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1502697950&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1502697950"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1502697950&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1502697944"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1502697950&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1502697950"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1502697950&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1502697944"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1502697950&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1502697950"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342133&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1223342127"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342133&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1223342133"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342133&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1223342127"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342133&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1223342133"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342133&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1223342127"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1223342133&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1223342133"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wa-suta.world/discography/detail.php?id=1014810"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "avcd-39354"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wa-suta.world/discography/detail.php?id=1014810"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "avcd-39355-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1014769"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11359"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=1I29Px9I0jg"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "1I29Px9I0jg"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=zgDKPrd_m_w"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "zgDKPrd_m_w"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/704f24d741d80f3c4450",
+            "https://s.awa.fm/track/5151ced0c7832ae94010"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-704f24d741d80f3c4450"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/704f24d741d80f3c4450",
+            "https://s.awa.fm/track/5151ced0c7832ae94010"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/5151ced0c7832ae94010"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyxa-11712"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1223342128",
+          "label": "香港｜Just be yourself",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-studio",
+          "releaseId": "apple-hk-1223342127"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1223342128",
+          "label": "台灣｜Just be yourself",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-studio",
+          "releaseId": "apple-tw-1223342127"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1223342128",
+          "label": "日本｜Just be yourself",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-studio",
+          "releaseId": "apple-jp-1223342127"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1502697950",
+          "label": "香港｜Just be yourself",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-studio",
+          "releaseId": "apple-hk-1502697944"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1502697950",
+          "label": "台灣｜Just be yourself",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-studio",
+          "releaseId": "apple-tw-1502697944"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1502697950",
+          "label": "日本｜Just be yourself",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-studio",
+          "releaseId": "apple-jp-1502697944"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1223342133",
+          "label": "香港｜Just be yourself(Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-instrumental",
+          "releaseId": "apple-hk-1223342127"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1223342133",
+          "label": "台灣｜Just be yourself(Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-instrumental",
+          "releaseId": "apple-tw-1223342127"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1223342133",
+          "label": "日本｜Just be yourself(Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-instrumental",
+          "releaseId": "apple-jp-1223342127"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/5151ced0c7832ae94010",
+          "label": "日本｜Just be yourself",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-op-1-song-studio",
+          "releaseId": "awa-jp-704f24d741d80f3c4450"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "idol-time-pripara-op-1-song-studio",
+          "title": "Just be yourself",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "idol-time-pripara-op-1-song-instrumental",
+          "title": "Just be yourself（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "idol-time-pripara-op-1-song-tv",
+          "title": "Just be yourself -TV size-",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "idol-time-pripara-op-1-song-movie",
+          "title": "Just be yourself（劇場サイズ）",
+          "kind": "vocal",
+          "format": "short"
+        },
+        {
+          "id": "idol-time-pripara-op-1-song-live-toyosu-2017",
+          "title": "Just be yourself（2017 豊洲PIT・夜公演）",
+          "kind": "live",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1223342127",
+          "title": "Just be yourself",
+          "artistDisplayName": "Wasuta",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Just be yourself(Instrumental)",
+              "recordingId": "idol-time-pripara-op-1-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1223342127",
+          "title": "Just be yourself",
+          "artistDisplayName": "Wasuta",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Just be yourself(Instrumental)",
+              "recordingId": "idol-time-pripara-op-1-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1223342127",
+          "title": "Just be yourself",
+          "artistDisplayName": "わーすた",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Just be yourself(Instrumental)",
+              "recordingId": "idol-time-pripara-op-1-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1502697944",
+          "title": "わーすたBEST",
+          "artistDisplayName": "Wasuta",
+          "type": "compilation",
+          "region": "HK",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1502697944",
+          "title": "わーすたBEST",
+          "artistDisplayName": "Wasuta",
+          "type": "compilation",
+          "region": "TW",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1502697944",
+          "title": "わーすたBEST",
+          "artistDisplayName": "わーすた",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "avcd-39354",
+          "title": "Just be yourself",
+          "artistDisplayName": "わーすた",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "日本初回 CD",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Just be yourself（KARAOKE）",
+              "recordingId": "idol-time-pripara-op-1-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AVCD-39354"
+        },
+        {
+          "id": "avcd-39355-b",
+          "title": "Just be yourself",
+          "artistDisplayName": "わーすた",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "日本通常 CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Just be yourself（Instrumental）",
+              "recordingId": "idol-time-pripara-op-1-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AVCD-39355/B"
+        },
+        {
+          "id": "eyca-11674",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本雙碟 CD",
+          "tracks": [
+            {
+              "title": "Just be yourself -TV size-",
+              "recordingId": "idol-time-pripara-op-1-song-tv",
+              "position": 1,
+              "disc": 2
+            }
+          ],
+          "catalogNumber": "EYCA-11674～11675"
+        },
+        {
+          "id": "eyca-11359",
+          "title": "劇場版プリパラ み～んなでかがやけ！キラリン☆スターライブ！ SONG COLLECTION",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Just be yourself（劇場サイズ）",
+              "recordingId": "idol-time-pripara-op-1-song-movie",
+              "position": 15,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11359"
+        },
+        {
+          "id": "awa-jp-704f24d741d80f3c4450",
+          "title": "わーすたBEST",
+          "artistDisplayName": "わーすた",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-studio",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "eyxa-11712",
+          "title": "アイドルタイムプリパラ サマーライブ2017",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-12-08",
+            "precision": "day"
+          },
+          "edition": "日本公演 Blu-ray",
+          "tracks": [
+            {
+              "title": "Just be yourself",
+              "recordingId": "idol-time-pripara-op-1-song-live-toyosu-2017",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYXA-11712"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "platform_availability"
+          ],
+          "note": "香港已核單曲正唱、伴奏與精選。TV 尺寸、電影尺寸與 2017 豊洲公演目前只確認日本媒體商品。",
+          "resumeWhen": "香港區正版平台或權利人釋出這些指定版本時核對其曲位。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "idol-time-pripara-ed-1",
+      "songId": "idol-time-pripara-idol-time-song",
+      "type": "ED",
+      "sequence": 1,
+      "titleJa": "アイドル：タイム!!",
+      "artistDisplayName": "ゆい＆らぁら（伊達朱里紗・茜屋日海夏）",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "日本原 TV 第 1–13 話片尾，由夢川ゆい與真中らぁら合唱。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "伊達朱里紗"
+        },
+        {
+          "role": "vocals",
+          "name": "茜屋日海夏"
+        },
+        {
+          "role": "lyrics",
+          "name": "松井洋平"
+        },
+        {
+          "role": "composition",
+          "name": "原田篤"
+        },
+        {
+          "role": "arrangement",
+          "name": "矢鴇つかさ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+          "label": "東京電視台｜2017/4/4 第 1 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.takaratomy-arts.co.jp/company/pdf/R_IPPokome.pdf#page=3",
+          "label": "製作方｜ゆい＆らぁら原片尾曲與演唱聲優",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1014970",
+          "label": "avex｜EYCA-11459 兩組角色版本及麥克風連動",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+          "label": "avex mu-mo｜日本 CD 七軌完整曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015737",
+          "label": "avex｜原聲與角色歌、TV 尺寸及無字幕 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4541",
+          "label": "日本編成與春夏各組片尾演唱",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://mediaarts-db.artmuseums.go.jp/id/C16108",
+          "label": "日本媒體藝術資料庫｜原播片頭、片尾製作署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/album/36a74f0a26c524d90874",
+          "label": "AWA 日本｜兩組正唱、TV 剪輯、麥克風連動及伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/9d108ca4e98cb86d3499",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/beb124bb40f5e2db2700",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/b3f2fea4e13124099498",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/decf9667b38a32faef02",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/17eaba5fe1064cb71703",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/2a7d7fa2f1ed6262f704",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/a4bd9dba19bf05916a01",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPPokome.pdf#page=3",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://cal.syoboi.jp/tid/4541",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPPokome.pdf#page=3",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://cal.syoboi.jp/tid/4541",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPPokome.pdf#page=3",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://cal.syoboi.jp/tid/4541",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-yui-laala-full"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-solami-full"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-yui-laala-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-solami-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-yui-laala-mic"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-solami-mic"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11459"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/9d108ca4e98cb86d3499"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/9d108ca4e98cb86d3499"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/9d108ca4e98cb86d3499"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/beb124bb40f5e2db2700"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/beb124bb40f5e2db2700"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/beb124bb40f5e2db2700"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/b3f2fea4e13124099498"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/b3f2fea4e13124099498"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/b3f2fea4e13124099498"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/decf9667b38a32faef02"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/decf9667b38a32faef02"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/decf9667b38a32faef02"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/17eaba5fe1064cb71703"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/17eaba5fe1064cb71703"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/17eaba5fe1064cb71703"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/2a7d7fa2f1ed6262f704"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/2a7d7fa2f1ed6262f704"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/2a7d7fa2f1ed6262f704"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/a4bd9dba19bf05916a01"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/a4bd9dba19bf05916a01"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/a4bd9dba19bf05916a01"
+        }
+      ],
+      "links": [
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/9d108ca4e98cb86d3499",
+          "label": "日本｜アイドル：タイム!!",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-yui-laala-full",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/beb124bb40f5e2db2700",
+          "label": "日本｜アイドル：タイム!! -SoLaMi Dressing- Ver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-solami-full",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/b3f2fea4e13124099498",
+          "label": "日本｜アイドル：タイム!! TVサイズ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/decf9667b38a32faef02",
+          "label": "日本｜アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/17eaba5fe1064cb71703",
+          "label": "日本｜アイドル：タイム!! マイク連動ver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-yui-laala-mic",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/2a7d7fa2f1ed6262f704",
+          "label": "日本｜アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-solami-mic",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/a4bd9dba19bf05916a01",
+          "label": "日本｜アイドル：タイム!! inst.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-instrumental",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "idol-time-pripara-idol-time-song-yui-laala-full",
+          "title": "アイドル：タイム!!",
+          "kind": "character",
+          "format": "full",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "伊達朱里紗"
+            },
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-solami-full",
+          "title": "アイドル：タイム!! -SoLaMi Dressing- Ver.",
+          "kind": "character",
+          "format": "full",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            },
+            {
+              "role": "vocals",
+              "name": "芹澤優"
+            },
+            {
+              "role": "vocals",
+              "name": "久保田未夢"
+            },
+            {
+              "role": "vocals",
+              "name": "山北早紀"
+            },
+            {
+              "role": "vocals",
+              "name": "澁谷梓希"
+            },
+            {
+              "role": "vocals",
+              "name": "若井友希"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-yui-laala-tv",
+          "title": "アイドル：タイム!! TVサイズ",
+          "kind": "character",
+          "format": "tv",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "伊達朱里紗"
+            },
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-solami-tv",
+          "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+          "kind": "character",
+          "format": "tv",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            },
+            {
+              "role": "vocals",
+              "name": "芹澤優"
+            },
+            {
+              "role": "vocals",
+              "name": "久保田未夢"
+            },
+            {
+              "role": "vocals",
+              "name": "山北早紀"
+            },
+            {
+              "role": "vocals",
+              "name": "澁谷梓希"
+            },
+            {
+              "role": "vocals",
+              "name": "若井友希"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-yui-laala-mic",
+          "title": "アイドル：タイム!! マイク連動ver.",
+          "kind": "character",
+          "format": "short",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "伊達朱里紗"
+            },
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-solami-mic",
+          "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+          "kind": "character",
+          "format": "short",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            },
+            {
+              "role": "vocals",
+              "name": "芹澤優"
+            },
+            {
+              "role": "vocals",
+              "name": "久保田未夢"
+            },
+            {
+              "role": "vocals",
+              "name": "山北早紀"
+            },
+            {
+              "role": "vocals",
+              "name": "澁谷梓希"
+            },
+            {
+              "role": "vocals",
+              "name": "若井友希"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-instrumental",
+          "title": "アイドル：タイム!! inst.",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11459",
+          "title": "アイドル：タイム!!",
+          "artistDisplayName": "ゆい＆らぁら（伊達朱里紗・茜屋日海夏）",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "アイドル：タイム!!",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-mic",
+              "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-mic",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! inst.",
+              "recordingId": "idol-time-pripara-idol-time-song-instrumental",
+              "position": 7,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11459"
+        },
+        {
+          "id": "eyca-11674",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本雙碟 CD",
+          "tracks": [
+            {
+              "title": "アイドル：タイム!! -TV size-｜ゆい＆らぁら",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+              "position": 4,
+              "disc": 2
+            },
+            {
+              "title": "アイドル：タイム!! -TV size-｜SoLaMi Dressing",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+              "position": 5,
+              "disc": 2
+            }
+          ],
+          "catalogNumber": "EYCA-11674～11675"
+        },
+        {
+          "id": "awa-jp-36a74f0a26c524d90874",
+          "title": "アイドル：タイム!!",
+          "artistDisplayName": "ゆい＆らぁら",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "アイドル：タイム!!",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-mic",
+              "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-mic",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! inst.",
+              "recordingId": "idol-time-pripara-idol-time-song-instrumental",
+              "position": 7,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "platform_availability"
+          ],
+          "note": "七軌日本 AWA 已核，未找到同組香港區正式曲目。",
+          "resumeWhen": "在香港正版平台有此單曲或兩組 TV 尺寸的分區曲位時更新。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "idol-time-pripara-ed-6",
+      "songId": "idol-time-pripara-idol-time-song",
+      "type": "ED",
+      "sequence": 6,
+      "titleJa": "アイドル：タイム!!",
+      "artistDisplayName": "SoLaMi Dressing",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "日本原 TV 第 14–26 話的夏季常規片尾名義是 SoLaMi Dressing。第 25 話另見美咲聲部記載，當話演唱位置及整段名義仍待原片釐清。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "茜屋日海夏"
+        },
+        {
+          "role": "vocals",
+          "name": "芹澤優"
+        },
+        {
+          "role": "vocals",
+          "name": "久保田未夢"
+        },
+        {
+          "role": "vocals",
+          "name": "山北早紀"
+        },
+        {
+          "role": "vocals",
+          "name": "澁谷梓希"
+        },
+        {
+          "role": "vocals",
+          "name": "若井友希"
+        },
+        {
+          "role": "lyrics",
+          "name": "松井洋平"
+        },
+        {
+          "role": "composition",
+          "name": "原田篤"
+        },
+        {
+          "role": "arrangement",
+          "name": "矢鴇つかさ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+          "label": "東京電視台｜2017/4/4 第 1 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.takaratomy-arts.co.jp/company/pdf/R_IPPokome.pdf#page=3",
+          "label": "製作方｜ゆい＆らぁら原片尾曲與演唱聲優",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1014970",
+          "label": "avex｜EYCA-11459 兩組角色版本及麥克風連動",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+          "label": "avex mu-mo｜日本 CD 七軌完整曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015737",
+          "label": "avex｜原聲與角色歌、TV 尺寸及無字幕 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4541",
+          "label": "日本編成與春夏各組片尾演唱",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://mediaarts-db.artmuseums.go.jp/id/C16108",
+          "label": "日本媒體藝術資料庫｜原播片頭、片尾製作署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/album/36a74f0a26c524d90874",
+          "label": "AWA 日本｜兩組正唱、TV 剪輯、麥克風連動及伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+          "label": "東京電視台｜第 25–27 話與換曲前後",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201709/21577_201709191755.html",
+          "label": "東京電視台｜第 25 話日本原播條目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=21784025&workId=21784",
+          "label": "dアニメストア｜第 25 話合法播放入口",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E6%99%82%E9%96%93%E6%98%9F%E5%85%89%E6%A8%82%E5%9C%92",
+          "label": "中文逐話交叉來源｜第 25 話另記美咲演唱",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/9d108ca4e98cb86d3499",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/beb124bb40f5e2db2700",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/b3f2fea4e13124099498",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/decf9667b38a32faef02",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/17eaba5fe1064cb71703",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/2a7d7fa2f1ed6262f704",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://s.awa.fm/track/a4bd9dba19bf05916a01",
+          "label": "AWA 日本｜單曲直接連結",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPPokome.pdf#page=3",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://cal.syoboi.jp/tid/4541",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_6.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.takaratomy-arts.co.jp/company/pdf/R_IPPokome.pdf#page=3",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://cal.syoboi.jp/tid/4541",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-yui-laala-full"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-solami-full"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-yui-laala-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-solami-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-yui-laala-mic"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-solami-mic"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970",
+            "https://s.awa.fm/album/36a74f0a26c524d90874"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1014970"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11459"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11674"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201709/21577_201709191755.html",
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://cal.syoboi.jp/tid/4541"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-ed-6"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-idol-time-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?categ_id=10004&jsiteid=mumo&seq_exhibit_id=197852",
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://mediaarts-db.artmuseums.go.jp/id/C16108"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201709/21577_201709191755.html",
+            "https://animestore.docomo.ne.jp/animestore/ci_pc?partId=21784025&workId=21784",
+            "https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E6%99%82%E9%96%93%E6%98%9F%E5%85%89%E6%A8%82%E5%9C%92"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-ed-6"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/9d108ca4e98cb86d3499"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/9d108ca4e98cb86d3499"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/9d108ca4e98cb86d3499"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/beb124bb40f5e2db2700"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/beb124bb40f5e2db2700"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/beb124bb40f5e2db2700"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/b3f2fea4e13124099498"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/b3f2fea4e13124099498"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/b3f2fea4e13124099498"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/decf9667b38a32faef02"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/decf9667b38a32faef02"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/decf9667b38a32faef02"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/17eaba5fe1064cb71703"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/17eaba5fe1064cb71703"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/17eaba5fe1064cb71703"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/2a7d7fa2f1ed6262f704"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/2a7d7fa2f1ed6262f704"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/2a7d7fa2f1ed6262f704"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/a4bd9dba19bf05916a01"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://s.awa.fm/album/36a74f0a26c524d90874",
+            "https://s.awa.fm/track/a4bd9dba19bf05916a01"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://s.awa.fm/track/a4bd9dba19bf05916a01"
+        }
+      ],
+      "links": [
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/9d108ca4e98cb86d3499",
+          "label": "日本｜アイドル：タイム!!",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-yui-laala-full",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/beb124bb40f5e2db2700",
+          "label": "日本｜アイドル：タイム!! -SoLaMi Dressing- Ver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-solami-full",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/b3f2fea4e13124099498",
+          "label": "日本｜アイドル：タイム!! TVサイズ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/decf9667b38a32faef02",
+          "label": "日本｜アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/17eaba5fe1064cb71703",
+          "label": "日本｜アイドル：タイム!! マイク連動ver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-yui-laala-mic",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/2a7d7fa2f1ed6262f704",
+          "label": "日本｜アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-solami-mic",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        },
+        {
+          "platform": "AWA",
+          "url": "https://s.awa.fm/track/a4bd9dba19bf05916a01",
+          "label": "日本｜アイドル：タイム!! inst.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-idol-time-song-instrumental",
+          "releaseId": "awa-jp-36a74f0a26c524d90874"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "idol-time-pripara-idol-time-song-yui-laala-full",
+          "title": "アイドル：タイム!!",
+          "kind": "character",
+          "format": "full",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "伊達朱里紗"
+            },
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-solami-full",
+          "title": "アイドル：タイム!! -SoLaMi Dressing- Ver.",
+          "kind": "character",
+          "format": "full",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            },
+            {
+              "role": "vocals",
+              "name": "芹澤優"
+            },
+            {
+              "role": "vocals",
+              "name": "久保田未夢"
+            },
+            {
+              "role": "vocals",
+              "name": "山北早紀"
+            },
+            {
+              "role": "vocals",
+              "name": "澁谷梓希"
+            },
+            {
+              "role": "vocals",
+              "name": "若井友希"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-yui-laala-tv",
+          "title": "アイドル：タイム!! TVサイズ",
+          "kind": "character",
+          "format": "tv",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "伊達朱里紗"
+            },
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-solami-tv",
+          "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+          "kind": "character",
+          "format": "tv",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            },
+            {
+              "role": "vocals",
+              "name": "芹澤優"
+            },
+            {
+              "role": "vocals",
+              "name": "久保田未夢"
+            },
+            {
+              "role": "vocals",
+              "name": "山北早紀"
+            },
+            {
+              "role": "vocals",
+              "name": "澁谷梓希"
+            },
+            {
+              "role": "vocals",
+              "name": "若井友希"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-yui-laala-mic",
+          "title": "アイドル：タイム!! マイク連動ver.",
+          "kind": "character",
+          "format": "short",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "伊達朱里紗"
+            },
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-solami-mic",
+          "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+          "kind": "character",
+          "format": "short",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "茜屋日海夏"
+            },
+            {
+              "role": "vocals",
+              "name": "芹澤優"
+            },
+            {
+              "role": "vocals",
+              "name": "久保田未夢"
+            },
+            {
+              "role": "vocals",
+              "name": "山北早紀"
+            },
+            {
+              "role": "vocals",
+              "name": "澁谷梓希"
+            },
+            {
+              "role": "vocals",
+              "name": "若井友希"
+            }
+          ]
+        },
+        {
+          "id": "idol-time-pripara-idol-time-song-instrumental",
+          "title": "アイドル：タイム!! inst.",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11459",
+          "title": "アイドル：タイム!!",
+          "artistDisplayName": "ゆい＆らぁら（伊達朱里紗・茜屋日海夏）",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "アイドル：タイム!!",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-mic",
+              "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-mic",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! inst.",
+              "recordingId": "idol-time-pripara-idol-time-song-instrumental",
+              "position": 7,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11459"
+        },
+        {
+          "id": "eyca-11674",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本雙碟 CD",
+          "tracks": [
+            {
+              "title": "アイドル：タイム!! -TV size-｜ゆい＆らぁら",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+              "position": 4,
+              "disc": 2
+            },
+            {
+              "title": "アイドル：タイム!! -TV size-｜SoLaMi Dressing",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+              "position": 5,
+              "disc": 2
+            }
+          ],
+          "catalogNumber": "EYCA-11674～11675"
+        },
+        {
+          "id": "awa-jp-36a74f0a26c524d90874",
+          "title": "アイドル：タイム!!",
+          "artistDisplayName": "ゆい＆らぁら",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "アイドル：タイム!!",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. TVサイズ",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-tv",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-yui-laala-mic",
+              "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! -SoLaMi Dressing- Ver. マイク連動ver.",
+              "recordingId": "idol-time-pripara-idol-time-song-solami-mic",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "アイドル：タイム!! inst.",
+              "recordingId": "idol-time-pripara-idol-time-song-instrumental",
+              "position": 7,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "basic_evidence",
+            "recording_format"
+          ],
+          "note": "第 25 話作品表確認片尾曲大類，中文交叉來源另記美咲。已發行專輯附第 26 話無字幕，未能用它確認第 25 話正片掛字。",
+          "resumeWhen": "取得第 25 話正版片尾及掛字後，判定美咲所在段落、是否與六人版同播，以及是否有獨立音源。",
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "platform_availability"
+          ],
+          "note": "七軌日本 AWA 已核，未找到同組香港區正式曲目。",
+          "resumeWhen": "在香港正版平台有此單曲或兩組 TV 尺寸的分區曲位時更新。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "idol-time-pripara-in-8",
+      "songId": "kiratto-prichan-brand-new-happiness-song",
+      "type": "IN",
+      "sequence": 8,
+      "titleJa": "ブランニュー・ハピネス！",
+      "artistDisplayName": "ゆい＆らぁら",
+      "seasonIds": [
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "日本原 TV 第 8、9、16、23 話的雙人舞台歌曲。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "伊達朱里紗"
+        },
+        {
+          "role": "vocals",
+          "name": "茜屋日海夏"
+        },
+        {
+          "role": "lyrics",
+          "name": "真崎エリカ"
+        },
+        {
+          "role": "composition",
+          "name": "本多友紀"
+        },
+        {
+          "role": "arrangement",
+          "name": "本多友紀"
+        },
+        {
+          "role": "arrangement",
+          "name": "酒井拓也"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/pripara/news/detail.php?id=1051250",
+          "label": "avex｜ゆめペコ角色演唱、曲序與初回商品",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015737",
+          "label": "avex｜原聲與角色歌、TV 尺寸及無字幕 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+          "label": "東京電視台｜2017 春第 2–11 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+          "label": "東京電視台｜第 25–27 話與換曲前後",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+          "label": "逐話對照｜春夏片頭片尾與角色歌",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003110783/",
+          "label": "CD 出版資料｜角色歌曲詞曲、編曲及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015219",
+          "label": "avex｜2017 夏季公演官方 Blu-ray 及 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1016086",
+          "label": "avex｜ULTRA MEGA MIX 收錄角色歌曲混音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1398686840&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1442071543&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "kiratto-prichan-brand-new-happiness-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "kiratto-prichan-brand-new-happiness-song-character-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "kiratto-prichan-brand-new-happiness-song-live-toyosu-2017"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1016086"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "kiratto-prichan-brand-new-happiness-song-dj-boss-hard-trance-extended"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11461"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyxa-11712"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1398686840&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1398686796"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1398686840&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1398686840"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1442071543&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1442071542"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1442071543&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1442071543"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1398686840",
+          "label": "日本｜ブランニュー・ハピネス!",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "kiratto-prichan-brand-new-happiness-song-character-studio",
+          "releaseId": "apple-jp-1398686796"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1442071543",
+          "label": "日本｜ブランニュー・ハピネス!(DJ BOSS Hard Trance Remix (Extended Mix))",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "kiratto-prichan-brand-new-happiness-song-dj-boss-hard-trance-extended",
+          "releaseId": "apple-jp-1442071542"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kiratto-prichan-brand-new-happiness-song-character-studio",
+          "title": "ブランニュー・ハピネス！",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "kiratto-prichan-brand-new-happiness-song-live-toyosu-2017",
+          "title": "ブランニュー・ハピネス！（2017 豊洲PIT・夜公演）",
+          "kind": "live",
+          "format": "unknown"
+        },
+        {
+          "id": "kiratto-prichan-brand-new-happiness-song-dj-boss-hard-trance-extended",
+          "title": "ブランニュー・ハピネス！（DJ BOSS Hard Trance Remix (Extended Mix)）",
+          "kind": "remix",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11461",
+          "title": "アイドルタイムプリパラ♪ソングコレクション ～ゆめペコ～",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ブランニュー・ハピネス！",
+              "recordingId": "kiratto-prichan-brand-new-happiness-song-character-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11461"
+        },
+        {
+          "id": "eyca-11674",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本雙碟 CD",
+          "tracks": [
+            {
+              "title": "ブランニュー・ハピネス！",
+              "recordingId": "kiratto-prichan-brand-new-happiness-song-character-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11674～11675"
+        },
+        {
+          "id": "eyxa-11712",
+          "title": "アイドルタイムプリパラ サマーライブ2017",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-12-08",
+            "precision": "day"
+          },
+          "edition": "日本公演 Blu-ray",
+          "tracks": [
+            {
+              "title": "ブランニュー・ハピネス！",
+              "recordingId": "kiratto-prichan-brand-new-happiness-song-live-toyosu-2017",
+              "position": 10,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYXA-11712"
+        },
+        {
+          "id": "apple-jp-1398686796",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ブランニュー・ハピネス!",
+              "recordingId": "kiratto-prichan-brand-new-happiness-song-character-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1442071542",
+          "title": "アイドルタイムプリパラ ULTRA MEGA MIX COLLECTION (Extended Mix)",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-11-28",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ブランニュー・ハピネス!(DJ BOSS Hard Trance Remix (Extended Mix))",
+              "recordingId": "kiratto-prichan-brand-new-happiness-song-dj-boss-hard-trance-extended",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "有角色版、混音與舞台媒體商品；各話播出聲軌與商品剪輯未逐段比對。",
+          "resumeWhen": "取得當話合法播出版掛字與音軌時核對。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "idol-time-pripara-in-9",
+      "songId": "idol-time-pripara-in-9-song",
+      "type": "IN",
+      "sequence": 9,
+      "titleJa": "あっちゃこっちゃゲーム",
+      "artistDisplayName": "にの（大地葉）",
+      "seasonIds": [
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "日本原 TV 第 10、12、14、18、25 話的虹色にの舞台歌曲。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "大地葉"
+        },
+        {
+          "role": "lyrics",
+          "name": "児玉雨子"
+        },
+        {
+          "role": "composition",
+          "name": "michitomo"
+        },
+        {
+          "role": "arrangement",
+          "name": "かずぼーい"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/pripara/news/detail.php?id=1051250",
+          "label": "avex｜ゆめペコ角色演唱、曲序與初回商品",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015737",
+          "label": "avex｜原聲與角色歌、TV 尺寸及無字幕 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+          "label": "東京電視台｜2017 春第 2–11 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+          "label": "東京電視台｜第 25–27 話與換曲前後",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+          "label": "逐話對照｜春夏片頭片尾與角色歌",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003110783/",
+          "label": "CD 出版資料｜角色歌曲詞曲、編曲及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015219",
+          "label": "avex｜2017 夏季公演官方 Blu-ray 及 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1016086",
+          "label": "avex｜ULTRA MEGA MIX 收錄角色歌曲混音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1398686841&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1442071545&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-9-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-9"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-9-song-character-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-9-song-live-toyosu-2017"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1016086"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-9-song-dj-boss-seb-extended"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11461"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyxa-11712"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1398686841&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1398686796"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1398686841&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1398686841"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1442071545&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1442071542"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1442071545&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1442071545"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1398686841",
+          "label": "日本｜あっちゃこっちゃゲーム",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-in-9-song-character-studio",
+          "releaseId": "apple-jp-1398686796"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1442071545",
+          "label": "日本｜あっちゃこっちゃゲーム(DJ BOSS SEB Remix (Extended Mix))",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-in-9-song-dj-boss-seb-extended",
+          "releaseId": "apple-jp-1442071542"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "idol-time-pripara-in-9-song-character-studio",
+          "title": "あっちゃこっちゃゲーム",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "idol-time-pripara-in-9-song-live-toyosu-2017",
+          "title": "あっちゃこっちゃゲーム（2017 豊洲PIT・夜公演）",
+          "kind": "live",
+          "format": "unknown"
+        },
+        {
+          "id": "idol-time-pripara-in-9-song-dj-boss-seb-extended",
+          "title": "あっちゃこっちゃゲーム（DJ BOSS SEB Remix (Extended Mix)）",
+          "kind": "remix",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11461",
+          "title": "アイドルタイムプリパラ♪ソングコレクション ～ゆめペコ～",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "あっちゃこっちゃゲーム",
+              "recordingId": "idol-time-pripara-in-9-song-character-studio",
+              "position": 3,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11461"
+        },
+        {
+          "id": "eyca-11674",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本雙碟 CD",
+          "tracks": [
+            {
+              "title": "あっちゃこっちゃゲーム",
+              "recordingId": "idol-time-pripara-in-9-song-character-studio",
+              "position": 3,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11674～11675"
+        },
+        {
+          "id": "eyxa-11712",
+          "title": "アイドルタイムプリパラ サマーライブ2017",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-12-08",
+            "precision": "day"
+          },
+          "edition": "日本公演 Blu-ray",
+          "tracks": [
+            {
+              "title": "あっちゃこっちゃゲーム",
+              "recordingId": "idol-time-pripara-in-9-song-live-toyosu-2017",
+              "position": 11,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYXA-11712"
+        },
+        {
+          "id": "apple-jp-1398686796",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "あっちゃこっちゃゲーム",
+              "recordingId": "idol-time-pripara-in-9-song-character-studio",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1442071542",
+          "title": "アイドルタイムプリパラ ULTRA MEGA MIX COLLECTION (Extended Mix)",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-11-28",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "あっちゃこっちゃゲーム(DJ BOSS SEB Remix (Extended Mix))",
+              "recordingId": "idol-time-pripara-in-9-song-dj-boss-seb-extended",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "有角色版、混音與舞台媒體商品；各話播出聲軌與商品剪輯未逐段比對。",
+          "resumeWhen": "取得當話合法播出版掛字與音軌時核對。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "idol-time-pripara-in-10",
+      "songId": "idol-time-pripara-in-10-song",
+      "type": "IN",
+      "sequence": 10,
+      "titleJa": "GOスト♭コースター",
+      "artistDisplayName": "みちる（山田唯菜）",
+      "seasonIds": [
+        "2017-summer",
+        "2017-fall",
+        "2018-winter"
+      ],
+      "usageLabel": "日本原 TV 第 15、16、18、21、25、26、29、35、44 話的幸多みちる舞台歌曲。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "山田唯菜"
+        },
+        {
+          "role": "lyrics",
+          "name": "宮嶋淳子"
+        },
+        {
+          "role": "composition",
+          "name": "松坂康司"
+        },
+        {
+          "role": "arrangement",
+          "name": "酒井拓也"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/pripara/news/detail.php?id=1051250",
+          "label": "avex｜ゆめペコ角色演唱、曲序與初回商品",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015737",
+          "label": "avex｜原聲與角色歌、TV 尺寸及無字幕 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+          "label": "東京電視台｜2017 春第 2–11 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+          "label": "東京電視台｜第 13、14 話跨季",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+          "label": "東京電視台｜第 25–27 話與換曲前後",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/idoltimepuripara",
+          "label": "逐話表｜第 1–26 話及劇中演出",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+          "label": "逐話對照｜春夏片頭片尾與角色歌",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003110783/",
+          "label": "CD 出版資料｜角色歌曲詞曲、編曲及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1015219",
+          "label": "avex｜2017 夏季公演官方 Blu-ray 及 DVD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1016086",
+          "label": "avex｜ULTRA MEGA MIX 收錄角色歌曲混音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1398686844&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1442071546&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-10-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-10"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_5.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_4.html",
+            "https://www.tv-tokyo.co.jp/anime/ipp/episodes/index_3.html",
+            "https://www.mau2.com/anime/idoltimepuripara",
+            "https://oto-atlas.com/ja/works/work-syobocal-4541/",
+            "https://www.yodobashi.com/product/100000009003110783/"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250",
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-10-song-character-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-10-song-live-toyosu-2017"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1016086"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "idol-time-pripara-in-10-song-yco-dance-extended"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/news/detail.php?id=1051250"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11461"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015737"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyca-11674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1015219"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "eyxa-11712"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1398686844&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1398686796"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1398686844&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1398686844"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1442071546&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1442071542"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1442071546&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1442071546"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1398686844",
+          "label": "日本｜GOスト♭コースター",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-in-10-song-character-studio",
+          "releaseId": "apple-jp-1398686796"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1442071546",
+          "label": "日本｜GOスト♭コースター(Y&Co. Dance Mix (Extended Mix))",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "idol-time-pripara-in-10-song-yco-dance-extended",
+          "releaseId": "apple-jp-1442071542"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "idol-time-pripara-in-10-song-character-studio",
+          "title": "GOスト♭コースター",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "idol-time-pripara-in-10-song-live-toyosu-2017",
+          "title": "GOスト♭コースター（2017 豊洲PIT・夜公演）",
+          "kind": "live",
+          "format": "unknown"
+        },
+        {
+          "id": "idol-time-pripara-in-10-song-yco-dance-extended",
+          "title": "GOスト♭コースター（Y&Co. Dance Mix (Extended Mix)）",
+          "kind": "remix",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11461",
+          "title": "アイドルタイムプリパラ♪ソングコレクション ～ゆめペコ～",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-26",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "GOスト♭コースター",
+              "recordingId": "idol-time-pripara-in-10-song-character-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11461"
+        },
+        {
+          "id": "eyca-11674",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本雙碟 CD",
+          "tracks": [
+            {
+              "title": "GOスト♭コースター",
+              "recordingId": "idol-time-pripara-in-10-song-character-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11674～11675"
+        },
+        {
+          "id": "eyxa-11712",
+          "title": "アイドルタイムプリパラ サマーライブ2017",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-12-08",
+            "precision": "day"
+          },
+          "edition": "日本公演 Blu-ray",
+          "tracks": [
+            {
+              "title": "GOスト♭コースター",
+              "recordingId": "idol-time-pripara-in-10-song-live-toyosu-2017",
+              "position": 12,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYXA-11712"
+        },
+        {
+          "id": "apple-jp-1398686796",
+          "title": "アイドルタイムプリパラ☆ミュージックコレクション",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "GOスト♭コースター",
+              "recordingId": "idol-time-pripara-in-10-song-character-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1442071542",
+          "title": "アイドルタイムプリパラ ULTRA MEGA MIX COLLECTION (Extended Mix)",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-11-28",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "GOスト♭コースター(Y&Co. Dance Mix (Extended Mix))",
+              "recordingId": "idol-time-pripara-in-10-song-yco-dance-extended",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "有角色版、混音與舞台媒體商品；各話播出聲軌與商品剪輯未逐段比對。",
+          "resumeWhen": "取得當話合法播出版掛字與音軌時核對。",
           "checkedAt": "2026-12-04"
         }
       ]

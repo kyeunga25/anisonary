@@ -6,6 +6,7 @@ export type PlaylistOptions = CatalogSearchOptions & {
   sort: PlaylistSort;
   videoOnly: boolean;
   weekday: string;
+  weekdayBySlug?: Readonly<Record<string, number>>;
   includeEmpty: boolean;
 };
 export type PlaylistRow = {
@@ -21,7 +22,7 @@ export function getPlaylistRows(index: CatalogSearchIndex, options: PlaylistOpti
     ? (left: PlaylistRow["season"], right: PlaylistRow["season"]) => compareSeasonsNewestFirst(right, left)
     : compareSeasonsNewestFirst;
   const rows = searchCatalog(index, options).flatMap<PlaylistRow>(({ anime, themes, season }) => {
-    if (options.weekday && String(anime.editorialWeekday ?? 0) !== options.weekday) return [];
+    if (options.weekday && String(options.weekdayBySlug?.[anime.slug] ?? anime.editorialWeekday ?? 0) !== options.weekday) return [];
     // A cross-season use appears once, at the first matching quarter in the selected order.
     const memberships = anime.seasons.filter((entry) =>
       (!options.year || String(entry.year) === options.year) && (!options.quarter || entry.quarter === options.quarter)

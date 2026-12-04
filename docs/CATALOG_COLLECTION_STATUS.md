@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 接續日本 TV 季度名冊，補齊長篇續播、原播換曲、特別話及各曲的正版錄音與發行曲序。 |
-| 下批位置 | 第 781 批續核 2017 夏日本 TV，從《動作女英雄 水果啦啦隊》、《地獄少女 宵伽》與《辣妹與我的第一次》起。先核對逐話分唱、回顧錄、原播與特殊話，並追查日本 TV 及香港正式版本。 |
+| 下批位置 | 第 792 批接續 2017 春日本 TV 名冊，先查《阿童木起源》、《正確的卡多》及《快盜天使雙胞胎 BREAK》的原播與逐話歌曲。 |
 | 完成條件 | 各季有來源支持的作品及歌曲用途清單，核對新作、續播與已知輪替；基本資料經公開JSON、頁面及必要檢查驗證，歌單與詳情保持易瀏覽；每筆用途保存現有欄位狀態、未記錄項目及已知續查條件，與完整收齊及來源日期分開。詳細欄位缺少不阻擋基本資料。作品聯集未閉合或仍有必需缺口時不稱整季齊備；兩輪未明欄位保留續查條件；2020–2026基本盤點及缺口對帳完成後，按季度倒序接續2019–2007，再依已登記缺口分階段深化詳細欄位。未解必要缺口仍標示未完成，不宣稱所有動畫種類或詳細資料齊備 |
-| 執行狀態 | 日本 TV 歌曲目錄執行中。第 776–780 批新增 114 個用途、實質更正 2 個既有用途，合計 116 個不重複用途對第 775 批正式基線已通過本機驗證，達集中發布門檻。 |
-| 接續位置 | 最後已驗收正式基線為 `bba016d56e6c1a63c6e5b5a16e629e2105e1f6f7`／[batch775-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch775-japanese-tv)。本機資料驗收到第 780 批。 |
-| 發布提交 | [PR #331](https://github.com/kyeunga25/anisonary/pull/331) 固定候選 `c37b484e`，正式提交 `bba016d5`，正式 Workers 版本 `eb346c04-9bdb-49d7-a80f-41456c2009b9`。 |
+| 執行狀態 | 日本 TV 歌曲目錄執行中。第 785–791 批有 105 個用途差異完成本機驗收，達集中發布門檻。 |
+| 接續位置 | 最後已驗收正式基線為 `e454362f6f97efa6c236066dcf2b6b0086d4001d`／[batch784-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch784-japanese-tv)。本機資料驗收到第 791 批。 |
+| 發布提交 | [PR #333](https://github.com/kyeunga25/anisonary/pull/333) 固定候選 `9ce35604`，正式提交 `e454362f`，正式 Workers 版本 `c17d7466-6797-4fb8-9faf-ec21d764612a`。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -21133,3 +21133,105 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - `vatican-kiseki-chousakan` 新增 `op-1`、`ed-1`。WOWOW 7/7 首播，Abema 7/12 早於 7/14 地上波。核對兩首常規歌、兩張單曲與原聲帶第 2 碟第 17、18 軌的 TV 尺寸。香港供應和特殊話用曲待地區正規服務或原片確認。
 - `konbini-kareshi` 新增 `op-1`、`ed-1`。TBS 首話日曆日期為 7/7，兩份較精確播出紀錄列實際 02:00，通常編成 01:58。片頭有香港原唱、日本下載 TV 剪輯及動畫盤伴奏；片尾核實日本單曲和專輯第 11 軌。香港片尾及獨立 TV 尺寸待錄音標示或授權發行。
 - `npm run verify:batch` 及 9 個 E2E 通過。以實際本機輸出預覽四部動畫、23 個歌曲錨點、公開 JSON、來源、各地唱片版別、手機搜尋、無 JavaScript 海報牆、鍵盤導航及 YouTube 同意。GitHub CI、固定 Workers 預覽及正式站驗收記入集中發布紀錄。
+
+## 第776–780批　集中發布與正式驗收
+
+- 2026-12-04，對照第 775 批已驗收正式 GitHub CI 產物，28 部作品共新增 114 個用途及修正 2 個，原有歌曲用途 URL 保留。《Marvel Future Avengers》另補三季海報牆及日本原播資料。
+- [PR #332](https://github.com/kyeunga25/anisonary/pull/332) 的固定候選 `de73c6d7df5dc9e78481f4c0b10e1b3b3bf93425` 通過 [GitHub CI](https://github.com/kyeunga25/anisonary/actions/runs/47337798114)。Workers 預覽建置 `84c95466-8c43-4234-b494-a213a4fbcf7b`，版本 `6e930464-e22d-49db-b4fe-aad8597d6a2d`。固定預覽 188 條公開路徑逐一符合該 CI 產物；116 個用途錨點、來源與三季海報牆均驗收。
+- [正式 GitHub CI](https://github.com/kyeunga25/anisonary/actions/runs/47339294414) 及同一提交的 Workers 正式建置 `e798951e-7c0a-4c30-87d7-5bea4a117b1a` 通過。正式 CI 產物 `15843867483` 的 SHA-256 為 `8e9432acc5fd507506fd4f62abc3463f6c14792f90f87ce39859ea8765618486`。正式站的 188 條 HTML、公開 JSON、搜尋與資產路徑逐一相符；作品搜尋、錨點、來源、無 JavaScript 海報牆、手機鍵盤、YouTube 連線同意、安全與快取標頭及 404 均通過。發布標籤 [batch780-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch780-japanese-tv) 指向 `31e360a278d6f6c803926367b7f2800d96f334f0`。第 781 批的 26 個新用途累積至下一輪發布。
+
+## 第781批　2017 夏角色分唱、劇中歌與回顧錄
+
+- 2026-12-04，和第 780 批公開 JSON 比對新增 26 個用途、14 首唯一歌曲。2017 夏季海報牆 30 部，作品名冊持續對帳。
+- `action-heroine-cheer-fruits` 新增 `op-1–2`、`ed-1–11`、`in-1–4`。第 1 話片頭及第 2–11 話的常規片頭有正式 TV 剪輯，後者第 12 話改作插曲。〈陽の当たる場所〉第 2–12 話共 11 個分唱用途，合併在同一歌曲；各版實際曲序依日本哥倫比亞逐盤核對，包含第 6 話 Hatsuri、第 7 話 Mikan、日區付費下載與器樂音源。第 4、5 話三首插曲保留已證實的公開、特典版別。首話片尾的曲目和香港音源待授權原片或權利方上架。
+- `jigoku-shoujo-yoi-no-togi` 新增 `op-1`、`ed-1`。登記原播 7/14 24:00 及第 7–12 話回顧錄編成，核對兩首主題歌以及香港原唱、角色分唱、英語版和樂團翻唱。能登麻美子的片尾 full 取自日本雙卷連動特典。第 6 話片尾與劇中結尾的界線、回顧錄舊曲前奏及能登版香港音源待核實。
+- `hajimete-no-gal` 新增 `op-1`、`ed-1–2`、`in-1–4`。AT-X 7/12 日本首播與 7/13 dアニメストア 分開。前九話兩首常規歌與末話片尾換位均有來源。香港可取得兩首 TV 尺寸及選集，原聲帶第 2 碟核對四首劇中歌的器樂軌。角色版錄音發行、剪輯長度及第 9 話〈MC DT a.k.a. 童貞の怨念〉的實際演唱名義待原片或官方曲目確認。
+- `npm run verify:batch` 及 9 個 E2E 通過。三個作品頁、26 個用途錨點、分唱錄音、香港與日本版別、手機搜尋、無 JavaScript 海報牆、鍵盤和 YouTube 同意以本機產物驗收。本批獨立於 PR #332。
+
+## 第782批　2017 夏逐話用曲、角色版本及原聲帶
+
+- 2026-12-04，與第 781 批公開 JSON 比較新增 30 個用途、15 首唯一歌曲、三部作品。2017 夏海報牆共 33 部。相對第 780 批已驗收的正式基線，第 781–782 批累積 56 個新增用途。
+- `tenshi-no-3p` 新增 `op-1`、`ed-1–5`、`in-1–10`。以 Happinet 的原播公告、Lantis 影片標題及簡介、唱片曲目和逐話紀錄交叉核對，包含第 12 話改用片頭曲作片尾、第 1 話〈深海プリズナー〉兩種演唱，以及〈大切がきこえる〉的双龍島、鋼琴、歌聲軟體與單人錄音。日區兩張授權曲集、單曲及付費下載依各版曲序保存。第 9 話〈INNOCENT BLUE〉是否另有獨立插曲段落、第 10 話兩首既有歌曲的實用錄音、第 12 話歌聲軟體鋼琴剪輯，以及〈モノクローム果樹園〉是否有明確原播用途，待授權正片掛字或發行方確認。
+- `hitorijime-my-hero` 新增 `op-1`、`ed-1–7`。AT-X 首播、地上波編成及 dアニメストア／dTV 上架分開。〈ハートシグナル〉保存香港原唱、伴奏、合輯、日本 TV 剪輯及兩組角色翻唱。〈TRUE LOVE〉七個片尾用法共同連結四人合唱、四首角色獨唱、兩首對唱、伴奏及藤井フミヤ原唱，日本各發行版本及曲序獨立。動畫片尾角色版的香港正版目錄與部分逐話錄音剪輯仍待權利方或播放窗口核實。
+- `hinalogic-from-luck-and-logic` 新增 `op-1`、`ed-1–4`、`in-1`。6/24 日本先行串流與 7/1 AT-X 首播分開。〈BUTTERFLY EFFECTOR〉有香港正版串流、日本 CD、原聲 TV 剪輯與官方 MV。另核對第 7 話〈ピラリ音頭〉及第 9、10 話兩個用途共用〈Foreigner Song 〜フォーリナーの唄〜〉。第 6 話可能使用〈Foreigner Song〉、第 12 話片頭位置的不同記錄，以及〈ピラリ音頭〉原聲帶第 1 碟第 25 軌是否為劇中角色版，待授權正片及發行音源對照。
+- `npm run verify:batch` 和 9 個 E2E 通過。三部作品公開 JSON、30 個頁面錨點、來源、跨用途歌曲 ID、香港正版串流、日本 CD 曲序、手機搜尋及無 JavaScript 海報牆以本機產物驗收，並核對鍵盤進入作品與 YouTube 連線前無外部請求。
+
+## 第783批　2017 夏《戰姬絕唱SYMPHOGEAR AXZ》與《跳水男孩》
+
+- 2026-12-04，與第 782 批公開 JSON 對照，新增 29 個用途、22 首唯一歌曲、兩部作品。2017 夏海報牆達 35 部。與第 780 批正式 CI 產物對照，第 781–783 批共 85 個新增用途，既有用途 ID 保留。
+- `senki-zesshou-symphogear-axz` 新增 `op-1`、`ed-1–5`、`in-1–21`。TOKYO MX 與 BS11 的週六深夜 25:00 為日曆週日 01:00；當晚 Abema 首先配信。〈TESTAMENT〉片頭、第 12 話片尾、第 13 話插曲共一個歌曲 ID；同曲保留日本單曲和長前奏版。〈Futurism〉有香港原唱、TV 尺寸及合輯混音，兩種動畫用途共用歌曲。角色歌曲保留 2017–2018 年附錄、2022 年 BOX 與日本雙碟專輯的各自曲序；〈激唱インフィニティ〉及〈旋律ソロリティ〉分開同曲的原版與 IGNITED 編曲，香港另核實致敬翻唱。〈死灯 -エイヴィヒカイト-〉分語唱段的發行版別、〈Apple〉在本季的剪輯，及其他角色原唱的香港供應待授權原片或權利方音源確認。
+- `dive-2017` 新增 `op-1`、`ed-1`。日本 7/6 00:00 Amazon Prime 先行與 7/7 00:55 富士電視台原播分開。〈太陽もひとりぼっち〉保存官方掛字的作者、Qyoto 成員、動畫盤 TV 剪輯、香港原唱、伴奏、不插電及英語錄音；〈NEW WORLD〉核對三款日本 CD、香港正規原唱與 KSUKE 混音、日本とろけ唄版及官方 MV。尚未核實片尾獨立 TV 剪輯是否曾發行。
+- `npm run verify:batch` 和 9 個 E2E 通過。以本機產物驗收兩部作品公開 JSON、29 個用途錨點、跨用途歌曲 ID、香港錄音連結、日本附錄和動畫盤曲序，以及搜尋、手機無 JavaScript 海報牆、鍵盤與 YouTube 連線同意。
+
+## 第784批　2017 春夏《櫻花任務》、《Re:CREATORS》及《重啟咲良田》
+
+- 2026-12-04，對照第 783 批公開 JSON，三部作品新增 32 個用途、27 首唯一歌曲。新增 2017 春入口及三部作品，2017 夏海報牆達 38 部。對照第 780 批正式 CI 公開 JSON，第 781–784 批合計新增 117 個用途，保留已發布用途 ID。
+- `sakura-quest` 新增 `op-1–2`、`ed-1–2`、`in-1–8`。以日本電視台深夜排程換算日曆首播，分開春夏主題曲及特別用曲。〈龍の唄〉在第 11、25 話的角色演出共用歌曲，補已核對的香港曲目、日本 TOHO 四碟合輯及曲序。〈Alcedo Atthis〉第 13 話已核實，第 12 話的播放位置待比對授權原片。
+- `re-creators` 新增 `op-1–2`、`ed-1–4`、`in-1–7`。分開 Amazon 首話先行、第 1 話電視首播及三個特別節目。〈gravityWall〉跨季片頭和第 1、22 話片尾共用歌曲。以逐話表的跨列及掛字記錄核實〈NEWLOOK〉含第 12 話、〈ルビコン〉含第 19 話，〈oldToday〉為第 19 話插曲。香港原聲帶與日本雙碟分別保留曲序，並加入伴奏、已標 TV 尺寸曲目、實體版及官方影片。〈world Étude〉獨立發行、〈HERE I AM〉第 2 話器樂前奏與〈BRAVE THE OCEAN〉第 4 話位置留待授權原片或音源資料核實。
+- `sagrada-reset` 新增 `op-1–3`、`ed-1–3`、`in-1`。6 月 28 日第 13 話已播出第二組主題曲，兩曲均列入春夏。〈Reset〉常規與第 1、2 話聲學版共用歌曲，另核對 TV 剪輯、伴奏及新編清唱；〈だから僕は僕を手放す〉與〈Colors of Happiness〉在第 24 話另有片尾和插曲用途，沿用各自歌曲 ID。補 Teichiku、WEAVER 日本實體曲序與香港正版曲目。
+- `npm run verify:batch` 和 9 個 E2E 通過。本機預覽核對 32 個公開 JSON 用途與頁面錨點、來源、錄音共享、曲目區域、歌曲搜尋、2017 春夏海報牆、手機無 JavaScript、鍵盤與 YouTube 連線同意。
+
+## 第785批　2017 春夏《巴哈姆特之怒 VIRGIN SOUL》、《我的英雄學院 第二期》及《境界之輪迴 第三期》
+
+- 2026-12-04，與第 784 批公開 JSON 比對，新增 12 個用途、12 首歌曲及三部日本 TV 作品。2017 春海報牆達 6 部，2017 夏 41 部。第 785 批獨立於第 781–784 批集中發布候選。
+- `shingeki-no-bahamut-virgin-soul` 新增 `op-1–2`、`ed-1–2`。MBS 與 TBS 週五 25:55 換算為日曆週六 01:55，Amazon 為播後配信。第 2–13 話首組主題中，第 13 話已於日曆 7 月 1 日播出；第 14–23 話更換，首、末話無常規片頭片尾。第一方影片與逐話記錄互證。原唱、伴奏、實體單曲曲序及香港等地正版音源分開；〈Cinderella step〉另分 2019 東京官方實況和草月ホール不插電錄音。
+- `boku-no-hero-academia-2` 新增 `op-1–2`、`ed-1–2`。3 月 25 日總集篇、4 月 1 日正篇首話及全系列第 14–38 話編號分開，7 月 8 日實際更換主題曲。記錄原唱、TV 剪輯、伴奏、重錄或現場錄音、日版曲序及香港曲目。〈だってアタシのヒーロー。〉第 38 話確有播放，片尾與劇中歌的分類待授權日語原片核對播放位置與掛字。已核實〈ピースサイン〉TV edit. 日本原發行，香港現行曲目及 Little Glee Monster 原錄音個別歌手待查。
+- `kyoukai-no-rinne-3` 新增 `op-1–2`、`ed-1–2`。NHK Eテレ 4 月 8 日 17:35 首播，全系列第 51–75 話，7 月 1 日第 63 話換曲。香港台名冊核對《境界之輪迴》。〈SHINY〉及〈セツナユメミシ〉各保留原版與獨立實況，〈スキナノカナ〉核對香港 Apple Music、日本 AWA、短版官方 MV 和實體曲序。Softly 原曲編曲與〈パズル〉有否獨立 TV 剪輯待唱片權利方資料。
+- `npm run verify:batch` 和 9 個 E2E 通過。本機驗收 12 個公開 JSON 用途、頁面錨點與來源、香港曲目、日本 CD TV 版曲序、搜尋、春夏海報牆及鍵盤、無 JavaScript 和影片同意。
+
+## 第781–784批　日本 TV 歌曲正式發布與驗收
+
+- 自第 780 批正式基線新增 117 個用途、涉及 11 部作品。既有用途沒有修改或移除。第 785 批資料不在本次發布。
+- [PR #333](https://github.com/kyeunga25/anisonary/pull/333) 固定候選 `9ce3560492e85449034ec6e7be63ed7bab21eadd` 通過 [GitHub CI](https://github.com/kyeunga25/anisonary/actions/runs/47346552049) 與 Workers 預覽版本 `35fff64a-7f92-44df-a251-a4b84b4470c9`。150 個預覽路徑與該候選 CI 產物位元組一致。
+- 合併提交 `e454362f6f97efa6c236066dcf2b6b0086d4001d` 通過 [主分支 CI](https://github.com/kyeunga25/anisonary/actions/runs/47348384172) 及 Workers 建置 `cb9dbd4d-d979-4aea-baed-0259d61e5949`。正式版本 `c17d7466-6797-4fb8-9faf-ec21d764612a` 的 150 個公開路徑與該提交 CI 產物一致。瀏覽器確認 117 個錨點、11 部作品的搜尋結果、春夏海報牆、手機及鍵盤操作、無 JavaScript 瀏覽、播放器同意流程。
+- [正式發布標籤 batch784-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch784-japanese-tv) 指向已驗收提交。第 785 批保留本機驗收狀態，由第 786 批續接。
+
+## 第786批　2017 春夏長篇原播換曲與季度時段
+
+- 三部作品共新增 5 個用途、修正 4 個既有用途。保留既有作品頁、用途序號、歌曲 ID 及錨點。相對第 784 批正式基線累積 17 個新增、4 個更新，涉及六部作品。
+- `dragon-ball-super-op-2` 補公開春夏用途。新增 `dragon-ball-super-ed-8`〈Boogie Back〉（第 84–96 話）、`dragon-ball-super-ed-9`〈遥〉（第 97–108 話），核對香港原唱與牛尾憲輔混音、日本 TV 尺寸下載、四碟合輯及原聲 CD 的第二碟第 28 曲。〈Boogie Back〉另行發行的 TV 剪輯尚待 Victor 或東映證據。 [東映原播話數](https://www.toei-anim.co.jp/tv/dragon_s/episode/list/) · [日本 Columbia 原聲曲表](https://columbia.jp/prod-info/COCX-40280-1/)
+- 新增 `boruto-naruto-next-generations-op-1`、`boruto-naruto-next-generations-ed-1`、`boruto-naruto-next-generations-ed-2`。原播週三 17:55 JST，「あにてれ」自 4 月 6 日播後配信。核對香港原唱、〈ドリーミージャーニー〉2022 重製及〈サヨナラムーンタウン〉各保留一位主唱的兩軌、2019 官方現場影片。待權利方發行說明或原片可比對時補獨立 TV 剪輯。 [東京電視台歌曲](https://www.tv-tokyo.co.jp/anime/boruto/music/) · [Sony Music 對聲部與版本的說明](https://www.sonymusic.co.jp/artist/scenarioart/info/483980)
+- 更新 `pocket-monsters-sun-and-moon-op-1`、`pocket-monsters-sun-and-moon-op-2`、`pocket-monsters-sun-and-moon-ed-1`。4 月 27 日第 24 話更新片尾動作，6 月 15 日第 30 話換用二十週年片頭，10 月 5 日第 44 話恢復〈アローラ!!〉。香港雙主打有原唱、動畫尺寸和伴奏，二十週年版有原唱、抒情及兩軌伴奏，日本另有電影及 TV 尺寸。2016 秋與 2017 冬入口隨季度對帳補連，保留各期原播剪輯及香港供應差異的續查條件。 [東京電視台第 30 話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html) · [Sony Music 雙主打](https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135) · [Sony Music 二十週年版](https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227)
+- 公開 JSON 提供已核實的季度原播時段。海報牆與季度歌曲星期篩選沿用當季編成，2017 春夏分別把《BORUTO》放回週三 17:55、《寶可夢》放回週四 18:55。春季入口 9 部、夏季入口 44 部。四個受影響季度核對 JSON 與無 JavaScript 海報牆。
+- `npm run verify:batch` 通過 29 個單元測試、型別、2,518 頁建置、5,096 個產物及公開邊界。9 個 E2E 通過。本機預覽核對九個歌曲錨點、歌曲來源與各版曲序、搜尋與星期、鍵盤及影片連線同意。集中發布候選須再比較與第 784 批正式基線的用途差異。
+
+## 第787批　2017 春夏偶像動畫的原播及多版本歌曲
+
+- 《偶像活動Stars！星之翼》登記 2017 春第 51–63 話、夏第 64–75 話及日本原播後的配信差異。新增 `aikatsu-stars-hoshi-no-tsubasa-op-4`、`aikatsu-stars-hoshi-no-tsubasa-ed-3`、`aikatsu-stars-hoshi-no-tsubasa-in-15` 至 `aikatsu-stars-hoshi-no-tsubasa-in-19`，修正同作品 `in-7`、`in-8`、`in-10`、`in-12`、`in-13`。〈STARDOM!〉片頭與完結篇插曲共用歌曲 ID。〈Bon Bon Voyage!〉片尾、雙人及四人舞台共用歌曲 ID，保留原聲第一碟第 40 曲及香港雙人、四人曲位。東京電視台第 70 話節目表列常規片頭，兩個逐話來源均列當話無片頭。保留取得第 70 話日本播出版開場、掛字及聲軌的續查條件。 [東京電視台前半編成](https://www.tv-tokyo.co.jp/anime/aikatsustars/episodes/index_4.html) · [東京電視台第 70 話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201708/22343_201708241825.html) · [Sunrise Music 原聲曲序](https://www.sunrise-music.co.jp/list/detail.php?id=51)
+- 《偶像時間星光樂園》補日本東京電視台系 2017 春夏首輪與 4 月 14 日首話免費播後配信。新增 `idol-time-pripara-op-1`、`idol-time-pripara-ed-1`、`idol-time-pripara-ed-6`、`idol-time-pripara-in-8` 至 `idol-time-pripara-in-10`，修正同作品 `in-3`、`in-4`、`in-6`。〈Just be yourself〉保留香港原唱、伴奏及日本 TV、電影剪輯和公演商品。〈アイドル：タイム!!〉兩個常規片尾用途共用歌曲 ID，依日本 AWA 和 CD 保存七個曲位，含兩組演唱、兩組 TV 尺寸、兩組麥克風連動及伴奏。第 25 話美咲的聲部位置待合法原片與掛字，香港片尾同版曲位待區域發行。 [東京電視台播後配信](https://www.tv-tokyo.co.jp/anime/ipp/streaming/) · [avex 原聲曲序](https://avex.jp/pripara/discography/detail.php?id=1015737) · [AWA 日本七軌](https://s.awa.fm/album/36a74f0a26c524d90874)
+- 相對第 786 批新增 13 個用途，更新 8 個。2017 春入口 11 部、夏入口 46 部。相對第 784 批正式基線共 42 個不同用途 ID（30 新增、12 更新），涉及八部作品。維持本機驗收。
+- `npm run verify:batch`、29 個單元測試、型別、2,518 頁建置、5,096 個公開產物及 9 個 E2E 通過。另在瀏覽器核對 21 個歌曲錨點、各版本署名與曲序、港日正版連結、搜尋、兩季手機無 JavaScript 海報牆及鍵盤，並核對未同意前的影片連線狀態。
+
+## 第788批　2017 春四部日本 TV 作品及《BORUTO》秋冬編成
+
+- 《BORUTO》新增 `boruto-naruto-next-generations-op-2`、`ed-3`、`ed-4`、`in-2`。日本第 27–39 話在 2017 秋、第 40–51 話在 2018 冬。〈風になれ〉第 15、34 話日語演唱沿用第 175 話英語演唱的歌曲 ID，各自保留用途。補主題歌合輯日本 CD、香港原唱、伴奏及〈OVER〉2019 武道館現場、日本 TV 尺寸商品。原播常規週三 17:55 延續至 2018/4/25 第 55 話，5/3 第 56 話起改週四 19:25。 [東京電視台第 39、40 話](https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html) · [原播改檔公告](https://www.tv-tokyo.co.jp/anime/boruto/news/index_9.html) · [Aniplex 合輯](https://online.aniplex.co.jp/itemonZcJJda.html)
+- 《時鐘機關之星》新增 `clockwork-planet-op-1`、`ed-1`。兩曲適用第 1–12 話。保留 TBS 週四 25:58 及首話 25:59、後續串流、日本實體與 AWA 曲位，另補香港 fripSide 原唱與伴奏。 [TBS 編成](https://www.tbs.co.jp/anime/cp/onair/) · [同期時刻及配信](https://www.lisani.jp/0000048662/)
+- 《戀愛暴君》新增 `renai-boukun-op-1`、`ed-1`。片尾的 smileY inc.、グリ（CV：青山吉能）及兩組伴奏掛在同一首歌下，核對 avex 唱片及香港串流。第 12 話逐話資料列〈「スキ」を教えて〉，保留取得日本掛字及音軌比對演唱版本的條件。 [avex 片尾曲序](https://avexnet.jp/contents/RENBO-XXXX-XXXX/discography/1014846) · [第 12 話](https://www.mau2.com/anime/renaiboukun/ep/12)
+- 《愛麗絲與藏六》新增 `alice-to-zouroku-op-1`、`ed-1`。日本唱片保存兩首的原唱、伴奏及原聲 TV 尺寸，片頭另連日本 AWA 原唱與香港 ORESAMA 自改編版。首話一小時版及第 5.5 話的片尾位置待合法原片掛字，片尾數位音源待權利方或地區曲位。 [作品唱片](https://www.alicetozouroku.com/products/music/) · [Bandai Visual 影碟資料](https://www.bandainamco.co.jp/files/pr20170726_alice_to_zouroku_g_2.pdf)
+- 《情色漫畫老師》新增 `eromanga-sensei-op-1`、`ed-1` 至 `ed-3`、`in-1`。〈ヒトリゴト〉第 1 話片尾與第 2–12 話片頭共用歌曲 ID。〈adrenaline!!!〉常規片尾與第 11 話劇情收尾共用另一歌曲 ID，保留香港原唱、TV 剪輯、伴奏與三個正式實況版本。第 8 話〈夏色恋花火〉唱片第 5 軌及香港合輯 Petit 第 4 軌已對帳。 [逐話用曲](https://www.mau2.com/anime/eromangasensei) · [Aniplex 曲序](https://eromanga-sensei.com/music/cc/) · [創作者署名](https://popholic.jp/archives/23992)
+- 相較第 787 批新增 15 個用途。2017 春入口 15 部。第 785–788 批相較第 784 批正式 JSON 共 57 個不同用途 ID（45 新增、12 更新），分布於十二部作品。第 788 批本機驗收，待累積集中發布。
+- `npm run verify:batch`、29 個單元測試、型別、2,522 頁、5,104 個公開產物及 9 個 E2E 通過。另核對 15 個公開 JSON 用途與頁面錨點、各季度搜尋與原播星期、手機無 JavaScript 海報牆、鍵盤及 YouTube 同意前連線狀態。
+
+## 第789批　2017 春《不正經的魔術講師》、《不起眼女主角培育法 ♭》及《月色真美》
+
+- 《不正經的魔術講師與禁忌教典》新增 `rokudenashi-majutsu-koushi-to-akashic-records-op-1`、`ed-1`、`ed-2`。AT-X 週二 20:30 先於同日地上波，日本配信其次。〈Blow out〉第 3 話用作片尾，第 4–11 話作片頭，兩個用途共用歌曲 ID。〈Precious You☆〉在第 4–7、10 話使用，保存三個角色演唱署名、日本單曲及香港原唱、伴奏。 [日本原播和配信資料](https://rokuaka.jp/index.html) · [逐話表](https://www.mau2.com/anime/rokudenasimajutukousitoakashicrecord) · [唱片曲序](https://rokuaka.jp/news/?news=170418)
+- 《不起眼女主角培育法 ♭》新增 `saenai-heroine-no-sodatekata-flat-op-1`、`ed-1`、`ed-2`、`in-1`、`in-2`。記富士電視台第 1–11 話、Amazon 日本先行配信，以及第 11 話特殊片尾〈青春プロローグ〉與兩首劇中歌。〈桜色ダイアリー〉的妄想キャリブレーション、春奈るな翻唱和各自伴奏按同一歌曲收錄。第 0 話已有串流證據，日本 TV 編成與該話片尾另待查。角色曲的完整製作署名及香港版待權利人內頁或地區曲位。 [富士電視台編成](https://www.fujitv.co.jp/company/action/pdf/b201704.pdf#page=4) · [Aniplex 先行配信](https://www.aniplex.co.jp/lineup/saenai/news/detail/?id=43130) · [Aniplex 角色曲序](https://online.aniplex.co.jp/itemPeKQasEL.html)
+- 《月色真美》新增 `tsuki-ga-kirei-op-1`、`ed-1`、`in-1` 至 `in-7`。第 9、12 話無常規片頭。第 3、5、8、10、11 話各首插曲確認日本實體與香港 TV Edit 曲位，〈初恋〉另存東山奈央單曲錄音。第 6 話〈3月9日〉與第 7 話合唱〈旅立ちの日に〉保留逐話及署名證據，等待原播掛字或正版音源。片尾原聲第 29 曲及已公告的 ANiUTa TV 尺寸有分別記錄，保留原片和音軌比對的條件。 [原播](https://tsukigakirei.jp/onair/) · [FlyingDog 原聲](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60453.html) · [逐話表](https://www.mau2.com/anime/tukigakirei)
+- 相較第 788 批新增 17 個用途。2017 春入口 18 部。相較第 784 批正式基線為 74 個不同用途的實質差異，含 62 新增及 12 更新，分布於十五部作品。本機驗收，待累積集中發布。
+- `npm run verify:batch`、29 個單元測試、型別、2,525 頁、5,110 個公開產物及 9 個 E2E 通過。另驗收 17 個公開 JSON 用途及頁面錨點、音源關聯、搜尋、原播星期、手機海報牆鍵盤導覽及 YouTube 同意前連線狀態。
+
+## 第790批　2017 春《機甲少女 Frame Arms Girl》、《王室教師海涅》及《ID-0》
+
+- 《機甲少女 Frame Arms Girl》新增 `frame-arms-girl-op-1`、`ed-1` 至 `ed-12`、`in-1` 至 `in-3`。保留 TOKYO MX 週一 25:05 及首播曆日。〈FULLSCRATCH LOVE〉第 1–11 話按演唱組合收錄在同一歌曲 ID，另存全員 Special Version 的日本商品曲位。第 12 話收尾採〈あおげば愛しいフルフルDAYS〉，唱片列為劇中歌，逐話紀錄列在片尾。第 9 話〈My precious…〉的 TV 版與另組唱者 Long Version 保留個別錄音。〈GIRL-MIND〉及〈いさよいの満月〉為第 12 話劇中歌。〈祝福の歌〉在唱片列劇中歌，第 8 話有次級記錄，待日本原片掛字對帳。 [壽屋原播資料](https://www.atpress.ne.jp/news/123971) · [Columbia 唱片](https://columbia.jp/fagirl/release.html) · [第 12 話逐曲](https://www.mau2.com/anime/framearmsgirl/ep/12)
+- 《王室教師海涅》新增 `oushitsu-kyoushi-heine-op-1`、`ed-1` 至 `ed-3`。〈しょっぱい涙〉第 1、12 話片尾與第 2–11 話片頭共用歌曲 ID，保留香港原唱及伴奏。〈Prince Night～どこにいたのさ!? MY PRINCESS～〉第 7 話實寫用法與常規片尾共用歌曲 ID，另存五人唱片、四種角色二重唱及伴奏。香港五人曲位及動畫／實寫版音軌對應待核。 [東京電視台首播](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201704/24444_201704042605.html) · [逐話](https://www.mau2.com/anime/ousitukyousiheine) · [同期實寫資料](https://www.animatetimes.com/news/details.php?id=1494932329)
+- 《ID-0》新增 `id-0-op-1`、`ed-1`。日本 TOKYO MX 週日 23:00 首播與 Netflix 日本同日開始。收錄佐咲紗花、影山ヒロノブ的創作及演唱名義、香港正式單曲或專輯、日本原聲帶第 2 碟 TV 尺寸。〈ソーラン節〉及〈We are EXCAVATORS!!〉有特報或宣傳證據，日本 12 話實際使用與特殊剪輯待正版原片。 [日本原播](https://id-zero.com/sp/onair.html) · [片頭、片尾和原聲](https://id-zero.com/sp/bdcd.html) · [片頭 TV 尺寸公告](https://www.lantis.jp/title/ID_0/news_1491748200.html)
+- 相較第 789 批新增 22 個用途，2017 春入口 21 部。相對第 784 批正式基線累積 96 個不同用途 ID（84 新增、12 更新），涉及十八部作品。本機驗收，待累積集中發布。
+- `npm run verify:batch`、29 個單元測試、型別、2,528 頁、5,116 個公開產物及 9 個 E2E 通過。另核對 22 個公開 JSON 用途與頁面錨點、搜尋、版本與曲位、手機無 JavaScript 海報牆、鍵盤導覽及 YouTube 同意前連線狀態。
+
+## 第791批　2017 春《進擊的巨人》第二季、《碧藍幻想》及《劍姬神聖譚》
+
+- 《進擊的巨人》第二季新增 `shingeki-no-kyojin-season-2-op-1`、`ed-1`、`in-1` 至 `in-3`。TOKYO MX 4/1 22:00 原播與 MBS 首話特別編成、日本 d Anime Store 4/2 配信分開。第 26–37 話兩首主題歌保存香港原唱及 TV 尺寸。第 31 話〈YouSeeBIGGIRL/T:T〉、第 35 話〈Call of Silence〉與第 37 話〈Barricades〉各有錄音、演唱與來源。〈Call of Silence〉另有澤野弘之與 SennaRin 的正式 PIANOUTA 版本，〈Barricades〉第 37 話使用 mpi、Gemie 段落。 [原播](https://shingeki.tv/season2/onair/) · [逐話片頭片尾](https://www.mau2.com/anime/singekinokyojin-2) · [Pony Canyon 原聲曲序](https://www.ponycanyon.co.jp/music/PCCG000001615)
+- 《碧藍幻想》新增 `granblue-fantasy-the-animation-op-1`、`ed-1`。正規檔期 4/1 24:00 由 TOKYO MX 與 AbemaTV 同步，1 月日本 TV 先行特別編成另記。第 1–12 話保存〈GO〉及〈ソラのパレード〉，核對香港原唱、日本唱片、官方 MV 及動畫畫面版。先行編與番外的實播音軌留待正片比對。 [首播公告](https://anime.granbluefantasy.jp/1st/news/?article_id=42068) · [逐話](https://www.mau2.com/anime/granbluefantasy) · [Aniplex 片尾](https://www.aniplex.co.jp/lineup/granbluefantasy/news/detail/?id=43177)
+- 《劍姬神聖譚》新增 `sword-oratoria-op-1`、`ed-1`。片頭〈RE-ILLUSION〉用於第 2–12 話，片尾〈day by day〉從第 1 話使用。日本動畫盤保存原唱、伴奏和 TV 尺寸，片尾另有 TEKINA remix。未確認的香港直接曲位保留續查。 [日播](https://danmachi.com/sword_oratoria/on-air/) · [唱片](https://danmachi.com/sword_oratoria/music/) · [逐話](https://www.mau2.com/anime/swordoratoria)
+- 相較第 790 批新增 9 個用途，2017 春入口 24 部。對照第 784 批正式 CI 公開 JSON，第 785–791 批共 105 個不同用途 ID（93 新增、12 更新），涉及二十一部作品。達集中發布門檻，正式驗收另記。
+- `npm run verify:batch`、29 個單元測試、型別、2,531 頁、5,122 個公開產物及 9 個 E2E 通過。另核對 9 個公開 JSON 用途及頁面錨點、版本及曲位、搜尋、手機無 JavaScript 海報牆、鍵盤，以及 YouTube 同意前連線狀態。
