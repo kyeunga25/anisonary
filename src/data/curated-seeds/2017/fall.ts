@@ -1,4 +1,23 @@
 import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
+import { hoozukiNoReitetsu2 } from "@/data/curated-seeds/2017/hoozuki-no-reitetsu-2";
+import { twoCar } from "@/data/curated-seeds/2017/two-car";
+import { imoutoSaeIrebaIi } from "@/data/curated-seeds/2017/imouto-sae-ireba-ii";
+import { netojuuNoSusume } from "@/data/curated-seeds/2017/netojuu-no-susume";
+import { kujiraNoKora } from "@/data/curated-seeds/2017/kujira-no-kora-wa-sajou-ni-utau";
+import { yuukiYuunaHero } from "@/data/curated-seeds/2017/yuuki-yuuna-yuusha-no-shou";
+import { yuukiYuunaWashio } from "@/data/curated-seeds/2017/yuuki-yuuna-washio-sumi-no-shou";
+import { wakeUpGirlsShinShou } from "@/data/curated-seeds/2017/wake-up-girls-shin-shou";
+import { inuyashiki } from "@/data/curated-seeds/2017/inuyashiki";
+import { konohanaKitan } from "@/data/curated-seeds/2017/konohana-kitan";
+import { justBecause } from "@/data/curated-seeds/2017/just-because";
+import { blendS } from "@/data/curated-seeds/2017/blend-s";
+import { himoutoUmaruChanR } from "@/data/curated-seeds/2017/himouto-umaru-chan-r";
+import { kinoNoTabi2017 } from "@/data/curated-seeds/2017/kino-no-tabi-2017";
+import { kekkaiSensenAndBeyond } from "@/data/curated-seeds/2017/kekkai-sensen-and-beyond";
+import { juuniTaisen } from "@/data/curated-seeds/2017/juuni-taisen";
+import { sanGatsuNoLionSecondSeason } from "@/data/curated-seeds/2017/3-gatsu-no-lion-2nd-season";
+import { shoujoShuumatsuRyokou } from "@/data/curated-seeds/2017/shoujo-shuumatsu-ryokou";
+import { housekiNoKuni } from "@/data/curated-seeds/2017/houseki-no-kuni";
 import { cardfightVanguardGZ } from "@/data/curated-seeds/2017/cardfight-vanguard-g-z";
 import { youkaiWatch2014 } from "@/data/curated-seeds/2017/youkai-watch-2014";
 import { futureCardBuddyfightBattsu } from "@/data/curated-seeds/2017/future-card-buddyfight-battsu";
@@ -29,4 +48,23 @@ export const curated2017FallSeeds: CuratedAnimeSeed[] = [
   futureCardBuddyfightBattsu,
   youkaiWatch2014,
   cardfightVanguardGZ,
+  housekiNoKuni,
+  shoujoShuumatsuRyokou,
+  sanGatsuNoLionSecondSeason,
+  juuniTaisen,
+  kekkaiSensenAndBeyond,
+  kinoNoTabi2017,
+  himoutoUmaruChanR,
+  blendS,
+  justBecause,
+  konohanaKitan,
+  inuyashiki,
+  wakeUpGirlsShinShou,
+  yuukiYuunaWashio,
+  yuukiYuunaHero,
+  kujiraNoKora,
+  netojuuNoSusume,
+  imoutoSaeIrebaIi,
+  twoCar,
+  hoozukiNoReitetsu2,
 ];
