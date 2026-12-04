@@ -1,4 +1,5 @@
 import type { CuratedCatalogAnimeSeed } from "@/data/curated-seeds/types";
+import { dragonBallSuper } from "@/data/curated-seeds/2018/dragon-ball-super";
 import { ginNoGuardian2 } from "@/data/curated-seeds/2018/gin-no-guardian-2";
 import { saikiKusuoNoPsinan2 } from "@/data/curated-seeds/2018/saiki-kusuo-no-psinan-2";
 import { poputepipikku } from "@/data/curated-seeds/2018/poputepipikku";
@@ -35086,4 +35087,5 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
   poputepipikku,
   saikiKusuoNoPsinan2,
   ginNoGuardian2,
+  dragonBallSuper,
 ];
