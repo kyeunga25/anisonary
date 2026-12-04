@@ -37,6 +37,7 @@ export interface CuratedAnimeSeed {
   editorialWeekday: number;
   broadcastTimeJst?: string;
   broadcastLabel?: string;
+  broadcastBySeason?: PublicAnimeDetail["broadcastBySeason"];
   status: PublicAnimeDetail["status"];
   officialSiteUrl?: string;
   bangumiUrl?: string;

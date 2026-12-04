@@ -5032,6 +5032,7 @@ function toDetail(seed: CuratedAnimeSeed): PublicAnimeDetail {
     editorialWeekday: seed.editorialWeekday,
     ...(seed.broadcastTimeJst ? { broadcastTimeJst: seed.broadcastTimeJst } : {}),
     ...(seed.broadcastLabel ? { broadcastLabel: seed.broadcastLabel } : {}),
+    ...(seed.broadcastBySeason ? { broadcastBySeason: seed.broadcastBySeason } : {}),
     opCount: themes.filter((theme) => theme.type === "OP").length,
     edCount: themes.filter((theme) => theme.type === "ED").length,
     hasOfficialVideo,

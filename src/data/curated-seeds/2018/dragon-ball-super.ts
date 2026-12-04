@@ -10,7 +10,9 @@ export const dragonBallSuper: CuratedAnimeSeed = {
   "titleZhHant": "龍珠超",
   "seasonIds": [
     "2018-winter",
-    "2017-fall"
+    "2017-fall",
+    "2017-spring",
+    "2017-summer"
   ],
   "startDate": "2015-07-05",
   "editorialWeekday": 7,
@@ -26,7 +28,8 @@ export const dragonBallSuper: CuratedAnimeSeed = {
     "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
     "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes",
     "https://zh.wikipedia.org/wiki/%E9%BE%8D%E7%8F%A0%E8%B6%85",
-    "https://tubeculture.co/zh-hk/tv/titles/235/"
+    "https://tubeculture.co/zh-hk/tv/titles/235/",
+    "https://cal.syoboi.jp/tid/3830"
   ],
   "metadataSources": [
     {
@@ -41,7 +44,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "label": "東映動畫｜日本原播日期及一小時特別節目",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-03"
+      "verifiedAt": "2026-12-04"
     },
     {
       "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
@@ -77,6 +80,13 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/3830",
+      "label": "日本編成及逐話主題歌換曲",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
     }
   ],
   "themes": [
@@ -88,10 +98,12 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "titleJa": "限界突破×サバイバー",
       "artistDisplayName": "氷川きよし",
       "seasonIds": [
+        "2017-spring",
+        "2017-summer",
         "2017-fall",
         "2018-winter"
       ],
-      "usageLabel": "日本原 TV 第 77–130 話片頭，2017 秋第 109–121 話、2018 冬第 122–130 話；第 131 話取消片頭，歌曲另作特別片尾。",
+      "usageLabel": "日本原 TV 第 77–130 話片頭。2017 春第 84–96 話，夏第 97–108 話，秋第 109–121 話，2018 冬第 122–130 話；第 131 話取消片頭，歌曲另作特別片尾。",
       "credits": [
         {
           "role": "vocals",
@@ -139,7 +151,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "label": "東映動畫｜日本原播日期及一小時特別節目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-03"
+          "verifiedAt": "2026-12-04"
         },
         {
           "url": "https://wikiwiki.jp/dragonballdc/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%20%E4%BD%BF%E7%94%A8%E8%A9%B1%E6%95%B0%20OP%E6%9B%B2ED%E6%9B%B2",
@@ -238,6 +250,20 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40280-1/",
+          "label": "日本 Columbia｜原聲第 2 輯，〈遥〉TV サイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "日本編成及逐話主題歌換曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
         }
       ],
       "evidence": [
@@ -645,6 +671,19 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "dragon-ball-super-op-2-song-c-type"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://columbia.jp/prod-info/COCX-40280-1/",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-op-2"
         }
       ],
       "links": [
@@ -3571,6 +3610,1593 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "note": "唱片方明示插曲，逐話聲樂／器樂暫依同期作品記錄。日本數位單曲的伴奏版與 TV 馬上出現的器樂尚無相同音源證據，香港及台灣未找到同一首數位單曲的供應。",
           "resumeWhen": "取得原播掛字及第 110、116、131 話的插曲音訊，或原聲製作方逐話提示表；在港臺正版平台出現可確認的同曲曲目時補錄。",
           "checkedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-8",
+      "songId": "dragon-ball-super-ed-8-song",
+      "type": "ED",
+      "sequence": 8,
+      "titleJa": "Boogie Back",
+      "artistDisplayName": "井上実優",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "日本原 TV 第 84–96 話片尾，2017/4/2 至 6/25。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "井上実優"
+        },
+        {
+          "role": "lyrics",
+          "name": "井上実優"
+        },
+        {
+          "role": "lyrics",
+          "name": "三輪コウダイ"
+        },
+        {
+          "role": "composition",
+          "name": "西尾芳彦"
+        },
+        {
+          "role": "composition",
+          "name": "三輪コウダイ"
+        },
+        {
+          "role": "arrangement",
+          "name": "三輪コウダイ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017030501.html",
+          "label": "東映動畫｜2017 年 4 月片尾〈Boogie Back〉",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本 Columbia｜動畫主題曲 CD 曲序及演唱",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A025729/VICL-37262.html",
+          "label": "Victor｜Boogie Back 日本單曲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "日本編成及逐話主題歌換曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA｜歌曲創作者與片尾集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A025729/VIZL-1224.html",
+          "label": "Victor｜Shake up EP 第 4 曲官方混音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1213686323&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1213686323&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1213686323&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1348204684&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1348204684&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1348204684&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265728564&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265728564&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1265728564&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gqNJvJdTcNI",
+          "label": "Victor Entertainment｜井上実優「Boogie Back」Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017030501.html",
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://www.jvcmusic.co.jp/-/Discography/A025729/VICL-37262.html",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-8-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017030501.html",
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://www.jvcmusic.co.jp/-/Discography/A025729/VICL-37262.html",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017030501.html",
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://www.jvcmusic.co.jp/-/Discography/A025729/VICL-37262.html",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A025729/VICL-37262.html",
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-8-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A025729/VIZL-1224.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1213686323&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1213686248"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1213686323&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1213686323"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1213686323&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1213686248"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1213686323&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1213686323"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1213686323&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1213686248"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1213686323&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1213686323"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1348204684&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1348204681"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1348204684&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1348204684"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1348204684&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1348204681"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1348204684&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1348204684"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1348204684&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1348204681"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1348204684&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1348204684"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265728564&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1265728556"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265728564&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1265728564"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265728564&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1265728556"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265728564&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1265728564"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265728564&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1265728556"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1265728564&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1265728564"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A025729/VICL-37262.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "vicl-37262"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A025729/VIZL-1224.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "vizl-1224"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=gqNJvJdTcNI"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "gqNJvJdTcNI"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1213686323",
+          "label": "香港｜Boogie Back",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-studio",
+          "releaseId": "apple-hk-1213686248"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1213686323",
+          "label": "台灣｜Boogie Back",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-studio",
+          "releaseId": "apple-tw-1213686248"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1213686323",
+          "label": "日本｜Boogie Back",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-studio",
+          "releaseId": "apple-jp-1213686248"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1348204684",
+          "label": "香港｜Boogie Back",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-studio",
+          "releaseId": "apple-hk-1348204681"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1348204684",
+          "label": "台灣｜Boogie Back",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-studio",
+          "releaseId": "apple-tw-1348204681"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1348204684",
+          "label": "日本｜Boogie Back",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-studio",
+          "releaseId": "apple-jp-1348204681"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1265728564",
+          "label": "香港｜Boogie Back (Kensuke Ushio Remix)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+          "releaseId": "apple-hk-1265728556"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1265728564",
+          "label": "台灣｜Boogie Back (Kensuke Ushio Remix)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+          "releaseId": "apple-tw-1265728556"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1265728564",
+          "label": "日本｜Boogie Back (kensuke ushio REMIX)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+          "releaseId": "apple-jp-1265728556"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-8-song-studio",
+          "title": "Boogie Back",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+          "title": "Boogie Back (kensuke ushio REMIX)",
+          "kind": "remix",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1213686248",
+          "title": "Boogie Back - EP",
+          "artistDisplayName": "Miyu Inoue",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1213686248",
+          "title": "Boogie Back - EP",
+          "artistDisplayName": "Miyu Inoue",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1213686248",
+          "title": "Boogie Back - EP",
+          "artistDisplayName": "井上実優",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1348204681",
+          "title": "Sparkle",
+          "artistDisplayName": "Miyu Inoue",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2018-03-21",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1348204681",
+          "title": "Sparkle",
+          "artistDisplayName": "Miyu Inoue",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2018-03-21",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1348204681",
+          "title": "Sparkle",
+          "artistDisplayName": "井上実優",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-21",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1265728556",
+          "title": "Shake Up - EP",
+          "artistDisplayName": "Miyu Inoue",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back (Kensuke Ushio Remix)",
+              "recordingId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1265728556",
+          "title": "Shake Up - EP",
+          "artistDisplayName": "Miyu Inoue",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back (Kensuke Ushio Remix)",
+              "recordingId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1265728556",
+          "title": "Shake Up - EP",
+          "artistDisplayName": "井上実優",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Boogie Back (kensuke ushio REMIX)",
+              "recordingId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "vicl-37262",
+          "title": "Boogie Back",
+          "artistDisplayName": "井上実優",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-19",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "VICL-37262"
+        },
+        {
+          "id": "vizl-1224",
+          "title": "Shake up EP",
+          "artistDisplayName": "井上実優",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "日本初回 CD＋DVD",
+          "tracks": [
+            {
+              "title": "Boogie Back (kensuke ushio REMIX)",
+              "recordingId": "dragon-ball-super-ed-8-song-kensuke-ushio-remix",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "VIZL-1224"
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Boogie Back",
+              "recordingId": "dragon-ball-super-ed-8-song-studio",
+              "position": 10,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCX-40305"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "已核原唱、混音與片尾集數，原播剪輯及另售 TV サイズ待核。",
+          "resumeWhen": "取得 Victor 或東映正式片尾曲目或原播掛字、聲軌可比對時續核。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-9",
+      "songId": "dragon-ball-super-ed-9-song",
+      "type": "ED",
+      "sequence": 9,
+      "titleJa": "遥",
+      "artistDisplayName": "LACCO TOWER",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "日本原 TV 第 97–108 話片尾，2017/7/2 至 9/24。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "松川ケイスケ"
+        },
+        {
+          "role": "lyrics",
+          "name": "松川ケイスケ"
+        },
+        {
+          "role": "composition",
+          "name": "LACCO TOWER"
+        },
+        {
+          "role": "arrangement",
+          "name": "亀田誠治"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/artist-info/laccotower/info/54965.html",
+          "label": "日本 Columbia｜7 月片尾、詞曲與 TV サイズ先行配信",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+          "label": "東映動畫｜日本原播逐話日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40280-1/",
+          "label": "日本 Columbia｜原聲第 2 輯，〈遥〉TV サイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "日本編成及逐話主題歌換曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA｜歌曲創作者與片尾集數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/laccotower/discography/COCP-40093.html",
+          "label": "日本 Columbia｜原專輯首曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://shop.columbia.jp/shop/g/gS4412/",
+          "label": "日本 Columbia｜絶好四碟合輯曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本 Columbia｜動畫主題曲 CD 曲序及演唱",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/laccotower/discography/COKM-40126.html",
+          "label": "日本 Columbia｜TV サイズ獨立數位發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1263020253&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1650168144&country=hk",
+          "label": "Apple 香港｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1650168144&country=tw",
+          "label": "Apple 台灣｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1650168144&country=jp",
+          "label": "Apple 日本｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1252593992&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=abn4S9AMCOc",
+          "label": "LACCO TOWER｜遥｜唱片公司正式音源",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/info/54965.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://columbia.jp/prod-info/COCX-40280-1/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-9-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/info/54965.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://columbia.jp/prod-info/COCX-40280-1/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-9"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/info/54965.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://columbia.jp/prod-info/COCX-40280-1/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/discography/COCP-40093.html",
+            "https://shop.columbia.jp/shop/g/gS4412/",
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-9-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/info/54965.html",
+            "https://columbia.jp/artist-info/laccotower/discography/COKM-40126.html",
+            "https://columbia.jp/prod-info/COCX-40280-1/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "dragon-ball-super-ed-9-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1263020253&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1263020251"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1263020253&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1263020253"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1650168144&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1650167916"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1650168144&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1650168144"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1650168144&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1650167916"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1650168144&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1650168144"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1650168144&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1650167916"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1650168144&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1650168144"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1252593992&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1252593991"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1252593992&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/album/%E9%81%A5-tv%E3%82%B5%E3%82%A4%E3%82%BA/1252593991?i=1252593992&app=itunes"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/discography/COCP-40093.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "cocp-40093"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://shop.columbia.jp/shop/g/gS4412/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "cocp-41841"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40280-1/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "cocx-40280-1"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=abn4S9AMCOc"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "abn4S9AMCOc"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1263020253",
+          "label": "日本｜遥",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-9-song-studio",
+          "releaseId": "apple-jp-1263020251"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1650168144",
+          "label": "香港｜Haruka",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-9-song-studio",
+          "releaseId": "apple-hk-1650167916"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1650168144",
+          "label": "台灣｜Haruka",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-9-song-studio",
+          "releaseId": "apple-tw-1650167916"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1650168144",
+          "label": "日本｜遥",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-9-song-studio",
+          "releaseId": "apple-jp-1650167916"
+        },
+        {
+          "platform": "iTunes Store",
+          "url": "https://music.apple.com/jp/album/%E9%81%A5-tv%E3%82%B5%E3%82%A4%E3%82%BA/1252593991?i=1252593992&app=itunes",
+          "label": "日本｜遥 (TVサイズ)",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "dragon-ball-super-ed-9-song-tv",
+          "releaseId": "apple-jp-1252593991"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-9-song-studio",
+          "title": "遥",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-9-song-tv",
+          "title": "遥(TVサイズ)",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-jp-1263020251",
+          "title": "遥",
+          "artistDisplayName": "LACCO TOWER",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "遥",
+              "recordingId": "dragon-ball-super-ed-9-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1650167916",
+          "title": "Zekkou",
+          "artistDisplayName": "Lacco Tower",
+          "type": "compilation",
+          "region": "HK",
+          "date": {
+            "value": "2022-12-07",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Haruka",
+              "recordingId": "dragon-ball-super-ed-9-song-studio",
+              "position": 3,
+              "disc": 2
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1650167916",
+          "title": "Zekkou",
+          "artistDisplayName": "Lacco Tower",
+          "type": "compilation",
+          "region": "TW",
+          "date": {
+            "value": "2022-12-07",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Haruka",
+              "recordingId": "dragon-ball-super-ed-9-song-studio",
+              "position": 3,
+              "disc": 2
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1650167916",
+          "title": "Zekkou",
+          "artistDisplayName": "LACCO TOWER",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-12-07",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "遥",
+              "recordingId": "dragon-ball-super-ed-9-song-studio",
+              "position": 3,
+              "disc": 2
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1252593991",
+          "title": "遥 (TVサイズ) - Single",
+          "artistDisplayName": "LACCO TOWER",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-02",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
+          "tracks": [
+            {
+              "title": "遥 (TVサイズ)",
+              "recordingId": "dragon-ball-super-ed-9-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "cocp-40093",
+          "title": "遥",
+          "artistDisplayName": "LACCO TOWER",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-23",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "遥",
+              "recordingId": "dragon-ball-super-ed-9-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCP-40093"
+        },
+        {
+          "id": "cocp-41841",
+          "title": "絶好",
+          "artistDisplayName": "LACCO TOWER",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-12-07",
+            "precision": "day"
+          },
+          "edition": "日本四碟 CD",
+          "tracks": [
+            {
+              "title": "遥",
+              "recordingId": "dragon-ball-super-ed-9-song-studio",
+              "position": 3,
+              "disc": 2
+            }
+          ],
+          "catalogNumber": "COCP-41841～41844"
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "遥",
+              "recordingId": "dragon-ball-super-ed-9-song-studio",
+              "position": 11,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCX-40305"
+        },
+        {
+          "id": "cocx-40280-1",
+          "title": "ドラゴンボール超 オリジナルサウンドトラック-Vol.2-",
+          "artistDisplayName": "住友紀人",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "edition": "日本雙碟原聲 CD",
+          "tracks": [
+            {
+              "title": "遥(TVサイズ)",
+              "recordingId": "dragon-ball-super-ed-9-song-tv",
+              "position": 28,
+              "disc": 2
+            }
+          ],
+          "catalogNumber": "COCX-40280-1"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "platform_availability"
+          ],
+          "note": "香港已核專輯及合輯原唱；獨立 TV サイズ目前只證實日本下載與原聲 CD。",
+          "resumeWhen": "香港版權方或正版平台新增明示 TV サイズ的曲目時核對。",
+          "checkedAt": "2026-12-04"
         }
       ]
     }

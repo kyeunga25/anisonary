@@ -48,6 +48,8 @@ function animeCardMatches(card: PublicAnimeCard, detail: PublicAnimeCard): boole
     card.editorialWeekday === detail.editorialWeekday &&
     card.broadcastTimeJst === detail.broadcastTimeJst &&
     card.broadcastLabel === detail.broadcastLabel &&
+    JSON.stringify(Object.entries(card.broadcastBySeason ?? {}).sort()) ===
+      JSON.stringify(Object.entries(detail.broadcastBySeason ?? {}).sort()) &&
     card.opCount === detail.opCount &&
     card.edCount === detail.edCount &&
     card.hasOfficialVideo === detail.hasOfficialVideo

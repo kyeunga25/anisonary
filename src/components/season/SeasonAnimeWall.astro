@@ -6,7 +6,7 @@ import { editorialWeekdays } from "@/utils/weekday";
 
 interface Props { season: PublicSeasonDetail; }
 const { season } = Astro.props;
-const groups = groupAnimeForBrowse(season.anime);
+const groups = groupAnimeForBrowse(season.anime, season.id);
 ---
 
 <div class="anime-wall" data-anime-wall>

@@ -53,20 +53,31 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
     "2019-spring",
     "2019-summer",
     "2018-spring",
-    "2018-summer"
+    "2018-summer",
+    "2017-spring",
+    "2017-summer",
+    "2017-fall",
+    "2018-winter"
   ],
   "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97938-BnF6M5yTaNB1.jpg",
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/anime/boruto/",
   "editorialWeekday": 7,
   "broadcastTimeJst": "17:30",
-  "broadcastLabel": "テレビ東京2017年4月5日原播。2018年4月起週四19:25 JST，9月20日第74–75話18:55連播，10月7日起改週日17:30。2020年5月3日至6月28日重播，7月5日第155話恢復新集，全293話於2023年3月26日播畢。",
+  "broadcastLabel": "東京電視台系 2017/4/5 起週三 17:55 JST 日本原播。「あにてれ」自 4/6 12:00 在 TV 播出後配信。2018/4/25 第 55 話前為週三 17:55 JST，5/3 第 56 話起改週四 19:25 JST，9月20日第74–75話18:55連播，10月7日起改週日17:30。2020年5月3日至6月28日重播，7月5日第155話恢復新集，全293話於2023年3月26日播畢。",
   "sourceReferenceUrls": [
     "https://www.netflix.com/hk/title/81080523",
     "https://ani.gamer.com.tw/animeVideo.php?sn=33710",
     "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_23.html",
     "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_22.html",
     "https://www.tv-tokyo.co.jp/main/yoriyoi/pdf/2018_08_03.pdf",
-    "https://cal.syoboi.jp/tid/4546/time"
+    "https://cal.syoboi.jp/tid/4546/time",
+    "https://www.tv-tokyo.co.jp/kaisha/pdf/170403_2.pdf#page=3",
+    "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+    "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+    "https://cal.syoboi.jp/tid/4546",
+    "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+    "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+    "https://www.tv-tokyo.co.jp/anime/boruto/news/index_9.html"
   ],
   "metadataVerifiedAt": "2026-11-20",
   "themes": [
@@ -8724,6 +8735,6490 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           "checkedAt": "2026-11-15"
         }
       ]
+    },
+    {
+      "id": "boruto-naruto-next-generations-op-1",
+      "songId": "boruto-naruto-next-generations-op-1-song",
+      "type": "OP",
+      "sequence": 1,
+      "titleJa": "バトンロード",
+      "artistDisplayName": "KANA-BOON",
+      "seasonIds": [
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "日本原 TV 第 1–26 話片頭。第 1–13 話為 2017 春，第 14–26 話為 2017 夏。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "谷口鮪"
+        },
+        {
+          "role": "lyrics",
+          "name": "谷口鮪"
+        },
+        {
+          "role": "composition",
+          "name": "谷口鮪"
+        },
+        {
+          "role": "arrangement",
+          "name": "KANA-BOON"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+          "label": "東京電視台｜原播首輪片頭與春夏片尾",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+          "label": "東京電視台｜初期集數與夏季首話 7 月 5 日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+          "label": "東京電視台｜夏季續篇集數與原播日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://sp.kanaboon.jp/discography/detail/12/",
+          "label": "KANA-BOON｜日本單曲兩款 CD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto?cast=cv",
+          "label": "日本原播片頭片尾逐話對照",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4546",
+          "label": "日本編成與主題歌製作名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536496604&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536496604&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536496604&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538170917&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538170917&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538170917&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536467920&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536467920&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536467920&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OFquPzLWJ5Q",
+          "label": "KANA-BOON Official YouTube Channel｜KANA-BOON「バトンロード」Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-DpiwJWVx9Y",
+          "label": "KANA-BOON｜バトンロード｜唱片公司正式音源",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://sp.kanaboon.jp/discography/detail/12/",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://sp.kanaboon.jp/discography/detail/12/",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://sp.kanaboon.jp/discography/detail/12/",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://sp.kanaboon.jp/discography/detail/12/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-1-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536496604&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1536496603"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536496604&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1536496604"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536496604&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1536496603"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536496604&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1536496604"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536496604&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1536496603"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536496604&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1536496604"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538170917&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538170905"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538170917&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538170917"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538170917&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538170905"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538170917&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538170917"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538170917&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538170905"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538170917&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538170917"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536467920&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1536467780"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536467920&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1536467920"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536467920&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1536467780"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536467920&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1536467920"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536467920&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1536467780"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536467920&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1536467920"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://sp.kanaboon.jp/discography/detail/12/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "kscl-2914"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://sp.kanaboon.jp/discography/detail/12/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "kscl-2916"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=OFquPzLWJ5Q"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "OFquPzLWJ5Q"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=-DpiwJWVx9Y"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "-DpiwJWVx9Y"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536496604",
+          "label": "香港｜バトンロード",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-hk-1536496603"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1536496604",
+          "label": "台灣｜バトンロード",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-tw-1536496603"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536496604",
+          "label": "日本｜バトンロード",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-jp-1536496603"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538170917",
+          "label": "香港｜バトンロード",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-hk-1538170905"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538170917",
+          "label": "台灣｜バトンロード",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-tw-1538170905"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538170917",
+          "label": "日本｜バトンロード",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-jp-1538170905"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536467920",
+          "label": "香港｜バトンロード",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-hk-1536467780"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1536467920",
+          "label": "台灣｜バトンロード",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-tw-1536467780"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536467920",
+          "label": "日本｜バトンロード",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+          "releaseId": "apple-jp-1536467780"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "boruto-naruto-next-generations-op-1-song-studio",
+          "title": "バトンロード",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1536496603",
+          "title": "バトンロード - Single",
+          "artistDisplayName": "KANA-BOON",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1536496603",
+          "title": "バトンロード - Single",
+          "artistDisplayName": "KANA-BOON",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1536496603",
+          "title": "バトンロード - Single",
+          "artistDisplayName": "KANA-BOON",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1538170905",
+          "title": "NAMiDA",
+          "artistDisplayName": "KANA-BOON",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-09-27",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1538170905",
+          "title": "NAMiDA",
+          "artistDisplayName": "KANA-BOON",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-09-27",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1538170905",
+          "title": "NAMiDA",
+          "artistDisplayName": "KANA-BOON",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-09-27",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1536467780",
+          "title": "KANA-BOON THE BEST",
+          "artistDisplayName": "KANA-BOON",
+          "type": "compilation",
+          "region": "HK",
+          "date": {
+            "value": "2020-03-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 19,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1536467780",
+          "title": "KANA-BOON THE BEST",
+          "artistDisplayName": "KANA-BOON",
+          "type": "compilation",
+          "region": "TW",
+          "date": {
+            "value": "2020-03-04",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 19,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1536467780",
+          "title": "KANA-BOON THE BEST",
+          "artistDisplayName": "KANA-BOON",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-04",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 19,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "kscl-2914",
+          "title": "バトンロード",
+          "artistDisplayName": "KANA-BOON",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          },
+          "edition": "日本初回 CD＋DVD",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "KSCL-2914～2915"
+        },
+        {
+          "id": "kscl-2916",
+          "title": "バトンロード",
+          "artistDisplayName": "KANA-BOON",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          },
+          "edition": "日本通常 CD",
+          "tracks": [
+            {
+              "title": "バトンロード",
+              "recordingId": "boruto-naruto-next-generations-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "KSCL-2916"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "已核日本原播用途與已發行音源；另售原播片段的音源與精確剪輯仍待核。",
+          "resumeWhen": "找到權利方明示 TV サイズ的曲目或可比對的正版原播掛字及聲軌時續核。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "boruto-naruto-next-generations-ed-1",
+      "songId": "boruto-naruto-next-generations-ed-1-song",
+      "type": "ED",
+      "sequence": 1,
+      "titleJa": "ドリーミージャーニー",
+      "artistDisplayName": "the peggies",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "日本原 TV 第 1–13 話片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "北澤ゆうほ"
+        },
+        {
+          "role": "lyrics",
+          "name": "北澤ゆうほ"
+        },
+        {
+          "role": "composition",
+          "name": "北澤ゆうほ"
+        },
+        {
+          "role": "arrangement",
+          "name": "the peggies"
+        },
+        {
+          "role": "arrangement",
+          "name": "大久保友裕"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+          "label": "東京電視台｜原播首輪片頭與春夏片尾",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+          "label": "東京電視台｜初期集數與夏季首話 7 月 5 日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/thepeggies/discography/buy/ESCL-4844",
+          "label": "Sony Music｜ドリーミージャーニー日本單曲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/thepeggies/info/481224",
+          "label": "Sony Music｜日本 TV 片尾及單曲發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OAGbhwpHElI",
+          "label": "Sony Music｜2022 remaster 正式音源與署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto?cast=cv",
+          "label": "日本原播片頭片尾逐話對照",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4546",
+          "label": "日本編成與主題歌製作名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/thepeggies/info/543773",
+          "label": "Sony Music｜MMY 全曲及雙碟版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536274784&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536274784&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1536274784&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538135331&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538135331&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538135331&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1641475571&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1641475571&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1641475571&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.sonymusic.co.jp/artist/thepeggies/discography/buy/ESCL-4844",
+            "https://www.sonymusic.co.jp/artist/thepeggies/info/481224",
+            "https://www.youtube.com/watch?v=OAGbhwpHElI",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.sonymusic.co.jp/artist/thepeggies/discography/buy/ESCL-4844",
+            "https://www.sonymusic.co.jp/artist/thepeggies/info/481224",
+            "https://www.youtube.com/watch?v=OAGbhwpHElI",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.sonymusic.co.jp/artist/thepeggies/discography/buy/ESCL-4844",
+            "https://www.sonymusic.co.jp/artist/thepeggies/info/481224",
+            "https://www.youtube.com/watch?v=OAGbhwpHElI",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/thepeggies/discography/buy/ESCL-4844"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-1-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=OAGbhwpHElI",
+            "https://www.sonymusic.co.jp/artist/thepeggies/info/543773"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-1-song-remaster-2022"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536274784&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1536274533"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536274784&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1536274784"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536274784&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1536274533"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536274784&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1536274784"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536274784&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1536274533"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1536274784&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1536274784"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538135331&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538135327"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538135331&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538135331"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538135331&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538135327"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538135331&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538135331"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538135331&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538135327"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538135331&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538135331"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1641475571&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1641475567"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1641475571&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1641475571"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1641475571&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1641475567"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1641475571&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1641475571"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1641475571&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1641475567"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1641475571&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1641475571"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/thepeggies/discography/buy/ESCL-4844"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "escl-4844"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/thepeggies/info/543773",
+            "https://www.youtube.com/watch?v=OAGbhwpHElI"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "escl-5702"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=OAGbhwpHElI"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "OAGbhwpHElI"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536274784",
+          "label": "香港｜ドリーミージャーニー",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+          "releaseId": "apple-hk-1536274533"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1536274784",
+          "label": "台灣｜ドリーミージャーニー",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+          "releaseId": "apple-tw-1536274533"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536274784",
+          "label": "日本｜ドリーミージャーニー",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+          "releaseId": "apple-jp-1536274533"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538135331",
+          "label": "香港｜ドリーミージャーニー",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+          "releaseId": "apple-hk-1538135327"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538135331",
+          "label": "台灣｜ドリーミージャーニー",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+          "releaseId": "apple-tw-1538135327"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538135331",
+          "label": "日本｜ドリーミージャーニー",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+          "releaseId": "apple-jp-1538135327"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1641475571",
+          "label": "香港｜ドリーミージャーニー (Remastered 2022)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+          "releaseId": "apple-hk-1641475567"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1641475571",
+          "label": "台灣｜ドリーミージャーニー (Remastered 2022)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+          "releaseId": "apple-tw-1641475567"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1641475571",
+          "label": "日本｜ドリーミージャーニー (Remastered 2022)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+          "releaseId": "apple-jp-1641475567"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "boruto-naruto-next-generations-ed-1-song-studio",
+          "title": "ドリーミージャーニー",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+          "title": "ドリーミージャーニー (Remastered 2022)",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1536274533",
+          "title": "ドリーミージャーニー - Single",
+          "artistDisplayName": "the peggies",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-05-10",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1536274533",
+          "title": "ドリーミージャーニー - Single",
+          "artistDisplayName": "the peggies",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-05-10",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1536274533",
+          "title": "ドリーミージャーニー - Single",
+          "artistDisplayName": "the peggies",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-05-10",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1538135327",
+          "title": "Hell like Heaven",
+          "artistDisplayName": "the peggies",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-02-06",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1538135327",
+          "title": "Hell like Heaven",
+          "artistDisplayName": "the peggies",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-02-06",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1538135327",
+          "title": "Hell like Heaven",
+          "artistDisplayName": "the peggies",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-02-06",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1641475567",
+          "title": "MMY",
+          "artistDisplayName": "the peggies",
+          "type": "compilation",
+          "region": "HK",
+          "date": {
+            "value": "2022-09-07",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー (Remastered 2022)",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1641475567",
+          "title": "MMY",
+          "artistDisplayName": "the peggies",
+          "type": "compilation",
+          "region": "TW",
+          "date": {
+            "value": "2022-09-07",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー (Remastered 2022)",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1641475567",
+          "title": "MMY",
+          "artistDisplayName": "the peggies",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-09-07",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー (Remastered 2022)",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "escl-4844",
+          "title": "ドリーミージャーニー",
+          "artistDisplayName": "the peggies",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-05-10",
+            "precision": "day"
+          },
+          "edition": "日本初回 CD＋DVD",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "ESCL-4844～4845"
+        },
+        {
+          "id": "escl-5702",
+          "title": "MMY",
+          "artistDisplayName": "the peggies",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-09-07",
+            "precision": "day"
+          },
+          "edition": "日本初回雙碟",
+          "tracks": [
+            {
+              "title": "ドリーミージャーニー",
+              "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "ESCL-5702～5703"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "已核日本原播用途與已發行音源；另售原播片段的音源與精確剪輯仍待核。",
+          "resumeWhen": "找到權利方明示 TV サイズ的曲目或可比對的正版原播掛字及聲軌時續核。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "boruto-naruto-next-generations-ed-2",
+      "songId": "boruto-naruto-next-generations-ed-2-song",
+      "type": "ED",
+      "sequence": 2,
+      "titleJa": "サヨナラムーンタウン",
+      "artistDisplayName": "シナリオアート",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "日本原 TV 第 14–26 話片尾，2017/7/5 起。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "ハヤシコウスケ"
+        },
+        {
+          "role": "vocals",
+          "name": "ハットリクミコ"
+        },
+        {
+          "role": "lyrics",
+          "name": "ハヤシコウスケ"
+        },
+        {
+          "role": "composition",
+          "name": "シナリオアート"
+        },
+        {
+          "role": "arrangement",
+          "name": "シナリオアート"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+          "label": "東京電視台｜原播首輪片頭與春夏片尾",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+          "label": "東京電視台｜初期集數與夏季首話 7 月 5 日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+          "label": "東京電視台｜夏季續篇集數與原播日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/scenarioart/info/483980",
+          "label": "Sony Music｜日本 TV 片尾及兩首減聲版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.scenarioart.jp/pages/1691232/discography",
+          "label": "Scenarioart｜單曲四曲及日本商品編號",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto?cast=cv",
+          "label": "日本原播片頭片尾逐話對照",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4546",
+          "label": "日本編成與主題歌製作名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://contents.oricon.co.jp/prof/590845/lyrics/86439/",
+          "label": "Oricon｜作詞、作曲與編曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RzkM6gh8zQo",
+          "label": "Scenarioart｜代官山 UNIT 公演",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169089&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169089&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169089&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169091&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169091&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169091&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169092&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169092&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538169092&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=iAplVkzlfvs",
+          "label": "シナリオアート Official YouTube Channel｜シナリオアート「サヨナラムーンタウン」Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cho-animedia.jp/article/2017/09/20/3784.html",
+          "label": "樂團訪談｜TV 片尾 89 秒的編排",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.sonymusic.co.jp/artist/scenarioart/info/483980",
+            "https://www.scenarioart.jp/pages/1691232/discography",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.sonymusic.co.jp/artist/scenarioart/info/483980",
+            "https://www.scenarioart.jp/pages/1691232/discography",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.sonymusic.co.jp/artist/scenarioart/info/483980",
+            "https://www.scenarioart.jp/pages/1691232/discography",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://contents.oricon.co.jp/prof/590845/lyrics/86439/",
+            "https://www.sonymusic.co.jp/artist/scenarioart/info/483980"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.scenarioart.jp/pages/1691232/discography"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-2-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/scenarioart/info/483980",
+            "https://www.scenarioart.jp/pages/1691232/discography"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/scenarioart/info/483980",
+            "https://www.scenarioart.jp/pages/1691232/discography"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=RzkM6gh8zQo"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-2-song-2019-unit-live"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169089&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169089&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538169089"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169089&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169089&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538169089"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169089&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169089&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538169089"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169091&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169091&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538169091"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169091&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169091&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538169091"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169091&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169091&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538169091"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169092&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169092&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538169092"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169092&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169092&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538169092"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169092&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538169088"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538169092&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538169092"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.scenarioart.jp/pages/1691232/discography",
+            "https://www.sonymusic.co.jp/artist/scenarioart/info/483980"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "kscl-2968"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=iAplVkzlfvs"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "iAplVkzlfvs"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=RzkM6gh8zQo"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "RzkM6gh8zQo"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://cho-animedia.jp/article/2017/09/20/3784.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-2"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538169089",
+          "label": "香港｜サヨナラムーンタウン",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-studio",
+          "releaseId": "apple-hk-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538169089",
+          "label": "台灣｜サヨナラムーンタウン",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-studio",
+          "releaseId": "apple-tw-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538169089",
+          "label": "日本｜サヨナラムーンタウン",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-studio",
+          "releaseId": "apple-jp-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538169091",
+          "label": "香港｜サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+          "releaseId": "apple-hk-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538169091",
+          "label": "台灣｜サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+          "releaseId": "apple-tw-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538169091",
+          "label": "日本｜サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+          "releaseId": "apple-jp-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538169092",
+          "label": "香港｜サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+          "releaseId": "apple-hk-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538169092",
+          "label": "台灣｜サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+          "releaseId": "apple-tw-1538169088"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538169092",
+          "label": "日本｜サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+          "releaseId": "apple-jp-1538169088"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "boruto-naruto-next-generations-ed-2-song-studio",
+          "title": "サヨナラムーンタウン",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+          "title": "サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+          "kind": "vocal",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "ハットリクミコ"
+            }
+          ]
+        },
+        {
+          "id": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+          "title": "サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+          "kind": "vocal",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "ハヤシコウスケ"
+            }
+          ]
+        },
+        {
+          "id": "boruto-naruto-next-generations-ed-2-song-2019-unit-live",
+          "title": "サヨナラムーンタウン (代官山 UNIT Live)",
+          "kind": "live",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1538169088",
+          "title": "サヨナラムーンタウン - EP",
+          "artistDisplayName": "Scenarioart",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-09-06",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "サヨナラムーンタウン",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1538169088",
+          "title": "サヨナラムーンタウン - EP",
+          "artistDisplayName": "Scenarioart",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-09-06",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "サヨナラムーンタウン",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1538169088",
+          "title": "サヨナラムーンタウン - EP",
+          "artistDisplayName": "シナリオアート",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-09-06",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "サヨナラムーンタウン",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "kscl-2968",
+          "title": "サヨナラムーンタウン",
+          "artistDisplayName": "シナリオアート",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-09-06",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "サヨナラムーンタウン",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (クミコと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kumiko-vocals",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "サヨナラムーンタウン Instrumental (コウスケと歌おうver.)",
+              "recordingId": "boruto-naruto-next-generations-ed-2-song-kosuke-vocals",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "KSCL-2968"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "已核日本原播用途與已發行音源；另售原播片段的音源與精確剪輯仍待核。",
+          "resumeWhen": "找到權利方明示 TV サイズ的曲目或可比對的正版原播掛字及聲軌時續核。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "boruto-naruto-next-generations-op-2",
+      "songId": "boruto-naruto-next-generations-op-2-song",
+      "type": "OP",
+      "sequence": 2,
+      "titleJa": "OVER",
+      "artistDisplayName": "Little Glee Monster",
+      "seasonIds": [
+        "2017-fall",
+        "2018-winter"
+      ],
+      "usageLabel": "日本原 TV 第 27–51 話片頭。第 27–39 話為 2017 秋，第 40–51 話為 2018 冬。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "かれん"
+        },
+        {
+          "role": "vocals",
+          "name": "MAYU"
+        },
+        {
+          "role": "vocals",
+          "name": "芹奈"
+        },
+        {
+          "role": "vocals",
+          "name": "manaka"
+        },
+        {
+          "role": "vocals",
+          "name": "アサヒ"
+        },
+        {
+          "role": "lyrics",
+          "name": "KOUDAI IWATSUBO"
+        },
+        {
+          "role": "composition",
+          "name": "KEN for 2SOUL MUSIC Inc."
+        },
+        {
+          "role": "composition",
+          "name": "Philip Woo"
+        },
+        {
+          "role": "composition",
+          "name": "kyte"
+        },
+        {
+          "role": "arrangement",
+          "name": "KEN for 2SOUL MUSIC Inc."
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+          "label": "東京電視台｜2017 秋至 2018 冬片頭片尾",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+          "label": "東京電視台｜第 27 話於 10 月 4 日原播",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+          "label": "東京電視台｜第 39、40 話跨年原播日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+          "label": "東京電視台｜2018 冬第 51 話及下季換曲前後",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/487160",
+          "label": "Sony Music｜兩主打實體版及原唱、TV 尺寸曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/LittleGleeMonster/discography/buy/SRCL-9623",
+          "label": "Sony Music｜OVER 日本動畫盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+          "label": "Sony Music｜BORUTO THE BEST 曲序及正式演唱名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto?cast=cv",
+          "label": "日本逐話表｜第 27–51 話主題歌及第 34 話插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4546/time",
+          "label": "日本原期編成日、時段及逐話用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.uta-net.com/song/238932/",
+          "label": "曲目署名｜詞曲及編曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1590803151",
+          "label": "Apple Music 香港｜2019 武道館現場音源",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537752530&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537752530&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537752530&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538282531&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538282531&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538282531&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1547736435&country=hk",
+          "label": "Apple 香港｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1547736435&country=tw",
+          "label": "Apple 台灣｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1547736435&country=jp",
+          "label": "Apple 日本｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537752535&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537752535&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537752535&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1590803674&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1590803674&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1590803674&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=K8MVdvIj0xY",
+          "label": "Little Glee Monster｜Little Glee Monster「OVER」Short Ver.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://online.aniplex.co.jp/itemonZcJJda.html",
+          "label": "Aniplex｜BORUTO THE BEST 日本實體版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/487160",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/discography/buy/SRCL-9623",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546/time",
+            "https://www.uta-net.com/song/238932/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/487160",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/discography/buy/SRCL-9623",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546/time",
+            "https://www.uta-net.com/song/238932/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/487160",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/discography/buy/SRCL-9623",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546/time",
+            "https://www.uta-net.com/song/238932/"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/discography/buy/SRCL-9623"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-2-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/487160",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/discography/buy/SRCL-9623"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-2-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/487160"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-2-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1590803151"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-op-2-song-budokan-2019-live"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752530&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1537752527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752530&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1537752530"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752530&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1537752527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752530&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1537752530"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752530&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1537752527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752530&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1537752530"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538282531&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538282527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538282531&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538282531"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538282531&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538282527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538282531&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538282531"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538282531&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538282527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538282531&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538282531"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1547736435&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1547735368"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1547736435&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1547736435"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1547736435&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1547735368"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1547736435&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1547736435"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1547736435&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1547735368"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1547736435&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1547736435"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752535&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1537752527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752535&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1537752535"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752535&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1537752527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752535&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1537752535"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752535&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1537752527"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537752535&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1537752535"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1590803674&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1590803151"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1590803674&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1590803674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1590803674&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1590803151"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1590803674&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1590803674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1590803674&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1590803151"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1590803674&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1590803674"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/discography/buy/SRCL-9623",
+            "https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/487160"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "srcl-9623"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=K8MVdvIj0xY"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "K8MVdvIj0xY"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://online.aniplex.co.jp/itemonZcJJda.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "svwc-70468"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537752530",
+          "label": "香港｜OVER",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-hk-1537752527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1537752530",
+          "label": "台灣｜OVER",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-tw-1537752527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537752530",
+          "label": "日本｜OVER",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-jp-1537752527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538282531",
+          "label": "香港｜OVER",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-hk-1538282527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538282531",
+          "label": "台灣｜OVER",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-tw-1538282527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538282531",
+          "label": "日本｜OVER",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-jp-1538282527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1547736435",
+          "label": "香港｜OVER",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-hk-1547735368"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1547736435",
+          "label": "台灣｜OVER",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-tw-1547735368"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1547736435",
+          "label": "日本｜OVER",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+          "releaseId": "apple-jp-1547735368"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537752535",
+          "label": "香港｜OVER -instrumental-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-instrumental",
+          "releaseId": "apple-hk-1537752527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1537752535",
+          "label": "台灣｜OVER -instrumental-",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-instrumental",
+          "releaseId": "apple-tw-1537752527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537752535",
+          "label": "日本｜OVER -instrumental-",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-instrumental",
+          "releaseId": "apple-jp-1537752527"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1590803674",
+          "label": "香港｜OVER -Live in BUDOKAN 2019～Calling Over!!!!!-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-budokan-2019-live",
+          "releaseId": "apple-hk-1590803151"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1590803674",
+          "label": "台灣｜OVER -Live in BUDOKAN 2019～Calling Over!!!!!-",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-budokan-2019-live",
+          "releaseId": "apple-tw-1590803151"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1590803674",
+          "label": "日本｜OVER -Live in BUDOKAN 2019～Calling Over!!!!!-",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-op-2-song-budokan-2019-live",
+          "releaseId": "apple-jp-1590803151"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "boruto-naruto-next-generations-op-2-song-studio",
+          "title": "OVER",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-op-2-song-tv",
+          "title": "OVER -TV size-",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "boruto-naruto-next-generations-op-2-song-instrumental",
+          "title": "OVER -instrumental-",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-op-2-song-budokan-2019-live",
+          "title": "OVER -Live in BUDOKAN 2019～Calling Over!!!!!-",
+          "kind": "live",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1537752527",
+          "title": "OVER/ヒカルカケラ (Special Edition)",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-08",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "OVER -instrumental-",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-instrumental",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1537752527",
+          "title": "OVER/ヒカルカケラ (Special Edition)",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-08",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "OVER -instrumental-",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-instrumental",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1537752527",
+          "title": "OVER/ヒカルカケラ (Special Edition)",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-08",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "OVER -instrumental-",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-instrumental",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1538282527",
+          "title": "juice",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1538282527",
+          "title": "juice",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1538282527",
+          "title": "juice",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2018-01-17",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1547735368",
+          "title": "GRADATI∞N",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "compilation",
+          "region": "HK",
+          "date": {
+            "value": "2021-01-20",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 11,
+              "disc": 2
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1547735368",
+          "title": "GRADATI∞N",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "compilation",
+          "region": "TW",
+          "date": {
+            "value": "2021-01-20",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 11,
+              "disc": 2
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1547735368",
+          "title": "GRADATI∞N",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2021-01-20",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 11,
+              "disc": 2
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1590803151",
+          "title": "Live in BUDOKAN 2019～Calling Over!!!!!",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2021-10-29",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "OVER -Live in BUDOKAN 2019～Calling Over!!!!!-",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-budokan-2019-live",
+              "position": 18,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1590803151",
+          "title": "Live in BUDOKAN 2019～Calling Over!!!!!",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2021-10-29",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "OVER -Live in BUDOKAN 2019～Calling Over!!!!!-",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-budokan-2019-live",
+              "position": 18,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1590803151",
+          "title": "Live in BUDOKAN 2019～Calling Over!!!!!",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2021-10-29",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "OVER -Live in BUDOKAN 2019～Calling Over!!!!!-",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-budokan-2019-live",
+              "position": 18,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "srcl-9623",
+          "title": "OVER／ヒカルカケラ",
+          "artistDisplayName": "Little Glee Monster",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-08",
+            "precision": "day"
+          },
+          "edition": "日本期間生產 CD",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "OVER -TV size-",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-tv",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "SRCL-9623"
+        },
+        {
+          "id": "svwc-70468",
+          "title": "BORUTO THE BEST",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-12-18",
+            "precision": "day"
+          },
+          "edition": "日本期間生產 CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "OVER",
+              "recordingId": "boruto-naruto-next-generations-op-2-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "SVWC-70468～70469"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "platform_availability"
+          ],
+          "note": "香港原唱、伴奏及武道館現場錄音均可查。明示 TV size 的音源已確認日本實體動畫盤。",
+          "resumeWhen": "香港或日本正式數位上架時核對標為 TV size 的曲位。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "boruto-naruto-next-generations-ed-3",
+      "songId": "boruto-naruto-next-generations-ed-3-song",
+      "type": "ED",
+      "sequence": 3,
+      "titleJa": "僕は走り続ける",
+      "artistDisplayName": "メロフロート",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "日本原 TV 第 27–39 話片尾，2017/10/4 至 12/27。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "Yu-Ki"
+        },
+        {
+          "role": "vocals",
+          "name": "KENT"
+        },
+        {
+          "role": "lyrics",
+          "name": "MELOFLOAT"
+        },
+        {
+          "role": "composition",
+          "name": "Gouya I"
+        },
+        {
+          "role": "arrangement",
+          "name": "Yoichiro Nomura"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+          "label": "東京電視台｜2017 秋至 2018 冬片頭片尾",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+          "label": "東京電視台｜第 27 話於 10 月 4 日原播",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+          "label": "東京電視台｜第 39、40 話跨年原播日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438",
+          "label": "Sony Music｜原唱、伴奏與 TV 尺寸的日本動畫盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+          "label": "Sony Music｜BORUTO THE BEST 曲序及正式演唱名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4546/time",
+          "label": "日本原期編成日、時段及逐話用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto?cast=cv",
+          "label": "日本逐話表｜第 27–51 話主題歌及第 34 話插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://utaten.com/lyric/sa17101605/",
+          "label": "曲目署名｜詞曲及編曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://meetia.net/interview/melofloat-run/",
+          "label": "同期樂團訪談｜兩位主唱與 DJ",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535547950&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535547950&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535547950&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538102482&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538102482&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1538102482&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535623970&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535623970&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535623970&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535547952&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535547952&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1535547952&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3437",
+          "label": "Sony Music｜一般版曲序與演唱",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://online.aniplex.co.jp/itemonZcJJda.html",
+          "label": "Aniplex｜BORUTO THE BEST 日本實體版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://cal.syoboi.jp/tid/4546/time",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://utaten.com/lyric/sa17101605/",
+            "https://meetia.net/interview/melofloat-run/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-3-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://cal.syoboi.jp/tid/4546/time",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://utaten.com/lyric/sa17101605/",
+            "https://meetia.net/interview/melofloat-run/"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-3"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://cal.syoboi.jp/tid/4546/time",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://utaten.com/lyric/sa17101605/",
+            "https://meetia.net/interview/melofloat-run/"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-3-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-3-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-3-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547950&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1535547949"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547950&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1535547950"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547950&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1535547949"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547950&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1535547950"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547950&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1535547949"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547950&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1535547950"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538102482&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1538102479"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538102482&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1538102482"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538102482&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1538102479"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538102482&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1538102482"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538102482&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1538102479"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1538102482&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1538102482"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535623970&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1535623969"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535623970&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1535623970"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535623970&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1535623969"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535623970&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1535623970"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535623970&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1535623969"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535623970&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1535623970"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547952&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1535547949"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547952&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1535547952"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547952&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1535547949"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547952&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1535547952"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547952&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1535547949"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1535547952&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1535547952"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3438"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "aicl-3438"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/melofloat/discography/buy/AICL-3437"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "aicl-3437"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://online.aniplex.co.jp/itemonZcJJda.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "svwc-70468"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1535547950",
+          "label": "香港｜僕は走り続ける",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-hk-1535547949"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1535547950",
+          "label": "台灣｜僕は走り続ける",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-tw-1535547949"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1535547950",
+          "label": "日本｜僕は走り続ける",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-jp-1535547949"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538102482",
+          "label": "香港｜僕は走り続ける",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-hk-1538102479"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1538102482",
+          "label": "台灣｜僕は走り続ける",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-tw-1538102479"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538102482",
+          "label": "日本｜僕は走り続ける",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-jp-1538102479"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1535623970",
+          "label": "香港｜僕は走り続ける",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-hk-1535623969"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1535623970",
+          "label": "台灣｜僕は走り続ける",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-tw-1535623969"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1535623970",
+          "label": "日本｜僕は走り続ける",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+          "releaseId": "apple-jp-1535623969"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1535547952",
+          "label": "香港｜僕は走り続ける -Instrumental-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+          "releaseId": "apple-hk-1535547949"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1535547952",
+          "label": "台灣｜僕は走り続ける -Instrumental-",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+          "releaseId": "apple-tw-1535547949"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1535547952",
+          "label": "日本｜僕は走り続ける -Instrumental-",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+          "releaseId": "apple-jp-1535547949"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "boruto-naruto-next-generations-ed-3-song-studio",
+          "title": "僕は走り続ける",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-ed-3-song-instrumental",
+          "title": "僕は走り続ける -Instrumental-",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-ed-3-song-tv",
+          "title": "僕は走り続ける -TV Size ver.-",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1535547949",
+          "title": "僕は走り続ける - EP",
+          "artistDisplayName": "MELOFLOAT",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-15",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "僕は走り続ける -Instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1535547949",
+          "title": "僕は走り続ける - EP",
+          "artistDisplayName": "MELOFLOAT",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-15",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "僕は走り続ける -Instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1535547949",
+          "title": "僕は走り続ける - EP",
+          "artistDisplayName": "メロフロート",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-15",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "僕は走り続ける -Instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1538102479",
+          "title": "ON THE ROAD 2",
+          "artistDisplayName": "MELOFLOAT",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2018-09-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1538102479",
+          "title": "ON THE ROAD 2",
+          "artistDisplayName": "MELOFLOAT",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2018-09-26",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1538102479",
+          "title": "ON THE ROAD 2",
+          "artistDisplayName": "メロフロート",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2018-09-26",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1535623969",
+          "title": "僕は走り続ける - Single",
+          "artistDisplayName": "MELOFLOAT",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1535623969",
+          "title": "僕は走り続ける - Single",
+          "artistDisplayName": "MELOFLOAT",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-10-04",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1535623969",
+          "title": "僕は走り続ける - Single",
+          "artistDisplayName": "メロフロート",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-04",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "aicl-3438",
+          "title": "僕は走り続ける",
+          "artistDisplayName": "メロフロート",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-15",
+            "precision": "day"
+          },
+          "edition": "日本期間生產 CD",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "僕は走り続ける -Instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "僕は走り続ける -TV Size ver.-",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-tv",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AICL-3438"
+        },
+        {
+          "id": "aicl-3437",
+          "title": "僕は走り続ける",
+          "artistDisplayName": "メロフロート",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-15",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "僕は走り続ける（Instrumental）",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AICL-3437"
+        },
+        {
+          "id": "svwc-70468",
+          "title": "BORUTO THE BEST",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-12-18",
+            "precision": "day"
+          },
+          "edition": "日本期間生產 CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "僕は走り続ける",
+              "recordingId": "boruto-naruto-next-generations-ed-3-song-studio",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "SVWC-70468～70469"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "platform_availability"
+          ],
+          "note": "香港原唱與伴奏已核，明示 TV Size ver. 的另行數位發行仍待考。",
+          "resumeWhen": "SONY 或正版平台公開相應地區的 TV Size ver. 曲位時核對。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "boruto-naruto-next-generations-ed-4",
+      "songId": "boruto-naruto-next-generations-ed-4-song",
+      "type": "ED",
+      "sequence": 4,
+      "titleJa": "デンシンタマシイ",
+      "artistDisplayName": "ゲーム実況者わくわくバンド",
+      "seasonIds": [
+        "2018-winter"
+      ],
+      "usageLabel": "日本原 TV 第 40–51 話片尾，2018/1/10 至 3/28。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "湯毛"
+        },
+        {
+          "role": "lyrics",
+          "name": "ゲーム実況者わくわくバンド"
+        },
+        {
+          "role": "composition",
+          "name": "せらみかる"
+        },
+        {
+          "role": "arrangement",
+          "name": "ゲーム実況者わくわくバンド"
+        },
+        {
+          "role": "arrangement",
+          "name": "黒沢ダイスケ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+          "label": "東京電視台｜2017 秋至 2018 冬片頭片尾",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+          "label": "東京電視台｜第 39、40 話跨年原播日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+          "label": "東京電視台｜2018 冬第 51 話及下季換曲前後",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/wakuwakuband/discography/SRCL-9697",
+          "label": "Sony Music｜原唱、伴奏及日本限定發行曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=n88D2fe3_v4",
+          "label": "遊戲實況者樂團｜官方 MV 與作詞、作編曲署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+          "label": "Sony Music｜BORUTO THE BEST 曲序及正式演唱名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto?cast=cv",
+          "label": "日本逐話表｜第 27–51 話主題歌及第 34 話插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4546/time",
+          "label": "日本原期編成日、時段及逐話用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537754745&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537754745&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537754745&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1728416277&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1728416277&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1728416277&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537754750&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537754750&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1537754750&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://online.aniplex.co.jp/itemonZcJJda.html",
+          "label": "Aniplex｜BORUTO THE BEST 日本實體版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+            "https://www.sonymusic.co.jp/artist/wakuwakuband/discography/SRCL-9697",
+            "https://www.youtube.com/watch?v=n88D2fe3_v4",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546/time"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-4-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+            "https://www.sonymusic.co.jp/artist/wakuwakuband/discography/SRCL-9697",
+            "https://www.youtube.com/watch?v=n88D2fe3_v4",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546/time"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-4"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/boruto/music/",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+            "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+            "https://www.sonymusic.co.jp/artist/wakuwakuband/discography/SRCL-9697",
+            "https://www.youtube.com/watch?v=n88D2fe3_v4",
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://cal.syoboi.jp/tid/4546/time"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/wakuwakuband/discography/SRCL-9697"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-4-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/wakuwakuband/discography/SRCL-9697"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-ed-4-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754745&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1537754743"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754745&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1537754745"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754745&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1537754743"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754745&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1537754745"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754745&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1537754743"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754745&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1537754745"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1728416277&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1728415977"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1728416277&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1728416277"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1728416277&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1728415977"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1728416277&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1728416277"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1728416277&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1728415977"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1728416277&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1728416277"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754750&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1537754743"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754750&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1537754750"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754750&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1537754743"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754750&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1537754750"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754750&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1537754743"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1537754750&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1537754750"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/wakuwakuband/discography/SRCL-9697"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "srcl-9697"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=n88D2fe3_v4"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "n88D2fe3_v4"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/coalamode/info/511579",
+            "https://online.aniplex.co.jp/itemonZcJJda.html"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "svwc-70468"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537754745",
+          "label": "香港｜デンシンタマシイ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+          "releaseId": "apple-hk-1537754743"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1537754745",
+          "label": "台灣｜デンシンタマシイ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+          "releaseId": "apple-tw-1537754743"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537754745",
+          "label": "日本｜デンシンタマシイ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+          "releaseId": "apple-jp-1537754743"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1728416277",
+          "label": "香港｜デンシンタマシイ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+          "releaseId": "apple-hk-1728415977"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1728416277",
+          "label": "台灣｜デンシンタマシイ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+          "releaseId": "apple-tw-1728415977"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1728416277",
+          "label": "日本｜デンシンタマシイ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+          "releaseId": "apple-jp-1728415977"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537754750",
+          "label": "香港｜デンシンタマシイ -instrumental-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-instrumental",
+          "releaseId": "apple-hk-1537754743"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1537754750",
+          "label": "台灣｜デンシンタマシイ -instrumental-",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-instrumental",
+          "releaseId": "apple-tw-1537754743"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537754750",
+          "label": "日本｜デンシンタマシイ -instrumental-",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-ed-4-song-instrumental",
+          "releaseId": "apple-jp-1537754743"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "boruto-naruto-next-generations-ed-4-song-studio",
+          "title": "デンシンタマシイ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-ed-4-song-instrumental",
+          "title": "デンシンタマシイ -instrumental-",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1537754743",
+          "title": "デンシンタマシイ (Special Edition) - EP",
+          "artistDisplayName": "GAMEJIKKYOUSHA WAKUWAKU BAND",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "デンシンタマシイ -instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1537754743",
+          "title": "デンシンタマシイ (Special Edition) - EP",
+          "artistDisplayName": "GAMEJIKKYOUSHA WAKUWAKU BAND",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "デンシンタマシイ -instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1537754743",
+          "title": "デンシンタマシイ (Special Edition) - EP",
+          "artistDisplayName": "ゲーム実況者わくわくバンド",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "デンシンタマシイ -instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1728415977",
+          "title": "Wonderful Knockout",
+          "artistDisplayName": "GAMEJIKKYOUSHA WAKUWAKU BAND",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2024-02-14",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 14,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1728415977",
+          "title": "Wonderful Knockout",
+          "artistDisplayName": "GAMEJIKKYOUSHA WAKUWAKU BAND",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2024-02-14",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 14,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1728415977",
+          "title": "Wonderful Knockout",
+          "artistDisplayName": "ゲーム実況者わくわくバンド",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2024-02-14",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 14,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "srcl-9697",
+          "title": "デンシンタマシイ",
+          "artistDisplayName": "ゲーム実況者わくわくバンド",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本完全生產限定 CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "デンシンタマシイ -instrumental-",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "SRCL-9697～9699"
+        },
+        {
+          "id": "svwc-70468",
+          "title": "BORUTO THE BEST",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-12-18",
+            "precision": "day"
+          },
+          "edition": "日本期間生產 CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "デンシンタマシイ",
+              "recordingId": "boruto-naruto-next-generations-ed-4-song-studio",
+              "position": 6,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "SVWC-70468～70469"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "note": "已核原唱和伴奏，MV 發布方表達的是影片全長；原播播出剪輯與獨立 TV 版待核。",
+          "resumeWhen": "權利人明示 TV 版音源或取得可比較的日本正片音軌時續查。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "boruto-naruto-next-generations-in-2",
+      "songId": "boruto-naruto-next-generations-become-the-wind-song",
+      "type": "IN",
+      "sequence": 2,
+      "titleJa": "風になれ",
+      "artistDisplayName": "Ray & 刃-yaiba-",
+      "seasonIds": [
+        "2017-summer",
+        "2017-fall"
+      ],
+      "usageLabel": "日本原 TV 第 15、34 話日文劇中歌，分屬 2017 夏及秋。第 175 話英語演唱另按用途登記。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "Ray"
+        },
+        {
+          "role": "lyrics",
+          "name": "Ray"
+        },
+        {
+          "role": "composition",
+          "name": "高梨康治"
+        },
+        {
+          "role": "arrangement",
+          "name": "高梨康治"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-04",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sonymusic.co.jp/jlist/soundtrack/SVWC-70274",
+          "label": "Sony Music｜原聲第一輯日文原唱及伴奏曲位",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=v0FcRHiNwGw",
+          "label": "刃-yaiba-｜官方 Live Edition，Ray 歌唱及樂團署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto?cast=cv",
+          "label": "日本逐話表｜第 27–51 話主題歌及第 34 話插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.mau2.com/anime/boruto/ep/15",
+          "label": "原播逐話資料｜第 15 話日文插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.animesonglyrics.com/boruto-naruto-next-generations/kaze-ni-nare/video",
+          "label": "逐話交叉核對｜第 15、34 話歌曲位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://tower.jp/item/4502367",
+          "label": "CD 發行署名｜Ray、高梨康治及刃-yaiba-",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1584799340&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1584799340&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1584799340&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1584799745&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1584799745&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1584799745&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-04"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/jlist/soundtrack/SVWC-70274",
+            "https://www.youtube.com/watch?v=v0FcRHiNwGw",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://www.mau2.com/anime/boruto/ep/15",
+            "https://www.animesonglyrics.com/boruto-naruto-next-generations/kaze-ni-nare/video",
+            "https://tower.jp/item/4502367"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-become-the-wind-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/jlist/soundtrack/SVWC-70274",
+            "https://www.youtube.com/watch?v=v0FcRHiNwGw",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://www.mau2.com/anime/boruto/ep/15",
+            "https://www.animesonglyrics.com/boruto-naruto-next-generations/kaze-ni-nare/video",
+            "https://tower.jp/item/4502367"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-in-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/jlist/soundtrack/SVWC-70274",
+            "https://www.youtube.com/watch?v=v0FcRHiNwGw",
+            "https://www.mau2.com/anime/boruto?cast=cv",
+            "https://www.mau2.com/anime/boruto/ep/15",
+            "https://www.animesonglyrics.com/boruto-naruto-next-generations/kaze-ni-nare/video",
+            "https://tower.jp/item/4502367"
+          ],
+          "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/jlist/soundtrack/SVWC-70274",
+            "https://tower.jp/item/4502367"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/jlist/soundtrack/SVWC-70274"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=v0FcRHiNwGw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "boruto-naruto-next-generations-become-the-wind-song-yaiba-live-edition"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799340&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1584799339"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799340&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1584799340"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799340&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1584799339"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799340&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1584799340"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799340&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1584799339"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799340&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1584799340"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799745&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-hk-1584799339"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799745&country=hk"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/hk/song/1584799745"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799745&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-tw-1584799339"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799745&country=tw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/tw/song/1584799745"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799745&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "apple-jp-1584799339"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1584799745&country=jp"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "https://music.apple.com/jp/song/1584799745"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/jlist/soundtrack/SVWC-70274"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "svwc-70274"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=v0FcRHiNwGw"
+          ],
+          "verifiedAt": "2026-12-04",
+          "targetId": "v0FcRHiNwGw"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1584799340",
+          "label": "香港｜風になれ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+          "releaseId": "apple-hk-1584799339"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1584799340",
+          "label": "台灣｜風になれ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+          "releaseId": "apple-tw-1584799339"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1584799340",
+          "label": "日本｜風になれ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+          "releaseId": "apple-jp-1584799339"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1584799745",
+          "label": "香港｜風になれ - Instrumental -",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+          "releaseId": "apple-hk-1584799339"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1584799745",
+          "label": "台灣｜風になれ - Instrumental -",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+          "releaseId": "apple-tw-1584799339"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1584799745",
+          "label": "日本｜風になれ - Instrumental -",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-04",
+          "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+          "releaseId": "apple-jp-1584799339"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+          "title": "風になれ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+          "title": "風になれ - Instrumental -",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "boruto-naruto-next-generations-become-the-wind-song-yaiba-live-edition",
+          "title": "風になれ（Live Edition）",
+          "kind": "live",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1584799339",
+          "title": "BORUTO -ボルト- NARUTO NEXT GENERATIONS オリジナルサウンドトラック Ⅰ",
+          "artistDisplayName": "高梨康治 & 刃-yaiba-",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-06-28",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "風になれ",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "風になれ - Instrumental -",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+              "position": 31,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1584799339",
+          "title": "BORUTO -ボルト- NARUTO NEXT GENERATIONS オリジナルサウンドトラック Ⅰ",
+          "artistDisplayName": "高梨康治 & 刃-yaiba-",
+          "type": "soundtrack",
+          "region": "TW",
+          "date": {
+            "value": "2017-06-28",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "風になれ",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "風になれ - Instrumental -",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+              "position": 31,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1584799339",
+          "title": "BORUTO -ボルト- NARUTO NEXT GENERATIONS オリジナルサウンドトラック Ⅰ",
+          "artistDisplayName": "高梨康治 & 刃-yaiba-",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-06-28",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "風になれ",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "風になれ - Instrumental -",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+              "position": 31,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "svwc-70274",
+          "title": "BORUTO -ボルト- NARUTO NEXT GENERATIONS オリジナルサウンドトラック Ⅰ",
+          "artistDisplayName": "高梨康治・刃-yaiba-",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-06-28",
+            "precision": "day"
+          },
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "風になれ",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-japanese",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "風になれ - Instrumental -",
+              "recordingId": "boruto-naruto-next-generations-become-the-wind-song-ost-i-instrumental",
+              "position": 31,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "SVWC-70274"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "兩個原播用途與日文商品音源均可追溯，未比對兩話所用剪輯。",
+          "resumeWhen": "取得第 15、34 話日文原片相同場段和署名時比較。",
+          "checkedAt": "2026-12-04"
+        }
+      ]
     }
   ],
   "metadataSources": [
@@ -8732,7 +15227,7 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
       "label": "2017日本電視首日",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-11-15"
+      "verifiedAt": "2026-12-04"
     },
     {
       "url": "https://www.tv-tokyo.co.jp/anime/boruto/news/index_4.html",
@@ -8817,8 +15312,84 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
       "role": "first_party",
       "language": "ja",
       "verifiedAt": "2026-11-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/kaisha/pdf/170403_2.pdf#page=3",
+      "label": "東京電視台｜2017/4/6 12:00 自家先行配信，於 TV 播出後",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_28.html",
+      "label": "東京電視台｜初期集數與夏季首話 7 月 5 日",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_27.html",
+      "label": "東京電視台｜夏季續篇集數與原播日",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/4546",
+      "label": "日本編成與主題歌製作名義",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_26.html",
+      "label": "東京電視台｜第 39、40 話跨年原播日期",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/boruto/episodes/index_25.html",
+      "label": "東京電視台｜2018 冬第 51 話及下季換曲前後",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/boruto/news/index_9.html",
+      "label": "東京電視台｜第 55 話維持週三，5 月 3 日第 56 話起改週四",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-04"
     }
-  ]
+  ],
+  "broadcastBySeason": {
+    "2017-spring": {
+      "editorialWeekday": 3,
+      "broadcastTimeJst": "17:55",
+      "broadcastLabel": "東京電視台系週三 17:55 JST。自 2017/4/6 12:00 起在「あにてれ」播後配信。"
+    },
+    "2017-summer": {
+      "editorialWeekday": 3,
+      "broadcastTimeJst": "17:55",
+      "broadcastLabel": "東京電視台系週三 17:55 JST。自 2017/4/6 12:00 起在「あにてれ」播後配信。"
+    },
+    "2017-fall": {
+      "editorialWeekday": 3,
+      "broadcastTimeJst": "17:55",
+      "broadcastLabel": "東京電視台系週三常規 17:55 JST。"
+    },
+    "2018-winter": {
+      "editorialWeekday": 3,
+      "broadcastTimeJst": "17:55",
+      "broadcastLabel": "東京電視台系週三常規 17:55 JST，至 2018/4/25 第 55 話。"
+    },
+    "2018-spring": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:25",
+      "broadcastLabel": "東京電視台系 2018/5/3 起週四 19:25 JST。4/25 第 55 話為當季最後一話週三 17:55。"
+    }
+  }
 }),
   spring2020Seed({
   "anilistId": 110130,

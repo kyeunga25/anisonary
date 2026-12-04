@@ -2478,4 +2478,41 @@ export const curated2020SpringThemeVideos = {
   "97938:OP:3": [{"youtubeVideoId": "uJbOqy2skeo", "type": "music_video", "title": "Qyoto「It’s all in the game」京都2022 MV", "channelName": "Qyoto Official YouTube Channel", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "97938:ED:6": [{"youtubeVideoId": "RktT86GlyM0", "type": "music_video", "title": "Bird Bear Hare and Fish - ライカ (Music Video)", "channelName": "BBHF", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "97938:ED:7": [{"youtubeVideoId": "t8rjUuz8Ms0", "type": "music_video", "title": "ヒトリエ「ポラリス」 / HITORIE – Polaris", "channelName": "ヒトリエ / wowaka", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "97938:OP:1": [{"youtubeVideoId": "OFquPzLWJ5Q", "title": "KANA-BOON「バトンロード」Music Video", "channelName": "KANA-BOON Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "-DpiwJWVx9Y", "title": "バトンロード｜唱片公司正式音源", "channelName": "KANA-BOON", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "boruto-naruto-next-generations-op-1-song-studio"}],
+  "97938:ED:1": [{"youtubeVideoId": "OAGbhwpHElI", "title": "ドリーミージャーニー｜唱片公司正式音源", "channelName": "the peggies", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "boruto-naruto-next-generations-ed-1-song-remaster-2022"}],
+  "97938:ED:2": [{"youtubeVideoId": "iAplVkzlfvs", "title": "シナリオアート「サヨナラムーンタウン」Music Video", "channelName": "シナリオアート Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "RzkM6gh8zQo", "title": "サヨナラムーンタウン｜代官山 UNIT 公演", "channelName": "シナリオアート Official YouTube Channel", "type": "live", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "boruto-naruto-next-generations-ed-2-song-2019-unit-live"}],
+  "97938:OP:2": [
+    {
+      "youtubeVideoId": "K8MVdvIj0xY",
+      "title": "Little Glee Monster「OVER」Short Ver.",
+      "channelName": "Little Glee Monster",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97938:ED:4": [
+    {
+      "youtubeVideoId": "n88D2fe3_v4",
+      "title": "ゲーム実況者わくわくバンド「デンシンタマシイ」Music Video",
+      "channelName": "ゲーム実況者わくわくバンド",
+      "type": "full_music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
+  "97938:IN:2": [
+    {
+      "youtubeVideoId": "v0FcRHiNwGw",
+      "title": "風になれ｜刃-yaiba- 正式 Live Edition",
+      "channelName": "刃-yaiba-",
+      "type": "live",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "boruto-naruto-next-generations-become-the-wind-song-yaiba-live-edition"
+    }
+  ]
 } satisfies CuratedThemeVideoOverrideMap;

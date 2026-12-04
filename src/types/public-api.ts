@@ -28,6 +28,12 @@ export interface PublicCatalogReference {
   limitations: string;
 }
 
+export interface PublicSeasonBroadcast {
+  editorialWeekday: number;
+  broadcastTimeJst: string;
+  broadcastLabel: string;
+}
+
 export interface PublicAnimeCard {
   id: string;
   slug: string;
@@ -43,6 +49,7 @@ export interface PublicAnimeCard {
   editorialWeekday?: number;
   broadcastTimeJst?: string;
   broadcastLabel?: string;
+  broadcastBySeason?: Partial<Record<string, PublicSeasonBroadcast>>;
   opCount: number;
   edCount: number;
   hasOfficialVideo: boolean;

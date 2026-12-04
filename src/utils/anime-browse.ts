@@ -51,14 +51,18 @@ export function toAnimeBrowseCard(anime: PublicAnimeCard): AnimeBrowseCard {
   };
 }
 
-export function groupAnimeForBrowse(anime: readonly PublicAnimeCard[]): AnimeBrowseGroup[] {
+export function groupAnimeForBrowse(
+  anime: readonly PublicAnimeCard[],
+  seasonId?: string
+): AnimeBrowseGroup[] {
   const groups: AnimeBrowseGroup[] = [
     ...editorialWeekdays.map((day) => ({ id: `weekday-${day.value}`, label: day.sectionLabel, cards: [] })),
     { id: "streaming", label: "網絡／串流首播", cards: [] },
     { id: "unscheduled", label: "播出日未整理", cards: [] }
   ];
   for (const record of anime) {
-    const card = toAnimeBrowseCard(record);
+    const schedule = seasonId ? record.broadcastBySeason?.[seasonId] : undefined;
+    const card = toAnimeBrowseCard(schedule ? { ...record, ...schedule } : record);
     const id = card.category === "streaming" ? "streaming" : card.weekday ? `weekday-${card.weekday}` : "unscheduled";
     groups.find((group) => group.id === id)!.cards.push(card);
   }
