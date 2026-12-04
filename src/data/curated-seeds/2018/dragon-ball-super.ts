@@ -1,0 +1,3578 @@
+import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
+
+export const dragonBallSuper: CuratedAnimeSeed = {
+  "anilistId": 21175,
+  "anilistUrl": "https://anilist.co/anime/21175",
+  "id": "curated-21175",
+  "slug": "dragon-ball-super",
+  "titleJa": "ドラゴンボール超",
+  "titleRomaji": "Dragon Ball Super",
+  "titleZhHant": "龍珠超",
+  "seasonIds": [
+    "2018-winter",
+    "2017-fall"
+  ],
+  "startDate": "2015-07-05",
+  "editorialWeekday": 7,
+  "broadcastTimeJst": "09:00",
+  "broadcastLabel": "東映動畫製作，2015/7/5 起在日本富士電視台系週日 09:00 JST 播出，2018/3/25 第 131 話完結。2017/10/8 第 109、110 話採一小時編成。",
+  "officialSiteUrl": "https://www.toei-anim.co.jp/tv/dragon_s/",
+  "verifiedAt": "2026-12-03",
+  "metadataVerifiedAt": "2026-12-03",
+  "status": "finished",
+  "sourceReferenceUrls": [
+    "https://www.toei-anim.co.jp/tv/dragon_s/about/",
+    "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+    "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
+    "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes",
+    "https://zh.wikipedia.org/wiki/%E9%BE%8D%E7%8F%A0%E8%B6%85",
+    "https://tubeculture.co/zh-hk/tv/titles/235/"
+  ],
+  "metadataSources": [
+    {
+      "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/",
+      "label": "東映動畫｜日本製作、富士電視台 7 月 5 日首播及星期日 09:00",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+      "label": "東映動畫｜日本原播日期及一小時特別節目",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
+      "label": "東映動畫｜3 月 25 日日本最終話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes",
+      "label": "英語逐話表｜原播及主題交界",
+      "role": "broadcast_cross_check",
+      "language": "en",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/%E9%BE%8D%E7%8F%A0%E8%B6%85",
+      "label": "繁中曲名、香港名稱及主題交界",
+      "role": "broadcast_cross_check",
+      "language": "zh-Hant",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://anilist.co/anime/21175",
+      "label": "AniList｜TV作品識別碼",
+      "role": "identifier",
+      "language": "en",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://tubeculture.co/zh-hk/tv/titles/235/",
+      "label": "香港節目指南｜本地名稱",
+      "role": "localized_cross_check",
+      "language": "zh-Hant",
+      "verifiedAt": "2026-12-03"
+    }
+  ],
+  "themes": [
+    {
+      "id": "dragon-ball-super-op-2",
+      "songId": "dragon-ball-super-op-2-song",
+      "type": "OP",
+      "sequence": 2,
+      "titleJa": "限界突破×サバイバー",
+      "artistDisplayName": "氷川きよし",
+      "seasonIds": [
+        "2017-fall",
+        "2018-winter"
+      ],
+      "usageLabel": "日本原 TV 第 77–130 話片頭，2017 秋第 109–121 話、2018 冬第 122–130 話；第 131 話取消片頭，歌曲另作特別片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "氷川きよし"
+        },
+        {
+          "role": "lyrics",
+          "name": "森雪之丞"
+        },
+        {
+          "role": "composition",
+          "name": "岩崎貴文"
+        },
+        {
+          "role": "arrangement",
+          "name": "籠島裕昌"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映動畫｜歷任 OP、ED 與 2017 年 10 月 8 日換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/hikawa/info/56564.html",
+          "label": "日本哥倫比亞｜片頭全長、伴奏及三種器樂編曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+          "label": "日文主題歌、最終話與插曲的逐話記錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+          "label": "東映動畫｜日本原播日期及一小時特別節目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://wikiwiki.jp/dragonballdc/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%20%E4%BD%BF%E7%94%A8%E8%A9%B1%E6%95%B0%20OP%E6%9B%B2ED%E6%9B%B2",
+          "label": "日文逐話比對｜最終話無片頭，閉幕歌曲位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017082501.html",
+          "label": "東映動畫｜2017 年 8 月 26 日正式發行全文版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本哥倫比亞｜主題歌集與第 12 軌插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690341&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690341&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690341&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1199333564",
+          "label": "唱片方 Apple 日本供應｜曲名明示 TV サイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/news/news2018020501.html",
+          "label": "東映動畫｜正式主題曲集及串田アキラ插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1199333564&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1199333564&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1199333564&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690342&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690342&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690342&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://columbia.jp/artist-info/hikawa/info/56564.html",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+            "https://wikiwiki.jp/dragonballdc/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%20%E4%BD%BF%E7%94%A8%E8%A9%B1%E6%95%B0%20OP%E6%9B%B2ED%E6%9B%B2"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017082501.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "cozc-1387-8"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017082501.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "cokm-40150"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1296690341"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1296690341"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1296690341"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1199333564",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2018020501.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1199333403"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1199333564"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1199333403"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1199333564"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1199333403"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1199333564"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1296690342"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1296690342"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1296690342"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-a-type"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-b-type"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-c-type"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1296690341",
+          "label": "香港｜Limit Break x Survivor",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-studio",
+          "releaseId": "apple-hk-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1296690341",
+          "label": "台灣｜Limit Break x Survivor",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-studio",
+          "releaseId": "apple-tw-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1296690341",
+          "label": "日本｜限界突破×サバイバー",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-studio",
+          "releaseId": "apple-jp-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1199333564",
+          "label": "香港｜Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-tv",
+          "releaseId": "apple-hk-1199333403"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1199333564",
+          "label": "台灣｜Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-tv",
+          "releaseId": "apple-tw-1199333403"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1199333564",
+          "label": "日本｜「ドラゴンボール超」オープニング・テーマ 限界突破×サバイバー (TVサイズ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-tv",
+          "releaseId": "apple-jp-1199333403"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1296690342",
+          "label": "香港｜Limit Break x Survivor (Karaoke)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-karaoke",
+          "releaseId": "apple-hk-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1296690342",
+          "label": "台灣｜Limit Break x Survivor (Karaoke)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-karaoke",
+          "releaseId": "apple-tw-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1296690342",
+          "label": "日本｜限界突破×サバイバー (オリジナル・カラオケ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-karaoke",
+          "releaseId": "apple-jp-1296689980"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-op-2-song-studio",
+          "title": "限界突破×サバイバー",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-tv",
+          "title": "限界突破×サバイバー（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-karaoke",
+          "title": "限界突破×サバイバー（オリジナル・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-a-type",
+          "title": "限界突破×サバイバー（インストゥルメンタル・A Type）",
+          "kind": "instrumental",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "composition",
+              "name": "岩崎貴文"
+            },
+            {
+              "role": "arrangement",
+              "name": "住友紀人"
+            }
+          ]
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-b-type",
+          "title": "限界突破×サバイバー（インストゥルメンタル・B Type）",
+          "kind": "instrumental",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "composition",
+              "name": "岩崎貴文"
+            },
+            {
+              "role": "arrangement",
+              "name": "住友紀人"
+            }
+          ]
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-c-type",
+          "title": "限界突破×サバイバー（インストゥルメンタル・C Type）",
+          "kind": "instrumental",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "composition",
+              "name": "岩崎貴文"
+            },
+            {
+              "role": "arrangement",
+              "name": "住友紀人"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "cozc-1387-8",
+          "title": "限界突破×サバイバー",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "日本 CD＋DVD",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（オリジナル・カラオケ）",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（インストゥルメンタル・A Type）",
+              "recordingId": "dragon-ball-super-op-2-song-a-type",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（インストゥルメンタル・B Type）",
+              "recordingId": "dragon-ball-super-op-2-song-b-type",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（インストゥルメンタル・C Type）",
+              "recordingId": "dragon-ball-super-op-2-song-c-type",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COZC-1387-8"
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 9,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCX-40305"
+        },
+        {
+          "id": "cokm-40150",
+          "title": "限界突破×サバイバー",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-26",
+            "precision": "day"
+          },
+          "edition": "日本數位先行單曲",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COKM-40150"
+        },
+        {
+          "id": "apple-hk-1296689980",
+          "title": "Limit Break x Survivor - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Limit Break x Survivor (Karaoke)",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1296689980",
+          "title": "Limit Break x Survivor - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Limit Break x Survivor (Karaoke)",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1296689980",
+          "title": "Limit Break x Survivor - Single",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー (オリジナル・カラオケ)",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1199333403",
+          "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit] - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+              "recordingId": "dragon-ball-super-op-2-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1199333403",
+          "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit] - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+              "recordingId": "dragon-ball-super-op-2-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1199333403",
+          "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit] - Single",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "「ドラゴンボール超」オープニング・テーマ 限界突破×サバイバー (TVサイズ)",
+              "recordingId": "dragon-ball-super-op-2-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-12",
+      "songId": "dragon-ball-super-op-2-song",
+      "type": "ED",
+      "sequence": 12,
+      "titleJa": "限界突破×サバイバー",
+      "artistDisplayName": "氷川きよし",
+      "seasonIds": [
+        "2018-winter"
+      ],
+      "usageLabel": "日本原 TV 第 131 話特別片尾，與〈LAGRIMA〉同在結尾段播放，配合大會後日談；同集無常規片頭。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "氷川きよし"
+        },
+        {
+          "role": "lyrics",
+          "name": "森雪之丞"
+        },
+        {
+          "role": "composition",
+          "name": "岩崎貴文"
+        },
+        {
+          "role": "arrangement",
+          "name": "籠島裕昌"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映動畫｜歷任 OP、ED 與 2017 年 10 月 8 日換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/hikawa/info/56564.html",
+          "label": "日本哥倫比亞｜片頭全長、伴奏及三種器樂編曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+          "label": "日文主題歌、最終話與插曲的逐話記錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017082501.html",
+          "label": "東映動畫｜2017 年 8 月 26 日正式發行全文版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本哥倫比亞｜主題歌集與第 12 軌插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690341&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690341&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690341&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1199333564",
+          "label": "唱片方 Apple 日本供應｜曲名明示 TV サイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/news/news2018020501.html",
+          "label": "東映動畫｜正式主題曲集及串田アキラ插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1199333564&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1199333564&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1199333564&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690342&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690342&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1296690342&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
+          "label": "東映動畫｜3 月 25 日日本最終話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://wikiwiki.jp/dragonballdc/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%20%E4%BD%BF%E7%94%A8%E8%A9%B1%E6%95%B0%20OP%E6%9B%B2ED%E6%9B%B2",
+          "label": "日文逐話比對｜最終話無片頭，閉幕歌曲位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://columbia.jp/artist-info/hikawa/info/56564.html",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017082501.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "cozc-1387-8"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2017082501.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "cokm-40150"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1296690341"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1296690341"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690341&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1296690341"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1199333564",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2018020501.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1199333403"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1199333564"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1199333403"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1199333564"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1199333403"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1199333564&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1199333564"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1296690342"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1296690342"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1296689980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1296690342&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1296690342"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-a-type"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-b-type"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/hikawa/info/56564.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-op-2-song-c-type"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://wikiwiki.jp/dragonballdc/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%20%E4%BD%BF%E7%94%A8%E8%A9%B1%E6%95%B0%20OP%E6%9B%B2ED%E6%9B%B2",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-12"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1296690341",
+          "label": "香港｜Limit Break x Survivor",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-studio",
+          "releaseId": "apple-hk-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1296690341",
+          "label": "台灣｜Limit Break x Survivor",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-studio",
+          "releaseId": "apple-tw-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1296690341",
+          "label": "日本｜限界突破×サバイバー",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-studio",
+          "releaseId": "apple-jp-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1199333564",
+          "label": "香港｜Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-tv",
+          "releaseId": "apple-hk-1199333403"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1199333564",
+          "label": "台灣｜Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-tv",
+          "releaseId": "apple-tw-1199333403"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1199333564",
+          "label": "日本｜「ドラゴンボール超」オープニング・テーマ 限界突破×サバイバー (TVサイズ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-tv",
+          "releaseId": "apple-jp-1199333403"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1296690342",
+          "label": "香港｜Limit Break x Survivor (Karaoke)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-karaoke",
+          "releaseId": "apple-hk-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1296690342",
+          "label": "台灣｜Limit Break x Survivor (Karaoke)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-karaoke",
+          "releaseId": "apple-tw-1296689980"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1296690342",
+          "label": "日本｜限界突破×サバイバー (オリジナル・カラオケ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-op-2-song-karaoke",
+          "releaseId": "apple-jp-1296689980"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-op-2-song-studio",
+          "title": "限界突破×サバイバー",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-tv",
+          "title": "限界突破×サバイバー（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-karaoke",
+          "title": "限界突破×サバイバー（オリジナル・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-a-type",
+          "title": "限界突破×サバイバー（インストゥルメンタル・A Type）",
+          "kind": "instrumental",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "composition",
+              "name": "岩崎貴文"
+            },
+            {
+              "role": "arrangement",
+              "name": "住友紀人"
+            }
+          ]
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-b-type",
+          "title": "限界突破×サバイバー（インストゥルメンタル・B Type）",
+          "kind": "instrumental",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "composition",
+              "name": "岩崎貴文"
+            },
+            {
+              "role": "arrangement",
+              "name": "住友紀人"
+            }
+          ]
+        },
+        {
+          "id": "dragon-ball-super-op-2-song-c-type",
+          "title": "限界突破×サバイバー（インストゥルメンタル・C Type）",
+          "kind": "instrumental",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "composition",
+              "name": "岩崎貴文"
+            },
+            {
+              "role": "arrangement",
+              "name": "住友紀人"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "cozc-1387-8",
+          "title": "限界突破×サバイバー",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "日本 CD＋DVD",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（オリジナル・カラオケ）",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（インストゥルメンタル・A Type）",
+              "recordingId": "dragon-ball-super-op-2-song-a-type",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（インストゥルメンタル・B Type）",
+              "recordingId": "dragon-ball-super-op-2-song-b-type",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー（インストゥルメンタル・C Type）",
+              "recordingId": "dragon-ball-super-op-2-song-c-type",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COZC-1387-8"
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 9,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCX-40305"
+        },
+        {
+          "id": "cokm-40150",
+          "title": "限界突破×サバイバー",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-08-26",
+            "precision": "day"
+          },
+          "edition": "日本數位先行單曲",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COKM-40150"
+        },
+        {
+          "id": "apple-hk-1296689980",
+          "title": "Limit Break x Survivor - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Limit Break x Survivor (Karaoke)",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1296689980",
+          "title": "Limit Break x Survivor - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Limit Break x Survivor (Karaoke)",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1296689980",
+          "title": "Limit Break x Survivor - Single",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-25",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "限界突破×サバイバー",
+              "recordingId": "dragon-ball-super-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "限界突破×サバイバー (オリジナル・カラオケ)",
+              "recordingId": "dragon-ball-super-op-2-song-karaoke",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1199333403",
+          "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit] - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+              "recordingId": "dragon-ball-super-op-2-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1199333403",
+          "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit] - Single",
+          "artistDisplayName": "Kiyoshi Hikawa",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit]",
+              "recordingId": "dragon-ball-super-op-2-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1199333403",
+          "title": "Limit Break x Survivor (\"Dragon Ball Super\" Opening Theme) [TV Edit] - Single",
+          "artistDisplayName": "氷川きよし",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-05",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "「ドラゴンボール超」オープニング・テーマ 限界突破×サバイバー (TVサイズ)",
+              "recordingId": "dragon-ball-super-op-2-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "逐話資料支持結尾兩首連播及後日談。前後順序、音源剪輯及與商品 TV 版的關係待核。",
+          "resumeWhen": "取得日本原播或合法日版第 131 話結尾聲軌、畫面及掛字。",
+          "checkedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-10",
+      "songId": "dragon-ball-super-ed-10-song",
+      "type": "ED",
+      "sequence": 10,
+      "titleJa": "70cm四方の窓辺",
+      "artistDisplayName": "ROTTENGRAFFTY",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "日本原 TV 2017/10/8 第 109、110 話一小時特別編成起至 12/24 第 121 話片尾；特別編成以合播計。",
+      "credits": [
+        {
+          "role": "lyrics",
+          "name": "KAZUOMI"
+        },
+        {
+          "role": "lyrics",
+          "name": "N∀OKI"
+        },
+        {
+          "role": "lyrics",
+          "name": "NOBUYA"
+        },
+        {
+          "role": "composition",
+          "name": "KAZUOMI"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映動畫｜歷任 OP、ED 與 2017 年 10 月 8 日換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1287365483",
+          "label": "Getting Better 供應 Apple 日本官方曲目與製作名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+          "label": "日文主題歌、最終話與插曲的逐話記錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+          "label": "東映動畫｜日本原播日期及一小時特別節目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes",
+          "label": "英語逐話表｜原播及主題交界",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1287365483&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1287365483&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1287365483&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://music.apple.com/jp/song/1287365483",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-10-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+            "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-10"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1287365483",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1287365483"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-10-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1287365483&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1287365482"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1287365483&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1287365483"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1287365483&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1287365482"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1287365483&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1287365483"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1287365483&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1287365482"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1287365483&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1287365483"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1287365483",
+          "label": "香港｜70cm Shihounomadobe",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-10-song-studio",
+          "releaseId": "apple-hk-1287365482"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1287365483",
+          "label": "台灣｜70cm Shihounomadobe",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-10-song-studio",
+          "releaseId": "apple-tw-1287365482"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1287365483",
+          "label": "日本｜「70cm四方の窓辺」",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-10-song-studio",
+          "releaseId": "apple-jp-1287365482"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-10-song-studio",
+          "title": "70cm四方の窓辺",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1287365482",
+          "title": "70cm Shihounomadobe - Single",
+          "artistDisplayName": "ROTTENGRAFFTY",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "70cm Shihounomadobe",
+              "recordingId": "dragon-ball-super-ed-10-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1287365482",
+          "title": "70cm Shihounomadobe - Single",
+          "artistDisplayName": "ROTTENGRAFFTY",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-10-04",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "70cm Shihounomadobe",
+              "recordingId": "dragon-ball-super-ed-10-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1287365482",
+          "title": "70cm Shihounomadobe - Single",
+          "artistDisplayName": "ROTTENGRAFFTY",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-04",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "「70cm四方の窓辺」",
+              "recordingId": "dragon-ball-super-ed-10-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "arrangement"
+          ],
+          "note": "已核正版數位單曲，商售 TV 剪輯與編曲原署名尚待確證。",
+          "resumeWhen": "取得 Getting Better 實體內頁、權利人逐曲完整署名或明示 TV サイズ的曲目。",
+          "checkedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-11",
+      "songId": "dragon-ball-super-ed-11-song",
+      "type": "ED",
+      "sequence": 11,
+      "titleJa": "LAGRIMA",
+      "artistDisplayName": "ONEPIXCEL",
+      "seasonIds": [
+        "2018-winter"
+      ],
+      "usageLabel": "日本原 TV 2018/1/7 第 122 話至 3/25 第 131 話片尾，完結篇結尾另播〈限界突破×サバイバー〉。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "傳彩夏"
+        },
+        {
+          "role": "vocals",
+          "name": "鹿沼亜美"
+        },
+        {
+          "role": "vocals",
+          "name": "田辺奈菜美"
+        },
+        {
+          "role": "lyrics",
+          "name": "田中秀典"
+        },
+        {
+          "role": "composition",
+          "name": "川口圭太"
+        },
+        {
+          "role": "arrangement",
+          "name": "川口圭太"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映動畫｜歷任 OP、ED 與 2017 年 10 月 8 日換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html",
+          "label": "日本哥倫比亞｜LAGRIMA 日本初版、用途與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes",
+          "label": "英語逐話表｜原播及主題交界",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+          "label": "東映動畫｜日本原播日期及一小時特別節目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+          "label": "日文主題歌、最終話與插曲的逐話記錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://wikiwiki.jp/dragonballdc/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%20%E4%BD%BF%E7%94%A8%E8%A9%B1%E6%95%B0%20OP%E6%9B%B2ED%E6%9B%B2",
+          "label": "日文逐話比對｜最終話無片頭，閉幕歌曲位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://recochoku.jp/album/A1009599777/",
+          "label": "RecoChoku 日本｜發行、個別下載、演唱者及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1350611734&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1350611734&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1350611734&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1329351663",
+          "label": "日本哥倫比亞供應 Apple 日本官方 TV 尺寸",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1329351663&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1329351663&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1329351663&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1350611738&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1350611738&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1350611738&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html",
+            "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-11-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+            "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes",
+            "https://wikiwiki.jp/dragonballdc/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85%20%E4%B8%BB%E9%A1%8C%E6%AD%8C%20%E4%BD%BF%E7%94%A8%E8%A9%B1%E6%95%B0%20OP%E6%9B%B2ED%E6%9B%B2"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-11"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+            "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html",
+            "https://recochoku.jp/album/A1009599777/"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-11-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "coca-17430"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611734&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1350611712"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611734&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1350611734"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611734&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1350611712"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611734&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1350611734"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611734&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1350611712"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611734&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1350611734"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html",
+            "https://recochoku.jp/album/A1009599777/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "recochoku-jp-a1009599777"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://recochoku.jp/album/A1009599777/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://recochoku.jp/song/S1006466205/single?ds=1009599777"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1329351663"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-11-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329351663&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1329351583"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329351663&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1329351663"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329351663&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1329351583"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329351663&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1329351663"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329351663&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1329351583"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329351663&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1329351663"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/onepixcel/discography/COCA-17430.html"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-ed-11-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611738&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1350611712"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611738&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1350611738"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611738&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1350611712"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611738&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1350611738"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611738&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1350611712"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1350611738&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1350611738"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://recochoku.jp/album/A1009599777/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://recochoku.jp/song/S1006466207/single?ds=1009599777"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1350611734",
+          "label": "香港｜Lagrima",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-studio",
+          "releaseId": "apple-hk-1350611712"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1350611734",
+          "label": "台灣｜Lagrima",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-studio",
+          "releaseId": "apple-tw-1350611712"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1350611734",
+          "label": "日本｜LAGRIMA",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-studio",
+          "releaseId": "apple-jp-1350611712"
+        },
+        {
+          "platform": "RecoChoku",
+          "url": "https://recochoku.jp/song/S1006466205/single?ds=1009599777",
+          "label": "日本下載｜LAGRIMA",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-studio",
+          "releaseId": "recochoku-jp-a1009599777"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1329351663",
+          "label": "香港｜Lagrima (TV Size)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-tv",
+          "releaseId": "apple-hk-1329351583"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1329351663",
+          "label": "台灣｜Lagrima (TV Size)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-tv",
+          "releaseId": "apple-tw-1329351583"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1329351663",
+          "label": "日本｜LAGRIMA (TVサイズ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-tv",
+          "releaseId": "apple-jp-1329351583"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1350611738",
+          "label": "香港｜Lagrima (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+          "releaseId": "apple-hk-1350611712"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1350611738",
+          "label": "台灣｜Lagrima (Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+          "releaseId": "apple-tw-1350611712"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1350611738",
+          "label": "日本｜LAGRIMA (Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+          "releaseId": "apple-jp-1350611712"
+        },
+        {
+          "platform": "RecoChoku",
+          "url": "https://recochoku.jp/song/S1006466207/single?ds=1009599777",
+          "label": "日本下載｜LAGRIMA（Instrumental）",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+          "releaseId": "recochoku-jp-a1009599777"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-11-song-studio",
+          "title": "LAGRIMA",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-11-song-tv",
+          "title": "LAGRIMA（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "dragon-ball-super-ed-11-song-instrumental",
+          "title": "LAGRIMA（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "coca-17430",
+          "title": "LAGRIMA",
+          "artistDisplayName": "ONEPIXCEL",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本 Type-B CD",
+          "tracks": [
+            {
+              "title": "LAGRIMA",
+              "recordingId": "dragon-ball-super-ed-11-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "LAGRIMA（Instrumental）",
+              "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCA-17430"
+        },
+        {
+          "id": "apple-hk-1350611712",
+          "title": "Lagrima - EP",
+          "artistDisplayName": "OnePixcel",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Lagrima",
+              "recordingId": "dragon-ball-super-ed-11-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Lagrima (Instrumental)",
+              "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1350611712",
+          "title": "Lagrima - EP",
+          "artistDisplayName": "OnePixcel",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Lagrima",
+              "recordingId": "dragon-ball-super-ed-11-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Lagrima (Instrumental)",
+              "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1350611712",
+          "title": "Lagrima - EP",
+          "artistDisplayName": "ONEPIXCEL",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "LAGRIMA",
+              "recordingId": "dragon-ball-super-ed-11-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "LAGRIMA (Instrumental)",
+              "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "recochoku-jp-a1009599777",
+          "title": "LAGRIMA",
+          "artistDisplayName": "ONEPIXCEL",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本 RecoChoku 數位下載版",
+          "tracks": [
+            {
+              "title": "LAGRIMA",
+              "recordingId": "dragon-ball-super-ed-11-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "LAGRIMA（Instrumental）",
+              "recordingId": "dragon-ball-super-ed-11-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1329351583",
+          "title": "Lagrima (TV Size) - Single",
+          "artistDisplayName": "OnePixcel",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2018-01-07",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Lagrima (TV Size)",
+              "recordingId": "dragon-ball-super-ed-11-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1329351583",
+          "title": "Lagrima (TV Size) - Single",
+          "artistDisplayName": "OnePixcel",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2018-01-07",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Lagrima (TV Size)",
+              "recordingId": "dragon-ball-super-ed-11-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1329351583",
+          "title": "Lagrima (TV Size) - Single",
+          "artistDisplayName": "ONEPIXCEL",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-01-07",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "LAGRIMA (TVサイズ)",
+              "recordingId": "dragon-ball-super-ed-11-song-tv",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "第 131 話常規片尾仍有逐話紀錄，當話原播對應剪輯待比對。",
+          "resumeWhen": "取得日本第 131 話兩首片尾完整接續及原掛字。",
+          "checkedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-in-1",
+      "songId": "dragon-ball-super-in-1-song",
+      "type": "IN",
+      "sequence": 1,
+      "titleJa": "究極の聖戦（バトル）",
+      "artistDisplayName": "串田アキラ",
+      "seasonIds": [
+        "2017-fall",
+        "2018-winter"
+      ],
+      "usageLabel": "日本 TV 力之大會已公告插曲；逐話記錄列第 110、116、131 話有人聲。第 115、121、123、129、130 話另有器樂，原播剪輯待核。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "串田アキラ"
+        },
+        {
+          "role": "lyrics",
+          "name": "森雪之丞"
+        },
+        {
+          "role": "composition",
+          "name": "ZENTA"
+        },
+        {
+          "role": "arrangement",
+          "name": "ZENTA"
+        },
+        {
+          "role": "arrangement",
+          "name": "若林タカツグ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/news/news2018020501.html",
+          "label": "東映動畫｜正式主題曲集及串田アキラ插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本哥倫比亞｜主題歌集與第 12 軌插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1345240115",
+          "label": "日本哥倫比亞供應 Apple 日本原曲、卡拉 OK 及首發資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+          "label": "日文主題歌、最終話與插曲的逐話記錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
+          "label": "東映動畫｜3 月 25 日日本最終話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+          "label": "東映動畫｜日本原播日期及一小時特別節目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1345240117&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1345240118&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2018020501.html",
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://music.apple.com/jp/album/1345240115",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-in-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2018020501.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-in-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://newikis.com/ja/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%E8%B6%85",
+            "https://music.apple.com/jp/album/1345240115"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://music.apple.com/jp/album/1345240115"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-in-1-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1345240117&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1345240115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1345240117&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1345240117"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1345240115"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "dragon-ball-super-in-1-song-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1345240118&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1345240115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1345240118&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1345240118"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1345240117",
+          "label": "日本｜究極の聖戦 (バトル) [TVアニメ「ドラゴンボール超」挿入歌]",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-in-1-song-studio",
+          "releaseId": "apple-jp-1345240115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1345240118",
+          "label": "日本｜究極の聖戦 (バトル) [オリジナル・カラオケ]",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "dragon-ball-super-in-1-song-karaoke",
+          "releaseId": "apple-jp-1345240115"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-in-1-song-studio",
+          "title": "究極の聖戦（バトル）",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-in-1-song-karaoke",
+          "title": "究極の聖戦（バトル）（オリジナル・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "究極の聖戦（バトル）",
+              "recordingId": "dragon-ball-super-in-1-song-studio",
+              "position": 12,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCX-40305"
+        },
+        {
+          "id": "apple-jp-1345240115",
+          "title": "究極の聖戦 - Single",
+          "artistDisplayName": "串田アキラ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-02-14",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "究極の聖戦 (バトル) [TVアニメ「ドラゴンボール超」挿入歌]",
+              "recordingId": "dragon-ball-super-in-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "究極の聖戦 (バトル) [オリジナル・カラオケ]",
+              "recordingId": "dragon-ball-super-in-1-song-karaoke",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recordings",
+            "recording_format",
+            "platform_availability"
+          ],
+          "note": "唱片方明示插曲，逐話聲樂／器樂暫依同期作品記錄。日本數位單曲的伴奏版與 TV 馬上出現的器樂尚無相同音源證據，香港及台灣未找到同一首數位單曲的供應。",
+          "resumeWhen": "取得原播掛字及第 110、116、131 話的插曲音訊，或原聲製作方逐話提示表；在港臺正版平台出現可確認的同曲曲目時補錄。",
+          "checkedAt": "2026-12-03"
+        }
+      ]
+    }
+  ]
+};

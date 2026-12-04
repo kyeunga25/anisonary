@@ -148563,7 +148563,8 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
     "seasonIds": [
       "2018-summer",
       "2018-spring",
-      "2018-winter"
+      "2018-winter",
+      "2017-fall"
     ],
     "startDate": "2015-10-01",
     "editorialWeekday": 4,
@@ -148571,7 +148572,7 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
     "broadcastLabel": "OLM製作。東京電視台2015年10月1日週四18:00 JST首播，2016年4月7日起改為週四17:55。全139話於2018年6月28日播畢。2018年7–8月原時段播出精選重編《ヒミツのここたま 夏だ！おおはしゃぎスペシャル》，含新作欄目《みならいここたま道》。",
     "officialSiteUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201806/23764_201806281755.html",
     "verifiedAt": "2026-11-20",
-    "metadataVerifiedAt": "2026-11-20",
+    "metadataVerifiedAt": "2026-12-04",
     "status": "finished",
     "themes": [
       {
@@ -148582,9 +148583,10 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
         "titleJa": "ここたまハッピ～パラダイス！",
         "artistDisplayName": "ERIKA",
         "seasonIds": [
+          "2017-fall",
           "2018-winter"
         ],
-        "usageLabel": "第77–126話片頭；2018年冬季自第115話續用。",
+        "usageLabel": "第77–126話片頭；2017 年 10 月 5 日及 11 月 2 日原播節目表列此曲，2018 冬自第 115 話續用。",
         "credits": [
           {
             "role": "vocals",
@@ -148603,7 +148605,7 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
             "name": "酒井拓也"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-04",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -148682,6 +148684,20 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23764_201710051755.html",
+            "label": "東京電視台｜2017/10/5 秋季原播 OP、ED 及時段",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23764_201711021755.html",
+            "label": "東京電視台｜2017/11/2 原播 OP、ED 與ライチ名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
           }
         ],
         "evidence": [
@@ -149026,6 +149042,18 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "kamisama-minarai-himitsu-no-cocotama-op-2-song-tv"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23764_201710051755.html",
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23764_201711021755.html"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "kamisama-minarai-himitsu-no-cocotama-op-2"
           }
         ],
         "recordings": [
@@ -149271,9 +149299,10 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
         "titleJa": "うたおう♪ここったまーち！",
         "artistDisplayName": "四葉こころ（本渡楓） with ここたま9＋ライチ",
         "seasonIds": [
+          "2017-fall",
           "2018-winter"
         ],
-        "usageLabel": "第77–126話片尾；2018年冬季自第115話續用。",
+        "usageLabel": "第77–126話片尾；2017 年 10 月 5 日及 11 月 2 日原播節目表列此曲，2018 冬自第 115 話續用。",
         "credits": [
           {
             "role": "vocals",
@@ -149332,7 +149361,7 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
             "name": "佐野宏晃"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-04",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -149425,6 +149454,20 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23764_201710051755.html",
+            "label": "東京電視台｜2017/10/5 秋季原播 OP、ED 及時段",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23764_201711021755.html",
+            "label": "東京電視台｜2017/11/2 原播 OP、ED 與ライチ名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
           }
         ],
         "evidence": [
@@ -149795,6 +149838,18 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "L22_u207sWY"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23764_201710051755.html",
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23764_201711021755.html"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-3"
           }
         ],
         "recordings": [
@@ -154804,7 +154859,9 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
       "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201808/25056_201808091755.html",
       "https://www.tv-tokyo.co.jp/main/yoriyoi/pdf/2018_07_03.pdf",
       "https://www.tv-tokyo.co.jp/main/yoriyoi/pdf/2018_08_03.pdf",
-      "https://static.viu.tv/tOZ2R1pf3twttgMb.pdf"
+      "https://static.viu.tv/tOZ2R1pf3twttgMb.pdf",
+      "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23764_201710051755.html",
+      "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23764_201711021755.html"
     ],
     "metadataSources": [
       {
@@ -154876,6 +154933,20 @@ export const curated2018SummerSeeds: CuratedCatalogAnimeSeed[] = [
         "role": "identifier",
         "language": "en",
         "verifiedAt": "2026-11-20"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23764_201710051755.html",
+        "label": "東京電視台｜2017/10/5 秋季原播 OP、ED 及時段",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23764_201711021755.html",
+        "label": "東京電視台｜2017/11/2 原播 OP、ED 與ライチ名義",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-04"
       }
     ]
   },

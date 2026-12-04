@@ -12734,7 +12734,9 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
     "2019-winter",
     "2018-fall",
     "2018-spring",
-    "2018-summer"
+    "2018-summer",
+    "2017-fall",
+    "2018-winter"
   ],
   "startDate": "2017-05-10",
   "titleJa": "遊☆戯☆王VRAINS",
@@ -12752,7 +12754,12 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
     "https://cal.syoboi.jp/tid/4592",
     "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_6.html",
     "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_5.html",
-    "https://www.tv-tokyo.co.jp/main/yoriyoi/pdf/2018_08_03.pdf"
+    "https://www.tv-tokyo.co.jp/main/yoriyoi/pdf/2018_08_03.pdf",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23144_201710251825.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201801/23144_201801101825.html",
+    "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+    "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_8.html"
   ],
   "verifiedAt": "2026-11-19",
   "metadataVerifiedAt": "2026-11-20",
@@ -12826,6 +12833,41 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
       "role": "first_party",
       "language": "ja",
       "verifiedAt": "2026-11-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23144_201710251825.html",
+      "label": "東京電視台｜第 24 話 10/25 首播節目表，明列第一首 ED",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+      "label": "東京電視台｜第 25 話 11/1 首播節目表，明列 OP 及第二首 ED",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201801/23144_201801101825.html",
+      "label": "東京電視台｜2018/1/10 第 34 話 18:25 續播及主題曲",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+      "label": "東京電視台｜第 21–24 話 10/4 至 10/25",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_8.html",
+      "label": "東京電視台｜第 25–36 話首播與 12/27、1/10 交界",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
     }
   ],
   "themes": [
@@ -12837,9 +12879,11 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
       "titleJa": "With The Wind",
       "artistDisplayName": "富永TOMMY弘明",
       "seasonIds": [
+        "2017-fall",
+        "2018-winter",
         "2018-spring"
       ],
-      "usageLabel": "日本TV第1–46話片頭（2017/5/10–2018/4/4）；2018春為4/4第46話。",
+      "usageLabel": "日本原 TV 第 1–46 話片頭。2017 秋為第 21–33 話、2018 冬第 34–45 話、2018 春為 4/4 第 46 話。",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -12847,7 +12891,7 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "label": "Marvelous 歷代片頭、片尾正式曲名、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://www.marv.jp/titles/mc/9049/",
@@ -12868,14 +12912,14 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "label": "テレビ東京逐話原播日期",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4592",
           "label": "逐話用曲、首末話、最終話例外與製作署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://www.marv.jp/titles/mc/9493/",
@@ -12939,6 +12983,34 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "role": "first_party",
           "language": "en",
           "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+          "label": "東京電視台｜第 25 話 11/1 首播節目表，明列 OP 及第二首 ED",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201801/23144_201801101825.html",
+          "label": "東京電視台｜2018/1/10 第 34 話 18:25 續播及主題曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+          "label": "東京電視台｜第 21–24 話 10/4 至 10/25",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_8.html",
+          "label": "東京電視台｜第 25–36 話首播與 12/27、1/10 交界",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -13135,6 +13207,23 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-19",
           "targetId": "mjss-09198"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201801/23144_201801101825.html",
+            "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+            "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_8.html",
+            "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_7.html",
+            "https://cal.syoboi.jp/tid/4592",
+            "https://www.marv.jp/titles/mc/9809/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "yu-gi-oh-vrains-op-1"
         }
       ],
       "links": [
@@ -13172,7 +13261,7 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "recordingId": "yu-gi-oh-vrains-with-the-wind-song-tv"
         }
       ],
-      "lastVerifiedAt": "2026-11-19",
+      "lastVerifiedAt": "2026-12-03",
       "credits": [
         {
           "name": "Yocke",
@@ -14936,9 +15025,11 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
       "titleJa": "Writing Life",
       "artistDisplayName": "Goodbye holiday",
       "seasonIds": [
+        "2017-fall",
+        "2018-winter",
         "2018-spring"
       ],
-      "usageLabel": "日本TV第25–46話片尾（2017/11/1–2018/4/4）；2018春為4/4第46話。",
+      "usageLabel": "日本原 TV 第 25–46 話片尾，2017/11/1 第 25 話起至年底第 33 話，2018 冬第 34–45 話、2018 春 4/4 第 46 話。",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -14946,7 +15037,7 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "label": "Marvelous 歷代片頭、片尾正式曲名、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://www.youtube.com/watch?v=m5WtrWVTiFo",
@@ -14960,21 +15051,21 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "label": "テレビ東京逐話原播日期",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_7.html",
           "label": "テレビ東京逐話原播日期",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4592",
           "label": "逐話用曲、首末話、最終話例外與製作署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://www.marv.jp/titles/mc/9493/",
@@ -14996,6 +15087,27 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "role": "first_party",
           "language": "zh-Hant",
           "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+          "label": "東京電視台｜第 25 話 11/1 首播節目表，明列 OP 及第二首 ED",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201801/23144_201801101825.html",
+          "label": "東京電視台｜2018/1/10 第 34 話 18:25 續播及主題曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+          "label": "東京電視台｜第 21–24 話 10/4 至 10/25",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -15140,6 +15252,23 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-19",
           "targetId": "m5WtrWVTiFo"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201801/23144_201801101825.html",
+            "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+            "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_8.html",
+            "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_7.html",
+            "https://cal.syoboi.jp/tid/4592",
+            "https://www.marv.jp/titles/mc/9809/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "yu-gi-oh-vrains-ed-2"
         }
       ],
       "links": [
@@ -15155,7 +15284,7 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "recordingId": "yu-gi-oh-vrains-writing-life-song-vocal"
         }
       ],
-      "lastVerifiedAt": "2026-11-19",
+      "lastVerifiedAt": "2026-12-03",
       "credits": [
         {
           "name": "福山匠",
@@ -17037,6 +17166,812 @@ export const curated2019SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "note": "第 120 話電視台節目表沿列常規片尾〈Are you ready?〉，播出當晚記錄及逐話資料指向〈With The Wind〉。",
           "resumeWhen": "取得日本原播完整片尾、權利方逐話曲表或可定位的授權日語版掛字，再登錄終話用曲與剪輯。",
           "checkedAt": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "yu-gi-oh-vrains-ed-1",
+      "songId": "yu-gi-oh-vrains-ed-1-song",
+      "type": "ED",
+      "sequence": 1,
+      "titleJa": "Believe In Magic",
+      "artistDisplayName": "龍雅-Ryoga-",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "日本原 TV 第 1–24 話片尾，2017 秋對應 10/4 第 21 話至 10/25 第 24 話；11/1 第 25 話換曲。",
+      "credits": [
+        {
+          "role": "lyrics",
+          "name": "MICRO"
+        },
+        {
+          "role": "lyrics",
+          "name": "Bobby Conscious"
+        },
+        {
+          "role": "composition",
+          "name": "藤本和則"
+        },
+        {
+          "role": "arrangement",
+          "name": "Kazunori Fujimoto for D.O.C"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/mc/9809/",
+          "label": "Marvelous 歷代主題曲合輯，首首片尾為第 4 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23144_201710251825.html",
+          "label": "東京電視台｜第 24 話 10/25 首播節目表，明列第一首 ED",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1242722744&country=hk",
+          "label": "Apple Music 香港｜官方單曲與發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4592",
+          "label": "日本逐話歌曲與詞曲編署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+          "label": "東京電視台｜第 25 話 11/1 首播節目表，明列 OP 及第二首 ED",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+          "label": "東京電視台｜第 21–24 話 10/4 至 10/25",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1242722744&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1242722744&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1308787903&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1308787903&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1308787903&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/9493/",
+          "label": "Marvelous 原聲帶第 15 軌確認 TV 剪輯",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1242722758&country=hk",
+          "label": "Apple Music 香港｜單曲伴奏曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1242722758&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1242722758&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9809/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23144_201710251825.html",
+            "https://itunes.apple.com/lookup?id=1242722744&country=hk",
+            "https://cal.syoboi.jp/tid/4592"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "yu-gi-oh-vrains-ed-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23144_201710251825.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201711/23144_201711011825.html",
+            "https://www.tv-tokyo.co.jp/anime/yugioh-vrains/episodes/index_9.html",
+            "https://cal.syoboi.jp/tid/4592",
+            "https://www.marv.jp/titles/mc/9809/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "yu-gi-oh-vrains-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/4592",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201710/23144_201710251825.html"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9809/",
+            "https://itunes.apple.com/lookup?id=1242722744&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "yu-gi-oh-vrains-ed-1-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9809/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "mjsa-01282"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722744&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1242722741"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722744&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1242722744"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722744&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1242722741"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722744&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1242722744"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722744&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1242722741"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722744&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1242722744"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1308787903&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1308787902"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1308787903&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1308787903"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1308787903&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1308787902"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1308787903&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1308787903"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1308787903&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1308787902"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1308787903&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1308787903"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9493/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "yu-gi-oh-vrains-ed-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9493/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "mjsa-01251"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722758&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "yu-gi-oh-vrains-ed-1-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722758&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1242722741"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722758&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1242722758"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722758&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1242722741"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722758&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1242722758"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722758&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1242722741"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1242722758&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1242722758"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1242722744",
+          "label": "香港｜Believe In Magic",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+          "releaseId": "apple-hk-1242722741"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1242722744",
+          "label": "台灣｜Believe In Magic",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+          "releaseId": "apple-tw-1242722741"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1242722744",
+          "label": "日本｜Believe In Magic",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+          "releaseId": "apple-jp-1242722741"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1308787903",
+          "label": "香港｜Believe In Magic",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+          "releaseId": "apple-hk-1308787902"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1308787903",
+          "label": "台灣｜Believe In Magic",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+          "releaseId": "apple-tw-1308787902"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1308787903",
+          "label": "日本｜Believe In Magic",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+          "releaseId": "apple-jp-1308787902"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1242722758",
+          "label": "香港｜Believe In Magic(Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-instrumental",
+          "releaseId": "apple-hk-1242722741"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1242722758",
+          "label": "台灣｜Believe In Magic(Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-instrumental",
+          "releaseId": "apple-tw-1242722741"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1242722758",
+          "label": "日本｜Believe In Magic(Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "yu-gi-oh-vrains-ed-1-song-instrumental",
+          "releaseId": "apple-jp-1242722741"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "yu-gi-oh-vrains-ed-1-song-studio",
+          "title": "Believe In Magic",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-vrains-ed-1-song-tv",
+          "title": "Believe In Magic（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "yu-gi-oh-vrains-ed-1-song-instrumental",
+          "title": "Believe In Magic（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "mjsa-01282",
+          "title": "遊☆戯☆王VRAINS VOCAL BEST",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-04-08",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "Believe In Magic",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "MJSA-01282"
+        },
+        {
+          "id": "apple-hk-1242722741",
+          "title": "Believe In Magic - EP",
+          "artistDisplayName": "龍雅",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-06-14",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Believe In Magic",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Believe In Magic(Instrumental)",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1242722741",
+          "title": "Believe In Magic - EP",
+          "artistDisplayName": "龍雅",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-06-14",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Believe In Magic",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Believe In Magic(Instrumental)",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1242722741",
+          "title": "Believe In Magic - EP",
+          "artistDisplayName": "龍雅",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-06-14",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Believe In Magic",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Believe In Magic(Instrumental)",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1308787902",
+          "title": "FIVE DRAGONS",
+          "artistDisplayName": "龍雅",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Believe In Magic",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1308787902",
+          "title": "FIVE DRAGONS",
+          "artistDisplayName": "龍雅",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Believe In Magic",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1308787902",
+          "title": "FIVE DRAGONS",
+          "artistDisplayName": "龍雅",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-29",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Believe In Magic",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "mjsa-01251",
+          "title": "遊☆戯☆王VRAINS SOUND DUEL1",
+          "artistDisplayName": "光宗信吉",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-11-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "Believe In Magic（TVサイズ）",
+              "recordingId": "yu-gi-oh-vrains-ed-1-song-tv",
+              "position": 15,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "MJSA-01251"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "platform_links"
+          ],
+          "note": "日本原聲 CD 有 TV 剪輯，已核 Apple 串流的首卷第 15 軌是別首曲目。",
+          "resumeWhen": "尋找官方授權、逐曲標明 Believe In Magic（TVサイズ）的地區平台。",
+          "checkedAt": "2026-12-03"
         }
       ]
     }

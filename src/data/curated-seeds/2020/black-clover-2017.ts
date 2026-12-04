@@ -15,7 +15,9 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
     "2019-summer",
     "2019-fall",
     "2018-spring",
-    "2018-summer"
+    "2018-summer",
+    "2017-fall",
+    "2018-winter"
   ],
   "verifiedAt": "2026-11-20",
   "metadataVerifiedAt": "2026-11-20",
@@ -82,6 +84,27 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-11-20"
+    },
+    {
+      "url": "https://bclover.jp/season1/news/detail.php?id=1053422",
+      "label": "動畫官網｜10月3日原播及第一輪片頭片尾",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://bclover.jp/season1/news/detail.php?id=1057153",
+      "label": "動畫官網｜1月9日第14話原播換曲",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
+    },
+    {
+      "url": "https://bclover.jp/season1/news/?page=11",
+      "label": "動畫官網｜4月17日後續換曲日期",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-03"
     }
   ],
   "themeAvailability": "documented",
@@ -10458,6 +10481,4400 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
           "note": "日本第49話逐話記錄和2018同期觀眾記錄同指此處用作插曲。只核對到市售全長、第一期TV片頭版和伴奏。",
           "resumeWhen": "取得第49話合法原片，核對戰鬥音軌與掛字，再比對發行版本。",
           "checkedAt": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "black-clover-2017-op-1",
+      "songId": "black-clover-2017-op-1-song",
+      "type": "OP",
+      "sequence": 1,
+      "titleJa": "ハルカミライ",
+      "artistDisplayName": "感覚ピエロ",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "日本原TV第2–13話片頭，第1話用作特別片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "感覚ピエロ"
+        },
+        {
+          "role": "lyrics",
+          "name": "秋月琢登"
+        },
+        {
+          "role": "composition",
+          "name": "秋月琢登"
+        },
+        {
+          "role": "composition",
+          "name": "横山直弘"
+        },
+        {
+          "role": "arrangement",
+          "name": "感覚ピエロ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://bclover.jp/season1/news/detail.php?id=1053422",
+          "label": "動畫製作方｜確定〈ハルカミライ〉原曲及表演者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://linkco.re/y5bER3ex?lang=ja",
+          "label": "TuneCore Japan｜#HAL動畫盤的全長、TV與伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.mau2.com/anime/blackclover/ep/49",
+          "label": "日本第49話逐話紀錄｜〈ハルカミライ〉劇中使用",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4717",
+          "label": "しょぼいカレンダー｜曲目、演唱變化與詞曲編",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1016924",
+          "label": "動畫製作方｜首輯主題歌精選曲序與無字幕映像",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW",
+          "label": "Spotify｜藝人及發行方獨立曲位",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://open.spotify.com/album/7DyHLYvcFIAJ8iyuvM5eHp",
+          "label": "Spotify｜動畫製作方官方連結的精選專輯",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+          "label": "繁中原播各階段曲目",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4717/subtitle",
+          "label": "日本節目記錄｜逐話用曲與創作名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://oto-atlas.com/ja/works/work-syobocal-4717/",
+          "label": "逐話主題集數與首話特殊片尾",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1015588",
+          "label": "動畫官網｜四首片頭片尾TV-SIZE與原聲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "mu-mo日本｜原聲 Vol.1 數位下載曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tf61cA6a-N0",
+          "label": "JIJI INC.｜KankakuPiero ／ HarukaMirai Official MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=lVsIEEYUoEg",
+          "label": "感覚ピエロ｜ハルカミライ (TVアニメVer.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/572910",
+          "label": "日本 JICD-2｜初版正規、TV、伴奏曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1053422",
+            "https://linkco.re/y5bER3ex?lang=ja",
+            "https://www.mau2.com/anime/blackclover/ep/49"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://linkco.re/y5bER3ex?lang=ja",
+            "https://cal.syoboi.jp/tid/4717"
+          ],
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-1582334673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582334675"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-1582334673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582334675"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1582334673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582334675"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-1582348614"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582348615"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-1582348614"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582348615"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1582348614"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582348615"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582348618"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582348618"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582348618"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582348657"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582348657"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582348657"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1016924"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1016924"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "eyca-12496"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/7DyHLYvcFIAJ8iyuvM5eHp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1053422",
+            "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+            "https://cal.syoboi.jp/tid/4717/subtitle",
+            "https://oto-atlas.com/ja/works/work-syobocal-4717/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-op-1"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "eyca-11786"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://sp-m.mu-mo.net/album/371706/",
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://sp-m.mu-mo.net/album/371706/"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=tf61cA6a-N0"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "tf61cA6a-N0"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=lVsIEEYUoEg"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "lVsIEEYUoEg"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://linkco.re/y5bER3ex?lang=ja",
+            "https://www.billboard-japan.com/goods/detail/572910"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "jicd-2"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "black-clover-2017-op-1-song-vocal",
+          "title": "ハルカミライ",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "black-clover-2017-op-1-song-tv-size",
+          "title": "ハルカミライ (TVアニメVer.)",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "black-clover-2017-op-1-song-instrumental",
+          "title": "ハルカミライ (Instrumental)",
+          "kind": "instrumental",
+          "format": "full"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1582334673",
+          "title": "ハルカミライ - Single",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-10-24",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1582334673",
+          "title": "ハルカミライ - Single",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-10-24",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1582334673",
+          "title": "ハルカミライ - Single",
+          "artistDisplayName": "感覚ピエロ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-24",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1582348614",
+          "title": "#HAL - ブラッククローバーver. - - EP",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "ep",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-tv-size"
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "position": 5,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1582348614",
+          "title": "#HAL - ブラッククローバーver. - - EP",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "ep",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-tv-size"
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "position": 5,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1582348614",
+          "title": "#HAL - ブラッククローバーver. - - EP",
+          "artistDisplayName": "感覚ピエロ",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-tv-size"
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "position": 5,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "eyca-12496",
+          "title": "ブラッククローバー 主題歌ベスト",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-25",
+            "precision": "day"
+          },
+          "edition": "日本通常CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ],
+          "catalogNumber": "EYCA-12496"
+        },
+        {
+          "id": "eyca-11786",
+          "title": "ブラッククローバー Music Collection Vol.1",
+          "artistDisplayName": "関美奈子ほか",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ（TV-SIZE）",
+              "recordingId": "black-clover-2017-op-1-song-tv-size",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11786"
+        },
+        {
+          "id": "jicd-2",
+          "title": "#HAL",
+          "artistDisplayName": "感覚ピエロ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "日本動畫盤CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "recordingId": "black-clover-2017-op-1-song-vocal",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "recordingId": "black-clover-2017-op-1-song-tv-size",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "recordingId": "black-clover-2017-op-1-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "JICD-2"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582334675",
+          "label": "香港｜ハルカミライ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-hk-1582334673",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582334675",
+          "label": "台灣｜ハルカミライ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-tw-1582334673",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582334675",
+          "label": "日本｜ハルカミライ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-jp-1582334673",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582348615",
+          "label": "香港｜ハルカミライ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-hk-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582348615",
+          "label": "台灣｜ハルカミライ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-tw-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582348615",
+          "label": "日本｜ハルカミライ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-jp-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582348618",
+          "label": "香港｜ハルカミライ (TVアニメVer.)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-tv-size",
+          "releaseId": "apple-hk-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582348618",
+          "label": "台灣｜ハルカミライ (TVアニメVer.)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-tv-size",
+          "releaseId": "apple-tw-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582348618",
+          "label": "日本｜ハルカミライ (TVアニメVer.)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-tv-size",
+          "releaseId": "apple-jp-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582348657",
+          "label": "香港｜ハルカミライ (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-instrumental",
+          "releaseId": "apple-hk-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582348657",
+          "label": "台灣｜ハルカミライ (Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-instrumental",
+          "releaseId": "apple-tw-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582348657",
+          "label": "日本｜ハルカミライ (Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-instrumental",
+          "releaseId": "apple-jp-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW",
+          "label": "Spotify｜ハルカミライ",
+          "region": "UNKNOWN",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "availability": "unknown",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "mu-mo",
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "日本｜Music Collection Vol.1",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "releaseId": "eyca-11786"
+        }
+      ]
+    },
+    {
+      "id": "black-clover-2017-ed-15",
+      "songId": "black-clover-2017-op-1-song",
+      "type": "ED",
+      "sequence": 15,
+      "titleJa": "ハルカミライ",
+      "artistDisplayName": "感覚ピエロ",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "日本原TV第1話特別片尾，常規片頭第2話才開始。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "感覚ピエロ"
+        },
+        {
+          "role": "lyrics",
+          "name": "秋月琢登"
+        },
+        {
+          "role": "composition",
+          "name": "秋月琢登"
+        },
+        {
+          "role": "composition",
+          "name": "横山直弘"
+        },
+        {
+          "role": "arrangement",
+          "name": "感覚ピエロ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://bclover.jp/season1/news/detail.php?id=1053422",
+          "label": "動畫製作方｜確定〈ハルカミライ〉原曲及表演者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://linkco.re/y5bER3ex?lang=ja",
+          "label": "TuneCore Japan｜#HAL動畫盤的全長、TV與伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.mau2.com/anime/blackclover/ep/49",
+          "label": "日本第49話逐話紀錄｜〈ハルカミライ〉劇中使用",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4717",
+          "label": "しょぼいカレンダー｜曲目、演唱變化與詞曲編",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1016924",
+          "label": "動畫製作方｜首輯主題歌精選曲序與無字幕映像",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW",
+          "label": "Spotify｜藝人及發行方獨立曲位",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://open.spotify.com/album/7DyHLYvcFIAJ8iyuvM5eHp",
+          "label": "Spotify｜動畫製作方官方連結的精選專輯",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1015588",
+          "label": "動畫官網｜四首片頭片尾TV-SIZE與原聲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "mu-mo日本｜原聲 Vol.1 數位下載曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/572910",
+          "label": "日本 JICD-2｜初版正規、TV、伴奏曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/story/",
+          "label": "動畫官網｜篇目及日本原播",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://blackclover.fandom.com/wiki/Episode_1",
+          "label": "日本第1話篇目及特殊片尾比對",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://manga-comic-netabare.com/archives/251670/black-clover-theme-songs-op-ed-list/",
+          "label": "第1話片尾位置與第2話起的常規開場",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+          "label": "繁中原播各階段曲目",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1053422",
+            "https://linkco.re/y5bER3ex?lang=ja",
+            "https://www.mau2.com/anime/blackclover/ep/49"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://linkco.re/y5bER3ex?lang=ja",
+            "https://cal.syoboi.jp/tid/4717"
+          ],
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-1582334673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582334675"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-1582334673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582334675"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1582334673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582334673&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582334675"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-1582348614"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582348615"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-1582348614"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582348615"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1582348614"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582348615"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582348618"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582348618"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-tv-size"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582348618"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1582348657"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1582348657"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1582348614&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1582348657"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1016924"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "black-clover-2017-op-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1016924"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "eyca-12496"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/album/7DyHLYvcFIAJ8iyuvM5eHp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "eyca-11786"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://sp-m.mu-mo.net/album/371706/",
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://sp-m.mu-mo.net/album/371706/"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://linkco.re/y5bER3ex?lang=ja",
+            "https://www.billboard-japan.com/goods/detail/572910"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "jicd-2"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1053422",
+            "https://bclover.jp/season1/story/",
+            "https://blackclover.fandom.com/wiki/Episode_1",
+            "https://manga-comic-netabare.com/archives/251670/black-clover-theme-songs-op-ed-list/",
+            "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-15"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "black-clover-2017-op-1-song-vocal",
+          "title": "ハルカミライ",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "black-clover-2017-op-1-song-tv-size",
+          "title": "ハルカミライ (TVアニメVer.)",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "black-clover-2017-op-1-song-instrumental",
+          "title": "ハルカミライ (Instrumental)",
+          "kind": "instrumental",
+          "format": "full"
+        }
+      ],
+      "releases": [
+        {
+          "id": "apple-hk-1582334673",
+          "title": "ハルカミライ - Single",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-10-24",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1582334673",
+          "title": "ハルカミライ - Single",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-10-24",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1582334673",
+          "title": "ハルカミライ - Single",
+          "artistDisplayName": "感覚ピエロ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-10-24",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1582348614",
+          "title": "#HAL - ブラッククローバーver. - - EP",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "ep",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-tv-size"
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "position": 5,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1582348614",
+          "title": "#HAL - ブラッククローバーver. - - EP",
+          "artistDisplayName": "KANKAKU PIERO",
+          "type": "ep",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-tv-size"
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "position": 5,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1582348614",
+          "title": "#HAL - ブラッククローバーver. - - EP",
+          "artistDisplayName": "感覚ピエロ",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-tv-size"
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "position": 5,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "eyca-12496",
+          "title": "ブラッククローバー 主題歌ベスト",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-25",
+            "precision": "day"
+          },
+          "edition": "日本通常CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "black-clover-2017-op-1-song-vocal"
+            }
+          ],
+          "catalogNumber": "EYCA-12496"
+        },
+        {
+          "id": "eyca-11786",
+          "title": "ブラッククローバー Music Collection Vol.1",
+          "artistDisplayName": "関美奈子ほか",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ（TV-SIZE）",
+              "recordingId": "black-clover-2017-op-1-song-tv-size",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11786"
+        },
+        {
+          "id": "jicd-2",
+          "title": "#HAL",
+          "artistDisplayName": "感覚ピエロ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "日本動畫盤CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "recordingId": "black-clover-2017-op-1-song-vocal",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "recordingId": "black-clover-2017-op-1-song-tv-size",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "recordingId": "black-clover-2017-op-1-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "JICD-2"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582334675",
+          "label": "香港｜ハルカミライ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-hk-1582334673",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582334675",
+          "label": "台灣｜ハルカミライ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-tw-1582334673",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582334675",
+          "label": "日本｜ハルカミライ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-jp-1582334673",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582348615",
+          "label": "香港｜ハルカミライ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-hk-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582348615",
+          "label": "台灣｜ハルカミライ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-tw-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582348615",
+          "label": "日本｜ハルカミライ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "releaseId": "apple-jp-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582348618",
+          "label": "香港｜ハルカミライ (TVアニメVer.)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-tv-size",
+          "releaseId": "apple-hk-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582348618",
+          "label": "台灣｜ハルカミライ (TVアニメVer.)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-tv-size",
+          "releaseId": "apple-tw-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582348618",
+          "label": "日本｜ハルカミライ (TVアニメVer.)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-tv-size",
+          "releaseId": "apple-jp-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1582348657",
+          "label": "香港｜ハルカミライ (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-instrumental",
+          "releaseId": "apple-hk-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1582348657",
+          "label": "台灣｜ハルカミライ (Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-instrumental",
+          "releaseId": "apple-tw-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1582348657",
+          "label": "日本｜ハルカミライ (Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-instrumental",
+          "releaseId": "apple-jp-1582348614",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW",
+          "label": "Spotify｜ハルカミライ",
+          "region": "UNKNOWN",
+          "linkType": "direct_track",
+          "recordingId": "black-clover-2017-op-1-song-vocal",
+          "availability": "unknown",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "mu-mo",
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "日本｜Music Collection Vol.1",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "releaseId": "eyca-11786"
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "片尾位置有逐話資料，首話的原播剪輯長度待確認。",
+          "resumeWhen": "取得第1話東京電視台原播末段或相符的片尾掛字與音訊。",
+          "checkedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "black-clover-2017-ed-1",
+      "songId": "black-clover-2017-ed-1-song",
+      "type": "ED",
+      "sequence": 1,
+      "titleJa": "蒼い炎",
+      "artistDisplayName": "イトヲカシ",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "日本原TV第2–13話片尾，第1話另用〈ハルカミライ〉。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "伊東歌詞太郎"
+        },
+        {
+          "role": "lyrics",
+          "name": "イトヲカシ"
+        },
+        {
+          "role": "composition",
+          "name": "イトヲカシ"
+        },
+        {
+          "role": "arrangement",
+          "name": "イトヲカシ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://bclover.jp/season1/news/detail.php?id=1053422",
+          "label": "動畫官網｜10月3日原播及第一輪片頭片尾",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://contents.oricon.co.jp/prof/628477/lyrics/84292/",
+          "label": "正式詞曲編署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itowokashi.jp/discography/",
+          "label": "イトヲカシ｜CD、CD＋DVD 兩版與伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+          "label": "繁中原播各階段曲目",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4717/subtitle",
+          "label": "日本節目記錄｜逐話用曲與創作名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.fanplus.co.jp/special/20171010718656843",
+          "label": "原演唱者訪談｜伊東歌詞太郎與團隊共同作詞作曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1294966734&country=hk",
+          "label": "Apple 香港｜蒼い炎 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1294966734&country=tw",
+          "label": "Apple 台灣｜蒼い炎 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1294966734&country=jp",
+          "label": "Apple 日本｜蒼い炎 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1289533282&country=jp",
+          "label": "Apple 日本｜蒼い炎 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1015588",
+          "label": "動畫官網｜四首片頭片尾TV-SIZE與原聲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "mu-mo日本｜原聲 Vol.1 數位下載曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=80217-myj5Y",
+          "label": "avex｜イトヲカシ「蒼い炎」動畫版30秒告知",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1053422",
+            "https://contents.oricon.co.jp/prof/628477/lyrics/84292/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1053422",
+            "https://itowokashi.jp/discography/",
+            "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+            "https://cal.syoboi.jp/tid/4717/subtitle"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://itowokashi.jp/discography/",
+            "https://contents.oricon.co.jp/prof/628477/lyrics/84292/",
+            "https://music.fanplus.co.jp/special/20171010718656843"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itowokashi.jp/discography/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-1-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://itowokashi.jp/discography/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "avcd-83916"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://itowokashi.jp/discography/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "avcd-83915-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1294966734&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1294966728"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1294966734&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1294966734"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1294966734&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1294966728"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1294966734&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1294966734"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1294966734&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1294966728"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1294966734&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1294966734"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1289533282&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1289533279"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1289533282&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1289533282"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itowokashi.jp/discography/"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-1-song-inst"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-1-song-tv-size"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "eyca-11786"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://sp-m.mu-mo.net/album/371706/",
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://sp-m.mu-mo.net/album/371706/"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=80217-myj5Y"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "80217-myj5Y"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1294966734",
+          "label": "香港｜蒼い炎",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-1-song-studio",
+          "releaseId": "apple-hk-1294966728"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1294966734",
+          "label": "台灣｜蒼い炎",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-1-song-studio",
+          "releaseId": "apple-tw-1294966728"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1294966734",
+          "label": "日本｜蒼い炎",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-1-song-studio",
+          "releaseId": "apple-jp-1294966728"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1289533282",
+          "label": "日本｜蒼い炎",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-1-song-studio",
+          "releaseId": "apple-jp-1289533279"
+        },
+        {
+          "platform": "mu-mo",
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "日本｜Music Collection Vol.1",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "releaseId": "eyca-11786"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "black-clover-2017-ed-1-song-studio",
+          "title": "蒼い炎",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "black-clover-2017-ed-1-song-inst",
+          "title": "蒼い炎（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "black-clover-2017-ed-1-song-tv-size",
+          "title": "蒼い炎（TV-SIZE）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-83916",
+          "title": "アイオライト/蒼い炎",
+          "artistDisplayName": "イトヲカシ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-03",
+            "precision": "day"
+          },
+          "edition": "日本通常CD",
+          "tracks": [
+            {
+              "title": "蒼い炎",
+              "recordingId": "black-clover-2017-ed-1-song-studio",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "蒼い炎（Instrumental）",
+              "recordingId": "black-clover-2017-ed-1-song-inst",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AVCD-83916"
+        },
+        {
+          "id": "avcd-83915-b",
+          "title": "アイオライト/蒼い炎",
+          "artistDisplayName": "イトヲカシ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-03",
+            "precision": "day"
+          },
+          "edition": "日本CD＋DVD",
+          "tracks": [
+            {
+              "title": "蒼い炎",
+              "recordingId": "black-clover-2017-ed-1-song-studio",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "蒼い炎（Instrumental）",
+              "recordingId": "black-clover-2017-ed-1-song-inst",
+              "position": 4,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AVCD-83915/B"
+        },
+        {
+          "id": "apple-hk-1294966728",
+          "title": "アイオライト/蒼い炎 - Single",
+          "artistDisplayName": "イトヲカシ",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2017-11-03",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "蒼い炎",
+              "recordingId": "black-clover-2017-ed-1-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1294966728",
+          "title": "アイオライト/蒼い炎 - Single",
+          "artistDisplayName": "イトヲカシ",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2017-11-03",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "蒼い炎",
+              "recordingId": "black-clover-2017-ed-1-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1294966728",
+          "title": "アイオライト/蒼い炎 - Single",
+          "artistDisplayName": "イトヲカシ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-03",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "蒼い炎",
+              "recordingId": "black-clover-2017-ed-1-song-studio",
+              "position": 2,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1289533279",
+          "title": "蒼い炎 - Single",
+          "artistDisplayName": "イトヲカシ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-03",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "蒼い炎",
+              "recordingId": "black-clover-2017-ed-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "eyca-11786",
+          "title": "ブラッククローバー Music Collection Vol.1",
+          "artistDisplayName": "関美奈子ほか",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "蒼い炎（TV-SIZE）",
+              "recordingId": "black-clover-2017-ed-1-song-tv-size",
+              "position": 2,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11786"
+        }
+      ]
+    },
+    {
+      "id": "black-clover-2017-op-2",
+      "songId": "black-clover-2017-op-2-song",
+      "type": "OP",
+      "sequence": 2,
+      "titleJa": "PAiNT it BLACK",
+      "artistDisplayName": "BiSH",
+      "seasonIds": [
+        "2018-winter",
+        "2018-spring"
+      ],
+      "usageLabel": "日本原TV第14–27話片頭，1月9日至4月10日，4月17日第28話換曲。",
+      "credits": [
+        {
+          "role": "group_member",
+          "name": "セントチヒロ・チッチ",
+          "groupName": "BiSH"
+        },
+        {
+          "role": "group_member",
+          "name": "アイナ・ジ・エンド",
+          "groupName": "BiSH"
+        },
+        {
+          "role": "group_member",
+          "name": "モモコグミカンパニー",
+          "groupName": "BiSH"
+        },
+        {
+          "role": "group_member",
+          "name": "ハシヤスメ・アツコ",
+          "groupName": "BiSH"
+        },
+        {
+          "role": "group_member",
+          "name": "リンリン",
+          "groupName": "BiSH"
+        },
+        {
+          "role": "group_member",
+          "name": "アユニ・D",
+          "groupName": "BiSH"
+        },
+        {
+          "role": "lyrics",
+          "name": "beat mints boyz"
+        },
+        {
+          "role": "composition",
+          "name": "松隈ケンタ"
+        },
+        {
+          "role": "arrangement",
+          "name": "SCRAMBLES"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://bclover.jp/season1/news/detail.php?id=1057153",
+          "label": "動畫官網｜1月9日第14話原播換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GDktypsVf9Y",
+          "label": "BiSH官方音軌｜作詞作曲及正規音源",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4717/subtitle",
+          "label": "日本節目記錄｜逐話用曲與創作名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/news/?page=11",
+          "label": "動畫官網｜4月17日後續換曲日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+          "label": "繁中原播各階段曲目",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.bish.tokyo/discography/detail.php?id=1015512",
+          "label": "BiSH｜實體單曲各版本及第二輪片頭",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.bish.tokyo/en/news/detail.php?id=1057613",
+          "label": "BiSH｜2018年1月19日正版先行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1358237245&country=hk",
+          "label": "Apple 香港｜PAiNT it BLACK 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1358237245&country=tw",
+          "label": "Apple 台灣｜PAiNT it BLACK 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1358237245&country=jp",
+          "label": "Apple 日本｜PAiNT it BLACK 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1329621039&country=hk",
+          "label": "Apple 香港｜PAiNT it BLACK 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1329621039&country=tw",
+          "label": "Apple 台灣｜PAiNT it BLACK 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1329621039&country=jp",
+          "label": "Apple 日本｜PAiNT it BLACK 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1015588",
+          "label": "動畫官網｜四首片頭片尾TV-SIZE與原聲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "mu-mo日本｜原聲 Vol.1 數位下載曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OaXiTwgkDAw",
+          "label": "BiSH｜BiSH / PAiNT it BLACK[OFFICIAL VIDEO]",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1057153",
+            "https://www.youtube.com/watch?v=GDktypsVf9Y",
+            "https://cal.syoboi.jp/tid/4717/subtitle"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-op-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1057153",
+            "https://bclover.jp/season1/news/?page=11",
+            "https://cal.syoboi.jp/tid/4717/subtitle",
+            "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-op-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1057153",
+            "https://www.youtube.com/watch?v=GDktypsVf9Y",
+            "https://cal.syoboi.jp/tid/4717/subtitle"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.bish.tokyo/discography/detail.php?id=1015512",
+            "https://www.youtube.com/watch?v=GDktypsVf9Y",
+            "https://www.bish.tokyo/en/news/detail.php?id=1057613"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-op-2-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.bish.tokyo/discography/detail.php?id=1015512"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "avcd-94027-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.bish.tokyo/discography/detail.php?id=1015512"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "avcd-94026-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.bish.tokyo/discography/detail.php?id=1015512"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "avcd-94028"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358237245&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1358237243"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358237245&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1358237245"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358237245&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1358237243"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358237245&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1358237245"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358237245&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1358237243"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358237245&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1358237245"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329621039&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1329621038"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329621039&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1329621039"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329621039&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1329621038"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329621039&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1329621039"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329621039&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1329621038"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1329621039&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1329621039"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-op-2-song-tv-size"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "eyca-11786"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://sp-m.mu-mo.net/album/371706/",
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://sp-m.mu-mo.net/album/371706/"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=OaXiTwgkDAw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "OaXiTwgkDAw"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=GDktypsVf9Y"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "GDktypsVf9Y"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1358237245",
+          "label": "香港｜PAiNT it BLACK",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-op-2-song-studio",
+          "releaseId": "apple-hk-1358237243"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1358237245",
+          "label": "台灣｜PAiNT it BLACK",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-op-2-song-studio",
+          "releaseId": "apple-tw-1358237243"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1358237245",
+          "label": "日本｜PAiNT it BLACK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-op-2-song-studio",
+          "releaseId": "apple-jp-1358237243"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1329621039",
+          "label": "香港｜PAiNT it BLACK",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-op-2-song-studio",
+          "releaseId": "apple-hk-1329621038"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1329621039",
+          "label": "台灣｜PAiNT it BLACK",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-op-2-song-studio",
+          "releaseId": "apple-tw-1329621038"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1329621039",
+          "label": "日本｜PAiNT it BLACK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-op-2-song-studio",
+          "releaseId": "apple-jp-1329621038"
+        },
+        {
+          "platform": "mu-mo",
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "日本｜Music Collection Vol.1",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "releaseId": "eyca-11786"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "black-clover-2017-op-2-song-studio",
+          "title": "PAiNT it BLACK",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "black-clover-2017-op-2-song-tv-size",
+          "title": "PAiNT it BLACK（TV-SIZE）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-94027-b",
+          "title": "PAiNT it BLACK",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD＋BD",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AVCD-94027/B"
+        },
+        {
+          "id": "avcd-94026-b",
+          "title": "PAiNT it BLACK",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD＋DVD",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AVCD-94026/B"
+        },
+        {
+          "id": "avcd-94028",
+          "title": "PAiNT it BLACK",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本通常CD",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "AVCD-94028"
+        },
+        {
+          "id": "apple-hk-1358237243",
+          "title": "PAiNT it BLACK - Single",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1358237243",
+          "title": "PAiNT it BLACK - Single",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1358237243",
+          "title": "PAiNT it BLACK - Single",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1329621038",
+          "title": "PAiNT it BLACK - Single",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2018-01-19",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1329621038",
+          "title": "PAiNT it BLACK - Single",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2018-01-19",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1329621038",
+          "title": "PAiNT it BLACK - Single",
+          "artistDisplayName": "BiSH",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-01-19",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK",
+              "recordingId": "black-clover-2017-op-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "eyca-11786",
+          "title": "ブラッククローバー Music Collection Vol.1",
+          "artistDisplayName": "関美奈子ほか",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "PAiNT it BLACK（TV-SIZE）",
+              "recordingId": "black-clover-2017-op-2-song-tv-size",
+              "position": 37,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11786"
+        }
+      ]
+    },
+    {
+      "id": "black-clover-2017-ed-2",
+      "songId": "black-clover-2017-ed-2-song",
+      "type": "ED",
+      "sequence": 2,
+      "titleJa": "Amazing Dreams",
+      "artistDisplayName": "SWANKY DANK",
+      "seasonIds": [
+        "2018-winter",
+        "2018-spring"
+      ],
+      "usageLabel": "日本原TV第14–27話片尾，1月9日至4月10日，4月17日第28話換曲。",
+      "credits": [
+        {
+          "role": "lyrics",
+          "name": "KOJI"
+        },
+        {
+          "role": "composition",
+          "name": "KOJI"
+        },
+        {
+          "role": "arrangement",
+          "name": "SWANKY DANK"
+        },
+        {
+          "role": "arrangement",
+          "name": "鈴木Daichi秀行"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-03",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.avexnet.jp/release/1015537",
+          "label": "avex｜Amazing Dreams實體版及動畫片尾身分",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4717/subtitle",
+          "label": "日本節目記錄｜逐話用曲與創作名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/news/detail.php?id=1057153",
+          "label": "動畫官網｜1月9日第14話原播換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/news/?page=11",
+          "label": "動畫官網｜4月17日後續換曲日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+          "label": "繁中原播各階段曲目",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.uta-net.com/song/246737/",
+          "label": "KOJI詞曲與編曲交叉",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1358252514&country=hk",
+          "label": "Apple 香港｜Amazing Dreams 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1358252514&country=tw",
+          "label": "Apple 台灣｜Amazing Dreams 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1358252514&country=jp",
+          "label": "Apple 日本｜Amazing Dreams 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1015588",
+          "label": "動畫官網｜四首片頭片尾TV-SIZE與原聲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "mu-mo日本｜原聲 Vol.1 數位下載曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1339124156&country=hk",
+          "label": "Apple 香港｜Amazing Dreams (TV ver.) 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1339124156&country=tw",
+          "label": "Apple 台灣｜Amazing Dreams (TV ver.) 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1339124156&country=jp",
+          "label": "Apple 日本｜Amazing Dreams (TV ver.) 曲目與供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=XfdJDXQYn4s",
+          "label": "avex｜SWANKY DANK / Amazing Dreams【Official Video】",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.avexnet.jp/release/1015537",
+            "https://cal.syoboi.jp/tid/4717/subtitle"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/news/detail.php?id=1057153",
+            "https://bclover.jp/season1/news/?page=11",
+            "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%89%B2%E4%BA%94%E8%91%89%E8%8D%89_%28%E5%8B%95%E7%95%AB%29",
+            "https://cal.syoboi.jp/tid/4717/subtitle"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.avexnet.jp/release/1015537",
+            "https://www.uta-net.com/song/246737/",
+            "https://cal.syoboi.jp/tid/4717/subtitle"
+          ],
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.avexnet.jp/release/1015537"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-2-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.avexnet.jp/release/1015537"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "ctcr-40394-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358252514&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1358252513"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358252514&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1358252514"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358252514&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1358252513"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358252514&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1358252514"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358252514&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1358252513"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1358252514&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1358252514"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "black-clover-2017-ed-2-song-tv-size"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "eyca-11786"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://sp-m.mu-mo.net/album/371706/",
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://sp-m.mu-mo.net/album/371706/"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1339124156&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1339123505"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1339124156&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/hk/song/1339124156"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1339124156&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1339123505"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1339124156&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1339124156"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1339124156&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1339123505"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1339124156&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1339124156"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type",
+            "url"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=XfdJDXQYn4s"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "XfdJDXQYn4s"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1358252514",
+          "label": "香港｜Amazing Dreams",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-2-song-studio",
+          "releaseId": "apple-hk-1358252513"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1358252514",
+          "label": "台灣｜Amazing Dreams",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-2-song-studio",
+          "releaseId": "apple-tw-1358252513"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1358252514",
+          "label": "日本｜Amazing Dreams",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-2-song-studio",
+          "releaseId": "apple-jp-1358252513"
+        },
+        {
+          "platform": "mu-mo",
+          "url": "https://sp-m.mu-mo.net/album/371706/",
+          "label": "日本｜Music Collection Vol.1",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "releaseId": "eyca-11786"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1339124156",
+          "label": "香港｜Amazing Dreams (TV ver.)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-2-song-tv-size",
+          "releaseId": "apple-hk-1339123505"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1339124156",
+          "label": "台灣｜Amazing Dreams (TV ver.)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-2-song-tv-size",
+          "releaseId": "apple-tw-1339123505"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1339124156",
+          "label": "日本｜Amazing Dreams (TV ver.)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "black-clover-2017-ed-2-song-tv-size",
+          "releaseId": "apple-jp-1339123505"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "black-clover-2017-ed-2-song-studio",
+          "title": "Amazing Dreams",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "black-clover-2017-ed-2-song-tv-size",
+          "title": "Amazing Dreams（TV-SIZE）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "ctcr-40394-b",
+          "title": "Amazing Dreams",
+          "artistDisplayName": "SWANKY DANK",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD＋DVD",
+          "tracks": [
+            {
+              "title": "Amazing Dreams",
+              "recordingId": "black-clover-2017-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "CTCR-40394/B"
+        },
+        {
+          "id": "apple-hk-1358252513",
+          "title": "Amazing Dreams - Single",
+          "artistDisplayName": "SWANKY DANK",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Amazing Dreams",
+              "recordingId": "black-clover-2017-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1358252513",
+          "title": "Amazing Dreams - Single",
+          "artistDisplayName": "SWANKY DANK",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Amazing Dreams",
+              "recordingId": "black-clover-2017-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1358252513",
+          "title": "Amazing Dreams - Single",
+          "artistDisplayName": "SWANKY DANK",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Amazing Dreams",
+              "recordingId": "black-clover-2017-ed-2-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "eyca-11786",
+          "title": "ブラッククローバー Music Collection Vol.1",
+          "artistDisplayName": "関美奈子ほか",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "Amazing Dreams（TV-SIZE）",
+              "recordingId": "black-clover-2017-ed-2-song-tv-size",
+              "position": 38,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11786"
+        },
+        {
+          "id": "apple-hk-1339123505",
+          "title": "Amazing Dreams (TV ver.) - Single",
+          "artistDisplayName": "SWANKY DANK",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Amazing Dreams (TV ver.)",
+              "recordingId": "black-clover-2017-ed-2-song-tv-size",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1339123505",
+          "title": "Amazing Dreams (TV ver.) - Single",
+          "artistDisplayName": "SWANKY DANK",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Amazing Dreams (TV ver.)",
+              "recordingId": "black-clover-2017-ed-2-song-tv-size",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1339123505",
+          "title": "Amazing Dreams (TV ver.) - Single",
+          "artistDisplayName": "SWANKY DANK",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Amazing Dreams (TV ver.)",
+              "recordingId": "black-clover-2017-ed-2-song-tv-size",
+              "position": 1,
+              "disc": 1
+            }
+          ]
         }
       ]
     }
