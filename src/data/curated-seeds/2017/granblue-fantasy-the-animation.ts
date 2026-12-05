@@ -9,7 +9,8 @@ export const granblueFantasyTheAnimation: CuratedAnimeSeed = {
   "titleRomaji": "GRANBLUE FANTASY The Animation",
   "titleZhHant": "碧藍幻想",
   "seasonIds": [
-    "2017-spring"
+    "2017-spring",
+    "2017-winter"
   ],
   "startDate": "2017-04-02",
   "editorialWeekday": 6,
@@ -17,7 +18,7 @@ export const granblueFantasyTheAnimation: CuratedAnimeSeed = {
   "broadcastLabel": "日本正規 TV 系列由 TOKYO MX 等 4/1 起週六 24:00 JST（曆日 4/2），AbemaTV 同步。1 月ザンクティンゼル編為 TV 特別先行放送。",
   "officialSiteUrl": "https://anime.granbluefantasy.jp/1st/news/?article_id=42068",
   "verifiedAt": "2026-12-04",
-  "metadataVerifiedAt": "2026-12-04",
+  "metadataVerifiedAt": "2026-12-05",
   "status": "finished",
   "sourceReferenceUrls": [
     "https://anime.granbluefantasy.jp/1st/news/?article_id=42068",
@@ -25,7 +26,9 @@ export const granblueFantasyTheAnimation: CuratedAnimeSeed = {
     "https://aniplexusa.com/pdf/PR_022718_Granblue_Fantasy.pdf",
     "https://cal.syoboi.jp/tid/4468/subtitle",
     "https://acgsecrets.hk/bangumi/201704/",
-    "https://ani.gamer.com.tw/animeVideo.php?sn=7584"
+    "https://ani.gamer.com.tw/animeVideo.php?sn=7584",
+    "https://aniplexusa.com/pdf/PR_122716_Winter_Lineup.pdf#page=1",
+    "https://cal.syoboi.jp/tid/4468/time"
   ],
   "metadataSources": [
     {
@@ -76,6 +79,20 @@ export const granblueFantasyTheAnimation: CuratedAnimeSeed = {
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://aniplexusa.com/pdf/PR_122716_Winter_Lineup.pdf#page=1",
+      "label": "Aniplex of America 同期公布一小時特別節目及海外平台",
+      "role": "first_party",
+      "language": "en",
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/4468/time",
+      "label": "TOKYO MX 同期番組表｜2017-01-21 19:00 先行 60 分鐘",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-05"
     }
   ],
   "themes": [
@@ -1205,5 +1222,12 @@ export const granblueFantasyTheAnimation: CuratedAnimeSeed = {
         }
       ]
     }
-  ]
+  ],
+  "broadcastBySeason": {
+    "2017-winter": {
+      "editorialWeekday": 6,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "2017-01-21 週六 19:00–20:00 JST，TOKYO MX 與 AbemaTV 同步先行《ザンクティンゼル編》。AT-X 1 月 22 日，BS11 1 月 30 日；正規春季系列另列。"
+    }
+  }
 };
