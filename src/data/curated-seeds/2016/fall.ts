@@ -1,4 +1,23 @@
 import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
+import { soushinShoujoMatoi } from "@/data/curated-seeds/2016/soushin-shoujo-matoi";
+import { longRiders } from "@/data/curated-seeds/2016/long-riders";
+import { stellaNoMahou } from "@/data/curated-seeds/2016/stella-no-mahou";
+import { braveWitches } from "@/data/curated-seeds/2016/brave-witches";
+import { shuumatsuNoIzetta } from "@/data/curated-seeds/2016/shuumatsu-no-izetta";
+import { showByRockSeason2 } from "@/data/curated-seeds/2016/show-by-rock-season-2";
+import { toukenRanbuHanamaru } from "@/data/curated-seeds/2016/touken-ranbu-hanamaru";
+import { drifters2016 } from "@/data/curated-seeds/2016/drifters";
+import { natsumeGo } from "@/data/curated-seeds/2016/natsume-yuujinchou-go";
+import { utapriLegendStar } from "@/data/curated-seeds/2016/uta-no-prince-sama-maji-love-legend-star";
+import { ajin2 } from "@/data/curated-seeds/2016/ajin-2";
+import { keijo2016 } from "@/data/curated-seeds/2016/keijo";
+import { udonNoKuni2016 } from "@/data/curated-seeds/2016/udon-no-kuni-no-kiniro-kemari";
+import { magicalGirlRaisingProject2016 } from "@/data/curated-seeds/2016/mahou-shoujo-ikusei-keikaku";
+import { girlishNumber2016 } from "@/data/curated-seeds/2016/girlish-number";
+import { wwwWorking2016 } from "@/data/curated-seeds/2016/www-working";
+import { haikyuuThird2016 } from "@/data/curated-seeds/2016/haikyuu-karasuno-koukou-vs-shiratorizawa-gakuen-koukou";
+import { flipFlappers2016 } from "@/data/curated-seeds/2016/flip-flappers";
+import { occulticNine2016 } from "@/data/curated-seeds/2016/occultic-nine";
 import { funeWoAmu2016 } from "@/data/curated-seeds/2016/fune-wo-amu";
 import { lostorageIncitedWixoss } from "@/data/curated-seeds/2016/lostorage-incited-wixoss";
 import { bungoStrayDogs2 } from "@/data/curated-seeds/2016/bungou-stray-dogs-2nd-season";
@@ -33,4 +52,23 @@ export const curated2016FallSeeds: readonly CuratedAnimeSeed[] = [
   bungoStrayDogs2,
   lostorageIncitedWixoss,
   funeWoAmu2016,
+  occulticNine2016,
+  flipFlappers2016,
+  haikyuuThird2016,
+  wwwWorking2016,
+  girlishNumber2016,
+  magicalGirlRaisingProject2016,
+  udonNoKuni2016,
+  keijo2016,
+  ajin2,
+  utapriLegendStar,
+  natsumeGo,
+  drifters2016,
+  toukenRanbuHanamaru,
+  showByRockSeason2,
+  shuumatsuNoIzetta,
+  braveWitches,
+  stellaNoMahou,
+  longRiders,
+  soushinShoujoMatoi,
 ];

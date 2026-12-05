@@ -19,7 +19,7 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
     titleRomaji: anime.titleRomaji,
     availability: anime.themeAvailability,
     editorialWeekday: anime.editorialWeekday,
-    season,
+    seasonId: season.id,
     seasons,
     searchText: compactSearchText(normalizeCatalogSearchText(seasons.map((membership) => buildAnimeSearchText(anime, membership)).join(" "))),
     themes: anime.themes.map((theme) => ({
@@ -60,9 +60,11 @@ export function serializeCatalogSearchIndex(index: CatalogSearchIndex): string {
 
 export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchOptions) {
   const tokens = tokenizeCatalogSearchQuery(options.query);
+  const scopedToSeason = Boolean(options.year || options.quarter);
   return index.flatMap((anime) => {
-    const membership = anime.seasons.find((season) =>
-      (!options.year || String(season.year) === options.year) && (!options.quarter || season.quarter === options.quarter)
+    const membership = anime.seasons.find((season) => scopedToSeason
+      ? (!options.year || String(season.year) === options.year) && (!options.quarter || season.quarter === options.quarter)
+      : season.id === anime.seasonId
     );
     if (!membership) return [];
     const animeMatches = matchesCatalogSearchTokens(anime.searchText, tokens);
@@ -79,6 +81,6 @@ export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchO
       return animeMatches || matchesCatalogSearchTokens(`${anime.searchText} ${theme.searchText}`, tokens);
     });
     const includeEmpty = options.type === "all" && (options.scope === "all" || options.scope === "anime") && animeMatches;
-    return themes.length || includeEmpty ? [{ anime, themes, season: options.year || options.quarter ? membership : anime.season }] : [];
+    return themes.length || includeEmpty ? [{ anime, themes, season: membership }] : [];
   });
 }
