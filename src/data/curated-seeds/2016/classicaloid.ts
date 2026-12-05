@@ -773,6 +773,5186 @@ export const classicaloid2016: CuratedAnimeSeed = {
       ]
     },
     {
+      "id": "classicaloid-ed-2",
+      "songId": "classicaloid-ed-2-song",
+      "type": "ED",
+      "sequence": 2,
+      "titleJa": "アイネクライネ・夜のムジーク",
+      "artistDisplayName": "tofubeats（Vocal：星咲花那）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 2 話片尾。第 2 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "星咲花那"
+        },
+        {
+          "role": "lyrics",
+          "name": "tofubeats"
+        },
+        {
+          "role": "composition",
+          "name": "ヴォルフガング・アマデウス・モーツァルト"
+        },
+        {
+          "role": "arrangement",
+          "name": "tofubeats"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+          "label": "Sunrise Music｜第 2 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138960&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139285&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805392&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138960&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138960&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138960"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139285&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139285&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139285"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805392&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805392&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805392"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138960",
+          "label": "香港｜Eine kleine Yoru no Musik",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-full",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139285",
+          "label": "香港｜Eine kleine Yoru no Musik (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-instrumental",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805392",
+          "label": "香港｜Eine kleine Yoru no Musik (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 8 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-2-song-full",
+          "title": "アイネクライネ・夜のムジーク",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-2-song-instrumental",
+          "title": "アイネクライネ・夜のムジーク（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-2-song-tv-instrumental",
+          "title": "アイネクライネ・夜のムジーク（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-2-song-tv",
+          "title": "アイネクライネ・夜のムジーク（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "アイネクライネ・夜のムジーク",
+              "recordingId": "classicaloid-ed-2-song-full",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "アイネクライネ・夜のムジーク（Inst）",
+              "recordingId": "classicaloid-ed-2-song-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654138940",
+          "title": "\"Classicaloid\" Mozart Musik",
+          "artistDisplayName": "tofubeats",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Eine kleine Yoru no Musik",
+              "recordingId": "classicaloid-ed-2-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Eine kleine Yoru no Musik (Instrumental)",
+              "recordingId": "classicaloid-ed-2-song-instrumental",
+              "position": 9,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "アイネクライネ・夜のムジーク（TV Size・INST）",
+              "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+              "position": 9,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Eine kleine Yoru no Musik (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "アイネクライネ・夜のムジーク（TV Size・INST）",
+              "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-3",
+      "songId": "classicaloid-ed-3-song",
+      "type": "ED",
+      "sequence": 3,
+      "titleJa": "愛の矢の夢",
+      "artistDisplayName": "浅倉大介（Vocal：石田燿子）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 3 話片尾。第 3 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "石田燿子"
+        },
+        {
+          "role": "lyrics",
+          "name": "麻倉真琴"
+        },
+        {
+          "role": "composition",
+          "name": "フランツ・リスト"
+        },
+        {
+          "role": "arrangement",
+          "name": "浅倉大介"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+          "label": "Sunrise Music｜第 3 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138964&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139275&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805672&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138964&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138964&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138964"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139275&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139275&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139275"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805672&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805672&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805672"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138964",
+          "label": "香港｜Ai no Ya no Yume",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-full",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139275",
+          "label": "香港｜Ai no Ya no Yume (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-instrumental",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805672",
+          "label": "香港｜Ai no Ya no Yume (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 12 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-3-song-full",
+          "title": "愛の矢の夢",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-3-song-instrumental",
+          "title": "愛の矢の夢（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-3-song-tv-instrumental",
+          "title": "愛の矢の夢（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-3-song-tv",
+          "title": "愛の矢の夢（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "愛の矢の夢",
+              "recordingId": "classicaloid-ed-3-song-full",
+              "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "愛の矢の夢（Inst）",
+              "recordingId": "classicaloid-ed-3-song-instrumental",
+              "position": 13,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654138942",
+          "title": "\"Classicaloid\" Liszt Musik",
+          "artistDisplayName": "Daisuke Asakura",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Ai no Ya no Yume",
+              "recordingId": "classicaloid-ed-3-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Ai no Ya no Yume (Instrumental)",
+              "recordingId": "classicaloid-ed-3-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "愛の矢の夢（TV Size・INST）",
+              "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+              "position": 13,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Ai no Ya no Yume (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+              "position": 12,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "愛の矢の夢（TV Size・INST）",
+              "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+              "position": 12,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-4",
+      "songId": "classicaloid-ed-4-song",
+      "type": "ED",
+      "sequence": 4,
+      "titleJa": "子守唄",
+      "artistDisplayName": "フランツ・シューベルト",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 4 話片尾，第 4 話劇中另有同曲。",
+      "credits": [
+        {
+          "role": "composition",
+          "name": "フランツ・シューベルト"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+          "label": "Sunrise Music｜第 4 話〈子守唄〉的 90 秒音源",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-4-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-4"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-4-song-tv"
+        }
+      ],
+      "links": [],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-4-song-tv",
+          "title": "子守唄（TV Size）",
+          "kind": "instrumental",
+          "format": "tv"
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-5",
+      "songId": "classicaloid-ed-5-song",
+      "type": "ED",
+      "sequence": 5,
+      "titleJa": "皇帝の美学",
+      "artistDisplayName": "布袋寅泰（Vocal：竹内將人）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 5 話片尾。第 5 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "竹内將人"
+        },
+        {
+          "role": "lyrics",
+          "name": "森雪之丞"
+        },
+        {
+          "role": "composition",
+          "name": "ルートヴィヒ・ヴァン・ベートーヴェン"
+        },
+        {
+          "role": "arrangement",
+          "name": "布袋寅泰"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+          "label": "Sunrise Music｜第 5 話劇中與片尾的 TV Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139479&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139504&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805944&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139479&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139479&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139479"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139504&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139504&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139504"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805944&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805944&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805944"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139479",
+          "label": "香港｜Koutei no Bigaku",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-full",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139504",
+          "label": "香港｜Koutei no Bigaku (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-instrumental",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805944",
+          "label": "香港｜Koutei no Bigaku (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 18 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-5-song-full",
+          "title": "皇帝の美学",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-5-song-instrumental",
+          "title": "皇帝の美学（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-5-song-tv-instrumental",
+          "title": "皇帝の美学（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-5-song-tv",
+          "title": "皇帝の美学（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "皇帝の美学",
+              "recordingId": "classicaloid-ed-5-song-full",
+              "position": 7,
+              "disc": 1
+            },
+            {
+              "title": "皇帝の美学（Inst）",
+              "recordingId": "classicaloid-ed-5-song-instrumental",
+              "position": 15,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654139115",
+          "title": "\"Classicaloid\" Beethoven Musik",
+          "artistDisplayName": "Hotei",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Koutei no Bigaku",
+              "recordingId": "classicaloid-ed-5-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Koutei no Bigaku (Instrumental)",
+              "recordingId": "classicaloid-ed-5-song-instrumental",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "皇帝の美学（TV Size・INST）",
+              "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+              "position": 19,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Koutei no Bigaku (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+              "position": 18,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "皇帝の美学（TV Size・INST）",
+              "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+              "position": 18,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-6",
+      "songId": "classicaloid-ed-6-song",
+      "type": "ED",
+      "sequence": 6,
+      "titleJa": "やってらんない気分",
+      "artistDisplayName": "CLASKEY:KLASKY（矢田喜多＆佐藤栞）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 6 話片尾。第 2 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "矢田喜多"
+        },
+        {
+          "role": "vocals",
+          "name": "佐藤栞"
+        },
+        {
+          "role": "lyrics",
+          "name": "つんく"
+        },
+        {
+          "role": "composition",
+          "name": "つんく"
+        },
+        {
+          "role": "arrangement",
+          "name": "平田祥一郎"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+          "label": "Sunrise Music｜第 6 話片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song-tv"
+        }
+      ],
+      "links": [],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-6-song-full",
+          "title": "やってらんない気分",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-6-song-instrumental",
+          "title": "やってらんない気分（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-6-song-tv",
+          "title": "やってらんない気分（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "やってらんない気分",
+              "recordingId": "classicaloid-ed-6-song-full",
+              "position": 9,
+              "disc": 1
+            },
+            {
+              "title": "やってらんない気分（Inst）",
+              "recordingId": "classicaloid-ed-6-song-instrumental",
+              "position": 17,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-7",
+      "songId": "classicaloid-ed-7-song",
+      "type": "ED",
+      "sequence": 7,
+      "titleJa": "炎のレクイエム",
+      "artistDisplayName": "tofubeats（Vocal：松岡ななせ）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 7 話片尾。第 7 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "松岡ななせ"
+        },
+        {
+          "role": "lyrics",
+          "name": "tofubeats"
+        },
+        {
+          "role": "composition",
+          "name": "ヴォルフガング・アマデウス・モーツァルト"
+        },
+        {
+          "role": "arrangement",
+          "name": "tofubeats"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+          "label": "Sunrise Music｜第 7 話劇中及片尾的 TV Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139058&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139596&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806419&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139058&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139058&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139058"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139596&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139596&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139596"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806419&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806419&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806419"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139058",
+          "label": "香港｜Hono no Requiem",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-full",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139596",
+          "label": "香港｜Hono no Requiem (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-instrumental",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806419",
+          "label": "香港｜Hono no Requiem (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 23 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-7-song-full",
+          "title": "炎のレクイエム",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-7-song-instrumental",
+          "title": "炎のレクイエム（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-7-song-tv-instrumental",
+          "title": "炎のレクイエム（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-7-song-tv",
+          "title": "炎のレクイエム（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "炎のレクイエム",
+              "recordingId": "classicaloid-ed-7-song-full",
+              "position": 8,
+              "disc": 1
+            },
+            {
+              "title": "炎のレクイエム（Inst）",
+              "recordingId": "classicaloid-ed-7-song-instrumental",
+              "position": 16,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654138940",
+          "title": "\"Classicaloid\" Mozart Musik",
+          "artistDisplayName": "tofubeats",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Hono no Requiem",
+              "recordingId": "classicaloid-ed-7-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Hono no Requiem (Instrumental)",
+              "recordingId": "classicaloid-ed-7-song-instrumental",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "炎のレクイエム（TV Size・INST）",
+              "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+              "position": 24,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Hono no Requiem (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+              "position": 23,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "炎のレクイエム（TV Size・INST）",
+              "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+              "position": 23,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-8",
+      "songId": "classicaloid-ed-8-song",
+      "type": "ED",
+      "sequence": 8,
+      "titleJa": "Fool Love Rhapsody ～ハンガリー狂詩曲より～",
+      "artistDisplayName": "浅倉大介（Vocal：米倉千尋）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 8 話片尾。第 8 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "米倉千尋"
+        },
+        {
+          "role": "lyrics",
+          "name": "麻倉真琴"
+        },
+        {
+          "role": "composition",
+          "name": "フランツ・リスト"
+        },
+        {
+          "role": "arrangement",
+          "name": "浅倉大介"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+          "label": "Sunrise Music｜第 8 話劇中與片尾的 TV Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139059&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139278&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806429&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139059&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139059&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139059"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139278&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139278&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139278"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806429&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806429&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806429"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139059",
+          "label": "香港｜Fool Love Rhapsody (From \"Hungarian Rhapsodies\")",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-full",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139278",
+          "label": "香港｜Fool Love Rhapsody (From \"Hungarian Rhapsodies\") [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-instrumental",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806429",
+          "label": "香港｜Fool Love Rhapsody - From \"Hungarian Rhapsodies\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 26 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-8-song-full",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-8-song-instrumental",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-8-song-tv-instrumental",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-8-song-tv",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～",
+              "recordingId": "classicaloid-ed-8-song-full",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（Inst）",
+              "recordingId": "classicaloid-ed-8-song-instrumental",
+              "position": 14,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1654138942",
+          "title": "\"Classicaloid\" Liszt Musik",
+          "artistDisplayName": "Daisuke Asakura",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody (From \"Hungarian Rhapsodies\")",
+              "recordingId": "classicaloid-ed-8-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Fool Love Rhapsody (From \"Hungarian Rhapsodies\") [Instrumental]",
+              "recordingId": "classicaloid-ed-8-song-instrumental",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+              "position": 27,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody - From \"Hungarian Rhapsodies\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+              "position": 26,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+              "position": 26,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-9",
+      "songId": "classicaloid-ed-9-song",
+      "type": "ED",
+      "sequence": 9,
+      "titleJa": "六弦の怪物 ～クロイツェルより～",
+      "artistDisplayName": "布袋寅泰（Vocal：浦井健治）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 9 話片尾。第 9 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "浦井健治"
+        },
+        {
+          "role": "lyrics",
+          "name": "森雪之丞"
+        },
+        {
+          "role": "composition",
+          "name": "ルートヴィヒ・ヴァン・ベートーヴェン"
+        },
+        {
+          "role": "arrangement",
+          "name": "布袋寅泰"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+          "label": "Sunrise Music｜第 9 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139486&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139746&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806435&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139486&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139486&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139486"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139746&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139746&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139746"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806435&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806435&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806435"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139486",
+          "label": "香港｜Rokugen no Kaibutsu (From Kreutzer)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-full",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139746",
+          "label": "香港｜Rokugen no Kaibutsu (From Kreutzer) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-instrumental",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806435",
+          "label": "香港｜Rokugen no Kaibutsu - From Kreutzer - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 29 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-9-song-full",
+          "title": "六弦の怪物 ～クロイツェルより～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-9-song-instrumental",
+          "title": "六弦の怪物 ～クロイツェルより～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-9-song-tv-instrumental",
+          "title": "六弦の怪物 ～クロイツェルより～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-9-song-tv",
+          "title": "六弦の怪物 ～クロイツェルより～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "六弦の怪物 ～クロイツェルより～",
+              "recordingId": "classicaloid-ed-9-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "六弦の怪物 ～クロイツェルより～（Inst）",
+              "recordingId": "classicaloid-ed-9-song-instrumental",
+              "position": 9,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1654139115",
+          "title": "\"Classicaloid\" Beethoven Musik",
+          "artistDisplayName": "Hotei",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Rokugen no Kaibutsu (From Kreutzer)",
+              "recordingId": "classicaloid-ed-9-song-full",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Rokugen no Kaibutsu (From Kreutzer) [Instrumental]",
+              "recordingId": "classicaloid-ed-9-song-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "六弦の怪物 ～クロイツェルより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+              "position": 30,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Rokugen no Kaibutsu - From Kreutzer - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+              "position": 29,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "六弦の怪物 ～クロイツェルより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+              "position": 29,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-10",
+      "songId": "classicaloid-ed-10-song",
+      "type": "ED",
+      "sequence": 10,
+      "titleJa": "夜半の月 ～幻想即興曲より～",
+      "artistDisplayName": "EHAMIC",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 10 話片尾。第 10 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "lyrics",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "composition",
+          "name": "フレデリク・ショパン"
+        },
+        {
+          "role": "arrangement",
+          "name": "EHAMIC"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+          "label": "Sunrise Music｜第 10 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138455&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138656&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656807299&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138455&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138455&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138455"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138656&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138656&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138656"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807299&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807299&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656807299"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138455",
+          "label": "香港｜Yowa no Tsuki -From \"Fantaisie Impromptu\"-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-full",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138656",
+          "label": "香港｜Yowa no Tsuki -From \"Fantaisie Impromptu\"- (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-instrumental",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656807299",
+          "label": "香港｜Yowa no Tsuki - From \"Fantaisie Impromptu\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 32 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-10-song-full",
+          "title": "夜半の月 ～幻想即興曲より～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-10-song-instrumental",
+          "title": "夜半の月 ～幻想即興曲より～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-10-song-tv-instrumental",
+          "title": "夜半の月 ～幻想即興曲より～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-10-song-tv",
+          "title": "夜半の月 ～幻想即興曲より～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "夜半の月 ～幻想即興曲より～",
+              "recordingId": "classicaloid-ed-10-song-full",
+              "position": 7,
+              "disc": 1
+            },
+            {
+              "title": "夜半の月 ～幻想即興曲より～（Inst）",
+              "recordingId": "classicaloid-ed-10-song-instrumental",
+              "position": 15,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1654138438",
+          "title": "\"Classicaloid\" Chopin Musik",
+          "artistDisplayName": "Ehamic",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Yowa no Tsuki -From \"Fantaisie Impromptu\"-",
+              "recordingId": "classicaloid-ed-10-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Yowa no Tsuki -From \"Fantaisie Impromptu\"- (Instrumental)",
+              "recordingId": "classicaloid-ed-10-song-instrumental",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "夜半の月 ～幻想即興曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+              "position": 33,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Yowa no Tsuki - From \"Fantaisie Impromptu\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+              "position": 32,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "夜半の月 ～幻想即興曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+              "position": 32,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-11",
+      "songId": "classicaloid-ed-11-song",
+      "type": "ED",
+      "sequence": 11,
+      "titleJa": "SHALALA 悩んでても解決せん ～くるみ割り人形より～",
+      "artistDisplayName": "つんく♂（Vocal：久岡めるも、堀内華央理、久保田玲子＆The一丁目混声合唱団）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 11 話片尾。第 5 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "久岡めるも"
+        },
+        {
+          "role": "vocals",
+          "name": "堀内華央理"
+        },
+        {
+          "role": "vocals",
+          "name": "久保田玲子"
+        },
+        {
+          "role": "vocals",
+          "name": "The一丁目混声合唱団"
+        },
+        {
+          "role": "lyrics",
+          "name": "つんく"
+        },
+        {
+          "role": "composition",
+          "name": "ピョートル・チャイコフスキー"
+        },
+        {
+          "role": "arrangement",
+          "name": "つんく♂クラシカロイド楽団"
+        },
+        {
+          "role": "arrangement",
+          "name": "大久保薫"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+          "label": "Sunrise Music｜第 5 話劇中及第 11 話片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655556736&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655556743&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805691&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556736&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655556583"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556736&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655556736"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556743&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655556583"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556743&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655556743"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805691&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805691&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805691"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655556736",
+          "label": "香港｜SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-full",
+          "releaseId": "apple-hk-1655556583"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655556743",
+          "label": "香港｜SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"- (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-instrumental",
+          "releaseId": "apple-hk-1655556583"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805691",
+          "label": "香港｜SHALALA Nayandetemo Kaiketsusen - From \"The Nutcracker\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 17 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-11-song-full",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-11-song-instrumental",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-11-song-tv-instrumental",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-11-song-tv",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～",
+              "recordingId": "classicaloid-ed-11-song-full",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（Inst）",
+              "recordingId": "classicaloid-ed-11-song-instrumental",
+              "position": 14,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1655556583",
+          "title": "\"Classicaloid\" Tchaikovsky Musik - EP",
+          "artistDisplayName": "Tsunku",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-11-01",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"-",
+              "recordingId": "classicaloid-ed-11-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"- (Instrumental)",
+              "recordingId": "classicaloid-ed-11-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+              "position": 18,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "SHALALA Nayandetemo Kaiketsusen - From \"The Nutcracker\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+              "position": 17,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+              "position": 17,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-ed-12",
+      "songId": "classicaloid-ed-12-song",
+      "type": "ED",
+      "sequence": 12,
+      "titleJa": "How to Win! ～トッカータとフーガより～",
+      "artistDisplayName": "つんく♂（Vocal：楠木勇有行）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 12 話片尾。第 12 話另有劇中用途。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "楠木勇有行"
+        },
+        {
+          "role": "lyrics",
+          "name": "つんく"
+        },
+        {
+          "role": "composition",
+          "name": "ヨハン・セバスティアン・バッハ"
+        },
+        {
+          "role": "arrangement",
+          "name": "つんく♂クラシカロイド楽団"
+        },
+        {
+          "role": "arrangement",
+          "name": "鈴木俊介"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+          "label": "Sunrise Music｜第 12 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q_k6boHID8U",
+          "label": "BN Pictures 官方第一期無字幕片尾合集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655735805&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655735977&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656807310&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.youtube.com/watch?v=Q_k6boHID8U",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735805&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655735790"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735805&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655735805"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735977&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655735790"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735977&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655735977"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807310&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807310&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656807310"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655735805",
+          "label": "香港｜How to Win! -From \"Toccata and Fugue\"-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-full",
+          "releaseId": "apple-hk-1655735790"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655735977",
+          "label": "香港｜How to Win! -From \"Toccata and Fugue\"- (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-instrumental",
+          "releaseId": "apple-hk-1655735790"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656807310",
+          "label": "香港｜How to Win! - From \"Toccata and Fugue\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 37 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-12-song-full",
+          "title": "How to Win! ～トッカータとフーガより～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-12-song-instrumental",
+          "title": "How to Win! ～トッカータとフーガより～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-12-song-tv-instrumental",
+          "title": "How to Win! ～トッカータとフーガより～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-12-song-tv",
+          "title": "How to Win! ～トッカータとフーガより～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "How to Win! ～トッカータとフーガより～",
+              "recordingId": "classicaloid-ed-12-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "How to Win! ～トッカータとフーガより～（Inst）",
+              "recordingId": "classicaloid-ed-12-song-instrumental",
+              "position": 10,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1655735790",
+          "title": "\"Classicaloid\" Bach Musik",
+          "artistDisplayName": "Tsunku",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-11-01",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "How to Win! -From \"Toccata and Fugue\"-",
+              "recordingId": "classicaloid-ed-12-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "How to Win! -From \"Toccata and Fugue\"- (Instrumental)",
+              "recordingId": "classicaloid-ed-12-song-instrumental",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "How to Win! ～トッカータとフーガより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+              "position": 38,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "How to Win! - From \"Toccata and Fugue\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+              "position": 37,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "How to Win! ～トッカータとフーガより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+              "position": 37,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "classicaloid-ed-13",
       "songId": "classicaloid-ed-13-song",
       "type": "ED",
@@ -5866,6 +11046,5027 @@ export const classicaloid2016: CuratedAnimeSeed = {
       ]
     },
     {
+      "id": "classicaloid-in-2",
+      "songId": "classicaloid-ed-2-song",
+      "type": "IN",
+      "sequence": 2,
+      "titleJa": "アイネクライネ・夜のムジーク",
+      "artistDisplayName": "tofubeats（Vocal：星咲花那）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 2 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "星咲花那"
+        },
+        {
+          "role": "lyrics",
+          "name": "tofubeats"
+        },
+        {
+          "role": "composition",
+          "name": "ヴォルフガング・アマデウス・モーツァルト"
+        },
+        {
+          "role": "arrangement",
+          "name": "tofubeats"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+          "label": "Sunrise Music｜第 2 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138960&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139285&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805392&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138960&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138960&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138960"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139285&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139285&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139285"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805392&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805392&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805392"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-2-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=203",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-2"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138960",
+          "label": "香港｜Eine kleine Yoru no Musik",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-full",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139285",
+          "label": "香港｜Eine kleine Yoru no Musik (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-instrumental",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805392",
+          "label": "香港｜Eine kleine Yoru no Musik (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 8 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-2-song-full",
+          "title": "アイネクライネ・夜のムジーク",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-2-song-instrumental",
+          "title": "アイネクライネ・夜のムジーク（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-2-song-tv-instrumental",
+          "title": "アイネクライネ・夜のムジーク（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-2-song-tv",
+          "title": "アイネクライネ・夜のムジーク（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "アイネクライネ・夜のムジーク",
+              "recordingId": "classicaloid-ed-2-song-full",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "アイネクライネ・夜のムジーク（Inst）",
+              "recordingId": "classicaloid-ed-2-song-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654138940",
+          "title": "\"Classicaloid\" Mozart Musik",
+          "artistDisplayName": "tofubeats",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Eine kleine Yoru no Musik",
+              "recordingId": "classicaloid-ed-2-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Eine kleine Yoru no Musik (Instrumental)",
+              "recordingId": "classicaloid-ed-2-song-instrumental",
+              "position": 9,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "アイネクライネ・夜のムジーク（TV Size・INST）",
+              "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+              "position": 9,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Eine kleine Yoru no Musik (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "アイネクライネ・夜のムジーク（TV Size・INST）",
+              "recordingId": "classicaloid-ed-2-song-tv-instrumental",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-3",
+      "songId": "classicaloid-ed-3-song",
+      "type": "IN",
+      "sequence": 3,
+      "titleJa": "愛の矢の夢",
+      "artistDisplayName": "浅倉大介（Vocal：石田燿子）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 3 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "石田燿子"
+        },
+        {
+          "role": "lyrics",
+          "name": "麻倉真琴"
+        },
+        {
+          "role": "composition",
+          "name": "フランツ・リスト"
+        },
+        {
+          "role": "arrangement",
+          "name": "浅倉大介"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+          "label": "Sunrise Music｜第 3 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138964&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139275&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805672&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138964&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138964&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138964"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139275&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139275&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139275"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805672&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805672&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805672"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-3-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=199",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-3"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138964",
+          "label": "香港｜Ai no Ya no Yume",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-full",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139275",
+          "label": "香港｜Ai no Ya no Yume (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-instrumental",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805672",
+          "label": "香港｜Ai no Ya no Yume (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 12 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-3-song-full",
+          "title": "愛の矢の夢",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-3-song-instrumental",
+          "title": "愛の矢の夢（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-3-song-tv-instrumental",
+          "title": "愛の矢の夢（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-3-song-tv",
+          "title": "愛の矢の夢（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "愛の矢の夢",
+              "recordingId": "classicaloid-ed-3-song-full",
+              "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "愛の矢の夢（Inst）",
+              "recordingId": "classicaloid-ed-3-song-instrumental",
+              "position": 13,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654138942",
+          "title": "\"Classicaloid\" Liszt Musik",
+          "artistDisplayName": "Daisuke Asakura",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Ai no Ya no Yume",
+              "recordingId": "classicaloid-ed-3-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Ai no Ya no Yume (Instrumental)",
+              "recordingId": "classicaloid-ed-3-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "愛の矢の夢（TV Size・INST）",
+              "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+              "position": 13,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Ai no Ya no Yume (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+              "position": 12,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "愛の矢の夢（TV Size・INST）",
+              "recordingId": "classicaloid-ed-3-song-tv-instrumental",
+              "position": 12,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-4",
+      "songId": "classicaloid-ed-16-song",
+      "type": "IN",
+      "sequence": 4,
+      "titleJa": "4.A.M. Nocturne",
+      "artistDisplayName": "EHAMIC",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 3 話劇中使用。第 16 話另用作片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "lyrics",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "composition",
+          "name": "フレデリク・ショパン"
+        },
+        {
+          "role": "arrangement",
+          "name": "EHAMIC"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138450&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138652&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805669&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-16-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-16-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138450&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138450&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138450"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-16-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138652&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138652&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138652"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-16-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805669&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805669&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805669"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-4"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138450",
+          "label": "香港｜4.A.M. Nocturne",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-16-song-full",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138652",
+          "label": "香港｜4.A.M. Nocturne (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-16-song-instrumental",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805669",
+          "label": "香港｜4.A.M. Nocturne (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-16-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-16-song-full",
+          "title": "4.A.M. Nocturne",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-16-song-instrumental",
+          "title": "4.A.M. Nocturne（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-16-song-tv-instrumental",
+          "title": "4.A.M. Nocturne（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "4.A.M. Nocturne",
+              "recordingId": "classicaloid-ed-16-song-full",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "4.A.M. Nocturne（Inst）",
+              "recordingId": "classicaloid-ed-16-song-instrumental",
+              "position": 12,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654138438",
+          "title": "\"Classicaloid\" Chopin Musik",
+          "artistDisplayName": "Ehamic",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "4.A.M. Nocturne",
+              "recordingId": "classicaloid-ed-16-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "4.A.M. Nocturne (Instrumental)",
+              "recordingId": "classicaloid-ed-16-song-instrumental",
+              "position": 7,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "4.A.M. Nocturne（TV Size・INST）",
+              "recordingId": "classicaloid-ed-16-song-tv-instrumental",
+              "position": 12,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "4.A.M. Nocturne (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-16-song-tv-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-5",
+      "songId": "classicaloid-ed-4-song",
+      "type": "IN",
+      "sequence": 5,
+      "titleJa": "子守唄",
+      "artistDisplayName": "フランツ・シューベルト",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 4 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "composition",
+          "name": "フランツ・シューベルト"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+          "label": "Sunrise Music｜第 4 話〈子守唄〉的 90 秒音源",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-4-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-4-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=196",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-5"
+        }
+      ],
+      "links": [],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-4-song-tv",
+          "title": "子守唄（TV Size）",
+          "kind": "instrumental",
+          "format": "tv"
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-6",
+      "songId": "classicaloid-ed-5-song",
+      "type": "IN",
+      "sequence": 6,
+      "titleJa": "皇帝の美学",
+      "artistDisplayName": "布袋寅泰（Vocal：竹内將人）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 5 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "竹内將人"
+        },
+        {
+          "role": "lyrics",
+          "name": "森雪之丞"
+        },
+        {
+          "role": "composition",
+          "name": "ルートヴィヒ・ヴァン・ベートーヴェン"
+        },
+        {
+          "role": "arrangement",
+          "name": "布袋寅泰"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+          "label": "Sunrise Music｜第 5 話劇中與片尾的 TV Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139479&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139504&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805944&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139479&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139479&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139479"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139504&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139504&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139504"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805944&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805944&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805944"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-5-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=193",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-6"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139479",
+          "label": "香港｜Koutei no Bigaku",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-full",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139504",
+          "label": "香港｜Koutei no Bigaku (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-instrumental",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805944",
+          "label": "香港｜Koutei no Bigaku (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 18 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-5-song-full",
+          "title": "皇帝の美学",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-5-song-instrumental",
+          "title": "皇帝の美学（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-5-song-tv-instrumental",
+          "title": "皇帝の美学（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-5-song-tv",
+          "title": "皇帝の美学（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "皇帝の美学",
+              "recordingId": "classicaloid-ed-5-song-full",
+              "position": 7,
+              "disc": 1
+            },
+            {
+              "title": "皇帝の美学（Inst）",
+              "recordingId": "classicaloid-ed-5-song-instrumental",
+              "position": 15,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654139115",
+          "title": "\"Classicaloid\" Beethoven Musik",
+          "artistDisplayName": "Hotei",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Koutei no Bigaku",
+              "recordingId": "classicaloid-ed-5-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Koutei no Bigaku (Instrumental)",
+              "recordingId": "classicaloid-ed-5-song-instrumental",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "皇帝の美学（TV Size・INST）",
+              "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+              "position": 19,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Koutei no Bigaku (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+              "position": 18,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "皇帝の美学（TV Size・INST）",
+              "recordingId": "classicaloid-ed-5-song-tv-instrumental",
+              "position": 18,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-7",
+      "songId": "classicaloid-ed-6-song",
+      "type": "IN",
+      "sequence": 7,
+      "titleJa": "やってらんない気分",
+      "artistDisplayName": "CLASKEY:KLASKY（矢田喜多＆佐藤栞）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 2、8 話劇中用曲。第 6 話另用作片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "矢田喜多"
+        },
+        {
+          "role": "vocals",
+          "name": "佐藤栞"
+        },
+        {
+          "role": "lyrics",
+          "name": "つんく"
+        },
+        {
+          "role": "composition",
+          "name": "つんく"
+        },
+        {
+          "role": "arrangement",
+          "name": "平田祥一郎"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+          "label": "Sunrise Music｜第 6 話片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/story/series1-2.html",
+          "label": "BN Pictures｜第一期第 8–12 話故事及音樂場景",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-6-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+            "https://www.classicaloid.net/story/series1-2.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-7"
+        }
+      ],
+      "links": [],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-6-song-full",
+          "title": "やってらんない気分",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-6-song-instrumental",
+          "title": "やってらんない気分（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-6-song-tv",
+          "title": "やってらんない気分（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "やってらんない気分",
+              "recordingId": "classicaloid-ed-6-song-full",
+              "position": 9,
+              "disc": 1
+            },
+            {
+              "title": "やってらんない気分（Inst）",
+              "recordingId": "classicaloid-ed-6-song-instrumental",
+              "position": 17,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-8",
+      "songId": "classicaloid-ed-7-song",
+      "type": "IN",
+      "sequence": 8,
+      "titleJa": "炎のレクイエム",
+      "artistDisplayName": "tofubeats（Vocal：松岡ななせ）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 7 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "松岡ななせ"
+        },
+        {
+          "role": "lyrics",
+          "name": "tofubeats"
+        },
+        {
+          "role": "composition",
+          "name": "ヴォルフガング・アマデウス・モーツァルト"
+        },
+        {
+          "role": "arrangement",
+          "name": "tofubeats"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+          "label": "Sunrise Music｜第 7 話劇中及片尾的 TV Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139058&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139596&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806419&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139058&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139058&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139058"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139596&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138940"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139596&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139596"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806419&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806419&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806419"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-7-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=183",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-8"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139058",
+          "label": "香港｜Hono no Requiem",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-full",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139596",
+          "label": "香港｜Hono no Requiem (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-instrumental",
+          "releaseId": "apple-hk-1654138940"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806419",
+          "label": "香港｜Hono no Requiem (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 23 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-7-song-full",
+          "title": "炎のレクイエム",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-7-song-instrumental",
+          "title": "炎のレクイエム（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-7-song-tv-instrumental",
+          "title": "炎のレクイエム（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-7-song-tv",
+          "title": "炎のレクイエム（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "炎のレクイエム",
+              "recordingId": "classicaloid-ed-7-song-full",
+              "position": 8,
+              "disc": 1
+            },
+            {
+              "title": "炎のレクイエム（Inst）",
+              "recordingId": "classicaloid-ed-7-song-instrumental",
+              "position": 16,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1654138940",
+          "title": "\"Classicaloid\" Mozart Musik",
+          "artistDisplayName": "tofubeats",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Hono no Requiem",
+              "recordingId": "classicaloid-ed-7-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Hono no Requiem (Instrumental)",
+              "recordingId": "classicaloid-ed-7-song-instrumental",
+              "position": 10,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "炎のレクイエム（TV Size・INST）",
+              "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+              "position": 24,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Hono no Requiem (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+              "position": 23,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "炎のレクイエム（TV Size・INST）",
+              "recordingId": "classicaloid-ed-7-song-tv-instrumental",
+              "position": 23,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-9",
+      "songId": "classicaloid-ed-8-song",
+      "type": "IN",
+      "sequence": 9,
+      "titleJa": "Fool Love Rhapsody ～ハンガリー狂詩曲より～",
+      "artistDisplayName": "浅倉大介（Vocal：米倉千尋）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 8 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "米倉千尋"
+        },
+        {
+          "role": "lyrics",
+          "name": "麻倉真琴"
+        },
+        {
+          "role": "composition",
+          "name": "フランツ・リスト"
+        },
+        {
+          "role": "arrangement",
+          "name": "浅倉大介"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+          "label": "Sunrise Music｜第 8 話劇中與片尾的 TV Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139059&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139278&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806429&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/story/series1-2.html",
+          "label": "BN Pictures｜第一期第 8–12 話故事及音樂場景",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139059&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139059&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139059"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139278&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138942"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139278&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139278"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806429&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806429&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806429"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-8-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=179",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/story/series1-2.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-9"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139059",
+          "label": "香港｜Fool Love Rhapsody (From \"Hungarian Rhapsodies\")",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-full",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139278",
+          "label": "香港｜Fool Love Rhapsody (From \"Hungarian Rhapsodies\") [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-instrumental",
+          "releaseId": "apple-hk-1654138942"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806429",
+          "label": "香港｜Fool Love Rhapsody - From \"Hungarian Rhapsodies\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 26 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-8-song-full",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-8-song-instrumental",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-8-song-tv-instrumental",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-8-song-tv",
+          "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～",
+              "recordingId": "classicaloid-ed-8-song-full",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（Inst）",
+              "recordingId": "classicaloid-ed-8-song-instrumental",
+              "position": 14,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1654138942",
+          "title": "\"Classicaloid\" Liszt Musik",
+          "artistDisplayName": "Daisuke Asakura",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody (From \"Hungarian Rhapsodies\")",
+              "recordingId": "classicaloid-ed-8-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Fool Love Rhapsody (From \"Hungarian Rhapsodies\") [Instrumental]",
+              "recordingId": "classicaloid-ed-8-song-instrumental",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+              "position": 27,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody - From \"Hungarian Rhapsodies\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+              "position": 26,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "Fool Love Rhapsody ～ハンガリー狂詩曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-8-song-tv-instrumental",
+              "position": 26,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-10",
+      "songId": "classicaloid-ed-9-song",
+      "type": "IN",
+      "sequence": 10,
+      "titleJa": "六弦の怪物 ～クロイツェルより～",
+      "artistDisplayName": "布袋寅泰（Vocal：浦井健治）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 9 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "浦井健治"
+        },
+        {
+          "role": "lyrics",
+          "name": "森雪之丞"
+        },
+        {
+          "role": "composition",
+          "name": "ルートヴィヒ・ヴァン・ベートーヴェン"
+        },
+        {
+          "role": "arrangement",
+          "name": "布袋寅泰"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+          "label": "Sunrise Music｜第 9 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139486&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654139746&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806435&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139486&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139486&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139486"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139746&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654139115"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654139746&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654139746"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806435&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806435&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806435"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-9-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=175",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-10"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139486",
+          "label": "香港｜Rokugen no Kaibutsu (From Kreutzer)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-full",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654139746",
+          "label": "香港｜Rokugen no Kaibutsu (From Kreutzer) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-instrumental",
+          "releaseId": "apple-hk-1654139115"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806435",
+          "label": "香港｜Rokugen no Kaibutsu - From Kreutzer - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 29 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-9-song-full",
+          "title": "六弦の怪物 ～クロイツェルより～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-9-song-instrumental",
+          "title": "六弦の怪物 ～クロイツェルより～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-9-song-tv-instrumental",
+          "title": "六弦の怪物 ～クロイツェルより～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-9-song-tv",
+          "title": "六弦の怪物 ～クロイツェルより～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "六弦の怪物 ～クロイツェルより～",
+              "recordingId": "classicaloid-ed-9-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "六弦の怪物 ～クロイツェルより～（Inst）",
+              "recordingId": "classicaloid-ed-9-song-instrumental",
+              "position": 9,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1654139115",
+          "title": "\"Classicaloid\" Beethoven Musik",
+          "artistDisplayName": "Hotei",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Rokugen no Kaibutsu (From Kreutzer)",
+              "recordingId": "classicaloid-ed-9-song-full",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Rokugen no Kaibutsu (From Kreutzer) [Instrumental]",
+              "recordingId": "classicaloid-ed-9-song-instrumental",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "六弦の怪物 ～クロイツェルより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+              "position": 30,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Rokugen no Kaibutsu - From Kreutzer - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+              "position": 29,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "六弦の怪物 ～クロイツェルより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-9-song-tv-instrumental",
+              "position": 29,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-11",
+      "songId": "classicaloid-ed-10-song",
+      "type": "IN",
+      "sequence": 11,
+      "titleJa": "夜半の月 ～幻想即興曲より～",
+      "artistDisplayName": "EHAMIC",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 10 話劇中使用，同話的片尾用途另列。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "lyrics",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "composition",
+          "name": "フレデリク・ショパン"
+        },
+        {
+          "role": "arrangement",
+          "name": "EHAMIC"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+          "label": "Sunrise Music｜第 10 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138455&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138656&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656807299&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138455&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138455&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138455"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138656&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138656&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138656"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807299&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807299&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656807299"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-10-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=172",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-11"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138455",
+          "label": "香港｜Yowa no Tsuki -From \"Fantaisie Impromptu\"-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-full",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138656",
+          "label": "香港｜Yowa no Tsuki -From \"Fantaisie Impromptu\"- (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-instrumental",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656807299",
+          "label": "香港｜Yowa no Tsuki - From \"Fantaisie Impromptu\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 32 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-10-song-full",
+          "title": "夜半の月 ～幻想即興曲より～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-10-song-instrumental",
+          "title": "夜半の月 ～幻想即興曲より～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-10-song-tv-instrumental",
+          "title": "夜半の月 ～幻想即興曲より～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-10-song-tv",
+          "title": "夜半の月 ～幻想即興曲より～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "夜半の月 ～幻想即興曲より～",
+              "recordingId": "classicaloid-ed-10-song-full",
+              "position": 7,
+              "disc": 1
+            },
+            {
+              "title": "夜半の月 ～幻想即興曲より～（Inst）",
+              "recordingId": "classicaloid-ed-10-song-instrumental",
+              "position": 15,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1654138438",
+          "title": "\"Classicaloid\" Chopin Musik",
+          "artistDisplayName": "Ehamic",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Yowa no Tsuki -From \"Fantaisie Impromptu\"-",
+              "recordingId": "classicaloid-ed-10-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Yowa no Tsuki -From \"Fantaisie Impromptu\"- (Instrumental)",
+              "recordingId": "classicaloid-ed-10-song-instrumental",
+              "position": 8,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "夜半の月 ～幻想即興曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+              "position": 33,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Yowa no Tsuki - From \"Fantaisie Impromptu\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+              "position": 32,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "夜半の月 ～幻想即興曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-10-song-tv-instrumental",
+              "position": 32,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-12",
+      "songId": "classicaloid-ed-11-song",
+      "type": "IN",
+      "sequence": 12,
+      "titleJa": "SHALALA 悩んでても解決せん ～くるみ割り人形より～",
+      "artistDisplayName": "つんく♂（Vocal：久岡めるも、堀内華央理、久保田玲子＆The一丁目混声合唱団）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 5 話劇中使用。第 11 話另用作片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "久岡めるも"
+        },
+        {
+          "role": "vocals",
+          "name": "堀内華央理"
+        },
+        {
+          "role": "vocals",
+          "name": "久保田玲子"
+        },
+        {
+          "role": "vocals",
+          "name": "The一丁目混声合唱団"
+        },
+        {
+          "role": "lyrics",
+          "name": "つんく"
+        },
+        {
+          "role": "composition",
+          "name": "ピョートル・チャイコフスキー"
+        },
+        {
+          "role": "arrangement",
+          "name": "つんく♂クラシカロイド楽団"
+        },
+        {
+          "role": "arrangement",
+          "name": "大久保薫"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+          "label": "Sunrise Music｜第 5 話劇中及第 11 話片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+          "label": "Sunrise Music｜已發行 Vol.1 音源、曲序與用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655556736&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655556743&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656805691&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556736&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655556583"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556736&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655556736"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556743&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655556583"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655556743&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655556743"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805691&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656805691&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656805691"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-11-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=170",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=171",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-12"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655556736",
+          "label": "香港｜SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-full",
+          "releaseId": "apple-hk-1655556583"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655556743",
+          "label": "香港｜SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"- (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-instrumental",
+          "releaseId": "apple-hk-1655556583"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656805691",
+          "label": "香港｜SHALALA Nayandetemo Kaiketsusen - From \"The Nutcracker\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 17 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-11-song-full",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-11-song-instrumental",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-11-song-tv-instrumental",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-11-song-tv",
+          "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2016",
+          "title": "クラシカロイド MUSIK Collection Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2016-12-21",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～",
+              "recordingId": "classicaloid-ed-11-song-full",
+              "position": 6,
+              "disc": 1
+            },
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（Inst）",
+              "recordingId": "classicaloid-ed-11-song-instrumental",
+              "position": 14,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2016"
+        },
+        {
+          "id": "apple-hk-1655556583",
+          "title": "\"Classicaloid\" Tchaikovsky Musik - EP",
+          "artistDisplayName": "Tsunku",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-11-01",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"-",
+              "recordingId": "classicaloid-ed-11-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "SHALALA Nayandetemo Kaiketsusen -From \"The Nutcracker\"- (Instrumental)",
+              "recordingId": "classicaloid-ed-11-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+              "position": 18,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "SHALALA Nayandetemo Kaiketsusen - From \"The Nutcracker\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+              "position": 17,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "SHALALA 悩んでても解決せん ～くるみ割り人形より～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-11-song-tv-instrumental",
+              "position": 17,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "classicaloid-in-13",
       "songId": "classicaloid-ed-13-song",
       "type": "IN",
@@ -10914,6 +21115,1767 @@ export const classicaloid2016: CuratedAnimeSeed = {
               "recordingId": "classicaloid-in-26-song-tv-instrumental",
               "position": 43,
               "disc": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-27",
+      "songId": "classicaloid-tsuratsuratsura-song",
+      "type": "IN",
+      "sequence": 27,
+      "titleJa": "辛つら辛つーらーらー ～一週間より～",
+      "artistDisplayName": "CLASKEY:KLASKY（矢田喜多＆佐藤栞）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 8 話，CLASKEY:KLASKY 演唱以俄羅斯民謠〈一週間〉為曲調的插曲。原聲只收卡拉 OK。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "矢田喜多"
+        },
+        {
+          "role": "vocals",
+          "name": "佐藤栞"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/story/series1-2.html",
+          "label": "BN Pictures｜第一期第 8–12 話故事及音樂場景",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://perry-r.hatenablog.com/entry/2016/11/27/005040",
+          "label": "同期第 8 話觀影紀錄｜改編俄羅斯民謠的演唱場景",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806427&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://music.amazon.co.jp/tracks/B0BN9JNWB4",
+          "label": "Amazon Music 日本｜配信卡拉 OK 音軌及碟序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.classicaloid.net/story/series1-2.html",
+            "https://perry-r.hatenablog.com/entry/2016/11/27/005040",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-tsuratsuratsura-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.classicaloid.net/story/series1-2.html",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://perry-r.hatenablog.com/entry/2016/11/27/005040",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-27"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.classicaloid.net/story/series1-2.html",
+            "https://perry-r.hatenablog.com/entry/2016/11/27/005040",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-tsuratsuratsura-song-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806427&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806427&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806427"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.amazon.co.jp/tracks/B0BN9JNWB4"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.amazon.co.jp/tracks/B0BN9JNWB4"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806427",
+          "label": "香港｜Tsuratsuratsura Tsu-ra-ra- - From \"One week\" - (Karaoke)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-tsuratsuratsura-song-karaoke",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 25 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-tsuratsuratsura-song-karaoke",
+          "releaseId": "ototoy-203369"
+        },
+        {
+          "platform": "Amazon Music",
+          "url": "https://music.amazon.co.jp/tracks/B0BN9JNWB4",
+          "label": "日本｜卡拉 OK 音軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-tsuratsuratsura-song-karaoke"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-tsuratsuratsura-song-karaoke",
+          "title": "辛つら辛つーらーらー ～一週間より～（カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "辛つら辛つーらーらー ～一週間より～（カラオケ）",
+              "recordingId": "classicaloid-tsuratsuratsura-song-karaoke",
+              "position": 26,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Tsuratsuratsura Tsu-ra-ra- - From \"One week\" - (Karaoke)",
+              "recordingId": "classicaloid-tsuratsuratsura-song-karaoke",
+              "position": 25,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "辛つら辛つーらーらー ～一週間より～（カラオケ）",
+              "recordingId": "classicaloid-tsuratsuratsura-song-karaoke",
+              "position": 25,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "第 8 話原播的歌唱與已發行的卡拉 OK 分列。原播歌唱錄音的正式發行與完整創作者仍待核對。",
+          "resumeWhen": "取得第 8 話片尾掛字或權利方載有作詞、編曲及演唱版音軌的資料。",
+          "checkedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-28",
+      "songId": "classicaloid-koe-song",
+      "type": "IN",
+      "sequence": 28,
+      "titleJa": "Koe",
+      "artistDisplayName": "Ridy Hudson",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 9 話劇中曲；原聲另收 Acoustic。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "Ridy Hudson"
+        },
+        {
+          "role": "lyrics",
+          "name": "Ridy Hudson"
+        },
+        {
+          "role": "lyrics",
+          "name": "加藤哉子"
+        },
+        {
+          "role": "composition",
+          "name": "Ridy Hudson"
+        },
+        {
+          "role": "arrangement",
+          "name": "山本英武"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/story/series1-2.html",
+          "label": "BN Pictures｜第一期第 8–12 話故事及音樂場景",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656806433&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-koe-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/story/series1-2.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-28"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-koe-song-original"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-koe-song-acoustic"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806433&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656806433&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656806433"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656806433",
+          "label": "香港｜Koe (Acoustic)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-koe-song-acoustic",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 27 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-koe-song-acoustic",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-koe-song-original",
+          "title": "Koe",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-koe-song-acoustic",
+          "title": "Koe（Acoustic）",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "Koe",
+              "recordingId": "classicaloid-koe-song-original",
+              "position": 17,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "Koe（Acoustic）",
+              "recordingId": "classicaloid-koe-song-acoustic",
+              "position": 28,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Koe (Acoustic)",
+              "recordingId": "classicaloid-koe-song-acoustic",
+              "position": 27,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "Koe（Acoustic）",
+              "recordingId": "classicaloid-koe-song-acoustic",
+              "position": 27,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "發行可確認兩種錄音，逐話資料只登記曲名。",
+          "resumeWhen": "取得第 9 話插曲場景與商業錄音的對照，以確認劇中使用哪一種剪輯。",
+          "checkedAt": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-29",
+      "songId": "classicaloid-koi-wa-jorijori-song",
+      "type": "IN",
+      "sequence": 29,
+      "titleJa": "恋はジョリジョリ ～華麗なる大円舞曲より～",
+      "artistDisplayName": "EHAMIC",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 10 話劇中曲。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "lyrics",
+          "name": "EHAMIC"
+        },
+        {
+          "role": "composition",
+          "name": "フレデリク・ショパン"
+        },
+        {
+          "role": "arrangement",
+          "name": "EHAMIC"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/story/series1-2.html",
+          "label": "BN Pictures｜第一期第 8–12 話故事及音樂場景",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138639&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1654138660&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656807290&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-koi-wa-jorijori-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/story/series1-2.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-29"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-koi-wa-jorijori-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138639&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138639&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138639"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-koi-wa-jorijori-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138660&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1654138438"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1654138660&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1654138660"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-koi-wa-jorijori-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807290&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807290&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656807290"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138639",
+          "label": "香港｜Koi wa jorijori -From Grande Valse Brillante-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-koi-wa-jorijori-song-full",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1654138660",
+          "label": "香港｜Koi wa jorijori -From Grande Valse Brillante- (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-koi-wa-jorijori-song-instrumental",
+          "releaseId": "apple-hk-1654138438"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656807290",
+          "label": "香港｜Koi wa jorijori - From Grande Valse Brillante - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-koi-wa-jorijori-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 30 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-koi-wa-jorijori-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-koi-wa-jorijori-song-full",
+          "title": "恋はジョリジョリ ～華麗なる大円舞曲より～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-koi-wa-jorijori-song-instrumental",
+          "title": "恋はジョリジョリ ～華麗なる大円舞曲より～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-koi-wa-jorijori-song-tv-instrumental",
+          "title": "恋はジョリジョリ ～華麗なる大円舞曲より～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "恋はジョリジョリ ～華麗なる大円舞曲より～",
+              "recordingId": "classicaloid-koi-wa-jorijori-song-full",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "恋はジョリジョリ ～華麗なる大円舞曲より～（Inst）",
+              "recordingId": "classicaloid-koi-wa-jorijori-song-instrumental",
+              "position": 12,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1654138438",
+          "title": "\"Classicaloid\" Chopin Musik",
+          "artistDisplayName": "Ehamic",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-10-04",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Koi wa jorijori -From Grande Valse Brillante-",
+              "recordingId": "classicaloid-koi-wa-jorijori-song-full",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Koi wa jorijori -From Grande Valse Brillante- (Instrumental)",
+              "recordingId": "classicaloid-koi-wa-jorijori-song-instrumental",
+              "position": 9,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "恋はジョリジョリ ～華麗なる大円舞曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-koi-wa-jorijori-song-tv-instrumental",
+              "position": 31,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Koi wa jorijori - From Grande Valse Brillante - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-koi-wa-jorijori-song-tv-instrumental",
+              "position": 30,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "恋はジョリジョリ ～華麗なる大円舞曲より～（TV Size・INST）",
+              "recordingId": "classicaloid-koi-wa-jorijori-song-tv-instrumental",
+              "position": 30,
+              "disc": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "classicaloid-in-30",
+      "songId": "classicaloid-ed-12-song",
+      "type": "IN",
+      "sequence": 30,
+      "titleJa": "How to Win! ～トッカータとフーガより～",
+      "artistDisplayName": "つんく♂（Vocal：楠木勇有行）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 6、12 話劇中用曲。第 12 話另用作片尾；第 6 話片尾為〈やってらんない気分〉。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "楠木勇有行"
+        },
+        {
+          "role": "lyrics",
+          "name": "つんく"
+        },
+        {
+          "role": "composition",
+          "name": "ヨハン・セバスティアン・バッハ"
+        },
+        {
+          "role": "arrangement",
+          "name": "つんく♂クラシカロイド楽団"
+        },
+        {
+          "role": "arrangement",
+          "name": "鈴木俊介"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-05",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+          "label": "Sunrise Music｜第 12 話劇中及片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+          "label": "Sunrise Music｜已發行 Vol.2 音源、曲序及逐話用途",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.classicaloid.net/musik/series1.html",
+          "label": "第一期官方片頭、劇中改編曲及創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.mau2.com/anime/classicaloid",
+          "label": "同期逐話曲表及結尾位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4307",
+          "label": "2016–2017 NHK 排播、逐話歌曲及創作者",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655735805&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1655735977&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=142",
+          "label": "Sunrise Music｜原聲 2CD 曲序與 TV Size 伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1656807310&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "OTOTOY｜原聲 Vol.1 高解析曲序、格式及版本標示",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+          "label": "Sunrise Music｜第 6 話片尾的 90 秒錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-full"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735805&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655735790"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735805&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655735805"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735977&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1655735790"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1655735977&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1655735977"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-tv-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=142"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "gbcl-2019-20"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807310&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1656805124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1656807310&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://music.apple.com/hk/song/1656807310"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "ototoy-203369"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/203369"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "https://ototoy.jp/_/default/p/203369"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-ed-12-song-tv"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=190",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=169",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.classicaloid.net/musik/series1.html",
+            "https://www.mau2.com/anime/classicaloid",
+            "https://cal.syoboi.jp/tid/4307"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "classicaloid-in-30"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655735805",
+          "label": "香港｜How to Win! -From \"Toccata and Fugue\"-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-full",
+          "releaseId": "apple-hk-1655735790"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1655735977",
+          "label": "香港｜How to Win! -From \"Toccata and Fugue\"- (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-instrumental",
+          "releaseId": "apple-hk-1655735790"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1656807310",
+          "label": "香港｜How to Win! - From \"Toccata and Fugue\" - (TV Size) [Instrumental]",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "available",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+          "releaseId": "apple-hk-1656805124"
+        },
+        {
+          "platform": "OTOTOY",
+          "url": "https://ototoy.jp/_/default/p/203369",
+          "label": "日本｜原聲 Vol.1 第 37 軌",
+          "region": "JP",
+          "linkType": "direct_album",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-05",
+          "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+          "releaseId": "ototoy-203369"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "classicaloid-ed-12-song-full",
+          "title": "How to Win! ～トッカータとフーガより～",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "classicaloid-ed-12-song-instrumental",
+          "title": "How to Win! ～トッカータとフーガより～（Inst）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "classicaloid-ed-12-song-tv-instrumental",
+          "title": "How to Win! ～トッカータとフーガより～（TV Size・INST）",
+          "kind": "instrumental",
+          "format": "tv"
+        },
+        {
+          "id": "classicaloid-ed-12-song-tv",
+          "title": "How to Win! ～トッカータとフーガより～（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "gbcl-2017",
+          "title": "クラシカロイド MUSIK Collection Vol.2",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-02-22",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "How to Win! ～トッカータとフーガより～",
+              "recordingId": "classicaloid-ed-12-song-full",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "How to Win! ～トッカータとフーガより～（Inst）",
+              "recordingId": "classicaloid-ed-12-song-instrumental",
+              "position": 10,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2017"
+        },
+        {
+          "id": "apple-hk-1655735790",
+          "title": "\"Classicaloid\" Bach Musik",
+          "artistDisplayName": "Tsunku",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-11-01",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "How to Win! -From \"Toccata and Fugue\"-",
+              "recordingId": "classicaloid-ed-12-song-full",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "How to Win! -From \"Toccata and Fugue\"- (Instrumental)",
+              "recordingId": "classicaloid-ed-12-song-instrumental",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "gbcl-2019-20",
+          "title": "クラシカロイド Original Sound Track",
+          "artistDisplayName": "浜渦正志／Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "日本原聲 CD",
+          "tracks": [
+            {
+              "title": "How to Win! ～トッカータとフーガより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+              "position": 38,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "GBCL-2019～20"
+        },
+        {
+          "id": "apple-hk-1656805124",
+          "title": "\"Classicaloid\" Original Motion Picture Sound Track",
+          "artistDisplayName": "群星",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2017-04-26",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "How to Win! - From \"Toccata and Fugue\" - (TV Size) [Instrumental]",
+              "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+              "position": 37,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "ototoy-203369",
+          "title": "クラシカロイド オリジナルサウンドトラック Vol.1",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-12-27",
+            "precision": "day"
+          },
+          "edition": "日本數位原聲，24-bit／96 kHz",
+          "tracks": [
+            {
+              "title": "How to Win! ～トッカータとフーガより～（TV Size・INST）",
+              "recordingId": "classicaloid-ed-12-song-tv-instrumental",
+              "position": 37,
+              "disc": 1
             }
           ]
         }
