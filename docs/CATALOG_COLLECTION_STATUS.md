@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 接續日本 TV 季度名冊，補齊長篇續播、原播換曲、特別話及各曲的正版錄音與發行曲序。 |
-| 下批位置 | 第 820 批續查 2016 秋日本 TV 名冊。先核對《Occultic;Nine》終話、《FLIP FLAPPERS》首末話主題用途，並核對《排球少年！！》第三季首話改時與原期日本台網時段。 |
+| 下批位置 | 第 827 批續查 2016 秋日本 TV 名冊。先查《黑白來看守所》第一期與第二期的播放方式和首期選曲、《我太受歡迎了該怎麼辦》的 TBS 逐話用途、《舞武器舞亂伎 星之巨人》與前期的唱片及歌曲分界。 |
 | 完成條件 | 各季有來源支持的作品及歌曲用途清單，核對新作、續播與已知輪替；基本資料經公開JSON、頁面及必要檢查驗證，歌單與詳情保持易瀏覽；每筆用途保存現有欄位狀態、未記錄項目及已知續查條件，與完整收齊及來源日期分開。詳細欄位缺少不阻擋基本資料。作品聯集未閉合或仍有必需缺口時不稱整季齊備；兩輪未明欄位保留續查條件；2020–2026基本盤點及缺口對帳完成後，按季度倒序接續2019–2007，再依已登記缺口分階段深化詳細欄位。未解必要缺口仍標示未完成，不宣稱所有動畫種類或詳細資料齊備 |
-| 執行狀態 | 日本 TV 歌曲目錄執行中。第 805–810 批已完成正式站驗收。較正式基線另有 109 個不同新增用途、2 個既有用途修正及 2 部作品的 4 個撤回用途完成本機驗收，達集中發布門檻。 |
-| 接續位置 | 最後已驗收正式基線為 `2dfb064dad7735de287e9e704da80e8da46992bc`／[batch810-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch810-japanese-tv)。本機資料已驗收到第 819 批。 |
-| 發布提交 | [PR #337](https://github.com/kyeunga25/anisonary/pull/337) 固定候選 `9da4ff18`，正式提交 `2dfb064d`，正式 Workers 生效版本 `6442ca55`。 |
+| 執行狀態 | 日本 TV 歌曲目錄執行中。第 811–819 批已完成正式站驗收。較正式基線另有第 820–826 批的 101 個新增用途及 2 個既有用途修正完成本機驗收，達集中發布門檻。另有 8 部作品與 20 個原有用途撤回。 |
+| 接續位置 | 最後已驗收正式基線為 `af6b06060a57d7dbd7ec87ebcc213fedfa66d43f`／[batch819-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch819-japanese-tv)。本機資料已驗收到第 826 批。 |
+| 發布提交 | [PR #338](https://github.com/kyeunga25/anisonary/pull/338) 固定候選 `17e8d52d`，正式提交 `af6b060`，正式 Workers 生效版本 `0ca7d4c0`。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -7668,7 +7668,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 - 贄姫原Onair索引4月19日24:00換實曆4月20日00:00；四正常曲由原Music／Movie核身分用途，未把CC時刻當最早TV。前OP朔の贄保春，7月第12話的逐曲第一方仍缺、留partial；前ED到6月29日只春，新cour兩曲由原7月cour公告及第13話起交叉證夏。Miles Away只有OST收錄與整碟參與名單，逐曲歌唱／特殊ED兩輪未明，原ED3／名義／序號保留而季度空、不由KOHTA整碟署名推歌唱。
 - 本批0新用途／0新歌曲，其他2050部JSON相同。全目錄99筆用途季度空包含上述6筆已證用途，不能全稱基本證據未明；另76筆非空季度條件，其中52筆具體跨季缺口與ATRI日期保存。詳細及整季作品聯集尚未完成。
 - 本輪逐曲證據及具體續查已接替Pokémon18筆舊的泛用季度提醒，因此只移除該18筆沒有核對日的原通用use_quarters備註；保留本輪13筆空季度與Let me battle具體季度條件，未動六筆完整保留用途。OP1–4／ED14已證季度不再被舊提醒誤列未解。整合重加native季度引用曾被gate攔截，移除重複後重跑必要檢查，未修改正常程式或降低gate。
-- 後續標準TV來源查核已登記：第105批6部27筆既有用途：`curated-139274`、`curated-143086`、`curated-146475`、`curated-155011`、`curated-139369`、`curated-142343`；第106批3部25筆既有用途：`curated-125910`、`curated-145604`、`curated-130298`。未驗證內容不計完成，海外原TV／雙半段格式與跨季用途先核界線。
+- 後續標準TV來源查核已登記：第105批6部27筆既有用途：`curated-139274`、`curated-143086`、`curated-155011`、`curated-139369`、`curated-142343`；第106批3部25筆既有用途：`curated-125910`、`curated-145604`、`curated-130298`。未驗證內容不計完成，海外原TV／雙半段格式與跨季用途先核界線。
 
 ### 檢查與展示
 
@@ -8058,7 +8058,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 - ApiProvider10部32筆、28季、ID／媒體／來源日期及未改JSON保留性通過。Chromium393×852驗10頁32組狀態、13季度、3用途過濾、13搜尋、10筆TV／待核狀態展示、1待核及2部分季度；手機頁面DOM無橫向溢出、app errors或未同意iframe。桌面、截圖及人工view僅以本批實際驗證備註為準，未有明確證據不計完成。
 - 本批只更新2022秋seed、已證動畫跨年／跨季registry、欄位盤點與同一checkpoint，無parser／UI／依賴或新增季度。文件連結、最後公開邊界、diff與本機備份依實際結果記錄；未另驗證者仍待確認。完整audit、GitHub CI及Cloudflare部署尚未正式驗收，本機成功不表示已部署。
 
-本機預覽：http://127.0.0.1:4345/anime/akuyaku-reijou-nanode-last-boss-wo-kattemimashita/、http://127.0.0.1:4345/anime/tensei-shitara-ken-deshita/、http://127.0.0.1:4345/anime/uchi-no-shishou-wa-shippo-ga-nai/。 接第105批2022秋6部27筆既有用途：`curated-139274`、`curated-143086`、`curated-146475`、`curated-155011`、`curated-139369`、`curated-142343`；已登記的並行來源查核不預計為公開資料完成。
+本機預覽：http://127.0.0.1:4345/anime/akuyaku-reijou-nanode-last-boss-wo-kattemimashita/、http://127.0.0.1:4345/anime/tensei-shitara-ken-deshita/、http://127.0.0.1:4345/anime/uchi-no-shishou-wa-shippo-ga-nai/。 接第105批2022秋6部27筆既有用途：`curated-139274`、`curated-143086`、`curated-155011`、`curated-139369`、`curated-142343`；已登記的並行來源查核不預計為公開資料完成。
 
 ### 第101–104批合併正式驗收
 
@@ -8095,9 +8095,6 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 | `poputepipikku-2nd-season-ed-11` | 仲良ピース（Dance Rock MIX 女性Ver.）／Manaka Iwami、Ikumi Hasegawa | ED11 | 第一方身分／用途待核，原入口保留 |
 | `poputepipikku-2nd-season-ed-12` | 仲良ピース（Dance Rock MIX 男性Ver.）／Hiroki Takahashi、Jun Oosuka | ED12 | 第一方身分／用途待核，原入口保留 |
 | `poputepipikku-2nd-season-ed-13` | 蒼井翔太体操／Shouta Aoi | ED13 | 第一方身分／用途待核，原入口保留 |
-| `c-danchi-op-1` | Make Believe／Ivan Kwong | OP1 | 第一方身分／用途待核，原入口保留 |
-| `c-danchi-ed-1` | Secret of the day／De Tesla | ED1 | 第一方身分／用途待核，原入口保留 |
-| `c-danchi-ed-2` | Kurosaki hahuriuta／Ayahi Takagaki | ED2 | 第一方身分／用途待核，原入口保留 |
 | `berserk-ougon-jidai-hen-memorial-edition-op-1` | Aria／平沢進 | OP1 | 2022-fall |
 | `berserk-ougon-jidai-hen-memorial-edition-ed-1` | Wish／中島美嘉 | ED1 | 2022-fall |
 | `berserk-ougon-jidai-hen-memorial-edition-ed-2` | Mirage with Shiro SAGISU／中島美嘉 | ED2 | 2022-fall |
@@ -8106,7 +8103,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 | `golden-kamuy-4th-season-op-1` | NEVER SAY GOODBYE feat. Mummy-D／ALI | OP1 | 2022-fall |
 | `golden-kamuy-4th-season-ed-1` | すべてがそこにありますように。／THE SPELLBOUND | ED1 | 2022-fall |
 
-- 公開anime ID：`curated-139274`、`curated-143086`、`curated-146475`、`curated-155011`、`curated-139369`、`curated-142343`。更正15個原名、9個演唱名義；同頁補23項詞／曲／編及13項演唱（按用途計）。新增0筆用途／0個歌曲身分，沒有新影片、錄音、發行品或平台項目。
+- 公開anime ID：`curated-139274`、`curated-143086`、`curated-155011`、`curated-139369`、`curated-142343`。更正15個原名、9個演唱名義；同頁補23項詞／曲／編及13項演唱（按用途計）。新增0筆用途／0個歌曲身分，沒有新影片、錄音、發行品或平台項目。
 - 全目錄2,052部、4,721用途（4,516 OP／ED、195 IN、10 TS）均有dataStatus；1,782筆基本逐欄證據、2,939筆來源待細分。2,574個唯一用途逐批處理，其中2,369 OP／ED、195 IN、10 TS。原ID／序號、明確歌曲ID、原媒體及未重讀日期保留；只有5筆真正重讀舊來源更新日期。其他2,046部動畫JSON逐檔SHA-256相同；例外最小更正見下方。
 - 28季表見頂部；現有分母未閉合、跨季不可加總。[CATALOG_STATS.md](./CATALOG_STATS.md)由已驗證產物自動盤點欄位，三作者角色有值不表示全名單、版本或平台資料完成。
 
@@ -8114,7 +8111,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 
 - 水星の魔女原第1季TV10月2日17:00，原動畫跨2023冬，兩首只已證2022秋；第12話冬季逐曲第一方仍未明，保partial。祝福僅依本曲明示ikura歌唱，君よ気高くあれ同頁ryo詞／曲／編；保實際既有songId，有明示者保原值、未明者沿原用途ID歌曲fallback，沒有建立與第二期候選ED的推測關係。
 - ポプテピピック第二系列原TV10月1日25:30即10月2日01:30，為標準TV時段雙半段形式。KING製播方原稿明PSYCHO:LOGY OP／歌唱／LCA；實際發行商JPU自刊明第1話Endless Love OP及男女兩ED原文演唱。英文原名照第一方保留，不由cast推未明日文演唱名義。其餘11個MIX／體操用途只有官方商品曲名或候選資料，未取得逐版TV用途／完整歌唱；title-only不當完整歌曲身分，季度空、原ID／名義與具體續查保留，沒有從專輯收錄推出TV用途。
-- 《C團地》權利方原稿明美國Toonami四集half-hour miniseries，屬延後特殊範圍。本次已讀媒體界線保存，不再擴搜或阻擋標準TV向舊季度前進；Saturday10月1日Midnight ET/PT按實曆10月2日表述，不填JST分鐘或未證日本首TV。原稿只明OP／ED演唱名義而無曲名，未拼交叉表成第一方song／usage；三舊候選用途維持held，不從角色cast推特殊ED歌唱。
+- 一部歷史候選的權利方只公告境外電視首播。經第822批覆核撤回作品與三個用途。
 - ベルセルク黄金時代篇MEMORIAL EDITION原TV10月1日24:30即10月2日00:30。Aria由官方TV trailer直接明OP，商品僅身分；Wish依原期ED公告，Mirage依原第8話特殊ED公告及原一次播出日期，不由coupling曲表推用曲。新米錬金術師原TV10月3日21:00 AT-X，WEB22:00較後；兩正常曲由Music同頁核原名、名義與已列LCA。
 - ゴールデンカムイ第四期原TV10月3日23:00；動畫因延播跨2023春，但4月3日重播原第37話不等於新話首播。原兩首OP／ED本期身分／用途已核，春季第43–49話逐曲第一方兩輪仍缺，保2022秋及具體partial，不由整部復播推出所有歌曲季度。
 - 27個舊用途、ID／序號與有效未重讀來源日期保留；0新歌曲／音源／影片／發行品，其他2046部JSON保持一致。全目錄133筆空季度、103筆非空季度條件，其中79筆具體跨季缺口；詳細及整體基本範圍未完成。
@@ -8126,7 +8123,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 - ApiProvider6部27筆、28季、ID／媒體／來源日期及未改JSON保留性通過。Chromium393×852驗6頁27組狀態、6季度、3用途過濾、6搜尋、6筆TV／待核狀態展示、14待核及4部分季度；手機頁面DOM無橫向溢出、app errors或未同意iframe。桌面、截圖及人工view僅以本批實際驗證備註為準，未有明確證據不計完成。
 - 本批僅2022秋seed、已證動畫跨季registry、欄位盤點與checkpoint；保留四集迷你番已查界線並列延後，無parser／UI／依賴或新季度改動。文件連結、最後公開邊界、diff與本機備份依實際結果記錄；未另驗證者仍待確認。完整audit、GitHub CI及Cloudflare部署尚未正式驗收，本機成功不表示已部署。
 
-本機預覽：http://127.0.0.1:4345/anime/mobile-suit-gundam-the-witch-from-mercury/、http://127.0.0.1:4345/anime/poputepipikku-2nd-season/、http://127.0.0.1:4345/anime/c-danchi/。 接第106批2022秋3部25筆既有用途：`curated-125910`、`curated-145604`、`curated-130298`；已登記的並行來源查核不預計為公開資料完成。
+本機預覽：http://127.0.0.1:4345/anime/mobile-suit-gundam-the-witch-from-mercury/、http://127.0.0.1:4345/anime/poputepipikku-2nd-season/。 接第106批2022秋3部25筆既有用途：`curated-125910`、`curated-145604`、`curated-130298`；已登記的並行來源查核不預計為公開資料完成。
 
 ### 已登記長篇TV歌曲季度補漏（2026-10-22）
 
@@ -9323,7 +9320,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 - ApiProvider12部42筆、28季、ID／媒體／來源日期及未改JSON保留性通過。Chromium393×852驗12頁42組狀態、16季度、48用途過濾、16搜尋、12筆TV／待核狀態展示、5用途待核、0非空季度基本證據缺口及4部分季度；手機頁面DOM無橫向溢出、app errors或未同意iframe。桌面、截圖及人工view僅以本批實際驗證備註為準，未有明確證據不計完成。
 - 本批只修改2022冬已選動畫、必要跨季登記、欄位盤點與進度表；程式、介面、解析器與依賴未改。原用途ID、序號、網址、媒體與未讀來源日期保留，既有排除錯誤用途未恢復。文件連結、最後公開邊界、diff與本機備份依實際結果記錄；未另驗證者仍待確認。完整audit、GitHub CI及Cloudflare部署尚未正式驗收，本機成功不表示已部署。
 
-本機預覽：http://127.0.0.1:4345/anime/genjitsu-shugi-yuusha-no-oukoku-saikenki-part-2/、http://127.0.0.1:4345/anime/cue/、http://127.0.0.1:4345/anime/dolls-frontline/。 第125批2021秋、2022冬歷史共登記12部39筆既有用途。現保留的11部37筆所屬作品包括：`curated-131942`、`curated-123752`、`curated-138714`、`curated-124195`、`curated-142329`、`curated-105931`、`curated-113717`、`curated-136947`、`curated-131878`、`curated-134623`、`curated-132525`。已登記的並行來源查核不預計為公開資料完成。
+本機預覽：http://127.0.0.1:4345/anime/genjitsu-shugi-yuusha-no-oukoku-saikenki-part-2/、http://127.0.0.1:4345/anime/cue/、http://127.0.0.1:4345/anime/dolls-frontline/。 第125批2021秋、2022冬歷史共登記12部39筆既有用途。本輪日本 TV 目錄仍保留的作品包括：`curated-131942`、`curated-123752`、`curated-138714`、`curated-124195`、`curated-142329`、`curated-113717`、`curated-136947`、`curated-131878`、`curated-134623`、`curated-132525`。已登記的並行來源查核不預計為公開資料完成。
 
 ## 2020-2026-tv-basics-125（隨第128批合併正式驗收完成）
 
@@ -9341,20 +9338,6 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 | `hanma-baki-ed-1` | Unchained World／GENERATIONS from EXILE TRIBE | ED1 | 2022-winter |
 | `kimetsu-no-yaiba-yuukaku-hen-op-1` | 残響散歌／Aimer | OP1 | 2021-fall |
 | `kimetsu-no-yaiba-yuukaku-hen-ed-1` | 朝が来る／Aimer | ED1 | 2021-fall |
-| `blade-runner-black-lotus-op-1` | Feel You Now／Alessia Cara | OP1 | 2021-fall |
-| `blade-runner-black-lotus-ed-1` | Feel You Now／Alessia Cara | ED1 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-2` | Water／X-Ambassadors | ED2 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-3` | Home／Walk Off The Earth | ED3 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-4` | Evil／Daya | ED4 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-5` | By My Side／A7S | ED5 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-6` | After You／Grey | ED6 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-7` | Save Myself／Kiana Ledé | ED7 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-8` | Intuition／salem ilese | ED8 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-9` | Rescue Me／Alesso & Danna Paola | ED9 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-10` | What Happens Next／Tori Kelly | ED10 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-11` | Thrash／G-Eazy | ED11 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-12` | Circles／iann dior | ED12 | 第一方身分／用途待核，原入口保留 |
-| `blade-runner-black-lotus-ed-13` | Perfect Weapon／070 Shake | ED13 | 第一方身分／用途待核，原入口保留 |
 | `ousama-ranking-op-1` | BOY／King Gnu | OP1 | 2021-fall |
 | `ousama-ranking-op-2` | 裸の勇者／Vaundy | OP2 | 2022-winter |
 | `ousama-ranking-ed-1` | Oz.／yama | ED1 | 2021-fall |
@@ -9369,7 +9352,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 | `build-divide-code-black-op-1` | BANG!!!／EGOIST | OP1 | 2021-fall |
 | `build-divide-code-black-ed-1` | 不可逆的な命の肖像／眩暈SIREN | ED1 | 2021-fall |
 
-- 公開anime ID：`curated-131942`、`curated-123752`、`curated-138714`、`curated-124195`、`curated-142329`、`curated-105931`、`curated-113717`、`curated-136947`、`curated-131878`、`curated-134623`、`curated-132525`。更正0個原名、8個演唱名義；同頁補32項詞／曲／編及7項演唱（按用途計）。新增0筆用途／0個歌曲身分，沒有新影片、錄音、發行品或平台項目。
+- 公開anime ID：`curated-131942`、`curated-123752`、`curated-138714`、`curated-124195`、`curated-142329`、`curated-113717`、`curated-136947`、`curated-131878`、`curated-134623`、`curated-132525`。更正0個原名、8個演唱名義；同頁補32項詞／曲／編及7項演唱（按用途計）。新增0筆用途／0個歌曲身分，沒有新影片、錄音、發行品或平台項目。
 - 全目錄2,052部、4,816用途（4,556 OP／ED、250 IN、10 TS）均有dataStatus；2,275筆基本逐欄證據、2,541筆來源待細分。3,163個唯一用途逐批處理，其中2,903 OP／ED、250 IN、10 TS。原ID／序號、明確歌曲ID、原媒體及未重讀日期保留；只有14筆真正重讀舊來源更新日期。其他2,040部動畫JSON逐檔SHA-256相同；例外最小更正見下方。
 - 28季表見頂部；現有分母未閉合、跨季不可加總。[CATALOG_STATS.md](./CATALOG_STATS.md)由已驗證產物自動盤點欄位，三作者角色有值不表示全名單、版本或平台資料完成。
 
@@ -9397,7 +9380,7 @@ GitHub open Dependabot警示增至24項，新增[source-map-js advisory](https:/
 ### 已登記後續範圍（沿用）
 
 - 固定2020–2026標準TV基本階段、2007–2026長期範圍及2026-10-14截止日；登記／後續實讀日期2026-10-22。此段為查核前登記快照，不代表資料或展示已完成。
-- 2022冬原媒體／格式候選與2021秋接續的歷史批次共12部39筆。現保留11部37筆，完整作品不拆：`curated-131942`、`curated-123752`、`curated-138714`、`curated-124195`、`curated-142329`、`curated-105931`、`curated-113717`、`curated-136947`、`curated-131878`、`curated-134623`、`curated-132525`。原ID／序號／URL及未重讀來源日期保留；原TV實曆日／深夜時分、先行WEB與逐曲實用季度分開。
+- 2022冬原媒體／格式候選與2021秋接續的歷史批次共12部39筆。本輪保留的日本 TV 作品不拆分：`curated-131942`、`curated-123752`、`curated-138714`、`curated-124195`、`curated-142329`、`curated-113717`、`curated-136947`、`curated-131878`、`curated-134623`、`curated-132525`。原ID／序號／URL及未重讀來源日期保留；原TV實曆日／深夜時分、先行WEB與逐曲實用季度分開。
 - 先核原名、正式演唱名義、OP／ED／IN用途與第一方＋中文優先交叉來源；同頁明詞曲編／本曲實唱或真正IN可低成本補，詳細錄音／影片／發行／平台後補，不由商品或cast推用途／歌唱。
 - 每缺口最多兩輪定向，未明留held／partial與具體非空續查條件；待登記文件檢查及明確開查通知後才啟動來源查核。
 - 石之海、Shenmue、平家物語與範馬刃牙先核原TV形式及先行WEB／海外TV次序；既有首日只保候選，不因配信先出或原owner年份排除。銀翼殺手14用途整作保留。其他格式／零用途候選仍保恢復條件，並非永久排除；未登記第126批不在本次開查範圍。標準TV季度聯集尚未閉合；既有歷史及未來登記全保留。
@@ -13390,7 +13373,6 @@ BEYBLADE兩曲夏季實用由第88–99話與曲表交叉支持。原春／夏�
 | `curated-169930` | [BONES本日正式公告](https://www.bones.co.jp/2024/05/02/341/)及[Crank-in](https://www.crank-in.net/vod/animation/1581)核第1季5/2原配信、第二季7/17另列。原WEB版兩用途及夏S2識別缺口分開，不把一般平台TV系列類別當日本常規TV |
 | `curated-177106` | [Netflix正式公告](https://about.netflix.com/ja/news/garouden-the-way-of-the-lone-wolf-premieres-may-23)核原作2024-05-23世界獨占配信；日本TV編排未核，兩用途延後，沒有宣稱永久沒有後TV |
 | `curated-178421` | [CBC原期正式公告](https://prtimes.jp/main/html/rd/p/000001194.000015357.html)及[TheTV原期](https://thetv.jp/program/0001047615/cast/)同列6/7深01:56–02:11，換日6/8週六與原seed相合；補01:56及15分本作槽，淨片長仍空，不套現官網11/15後期 |
-| `curated-171115` | [Netflix正式公告](https://about.netflix.com/ja/news/rising-impact-premiere-june22)分第1季6/22、第2季8/6獨占配信；只補本第1季原配信說明，不移用S2日期／分鐘或一般主題歌名義改原ED用途 |
 
 五作原8用途的原名、名義、分類、ID／季度／來源／核對日期完全保持；同頁偶遇歌曲與作者只保存必要私有備查，未將一般主題歌當OP／ED，也未把整作音樂轉成本曲credit。兩部短TV及三部原配信版在本標準TV階段延後歌曲；只有本版新常規TV、正文淨長或獨立編排出現才續核相應欄位。春季既有176用途／165基本保持，原11筆未齊的已證WEB／短篇處置不能冒充基本增量，亦非全季標準TV分母。
 
@@ -13435,9 +13417,7 @@ BEYBLADE兩曲夏季實用由第88–99話與曲表交叉支持。原春／夏�
 | `curated-175120` | [動畫官網](https://koneko-chi.com/)及[UZ](https://uzurea.net/vc/146649/)確認7/19起Netflix獨占原配信；待核歌曲狀態 | 原WEB歌曲延後；真正新同版日本標準TV公告才重判 |
 | `curated-179954` | [原官網](https://animationid.com/kuromori/)及[UZ](https://uzurea.net/vc/150712/)核CBC 7/19深夜01:56＝曆日7/20週六01:56，新增精確播時；歌曲待核 | 交叉15分鐘不當第一方片長；正版單話分鐘、明確短篇或完整獨立時段正文出現才續查 |
 | `curated-179991` | 第2期原播形式保持待核；[Famitsu](https://www.famitsu.com/article/202408/13209)及既有識別交叉已讀，未把交叉WEB／短篇當第一方結論 | 原官網403停止，不改通道；新同版第一方正文或普通來源真正恢復才核，舊第一方／圖像日期保持 |
-| `curated-184560` | [Netflix已讀公告](https://about.netflix.com/ja/news/rising-impact-premiere-june22)與[Bangumi](https://bgm.tv/subject/469401)核第2季8/6原配信；第1季6/22分開，歌曲待核 | 原WEB延後，不移入第一季歌曲；新同版TV／再編本體公告才重判 |
 | `curated-185669` | [おはスタ](https://www.ohast.jp/nanasikaidan/)及[ShoPro公告](https://prtimes.jp/main/html/rd/p/000001270.000002610.html)核第3期8/26–30於節目內；8/19–23前期再播另列，歌曲待核 | 07:05–07:30是外層節目，未填動畫精確起時；本期本體長度／短篇明文出現才續查，不借2022期長度 |
-| `curated-177814` | [Netflix香港正版](https://www.netflix.com/hk/title/81217220)與[Tudum](https://www.netflix.com/tudum/articles/terminator-anime-release-date-photos-news)及中文交叉核8/29原配信、8話、逐話25–29分鐘；歌曲待核 | 原WEB延後，正版長度不自動推日本標準TV；新同版TV公告才重判 |
 
 - 6個原`not_announced`改為`pending_verification`，零用途不代表官方無歌；3作原配信成立、3作形式／本體未明，沒有新增歌曲／用途／ID或正式TV完整性宣稱。只有15個實讀或同日有效共用來源對應日期更新，未讀第一方、圖像、既有識別／季度來源日期保持。
 - 2024冬現行99作、154季用途（152基本逐欄證據、2筆既有待核）；28作沒有本季用途，其中26作存量零用途、2作有其他季用途。14個會員作品的40筆空季度全部已有續查，未冒充本季。
@@ -13572,7 +13552,6 @@ BEYBLADE兩曲夏季實用由第88–99話與曲表交叉支持。原春／夏�
 | `curated-159074` | [TBS原2023公告](https://www.tbs.co.jp/anime/hanakokun/news/news20230921_01.html)、[TBS官方catalog](https://www.tbscontents.com/en/program/afterschoolhanakokun)與[中文原期報道](https://news.gamebase.com.tw/news/detail/99414047)核原第1期約10分格式、首回10/13金01:58（10/12木深夜），其餘3週02:13。catalog明Part1／Part2與10min×8，不借本篇或後期片長；實播逐話淨長仍未知，短篇歌曲延後 |
 | `curated-167820` | [原公告](https://gnw-anime.com/news_20230731-1.html)與[當日已上線確認](https://gnw-anime.com/news_20231012.html)、中文交叉核2023-10-12 Netflix原WEB。2原用途照存待逐欄，不廣搜沒有直接新線索的後TV，WEB階段再補 |
 | `curated-127163` | [官方第2期](https://railromanesque.jp/anime02/)核10/5木深夜25:00＝10/6金01:00；[AllCinema](https://www.allcinema.net/cinema/375126)與[本期出演者訪談](https://strmweb.jp/archives/10868/)交叉明約5分短篇。第一方只起點、沒有完整槽／本體，未以第1期或portal泛稱補；兩輪後待同第2期新明示，原ED保持 |
-| `curated-170206` | [Netflix正版](https://www.netflix.com/tw/title/81153115)各8話為28／27／27／27／26／27／27／28分；[Netflix原公告](https://about.netflix.com/en/news/netflixs-drop-01-catch-up-on-all-the-news-and-sneak-peeks)與中文交叉核11/17原WEB。26–28分本體不當日本TV證據，原OP與歌曲日期保持 |
 | `curated-162147` | [Netflix繁中原公告](https://about.netflix.com/zh_tw/news/pokemon-concierge-main-trailer)、[同版日文](https://about.netflix.com/ja/news/pokemon-concierge-main-trailer)與[台灣寶可夢](https://tw.portal-pokemon.com/topics/20231228netflix/)核原2023第1–4話、12/28獨家配信、每話約14–20分；與2025第5–8話分開。一般主題歌文字不補精確ED證據，原ED待逐欄 |
 
 - 21個實讀來源只更新對應作品metadata日期；8用途新增個別`basic_evidence`待補／續查說明，鋼彈另列TV用途季度未知。曲名、演唱、用途ID／序號、原來源及2026-09-01音樂日期完全保持，沒有補成基本證據齊備；未知作者、版本、影片、發行品及平台不生成。
@@ -13583,7 +13562,7 @@ BEYBLADE兩曲夏季實用由第88–99話與曲表交叉支持。原春／夏�
 ## 第205批：2023夏同版形式與有界名單（本機完成，未發布）
 
 - 登記日期2026-10-30，資料基線第204批`f9366ad`；固定2007–2026／截止2026-10-14、2020–2026標準TV基本優先不變。夏現行104作，依既有統計契約含舊格式回退共有156季用途：139筆明列季度且基本證據齊備，另17筆舊格式用途／基本證據待逐欄；20存量零用途只是快照，不作全季分母。
-- 第一組`curated-177166`／`curated-157957`，先核原播國、原Netflix／TV與日本後播同版、剪輯及本體或完整獨立槽；第二組`curated-204619`／`curated-170220`／`curated-185642`／`curated-169087`核本期同版形式。集數、同系列前後期或題名不代替第一方；標準TV成立才核歌曲，短篇／WEB只保存分流及觸發。
+- 第一組仍待查`curated-157957`，先核原播國、原Netflix／TV與日本後播同版、剪輯及本體或完整獨立槽；第二組`curated-204619`／`curated-170220`／`curated-185642`／`curated-169087`核本期同版形式。集數、同系列前後期或題名不代替第一方；標準TV成立才核歌曲，短篇／WEB只保存分流及觸發。
 - 第三組只讀2023夏現行JSON與最多兩份普通季度名單，重用既有held／來源；先中文發現，不把混媒體索引／未配項目當已證漏標準TV，不預建ID。不重搜其他季兩輪缺口；每缺口兩輪、來源受限即停，不取媒體／頁副本。研究只寫必要私有facts，主agent單一整合與發布驗收。
 
 
@@ -13605,7 +13584,6 @@ BEYBLADE兩曲夏季實用由第88–99話與曲表交叉支持。原春／夏�
 
 | 公開ID | 已展示形式／版本事實與續查 |
 | --- | --- |
-| `curated-177166` | [Spin Master原發表](https://spinmaster.mediaroom.com/2023-07-31-Calling-all-Brawlers,-Spin-Master-Presents-An-All-New-Generation-of-Bakugan-R-Premiering-on-Netflix-on-September-1-and-on-Disney-XD-on-September-23)及[AWN](https://www.awn.com/news/new-bakugan-series-coming-netflix-and-disney-xd)核2023新世代，Netflix指定地區9/1、美國Disney XD9/23排定，Roblox8/4～13首2話英日語先行分開。原播製作國、日本TV與本體長度仍缺第一方；不採403摘要26×22、不改原名或用舊世代代替，待新同版日本版本及明示長度／完整槽 |
 | `curated-157957` | [手塚原作權利方](https://tezukaosamu.net/jp/mushi/entry/26592.html)與[YourAnimes](https://youranimes.tw/animes/4031)核《エデンの宙》9/13 Disney+原WEB；《エデンの花》11/3劇場版片名及結局不同。WEB歌曲延後，同版後TV需直接新公告，不借電影／2004TV |
 | `curated-204619` | [湖池屋原S4公告](https://koikeya.co.jp/news/detail/1482.html)明3分鐘動畫格式，BS朝日7/5起週三20:54–20:58、全13回。4分是排定槽，不等淨長；原第4期短篇成立，歌曲在短篇階段處理 |
 | `curated-170220` | [本期交叉表](https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AB%E3%83%90%E3%83%8B%E3%82%A2%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC)明2023原期，root普通讀[MX本作頁](https://s.mxtv.jp/anime/sylvanianfamilies_freyas_gofordream/)是2025再播（再）週四19:22–19:34、#9。同作TV身分已核，原2023第一方槽／淨長待新明示，不拿再播12分或別期2026官網回填原期 |
@@ -14562,17 +14540,16 @@ Zoids舊曲只保有證據的2019秋、名もなき旅只保2020夏；Player及�
 
 ### 第253批登記：未分類版本與TV形式（2026-11-05）
 
-先核對五作：`curated-185644`（おしりたんてい第8系列）、`curated-158988`（聖闘士星矢 Battle Sanctuary Part 2）、`curated-182877`（監禁区域レベルX続編）、`curated-166062`（ベイブレードバースト クアッドストライク）、`curated-124032`（銀河英雄伝説 Die Neue These 激突）。均無已存公開用途；尚未確認同版標準TV，不預設可新增歌曲。按前三作／QuadStrike／激突三組互不重疊核對，先判本體、國家／語言版本、原播與後TV、完整正常節目槽或正版時長，再處理可證實歌曲。劇場先行與後TV不混季，短篇與WEB保留後續分類；原ID及現有媒體保持。
+先核對五作：`curated-185644`（おしりたんてい第8系列）、`curated-158988`（聖闘士星矢 Battle Sanctuary Part 2）、`curated-182877`（監禁区域レベルX続編）、`curated-124032`（銀河英雄伝説 Die Neue These 激突）。均無已存公開用途；尚未確認同版標準TV，不預設可新增歌曲。按前三作／激突三組互不重疊核對，先判本體、國家／語言版本、原播與後TV、完整正常節目槽或正版時長，再處理可證實歌曲。劇場先行與後TV不混季，短篇與WEB保留後續分類；原ID及現有媒體保持。
 
 本機2020–2026缺口盤點未找到已證實且未處理的標準TV歌曲候補；這不代表作品聯集閉合或優先階段完成。已封頂基本／季度缺口沒有新觸發不再搜尋，本批形式研究尚未整合、驗證或計入集中發布門檻。
 
 ### 第253批：原播版本、地區與英語片頭用途（2026-11-05）
 
-資料commit `265e536`。五部既有作品完成版本／播出資料整理，新增 `beyblade-burst-quadstrike-op-1`／`beyblade-burst-quadstrike-op-1-song`：〈Darkness Turns to Light〉／Our Last Night，明標英語版・美國Disney XD原播OP。Apple Music權利方授權發行資料明列Opening Theme Song，與AnimeMojo英語OP正文交叉，新增4條基本逐欄證據及1個確切授權single入口；地區播放可用性保持未知。沿用目錄已採用的海外原TV與日本後播分開規則，不把日本播出未知當作美國原TV不存在。
+資料提交 `265e536`。歷史批次包含一個境外電視主題用途，第822批覆核後撤回。
 
 | 公開作品ID | 已核對事實 | 保留邊界與續查條件 |
 | --- | --- | --- |
-| `curated-166062` | 美國Disney XD原播2023-04-03當地日期；發行方公告報導為26話×22分鐘格式；英語OP、曲名及演唱成立 | 只確認春季原播用途，夏／秋延用待本版逐話或逐曲日期；ED器樂版僅交叉線索，未新增；日本TV及JST時刻未知，不混其他語言 |
 | `curated-185644` | 官方2024新作第94–101話、4/6起Eテレ週六09:00–09:20，另週四19:00–19:20 | 20分鐘是完整槽而非淨長；第8系列沿provider映射，不冒稱官方季號。較短TV音樂階段再核歌曲，零用途不代表不設OP／ED |
 | `curated-158988` | 精確Battle Sanctuary Part 2自2024-04-01全球同日配信、全12話 | 原WEB版延後；本版日本TV與本體分鐘未知，待直接新證據，不借其他期或海外版 |
 | `curated-182877` | 製作方第2期公告：CBC自2/21節目日週五26:23（實際2/22週六02:23）起，配信另列 | 完整TV結束時刻／本續編正文分鐘待核；Apple Season1第7話13分鐘的期別映射未明示，未作本期片長證據，待官方或正版平台直接對應 |
@@ -21478,3 +21455,69 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - `fune-wo-amu-in-1`〈辞書づくりのうた ～We are Jisho-tans～〉為第 4 話辭典單元插曲，じしょたんず四名聲優演唱。詞曲編據同期掛字轉錄保存，仍待正版原片掛字及權利方音源表核對，獨立發行和串流曲位未證實。 [日本國立館藏編目](https://mediaarts-db.artmuseums.go.jp/id/C16016) · [製作方與 Sanrio](https://www.funewoamu.com/sp/jishotans/) · [同期掛字記錄](https://onmui.blog.fc2.com/blog-entry-312.html)
 - 撤回 `curated-150103` 的動畫頁與 2 個用途。日本製作方列美國 Adult Swim 與 Max。日本授權方公告 2024 年 12 月 25 日串流，兩輪補查未取得日本原期或後續線性電視頻道的可核編成。取得日本電視台節目表或權利方原期電視公告可再審核。 [製作方](https://sola-ent.com/jp/works/rick-and-morty-anime/) · [日本 U-NEXT 上架公告](https://www.unext.co.jp/ja/press-room/2024-12-unext-lineups)
 - 本機 `verify:batch` 通過 51 個單元測試、2,599 頁及 5,255 個公開產物，9 項正式產物 E2E 通過。另核對全部 3 個新增錨點、版本曲位、搜尋、原播時段、2016 秋及 2024 夏海報牆、手機無 JS 鍵盤、影片同意及撤回的頁面與 API 404。第 811–819 批集中候選相對第 810 批正式基線有 109 個新增、2 個既有用途修正及 4 個撤回用途，等待固定候選 CI、Workers 預覽與正式站驗收。
+
+
+## 第 820 批｜《Occultic;Nine》《FLIP FLAPPERS》與《排球少年》第三季
+
+- `curated-21708`（`occultic-nine`）補兩個用途。2016-10-08 週六 24:00 JST（曆日 10 月 9 日）由 TOKYO MX、群馬テレビ、とちぎテレビ、BS11 同步首播，12 月 24 日深夜完結。〈聖数３の二乗〉為第 1–11 話片頭，終話取消片頭；〈Open your eyes〉覆蓋全 12 話。香港收錄可核的片頭先行 TV 尺寸、出品完整與伴奏版，片尾確認完整及伴奏，實際終話剪輯待取得原播音軌。 [原期播出](https://occultic-nine.com/?category=060ONAIR) · [製作方歌曲公告](https://www.aniplex.co.jp/lineup/occultic-nine/news/detail/?id=39745) · [逐話表](https://www.mau2.com/anime/occulticnine) · [亜咲花正式曲表](https://asaka1007.jp/discography/openyoureyes/)
+- `curated-21714`（`flip-flappers`）補五個用途。AT-X 自 2016-10-06 週四 21:00 JST 首播，TOKYO MX 同日 22:00，全 13 話。〈Serendipity〉第 1–13 話片頭，〈FLIP FLAP FLIP FLAP〉第 1–10、12–13 話片尾；第 11 話用〈find the wind〉作特殊片尾，掛字分類為插曲。第 8 話〈LET’S FLIP FLAPPING!〉和第 13 話角色合唱〈OVER THE RAINBOW〉各列插曲；第 13 話仍用正規片尾。原聲的 TV 尺寸、Emotion、Slow-motion 與原唱分列，保留日本雙碟曲序及香港 ZAQ 的曲位。授權方限時完整版頁目前不可播放，第 11 話換曲的時點和實際剪輯待合法原片比對。 [Happinet 原期播出](https://kyodonewsprwire.jp/release/201609023902) · [終話公告](https://kyodonewsprwire.jp/release/201612287561) · [逐話表](https://www.mau2.com/anime/flipflappers) · [雙碟曲序](https://music.apple.com/jp/album/1192179174)
+- `curated-21698`（`haikyuu-karasuno-koukou-vs-shiratorizawa-gakuen-koukou`）補兩個用途。TBS 首話改為 2016-10-07 週五 26:10 JST（曆日 10 月 8 日），MBS 26:25；其後定期 TBS 25:55、MBS 26:10。〈ヒカリアレ〉及〈マシ・マシ〉各覆蓋十話。香港平台按原唱完整、動畫尺寸曲位提供，另有日本實體盤及 Qobuz 版。終話吹奏曲〈勇者は帰りて〉見同期掛字交叉資料，待正版畫面、掛字或權利方曲表核實演出與配樂位置後入錄。 [Production I.G](https://production-ig.co.jp/works/haikyu-3rd/) · [同期改時](https://cho-animedia.jp/article/2016/10/07/271.html) · [港澳台正版節目](https://www.bilibili.com/bangumi/play/ss28115) · [終話交叉資料](https://www.mau2.com/anime/haikyuu-3/ep/10)
+- 本機 `verify:batch` 通過 51 個單元測試、2,602 頁及 5,261 個公開產物；9 項正式產物 E2E 通過。實際預覽核對九個錨點、實體與串流曲序、原期用途、搜尋、2016 秋海報牆、小螢幕無 JavaScript 鍵盤操作及影片同意。
+
+
+## 第 811–819 批集中發布驗收
+
+- [PR #338](https://github.com/kyeunga25/anisonary/pull/338) 固定候選 `17e8d52dc004bc56c4aa23273dc2e7d2c9e09c99`，比對第 810 批正式基線有 13 部作品更新、109 個新增用途及 2 個修正用途。另撤回兩部作品的 4 個既有用途，未計入門檻。本機完整檢查、Wrangler dry-run、51 個單元測試及 9 個 E2E 通過。 [PR CI](https://github.com/kyeunga25/anisonary/actions/runs/47506525295)
+- Workers 預覽建置 `1d2ad5a5-46f8-43f6-a7e2-86316bae8113`、版本 `7e5dcf72-abaf-4cb2-b3c2-417790639f22`。候選 CI 產物 15927157790 已核對 SHA-256，預覽 186 個公開路徑與產物一致。瀏覽器核對 111 個新增或修正的歌曲錨點、來源、搜尋、11 個涉及季度、鍵盤，以及兩部撤回作品的 HTML、JSON 和海報牆。 [固定預覽](https://7e5dcf72-anisonary.kyeunga25.workers.dev)
+- 正式 `main` 提交 `af6b06060a57d7dbd7ec87ebcc213fedfa66d43f` 的內容樹與固定候選相同；Cloudflare 建置 `da77aa4e-b364-4040-8d68-73433262f83b` 對應 `0ca7d4c0-3d3e-41c2-8b1b-880d038f95f8`，正式流量 100%。主分支 CI 產物 15927616511 已核對 SHA-256，正式 186 條路徑與產物一致。111 個歌曲錨點、來源、全站及季度搜尋、手機無 JavaScript 海報牆、鍵盤與影片同意均於正式站通過；撤回的 4 條動畫與 JSON 入口為 404。 [正式 CI](https://github.com/kyeunga25/anisonary/actions/runs/47507101009) · [正式站](https://anisonary.k-y.cc/) · [正式版本](https://github.com/kyeunga25/anisonary/releases/tag/batch819-japanese-tv)
+
+
+## 第 821 批｜《WWW.WORKING!!》《ガーリッシュ ナンバー》與《魔法少女育成計画》
+
+- `curated-21764`（`www-working`）補四個用途。2016-10-01 週六 23:30 JST 原播，全 13 話。〈Eyecatch! Too much!〉第 1 話作片尾，第 2–12 話作片頭。〈無重力フィーバー〉第 2–12 話片尾唱三人版，第 13 話片尾用六人特別版；同歌在同一歌曲 ID 下保存演唱、位置與發行。原期電子版本在日本可核下載曲位，香港串流仍待確認。 [官方播出](https://working-www.com/onair/) · [官方名義與詞曲編](https://working-www.com/sp/news/?p=11) · [終話附 CD](https://working-www.com/bddvd/07.html) · [逐話表](https://www.mau2.com/anime/wwwworking)
+- `curated-21627`（`girlish-number`）補七個用途。2016-10-06 週四 26:28 JST 由 TBS 首播（曆日 10 月 7 日），全 12 話。第 1 話特殊片頭〈決意のダイヤ〉，第 2–12 話〈Bloom〉，第 2–11 話正規片尾〈今は短し夢見よ乙女〉，第 12 話換六人合唱〈明日への途中で〉。第 4、6、10 話各登記〈虹色Sunrise〉、〈いただき☆ハイテンション〉、〈SSS〉。保留香港完整與伴奏曲位、實體原聲的片頭第 1 軌及片尾第 45 軌 TV 尺寸。 [TBS 首播](https://www.tbs.co.jp/anime/gn/news/news2016090203.html) · [首話特殊片頭](https://www.tbs.co.jp/anime/gn/music/cd01.html) · [終話六人版](https://www.tbs.co.jp/anime/gn/music/cd04.html) · [逐話表](https://www.mau2.com/anime/girlishnumber)
+- `curated-21340`（`mahou-shoujo-ikusei-keikaku`）補兩個用途。AT-X 由 2016-10-01 週六 24:00 JST 首播，TOKYO MX 及 BS11 於週一同時分播出。第 1–12 話都有〈叫べ〉及〈DREAMCATCHER〉。登記沼倉愛美、ナノ及 WEST GROUND 的創作名義、香港正版曲位與日本實體伴奏，兩個ナノ發行盤共用歌曲與原唱音源，按版別列曲位。角色歌專輯的歌曲須有實際集數證據才建立用途。 [AT-X 原期節目表](https://www.at-x.com/pdf/program/a0daaa2b375aa09a412554e4cbf28101.pdf#page=1) · [日本國立館藏](https://mediaarts-db.artmuseums.go.jp/id/C15709) · [ナノ官方發行](https://nanonano.me/contents/63368)
+- 本批首次建置超出既有搜尋還原索引 8 MiB 上限。預設季度改以 ID 引用已存在的季度資訊，保留同一版本的索引傳輸欄位及原有每片與總量上限。修正後還原索引 8,160,377 bytes，索引與字詞路由傳輸合計 7,631,092 bytes。所有 51 個單元測試、2,605 頁與 5,266 檔建置，以及 9 項正式產物 E2E 通過。預覽核對本批 13 個錨點、原播集數、合唱版、日港各版音源、季度與全站搜尋、手機無 JS 鍵盤及影片同意。
+
+
+## 第 822 批｜《烏龍麵之國的金色毛毯》《競女!!!!!!!!》及日本 TV 範圍覆核
+
+- `curated-21631`（`udon-no-kuni-no-kiniro-kemari`）新增四用途。日本電視台 2016-10-08 週六深夜 25:55 JST 開播（曆日 10 月 9 日），全 12 話。〈S.O.S.〉第 1–12 話片頭，〈Sweet Darwin〉第 1–6、8–12 話正規片尾。〈ガオガオちゃん体操〉為第 7 話特殊片尾、第 1、11 話插曲。第 7 話片尾前是否另用同曲仍有不同記錄，待正版原片比對。香港 Apple Music 核到〈Sweet Darwin〉完整及 TV 尺寸、〈ガオガオちゃん体操〉原聲曲位；日本另核 mora 和 OTOTOY 高解析度發行。 [VAP](https://www.vap.co.jp/udonnokuni-anime/goods/music.html) · [Animax 名稱](https://www.youtube.com/watch?v=6J3LJHMJcV8) · [國立館藏逐話資料](https://mediaarts-db.artmuseums.go.jp/id/C16009) · [逐話交叉表](https://www.mau2.com/anime/udonnokuninokinirokemari)
+- `curated-21639`（`keijo`）新增兩用途。TOKYO MX 2016-10-06 週四 23:30 JST 首播，AT-X 同節目日 24:00。〈DREAM×SCRAMBLE!〉第 1–11 話片頭，第 12 話省略片頭；〈Fantas/HIP Girlfriends!〉第 1–12 話片尾。四人合唱和四個角色單唱留在同一首歌，各盤曲序、日本串流和伴奏另列。各話實際剪輯和香港曲位待新版授權資料。 [XEBEC](https://www.production-ig.co.jp/xebec/anime/keijyo/staff.html) · [小学館](https://shogakukan-comic.jp/media/media-keijo) · [角色版發行](https://www.animatetimes.com/news/details.php?id=1474987885) · [逐話表](https://www.mau2.com/anime/keijo)
+- 覆核並撤回四部歷史作品。 `curated-105931` 和 `curated-146475` 由權利方確認美國線性電視；`curated-166062` 為美國 Disney XD 原播的版本；`curated-177166` 為 2023 年新世代節目，須與日本既有《爆丸》版本分開。兩輪查找皆未獲相同版本的日本線性電視編成。共撤回 4 部和 18 個用途，取得相同版本日本電視台節目表即可重新核對。 [SOLA 作品資料](https://sola-ent.com/jp/works/blade-runner-black-lotus/) · [WBD 原播公告](https://press.wbd.com/ca/media-release/adult-swim-0/adult-swim-reveals-english-voice-cast-upcoming-original-anime-housing-complex-c) · [日本陀螺系列官方編成](https://beyblade.jp/onair/) · [Spin Master 原播公告](https://www.spinmaster.com/fr-CA/corporate/media/press-releases/122934)
+- 本機 `verify:batch` 通過 51 個單元測試、2,603 頁、5,262 個公開產物，9 項正式產物 E2E 通過。逐項核對 6 個錨點、跨平台音源、搜尋、2016 秋及撤回所涉季度海報牆、手機無 JS 鍵盤、影片同意、撤回的頁面及 API 404。相對第 819 批正式基線累積 28 個不同新增用途，撤回另記。
+
+
+## 第 823 批｜《亞人》第二期與《歌之王子殿下 真愛 LEGEND STAR》
+
+- `curated-21799`（`ajin-2`）新增三用途。日本原期 TBS 於 2016-10-07 週五深夜由原定 26:25 延至 26:40 JST（曆日 10 月 8 日），MBS 首回延至 26:55。日本 Netflix 10 月 11 日跟播，香港 Netflix 列兩季。全 13 話沿正編第 14–26 話，TBS 12 月 16 日第 24、25 話連播。〈僕は僕であって〉第 14–19 話、〈The end of escape〉第 20–26 話，〈校庭の隅に二人、風が吹いて今なら言えるかな〉為第 14–26 話片尾。 [製作方改編成公告](https://www.ajin.net/news/) · [原期時間表](https://cal.syoboi.jp/tid/4330/time) · [逐話曲表](https://www.mau2.com/anime/ajin-2) · [香港 Netflix](https://www.netflix.com/hk/title/80043576)
+- 前後兩首片頭各核合作原唱、TV 尺寸、atsuko 和南條愛乃各自分唱及伴奏。後期片頭另有《crossroads》第 2 碟第 2 軌 fripSide edition；香港 Apple Music 核到通常盤四軌及專輯版，日本另有 mora 正式發行入口。片尾 EP 核到日港第 4 軌，仍待原播剪輯比對。前期 OP 的香港原唱、TV 尺寸與分唱待可核平台曲位。 [初期片頭唱片](https://www.kingrecords.co.jp/cs/g/gKICM-91710/) · [後期片頭發行](https://nbcuni-music.com/fripside/news/index03490000.html) · [fripSide 版與曲序](https://nbcuni-music.com/fripside/discography/album/index00260000.html) · [片尾原版 EP](https://www.universal-music.co.jp/creephyp/products/umck-5619/)
+- `curated-21260`（`uta-no-prince-sama-maji-love-legend-star`）新增 16 用途。TOKYO MX 2016-10-01 週六 25:00 JST 起播（曆日 10 月 2 日），12 月 24 日節目日播第 13 話；日本網路週日 12:00 跟播。保留第 1–13 話片頭〈テンペスト〉、片尾〈マジLOVEレジェンドスター〉，另收第 1、2 話合唱、第 3–9 話七首雙人曲、第 10、11 話兩首 ST☆RISH 插曲及第 12、13 話決賽曲。片尾最終話三組合唱的演唱掛字、第 13 話兩首第 12 話決賽曲的重用片段、以及〈夢追人へのSymphony〉原播音軌與舊唱片是否一致，留待合法正片或掛字辨認。 [製作方](https://utapri.tv/) · [原期節目表](https://cal.syoboi.jp/tid/4306/time) · [授權繁中名稱](https://www.myvideo.net.tw/details/0/176969) · [逐話曲表](https://www.mau2.com/anime/utanoprincesama-4)
+- 第 13 話〈WE ARE ST☆RISH!!〉同一歌曲下收錄原播 live size 及影碟附 CD 完整版，原播尺寸連至日本 RecoChoku，完整錄音連至日本 Apple Music，官方 YouTube 原播片段的身分由製作方公告與影片簡介核對。四期單曲、七首二重唱與伴奏的發行曲位保留，已查到的日本 iTunes Store 下載與 Apple Music 串流分開，香港〈テンペスト〉另有專輯與精選曲位。 [原播尺寸與完整版本公告](https://utapri.tv/info.html#sub82) · [第 6 卷](https://www.kingrecords.co.jp/cs/g/gKIZX-282/) · [RecoChoku 原播尺寸](https://recochoku.jp/song/S1004087633/) · [Broccoli 七首二重唱](https://www.utapri.com/sp/majilove_ls_cd/)
+- 本機 `verify:batch` 通過 51 個單元測試、2,605 頁及 5,266 個公開產物，9 項正式產物 E2E 通過。實際預覽核對 19 個歌曲錨點、原期時段、錄音對應、全站及季度搜尋、2016 秋海報牆、手機無 JavaScript 鍵盤導覽及影片同意。本批提交備份按 Git 追蹤範圍復原比對 542 個檔案。相對第 819 批正式基線有 47 個不同新增用途，撤回另記。
+
+
+## 第 824 批｜《夏目友人帳 伍》《漂流武士》及日本 TV 範圍覆核
+
+- `curated-21710`（`natsume-yuujinchou-go`）新增兩用途。2016-10-04 週二 25:35 JST 由東京電視台首播（曆日 10 月 5 日），與台灣動畫瘋同步，正編 11 話至 12 月 20 日深夜。〈タカラバコ〉及〈茜さす〉覆蓋正編，2017 年影碟附錄〈一夜盃〉及〈遊戯の宴〉的逐話表也列相同曲名，兩篇其後在 Animax 日本播出。2016 年 11 月 15 日東京電視台重播〈ニャンコ先生とはじめてのおつかい〉的節目資料也列兩首，實播剪輯與位置待原片或掛字確認。保存兩首日港原唱及 TV 尺寸、正式原聲第 20／21 軌、片頭 chill out、伴奏和第二碟鋼琴即興，以及片尾獨立伴奏。 [東京電視台首話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/24215_201610042535.html) · [原期替代節目](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24215_201611152535.html) · [逐話曲表](https://www.mau2.com/anime/natumeyuujinchou-5) · [Aniplex 原聲曲表](https://www.aniplex.co.jp/natsume/cd/05.html)
+- `curated-21123`（`drifters`）新增三用途。2016-10-07 週五 23:00 JST 由 TOKYO MX 首播，ABEMA 同步，全 12 話至 12 月 23 日。〈Gospel Of The Throttle 狂奔REMIX ver.〉用於第 2–3、6–7、9、12 話片頭；〈VERMILLION〉用於第 1–7、9–11 話片尾，第 8 話省略正規片尾，第 12 話用石井妥師〈流浪の柘榴〉。區分初始專輯原曲、2016 日本混音、2017 藝人獨立混音發行、伴奏、Sunset Sessions 和各平台曲位；日本版實際片頭剪輯待比對。終話片尾保存影碟附赤盤第 21 軌，精確製作名義與發行音軌待原掛字或唱片內頁。第 13–14 話影碟及其附錄曲另計。 [製作方曲目](https://www.nbcuni.co.jp/rondorobe/anime/drifters/music/oped_theme.html) · [原播同時配信](https://www.nbcuni.co.jp/rondorobe/anime/drifters/news/index00350000.html) · [逐話曲目](https://cal.syoboi.jp/tid/4284) · [正式影碟](https://www.nbcuni.co.jp/rondorobe/anime/drifters/Blu-ray/box.html)
+- `curated-167820`、`good-night-world-op-1` 與 `good-night-world-ed-1` 保留既有 ID 及網址。2023-10-12 Netflix 先行，AT-X 在 2024-10-30 週三 23:00 JST 開播，首輪跨 2024 秋及 2025 冬，全 12 話至 2025-01-22，另有後續重播。由 2023 秋串流季度移至兩個日本電視季度海報牆，更新兩首的詞曲編、藝人名義、唱片及日港正版音源；〈Black Crack〉保存 Anime Size 證據，與實體伴奏分列。個別話的播出曲段及歌曲季度仍待 AT-X 原片掛字，不依 Netflix 先行資料推定。 [AT-X 2024 年 11 月編成](https://www.at-x.com/pdf/program/9646d9765fbd644abb99512741f141f0.pdf#page=1) · [AT-X 首輪逐話表](https://cal.syoboi.jp/tid/7195/time) · [製作方歌曲資料](https://gnw-anime.com/music.html) · [香港授權平台](https://www.netflix.com/hk/title/81340213)
+- 撤回四部與兩個用途。兩輪針對日本電視頻道、錄播節目表和製作方搜尋後，`curated-170206`、`curated-177814`、`curated-171115`、`curated-184560` 只查到原串流發行及正編作品資料。取得同版本的日本線性電視台節目表或正式播出公告後再核。 [Science SARU](https://sciencesaru.com/works/SPTO) · [Netflix 原期製作公告](https://www.netflix.com/tudum/articles/terminator-anime-release-date-photos-news) · [Netflix 兩季公告](https://about.netflix.com/ja/news/rising-impact-premiere-june22)
+- 本機 `verify:batch` 通過 51 個單元測試、2,603 頁及 5,262 個公開產物，9 項正式產物 E2E 通過。預覽核對 7 個歌曲錨點、實際使用集數、各版錄音、跨季後海報牆、受影響的搜尋、手機無 JavaScript 鍵盤和影片同意；撤回 8 條頁面及 API 回應為 404。備份解開後逐檔比對 545 個追蹤檔。相對第 819 批正式基線累積 54 個實質更新用途，另有 20 個撤回用途。
+
+
+## 第 825 批｜《刀劍亂舞 -花丸-》第一期與《SHOW BY ROCK!!#》
+
+- `curated-21741`（`touken-ranbu-hanamaru`）新增 13 個用途、12 首歌曲。日本 TOKYO MX 自 2016-10-02 週日 24:00 JST 首播，正編 12 話，首話曆日為 10 月 3 日。〈花丸◎日和！〉第 1–11 話為片頭，第 12 話改作片尾，兩用途共用歌曲 ID。第 1–10 話各有角色片尾，第 11 話用劇伴，第 12 話增列劇中歌〈いつ、何時も〉。保存六卷歌詠集的兩套實體貨號、角色與創作者、香港 Apple Music、東寶歌詠全集及日本 OTOTOY 入口。全集第 13 軌 47 振為電影錄音，與第一期 TV 用途分開。單曲與電視實際剪輯待合法音軌或正式 TV 尺寸發行比對。 [Nitro Plus 原播公告](https://www.nitroplus.co.jp/news/2016/7653.php) · [逐話掛字轉錄](https://cal.syoboi.jp/tid/4293) · [東寶全集](https://tohoentertainmentonline.com/shop/g/gTASC00448/) · [日本 dアニメストア](https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21173)
+- `curated-21476`（`show-by-rock-season-2`）新增 18 個用途、17 首歌曲，其中〈流星ドリームライン〉與已登錄的 2021 年《SHOW BY ROCK!!STARS!!》共用歌曲 ID。日本 TOKYO MX 自 2016-10-02 週日 22:00 JST 首播，正編 12 話。〈ハートをRock!!〉第 2–12 話片頭；〈My Song is YOU !!〉第 1–11 話片尾，第 12 話另有劇中用途登記並保留兩份逐話來源的區段分類差異。終話片尾是詩杏版〈Close to you〉；唱片編曲 RegaSound 掛於該錄音，TV 編曲有來源分歧，待原片掛字。〈×旋律-Schlehit Melodie-〉依同期授權配信及掛字轉錄列為第 1、5 話劇中歌，另記視聽表對首話位置的異文，待合法首話與片頭標題卡確認。保存原聲帶兩碟實際曲序、先行 TV edit、香港 Apple Music、日本 mora 通常及高解析入口、個別唱片與伴奏，以及終話〈My Resolution〉和〈流星ドリームライン〉的不同錄音。第 10、11 話的同名副題待原片確認是否用曲。 [三麗鷗原期公告](https://corporate.sanrio.co.jp/news/assets/pdf/2016/20220323141230038s.pdf#page=2) · [Pony Canyon 原聲帶](https://showbyrock-anime.com/music/2479/) · [原期逐話掛字轉錄](https://cal.syoboi.jp/tid/4296) · [逐集視聽表](https://www.mau2.com/anime/showbyrock-2) · [mora 首話曲目公告](https://mora.jp/topics/news/show-by-rock/)
+- 本機 `verify:batch` 通過 51 個單元測試、2,605 頁及 5,266 個公開產物，9 項正式產物 E2E 通過。額外預覽核對 31 個歌曲錨點與公開 JSON、相同歌曲 ID、實體與各地區音源、全站與季度搜尋、2016 秋手機海報牆無 JavaScript 鍵盤導覽及 YouTube 同意。備份解開後逐檔比對 547 個追蹤檔。相對第 819 批正式基線累積 85 個實質更新用途，另有 20 個撤回用途。本批已完成本機驗收，集中發布門檻尚未達到。
+
+
+## 第 826 批｜2016 秋五部日本 TV 動畫與跨季續播
+
+- `curated-21838`（`shuumatsu-no-izetta`）新增 5 個用途。AT-X 於 2016-10-01 週六 23:00 JST 首播，全 12 話。〈cross the line〉第 2–11 話片頭，〈光ある場所へ〉第 1、2、4–11 話片尾，終話另列劇中使用。第 1 話〈魔笛〉保存演唱與編曲轉錄，具體歌劇段落待核。第 3 話〈エイルシュタット国歌〉由劇中兵士合唱，延至片尾，保留原聲帶第 24 軌、香港 Apple Music 曲位及合唱者續查條件。 [松竹原期播出](https://sh-anime.shochiku.co.jp/izetta/onair.html) · [逐話曲表](https://www.mau2.com/anime/shuumatunoizetta) · [FlyingDog 原聲帶](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A025666/VTCL-60440.html)
+- `curated-20454`（`brave-witches`）新增 2 個用途。TOKYO MX 於 2016-10-05 週三 25:35 JST 首播（曆日 10 月 6 日），第 4 話延期一週，全 12 話至 12 月 28 日深夜。〈アシタノツバサ〉保存日本區原唱、R.O.N 另編版、各自伴奏及原聲帶 TV 尺寸、劇伴慢版。〈LITTLE WING～Spirit of LINDBERG～〉保存 12 話各自角色及實際配音員、原期片尾合集第 1–14 軌與 OTOTOY。第 13 話《ペテルブルグ大戦略》查到劇場及影碟，待日本正編電視台播出依據後再另計。 [動畫原期時段](https://w-witch.jp/brave_witches/onair/) · [製作方延期公告](https://w-witch.jp/news/20161019) · [日本 Columbia 發行](https://columbia.jp/bravewitches/release.html) · [KADOKAWA 授權篇目](https://license.kadokawa.co.jp/anime/2017spring/entry-769.html)
+- `curated-21597`（`stella-no-mahou`）新增 4 個用途。AT-X 於 2016-10-03 週一 22:30 JST 首播至 12 月 19 日。〈God Save The Girls〉第 1–11 話片頭、第 12 話片尾，保留同歌曲 ID；〈ヨナカジカル〉第 1–11 話片尾，有香港 Apple Music TV 尺寸及原聲全集曲位；〈プ・レ・ゼ・ン・ト〉第 7 話劇中歌，保存單曲第二軌、伴奏及香港串流曲位。終話剪輯待核。 [AT-X 編成](https://www.at-x.com/pdf/program/9c978acf4d47cc63a4c47b323f794805.pdf#page=1) · [逐話曲表](https://www.mau2.com/anime/stellanomahou) · [FlyingDog 唱片](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60441.html)
+- `curated-21171`（`long-riders`）新增 4 個用途。2016-10-08 週六 21:00 JST 起 AT-X 首播，第 11／12 話延至 2017-02-05 全話放映首次上電視，當日 13:00 JST 起。兩季均有正編主題曲用途，終話兩個劇中用途只登記 2017 冬。〈♡km/h〉保存香港原唱與伴奏、原聲帶 TV 尺寸和官方全長 MV；〈ハッピーアイスクリーム！〉保存五首角色獨唱 Mix、合唱版、伴奏及日本 TV 尺寸。〈Starting up〉保留原作形象歌的先行發行及終話用曲證據。 [官方跨季公告](https://anime-longriders.com/news/index00810000.html) · [逐話掛字與排期](https://cal.syoboi.jp/tid/4318/time) · [五個獨唱版曲序](https://anime-longriders.com/music/endingtheme.html)
+- `curated-21873`（`soushin-shoujo-matoi`）新增 3 個用途。2016-10-04 週二 23:00 JST 起 TOKYO MX 首播至 12 月 20 日。〈蝶結びアミュレット〉第 2–11 話片頭，第 12 話改為片尾；〈My Only Place〉第 1–11 話片尾。保存詞曲編、歌唱、原唱與唱片伴奏、三種片尾實體版及官方 MV，待核終話剪輯與香港可播放曲位。 [Bandai Namco Filmworks](https://www.bnfw.co.jp/eye/works/764/) · [原期曲表](https://cal.syoboi.jp/tid/4308/time) · [MusicRay’n 發行](https://sphere.m-rayn.jp/contents/68917) · [Muse 木棉花授權整話](https://www.youtube.com/watch?v=nXTTFCUp2mU)
+- 本機 `verify:batch` 通過 51 個單元測試、2,610 頁及 5,276 個公開產物，9 項正式產物 E2E 通過。預覽核對 18 個歌曲錨點與來源、新增公開 JSON、地區曲位、跨季搜尋、海報牆、手機無 JavaScript 鍵盤及影片同意。備份解開後逐檔比對 552 個追蹤檔。對第 819 批正式站同版 CI 產物的公開用途 ID 核對為 101 個新增、2 個修正，另有 8 部作品與 20 個用途撤回，達集中發布門檻。正式站在本機驗收時仍為第 819 批。

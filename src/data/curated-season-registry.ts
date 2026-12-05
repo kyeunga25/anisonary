@@ -276,7 +276,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleZhHant: "冬季動畫",
     titleJa: "2025年冬アニメ",
     seeds: curated2025WinterSeeds,
-    animeIds: [2406, 1960, ...curated2025WinterAnimeIds, 158871, 235, 172395]
+    animeIds: [2406, 1960, ...curated2025WinterAnimeIds, 158871, 235, 172395, 167820]
   },
   {
     id: "2024-fall",
@@ -303,7 +303,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleZhHant: "春季動畫",
     titleJa: "2024年春アニメ",
     seeds: curated2024SpringSeeds,
-    animeIds: [2406, 1960, ...curated2024SpringAnimeIds.slice(0, 84), 153518, 139518, 147850, 153818, 155645, 162985, 151639, 164204, 165254, 163024, 158871, 21, 235,-202424102, 20628, 100780]
+    animeIds: [2406, 1960, ...curated2024SpringAnimeIds.slice(0, 83), 153518, 139518, 147850, 153818, 155645, 162985, 151639, 164204, 165254, 163024, 158871, 21, 235,-202424102, 20628, 100780]
   },
   {
     id: "2024-winter",
@@ -384,7 +384,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleZhHant: "冬季動畫",
     titleJa: "2022年冬アニメ",
     seeds: curated2022WinterSeeds,
-    animeIds: [2406, 1960, ...curated2022WinterAnimeIds, 21, 112153, 235, 105931, 113717, 124195, 134623, 138714, 142329, 127400, 127401, 132473, 131586, 136119, 137309, 131264, 128737, 130777, 119675, 130512, 130445, 130584, 126905, 114099, 114072]
+    animeIds: [2406, 1960, ...curated2022WinterAnimeIds, 21, 112153, 235, 113717, 124195, 134623, 138714, 142329, 127400, 127401, 132473, 131586, 136119, 137309, 131264, 128737, 130777, 119675, 130512, 130445, 130584, 126905, 114099, 114072]
   },
   {
     id: "2021-fall",

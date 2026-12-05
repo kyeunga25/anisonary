@@ -38,18 +38,6 @@ const railRomanesqueSources = [{
   role: "cross_check"
 }] as const;
 
-const goodNightWorldSources = [{
-  label: "動畫官方音樂頁：OP／ED 曲名與演唱者",
-  url: "https://gnw-anime.com/music.html",
-  language: "ja",
-  role: "first_party"
-}, {
-  label: "Anison Online：OP／ED 曲目交叉核對",
-  url: "https://anison.online/anime/240",
-  language: "ja",
-  role: "cross_check"
-}] as const;
-
 export const curated2023FallThemeSources = {
   "163364:OP:1": bikkurimenSources,
   "163364:ED:1": bikkurimenSources,
@@ -62,19 +50,6 @@ export const curated2023FallThemeSources = {
   }, gundamBuildMetaverseCrossCheck],
   "163204:ED:1": gundamBuildMetaverseEdSources,
   "127163:ED:1": railRomanesqueSources,
-  "167820:OP:1": goodNightWorldSources,
-  "167820:ED:1": goodNightWorldSources,
-  "170206:OP:1": [{
-    label: "Netflix Japan 官方 OP 主題影片",
-    url: "https://www.youtube.com/watch?v=QjQym1J9Qtw",
-    language: "ja",
-    role: "first_party"
-  }, {
-    label: "UtaTen：OP 曲名與演唱者交叉核對",
-    url: "https://utaten.com/lyric/mi23111535/",
-    language: "ja",
-    role: "cross_check"
-  }],
   "162147:ED:1": [{
     label: "The Pokémon Company：主題歌曲名與演唱者",
     url: "https://corporate.pokemon.co.jp/topics/detail/t-13/",

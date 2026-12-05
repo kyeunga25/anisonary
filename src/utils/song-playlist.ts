@@ -12,7 +12,7 @@ export type PlaylistOptions = CatalogSearchOptions & {
 export type PlaylistRow = {
   anime: CatalogSearchIndex[number];
   theme: CatalogSearchIndex[number]["themes"][number] | undefined;
-  season: CatalogSearchIndex[number]["season"];
+  season: CatalogSearchIndex[number]["seasons"][number];
 };
 export const PLAYLIST_PAGE_SIZE = 24;
 const collator = new Intl.Collator("zh-Hant", { numeric: true, sensitivity: "base" });

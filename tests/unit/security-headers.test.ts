@@ -38,8 +38,9 @@ it("packages safe public HTML with an enforced CSP and rejects unsafe markup or 
   const injectedText = "</script><script>alert(1)</script>";
   const index: ReturnType<typeof buildCatalogSearchIndex> = [{
     slug: "fixture", titleJa: injectedText, titleZhHant: undefined, titleRomaji: undefined,
-    availability: "not_announced", season: { id: "2026-summer", year: 2026, quarter: "summer", titleJa: "夏", titleZhHant: "夏季動畫" },
-    seasons: [], editorialWeekday: undefined, searchText: injectedText, themes: []
+    availability: "not_announced", seasonId: "2026-summer",
+    seasons: [{ id: "2026-summer", year: 2026, quarter: "summer", titleJa: "夏", titleZhHant: "夏季動畫" }],
+    editorialWeekday: undefined, searchText: injectedText, themes: []
   }];
   for (const serialized of [serializeJsonLd({ name: injectedText }), serializeCatalogSearchIndex(index)]) {
     expect(serialized).not.toContain("</script>");

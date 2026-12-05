@@ -28,11 +28,17 @@ export function encodeCatalogSearchChunk(index: CatalogSearchIndex): string {
     if (reference === undefined) { reference = seasons.length; references.set(key, reference); seasons.push(season); }
     return reference;
   };
-  // Register before encoding theme memberships so references never depend on
-  // which record happened to use a quarter first.
-  for (const anime of index) { seasonRef(anime.season); anime.seasons.forEach(seasonRef); }
+  // Keep the default season first in the wire dictionary, then register
+  // the remaining memberships before encoding any theme.
+  const defaultSeasonRefs = index.map((entry) => {
+    const defaultSeason = entry.seasons.find((season) => season.id === entry.seasonId);
+    if (!defaultSeason) throw new Error("Default season missing from search memberships");
+    const reference = seasonRef(defaultSeason);
+    entry.seasons.forEach(seasonRef);
+    return reference;
+  });
   const ids = new Map(seasons.map((season, position) => [season.id, position]));
-  const anime = index.map<PackedAnime>((entry) => {
+  const anime = index.map<PackedAnime>((entry, position) => {
     const themes = entry.themes.map<PackedTheme>((theme) => {
       const row: PackedTheme = [
         suffix(theme.id, `${entry.slug}-`), types.indexOf(theme.type), theme.sequence, theme.titleJa,
@@ -45,7 +51,7 @@ export function encodeCatalogSearchChunk(index: CatalogSearchIndex): string {
       return row;
     });
     const row: PackedAnime = [entry.slug, entry.titleJa, entry.titleZhHant ?? null, entry.titleRomaji ?? null,
-      entry.availability, entry.editorialWeekday ?? null, seasonRef(entry.season), entry.seasons.map(seasonRef), themes];
+      entry.availability, entry.editorialWeekday ?? null, defaultSeasonRefs[position]!, entry.seasons.map(seasonRef), themes];
     const derived = animeSearchText(entry);
     if (entry.searchText !== derived) row.push(entry.searchText);
     return row;
@@ -111,10 +117,13 @@ export function decodeCatalogSearchChunk(source: string, entries: number, decode
     if (!["documented", "not_announced", "pending_verification", "not_used"].includes(availability)) throw invalid();
     const weekday = row[5];
     if (weekday !== null && (typeof weekday !== "number" || !Number.isInteger(weekday) || weekday < 0 || weekday > 7)) throw invalid();
+    const seasonId = text(lookupSeason(row[6]).id);
+    const memberships = list(row[7]).map(seasonAt);
+    if (!memberships.some((season) => season.id === seasonId)) throw invalid();
     const anime: CatalogSearchIndex[number] = {
       slug, titleJa, titleZhHant, titleRomaji, availability: availability as CatalogSearchIndex[number]["availability"],
       editorialWeekday: weekday === null ? undefined : weekday as number,
-      season: seasonAt(row[6]), seasons: list(row[7]).map(seasonAt), searchText: "", themes: []
+      seasonId, seasons: memberships, searchText: "", themes: []
     };
     if (row.length === 10) anime.searchText = text(row[9]);
     else {
