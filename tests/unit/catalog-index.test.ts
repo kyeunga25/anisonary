@@ -18,7 +18,7 @@ const fixture = loadCatalogSearchData(new CuratedProvider(), true).then((data) =
 });
 const defaults: PlaylistOptions = { query: "", scope: "all", type: "all", year: "", quarter: "", sort: "newest", videoOnly: false, weekday: "", includeEmpty: true };
 
-it("partitions the reviewed index without changing records, quarterly uses, sorting or song anchors", async () => {
+it("partitions every reviewed record within the compressed search budgets", async () => {
   const { index, chunks, manifest, routes } = await fixture;
   const sources = new Map(chunks.map((chunk) => [`/search-index/${chunk.digest}.json`, chunk.content]));
   const joined = (selected: typeof manifest.chunks) => selected.flatMap((chunk) => decodeCatalogSearchChunk(sources.get(chunk.url)!, chunk.entries, chunk.decodedBytes));
@@ -49,26 +49,40 @@ it("partitions the reviewed index without changing records, quarterly uses, sort
   expect(manifest.decodedBytes).toBe(legacyBytes);
   expect(manifest.bytes).toBeLessThan(legacyBytes);
   expect(packedGzip).toBeLessThan(legacyGzip);
+}, 20_000);
+
+it("preserves global sorting, quarterly uses and song anchors with partitioned search", async () => {
+  const { index, chunks, manifest } = await fixture;
+  const decodedByUrl = new Map(chunks.map((chunk) => [
+    `/search-index/${chunk.digest}.json`,
+    decodeCatalogSearchChunk(chunk.content, chunk.entries, chunk.decodedBytes),
+  ]));
+  const allRecords = manifest.chunks.flatMap((chunk) => decodedByUrl.get(chunk.url)!);
   const links = (data: typeof index, options: PlaylistOptions) => getPlaylistRows(data, options).map((row) => playlistRowHref(row, true));
   for (const sort of ["newest", "oldest", "song", "anime", "artist"] as const) {
-    expect(links(joined(manifest.chunks), { ...defaults, sort })).toEqual(links(index, { ...defaults, sort }));
+    expect(links(allRecords, { ...defaults, sort })).toEqual(links(index, { ...defaults, sort }));
   }
   for (const season of new Set(index.flatMap((anime) => anime.seasons.map((season) => season.id)))) {
     const [year, quarter] = season.split("-") as [string, string];
     const options = { ...defaults, year, quarter };
-    expect(links(joined(selectSearchChunks(manifest, year, quarter)), options), season).toEqual(links(index, options));
+    expect(links(selectSearchChunks(manifest, year, quarter).flatMap((chunk) => decodedByUrl.get(chunk.url)!), options), season).toEqual(links(index, options));
   }
+}, 20_000);
+
+it("changes content-addressed search chunks only where metadata changes", async () => {
+  const { index, chunks, manifest } = await fixture;
+  const originalUrls = new Set(chunks.map((chunk) => `/search-index/${chunk.digest}.json`));
   // Each chunk path depends only on its content, including after a metadata edit.
   const edited = structuredClone(index);
   edited[0]!.titleJa += " revised";
   const updated = buildCatalogSearchAssets(edited);
-  expect(updated.manifest.chunks.some((chunk) => sources.has(chunk.url))).toBe(true);
+  expect(updated.manifest.chunks.some((chunk) => originalUrls.has(chunk.url))).toBe(true);
   expect(updated.manifest.chunks[0]!.url).not.toBe(manifest.chunks[0]!.url);
   const editedDecoded = updated.chunks.flatMap((chunk) => decodeCatalogSearchChunk(chunk.content, chunk.entries, chunk.decodedBytes));
   expect(serializeCatalogSearchIndex(editedDecoded)).toBe(serializeCatalogSearchIndex(edited));
 }, 20_000);
 
-it("conservatively routes every indexed substring and preserves complete multilingual search results", async () => {
+it("conservatively routes every indexed substring", async () => {
   const { index, manifest, chunks, routes } = await fixture;
   const tables = new Map(routes.map((route) => [route.bucket, decodeSearchRoutingBucket(route.content, route, chunks.length)]));
   // Exhaust all 1–4 UTF-16-unit features in every searchable field. Longer
@@ -96,37 +110,46 @@ it("conservatively routes every indexed substring and preserves complete multili
     offset += chunk.entries;
   });
   expect(missing).toBe(0);
+}, 20_000);
+
+const queries = ["KICK BACK", "ＫＩＣＫ　ＢＡＣＫ", "幼女 myth", "米津", "米津玄師", "葬送のフリーレン", "YOASOBI", "アイドル", "a", "開", "opening", "片尾曲", "主題曲", "op ed", "doesnotexistxyz", "\ud83d", "   ", ""];
+
+it.each(queries)("preserves complete multilingual search for %j", async (query) => {
+  const { index, manifest, chunks, routes } = await fixture;
   const sources = new Map([...chunks, ...routes].map((asset) => [`/search-index/${asset.digest}.json`, asset.content]));
   const links = (data: typeof index, options: PlaylistOptions) => getPlaylistRows(data, options).map((row) => playlistRowHref(row, true));
-  const queries = ["KICK BACK", "ＫＩＣＫ　ＢＡＣＫ", "幼女 myth", "米津", "米津玄師", "葬送のフリーレン", "YOASOBI", "アイドル", "a", "開", "opening", "片尾曲", "主題曲", "op ed", "doesnotexistxyz", "\ud83d", "   ", ""];
-  for (const query of queries) {
-    const requested: string[] = [];
-    const loader = createCatalogIndexLoader(JSON.stringify(manifest), async (input) => {
-      requested.push(String(input));
-      return new Response(sources.get(String(input))!, { headers: { "Content-Type": "application/json" } });
-    });
-    const selected = await loader.load("", "", query);
-    expect(requested.filter((path) => routes.some((route) => route.url === path)).length).toBeLessThanOrEqual(4);
-    for (const scope of ["all", "anime", "songs", "creators"] as const) {
-      for (const sort of ["newest", "oldest", "song", "anime", "artist"] as const) {
-        const options = { ...defaults, query, scope, sort };
-        expect(links(selected, options), `${query}/${scope}/${sort}`).toEqual(links(index, options));
-      }
+  const requested: string[] = [];
+  const loader = createCatalogIndexLoader(JSON.stringify(manifest), async (input) => {
+    requested.push(String(input));
+    return new Response(sources.get(String(input))!, { headers: { "Content-Type": "application/json" } });
+  });
+  const selected = await loader.load("", "", query);
+  expect(requested.filter((path) => routes.some((route) => route.url === path)).length).toBeLessThanOrEqual(4);
+  for (const scope of ["all", "anime", "songs", "creators"] as const) {
+    for (const sort of ["newest", "oldest", "song", "anime", "artist"] as const) {
+      const options = { ...defaults, query, scope, sort };
+      expect(links(selected, options), `${query}/${scope}/${sort}`).toEqual(links(index, options));
     }
-    if (query === "KICK BACK") {
-      const dataRequests = requested.filter((path) => manifest.chunks.some((chunk) => chunk.url === path));
-      expect(dataRequests.length).toBeGreaterThan(0);
-      expect(dataRequests.length).toBeLessThan(chunks.length);
-      const compressedBytes = requested.reduce((sum, path) => sum + gzipSync(sources.get(path)!).byteLength, 0);
-      expect(compressedBytes).toBeLessThan(chunks.reduce((sum, chunk) => sum + gzipSync(chunk.content).byteLength, 0));
-      const requests = requested.length;
-      await loader.load("", "", query);
-      expect(requested).toHaveLength(requests);
-      expect(await loader.load("", "")).toEqual(index);
-      expect(new Set(requested).size).toBe(requested.length);
-    }
-    if (query === "doesnotexistxyz") expect(requested.every((path) => routes.some((route) => route.url === path))).toBe(true);
   }
+  if (query === "KICK BACK") {
+    const dataRequests = requested.filter((path) => manifest.chunks.some((chunk) => chunk.url === path));
+    expect(dataRequests.length).toBeGreaterThan(0);
+    expect(dataRequests.length).toBeLessThan(chunks.length);
+    const compressedBytes = requested.reduce((sum, path) => sum + gzipSync(sources.get(path)!).byteLength, 0);
+    expect(compressedBytes).toBeLessThan(chunks.reduce((sum, chunk) => sum + gzipSync(chunk.content).byteLength, 0));
+    const requests = requested.length;
+    await loader.load("", "", query);
+    expect(requested).toHaveLength(requests);
+    expect(await loader.load("", "")).toEqual(index);
+    expect(new Set(requested).size).toBe(requested.length);
+  }
+  if (query === "doesnotexistxyz") expect(requested.every((path) => routes.some((route) => route.url === path))).toBe(true);
+}, 20_000);
+
+it("preserves routed results with combined playlist filters", async () => {
+  const { index, manifest, chunks, routes } = await fixture;
+  const sources = new Map([...chunks, ...routes].map((asset) => [`/search-index/${asset.digest}.json`, asset.content]));
+  const links = (data: typeof index, options: PlaylistOptions) => getPlaylistRows(data, options).map((row) => playlistRowHref(row, true));
   for (const options of [
     { ...defaults, query: "幼女 myth", year: "2017", quarter: "winter", type: "OP" as const },
     { ...defaults, query: "米津", videoOnly: true, scope: "creators" as const, sort: "artist" as const },

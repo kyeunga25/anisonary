@@ -20,6 +20,18 @@ import { kemonoFriendsSeed } from "@/data/curated-seeds/2017/kemono-friends";
 import { handShakersSeed } from "@/data/curated-seeds/2017/hand-shakers";
 import { eldliveSeed } from "@/data/curated-seeds/2017/eldlive";
 import { bangDreamFirstSeed } from "@/data/curated-seeds/2017/bang-dream";
+import { schoolgirlStrikers2017 } from "@/data/curated-seeds/2017/schoolgirl-strikers-animation-channel";
+import { rewriteSecond2017 } from "@/data/curated-seeds/2017/rewrite-2nd-season";
+import { chaosChild2017 } from "@/data/curated-seeds/2017/chaos-child";
+import { seiren2017 } from "@/data/curated-seeds/2017/seiren";
+import { superLoversSecond2017 } from "@/data/curated-seeds/2017/super-lovers-2";
+import { yowamushiPedalNewGeneration2017 } from "@/data/curated-seeds/2017/yowamushi-pedal-new-generation";
+import { idolJihen2017 } from "@/data/curated-seeds/2017/idol-jihen";
+import { onihei2017 } from "@/data/curated-seeds/2017/onihei";
+import { kuzuNoHonkai2017 } from "@/data/curated-seeds/2017/kuzu-no-honkai";
+
+import { kirakiraPrecureALaMode } from "@/data/curated-seeds/2017/kirakira-precure-a-la-mode";
+import { gintamaRakuyouKessenHen } from "@/data/curated-seeds/2017/gintama-rakuyou-kessen-hen";
 
 export const curated2017WinterSeeds: readonly CuratedAnimeSeed[] = [
   maidDragonSeed,
@@ -43,4 +55,15 @@ export const curated2017WinterSeeds: readonly CuratedAnimeSeed[] = [
   handShakersSeed,
   eldliveSeed,
   bangDreamFirstSeed,
+  schoolgirlStrikers2017,
+  rewriteSecond2017,
+  chaosChild2017,
+  seiren2017,
+  superLoversSecond2017,
+  yowamushiPedalNewGeneration2017,
+  idolJihen2017,
+  onihei2017,
+  kuzuNoHonkai2017,
+  kirakiraPrecureALaMode,
+  gintamaRakuyouKessenHen,
 ];

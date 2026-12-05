@@ -49,7 +49,6 @@ import { duelMasters2017 } from "@/data/curated-seeds/2017/duel-masters-2017";
 import { beybladeBurstGod } from "@/data/curated-seeds/2017/beyblade-burst-god";
 import { aikatsuStarsHoshiNoTsubasa } from "@/data/curated-seeds/2017/aikatsu-stars-hoshi-no-tsubasa";
 import { idolTimePripara } from "@/data/curated-seeds/2017/idol-time-pripara";
-import { kirakiraPrecureALaMode } from "@/data/curated-seeds/2017/kirakira-precure-a-la-mode";
 import { osomatsuSan2ndSeason } from "@/data/curated-seeds/2017/osomatsu-san-2nd-season";
 import { mahoutsukaiNoYome } from "@/data/curated-seeds/2017/mahoutsukai-no-yome";
 import { timeBokanGyakushuuNoSanAkunin } from "@/data/curated-seeds/2017/time-bokan-gyakushuu-no-san-akunin";
@@ -58,7 +57,6 @@ export const curated2017FallSeeds: CuratedAnimeSeed[] = [
   mahoutsukaiNoYome,
   timeBokanGyakushuuNoSanAkunin,
   osomatsuSan2ndSeason,
-  kirakiraPrecureALaMode,
   idolTimePripara,
   aikatsuStarsHoshiNoTsubasa,
   beybladeBurstGod,
