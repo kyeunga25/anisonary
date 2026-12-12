@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 從 2016 秋續查標準日本 TV，並依共用來源補既有名冊、逐話、創作及平台缺口。標準 TV 後補短篇 TV、泡麵番、電視特番及詳細欄位。純網播排除，串流先行者另核日本 TV 版。 |
-| 下批位置 | 第 848 批續查 2016 夏日本 TV。集中驗收第 841–847 批，續核《マクロスΔ》跨季用曲及《モブサイコ100》原聲帶。 |
+| 下批位置 | 第 852 批續查 2016 夏日本 TV。核對《B-PROJECT～鼓動＊アンビシャス～》及其他夏季作品。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 執行中。正式站已驗收到第 840 批。本機第 847 批通過驗收，累積 107 個不同用途 ID 的實質更新，尚未發布。 |
-| 接續位置 | 已驗收正式基線為 `a855c5a9cb493370a2a358b3a9a2aee3bf274e85`／[batch840-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch840-japanese-tv)。本機第 840 批 `76f2fc05`，同步主分支 `62c3332b`。 |
-| 發布提交 | [PR #342](https://github.com/kyeunga25/anisonary/pull/342) 固定候選 `9a6edc45`，Workers 預覽 `75a1b240`。[main CI](https://github.com/kyeunga25/anisonary/actions/runs/48953993082) 及正式版 `cc858a91` 驗收通過。 |
+| 執行狀態 | 執行中。正式站已驗收到第 847 批。本機第 851 批通過驗收，累積 107 個不同用途 ID 的實質更新，尚未發布。 |
+| 接續位置 | 已驗收正式基線為 `1f8935d65f57adda4fd02cf5cfedfac96a961df1`／[batch847-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch847-japanese-tv)。本機第 847 批 `a2a7aa2e`，同步主分支 `8a59d091`。 |
+| 發布提交 | [PR #343](https://github.com/kyeunga25/anisonary/pull/343) 固定候選 `b4a307f2`，Workers 預覽 `e8c538a3`。[main CI](https://github.com/kyeunga25/anisonary/actions/runs/48959831142) 及正式版 `bc86e12a` 驗收通過。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -21691,3 +21691,34 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 前批 `87a46589` 備份逐檔吻合。新增 3 部、10 個用途、8 個歌曲 ID、25 個音源、17 個發行品、9 個影片 ID、58 個平台網址。`verify:batch` 通過 51 項測試、2,656 頁及公開邊界檢查。另驗 3 部 HTML、API、搜尋、10 個錨點、2 季手機鍵盤及無 JavaScript 導覽。對照正式版新增 89、更新 18 個不同用途，無撤回。45 季入口及 107 項變動逐項核對，尚未發布。
 
 - 發布前覆核補記。初稿 `fa561cfa` 備份逐檔吻合，後續修訂另行驗證。《一人之下》依[分話表](https://www.mau2.com/anime/hitorinosita)補第 1–12 話。《ももくり》[第 13 回](https://www.mau2.com/anime/momokuri)另見兩首並列，保留有交叉依據的片尾用途，第二首待首播畫面或曲報釐清。修訂後重跑 `verify:batch`、搜尋及頁面驗證，實質變動仍為 107 個不同用途。
+
+## 第 841–847 批正式驗收｜2026-12-12
+
+- 對照 [第 840 批](https://github.com/kyeunga25/anisonary/releases/tag/batch840-japanese-tv) 新增 9 部作品、89 個用途，更新 18 個既有用途，無撤回。本機提交依次為 `4169457f`、`fe56b9b0`、`6cd440a0`、`6e6bdeb3`、`25a26086`、`87a46589`、`fa561cfa`、`a2a7aa2e`。現有 2,546 部、9,153 個用途。45 季有公開頁面，各季名冊完整度另計。
+- 本機 `verify:full` 通過 51 項單元測試、9 項 E2E、依賴稽核及 Workers 乾跑。[固定候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/48959097086) 與 [主分支 CI](https://github.com/kyeunga25/anisonary/actions/runs/48959831142) 皆通過，下載產物核對摘要，兩次建置各 5,360 檔與本機逐檔一致。
+- Workers 預覽 `e8c538a3` 與正式版 `bc86e12a` 分別比對 290 個路徑、404 回應、安全標頭及搜尋索引。兩個環境分別實測 13 部作品、136 個歌曲錨點、16 季手機鍵盤及無 JavaScript 導覽。正式版來源為 main `1f8935d6`，承接 100% 流量。正式 API 驗收通過，核對 45 季入口及 107 個變動用途。已發布 [第 847 批](https://github.com/kyeunga25/anisonary/releases/tag/batch847-japanese-tv)。
+
+## 第 848 批｜2016 夏日本 TV、マクロスΔ 跨季用曲
+
+- `curated-20680`（`macross-delta`）增 `op-1…2、ed-1…10、in-1…30`。依[放送公告](https://macross.jp/contents/749921)及[逐話記錄](https://www.mau2.com/anime/macrossdelta)區分春第 1–13、夏第 14–26 話。第 1、11 話的插曲連片尾，各以片尾列一次，其他話的劇中用途另列。第 10 話〈AXIA〉分話表同列插曲與片尾，共用歌曲。第 13 話無片頭及片尾，第 26 話片尾未另推定獨立插曲。第 19 話六首歷代曲依[當話記錄](https://www.mau2.com/anime/macrossdelta/ep/19)列出。第 25 話器樂版無演唱，歌詞欄不填，與飯島真理演唱版共用歌曲 ID。
+- 兩輪比對後第 1、4 話風之歌曲名及第 13、18 話對應有分歧，第 20 話〈AXIA〉掛字和〈GIRAFFE BLUES〉實唱記錄亦不一致，待首播畫面或正式曲報。第 19 話〈マクロス〉器樂編曲及〈愛は流れる〉編曲待核。香港 Apple Music 將專輯第 10 曲標 TV size，與[原聲帶第 30 曲](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60426.html)時長不同，保留連結並分開錄音。[10 月 29 日公告的 11 月完整 MV](https://www.jvcmusic.co.jp/-/News/A025373/84.html)列截止後差異，不計本批影片。
+- 第 847 批正式驗收記錄 `775373a7` 備份逐檔吻合。新增 1 部、42 個用途、34 個歌曲 ID、62 個音源、15 個發行品、18 個影片 ID、106 個平台網址。`verify:batch` 通過 51 項測試、2,657 頁及公開邊界檢查。另驗 HTML、API、搜尋、42 個歌曲錨點、2 季手機鍵盤及無 JavaScript 導覽。對照正式版新增 42 個不同用途，尚未發布。
+
+## 第 849 批｜2016 夏日本 TV、ダンガンロンパ３ 及 Rewrite
+
+- `curated-21509`（`danganronpa-3-mirai-hen`）增 `op-1、ed-1`。第 6 話無片尾，第 11–12 話無片頭，〈DEAD OR LIE〉依[延期公告](https://columbia.jp/artist-info/trustrick/info/49231.html)記 8 月 17 日。待第 5 話片尾長度及演唱版核對。
+- `curated-21825`（`danganronpa-3-zetsubou-hen`）增 `op-1、ed-1、in-1`。第 3、7 話無片尾，第 7 話〈翼をください〉待核角色音源，第 11 話無片頭。〈残桜 -zanka-〉僅核到唱片曲位，未列插曲。依[官方分篇](https://www.nbcuni.co.jp/anime/danganronpa3/story/hope/01.html)和[逐話表](https://www.mau2.com/anime/danganronpa3-2)把收尾特番 `curated-97672`（`danganronpa-3-kibou-hen`）獨立列 `ed-1`。片頭待原播畫面釐清。
+- `curated-21382`（`rewrite`）增 `op-1…2、ed-1…7、in-1`。首話片尾與第一首片頭沿用第二期第 24 話 `rewrite-philosophyz-song`。第 7 話片頭以[逐話記錄](https://www.mau2.com/anime/rewrite)及[分話表](https://cal.syoboi.jp/tid/4225)為準，第 8 話〈ささやかなはじまり〉為插曲。遊戲與[動畫原聲帶](https://key.visualarts.gr.jp/event/ksl_release_party_2017/)分列，〈サンブライト〉排除同名背景音樂。
+- 前批 `27210f61` 備份逐檔吻合。新增 4 部、16 個用途，涉及 14 首歌、33 個音源、21 個發行品、13 個影片 ID。淨增 13 個歌曲 ID、30 個音源、14 個發行品、91 個平台網址。共用 3 個音源、7 個發行品無欄位衝突。`verify:batch` 通過 51 項測試、2,661 頁及公開邊界檢查。另驗 4 部 HTML、API、搜尋、16 個錨點、手機鍵盤及無 JavaScript 導覽。對照正式版新增 58 個不同用途，尚未發布。
+
+## 第 850 批｜2016 夏日本 TV、ラブライブ！サンシャイン!! 第一期
+
+- `curated-21584`（`love-live-sunshine`）增 `op-1、ed-1…9、in-1…9`。依[サンライズ](https://www.sunrise-inc.co.jp/work/detail.php?cid=378)、[原聲帶](https://www.sunrise-music.co.jp/list/detail.php?id=180)及[逐話表](https://www.mau2.com/anime/lovelive-3)分列片尾曲九組演唱。第 1、9、13 話收尾列插曲，片頭沿用第二期終回的 `aqours-aozora-jumping-heart-song`。
+- 第 2 話彈唱版按[錄音署名](https://www.youtube.com/watch?v=4H5rv9f0Vcg)記加藤達也編曲。第 1 話 μ’s 及第 7 話 Saint Snow 片段待原播音軌確認。合輯初回盤採[更正品番](https://www.lovelive-anime.jp/uranohoshi/news41.php?offset=70)，單曲、合輯與電視尺寸分列，平台以曲位為準。
+- 前批 `3fa1692e` 備份逐檔吻合。新增 1 部、19 個用途，涉及 11 首歌、36 個音源、15 個發行品、10 個影片 ID。淨增 10 個歌曲 ID、34 個音源、7 個發行品、85 個平台網址。共用 2 個音源、8 個發行品無欄位衝突。`verify:batch` 通過 51 項測試、2,662 頁及公開邊界檢查。另驗 HTML、API、搜尋、19 個錨點、手機鍵盤及無 JavaScript 導覽。對照正式版新增 77 個不同用途，尚未發布。
+
+## 第 851 批｜2016 夏日本 TV、ツキウタ。 THE ANIMATION
+
+- `curated-20950`（`tsukiuta-the-animation`）增 `op-1…2、ed-1…13、in-1…15`。依[主題歌 CD](https://tsukiani.com/1st/product/tkut-0124/)、[逐話表](https://cal.syoboi.jp/tid/4232)及[演出記錄](https://www.mau2.com/anime/tukiuta)，前兩話為插曲，第 3 話起輪替片頭。第 13 話兩首主題曲及十二首獨唱作插曲，沿用歌曲 ID。〈ツキノウタ。〉按[終回官網](https://tsukiani.com/1st/story/story13/)列為片尾，註明劇中演出。
+- [第 9 話](https://tsukiani.com/1st/story/story09/)與[第 4 卷](https://tsukiani.com/1st/product/tkam-0007/)署名有別，〈sol～Happy!Phew!～〉依特典 CD 及[白望月](https://tsukiani.com/1st/product/tkut-0221/)分列鳥居羊作詞、うたたP 作曲。班級合唱待正版掛字確認曲名、演唱及編曲後補入。第 3 話體操曲的香港供應、終回各曲剪輯及部分編曲待查。
+- 前批 `81181620` 備份逐檔吻合。新增 1 部、30 個用途、16 首歌、19 個音源、19 個發行品、2 個影片 ID 及 35 個平台網址。`verify:batch` 通過 51 項測試、2,663 頁及公開邊界檢查。另驗 HTML、API、搜尋、30 個錨點、手機鍵盤及無 JavaScript 導覽。對照第 847 批正式版新增 7 部、107 個不同用途，無修改或撤回。待集中發布。
