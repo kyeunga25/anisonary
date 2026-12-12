@@ -1,6 +1,7 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2016SpringThemeVideos: CuratedThemeVideoOverrideMap = {
+  "21643:OP:1": [{"youtubeVideoId": "vd3YbFcADlc", "title": "The Super Ball｜トモダチメートル", "channelName": "TOKUMAJAPAN", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "20680:OP:1": [{"youtubeVideoId": "qHSihFKF5UE", "title": "一度だけの恋なら", "channelName": "Walkure - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "20680:OP:2": [{"youtubeVideoId": "Hq4ghNWHnTw", "title": "絶対零度θノヴァティック", "channelName": "Walkure - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "la_ZPeM16ok", "title": "絶対零度θノヴァティック", "channelName": "Walkure - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "20680:ED:2": [{"youtubeVideoId": "JDyCLlVi_64", "title": "ルンがピカッと光ったら", "channelName": "Walkure - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "mfcVHq_D5Yw", "title": "ルンがピカッと光ったら（Last Mission Live Ver.）", "channelName": "Walkure - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],

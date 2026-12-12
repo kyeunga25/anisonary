@@ -1,3 +1,4 @@
+import { anime21643 } from "@/data/curated-seeds/2016/fukigen-na-mononokean";
 import { anime20680 } from "@/data/curated-seeds/2016/macross-delta";
 import { anime21394 } from "@/data/curated-seeds/2016/magi-sinbad-no-bouken";
 import { anime21516 } from "@/data/curated-seeds/2016/kuromukuro";
@@ -29,4 +30,5 @@ export const curated2016SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21516,
   anime21394,
   anime20680,
+  anime21643,
 ];
