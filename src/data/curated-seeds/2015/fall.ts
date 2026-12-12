@@ -1,3 +1,10 @@
+import { anime21342 } from "@/data/curated-seeds/2015/brave-beats";
+import { anime21218 } from "@/data/curated-seeds/2015/utawarerumono-itsuwari-no-kamen";
+import { anime20906 } from "@/data/curated-seeds/2015/lupin-iii-part-iv";
+import { anime21286 } from "@/data/curated-seeds/2015/kindaichi-shounen-no-jikenbo-r-2";
+import { anime20992 } from "@/data/curated-seeds/2015/haikyuu-2nd-season";
+import { anime20881 } from "@/data/curated-seeds/2015/heavy-object";
+import { anime21261 } from "@/data/curated-seeds/2015/osomatsu-san";
 import { anime21268 } from "@/data/curated-seeds/2015/kidou-senshi-gundam-tekketsu-no-orphans";
 import { anime21277 } from "@/data/curated-seeds/2015/garo-guren-no-tsuki";
 import { anime21345 } from "@/data/curated-seeds/2015/cardfight-vanguard-g-girs-crisis-hen";
@@ -19,4 +26,11 @@ export const curated2015FallSeeds: readonly CuratedAnimeSeed[] = [
   anime21345,
   anime21277,
   anime21268,
+  anime21261,
+  anime20881,
+  anime20992,
+  anime21286,
+  anime20906,
+  anime21218,
+  anime21342,
 ];
