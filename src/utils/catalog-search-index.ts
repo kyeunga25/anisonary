@@ -22,23 +22,30 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
     seasonId: season.id,
     seasons,
     searchText: compactSearchText(normalizeCatalogSearchText(seasons.map((membership) => buildAnimeSearchText(anime, membership)).join(" "))),
-    themes: anime.themes.map((theme) => ({
-      id: theme.id,
-      ...(theme.seasonIds ? { seasonIds: theme.seasonIds } : {}),
-      type: theme.type,
-      sequence: theme.sequence,
-      titleJa: theme.titleJa,
-      artistDisplayName: theme.artistDisplayName,
-      hasOfficialVideo: theme.videos.length > 0 || theme.links.some((link) => (
-        link.platform === "YouTube" && link.linkType === "direct_track"
-        && theme.evidence?.some((evidence) => evidence.target === "link" && evidence.targetId === link.url
-          && evidence.sourceUrls.some((url) => theme.sources.some((source) => source.url === url && source.role === "first_party")))
-      )),
-      credits: theme.credits.filter((credit) => credit.role !== "vocals").map((credit) => `${creditRoleLabel(credit.role)}：${credit.name}`).join(" · "),
-      searchText: compactSearchText(buildThemeSearchText(theme)),
-      titleSearchText: compactSearchText(normalizeCatalogSearchText([theme.titleJa, theme.titleZhHant, theme.titleRomaji, theme.usageLabel, theme.versionLabel, ...(theme.recordings ?? []).map((recording) => recording.title), ...(theme.releases ?? []).map((release) => release.title)].filter(Boolean).join(" "))),
-      creatorSearchText: compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" ")))
-    }))
+    themes: anime.themes.map((theme) => {
+      const titleSearchText = compactSearchText(normalizeCatalogSearchText([theme.titleJa, theme.titleZhHant, theme.titleRomaji, theme.usageLabel, theme.versionLabel, ...(theme.recordings ?? []).map((recording) => recording.title), ...(theme.releases ?? []).map((release) => release.title)].filter(Boolean).join(" ")));
+      // The global scope also searches titleSearchText. Store only words not
+      // already covered there, including artist names and catalogue numbers.
+      const searchText = compactSearchText(buildThemeSearchText(theme))
+        .split(" ").filter((word) => !titleSearchText.includes(word)).join(" ");
+      return {
+        id: theme.id,
+        ...(theme.seasonIds ? { seasonIds: theme.seasonIds } : {}),
+        type: theme.type,
+        sequence: theme.sequence,
+        titleJa: theme.titleJa,
+        artistDisplayName: theme.artistDisplayName,
+        hasOfficialVideo: theme.videos.length > 0 || theme.links.some((link) => (
+          link.platform === "YouTube" && link.linkType === "direct_track"
+          && theme.evidence?.some((evidence) => evidence.target === "link" && evidence.targetId === link.url
+            && evidence.sourceUrls.some((url) => theme.sources.some((source) => source.url === url && source.role === "first_party")))
+        )),
+        credits: theme.credits.filter((credit) => credit.role !== "vocals").map((credit) => `${creditRoleLabel(credit.role)}：${credit.name}`).join(" · "),
+        searchText,
+        titleSearchText,
+        creatorSearchText: compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" ")))
+      };
+    })
   }));
 }
 
@@ -56,6 +63,10 @@ export function serializeCatalogSearchIndex(index: CatalogSearchIndex): string {
     throw new Error("Catalogue search index byte limit exceeded");
   }
   return serialized;
+}
+
+export function allThemeSearchText(theme: CatalogSearchIndex[number]["themes"][number]): string {
+  return `${theme.titleSearchText} ${theme.searchText}`;
 }
 
 export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchOptions) {
@@ -78,7 +89,7 @@ export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchO
       if (options.scope === "anime") return animeMatches;
       if (options.scope === "songs") return matchesCatalogSearchTokens(theme.titleSearchText, tokens);
       if (options.scope === "creators") return matchesCatalogSearchTokens(theme.creatorSearchText, tokens);
-      return animeMatches || matchesCatalogSearchTokens(`${anime.searchText} ${theme.searchText}`, tokens);
+      return animeMatches || matchesCatalogSearchTokens(`${anime.searchText} ${allThemeSearchText(theme)}`, tokens);
     });
     const includeEmpty = options.type === "all" && (options.scope === "all" || options.scope === "anime") && animeMatches;
     return themes.length || includeEmpty ? [{ anime, themes, season: membership }] : [];

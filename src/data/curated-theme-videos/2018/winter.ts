@@ -1,6 +1,12 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2018WinterThemeVideos = {
+  "21175:OP:1": [{"youtubeVideoId": "uO5TYG4BBOk", "title": "吉井和哉｜超絶☆ダイナミック!", "channelName": "日本コロムビア 公式YouTubeチャンネル", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21175:ED:3": [{"youtubeVideoId": "ZQkCktP8TS8", "title": "LACCO TOWER｜薄紅", "channelName": "LACCO TOWER OFFICIAL", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21175:ED:4": [{"youtubeVideoId": "9qw5ghJZgTs", "title": "Czecho No Republic｜Forever Dreaming", "channelName": "日本コロムビア 公式YouTubeチャンネル", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21175:ED:5": [{"youtubeVideoId": "rBmy32Aq-9A", "title": "ばってん少女隊｜よかよかダンス（スペシャルVer.）", "channelName": "Victor Entertainment", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21175:ED:6": [{"youtubeVideoId": "xW8YZm9wPOY", "title": "アルカラ｜炒飯MUSIC（Short Ver.）", "channelName": "Victor Entertainment", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21175:ED:7": [{"youtubeVideoId": "I0hXq6vFPyU", "title": "ザ・コレクターズ｜悪の天使と正義の悪魔", "channelName": "日本コロムビア 公式YouTubeチャンネル", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "100620:OP:1": [{"youtubeVideoId": "gNZNdc5UbTE", "type": "music_video", "title": "BOYS AND MEN - 「進化理論」MV", "channelName": "BOYSANDMENVEVO", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "100620:IN:1": [{"youtubeVideoId": "CWuSnqVDclI", "type": "other", "title": "「新幹線変形ロボ シンカリオン」テーマソング「チェンジ！シンカリオン」", "channelName": "ShoProアニメチャンネル", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "100661:OP:1": [{"youtubeVideoId": "s6spbJ-OnEw", "type": "other", "title": "【ＨＵＧっと！プリキュア】オープニング主題歌 「We can！！HUGっと！プリキュア」", "channelName": "プリキュア公式YouTubeチャンネル", "officialStatus": "official", "embedAvailability": "unknown", "embeddable": false}],

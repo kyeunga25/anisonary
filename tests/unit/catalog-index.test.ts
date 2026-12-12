@@ -176,7 +176,10 @@ it("routes literal overrides, empty works and UTF-16 substrings without losing c
   const { manifest, chunks, routes } = buildCatalogSearchAssets(original);
   const sources = new Map([...chunks, ...routes].map((asset) => [`/search-index/${asset.digest}.json`, asset.content]));
   expect(chunks).toHaveLength(2);
-  for (const query of ["界😀", "😀", "\ud83d", "境界 mixedneedle", "完整歌名", "創作者", "empty-work", "i̇stanbul"]) {
+  const combined = { ...defaults, query: "境界 完整歌名 mixedneedle" };
+  expect(getPlaylistRows(original, combined).map((row) => row.theme?.id)).toEqual([first.themes[0]!.id]);
+  expect(getPlaylistRows(original, { ...combined, scope: "songs" })).toEqual([]);
+  for (const query of [combined.query, "界😀", "😀", "\ud83d", "境界 mixedneedle", "完整歌名", "創作者", "empty-work", "i̇stanbul"]) {
     const loader = createCatalogIndexLoader(JSON.stringify(manifest), async (input) => new Response(sources.get(String(input))!, { headers: { "Content-Type": "application/json" } }));
     const selected = await loader.load("", "", query);
     for (const scope of ["all", "anime", "songs", "creators"] as const) {

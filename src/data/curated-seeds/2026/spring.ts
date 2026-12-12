@@ -12855,23 +12855,41 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "2019-spring",
     "2019-summer",
     "2019-fall",
-    "2018-summer"
+    "2018-summer",
+    "2016-winter",
+    "2016-spring",
+    "2016-summer",
+    "2016-fall",
+    "2017-winter",
+    "2017-spring",
+    "2017-summer",
+    "2017-fall",
+    "2018-winter",
+    "2018-spring"
   ],
   "verifiedAt": "2026-10-19",
-  "metadataVerifiedAt": "2026-11-20",
+  "metadataVerifiedAt": "2026-12-12",
   "startDate": "1999-10-20",
   "titleJa": "ONE PIECE",
   "titleRomaji": "ONE PIECE",
   "editorialWeekday": 7,
   "broadcastTimeJst": "23:15",
-  "broadcastLabel": "TV系列1999年首播；2018至2019年富士電視台一般時段為週日09:30 JST。2017年10月1日換曲特集09:00開播。エルバフ編2026/4/5起為週日23:15 JST。",
+  "broadcastLabel": "東映アニメーション製作動畫。日本 TV 1999 年首播，2016–2019 年富士電視台一般時段為週日 09:30 JST。2017 年 10 月 1 日換曲特集 09:00 開播。エルバフ編 2026/4/5 起為週日 23:15 JST。",
   "status": "airing",
   "anilistUrl": "https://anilist.co/anime/21",
   "sourceReferenceUrls": [
     "https://entamedata.com/2020/10/26/%E3%82%A2%E3%83%8B%E3%83%A1one-piece%E2%80%A5%E6%AD%B4%E4%BB%A3%E3%81%AE%E4%B8%BB%E9%A1%8C%E6%AD%8C%E3%81%A3%E3%81%A6%EF%BC%9F-1999%E5%B9%B4%EF%BD%9E%E7%8F%BE%E5%9C%A8/",
     "https://one-piece.com/anime/o4761/index.html",
     "https://one-piece.com/anime/index.html?category=&page=36&sort=asc",
-    "https://one-piece.com/news/o20180824_7777/index.html"
+    "https://one-piece.com/news/o20180824_7777/index.html",
+    "https://www.toei-anim.co.jp/tv/onep/episode/list/",
+    "https://one-piece.com/news/o20160606_3853/index.html",
+    "https://one-piece.com/news/o20170930_6183/index.html",
+    "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+    "https://one-piece.com/anime/index.html?category=&page=14&sort=desc",
+    "https://one-piece.com/anime/index.html?category=&page=15&sort=desc",
+    "https://one-piece.com/anime/index.html?category=&page=16&sort=desc",
+    "https://one-piece.com/anime/index.html?category=&page=17&sort=desc"
   ],
   "metadataSources": [
     {
@@ -12922,6 +12940,62 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "role": "first_party",
       "language": "ja",
       "verifiedAt": "2026-11-20"
+    },
+    {
+      "url": "https://www.toei-anim.co.jp/tv/onep/episode/list/",
+      "label": "東映アニメーション｜日本 TV 逐話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://one-piece.com/news/o20160606_3853/index.html",
+      "label": "ONE PIECE.com｜富士台、東映及 6 月 26 日換曲",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://one-piece.com/news/o20170930_6183/index.html",
+      "label": "ONE PIECE.com｜10 月 1 日一小時特別編成",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+      "label": "Hello Music｜主題曲、插曲與演出名義",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://one-piece.com/anime/index.html?category=&page=14&sort=desc",
+      "label": "ONE PIECE.com｜電視播映紀錄 14",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://one-piece.com/anime/index.html?category=&page=15&sort=desc",
+      "label": "ONE PIECE.com｜電視播映紀錄 15",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://one-piece.com/anime/index.html?category=&page=16&sort=desc",
+      "label": "ONE PIECE.com｜電視播映紀錄 16",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://one-piece.com/anime/index.html?category=&page=17&sort=desc",
+      "label": "ONE PIECE.com｜電視播映紀錄 17",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
     }
   ],
   "themes": [
@@ -15405,9 +15479,12 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "Hope",
       "artistDisplayName": "安室奈美恵",
       "seasonIds": [
+        "2017-fall",
+        "2018-winter",
+        "2018-spring",
         "2018-summer"
       ],
-      "usageLabel": "日本TV第807–855話片頭（2017年10月1日至2018年9月30日）。2018夏為第843–855話，通常週日09:30 JST。首播換曲日在09:00一小時特別編成。",
+      "usageLabel": "日本 TV 第 807–855 話片頭。2017 年 10 月 1 日第 807、808 話合播起，秋季至第 819 話。2018 冬第 820–829 話、春第 830–842 話、夏第 843–855 話。",
       "credits": [
         {
           "role": "vocals",
@@ -15450,7 +15527,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "name": "TomoLow"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -15543,6 +15620,27 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://one-piece.com/news/o20170930_6183/index.html",
+          "label": "ONE PIECE.com｜10 月 1 日一小時特別編成",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-19",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -15807,6 +15905,19 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "one-piece-op-20-song-vocal"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20170930_6183/index.html",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+            "https://www.mau2.com/anime/onepiece-19"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-20"
         }
       ],
       "recordings": [
@@ -17484,8 +17595,3989 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "checkedAt": "2026-11-19"
         }
       ]
+    },
+    {
+      "id": "one-piece-op-18",
+      "songId": "one-piece-op-18-song",
+      "type": "OP",
+      "sequence": 18,
+      "titleJa": "Hard Knock Days",
+      "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring"
+      ],
+      "usageLabel": "日本 TV 第 687–746 話片頭。2016 冬第 725–734 話，春第 735–746 話。",
+      "credits": [
+        {
+          "name": "GENERATIONS from EXILE TRIBE",
+          "role": "vocals"
+        },
+        {
+          "name": "Shoko Fujibayashi",
+          "role": "lyrics"
+        },
+        {
+          "name": "HIKARI",
+          "role": "composition"
+        },
+        {
+          "name": "Stephan Elfgren",
+          "role": "composition"
+        },
+        {
+          "name": "Stephan Elfgren",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20150330_2145/index.html",
+          "label": "ONE PIECE.com｜Hard Knock Days 起用",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1016297",
+          "label": "avex｜20 週年精選",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://one-piece.com/news/o20160606_3853/index.html",
+          "label": "ONE PIECE.com｜富士台、東映及 6 月 26 日換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-17",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index",
+          "label": "EXILE TRIBE｜單曲版別與伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/191453/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/wanpiisu-anison/",
+          "label": "アニソンライブラリー｜主題曲及插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1024336457",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1024336462",
+          "label": "Apple Music HK｜香港｜伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/981507390",
+          "label": "Apple Music HK｜香港｜アニメOP Version",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1036061940",
+          "label": "Apple Music HK｜香港｜English Version",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6eHuPYOJ2ZE",
+          "label": "avex｜Hard Knock Days（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20150330_2145/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20150330_2145/index.html",
+            "https://one-piece.com/news/o20160606_3853/index.html",
+            "https://www.mau2.com/anime/onepiece-17",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index",
+            "https://www.uta-net.com/song/191453/",
+            "https://japan-anime-song.com/wanpiisu-anison/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "rzcd-59950-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "rzcd-59951"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "rzc1-59952"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-12394-12396"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-12391-12393-b"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1024336457"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1024336457"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1024336462"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1024336462"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/981507390"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/981507390"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/981507390"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1036061940"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1036061940"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1036061940"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-english"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=6eHuPYOJ2ZE"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "6eHuPYOJ2ZE"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1024336457",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1024336462",
+          "label": "香港｜伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/981507390",
+          "label": "香港｜アニメOP Version",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1036061940",
+          "label": "香港｜English Version",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-english"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "one-piece-op-18-song-single",
+          "title": "Hard Knock Days",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-op-18-song-instrumental",
+          "title": "Hard Knock Days（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-op-18-song-tv",
+          "title": "Hard Knock Days（アニメOP Version）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "one-piece-op-18-song-english",
+          "title": "Hard Knock Days（English Version）",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "rzcd-59950-b",
+          "title": "Hard Knock Days",
+          "type": "single",
+          "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-18-song-single"
+            },
+            {
+              "title": "Hard Knock Days（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "one-piece-op-18-song-instrumental"
+            }
+          ],
+          "catalogNumber": "RZCD-59950/B",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "rzcd-59951",
+          "title": "Hard Knock Days",
+          "type": "single",
+          "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-18-song-single"
+            },
+            {
+              "title": "Hard Knock Days（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "one-piece-op-18-song-instrumental"
+            }
+          ],
+          "catalogNumber": "RZCD-59951",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "rzc1-59952",
+          "title": "Hard Knock Days",
+          "type": "single",
+          "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-18-song-single"
+            },
+            {
+              "title": "Hard Knock Days（Instrumental）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "one-piece-op-18-song-instrumental"
+            }
+          ],
+          "catalogNumber": "RZC1-59952",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "eyca-12394-12396",
+          "title": "ONE PIECE 20th Anniversary BEST ALBUM",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-03-27",
+            "precision": "day"
+          },
+          "edition": "日本通常3CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 2,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "EYCA-12394-12396"
+        },
+        {
+          "id": "eyca-12391-12393-b",
+          "title": "ONE PIECE 20th Anniversary BEST ALBUM",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-03-27",
+            "precision": "day"
+          },
+          "edition": "日本初回限定3CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 2,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "EYCA-12391-12393-B"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "第 687–724 話等早期編成待接入。",
+          "resumeWhen": "補 2015 季度時查早期首播、插曲例外及各版授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "use_quarters"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-3",
+      "songId": "one-piece-op-18-song",
+      "type": "IN",
+      "sequence": 3,
+      "titleJa": "Hard Knock Days",
+      "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+      "seasonIds": [
+        "2016-spring"
+      ],
+      "usageLabel": "第 745 話劇中回用片頭曲。",
+      "credits": [
+        {
+          "name": "GENERATIONS from EXILE TRIBE",
+          "role": "vocals"
+        },
+        {
+          "name": "Shoko Fujibayashi",
+          "role": "lyrics"
+        },
+        {
+          "name": "HIKARI",
+          "role": "composition"
+        },
+        {
+          "name": "Stephan Elfgren",
+          "role": "composition"
+        },
+        {
+          "name": "Stephan Elfgren",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20150330_2145/index.html",
+          "label": "ONE PIECE.com｜Hard Knock Days 起用",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1016297",
+          "label": "avex｜20 週年精選",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://one-piece.com/news/o20160606_3853/index.html",
+          "label": "ONE PIECE.com｜富士台、東映及 6 月 26 日換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-17",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index",
+          "label": "EXILE TRIBE｜單曲版別與伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/191453/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/wanpiisu-anison/",
+          "label": "アニソンライブラリー｜主題曲及插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1024336457",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1024336462",
+          "label": "Apple Music HK｜香港｜伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/981507390",
+          "label": "Apple Music HK｜香港｜アニメOP Version",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1036061940",
+          "label": "Apple Music HK｜香港｜English Version",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6eHuPYOJ2ZE",
+          "label": "avex｜Hard Knock Days（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/onep/episode/list/",
+          "label": "東映アニメーション｜日本 TV 逐話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-17/ep/745",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20150330_2145/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index",
+            "https://www.uta-net.com/song/191453/",
+            "https://japan-anime-song.com/wanpiisu-anison/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "rzcd-59950-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "rzcd-59951"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "rzc1-59952"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-12394-12396"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-12391-12393-b"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1024336457"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1024336457"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1024336462"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1024336462"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/981507390"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/981507390"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/981507390"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1036061940"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1036061940"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1036061940"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-18-song-english"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/onep/episode/list/",
+            "https://www.mau2.com/anime/onepiece-17/ep/745",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-3"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1024336457",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1024336462",
+          "label": "香港｜伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/981507390",
+          "label": "香港｜アニメOP Version",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1036061940",
+          "label": "香港｜English Version",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-18-song-english"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "one-piece-op-18-song-single",
+          "title": "Hard Knock Days",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-op-18-song-instrumental",
+          "title": "Hard Knock Days（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-op-18-song-tv",
+          "title": "Hard Knock Days（アニメOP Version）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "one-piece-op-18-song-english",
+          "title": "Hard Knock Days（English Version）",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "rzcd-59950-b",
+          "title": "Hard Knock Days",
+          "type": "single",
+          "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-18-song-single"
+            },
+            {
+              "title": "Hard Knock Days（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "one-piece-op-18-song-instrumental"
+            }
+          ],
+          "catalogNumber": "RZCD-59950/B",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "rzcd-59951",
+          "title": "Hard Knock Days",
+          "type": "single",
+          "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-18-song-single"
+            },
+            {
+              "title": "Hard Knock Days（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "one-piece-op-18-song-instrumental"
+            }
+          ],
+          "catalogNumber": "RZCD-59951",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "rzc1-59952",
+          "title": "Hard Knock Days",
+          "type": "single",
+          "artistDisplayName": "GENERATIONS from EXILE TRIBE",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-18-song-single"
+            },
+            {
+              "title": "Hard Knock Days（Instrumental）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "one-piece-op-18-song-instrumental"
+            }
+          ],
+          "catalogNumber": "RZC1-59952",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "eyca-12394-12396",
+          "title": "ONE PIECE 20th Anniversary BEST ALBUM",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-03-27",
+            "precision": "day"
+          },
+          "edition": "日本通常3CD",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 2,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "EYCA-12394-12396"
+        },
+        {
+          "id": "eyca-12391-12393-b",
+          "title": "ONE PIECE 20th Anniversary BEST ALBUM",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-03-27",
+            "precision": "day"
+          },
+          "edition": "日本初回限定3CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "Hard Knock Days",
+              "disc": 2,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "EYCA-12391-12393-B"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "第 745 話插曲位置依逐話紀錄。",
+          "resumeWhen": "取得日本原播及授權片段時核實剪輯。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-op-19",
+      "songId": "one-piece-op-19-song",
+      "type": "OP",
+      "sequence": 19,
+      "titleJa": "ウィーキャン！",
+      "artistDisplayName": "氣志團ときただにひろし",
+      "seasonIds": [
+        "2016-spring",
+        "2016-summer",
+        "2016-fall",
+        "2017-winter",
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "第 747–806 話片頭。2016 年 6 月 26 日銀礦篇開始，同年夏秋續播，至 2017 年 9 月 24 日。",
+      "credits": [
+        {
+          "name": "氣志團",
+          "role": "vocals"
+        },
+        {
+          "name": "きただにひろし",
+          "role": "vocals"
+        },
+        {
+          "name": "綾小路翔",
+          "role": "lyrics"
+        },
+        {
+          "name": "西園寺瞳",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20160606_3853/index.html",
+          "label": "ONE PIECE.com｜富士台、東映及 6 月 26 日換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1016297",
+          "label": "avex｜20 週年精選",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://one-piece.com/news/o20170930_6183/index.html",
+          "label": "ONE PIECE.com｜10 月 1 日一小時特別編成",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-18",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230",
+          "label": "avex｜單曲及三種卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://tower.jp/item/4290793",
+          "label": "Tower Records｜單曲版別",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1134405773",
+          "label": "Apple Music HK｜香港｜配信",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1142089901",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1142089903",
+          "label": "Apple Music JP｜日本｜カラオケ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1142089904",
+          "label": "Apple Music JP｜日本｜カラオケ 綾小路 翔と君",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1142089906",
+          "label": "Apple Music JP｜日本｜カラオケ きただにひろしと君",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=d6b4czE5v5Y",
+          "label": "avex｜氣志團ときただにひろし／ウィーキャン！",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20160606_3853/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-19-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20160606_3853/index.html",
+            "https://one-piece.com/news/o20170930_6183/index.html",
+            "https://www.mau2.com/anime/onepiece-18",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-19"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20160606_3853/index.html",
+            "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230",
+            "https://tower.jp/item/4290793"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-19-song-studio"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1134405773"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1134405773"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1142089901"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1142089901"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230",
+            "https://tower.jp/item/4290793"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-19-song-karaoke-3"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1142089903"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1142089903"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230",
+            "https://tower.jp/item/4290793"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-19-song-karaoke-4"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1142089904"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1142089904"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230",
+            "https://tower.jp/item/4290793"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-op-19-song-karaoke-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1142089906"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1142089906"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230",
+            "https://tower.jp/item/4290793"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-83652-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avexnet.jp/contents/KISID-XXXX-XXXX/discography/1014230",
+            "https://tower.jp/item/4290793"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-83653"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-12394-12396"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016297"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-12391-12393-b"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=d6b4czE5v5Y"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "d6b4czE5v5Y"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1134405773",
+          "label": "香港｜配信",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1142089901",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-19-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1142089903",
+          "label": "日本｜カラオケ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-19-song-karaoke-3"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1142089904",
+          "label": "日本｜カラオケ 綾小路 翔と君",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-19-song-karaoke-4"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1142089906",
+          "label": "日本｜カラオケ きただにひろしと君",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-op-19-song-karaoke-5"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "one-piece-op-19-song-studio",
+          "title": "ウィーキャン！",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-op-19-song-karaoke-3",
+          "title": "ウィーキャン！（カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-op-19-song-karaoke-4",
+          "title": "ウィーキャン！（カラオケ 綾小路 翔と君）",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-op-19-song-karaoke-5",
+          "title": "ウィーキャン！（カラオケ きただにひろしと君）",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-83652-b",
+          "title": "ウィーキャン！",
+          "type": "single",
+          "artistDisplayName": "氣志團ときただにひろし",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ウィーキャン！",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-19-song-studio"
+            },
+            {
+              "title": "ウィーキャン！（カラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "one-piece-op-19-song-karaoke-3"
+            },
+            {
+              "title": "ウィーキャン！（カラオケ 綾小路 翔と君）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "one-piece-op-19-song-karaoke-4"
+            },
+            {
+              "title": "ウィーキャン！（カラオケ きただにひろしと君）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "one-piece-op-19-song-karaoke-5"
+            }
+          ],
+          "catalogNumber": "AVCD-83652/B",
+          "date": {
+            "value": "2016-08-24",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-83653",
+          "title": "ウィーキャン！",
+          "type": "single",
+          "artistDisplayName": "氣志團ときただにひろし",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ウィーキャン！",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-op-19-song-studio"
+            },
+            {
+              "title": "ウィーキャン！（カラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "one-piece-op-19-song-karaoke-3"
+            },
+            {
+              "title": "ウィーキャン！（カラオケ 綾小路 翔と君）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "one-piece-op-19-song-karaoke-4"
+            },
+            {
+              "title": "ウィーキャン！（カラオケ きただにひろしと君）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "one-piece-op-19-song-karaoke-5"
+            }
+          ],
+          "catalogNumber": "AVCD-83653",
+          "date": {
+            "value": "2016-08-24",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "eyca-12394-12396",
+          "title": "ONE PIECE 20th Anniversary BEST ALBUM",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-03-27",
+            "precision": "day"
+          },
+          "edition": "日本通常3CD",
+          "tracks": [
+            {
+              "title": "ウィーキャン！",
+              "disc": 2,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "EYCA-12394-12396"
+        },
+        {
+          "id": "eyca-12391-12393-b",
+          "title": "ONE PIECE 20th Anniversary BEST ALBUM",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-03-27",
+            "precision": "day"
+          },
+          "edition": "日本初回限定3CD＋Blu-ray",
+          "tracks": [
+            {
+              "title": "ウィーキャン！",
+              "disc": 2,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "EYCA-12391-12393-B"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視用曲與商品版分列。平台只核實曲目與收錄版本。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-4",
+      "songId": "one-piece-in-4-song",
+      "type": "IN",
+      "sequence": 4,
+      "titleJa": "ねこまむしの旦那に会いに行こう",
+      "artistDisplayName": "ブルック（チョー）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "第 765 話插曲。2016 年 11 月 20 日電視初披露。",
+      "credits": [
+        {
+          "name": "チョー",
+          "role": "vocals"
+        },
+        {
+          "name": "チョー子",
+          "role": "lyrics"
+        },
+        {
+          "name": "チョー子",
+          "role": "composition"
+        },
+        {
+          "name": "チョー",
+          "role": "composition"
+        },
+        {
+          "name": "中村博",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20161118_4805/index.html",
+          "label": "ONE PIECE.com｜11 月 20 日新歌首播",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-18",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/charactersong_ft/",
+          "label": "avex｜FESTIVAL 收錄曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://ameblo.jp/chosans/entry-12172450315.html",
+          "label": "チョー｜製作名單",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1013952",
+          "label": "avex｜FESTIVAL",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1016144",
+          "label": "avex｜Brook",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1447873902",
+          "label": "Apple Music HK｜香港｜Brook",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1131929263",
+          "label": "Apple Music JP｜日本｜FESTIVAL",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20161118_4805/index.html",
+            "https://www.mau2.com/anime/onepiece-18",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-4-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20161118_4805/index.html",
+            "https://www.mau2.com/anime/onepiece-18",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+            "https://avex.jp/onepiece/charactersong_ft/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-4"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://ameblo.jp/chosans/entry-12172450315.html",
+            "https://avex.jp/onepiece/charactersong_ft/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/charactersong_ft/",
+            "https://ameblo.jp/chosans/entry-12172450315.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-4-song-festival"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/charactersong_ft/",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1013952"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-11051-3"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1016144"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-12161"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1447873902"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1447873902"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1131929263"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1131929263"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1447873902",
+          "label": "香港｜Brook",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1131929263",
+          "label": "日本｜FESTIVAL",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-in-4-song-festival"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "one-piece-in-4-song-festival",
+          "title": "ねこまむしの旦那に会いに行こう",
+          "kind": "character",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11051-3",
+          "title": "ONE PIECE キャラソンBEST \"FESTIVAL\"",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ねこまむしの旦那に会いに行こう",
+              "disc": 3,
+              "position": 15,
+              "recordingId": "one-piece-in-4-song-festival"
+            }
+          ],
+          "catalogNumber": "EYCA-11051～3",
+          "date": {
+            "value": "2016-07-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "eyca-12161",
+          "title": "ONE PIECE CharacterSong AL “Brook”",
+          "type": "album",
+          "artistDisplayName": "ブルック（チョー）",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ねこまむしの旦那に会いに行こう",
+              "disc": 1,
+              "position": 8
+            }
+          ],
+          "catalogNumber": "EYCA-12161",
+          "date": {
+            "value": "2019-01-25",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "詞曲編依 FESTIVAL 發行時名單，原播與後續專輯的聲軌待比對。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-5",
+      "songId": "one-piece-in-5-song",
+      "type": "IN",
+      "sequence": 5,
+      "titleJa": "ブラッディ・パーティー",
+      "artistDisplayName": "ビッグ・マム（小山茉美）",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "第 786 話音樂劇插曲。",
+      "credits": [
+        {
+          "name": "小山茉美",
+          "role": "vocals"
+        },
+        {
+          "name": "尾田栄一郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "田中公平",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20170430_5441/index.html",
+          "label": "ONE PIECE.com｜第 786 話歌曲及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-18",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1014931",
+          "label": "avex｜ビッグ・マムの音楽会",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1255399968",
+          "label": "Apple Music HK｜香港｜ブラッディ・パーティ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1255399969",
+          "label": "Apple Music HK｜香港｜ブラッディ・パーティ（instrumental）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1255399976",
+          "label": "Apple Music HK｜香港｜ブラッディ・パーティ ロングver.",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1255399977",
+          "label": "Apple Music HK｜香港｜ブラッディ・パーティ ロングver.（instrumental）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HJ0zK_EUc-4",
+          "label": "東映アニメーション公式YouTubeチャンネル｜ブラッディ・パーティー｜第 786 話音樂劇",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20170430_5441/index.html",
+            "https://www.mau2.com/anime/onepiece-18",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-5-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20170430_5441/index.html",
+            "https://www.mau2.com/anime/onepiece-18",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-5"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20170430_5441/index.html",
+            "https://www.mau2.com/anime/onepiece-18",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-5-song-studio"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1255399968"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1255399968"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-5-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1255399969"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1255399969"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-5-song-long"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1255399976"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1255399976"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-5-song-long-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1255399977"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1255399977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-11466-b"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=HJ0zK_EUc-4"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "HJ0zK_EUc-4"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1255399968",
+          "label": "香港｜ブラッディ・パーティ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-in-5-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1255399969",
+          "label": "香港｜ブラッディ・パーティ（instrumental）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-in-5-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1255399976",
+          "label": "香港｜ブラッディ・パーティ ロングver.",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-in-5-song-long"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1255399977",
+          "label": "香港｜ブラッディ・パーティ ロングver.（instrumental）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-in-5-song-long-instrumental"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "one-piece-in-5-song-studio",
+          "title": "ブラッディ・パーティ",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-in-5-song-instrumental",
+          "title": "ブラッディ・パーティ（instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-in-5-song-long",
+          "title": "ブラッディ・パーティ ロングver.",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-in-5-song-long-instrumental",
+          "title": "ブラッディ・パーティ ロングver.（instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11466-b",
+          "title": "ONE PIECE ビッグ・マムの音楽会 ～ホールケーキアイランドへようこそ～",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ブラッディ・パーティ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "one-piece-in-5-song-studio"
+            },
+            {
+              "title": "ブラッディ・パーティ（instrumental）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "one-piece-in-5-song-instrumental"
+            },
+            {
+              "title": "ブラッディ・パーティ ロングver.",
+              "disc": 1,
+              "position": 9,
+              "recordingId": "one-piece-in-5-song-long"
+            },
+            {
+              "title": "ブラッディ・パーティ ロングver.（instrumental）",
+              "disc": 1,
+              "position": 10,
+              "recordingId": "one-piece-in-5-song-long-instrumental"
+            }
+          ],
+          "catalogNumber": "EYCA-11466/B",
+          "date": {
+            "value": "2017-07-19",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "曲名依動畫公告，唱片頁曲名省末尾長音，首軌聲優異字依同頁介紹及動畫公告核為小山茉美。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-6",
+      "songId": "one-piece-in-6-song",
+      "type": "IN",
+      "sequence": 6,
+      "titleJa": "誘惑の森～一度入ったら出られない～",
+      "artistDisplayName": "ホーミーズ",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "第 792 話劇中用曲。演唱依動畫逐話表，唱片曲目另署田中公平。",
+      "credits": [
+        {
+          "name": "ホーミーズ",
+          "role": "vocals"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1014931",
+          "label": "avex｜ビッグ・マムの音楽会",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://one-piece.com/anime/o3151/index.html",
+          "label": "ONE PIECE.com｜第 792 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-18/ep/792",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1255399972",
+          "label": "Apple Music HK｜香港｜原聲碟第 5 軌｜田中公平",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931",
+            "https://one-piece.com/anime/o3151/index.html",
+            "https://www.mau2.com/anime/onepiece-18/ep/792",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/anime/o3151/index.html",
+            "https://www.mau2.com/anime/onepiece-18/ep/792",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-6"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/anime/o3151/index.html",
+            "https://www.mau2.com/anime/onepiece-18/ep/792",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014931"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-11466-b"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1255399972"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1255399972"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1255399972",
+          "label": "香港｜原聲碟第 5 軌｜田中公平",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11466-b",
+          "title": "ONE PIECE ビッグ・マムの音楽会 ～ホールケーキアイランドへようこそ～",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "誘惑の森～一度入ったら出られない～",
+              "disc": 1,
+              "position": 5
+            }
+          ],
+          "catalogNumber": "EYCA-11466/B",
+          "date": {
+            "value": "2017-07-19",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫人聲與原聲碟的錄音對應未明。",
+          "resumeWhen": "取得原播和內頁後再比對第 5 軌聲部、演唱與創作名單。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "lyrics",
+            "composition",
+            "arrangement",
+            "recordings",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-7",
+      "songId": "one-piece-in-7-song",
+      "type": "IN",
+      "sequence": 7,
+      "titleJa": "memories ～17years after～",
+      "artistDisplayName": "大槻マキ",
+      "seasonIds": [
+        "2017-fall",
+        "2021-spring"
+      ],
+      "usageLabel": "2017 年 10 月 1 日第 807、808 話合播的第 808 話及 2021 年 4 月 4 日第 968 話插曲。",
+      "credits": [
+        {
+          "name": "大槻マキ",
+          "role": "vocals"
+        },
+        {
+          "name": "大槻マキ",
+          "role": "lyrics"
+        },
+        {
+          "name": "森純太",
+          "role": "composition"
+        },
+        {
+          "name": "大槻隆",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1014059",
+          "label": "avex｜Destiny",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://one-piece.com/anime/o4525/index.html",
+          "label": "ONE PIECE.com｜第 808 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://one-piece.com/anime/o5703/index.html",
+          "label": "ONE PIECE.com｜第 968 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-19",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-22/ep/968",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://sp-m.mu-mo.net/lyric/2459832/",
+          "label": "mu-mo｜詞曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://tower.jp/item/4282503",
+          "label": "Tower Records｜改編版本",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1131499635",
+          "label": "Apple Music HK｜香港｜Destiny 第 2 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1131499638",
+          "label": "Apple Music HK｜香港｜第 5 軌伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014059",
+            "https://one-piece.com/anime/o4525/index.html",
+            "https://one-piece.com/anime/o5703/index.html",
+            "https://www.mau2.com/anime/onepiece-19",
+            "https://www.mau2.com/anime/onepiece-22/ep/968",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/anime/o4525/index.html",
+            "https://one-piece.com/anime/o5703/index.html",
+            "https://www.mau2.com/anime/onepiece-19",
+            "https://www.mau2.com/anime/onepiece-22/ep/968",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014059",
+            "https://sp-m.mu-mo.net/lyric/2459832/",
+            "https://tower.jp/item/4282503"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014059"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-7-song-vocal"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014059"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-7-song-inst"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1014059"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-11068a"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1131499635"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1131499635"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1131499638"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1131499638"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1131499635",
+          "label": "香港｜Destiny 第 2 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-in-7-song-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1131499638",
+          "label": "香港｜第 5 軌伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "one-piece-in-7-song-inst"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "one-piece-in-7-song-vocal",
+          "title": "memories ～17years after～",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "one-piece-in-7-song-inst",
+          "title": "memories ～17years after～（instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-11068a",
+          "title": "Destiny",
+          "type": "single",
+          "artistDisplayName": "大槻マキ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "memories ～17years after～",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "one-piece-in-7-song-vocal"
+            },
+            {
+              "title": "memories ～17years after～（instrumental）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "one-piece-in-7-song-inst"
+            }
+          ],
+          "catalogNumber": "EYCA-11068A",
+          "date": {
+            "value": "2016-07-20",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "部分回顧只列初代片尾曲名，這兩話依逐話記錄列重錄版。",
+          "resumeWhen": "取得兩話原播聲軌時比對 1999 年版本及 2016 年編曲。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-8",
+      "songId": "one-piece-in-8-song",
+      "type": "IN",
+      "sequence": 8,
+      "titleJa": "eat me!",
+      "artistDisplayName": "ホーミーズ",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "第 809 話劇中歌。",
+      "credits": [
+        {
+          "name": "ホーミーズ",
+          "role": "vocals"
+        },
+        {
+          "name": "尾田栄一郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "田中公平",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20171013_6249/index.html",
+          "label": "ONE PIECE.com｜第 809 話插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+          "label": "avex｜WANOKUNI",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-19",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1612230530",
+          "label": "Apple Music HK｜香港｜WANOKUNI 第 2 碟第 10 軌｜eat me!",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20171013_6249/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-8-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20171013_6249/index.html",
+            "https://www.mau2.com/anime/onepiece-19",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20171013_6249/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-13684-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1612230530"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1612230530"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1612230530",
+          "label": "香港｜WANOKUNI 第 2 碟第 10 軌｜eat me!",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-13684-5",
+          "title": "ONE PIECE オリジナルサウンドトラック\"WANOKUNI\"",
+          "type": "soundtrack",
+          "artistDisplayName": "田中公平ほか",
+          "date": {
+            "value": "2022-03-16",
+            "precision": "day"
+          },
+          "edition": "日本 2CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "eat me！",
+              "disc": 2,
+              "position": 10
+            }
+          ],
+          "catalogNumber": "EYCA-13684～5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫演出與原聲碟曲位分列。",
+          "resumeWhen": "取得播映掛字及原聲碟內頁時核對聲部、創作者及各平台錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "recordings",
+            "official_video",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-9",
+      "songId": "one-piece-in-9-song",
+      "type": "IN",
+      "sequence": 9,
+      "titleJa": "明日を思えば",
+      "artistDisplayName": "ビッグ・マム（小山茉美）、ゼウス（水島裕）",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "第 813 話劇中歌。依官方公告列小山茉美、水島裕二人。",
+      "credits": [
+        {
+          "name": "ビッグ・マム（小山茉美）",
+          "role": "vocals"
+        },
+        {
+          "name": "ゼウス（水島裕）",
+          "role": "vocals"
+        },
+        {
+          "name": "尾田栄一郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "田中公平",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20171110_6395/index.html",
+          "label": "ONE PIECE.com｜第 813 話雙人演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+          "label": "avex｜WANOKUNI",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-19",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1612230533",
+          "label": "Apple Music HK｜香港｜WANOKUNI 第 2 碟第 11 軌｜明日を思えば",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20171110_6395/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-9-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20171110_6395/index.html",
+            "https://www.mau2.com/anime/onepiece-19",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-9"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20171110_6395/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-13684-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1612230533"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1612230533"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1612230533",
+          "label": "香港｜WANOKUNI 第 2 碟第 11 軌｜明日を思えば",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-13684-5",
+          "title": "ONE PIECE オリジナルサウンドトラック\"WANOKUNI\"",
+          "type": "soundtrack",
+          "artistDisplayName": "田中公平ほか",
+          "date": {
+            "value": "2022-03-16",
+            "precision": "day"
+          },
+          "edition": "日本 2CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "明日（あす）を思えば",
+              "disc": 2,
+              "position": 11
+            }
+          ],
+          "catalogNumber": "EYCA-13684～5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫演出與原聲碟曲位分列。",
+          "resumeWhen": "取得播映掛字及原聲碟內頁時核對聲部、創作者及各平台錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "recordings",
+            "official_video",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-10",
+      "songId": "one-piece-in-10-song",
+      "type": "IN",
+      "sequence": 10,
+      "titleJa": "NON SUGAR LIFE",
+      "artistDisplayName": "シュトロイゼン（壤晴彦）",
+      "seasonIds": [
+        "2018-winter"
+      ],
+      "usageLabel": "第 827 話劇中歌。原聲碟列 SUGAR，配信標為 NON SUGER LIFE。",
+      "credits": [
+        {
+          "name": "シュトロイゼン（壤晴彦）",
+          "role": "vocals"
+        },
+        {
+          "name": "尾田栄一郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "田中公平",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20180226_6867/index.html",
+          "label": "ONE PIECE.com｜第 827 話插曲公告",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+          "label": "avex｜WANOKUNI",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-19",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1612230534",
+          "label": "Apple Music HK｜香港｜WANOKUNI 第 2 碟第 12 軌｜NON SUGER LIFE",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20180226_6867/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-10-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20180226_6867/index.html",
+            "https://www.mau2.com/anime/onepiece-19",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-10"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20180226_6867/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-13684-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1612230534"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1612230534"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1612230534",
+          "label": "香港｜WANOKUNI 第 2 碟第 12 軌｜NON SUGER LIFE",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-13684-5",
+          "title": "ONE PIECE オリジナルサウンドトラック\"WANOKUNI\"",
+          "type": "soundtrack",
+          "artistDisplayName": "田中公平ほか",
+          "date": {
+            "value": "2022-03-16",
+            "precision": "day"
+          },
+          "edition": "日本 2CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "NON SUGAR LIFE",
+              "disc": 2,
+              "position": 12
+            }
+          ],
+          "catalogNumber": "EYCA-13684～5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫演出與原聲碟曲位分列。",
+          "resumeWhen": "取得播映掛字及原聲碟內頁時核對聲部、創作者及各平台錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "recordings",
+            "official_video",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-11",
+      "songId": "one-piece-in-11-song",
+      "type": "IN",
+      "sequence": 11,
+      "titleJa": "WELCOME VIP",
+      "artistDisplayName": "ペロスペロー（内田夕夜）、モルガンズ（加瀬康之）、ステューシー（金月真美）、ル・フェルド（松山鷹志）、ピエクロ（増谷康紀）、ギバーソン（福原耕平）、ウミット（藤原貴弘）",
+      "seasonIds": [
+        "2018-spring"
+      ],
+      "usageLabel": "第 830 話劇中歌。",
+      "credits": [
+        {
+          "name": "ペロスペロー（内田夕夜）",
+          "role": "vocals"
+        },
+        {
+          "name": "モルガンズ（加瀬康之）",
+          "role": "vocals"
+        },
+        {
+          "name": "ステューシー（金月真美）",
+          "role": "vocals"
+        },
+        {
+          "name": "ル・フェルド（松山鷹志）",
+          "role": "vocals"
+        },
+        {
+          "name": "ピエクロ（増谷康紀）",
+          "role": "vocals"
+        },
+        {
+          "name": "ギバーソン（福原耕平）",
+          "role": "vocals"
+        },
+        {
+          "name": "ウミット（藤原貴弘）",
+          "role": "vocals"
+        },
+        {
+          "name": "尾田栄一郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "田中公平",
+          "role": "composition"
+        },
+        {
+          "name": "田中公平",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/news/o20180330_7029/index.html",
+          "label": "ONE PIECE.com｜第 830 話音樂劇",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+          "label": "avex｜WANOKUNI",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-19",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1612230536",
+          "label": "Apple Music HK｜香港｜WANOKUNI 第 2 碟第 13 軌｜WELCOME VIP",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20180330_7029/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-11-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20180330_7029/index.html",
+            "https://www.mau2.com/anime/onepiece-19",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-11"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/news/o20180330_7029/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-13684-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1612230536"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1612230536"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1612230536",
+          "label": "香港｜WANOKUNI 第 2 碟第 13 軌｜WELCOME VIP",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-13684-5",
+          "title": "ONE PIECE オリジナルサウンドトラック\"WANOKUNI\"",
+          "type": "soundtrack",
+          "artistDisplayName": "田中公平ほか",
+          "date": {
+            "value": "2022-03-16",
+            "precision": "day"
+          },
+          "edition": "日本 2CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "WELCOME VIP",
+              "disc": 2,
+              "position": 13
+            }
+          ],
+          "catalogNumber": "EYCA-13684～5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫演出與原聲碟曲位分列。",
+          "resumeWhen": "取得播映掛字及原聲碟內頁時核對聲部、創作者及各平台錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "recordings",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-12",
+      "songId": "one-piece-in-12-song",
+      "type": "IN",
+      "sequence": 12,
+      "titleJa": "SUGAR LIFE",
+      "artistDisplayName": "シュトロイゼン（壤晴彦）",
+      "seasonIds": [
+        "2018-spring"
+      ],
+      "usageLabel": "第 832 話劇中歌。原聲碟列 SUGAR，配信標為 SUGER LIFE。",
+      "credits": [
+        {
+          "name": "シュトロイゼン（壤晴彦）",
+          "role": "vocals"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+          "label": "avex｜WANOKUNI",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-19",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1612230538",
+          "label": "Apple Music HK｜香港｜WANOKUNI 第 2 碟第 14 軌｜SUGER LIFE",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-12-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.mau2.com/anime/onepiece-19",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-12"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-13684-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1612230538"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1612230538"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1612230538",
+          "label": "香港｜WANOKUNI 第 2 碟第 14 軌｜SUGER LIFE",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-13684-5",
+          "title": "ONE PIECE オリジナルサウンドトラック\"WANOKUNI\"",
+          "type": "soundtrack",
+          "artistDisplayName": "田中公平ほか",
+          "date": {
+            "value": "2022-03-16",
+            "precision": "day"
+          },
+          "edition": "日本 2CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "SUGAR LIFE",
+              "disc": 2,
+              "position": 14
+            }
+          ],
+          "catalogNumber": "EYCA-13684～5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫演出與原聲碟曲位分列。",
+          "resumeWhen": "取得播映掛字及原聲碟內頁時核對聲部、創作者及各平台錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "recordings",
+            "official_video",
+            "lyrics",
+            "composition",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "one-piece-in-13",
+      "songId": "one-piece-in-13-song",
+      "type": "IN",
+      "sequence": 13,
+      "titleJa": "休日の法律",
+      "artistDisplayName": "シャーロット・プラリネ（橘U子）",
+      "seasonIds": [
+        "2018-fall"
+      ],
+      "usageLabel": "第 858 話劇中歌。",
+      "credits": [
+        {
+          "name": "シャーロット・プラリネ（橘U子）",
+          "role": "vocals"
+        },
+        {
+          "name": "尾田栄一郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "田中公平",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://one-piece.com/anime/o4875/index.html",
+          "label": "ONE PIECE.com｜第 858 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+          "label": "avex｜WANOKUNI",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+          "label": "Hello Music｜主題曲、插曲與演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-20",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/wanpiisu-anison/",
+          "label": "アニソンライブラリー｜主題曲及插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1612230547",
+          "label": "Apple Music HK｜香港｜WANOKUNI 第 2 碟第 22 軌｜休日の法律",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/anime/o4875/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-13-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/anime/o4875/index.html",
+            "https://www.mau2.com/anime/onepiece-20",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "one-piece-in-13"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://one-piece.com/anime/o4875/index.html",
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758",
+            "https://www.hellomusicblog.com/2022/11/ONEPIECE.html",
+            "https://japan-anime-song.com/wanpiisu-anison/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/onepiece/products/musicDetail.php?id=1018758"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eyca-13684-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1612230547"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1612230547"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1612230547",
+          "label": "香港｜WANOKUNI 第 2 碟第 22 軌｜休日の法律",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "releases": [
+        {
+          "id": "eyca-13684-5",
+          "title": "ONE PIECE オリジナルサウンドトラック\"WANOKUNI\"",
+          "type": "soundtrack",
+          "artistDisplayName": "田中公平ほか",
+          "date": {
+            "value": "2022-03-16",
+            "precision": "day"
+          },
+          "edition": "日本 2CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "休日の法律",
+              "disc": 2,
+              "position": 22
+            }
+          ],
+          "catalogNumber": "EYCA-13684～5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫演出與原聲碟曲位分列。",
+          "resumeWhen": "取得播映掛字及原聲碟內頁時核對聲部、創作者及各平台錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "recordings",
+            "official_video",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
     }
-  ]
+  ],
+  "broadcastBySeason": {
+    "2016-winter": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 725–734 話。"
+    },
+    "2016-spring": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 735–747 話。"
+    },
+    "2016-summer": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 748–757 話。"
+    },
+    "2016-fall": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 758–770 話。"
+    },
+    "2017-winter": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 771–781 話。"
+    },
+    "2017-spring": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 782–794 話。"
+    },
+    "2017-summer": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 795–806 話。"
+    },
+    "2017-fall": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 807–819 話。第 807、808 話 09:00 起一小時合播。"
+    },
+    "2018-winter": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 820–829 話。"
+    },
+    "2018-spring": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 830–842 話。"
+    },
+    "2018-summer": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 843–855 話。"
+    },
+    "2018-fall": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 856–866 話。"
+    }
+  }
 },
 
   {"anilistId":190143,"id":"curated-190143","slug":"shunkashuutou-daikousha-haru-no-mai","seasonIds":["2026-spring","2026-winter"],"startDate":"2026-03-29","titleJa":"春夏秋冬代行者 春の舞","titleRomaji":"Shunkashuutou Daikousha: Haru no Mai","editorialWeekday":6,"broadcastTimeJst":"24:00","broadcastLabel":"日本TV：2026-03-28土曜24:00（暦日3月29日）・TOKYO MXほか；24分・全14話、春季作品","status":"finished","officialSiteUrl":"https://4seasons-anime.com/","anilistUrl":"https://anilist.co/anime/190143","sourceReferenceUrls":["https://www.animatetimes.com/news/details.php?id=1775531219"],"verifiedAt":"2026-10-19","metadataSources":[{"url":"https://4seasons-anime.com/onair/","label":"動畫官方：日本TV首播、深夜時段與配信分別","role":"first_party","language":"ja","verifiedAt":"2026-10-19"},{"url":"https://www.animatetimes.com/news/details.php?id=1775531219","label":"Animate Times：標準TV、全14話與播出期間","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-19"},{"url":"https://anilist.co/anime/190143","label":"AniList：標準TV、24分鐘及14話識別","role":"identifier","language":"en","verifiedAt":"2026-10-19"}],"themes":[{"type":"OP","sequence":1,"titleJa":"Petals feat. 夏背","artistDisplayName":"Orangestar","seasonIds":["2026-spring"],"songId":"shunkashuutou-daikousha-haru-no-mai-op-1-song","sourceMode":"explicit","sources":[{"url":"https://4seasons-anime.com/news/?article_id=69813","label":"動畫官方：OP／ED原名、名義、實際歌唱及詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-10-19"},{"url":"https://www.animatetimes.com/news/details.php?id=1775531219","label":"Animate Times：OP／ED曲名、演唱名義與創作交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-19"}],"lastVerifiedAt":"2026-10-19","usageLabel":"日本TV OP","evidence":[{"target":"song","targetId":"shunkashuutou-daikousha-haru-no-mai-op-1-song","fields":["title","artist"],"sourceUrls":["https://4seasons-anime.com/news/?article_id=69813","https://www.animatetimes.com/news/details.php?id=1775531219"],"verifiedAt":"2026-10-19"},{"target":"anime_use","targetId":"shunkashuutou-daikousha-haru-no-mai-op-1","fields":["usage"],"sourceUrls":["https://4seasons-anime.com/news/?article_id=69813","https://www.animatetimes.com/news/details.php?id=1775531219"],"verifiedAt":"2026-10-19"},{"target":"credits","fields":["credits"],"sourceUrls":["https://4seasons-anime.com/news/?article_id=69813"],"verifiedAt":"2026-10-19"}],"credits":[{"name":"夏背","role":"vocals"},{"name":"Orangestar","role":"lyrics"},{"name":"Orangestar","role":"composition"},{"name":"TAKU INOUE","role":"arrangement"},{"name":"永山ひろなお","role":"arrangement"},{"name":"Orangestar","role":"arrangement"}],"followUp":[{"fields":["use_quarters"],"note":"動畫首播暦日為3月29日；本曲先保存已確認春季用途，未由動畫首播日推定首話一定使用OP／ED。","resumeWhen":"取得3月29日第1話正片credit或官方逐集歌曲表時，再確認是否追加2026冬季用途。","checkedAt":"2026-10-19"}]},{"type":"ED","sequence":1,"titleJa":"花筏 feat. 夏背","artistDisplayName":"Orangestar","seasonIds":["2026-spring"],"songId":"shunkashuutou-daikousha-haru-no-mai-ed-1-song","sourceMode":"explicit","sources":[{"url":"https://4seasons-anime.com/news/?article_id=69813","label":"動畫官方：OP／ED原名、名義、實際歌唱及詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-10-19"},{"url":"https://www.animatetimes.com/news/details.php?id=1775531219","label":"Animate Times：OP／ED曲名、演唱名義與創作交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-19"}],"lastVerifiedAt":"2026-10-19","usageLabel":"日本TV ED","evidence":[{"target":"song","targetId":"shunkashuutou-daikousha-haru-no-mai-ed-1-song","fields":["title","artist"],"sourceUrls":["https://4seasons-anime.com/news/?article_id=69813","https://www.animatetimes.com/news/details.php?id=1775531219"],"verifiedAt":"2026-10-19"},{"target":"anime_use","targetId":"shunkashuutou-daikousha-haru-no-mai-ed-1","fields":["usage"],"sourceUrls":["https://4seasons-anime.com/news/?article_id=69813","https://www.animatetimes.com/news/details.php?id=1775531219"],"verifiedAt":"2026-10-19"},{"target":"credits","fields":["credits"],"sourceUrls":["https://4seasons-anime.com/news/?article_id=69813"],"verifiedAt":"2026-10-19"}],"credits":[{"name":"夏背","role":"vocals"},{"name":"Orangestar","role":"lyrics"},{"name":"Orangestar","role":"composition"},{"name":"TAKU INOUE","role":"arrangement"},{"name":"永山ひろなお","role":"arrangement"},{"name":"Orangestar","role":"arrangement"}],"followUp":[{"fields":["use_quarters"],"note":"動畫首播暦日為3月29日；本曲先保存已確認春季用途，未由動畫首播日推定首話一定使用OP／ED。","resumeWhen":"取得3月29日第1話正片credit或官方逐集歌曲表時，再確認是否追加2026冬季用途。","checkedAt":"2026-10-19"}]}]},
@@ -17526,7 +21618,18 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "2019-spring",
     "2019-summer",
     "2019-fall",
-    "2018-summer"
+    "2018-summer",
+    "2016-winter",
+    "2016-spring",
+    "2016-summer",
+    "2016-fall",
+    "2017-winter",
+    "2017-spring",
+    "2017-summer",
+    "2017-fall",
+    "2018-winter",
+    "2018-spring",
+    "2018-fall"
   ],
   "startDate": "2005-04-15",
   "titleJa": "ドラえもん",
@@ -17534,7 +21637,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
   "editorialWeekday": 6,
   "broadcastTimeJst": "17:00",
   "broadcastLabel": "日本TV系列2005/4/15首播。2019年9月前通常為週五19:00，10/5起改為週六17:00（テレビ朝日系，JST）。",
-  "metadataVerifiedAt": "2026-11-20",
+  "metadataVerifiedAt": "2026-12-12",
   "status": "airing",
   "officialSiteUrl": "https://www.tv-asahi.co.jp/doraemon/",
   "anilistUrl": "https://anilist.co/anime/8687",
@@ -17542,7 +21645,21 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "https://zh.wikipedia.org/wiki/%E5%93%86%E5%95%A6A%E5%A4%A2_(2005%E5%B9%B4%E9%9B%BB%E8%A6%96%E5%8B%95%E7%95%AB)",
     "https://company.tv-asahi.co.jp/hensei/2018/2018_07_3.pdf",
     "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2018",
-    "https://img.tvb.com/ti_img/event/static/programmeconnect2021/pdf/file_path_20240523163351000_90469365.pdf"
+    "https://img.tvb.com/ti_img/event/static/programmeconnect2021/pdf/file_path_20240523163351000_90469365.pdf",
+    "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+    "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+    "https://www.tv-asahi.co.jp/doraemon/staff/",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html"
   ],
   "verifiedAt": "2026-10-19",
   "metadataSources": [
@@ -17622,6 +21739,104 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-11-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+      "label": "テレビ朝日｜2016 年",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+      "label": "テレビ朝日｜2017 年",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/staff/",
+      "label": "テレビ朝日｜動畫班底、演出及片頭",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+      "label": "ドラえもん放映リスト｜2016-winter 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+      "label": "ドラえもん放映リスト｜2016-spring 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+      "label": "ドラえもん放映リスト｜2016-summer 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+      "label": "ドラえもん放映リスト｜2016-fall 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+      "label": "ドラえもん放映リスト｜2017-winter 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+      "label": "ドラえもん放映リスト｜2017-spring 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+      "label": "ドラえもん放映リスト｜2017-summer 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
+      "label": "ドラえもん放映リスト｜2017-fall 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+      "label": "ドラえもん放映リスト｜2018-winter 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+      "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+      "label": "ドラえもん放映リスト｜2018-fall 逐回播出紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
     }
   ],
   "themes": [
@@ -18092,6 +22307,14 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "夢をかなえてドラえもん",
       "artistDisplayName": "mao",
       "seasonIds": [
+        "2016-spring",
+        "2016-summer",
+        "2017-winter",
+        "2017-spring",
+        "2017-summer",
+        "2017-fall",
+        "2018-winter",
+        "2018-spring",
         "2024-fall",
         "2025-winter",
         "2025-spring",
@@ -18139,7 +22362,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "朝日電視台現行片頭、演唱及詞曲編署名",
           "language": "ja",
           "role": "first_party",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://columbia.jp/prod-info/COCC-15982/",
@@ -18189,10 +22412,73 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア｜COCX-40818-21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+          "label": "ドラえもん放映リスト｜2016-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+          "label": "ドラえもん放映リスト｜2016-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+          "label": "ドラえもん放映リスト｜2017-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+          "label": "ドラえもん放映リスト｜2017-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+          "label": "ドラえもん放映リスト｜2017-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
+          "label": "ドラえもん放映リスト｜2017-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+          "label": "ドラえもん放映リスト｜2018-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+          "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
-      "lastVerifiedAt": "2026-11-19",
-      "usageLabel": "2019/9/6生日特別篇使用原主題曲作片頭；部分地方台另播片頭前四曲串燒。2024/11/16起恢復為日本TV常規片頭（mao），11/9實播位置為片尾。",
+      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "片頭見第 377–380、383–384、386–392、411、413–416、418–420、422–433、435–437、442–443 回。另見 2017/3/3、4/7、7/28 及 2018/1/7、3/2 特別編成。2017/7/28 更換畫面。 2019/9/6生日特別篇使用原主題曲作片頭；部分地方台另播片頭前四曲串燒。2024/11/16起恢復為日本TV常規片頭（mao），11/9實播位置為片尾。",
       "evidence": [
         {
           "target": "song",
@@ -18370,28 +22656,39 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-19",
           "targetId": "doraemon-2005-op-2"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/staff/",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-op-2"
         }
       ],
       "followUp": [
         {
           "fields": [
-            "recordings",
-            "platform_availability",
             "use_quarters",
-            "official_video"
+            "recording_format",
+            "official_video",
+            "platform_availability"
           ],
-          "note": "2020秋原TV使用星野源版片頭。mao舊一輪及角色群唱版本待2007–2019各季逐話盤點。商購條目為日本地區。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        },
-        {
-          "fields": [
-            "use_quarters",
-            "recordings"
-          ],
-          "note": "2019/3/15第478回的片尾記錄為同名曲，唱片公司另列mao與角色合唱兩種演唱。",
-          "resumeWhen": "取得當次日本原播字幕或可辨識演唱者的正版片尾，再登記該回片尾版本。",
-          "checkedAt": "2026-11-19"
+          "note": "2007–2015 年初期播出與角色合唱版待接入。2019 年 3 月 15 日片尾另記。",
+          "resumeWhen": "補早年季度時按原播掛字核對演唱名義、各版配信及換曲。",
+          "checkedAt": "2026-12-12"
         }
       ],
       "credits": [
@@ -21154,7 +25451,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア｜40週年4CD曲序及錄音名義",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://columbia.jp/prod-info/COCX-40272-3/",
@@ -21239,6 +25536,27 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+          "label": "テレビ朝日｜2016 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+          "label": "ドラえもん放映リスト｜2016-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+          "label": "ドラえもん放映リスト｜2018-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "links": [
@@ -21781,15 +26099,31 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "https://open.spotify.com/track/7w7UUA6ReBET0esLvf4sVz"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-13"
         }
       ],
       "sourceMode": "explicit",
       "seasonIds": [
+        "2016-spring",
+        "2018-fall",
         "2019-winter",
         "2018-summer"
       ],
-      "usageLabel": "2019年3月15日日本TV〈化石大発見！〉所在編排的特別片尾。使用mao演唱、ひまわりキッズ和聲的歌曲；當次片末剪輯與商業版的對應待原播音軌核對。 2018年9月14日第461回（第952–953段故事）亦用mao和ひまわりキッズ版作片尾，原播有片末剪輯。",
-      "lastVerifiedAt": "2026-11-20",
+      "usageLabel": "第 381、382 回及 2018 年 12 月 31 日特別篇片尾，依逐回表。 2019年3月15日日本TV〈化石大発見！〉所在編排的特別片尾。使用mao演唱、ひまわりキッズ和聲的歌曲；當次片末剪輯與商業版的對應待原播音軌核對。 2018年9月14日第461回（第952–953段故事）亦用mao和ひまわりキッズ版作片尾，原播有片末剪輯。",
+      "lastVerifiedAt": "2026-12-12",
       "credits": [
         {
           "name": "mao",
@@ -23311,10 +27645,11 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "踊れ・どれ・ドラ ドラえもん音頭 2017",
       "artistDisplayName": "ドラっ子隊、水田わさび",
       "seasonIds": [
+        "2017-summer",
         "2019-summer",
         "2018-summer"
       ],
-      "usageLabel": "2019年日本TV7/19的40週年一小時特別篇及第491、492回（8/9、8/23）片尾。 2018夏日本TV第455、456、458–460回（7月20、27日，8月17、24、31日）片尾；8月3日另換曲，8月10日停播。",
+      "usageLabel": "2017/8/4、18、25 第 422–424 回片尾。 2019年日本TV7/19的40週年一小時特別篇及第491、492回（8/9、8/23）片尾。 2018夏日本TV第455、456、458–460回（7月20、27日，8月17、24、31日）片尾；8月3日另換曲，8月10日停播。",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -23350,7 +27685,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア發行日與4CD品番",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2018",
@@ -23442,6 +27777,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+          "label": "テレビ朝日｜2017 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+          "label": "ドラえもん放映リスト｜2017-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -23816,6 +28165,19 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "cocc-15982"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-10"
         }
       ],
       "links": [
@@ -23927,7 +28289,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "verifiedAt": "2026-11-20"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-12",
       "credits": [
         {
           "name": "ドラっ子隊",
@@ -24164,10 +28526,11 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "ハッピー☆ラッキー・バースデー!",
       "artistDisplayName": "水田わさび、大原めぐみ、かかずゆみ、木村昴、関智一",
       "seasonIds": [
+        "2016-summer",
         "2019-summer",
         "2018-summer"
       ],
-      "usageLabel": "2019年日本TV9/6生日特別篇中新作〈未来の迷宮 おかし城〉的片尾，播於接續重播的2017故事之前。 2018年9月7日日本19:00–19:54生日特輯〈クジラとまぼろしのパイプ島〉第951段故事片尾。",
+      "usageLabel": "2016 年 9 月 2 日生日特別篇片尾。 2019年日本TV9/6生日特別篇中新作〈未来の迷宮 おかし城〉的片尾，播於接續重播的2017故事之前。 2018年9月7日日本19:00–19:54生日特輯〈クジラとまぼろしのパイプ島〉第951段故事片尾。",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -24210,7 +28573,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア發行日與4CD品番",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://post.tv-asahi.co.jp/post-59659/",
@@ -24295,6 +28658,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+          "label": "テレビ朝日｜2016 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+          "label": "ドラえもん放映リスト｜2016-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -24519,6 +28896,19 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "https://open.spotify.com/track/79RDesOGktA2A0AAg3mbQj"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-11"
         }
       ],
       "links": [
@@ -24566,7 +28956,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "verifiedAt": "2026-11-20"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-12",
       "credits": [
         {
           "name": "水田わさび",
@@ -24742,9 +29132,11 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "ありがとう、オーレ!",
       "artistDisplayName": "木村昴",
       "seasonIds": [
+        "2017-spring",
+        "2018-spring",
         "2019-spring"
       ],
-      "usageLabel": "2019年日本TV第486回（6/14）胖虎生日主題播出的片尾。",
+      "usageLabel": "第 417、451 回胖虎生日主題片尾。第 417 回亦有劇中演唱。 2019年日本TV第486回（6/14）胖虎生日主題播出的片尾。",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -24787,7 +29179,49 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア發行日與4CD品番",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-19"
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://post.tv-asahi.co.jp/post-10184/",
+          "label": "テレ朝POST｜放送及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://post.tv-asahi.co.jp/post-49968/",
+          "label": "テレ朝POST｜放送及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+          "label": "ドラえもん放映リスト｜2017-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+          "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1465221722",
+          "label": "Apple Music JP｜日本｜40 週年合輯第 1 碟第 7 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -24867,14 +29301,88 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-19",
           "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-10184/",
+            "https://post.tv-asahi.co.jp/post-49968/",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-12"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.yodobashi.com/product/100000009003118068/",
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221722"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1465221722"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221722",
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-arigatou-ore-song-album"
         }
       ],
-      "links": [],
-      "lastVerifiedAt": "2026-11-19",
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1465221722",
+          "label": "日本｜40 週年合輯第 1 碟第 7 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-arigatou-ore-song-album"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
       "credits": [
         {
           "name": "木村昴",
           "role": "vocals"
+        },
+        {
+          "name": "清水東",
+          "role": "lyrics"
+        },
+        {
+          "name": "TΛXI",
+          "role": "composition"
+        },
+        {
+          "name": "TΛXI",
+          "role": "arrangement"
         }
       ],
       "recordings": [
@@ -24882,6 +29390,12 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "id": "doraemon-2005-arigatou-ore-song-columbia",
           "title": "ありがとう、オーレ!",
           "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-arigatou-ore-song-album",
+          "title": "ありがとう、オーレ!",
+          "kind": "character",
           "format": "unknown"
         }
       ],
@@ -24910,13 +29424,14 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       ],
       "followUp": [
         {
+          "note": "劇中演唱及片尾剪輯分開，商品時長不推定為原播長度。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
           "fields": [
-            "recordings",
-            "platform_availability"
+            "recording_format",
+            "platform_availability",
+            "official_video"
           ],
-          "note": "日本唱片資料與2019年TV放送記錄已對應；播出版長度與香港區曲目仍待核實。",
-          "resumeWhen": "取得該回正版原播片尾／片頭或明確標示同一演唱版的香港區單曲時補錄。",
-          "checkedAt": "2026-11-19"
+          "checkedAt": "2026-12-12"
         }
       ]
     },
@@ -24928,9 +29443,12 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "ドラえもん・えかきうた",
       "artistDisplayName": "ドラえもん（CV：水田わさび）",
       "seasonIds": [
+        "2017-summer",
+        "2018-winter",
+        "2018-spring",
         "2018-summer"
       ],
-      "usageLabel": "2018年7月6日日本TV第454回（第937–938段故事）片尾，當回無獨立片頭。",
+      "usageLabel": "第 425、426、446、447、449、450、452、453 回及 2018 年 1 月 7 日特別篇片尾。 2018年7月6日日本TV第454回（第937–938段故事）片尾，當回無獨立片頭。",
       "credits": [
         {
           "role": "vocals",
@@ -24943,9 +29461,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         {
           "role": "composition",
           "name": "菊池俊輔"
+        },
+        {
+          "role": "arrangement",
+          "name": "沢田完"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -24960,7 +29482,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア｜40週年4CD曲序及錄音名義",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://www.joysound.com/web/search/song/422526",
@@ -25024,6 +29546,41 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+          "label": "テレビ朝日｜2017 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+          "label": "ドラえもん放映リスト｜2017-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+          "label": "ドラえもん放映リスト｜2018-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+          "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯第 1 碟第 17 軌演唱與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -25211,6 +29768,45 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "https://open.spotify.com/track/0bPHgRAVXBniyAJOhgBqhn"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-14"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-14-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12"
         }
       ],
       "recordings": [
@@ -25851,9 +30447,4579 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "checkedAt": "2026-11-20"
         }
       ]
+    },
+    {
+      "id": "doraemon-2005-in-2",
+      "songId": "doraemon-2005-arigatou-ore-song",
+      "type": "IN",
+      "sequence": 2,
+      "titleJa": "ありがとう、オーレ!",
+      "artistDisplayName": "木村昴",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "第 417 回〈スランプ！ジャイアン愛の新曲〉劇中演唱，片尾另記。",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/doraemon40/",
+          "label": "日本コロムビア原版CD曲序、版名及演唱者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/0563/",
+          "label": "電視台當回生日主題故事及日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://tvablog.tv-asahi.co.jp/reading/wasadora93/106942/",
+          "label": "電視台出演者網誌記錄胖虎演唱這首片尾曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2019",
+          "label": "電視台2019年播出表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201904.html",
+          "label": "2019年逐回播出記錄及用曲位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア發行日與4CD品番",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://post.tv-asahi.co.jp/post-10184/",
+          "label": "テレ朝POST｜放送及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://post.tv-asahi.co.jp/post-49968/",
+          "label": "テレ朝POST｜放送及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+          "label": "ドラえもん放映リスト｜2017-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+          "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1465221722",
+          "label": "Apple Music JP｜日本｜40 週年合輯第 1 碟第 7 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/doraemon40/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201904.html"
+          ],
+          "verifiedAt": "2026-11-19",
+          "targetId": "doraemon-2005-arigatou-ore-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/doraemon40/"
+          ],
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/doraemon40/"
+          ],
+          "verifiedAt": "2026-11-19",
+          "targetId": "doraemon-2005-arigatou-ore-song-columbia"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/doraemon40/"
+          ],
+          "verifiedAt": "2026-11-19",
+          "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-11-19",
+          "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.yodobashi.com/product/100000009003118068/",
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221722"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1465221722"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221722",
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-arigatou-ore-song-album"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-10184/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-in-2"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1465221722",
+          "label": "日本｜40 週年合輯第 1 碟第 7 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-arigatou-ore-song-album"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "credits": [
+        {
+          "name": "木村昴",
+          "role": "vocals"
+        },
+        {
+          "name": "清水東",
+          "role": "lyrics"
+        },
+        {
+          "name": "TΛXI",
+          "role": "composition"
+        },
+        {
+          "name": "TΛXI",
+          "role": "arrangement"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-arigatou-ore-song-columbia",
+          "title": "ありがとう、オーレ!",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-arigatou-ore-song-album",
+          "title": "ありがとう、オーレ!",
+          "kind": "character",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-40818-21",
+          "title": "テレビアニメ放送40周年記念 ドラえもん うたのコレクション",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "date": {
+            "value": "2019-06-05",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "ありがとう、オーレ!",
+              "position": 7,
+              "disc": 1,
+              "recordingId": "doraemon-2005-arigatou-ore-song-columbia"
+            }
+          ],
+          "catalogNumber": "COCX-40818-21"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "劇中演唱及片尾剪輯分開，商品時長不推定為原播長度。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-16",
+      "songId": "doraemon-2005-ed-16-song",
+      "type": "ED",
+      "sequence": 16,
+      "titleJa": "ウンタカダンス",
+      "artistDisplayName": "ウンタカ！ドラドラ団",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring"
+      ],
+      "usageLabel": "第 365–370、375、376 回片尾。4 月 1 日特別編成另有真人舞蹈企劃。",
+      "credits": [
+        {
+          "name": "ウンタカ！ドラドラ団",
+          "role": "vocals"
+        },
+        {
+          "name": "平野航",
+          "role": "lyrics"
+        },
+        {
+          "name": "平野航",
+          "role": "composition"
+        },
+        {
+          "name": "平野航",
+          "role": "arrangement"
+        },
+        {
+          "role": "group_member",
+          "name": "エヴァ",
+          "groupName": "ウンタカ！ドラドラ団"
+        },
+        {
+          "role": "group_member",
+          "name": "棚橋弘至",
+          "groupName": "ウンタカ！ドラドラ団"
+        },
+        {
+          "role": "group_member",
+          "name": "真壁刀義",
+          "groupName": "ウンタカ！ドラドラ団"
+        },
+        {
+          "role": "group_member",
+          "name": "小島よしお",
+          "groupName": "ウンタカ！ドラドラ団"
+        },
+        {
+          "role": "group_member",
+          "name": "ツチダマ",
+          "groupName": "ウンタカ！ドラドラ団"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/",
+          "label": "Universal Music｜單曲及各演唱版本",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.universal-music.co.jp/untaka-doradoradan/biography/",
+          "label": "Universal Music｜成員與主題曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://doraeiga.com/2016/news/",
+          "label": "電影官網｜電視片尾及單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+          "label": "ドラえもん放映リスト｜2016-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+          "label": "ドラえもん放映リスト｜2016-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+          "label": "アニソンライブラリー｜主題歌署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1082928819",
+          "label": "Apple Music JP｜日本｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1082928820",
+          "label": "Apple Music JP｜日本｜單曲第 2 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1082929451",
+          "label": "Apple Music JP｜日本｜單曲第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Vn4GyRCCNbQ",
+          "label": "UNIVERSAL MUSIC JAPAN｜ウンタカ！ドラドラ団 – ウンタカダンス",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/",
+            "https://www.universal-music.co.jp/untaka-doradoradan/biography/",
+            "https://doraeiga.com/2016/news/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-16-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/",
+            "https://www.universal-music.co.jp/untaka-doradoradan/biography/",
+            "https://doraeiga.com/2016/news/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-16"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/",
+            "https://www.universal-music.co.jp/untaka-doradoradan/biography/",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-16-song-track-1"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1082928819"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1082928819"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-16-song-track-2"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1082928820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1082928820"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-16-song-track-3"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1082929451"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1082929451"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-16-song-track-4"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "upch-80427"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=Vn4GyRCCNbQ"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "Vn4GyRCCNbQ"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1082928819",
+          "label": "日本｜單曲第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-16-song-track-1"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1082928820",
+          "label": "日本｜單曲第 2 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-16-song-track-2"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1082929451",
+          "label": "日本｜單曲第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-16-song-track-3"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-16-song-track-1",
+          "title": "ウンタカダンス",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-16-song-track-2",
+          "title": "ウンタカダンス（エヴァちゃん）",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-16-song-track-3",
+          "title": "ウンタカダンス（棚橋弘至・真壁刀義・小島よしお）",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-16-song-track-4",
+          "title": "ウンタカダンス（カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "upch-80427",
+          "title": "ウンタカダンス",
+          "type": "single",
+          "artistDisplayName": "ウンタカ！ドラドラ団",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ウンタカダンス",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-16-song-track-1"
+            },
+            {
+              "title": "ウンタカダンス（エヴァちゃん）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "doraemon-2005-ed-16-song-track-2"
+            },
+            {
+              "title": "ウンタカダンス（棚橋弘至・真壁刀義・小島よしお）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "doraemon-2005-ed-16-song-track-3"
+            },
+            {
+              "title": "ウンタカダンス（カラオケ）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "doraemon-2005-ed-16-song-track-4"
+            }
+          ],
+          "catalogNumber": "UPCH-80427",
+          "date": {
+            "value": "2016-02-24",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "2015 秋片尾待接入。日本曲頁僅確認目錄。",
+          "resumeWhen": "核對 2015 年 10 月 30 日起的日本原播、各演唱剪接與地區供應。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "use_quarters"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-17",
+      "songId": "doraemon-2005-ed-17-song",
+      "type": "ED",
+      "sequence": 17,
+      "titleJa": "空へ",
+      "artistDisplayName": "山崎まさよし",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring"
+      ],
+      "usageLabel": "第 371、373、374 回及 2016 年 3 月 4 日電影特別編成的電視片尾。",
+      "credits": [
+        {
+          "name": "山崎まさよし",
+          "role": "vocals"
+        },
+        {
+          "name": "山崎将義",
+          "role": "lyrics"
+        },
+        {
+          "name": "山崎将義",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+          "label": "山崎まさよし｜ドラえもん盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+          "label": "テレビ朝日｜2016 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+          "label": "アニソンライブラリー｜主題歌署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+          "label": "ドラえもん放映リスト｜2016-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+          "label": "ドラえもん放映リスト｜2016-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1444622682",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1444622682",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1444622687",
+          "label": "Apple Music HK｜香港｜伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1444622687",
+          "label": "Apple Music JP｜日本｜伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i",
+          "label": "Spotify GLOBAL｜空へ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xe0yINT52ZM",
+          "label": "MYamazakiVEVO｜山崎まさよし｜空へ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ryrtaeu4TSc",
+          "label": "OfficeAugusta｜山崎まさよし｜空へ（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+            "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-17-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+            "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-17"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-17-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-17-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "upch-80426"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1444622682"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1444622682"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1444622682"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1444622682"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1444622687"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1444622687"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1444622687"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1444622687"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=xe0yINT52ZM"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "xe0yINT52ZM"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=Ryrtaeu4TSc"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "Ryrtaeu4TSc"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1444622682",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1444622682",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1444622687",
+          "label": "香港｜伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1444622687",
+          "label": "日本｜伴奏",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-instrumental"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i",
+          "label": "空へ",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-17-song-single",
+          "title": "空へ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-17-song-instrumental",
+          "title": "空へ（Backing Track）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "upch-80426",
+          "title": "空へ",
+          "type": "single",
+          "artistDisplayName": "山崎まさよし",
+          "region": "JP",
+          "edition": "ドラえもん盤",
+          "tracks": [
+            {
+              "title": "空へ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-17-song-single"
+            },
+            {
+              "title": "空へ（Backing Track）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "doraemon-2005-ed-17-song-instrumental"
+            }
+          ],
+          "catalogNumber": "UPCH-80426",
+          "date": {
+            "value": "2016-03-02",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電影主題曲在電視節目的使用依逐回紀錄，電影本篇另計。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-op-4",
+      "songId": "doraemon-2005-ed-17-song",
+      "type": "OP",
+      "sequence": 4,
+      "titleJa": "空へ",
+      "artistDisplayName": "山崎まさよし",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring"
+      ],
+      "usageLabel": "第 372 回和 2016 年 4 月 1 日特別編成片頭。",
+      "credits": [
+        {
+          "name": "山崎まさよし",
+          "role": "vocals"
+        },
+        {
+          "name": "山崎将義",
+          "role": "lyrics"
+        },
+        {
+          "name": "山崎将義",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+          "label": "山崎まさよし｜ドラえもん盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+          "label": "テレビ朝日｜2016 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+          "label": "アニソンライブラリー｜主題歌署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+          "label": "ドラえもん放映リスト｜2016-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+          "label": "ドラえもん放映リスト｜2016-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1444622682",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1444622682",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1444622687",
+          "label": "Apple Music HK｜香港｜伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1444622687",
+          "label": "Apple Music JP｜日本｜伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i",
+          "label": "Spotify GLOBAL｜空へ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xe0yINT52ZM",
+          "label": "MYamazakiVEVO｜山崎まさよし｜空へ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Ryrtaeu4TSc",
+          "label": "OfficeAugusta｜山崎まさよし｜空へ（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+            "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-17-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-17-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-17-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "upch-80426"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1444622682"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1444622682"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1444622682"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1444622682"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1444622687"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1444622687"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1444622687"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1444622687"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/yama/discography/sorahe_doraemon/",
+            "https://www.tv-asahi.co.jp/doraemon_2017/story/bk/2016.html",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-op-4"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=xe0yINT52ZM"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "xe0yINT52ZM"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=Ryrtaeu4TSc"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "Ryrtaeu4TSc"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1444622682",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1444622682",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1444622687",
+          "label": "香港｜伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1444622687",
+          "label": "日本｜伴奏",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-17-song-instrumental"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1BewDJrYxLgN9nS2zhZY1i",
+          "label": "空へ",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-17-song-single",
+          "title": "空へ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-17-song-instrumental",
+          "title": "空へ（Backing Track）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "upch-80426",
+          "title": "空へ",
+          "type": "single",
+          "artistDisplayName": "山崎まさよし",
+          "region": "JP",
+          "edition": "ドラえもん盤",
+          "tracks": [
+            {
+              "title": "空へ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-17-song-single"
+            },
+            {
+              "title": "空へ（Backing Track）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "doraemon-2005-ed-17-song-instrumental"
+            }
+          ],
+          "catalogNumber": "UPCH-80426",
+          "date": {
+            "value": "2016-03-02",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電影主題曲在電視節目的使用依逐回紀錄，電影本篇另計。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-19",
+      "songId": "doraemon-2005-ed-19-song",
+      "type": "ED",
+      "sequence": 19,
+      "titleJa": "僕の心をつくってよ",
+      "artistDisplayName": "平井堅",
+      "seasonIds": [
+        "2017-winter",
+        "2017-spring"
+      ],
+      "usageLabel": "2017 年 3 月 3 日電影特別編成及第 410、412 回電視片尾。",
+      "credits": [
+        {
+          "name": "平井堅",
+          "role": "vocals"
+        },
+        {
+          "name": "平井堅",
+          "role": "lyrics"
+        },
+        {
+          "name": "平井堅",
+          "role": "composition"
+        },
+        {
+          "name": "亀田誠治",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+          "label": "Sony Music｜映画盤與單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+          "label": "テレビ朝日｜2017 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+          "label": "アニソンライブラリー｜主題歌署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+          "label": "ドラえもん放映リスト｜2017-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+          "label": "ドラえもん放映リスト｜2017-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1519722411",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1538113578",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1563353853",
+          "label": "Apple Music HK｜香港｜專輯第 5 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1563353853",
+          "label": "Apple Music JP｜日本｜專輯第 5 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=o-2_rEgXH64",
+          "label": "平井 堅 YouTube Official Channel｜平井堅｜僕の心をつくってよ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pDKRk4IKauY",
+          "label": "平井 堅 YouTube Official Channel｜平井堅｜僕の心をつくってよ（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-19-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-19"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-19-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-19-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bvcl-776-777"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bvcl-779"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bvcl-778"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1519722411"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1519722411"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1538113578"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1538113578"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1563353853"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1563353853"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1563353853"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1563353853"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=o-2_rEgXH64"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "o-2_rEgXH64"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=pDKRk4IKauY"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "pDKRk4IKauY"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1519722411",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-19-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538113578",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-19-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1563353853",
+          "label": "香港｜專輯第 5 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1563353853",
+          "label": "日本｜專輯第 5 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-19-song-single",
+          "title": "僕の心をつくってよ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-19-song-instrumental",
+          "title": "僕の心をつくってよ（less vocal）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "bvcl-776-777",
+          "title": "僕の心をつくってよ",
+          "type": "single",
+          "artistDisplayName": "平井堅",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "僕の心をつくってよ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-19-song-single"
+            },
+            {
+              "title": "僕の心をつくってよ（less vocal）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "doraemon-2005-ed-19-song-instrumental"
+            }
+          ],
+          "catalogNumber": "BVCL-776/777",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "bvcl-779",
+          "title": "僕の心をつくってよ",
+          "type": "single",
+          "artistDisplayName": "平井堅",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "僕の心をつくってよ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-19-song-single"
+            },
+            {
+              "title": "僕の心をつくってよ（less vocal）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "doraemon-2005-ed-19-song-instrumental"
+            }
+          ],
+          "catalogNumber": "BVCL-779",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "bvcl-778",
+          "title": "僕の心をつくってよ",
+          "type": "single",
+          "artistDisplayName": "平井堅",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "僕の心をつくってよ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-19-song-single"
+            }
+          ],
+          "catalogNumber": "BVCL-778",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電影主題曲在電視節目的使用依逐回紀錄，電影本篇另計。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-op-5",
+      "songId": "doraemon-2005-ed-19-song",
+      "type": "OP",
+      "sequence": 5,
+      "titleJa": "僕の心をつくってよ",
+      "artistDisplayName": "平井堅",
+      "seasonIds": [
+        "2017-winter"
+      ],
+      "usageLabel": "第 408 回片頭，2017 年 2 月 24 日。",
+      "credits": [
+        {
+          "name": "平井堅",
+          "role": "vocals"
+        },
+        {
+          "name": "平井堅",
+          "role": "lyrics"
+        },
+        {
+          "name": "平井堅",
+          "role": "composition"
+        },
+        {
+          "name": "亀田誠治",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+          "label": "Sony Music｜映画盤與單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+          "label": "テレビ朝日｜2017 年",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+          "label": "アニソンライブラリー｜主題歌署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+          "label": "ドラえもん放映リスト｜2017-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+          "label": "ドラえもん放映リスト｜2017-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1519722411",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1538113578",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1563353853",
+          "label": "Apple Music HK｜香港｜專輯第 5 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1563353853",
+          "label": "Apple Music JP｜日本｜專輯第 5 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=o-2_rEgXH64",
+          "label": "平井 堅 YouTube Official Channel｜平井堅｜僕の心をつくってよ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pDKRk4IKauY",
+          "label": "平井 堅 YouTube Official Channel｜平井堅｜僕の心をつくってよ（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-19-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-19-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-19-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bvcl-776-777"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bvcl-779"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bvcl-778"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1519722411"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1519722411"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1538113578"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1538113578"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1563353853"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1563353853"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1563353853"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1563353853"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/KenHirai/info/478135",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/?y=2017",
+            "https://japan-anime-song.com/dora-emon-shin-dai-2-ki-14392/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-op-5"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=o-2_rEgXH64"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "o-2_rEgXH64"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=pDKRk4IKauY"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "pDKRk4IKauY"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1519722411",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-19-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538113578",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-19-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1563353853",
+          "label": "香港｜專輯第 5 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1563353853",
+          "label": "日本｜專輯第 5 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-19-song-single",
+          "title": "僕の心をつくってよ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-19-song-instrumental",
+          "title": "僕の心をつくってよ（less vocal）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "bvcl-776-777",
+          "title": "僕の心をつくってよ",
+          "type": "single",
+          "artistDisplayName": "平井堅",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "僕の心をつくってよ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-19-song-single"
+            },
+            {
+              "title": "僕の心をつくってよ（less vocal）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "doraemon-2005-ed-19-song-instrumental"
+            }
+          ],
+          "catalogNumber": "BVCL-776/777",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "bvcl-779",
+          "title": "僕の心をつくってよ",
+          "type": "single",
+          "artistDisplayName": "平井堅",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "僕の心をつくってよ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-19-song-single"
+            },
+            {
+              "title": "僕の心をつくってよ（less vocal）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "doraemon-2005-ed-19-song-instrumental"
+            }
+          ],
+          "catalogNumber": "BVCL-779",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "bvcl-778",
+          "title": "僕の心をつくってよ",
+          "type": "single",
+          "artistDisplayName": "平井堅",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "僕の心をつくってよ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-ed-19-song-single"
+            }
+          ],
+          "catalogNumber": "BVCL-778",
+          "date": {
+            "value": "2017-03-01",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電影主題曲在電視節目的使用依逐回紀錄，電影本篇另計。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-18",
+      "songId": "doraemon-2005-ed-18-song",
+      "type": "ED",
+      "sequence": 18,
+      "titleJa": "パオパオダンス",
+      "artistDisplayName": "mao、ひばり児童合唱団",
+      "seasonIds": [
+        "2016-fall",
+        "2017-winter"
+      ],
+      "usageLabel": "2016 年 10 月 28 日起，第 395–398、400–407、409 回片尾。第 408 回的短版另待原播確認。",
+      "credits": [
+        {
+          "name": "mao",
+          "role": "vocals"
+        },
+        {
+          "name": "ひばり児童合唱団",
+          "role": "vocals"
+        },
+        {
+          "name": "マイクスギヤマ",
+          "role": "lyrics"
+        },
+        {
+          "name": "沢田完",
+          "role": "composition"
+        },
+        {
+          "name": "沢田完",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+          "label": "テレビ朝日｜資料廣播、電影宣傳及換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア｜COCX-40818-21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/doraemonbest/",
+          "label": "日本コロムビア｜電視播放版本",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+          "label": "ドラえもん放映リスト｜2016-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+          "label": "ドラえもん放映リスト｜2017-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1189856254",
+          "label": "Apple Music JP｜日本｜パオパオダンス",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1189856255",
+          "label": "Apple Music JP｜日本｜パオパオダンス（TVサイズ）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1465221721",
+          "label": "Apple Music JP｜日本｜パオパオダンス（テレビ放送バージョン）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40272-3/",
+          "label": "日本コロムビア｜COCX-40272-3",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/doraemonbest/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-18-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/doraemonbest/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-18"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1189856254"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1189856254"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1189856254"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-18-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1189856255"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1189856255"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1189856255"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-18-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221721"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1465221721"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221721"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-18-song-broadcast"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40272-3/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40272-3"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1189856254",
+          "label": "日本｜パオパオダンス",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-18-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1189856255",
+          "label": "日本｜パオパオダンス（TVサイズ）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-18-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1465221721",
+          "label": "日本｜パオパオダンス（テレビ放送バージョン）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-18-song-broadcast"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-18-song-single",
+          "title": "パオパオダンス",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-ed-18-song-tv",
+          "title": "パオパオダンス（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "doraemon-2005-ed-18-song-broadcast",
+          "title": "パオパオダンス（テレビ放送バージョン）",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-40818-21",
+          "title": "テレビアニメ放送40周年記念 ドラえもん うたのコレクション",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-06-05",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "パオパオダンス（テレビ放送バージョン）",
+              "disc": 1,
+              "position": 6,
+              "recordingId": "doraemon-2005-ed-18-song-broadcast"
+            }
+          ],
+          "catalogNumber": "COCX-40818-21"
+        },
+        {
+          "id": "cocx-40272-3",
+          "title": "ドラえもん ドラガオじゃんけん",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本2CD",
+          "tracks": [
+            {
+              "title": "パオパオダンス（テレビ放送バージョン）",
+              "disc": 1,
+              "position": 7
+            }
+          ],
+          "catalogNumber": "COCX-40272-3"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "商品 TVサイズ 約 71 秒，40 週年合輯的テレビ放送バージョン約 159 秒。第 408 回逐回表列短版，另有未播放之說。",
+          "resumeWhen": "取得第 408 回日本母帶及片尾掛字時比對長度、聲部及平台錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "type": "ED",
+      "sequence": 20,
+      "titleJa": "ドラえもん",
+      "artistDisplayName": "星野源",
+      "seasonIds": [
+        "2018-winter",
+        "2018-spring"
+      ],
+      "songId": "doraemon-2005-op-1-song",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://post.tv-asahi.co.jp/post-118037/",
+          "label": "テレビ朝日：星野源演唱的常態TV OP及2020年改畫面",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/%E5%93%86%E5%95%A6A%E5%A4%A2_(2005%E5%B9%B4%E9%9B%BB%E8%A6%96%E5%8B%95%E7%95%AB)",
+          "label": "中文2005年版歌曲表：原名、演唱及TV期間",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-10-19"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/202410.html",
+          "label": "逐集交叉索引：2024秋OP切換前後",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://post.tv-asahi.co.jp/post-354343/",
+          "label": "テレビ朝日 2019年10月起用與末次播出",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-11-07"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A023121/VIZL-1346.html",
+          "label": "Speedstar 2018年單曲曲目",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-11-07"
+        },
+        {
+          "url": "https://www.hoshinogen.com/special/doraemon/",
+          "label": "星野源 特設頁與單曲兩款",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Wt5AhyH6BRE",
+          "label": "ドラえもん官方無字幕片頭",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-11-07"
+        },
+        {
+          "url": "https://doraeiga.com/2018/",
+          "label": "電影官方列星野源詞曲編與菊池俊輔間奏作曲",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-11-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/244910/",
+          "label": "原曲詞曲編及間奏作曲交叉核對",
+          "language": "ja",
+          "role": "cross_check",
+          "verifiedAt": "2026-11-12"
+        },
+        {
+          "url": "https://dora-world.com/contents/3622",
+          "label": "作品方、放送方或唱片公司正式資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/202010.html",
+          "label": "原期歌曲、名義與逐話用途交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1348205543",
+          "label": "Apple Music HK 區發行與曲序",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1348205599",
+          "label": "Apple Music HK 區曲目",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tDqktj-2BPs",
+          "label": "權利方官方影片及簡介",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201910.html",
+          "label": "2019秋逐回片頭、片尾與首播日期",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://post.tv-asahi.co.jp/post-35946/",
+          "label": "テレ朝POST｜放送及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+          "label": "ドラえもん放映リスト｜2018-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+          "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.billboard-japan.com/d_news/detail/59746/2",
+          "label": "Billboard Japan｜常規起用日",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2018 年第 438–442、445 回，另見 2 月 25 日、3 月 2 日及 4 月 6 日電視特別編成片尾。2 月 2 日先配電影預告，2 月 9 日起常規播放。",
+      "evidence": [
+        {
+          "target": "song",
+          "targetId": "doraemon-2005-op-1-song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-118037/",
+            "https://zh.wikipedia.org/wiki/%E5%93%86%E5%95%A6A%E5%A4%A2_(2005%E5%B9%B4%E9%9B%BB%E8%A6%96%E5%8B%95%E7%95%AB)",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/202410.html"
+          ],
+          "verifiedAt": "2026-10-19"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A023121/VIZL-1346.html"
+          ],
+          "verifiedAt": "2026-11-07",
+          "targetId": "doraemon-2005-op-1-song-original"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "catalog_number",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A023121/VIZL-1346.html",
+            "https://www.hoshinogen.com/special/doraemon/"
+          ],
+          "verifiedAt": "2026-11-07",
+          "targetId": "victor-vizl-1346"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "catalog_number",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A023121/VIZL-1346.html",
+            "https://www.hoshinogen.com/special/doraemon/"
+          ],
+          "verifiedAt": "2026-11-07",
+          "targetId": "victor-vicl-37373"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://doraeiga.com/2018/",
+            "https://www.uta-net.com/song/244910/",
+            "https://post.tv-asahi.co.jp/post-118037/"
+          ],
+          "verifiedAt": "2026-11-12"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "date"
+          ],
+          "sourceUrls": [
+            "https://www.hoshinogen.com/special/doraemon/"
+          ],
+          "verifiedAt": "2026-11-15",
+          "targetId": "doraemon-2005-op-1-song"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1348205599"
+          ],
+          "verifiedAt": "2026-11-15",
+          "targetId": "https://music.apple.com/hk/song/1348205599"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://www.hoshinogen.com/special/doraemon/",
+            "https://music.apple.com/hk/album/1348205543"
+          ],
+          "verifiedAt": "2026-11-15",
+          "targetId": "apple-hk-1348205543"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-35946/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+            "https://www.billboard-japan.com/d_news/detail/59746/2"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-20"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-op-1-song-original",
+          "title": "ドラえもん",
+          "format": "unknown",
+          "kind": "vocal"
+        }
+      ],
+      "releases": [
+        {
+          "id": "victor-vizl-1346",
+          "title": "ドラえもん",
+          "type": "single",
+          "artistDisplayName": "星野源",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "ドラえもん",
+              "recordingId": "doraemon-2005-op-1-song-original",
+              "position": 1
+            }
+          ],
+          "label": "Speedstar Records",
+          "catalogNumber": "VIZL-1346",
+          "edition": "初回限定盤CD＋DVD"
+        },
+        {
+          "id": "victor-vicl-37373",
+          "title": "ドラえもん",
+          "type": "single",
+          "artistDisplayName": "星野源",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "ドラえもん",
+              "recordingId": "doraemon-2005-op-1-song-original",
+              "position": 1
+            }
+          ],
+          "label": "Speedstar Records",
+          "catalogNumber": "VICL-37373",
+          "edition": "通常盤CD"
+        },
+        {
+          "id": "apple-hk-1348205543",
+          "title": "ドラえもん",
+          "type": "single",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          },
+          "artistDisplayName": "星野源",
+          "edition": "香港區數位版",
+          "region": "HK",
+          "tracks": [
+            {
+              "title": "ドラえもん",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "doraemon-2005-op-1-song-original"
+            }
+          ],
+          "label": "SPEEDSTAR RECORDS"
+        }
+      ],
+      "credits": [
+        {
+          "name": "星野源",
+          "role": "vocals"
+        },
+        {
+          "name": "星野源",
+          "role": "lyrics"
+        },
+        {
+          "name": "星野源",
+          "role": "composition"
+        },
+        {
+          "name": "菊池俊輔",
+          "role": "composition"
+        },
+        {
+          "name": "星野源",
+          "role": "arrangement"
+        }
+      ],
+      "id": "doraemon-2005-ed-20",
+      "releaseDate": "2018-02-28",
+      "links": [
+        {
+          "platform": "Apple Music",
+          "label": "ドラえもん｜Apple Music HK",
+          "url": "https://music.apple.com/hk/song/1348205599",
+          "linkType": "direct_track",
+          "region": "HK",
+          "releaseId": "apple-hk-1348205543",
+          "availability": "unknown",
+          "verifiedAt": "2026-11-15",
+          "recordingId": "doraemon-2005-op-1-song-original"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "星野源版於 2019 年 10 月起另作片頭，2018 年片尾使用分列。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-21",
+      "songId": "doraemon-2005-ed-21-song",
+      "type": "ED",
+      "sequence": 21,
+      "titleJa": "おとなりのプリンセス",
+      "artistDisplayName": "しずか（かかずゆみ）",
+      "seasonIds": [
+        "2018-spring"
+      ],
+      "usageLabel": "第 448 回片尾。",
+      "credits": [
+        {
+          "name": "かかずゆみ",
+          "role": "vocals"
+        },
+        {
+          "name": "マイクスギヤマ",
+          "role": "lyrics"
+        },
+        {
+          "name": "沢田完",
+          "role": "composition"
+        },
+        {
+          "name": "沢田完",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア｜COCX-40818-21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40272-3/",
+          "label": "日本コロムビア｜COCX-40272-3",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+          "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1465221739",
+          "label": "Apple Music JP｜日本｜40 週年合輯第 2 碟第 5 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1350612649",
+          "label": "Apple Music JP｜日本｜ドラガオじゃんけん 第 1 碟第 12 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/prod-info/COCX-40272-3/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-21-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/prod-info/COCX-40272-3/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-21"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-21-song-album"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40272-3/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40272-3"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221739"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1465221739"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1350612649"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1350612649"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1465221739",
+          "label": "日本｜40 週年合輯第 2 碟第 5 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-21-song-album"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1350612649",
+          "label": "日本｜ドラガオじゃんけん 第 1 碟第 12 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-21-song-album",
+          "title": "おとなりのプリンセス",
+          "kind": "character",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-40818-21",
+          "title": "テレビアニメ放送40周年記念 ドラえもん うたのコレクション",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-06-05",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "おとなりのプリンセス",
+              "disc": 2,
+              "position": 5,
+              "recordingId": "doraemon-2005-ed-21-song-album"
+            }
+          ],
+          "catalogNumber": "COCX-40818-21"
+        },
+        {
+          "id": "cocx-40272-3",
+          "title": "ドラえもん ドラガオじゃんけん",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本2CD",
+          "tracks": [
+            {
+              "title": "おとなりのプリンセス",
+              "disc": 1,
+              "position": 12
+            }
+          ],
+          "catalogNumber": "COCX-40272-3"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視用曲與商品版分列。平台只核實曲目與收錄版本。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-22",
+      "songId": "doraemon-2005-ed-22-song",
+      "type": "ED",
+      "sequence": 22,
+      "titleJa": "Ding! Dong! クリスマスの魔法",
+      "artistDisplayName": "水田わさび、大原めぐみ、かかずゆみ、木村昴、関智一",
+      "seasonIds": [
+        "2018-fall"
+      ],
+      "usageLabel": "第 469、470 回五人合唱片尾。發行版和聲為ひばり児童合唱団。",
+      "credits": [
+        {
+          "name": "水田わさび",
+          "role": "vocals"
+        },
+        {
+          "name": "大原めぐみ",
+          "role": "vocals"
+        },
+        {
+          "name": "かかずゆみ",
+          "role": "vocals"
+        },
+        {
+          "name": "木村昴",
+          "role": "vocals"
+        },
+        {
+          "name": "関智一",
+          "role": "vocals"
+        },
+        {
+          "name": "マイクスギヤマ",
+          "role": "lyrics"
+        },
+        {
+          "name": "沢田完",
+          "role": "composition"
+        },
+        {
+          "name": "沢田完",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://post.tv-asahi.co.jp/post-68890/",
+          "label": "テレ朝POST｜放送及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア｜COCX-40818-21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+          "label": "ドラえもん放映リスト｜2018-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1465221720",
+          "label": "Apple Music JP｜日本｜40 週年合輯第 1 碟第 5 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-68890/",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-22-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-68890/",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-22"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-68890/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://post.tv-asahi.co.jp/post-68890/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-22-song-album"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221720"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1465221720"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1465221720",
+          "label": "日本｜40 週年合輯第 1 碟第 5 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ed-22-song-album"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ed-22-song-album",
+          "title": "Ding! Dong! クリスマスの魔法",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "水田わさび",
+              "role": "vocals"
+            },
+            {
+              "name": "大原めぐみ",
+              "role": "vocals"
+            },
+            {
+              "name": "かかずゆみ",
+              "role": "vocals"
+            },
+            {
+              "name": "木村昴",
+              "role": "vocals"
+            },
+            {
+              "name": "関智一",
+              "role": "vocals"
+            },
+            {
+              "name": "ひばり児童合唱団",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-40818-21",
+          "title": "テレビアニメ放送40周年記念 ドラえもん うたのコレクション",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-06-05",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "Ding! Dong! クリスマスの魔法",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "doraemon-2005-ed-22-song-album"
+            }
+          ],
+          "catalogNumber": "COCX-40818-21"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視用曲與商品版分列。平台只核實曲目與收錄版本。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-in-3",
+      "songId": "doraemon-2005-ed-22-song",
+      "type": "IN",
+      "sequence": 3,
+      "titleJa": "Ding! Dong! クリスマスの魔法",
+      "artistDisplayName": "ジャイアン（木村昴）",
+      "seasonIds": [
+        "2018-fall"
+      ],
+      "usageLabel": "第 470 回劇中獨唱。與同回五人合唱片尾分列。",
+      "credits": [
+        {
+          "name": "木村昴",
+          "role": "vocals"
+        },
+        {
+          "name": "マイクスギヤマ",
+          "role": "lyrics"
+        },
+        {
+          "name": "沢田完",
+          "role": "composition"
+        },
+        {
+          "name": "沢田完",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://post.tv-asahi.co.jp/post-68890/",
+          "label": "テレ朝POST｜放送及演出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア｜COCX-40818-21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+          "label": "ドラえもん放映リスト｜2018-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-68890/",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ed-22-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-68890/",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-in-3"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://post.tv-asahi.co.jp/post-68890/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "未見單獨發行的劇中獨唱版。",
+          "resumeWhen": "權利方公布胖虎獨唱版或原片可核時再查各地發行。",
+          "fields": [
+            "recordings",
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ts-1",
+      "songId": "doraemon-2005-ts-1-song",
+      "type": "TS",
+      "sequence": 1,
+      "titleJa": "びっくりラッキーマンボ!",
+      "artistDisplayName": "水田わさび、大原めぐみ、かかずゆみ、木村昴、関智一",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring",
+        "2016-summer",
+        "2016-fall",
+        "2017-winter"
+      ],
+      "usageLabel": "資料廣播遊戲單元用曲。2017 年 1 月 13 日改電影企劃，逐回停用情況待核。",
+      "credits": [
+        {
+          "name": "水田わさび",
+          "role": "vocals"
+        },
+        {
+          "name": "大原めぐみ",
+          "role": "vocals"
+        },
+        {
+          "name": "かかずゆみ",
+          "role": "vocals"
+        },
+        {
+          "name": "木村昴",
+          "role": "vocals"
+        },
+        {
+          "name": "関智一",
+          "role": "vocals"
+        },
+        {
+          "name": "水野宗徳",
+          "role": "lyrics"
+        },
+        {
+          "name": "田中章喜",
+          "role": "composition"
+        },
+        {
+          "name": "中畑丈治",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+          "label": "テレビ朝日｜資料廣播、電影宣傳及換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア｜COCX-40818-21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40272-3/",
+          "label": "日本コロムビア｜COCX-40272-3",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://news.mynavi.jp/article/20161103-a025/",
+          "label": "マイナビ｜2016 年 11 月共舞",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+          "label": "ドラえもん放映リスト｜2015-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+          "label": "ドラえもん放映リスト｜2016-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+          "label": "ドラえもん放映リスト｜2016-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+          "label": "ドラえもん放映リスト｜2016-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+          "label": "ドラえもん放映リスト｜2016-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html",
+          "label": "ドラえもん放映リスト｜2017-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1465221724",
+          "label": "Apple Music JP｜日本｜40 週年合輯",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1350611469",
+          "label": "Apple Music JP｜日本｜ドラガオじゃんけん",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UJk-Xa4zSxY",
+          "label": "tvasahi｜データ放送であそぼう！びっくりラッキーマンボ!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/prod-info/COCX-40272-3/",
+            "https://news.mynavi.jp/article/20161103-a025/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ts-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/prod-info/COCX-40272-3/",
+            "https://news.mynavi.jp/article/20161103-a025/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201604.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201607.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201610.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201701.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ts-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ts-1-song-album"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40272-3/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40272-3"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221724"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1465221724"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1350611469"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1350611469"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=UJk-Xa4zSxY"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "UJk-Xa4zSxY"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1465221724",
+          "label": "日本｜40 週年合輯",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ts-1-song-album"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1350611469",
+          "label": "日本｜ドラガオじゃんけん",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ts-1-song-album",
+          "title": "びっくりラッキーマンボ!",
+          "kind": "character",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-40818-21",
+          "title": "テレビアニメ放送40周年記念 ドラえもん うたのコレクション",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-06-05",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "びっくりラッキーマンボ!",
+              "disc": 1,
+              "position": 8,
+              "recordingId": "doraemon-2005-ts-1-song-album"
+            }
+          ],
+          "catalogNumber": "COCX-40818-21"
+        },
+        {
+          "id": "cocx-40272-3",
+          "title": "ドラえもん ドラガオじゃんけん",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本2CD",
+          "tracks": [
+            {
+              "title": "びっくりラッキーマンボ!",
+              "disc": 1,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "COCX-40272-3"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以單元期間列季，未逐回確認，與正式片頭和片尾分列。",
+          "resumeWhen": "取得完整資料廣播紀錄時查較早及後續季度、暫停回次和區域授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "use_quarters"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ts-2",
+      "songId": "doraemon-2005-ts-2-song",
+      "type": "TS",
+      "sequence": 2,
+      "titleJa": "ドラガオじゃんけん",
+      "artistDisplayName": "水田わさび、大原めぐみ",
+      "seasonIds": [
+        "2017-spring",
+        "2017-summer",
+        "2017-fall",
+        "2018-winter",
+        "2018-spring",
+        "2018-summer",
+        "2018-fall",
+        "2019-winter",
+        "2019-spring",
+        "2019-summer"
+      ],
+      "usageLabel": "資料廣播猜拳單元用曲。2017 年 4 月 7 日起。2019 年第 472–493 回均見單元紀錄。另有かかずゆみ、木村昴、関智一的掛聲。",
+      "credits": [
+        {
+          "name": "水田わさび",
+          "role": "vocals"
+        },
+        {
+          "name": "大原めぐみ",
+          "role": "vocals"
+        },
+        {
+          "name": "新映吉郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "谷神甲次郎",
+          "role": "composition"
+        },
+        {
+          "name": "谷神甲次郎",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+          "label": "テレビ朝日｜資料廣播、電影宣傳及換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40818-21/",
+          "label": "日本コロムビア｜COCX-40818-21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40272-3/",
+          "label": "日本コロムビア｜COCX-40272-3",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon_2017/data/",
+          "label": "テレビ朝日｜節目尾段猜拳",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+          "label": "ドラえもん放映リスト｜2017-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+          "label": "ドラえもん放映リスト｜2017-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
+          "label": "ドラえもん放映リスト｜2017-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+          "label": "ドラえもん放映リスト｜2018-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+          "label": "ドラえもん放映リスト｜2018-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201807.html",
+          "label": "ドラえもん放映リスト｜2018-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+          "label": "ドラえもん放映リスト｜2018-fall 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201901.html",
+          "label": "ドラえもん放映リスト｜2019-winter 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201904.html",
+          "label": "ドラえもん放映リスト｜2019-spring 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201907.html",
+          "label": "ドラえもん放映リスト｜2019-summer 逐回播出紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yodobashi.com/product/100000009003118068/",
+          "label": "ヨドバシ｜40 週年合輯逐曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1465221732",
+          "label": "Apple Music JP｜日本｜40 週年合輯",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1350611462",
+          "label": "Apple Music JP｜日本｜ドラガオじゃんけん",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AvZoMJrFqeU",
+          "label": "tvasahi｜データ放送であそぼう！ドラガオじゃんけん",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/prod-info/COCX-40272-3/",
+            "https://www.tv-asahi.co.jp/doraemon_2017/data/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201807.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201901.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201904.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201907.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ts-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/news/bk/index2.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://columbia.jp/prod-info/COCX-40272-3/",
+            "https://www.tv-asahi.co.jp/doraemon_2017/data/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201704.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201707.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201807.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201901.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201904.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201907.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ts-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/",
+            "https://www.yodobashi.com/product/100000009003118068/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "doraemon-2005-ts-2-song-album"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40818-21"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40272-3/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40272-3"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1465221732"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1465221732"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1350611462"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1350611462"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=AvZoMJrFqeU"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "AvZoMJrFqeU"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1465221732",
+          "label": "日本｜40 週年合輯",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "doraemon-2005-ts-2-song-album"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1350611462",
+          "label": "日本｜ドラガオじゃんけん",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-ts-2-song-album",
+          "title": "ドラガオじゃんけん",
+          "kind": "character",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-40818-21",
+          "title": "テレビアニメ放送40周年記念 ドラえもん うたのコレクション",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2019-06-05",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "ドラガオじゃんけん",
+              "disc": 1,
+              "position": 16,
+              "recordingId": "doraemon-2005-ts-2-song-album"
+            }
+          ],
+          "catalogNumber": "COCX-40818-21"
+        },
+        {
+          "id": "cocx-40272-3",
+          "title": "ドラえもん ドラガオじゃんけん",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-07",
+            "precision": "day"
+          },
+          "edition": "日本2CD",
+          "tracks": [
+            {
+              "title": "ドラガオじゃんけん",
+              "disc": 1,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "COCX-40272-3"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以單元期間列季，未逐回確認，與正式片頭和片尾分列。",
+          "resumeWhen": "取得完整資料廣播紀錄時查較早及後續季度、暫停回次和區域授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "use_quarters"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
     }
   ],
-  "titleZhHant": "多啦A夢"
+  "titleZhHant": "多啦A夢",
+  "broadcastBySeason": {
+    "2016-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 365–372 回，按播出回次計，特別編成另列。"
+    },
+    "2016-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 373–383 回，按播出回次計，特別編成另列。"
+    },
+    "2016-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 384–392 回，按播出回次計，特別編成另列。"
+    },
+    "2016-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 393–401 回，按播出回次計，特別編成另列。"
+    },
+    "2017-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 402–409 回，按播出回次計，特別編成另列。"
+    },
+    "2017-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 410–420 回，按播出回次計，特別編成另列。"
+    },
+    "2017-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 421–426 回，按播出回次計，特別編成另列。"
+    },
+    "2017-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 427–434 回，按播出回次計，特別編成另列。"
+    },
+    "2018-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 435–442 回，按播出回次計，特別編成另列。"
+    },
+    "2018-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 443–453 回，按播出回次計，特別編成另列。"
+    },
+    "2018-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 454–461 回，按播出回次計，特別編成另列。"
+    },
+    "2018-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 462–471 回，按播出回次計，特別編成另列。"
+    },
+    "2019-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 472–478 回，按播出回次計，特別編成另列。"
+    },
+    "2019-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 479–488 回，按播出回次計，特別編成另列。"
+    },
+    "2019-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 489–493 回，按播出回次計，特別編成另列。"
+    }
+  }
 },
   {
   "anilistId": 966,

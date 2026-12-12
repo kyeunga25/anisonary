@@ -1,6 +1,16 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2026SpringThemeVideos = {
+  "8687:ED:16": [{"youtubeVideoId": "Vn4GyRCCNbQ", "title": "ウンタカ！ドラドラ団 – ウンタカダンス", "channelName": "UNIVERSAL MUSIC JAPAN", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "8687:OP:4": [{"youtubeVideoId": "xe0yINT52ZM", "title": "山崎まさよし｜空へ", "channelName": "MYamazakiVEVO", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "Ryrtaeu4TSc", "title": "山崎まさよし｜空へ（Short Ver.）", "channelName": "OfficeAugusta", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "8687:ED:17": [{"youtubeVideoId": "xe0yINT52ZM", "title": "山崎まさよし｜空へ", "channelName": "MYamazakiVEVO", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "Ryrtaeu4TSc", "title": "山崎まさよし｜空へ（Short Ver.）", "channelName": "OfficeAugusta", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "8687:OP:5": [{"youtubeVideoId": "o-2_rEgXH64", "title": "平井堅｜僕の心をつくってよ", "channelName": "平井 堅 YouTube Official Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "pDKRk4IKauY", "title": "平井堅｜僕の心をつくってよ（Short Ver.）", "channelName": "平井 堅 YouTube Official Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "8687:ED:19": [{"youtubeVideoId": "o-2_rEgXH64", "title": "平井堅｜僕の心をつくってよ", "channelName": "平井 堅 YouTube Official Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "pDKRk4IKauY", "title": "平井堅｜僕の心をつくってよ（Short Ver.）", "channelName": "平井 堅 YouTube Official Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "8687:TS:1": [{"youtubeVideoId": "UJk-Xa4zSxY", "title": "データ放送であそぼう！びっくりラッキーマンボ!", "channelName": "tvasahi", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "8687:TS:2": [{"youtubeVideoId": "AvZoMJrFqeU", "title": "データ放送であそぼう！ドラガオじゃんけん", "channelName": "tvasahi", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21:OP:18": [{"youtubeVideoId": "6eHuPYOJ2ZE", "title": "Hard Knock Days（Short Ver.）", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21:OP:19": [{"youtubeVideoId": "d6b4czE5v5Y", "title": "氣志團ときただにひろし／ウィーキャン！", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21:IN:5": [{"youtubeVideoId": "HJ0zK_EUc-4", "title": "ブラッディ・パーティー｜第 786 話音樂劇", "channelName": "東映アニメーション公式YouTubeチャンネル", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "21:OP:21": [
     {
       "youtubeVideoId": "V7nS-76cy64",

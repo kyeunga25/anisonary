@@ -1,6 +1,16 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2026SummerThemeVideos = {
+  "235:OP:42": [{"youtubeVideoId": "krhKpVGUebQ", "title": "羽", "channelName": "Bz", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:OP:43": [{"youtubeVideoId": "B8Sutzlr3Ew", "title": "世界はあなたの色になる", "channelName": "B'z - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:OP:44": [{"youtubeVideoId": "7PKBcobdcfQ", "title": "幾千の迷宮で 幾千の謎を解いて", "channelName": "BREAKERZ", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:OP:45": [{"youtubeVideoId": "cQz4zV7xJVA", "title": "Lie, Lie, Lie,", "channelName": "Maki Ohguro Official Channel", "type": "pv", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:ED:50": [{"youtubeVideoId": "YjfLuwFiyno", "title": "運命のルーレット廻して（Short Ver.）", "channelName": "La PomPon Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:ED:51": [{"youtubeVideoId": "j1zPVAx9LmY", "title": "ふたりの秒針", "channelName": "TAKUTO OFFICIAL YOUTUBE CHANNEL", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:ED:52": [{"youtubeVideoId": "T2n3R6fxFeo", "title": "SAWAGE☆LIFE（ノンクレジットED）", "channelName": "【アニメ】名探偵コナン公式", "type": "creditless_ed", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:ED:53": [{"youtubeVideoId": "dbBY5y_Ji1I", "title": "YESTERDAY LOVE（Short Ver.）", "channelName": "MaiKuraki", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:ED:54": [{"youtubeVideoId": "Fjqr2teNZG4", "title": "夢物語", "channelName": "BREAKERZ", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "235:ED:55": [{"youtubeVideoId": "p6nf7iyQugo", "title": "渡月橋 ～君 想ふ～（ノンクレジットED）", "channelName": "【アニメ】名探偵コナン公式", "type": "creditless_ed", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "235:OP:51": [
     {
       "youtubeVideoId": "7y3MRaVKKF8",

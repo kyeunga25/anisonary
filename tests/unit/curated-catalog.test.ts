@@ -5,7 +5,7 @@ import { curatedAnimeDetails, curatedSeasonDetails, curatedSeasons } from "@/dat
 import { curatedAnimeSeeds } from "@/data/curated-seeds";
 import { loadCatalogSearchData } from "@/data/page-data";
 import { publicJsonResponse } from "@/data/public-api-assets";
-import { buildCatalogSearchIndex, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
+import { allThemeSearchText, buildCatalogSearchIndex, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
 import { buildAnimeSearchText, buildThemeSearchText } from "@/utils/catalog-search";
 import { groupAnimeForBrowse } from "@/utils/anime-browse";
 import { groupCatalogYears } from "@/utils/catalog-directory";
@@ -138,7 +138,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
       entry.seasons.map((season) => buildAnimeSearchText(entry.anime, season)).join(" "),
       ...entry.anime.themes.map(buildThemeSearchText)
     ];
-    const indexedFields = [work.searchText, ...work.themes.map((theme) => theme.searchText)];
+    const indexedFields = [work.searchText, ...work.themes.map(allThemeSearchText)];
     for (const [field, original] of originalFields.entries()) {
       const indexed = indexedFields[field]!;
       const dropped = original.split(" ").find((word) => !indexed.includes(word));

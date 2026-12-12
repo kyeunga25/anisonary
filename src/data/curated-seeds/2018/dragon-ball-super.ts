@@ -12,15 +12,20 @@ export const dragonBallSuper: CuratedAnimeSeed = {
     "2018-winter",
     "2017-fall",
     "2017-spring",
-    "2017-summer"
+    "2017-summer",
+    "2016-winter",
+    "2016-spring",
+    "2016-summer",
+    "2016-fall",
+    "2017-winter"
   ],
   "startDate": "2015-07-05",
   "editorialWeekday": 7,
   "broadcastTimeJst": "09:00",
-  "broadcastLabel": "東映動畫製作，2015/7/5 起在日本富士電視台系週日 09:00 JST 播出，2018/3/25 第 131 話完結。2017/10/8 第 109、110 話採一小時編成。",
+  "broadcastLabel": "東映動畫製作，2015/7/5 起在日本富士電視台系週日 09:00 JST 播出，2018/3/25 第 131 話完結。2017/10/8 第 109、110 話採一小時編成。2016 冬第 26–36 話、春第 37–49 話、夏第 50–59 話、秋第 60–72 話，2017 冬第 73–83 話。第 66、108 話依富士台播出日。",
   "officialSiteUrl": "https://www.toei-anim.co.jp/tv/dragon_s/",
   "verifiedAt": "2026-12-03",
-  "metadataVerifiedAt": "2026-12-03",
+  "metadataVerifiedAt": "2026-12-12",
   "status": "finished",
   "sourceReferenceUrls": [
     "https://www.toei-anim.co.jp/tv/dragon_s/about/",
@@ -29,7 +34,11 @@ export const dragonBallSuper: CuratedAnimeSeed = {
     "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_Super_episodes",
     "https://zh.wikipedia.org/wiki/%E9%BE%8D%E7%8F%A0%E8%B6%85",
     "https://tubeculture.co/zh-hk/tv/titles/235/",
-    "https://cal.syoboi.jp/tid/3830"
+    "https://cal.syoboi.jp/tid/3830",
+    "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/",
+    "https://www.fujitv.co.jp/b_hp/dragonball_super/backnumber/115000004-66.html",
+    "https://www.fujitv.co.jp/b_hp/dragonball_super/backnumber/115000004-108.html",
+    "https://cal.syoboi.jp/tid/3830/time"
   ],
   "metadataSources": [
     {
@@ -44,7 +53,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "label": "東映動畫｜日本原播日期及一小時特別節目",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-12"
     },
     {
       "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
@@ -87,6 +96,34 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "role": "broadcast_cross_check",
       "language": "ja",
       "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/",
+      "label": "東映アニメーション｜製作及播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/b_hp/dragonball_super/backnumber/115000004-66.html",
+      "label": "フジテレビ｜第 66 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/b_hp/dragonball_super/backnumber/115000004-108.html",
+      "label": "フジテレビ｜第 108 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/3830/time",
+      "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
     }
   ],
   "themes": [
@@ -98,12 +135,13 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "titleJa": "限界突破×サバイバー",
       "artistDisplayName": "氷川きよし",
       "seasonIds": [
+        "2017-winter",
         "2017-spring",
         "2017-summer",
         "2017-fall",
         "2018-winter"
       ],
-      "usageLabel": "日本原 TV 第 77–130 話片頭。2017 春第 84–96 話，夏第 97–108 話，秋第 109–121 話，2018 冬第 122–130 話；第 131 話取消片頭，歌曲另作特別片尾。",
+      "usageLabel": "日本原 TV 第 77–130 話片頭。2017 冬自 2 月 5 日第 77 話至第 83 話，春第 84–96 話，夏第 97–108 話，秋第 109–121 話，2018 冬第 122–130 話；第 131 話取消片頭，歌曲另作特別片尾。",
       "credits": [
         {
           "role": "vocals",
@@ -122,7 +160,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "name": "籠島裕昌"
         }
       ],
-      "lastVerifiedAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -130,7 +168,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "label": "東映動畫｜歷任 OP、ED 與 2017 年 10 月 8 日換曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-03"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://columbia.jp/artist-info/hikawa/info/56564.html",
@@ -263,7 +301,56 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "label": "日本編成及逐話主題歌換曲",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/7K0hzTjRC0PCWXkBJuWcRH",
+          "label": "Spotify GLOBAL｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/2FgrV5R1CHzTsp4ljlyMSC",
+          "label": "Spotify GLOBAL｜TV サイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/357Bms0NYViMQz867SifqO",
+          "label": "Spotify GLOBAL｜原版卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/0YXFT3fq4aW02I6cC99yNL",
+          "label": "Spotify GLOBAL｜器樂 A",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/1ocNp1GROesZnmV14Yh84i",
+          "label": "Spotify GLOBAL｜器樂 B",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/40dp1w1vVIyA3PTsx0gHVM",
+          "label": "Spotify GLOBAL｜器樂 C",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -684,6 +771,91 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "dragon-ball-super-op-2"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-2"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/7K0hzTjRC0PCWXkBJuWcRH"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/7K0hzTjRC0PCWXkBJuWcRH"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/2FgrV5R1CHzTsp4ljlyMSC"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/2FgrV5R1CHzTsp4ljlyMSC"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/357Bms0NYViMQz867SifqO"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/357Bms0NYViMQz867SifqO"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/0YXFT3fq4aW02I6cC99yNL"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/0YXFT3fq4aW02I6cC99yNL"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1ocNp1GROesZnmV14Yh84i"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/1ocNp1GROesZnmV14Yh84i"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/40dp1w1vVIyA3PTsx0gHVM"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/40dp1w1vVIyA3PTsx0gHVM"
         }
       ],
       "links": [
@@ -785,6 +957,66 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-03",
           "recordingId": "dragon-ball-super-op-2-song-karaoke",
           "releaseId": "apple-jp-1296689980"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/7K0hzTjRC0PCWXkBJuWcRH",
+          "label": "單曲",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-2-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/2FgrV5R1CHzTsp4ljlyMSC",
+          "label": "TV サイズ",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-2-song-tv"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/357Bms0NYViMQz867SifqO",
+          "label": "原版卡拉 OK",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-2-song-karaoke"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/0YXFT3fq4aW02I6cC99yNL",
+          "label": "器樂 A",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-2-song-a-type"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1ocNp1GROesZnmV14Yh84i",
+          "label": "器樂 B",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-2-song-b-type"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/40dp1w1vVIyA3PTsx0gHVM",
+          "label": "器樂 C",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-2-song-c-type"
         }
       ],
       "recordings": [
@@ -5197,6 +5429,3318 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "note": "香港已核專輯及合輯原唱；獨立 TV サイズ目前只證實日本下載與原聲 CD。",
           "resumeWhen": "香港版權方或正版平台新增明示 TV サイズ的曲目時核對。",
           "checkedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-op-1",
+      "songId": "dragon-ball-super-op-1-song",
+      "type": "OP",
+      "sequence": 1,
+      "titleJa": "超絶☆ダイナミック!",
+      "artistDisplayName": "吉井和哉",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring",
+        "2016-summer",
+        "2016-fall",
+        "2017-winter"
+      ],
+      "usageLabel": "第 1–76 話片頭，2016 冬自第 26 話起，至 2017 年 1 月 29 日。",
+      "credits": [
+        {
+          "name": "吉井和哉",
+          "role": "vocals"
+        },
+        {
+          "name": "森雪之丞",
+          "role": "lyrics"
+        },
+        {
+          "name": "吉井和哉",
+          "role": "composition"
+        },
+        {
+          "name": "吉井和哉",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜超・主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+          "label": "日本コロムビア｜COCA-17058",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html",
+          "label": "日本コロムビア｜COZA-1114-5",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映アニメーション｜主題歌及歌手訪問",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1040758066",
+          "label": "Apple Music HK｜香港｜英語版",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd",
+          "label": "Spotify GLOBAL｜英語版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1040758067",
+          "label": "Apple Music HK｜香港｜伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV",
+          "label": "Spotify GLOBAL｜（Instrumental）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/yoshiikazuya/discography/COKM-33059.html",
+          "label": "日本コロムビア｜COKM-33059",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1040758063",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud",
+          "label": "Spotify GLOBAL｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uO5TYG4BBOk",
+          "label": "日本コロムビア 公式YouTubeチャンネル｜吉井和哉｜超絶☆ダイナミック!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-english"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1040758066"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1040758066"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1040758067"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1040758067"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "coca-17058"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "coza-1114-5"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COKM-33059.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COKM-33059.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cokm-33059"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1040758063"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1040758063"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=uO5TYG4BBOk"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "uO5TYG4BBOk"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1040758066",
+          "label": "香港｜英語版",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-english"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd",
+          "label": "英語版",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-english"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1040758067",
+          "label": "香港｜伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-instrumental"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV",
+          "label": "（Instrumental）",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1040758063",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud",
+          "label": "單曲第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-op-1-song-studio",
+          "title": "超絶☆ダイナミック!",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-1-song-english",
+          "title": "Cho-Zets☆Dynamic!",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-1-song-instrumental",
+          "title": "超絶☆ダイナミック!（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-1-song-tv",
+          "title": "超絶☆ダイナミック!（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "coca-17058",
+          "title": "超絶☆ダイナミック!",
+          "type": "single",
+          "artistDisplayName": "吉井和哉",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-op-1-song-studio"
+            },
+            {
+              "title": "Cho-Zets☆Dynamic!",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-op-1-song-english"
+            },
+            {
+              "title": "超絶☆ダイナミック!（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "dragon-ball-super-op-1-song-instrumental"
+            }
+          ],
+          "catalogNumber": "COCA-17058",
+          "date": {
+            "value": "2015-10-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "coza-1114-5",
+          "title": "超絶☆ダイナミック!",
+          "type": "single",
+          "artistDisplayName": "吉井和哉",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-op-1-song-studio"
+            },
+            {
+              "title": "Cho-Zets☆Dynamic!",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-op-1-song-english"
+            },
+            {
+              "title": "超絶☆ダイナミック!（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "dragon-ball-super-op-1-song-instrumental"
+            }
+          ],
+          "catalogNumber": "COZA-1114-5",
+          "date": {
+            "value": "2015-10-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!",
+              "disc": 1,
+              "position": 1
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cokm-33059",
+          "title": "超絶☆ダイナミック!（TVサイズ）",
+          "type": "single",
+          "artistDisplayName": "吉井和哉",
+          "region": "JP",
+          "edition": "日本配信",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!（TVサイズ）",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-op-1-song-tv"
+            }
+          ],
+          "catalogNumber": "COKM-33059",
+          "date": {
+            "value": "2015-07-05",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "2015 夏秋第 1–25 話待接入。原播剪輯與商品音源分列。",
+          "resumeWhen": "補 2015 夏秋名冊時核對早期季度。取得逐話掛字或權利方錄音清單時核對剪接及各地供應。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "use_quarters"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-3",
+      "songId": "dragon-ball-super-ed-3-song",
+      "type": "ED",
+      "sequence": 3,
+      "titleJa": "薄紅",
+      "artistDisplayName": "LACCO TOWER",
+      "seasonIds": [
+        "2016-winter"
+      ],
+      "usageLabel": "第 26–36 話片尾。",
+      "credits": [
+        {
+          "name": "LACCO TOWER",
+          "role": "vocals"
+        },
+        {
+          "name": "松川ケイスケ",
+          "role": "lyrics"
+        },
+        {
+          "name": "LACCO TOWER",
+          "role": "composition"
+        },
+        {
+          "name": "LACCO TOWER",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜超・主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/laccotower/discography/COCA-17099.html",
+          "label": "日本コロムビア｜COCA-17099",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映アニメーション｜主題歌及歌手訪問",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1076230528",
+          "label": "Apple Music JP｜日本｜伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1076230525",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/6SpBnEKushVPuLwUE3engo",
+          "label": "Spotify GLOBAL｜（Instrumental）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1650167919",
+          "label": "Apple Music HK｜香港｜絶好｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/43gGWCBvYyAaRNCIpcH21o",
+          "label": "Spotify GLOBAL｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZQkCktP8TS8",
+          "label": "LACCO TOWER OFFICIAL｜LACCO TOWER｜薄紅",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://columbia.jp/artist-info/laccotower/discography/COCA-17099.html",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-3-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-3"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/discography/COCA-17099.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-3-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/discography/COCA-17099.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-3-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1076230528"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1076230528"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1076230525"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1076230525"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/6SpBnEKushVPuLwUE3engo"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/6SpBnEKushVPuLwUE3engo"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/laccotower/discography/COCA-17099.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "coca-17099"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1650167919"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1650167919"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/43gGWCBvYyAaRNCIpcH21o"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/43gGWCBvYyAaRNCIpcH21o"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=ZQkCktP8TS8"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "ZQkCktP8TS8"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1076230528",
+          "label": "日本｜伴奏",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-3-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1076230525",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-3-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/6SpBnEKushVPuLwUE3engo",
+          "label": "（Instrumental）",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-3-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1650167919",
+          "label": "香港｜絶好｜第 1 碟第 1 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/43gGWCBvYyAaRNCIpcH21o",
+          "label": "單曲第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-3-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-3-song-studio",
+          "title": "薄紅",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-3-song-instrumental",
+          "title": "薄紅（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "coca-17099",
+          "title": "薄紅",
+          "type": "single",
+          "artistDisplayName": "LACCO TOWER",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "薄紅",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-3-song-studio"
+            },
+            {
+              "title": "薄紅（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "dragon-ball-super-ed-3-song-instrumental"
+            }
+          ],
+          "catalogNumber": "COCA-17099",
+          "date": {
+            "value": "2016-02-03",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "薄紅",
+              "disc": 1,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原播剪輯與商品音源分列。",
+          "resumeWhen": "取得逐話掛字或權利方錄音清單時核對剪接及各地供應。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-4",
+      "songId": "dragon-ball-super-ed-4-song",
+      "type": "ED",
+      "sequence": 4,
+      "titleJa": "Forever Dreaming",
+      "artistDisplayName": "Czecho No Republic",
+      "seasonIds": [
+        "2016-spring"
+      ],
+      "usageLabel": "第 37–49 話片尾。",
+      "credits": [
+        {
+          "name": "Czecho No Republic",
+          "role": "vocals"
+        },
+        {
+          "name": "武井優心",
+          "role": "lyrics"
+        },
+        {
+          "name": "武井優心",
+          "role": "composition"
+        },
+        {
+          "name": "Czecho No Republic",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜超・主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/czechonorepublic/discography/COCA-17191.html",
+          "label": "日本コロムビア｜COCA-17191",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/czechonorepublic/discography/COZX-1174-5.html",
+          "label": "日本コロムビア｜COZX-1174-5",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映アニメーション｜主題歌及歌手訪問",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1107592250",
+          "label": "Apple Music HK｜香港｜英語版",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/5Lmpfqt4H4ZHnrO6d6pwk2",
+          "label": "Spotify GLOBAL｜英語版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1097017420",
+          "label": "Apple Music HK｜香港｜TVサイズ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/6lyayQ5Tapag3v58JWmhcO",
+          "label": "Spotify GLOBAL｜チェコ盤第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/0f2St7FvYhyYuYbj19OOsI",
+          "label": "Spotify GLOBAL｜チェコ盤第 3 軌英語版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1107592248",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/1bQYe1kOeCanAnH56ww7tk",
+          "label": "Spotify GLOBAL｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9qw5ghJZgTs",
+          "label": "日本コロムビア 公式YouTubeチャンネル｜Czecho No Republic｜Forever Dreaming",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COCA-17191.html",
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COZX-1174-5.html",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-4-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-4"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COCA-17191.html",
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COZX-1174-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-4-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COCA-17191.html",
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COZX-1174-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-4-song-english"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1107592250"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1107592250"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/5Lmpfqt4H4ZHnrO6d6pwk2"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/5Lmpfqt4H4ZHnrO6d6pwk2"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COCA-17191.html",
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COZX-1174-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "coca-17191"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COCA-17191.html",
+            "https://columbia.jp/artist-info/czechonorepublic/discography/COZX-1174-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cozx-1174-5"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1097017420"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1097017420"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1097017420"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-4-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/6lyayQ5Tapag3v58JWmhcO"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/6lyayQ5Tapag3v58JWmhcO"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/0f2St7FvYhyYuYbj19OOsI"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/0f2St7FvYhyYuYbj19OOsI"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1107592248"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1107592248"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1bQYe1kOeCanAnH56ww7tk"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/1bQYe1kOeCanAnH56ww7tk"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=9qw5ghJZgTs"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "9qw5ghJZgTs"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1107592250",
+          "label": "香港｜英語版",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-4-song-english"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/5Lmpfqt4H4ZHnrO6d6pwk2",
+          "label": "英語版",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-4-song-english"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1097017420",
+          "label": "香港｜TVサイズ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-4-song-tv"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/6lyayQ5Tapag3v58JWmhcO",
+          "label": "チェコ盤第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-4-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/0f2St7FvYhyYuYbj19OOsI",
+          "label": "チェコ盤第 3 軌英語版",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-4-song-english"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1107592248",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-4-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1bQYe1kOeCanAnH56ww7tk",
+          "label": "單曲第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-4-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-4-song-studio",
+          "title": "Forever Dreaming",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-4-song-english",
+          "title": "Forever Dreaming (English Ver.)",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-4-song-tv",
+          "title": "Forever Dreaming（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "coca-17191",
+          "title": "Forever Dreaming",
+          "type": "single",
+          "artistDisplayName": "Czecho No Republic",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Forever Dreaming",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-4-song-studio"
+            },
+            {
+              "title": "Forever Dreaming (English Ver.)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-ed-4-song-english"
+            }
+          ],
+          "catalogNumber": "COCA-17191",
+          "date": {
+            "value": "2016-05-18",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cozx-1174-5",
+          "title": "Forever Dreaming",
+          "type": "single",
+          "artistDisplayName": "Czecho No Republic",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Forever Dreaming",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-4-song-studio"
+            },
+            {
+              "title": "Forever Dreaming (English Ver.)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-ed-4-song-english"
+            }
+          ],
+          "catalogNumber": "COZX-1174-5",
+          "date": {
+            "value": "2016-05-18",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "Forever Dreaming",
+              "disc": 1,
+              "position": 5
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原播剪輯與商品音源分列。",
+          "resumeWhen": "取得逐話掛字或權利方錄音清單時核對剪接及各地供應。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-5",
+      "songId": "dragon-ball-super-ed-5-song",
+      "type": "ED",
+      "sequence": 5,
+      "titleJa": "よかよかダンス",
+      "artistDisplayName": "ばってん少女隊",
+      "seasonIds": [
+        "2016-summer"
+      ],
+      "usageLabel": "第 50–59 話片尾。",
+      "credits": [
+        {
+          "name": "ばってん少女隊",
+          "role": "vocals"
+        },
+        {
+          "name": "小野武正",
+          "role": "lyrics"
+        },
+        {
+          "name": "小野武正",
+          "role": "composition"
+        },
+        {
+          "name": "NARASAKI",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜超・主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A025402/VICL-37208.html",
+          "label": "Victor｜VICL-37208",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映アニメーション｜主題歌及歌手訪問",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1148479703",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/06G4QK14XcRHV9PZv9oH9g",
+          "label": "Spotify GLOBAL｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rBmy32Aq-9A",
+          "label": "Victor Entertainment｜ばってん少女隊｜よかよかダンス（スペシャルVer.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://www.jvcmusic.co.jp/-/Discography/A025402/VICL-37208.html",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-5-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-5"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A025402/VICL-37208.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-5-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A025402/VICL-37208.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-5-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A025402/VICL-37208.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vicl-37208"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1148479703"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1148479703"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/06G4QK14XcRHV9PZv9oH9g"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/06G4QK14XcRHV9PZv9oH9g"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=rBmy32Aq-9A"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "rBmy32Aq-9A"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1148479703",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-5-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/06G4QK14XcRHV9PZv9oH9g",
+          "label": "單曲第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-5-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-5-song-studio",
+          "title": "よかよかダンス",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-5-song-instrumental",
+          "title": "よかよかダンス（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "vicl-37208",
+          "title": "よかよかダンス",
+          "type": "single",
+          "artistDisplayName": "ばってん少女隊",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "よかよかダンス",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-5-song-studio"
+            },
+            {
+              "title": "よかよかダンス（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-ed-5-song-instrumental"
+            }
+          ],
+          "catalogNumber": "VICL-37208",
+          "date": {
+            "value": "2016-09-14",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "よかよかダンス",
+              "disc": 1,
+              "position": 6
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原播剪輯與商品音源分列。",
+          "resumeWhen": "取得逐話掛字或權利方錄音清單時核對剪接及各地供應。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-6",
+      "songId": "dragon-ball-super-ed-6-song",
+      "type": "ED",
+      "sequence": 6,
+      "titleJa": "炒飯MUSIC",
+      "artistDisplayName": "アルカラ",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "第 60–72 話片尾。",
+      "credits": [
+        {
+          "name": "アルカラ",
+          "role": "vocals"
+        },
+        {
+          "name": "アルカラ",
+          "role": "lyrics"
+        },
+        {
+          "name": "アルカラ",
+          "role": "composition"
+        },
+        {
+          "name": "アルカラ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜超・主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A023559/VIZL-1085.html",
+          "label": "Victor｜VIZL-1085",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映アニメーション｜主題歌及歌手訪問",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/2jBCM6DVR07Ly0e5vuttkm",
+          "label": "Spotify GLOBAL｜（カラオケ）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1173386638",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/0J3chOFa9C4K0wzCRMUfgB",
+          "label": "Spotify GLOBAL｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xW8YZm9wPOY",
+          "label": "Victor Entertainment｜アルカラ｜炒飯MUSIC（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://www.jvcmusic.co.jp/-/Discography/A023559/VIZL-1085.html",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-6"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A023559/VIZL-1085.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-6-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A023559/VIZL-1085.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-6-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/2jBCM6DVR07Ly0e5vuttkm"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/2jBCM6DVR07Ly0e5vuttkm"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/-/Discography/A023559/VIZL-1085.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vizl-1085"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1173386638"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1173386638"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/0J3chOFa9C4K0wzCRMUfgB"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/0J3chOFa9C4K0wzCRMUfgB"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=xW8YZm9wPOY"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "xW8YZm9wPOY"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/2jBCM6DVR07Ly0e5vuttkm",
+          "label": "（カラオケ）",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-6-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1173386638",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-6-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/0J3chOFa9C4K0wzCRMUfgB",
+          "label": "單曲第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-6-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-6-song-studio",
+          "title": "炒飯MUSIC",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-6-song-instrumental",
+          "title": "炒飯MUSIC（カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "vizl-1085",
+          "title": "炒飯MUSIC",
+          "type": "single",
+          "artistDisplayName": "アルカラ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "炒飯MUSIC",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-6-song-studio"
+            },
+            {
+              "title": "炒飯MUSIC（カラオケ）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "dragon-ball-super-ed-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "VIZL-1085",
+          "date": {
+            "value": "2016-11-23",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "炒飯MUSIC",
+              "disc": 1,
+              "position": 7
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原播剪輯與商品音源分列。",
+          "resumeWhen": "取得逐話掛字或權利方錄音清單時核對剪接及各地供應。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-7",
+      "songId": "dragon-ball-super-ed-7-song",
+      "type": "ED",
+      "sequence": 7,
+      "titleJa": "悪の天使と正義の悪魔",
+      "artistDisplayName": "ザ・コレクターズ",
+      "seasonIds": [
+        "2017-winter"
+      ],
+      "usageLabel": "第 73–83 話片尾。",
+      "credits": [
+        {
+          "name": "ザ・コレクターズ",
+          "role": "vocals"
+        },
+        {
+          "name": "加藤ひさし",
+          "role": "lyrics"
+        },
+        {
+          "name": "加藤ひさし",
+          "role": "composition"
+        },
+        {
+          "name": "THE COLLECTORS",
+          "role": "arrangement"
+        },
+        {
+          "name": "吉田仁",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜超・主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/collectors/discography/COCP-39781.html",
+          "label": "日本コロムビア｜COCP-39781",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/collectors/discography/COZP-1266-7.html",
+          "label": "日本コロムビア｜COZP-1266-7",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映アニメーション｜主題歌及歌手訪問",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1178863749",
+          "label": "Apple Music JP｜日本｜Roll Up The Collectors",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/7phYcYhfJSCGUxGgshouKA",
+          "label": "Spotify GLOBAL｜專輯第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=I0hXq6vFPyU",
+          "label": "日本コロムビア 公式YouTubeチャンネル｜ザ・コレクターズ｜悪の天使と正義の悪魔",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://columbia.jp/artist-info/collectors/discography/COCP-39781.html",
+            "https://columbia.jp/artist-info/collectors/discography/COZP-1266-7.html",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/collectors/discography/COCP-39781.html",
+            "https://columbia.jp/artist-info/collectors/discography/COZP-1266-7.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-ed-7-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/collectors/discography/COCP-39781.html",
+            "https://columbia.jp/artist-info/collectors/discography/COZP-1266-7.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocp-39781"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/collectors/discography/COCP-39781.html",
+            "https://columbia.jp/artist-info/collectors/discography/COZP-1266-7.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cozp-1266-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1178863749"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1178863749"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/7phYcYhfJSCGUxGgshouKA"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/7phYcYhfJSCGUxGgshouKA"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=I0hXq6vFPyU"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "I0hXq6vFPyU"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1178863749",
+          "label": "日本｜Roll Up The Collectors",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-7-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/7phYcYhfJSCGUxGgshouKA",
+          "label": "專輯第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-ed-7-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-7-song-studio",
+          "title": "悪の天使と正義の悪魔",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocp-39781",
+          "title": "Roll Up The Collectors",
+          "type": "album",
+          "artistDisplayName": "ザ・コレクターズ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "悪の天使と正義の悪魔",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-7-song-studio"
+            }
+          ],
+          "catalogNumber": "COCP-39781",
+          "date": {
+            "value": "2016-12-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cozp-1266-7",
+          "title": "Roll Up The Collectors",
+          "type": "album",
+          "artistDisplayName": "ザ・コレクターズ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "悪の天使と正義の悪魔",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-7-song-studio"
+            }
+          ],
+          "catalogNumber": "COZP-1266-7",
+          "date": {
+            "value": "2016-12-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "悪の天使と正義の悪魔",
+              "disc": 1,
+              "position": 8
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原播剪輯與商品音源分列。香港曲頁演出名義不一致，未聯結。",
+          "resumeWhen": "取得逐話掛字或權利方錄音清單時核對剪接及各地供應。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-in-2",
+      "songId": "dragon-ball-super-op-1-song",
+      "type": "IN",
+      "sequence": 2,
+      "titleJa": "超絶☆ダイナミック!",
+      "artistDisplayName": "吉井和哉",
+      "seasonIds": [
+        "2016-spring"
+      ],
+      "usageLabel": "第 39 話另作插曲。",
+      "credits": [
+        {
+          "name": "吉井和哉",
+          "role": "vocals"
+        },
+        {
+          "name": "森雪之丞",
+          "role": "lyrics"
+        },
+        {
+          "name": "吉井和哉",
+          "role": "composition"
+        },
+        {
+          "name": "吉井和哉",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜超・主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+          "label": "日本コロムビア｜COCA-17058",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html",
+          "label": "日本コロムビア｜COZA-1114-5",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://times.abema.tv/articles/-/10145820",
+          "label": "ABEMA TIMES｜片頭片尾分段、詞曲編及歌手",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+          "label": "東映アニメーション｜主題歌及歌手訪問",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1040758066",
+          "label": "Apple Music HK｜香港｜英語版",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd",
+          "label": "Spotify GLOBAL｜英語版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1040758067",
+          "label": "Apple Music HK｜香港｜伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV",
+          "label": "Spotify GLOBAL｜（Instrumental）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/yoshiikazuya/discography/COKM-33059.html",
+          "label": "日本コロムビア｜COKM-33059",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1040758063",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud",
+          "label": "Spotify GLOBAL｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uO5TYG4BBOk",
+          "label": "日本コロムビア 公式YouTubeチャンネル｜吉井和哉｜超絶☆ダイナミック!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+          "label": "東映アニメーション｜播出日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.kanzenshuu.com/wiki/Dragon_Ball_Super_Episode_39",
+          "label": "Kanzenshuu｜第 39 話紀錄",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.manganoshirabe.com/anime-game/db-super-shudaika/",
+          "label": "マンガのしらべ｜插曲位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html",
+            "https://times.abema.tv/articles/-/10145820"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/about/song.html",
+            "https://times.abema.tv/articles/-/10145820",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-english"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1040758066"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1040758066"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1040758067"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1040758067"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "coca-17058"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COCA-17058.html",
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COZA-1114-5.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "coza-1114-5"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COKM-33059.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-op-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/artist-info/yoshiikazuya/discography/COKM-33059.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cokm-33059"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1040758063"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1040758063"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://www.kanzenshuu.com/wiki/Dragon_Ball_Super_Episode_39",
+            "https://www.manganoshirabe.com/anime-game/db-super-shudaika/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-in-2"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1040758066",
+          "label": "香港｜英語版",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-english"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1z9nybTrHWvnbQjBT5DSAd",
+          "label": "英語版",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-english"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1040758067",
+          "label": "香港｜伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-instrumental"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/3LXwXj6zN0kmS9qPFW5wLV",
+          "label": "（Instrumental）",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1040758063",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-studio"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/7cAexYA1vH6srKeIuKySud",
+          "label": "單曲第 1 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "dragon-ball-super-op-1-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-op-1-song-studio",
+          "title": "超絶☆ダイナミック!",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-1-song-english",
+          "title": "Cho-Zets☆Dynamic!",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-1-song-instrumental",
+          "title": "超絶☆ダイナミック!（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-op-1-song-tv",
+          "title": "超絶☆ダイナミック!（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "coca-17058",
+          "title": "超絶☆ダイナミック!",
+          "type": "single",
+          "artistDisplayName": "吉井和哉",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-op-1-song-studio"
+            },
+            {
+              "title": "Cho-Zets☆Dynamic!",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-op-1-song-english"
+            },
+            {
+              "title": "超絶☆ダイナミック!（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "dragon-ball-super-op-1-song-instrumental"
+            }
+          ],
+          "catalogNumber": "COCA-17058",
+          "date": {
+            "value": "2015-10-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "coza-1114-5",
+          "title": "超絶☆ダイナミック!",
+          "type": "single",
+          "artistDisplayName": "吉井和哉",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-op-1-song-studio"
+            },
+            {
+              "title": "Cho-Zets☆Dynamic!",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-op-1-song-english"
+            },
+            {
+              "title": "超絶☆ダイナミック!（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "dragon-ball-super-op-1-song-instrumental"
+            }
+          ],
+          "catalogNumber": "COZA-1114-5",
+          "date": {
+            "value": "2015-10-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!",
+              "disc": 1,
+              "position": 1
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cokm-33059",
+          "title": "超絶☆ダイナミック!（TVサイズ）",
+          "type": "single",
+          "artistDisplayName": "吉井和哉",
+          "region": "JP",
+          "edition": "日本配信",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!（TVサイズ）",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-op-1-song-tv"
+            }
+          ],
+          "catalogNumber": "COKM-33059",
+          "date": {
+            "value": "2015-07-05",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原唱單曲與片頭共用，劇中剪輯未定。",
+          "resumeWhen": "取得第 39 話原聲和正式影片時核對實際版本及區域。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-in-3",
+      "songId": "dragon-ball-super-in-3-song",
+      "type": "IN",
+      "sequence": 3,
+      "titleJa": "ワイワイワールド",
+      "artistDisplayName": "水森亜土（コーラス：こおろぎ'73）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "第 69 話片頭前的劇中用曲。",
+      "credits": [
+        {
+          "name": "水森亜土",
+          "role": "vocals"
+        },
+        {
+          "name": "こおろぎ'73",
+          "role": "vocals"
+        },
+        {
+          "name": "河岸亜砂",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊池俊輔",
+          "role": "composition"
+        },
+        {
+          "name": "たかしまあきひこ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/arale/song/",
+          "label": "東映アニメーション｜原曲詞曲編",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCN-60036/",
+          "label": "日本コロムビア｜原唱及和聲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.manganoshirabe.com/anime-game/db-super-shudaika/",
+          "label": "マンガのしらべ｜插曲位置",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+          "label": "東映アニメーション｜播出日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.kanzenshuu.com/wiki/Dragon_Ball_Super_Episode_69",
+          "label": "Kanzenshuu｜第 69 話紀錄",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://japan-anime-song.com/doragonbooruchou-anison/",
+          "label": "アニソンライブラリー｜劇中歌曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://lineup.toei-anim.co.jp/ja/tv/arale/song/",
+            "https://columbia.jp/prod-info/COCN-60036/",
+            "https://www.manganoshirabe.com/anime-game/db-super-shudaika/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-in-3-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/episode/list/",
+            "https://www.kanzenshuu.com/wiki/Dragon_Ball_Super_Episode_69",
+            "https://www.manganoshirabe.com/anime-game/db-super-shudaika/",
+            "https://japan-anime-song.com/doragonbooruchou-anison/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-in-3"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://lineup.toei-anim.co.jp/ja/tv/arale/song/",
+            "https://columbia.jp/prod-info/COCN-60036/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCN-60036/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dragon-ball-super-in-3-song-album"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCN-60036/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocn-60036"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-in-3-song-album",
+          "title": "ワイワイワールド",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocn-60036",
+          "title": "ザ・ベスト 思い出のアニソン 80's",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ワイワイワールド",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-in-3-song-album"
+            }
+          ],
+          "catalogNumber": "COCN-60036",
+          "date": {
+            "value": "2019-11-27",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原唱、和聲與發行品依唱片方，未確認該集採用的母帶。",
+          "resumeWhen": "取得第 69 話原片、唱片對應錄音或授權平台精確曲頁時比對版本及地區。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video",
+            "platform_links"
+          ],
+          "checkedAt": "2026-12-12"
         }
       ]
     }
