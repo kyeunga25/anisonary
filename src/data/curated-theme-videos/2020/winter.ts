@@ -1,6 +1,18 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2020WinterThemeVideos = {
+  "1960:IN:17": [{"youtubeVideoId": "TYkISLwFWYU", "title": "ふたつの心", "channelName": "MIINA TOMINAGA - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:18": [{"youtubeVideoId": "dA__rn_jObI", "title": "白それは…～しらたまさんのテーマ～", "channelName": "Release - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:26": [{"youtubeVideoId": "fbCUm4opwmU", "title": "勇気の花がひらくとき", "channelName": "Dreaming - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:28": [{"youtubeVideoId": "cj5e1cpnt90", "title": "やきそばパンマン流れ旅", "channelName": "Jurota Kosugi (Yakisobapanman) - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:29": [{"youtubeVideoId": "tbYgrTfXUiQ", "title": "こむすびまん元気旅", "channelName": "Megumi Hayashibara (Komusubi) - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:30": [{"youtubeVideoId": "KhGSk1GbIHM", "title": "すすめ！アンパンマン号", "channelName": "Anpanman to Nakamatachi - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:31": [{"youtubeVideoId": "lGOtOStzCzw", "title": "手のひらを太陽に", "channelName": "Dreaming - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:32": [{"youtubeVideoId": "7dE_0H-BC3M", "title": "生きてるパンをつくろう", "channelName": "Hiroshi Masuoka (Uncle Jam) - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:33": [{"youtubeVideoId": "izJz2XVGsBo", "title": "とべ！カレーパンマン", "channelName": "Dreaming - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:34": [{"youtubeVideoId": "hkau1NIlwro", "title": "たましいの歌", "channelName": "Dreaming - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:14": [{"youtubeVideoId": "XYyUiFAUcUw", "title": "ケーキをつくるうた", "channelName": "Dreaming - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "1960:IN:15": [{"youtubeVideoId": "kbgo5lCuWSg", "title": "星にいのる", "channelName": "Dreaming - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "Duls5dG3H28", "title": "星にいのる（2016ウィンターポップ・バージョン）", "channelName": "Release - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "Xn6eNDUnJYc", "title": "星にいのる（2018サマーサンバ・バージョン）", "channelName": "Dreaming - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "109964:ED:10": [
     {
       "youtubeVideoId": "dlguBs9mHdA",

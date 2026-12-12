@@ -1,3 +1,5 @@
+import { anime21394 } from "@/data/curated-seeds/2016/magi-sinbad-no-bouken";
+import { anime21516 } from "@/data/curated-seeds/2016/kuromukuro";
 import { anime21559 } from "@/data/curated-seeds/2016/pripara-3rd-season";
 import { anime21603 } from "@/data/curated-seeds/2016/duel-masters-vsrf";
 import { anime21602 } from "@/data/curated-seeds/2016/kamiwaza-wanda";
@@ -23,4 +25,6 @@ export const curated2016SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21602,
   anime21603,
   anime21559,
+  anime21516,
+  anime21394,
 ];
