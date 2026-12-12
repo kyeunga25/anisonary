@@ -1,6 +1,7 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2017FallThemeVideos = {
+  "99733:IN:1": [{"youtubeVideoId": "A_vZDz5LKoQ", "title": "BREAK IT! MUSIC VIDEO", "channelName": "宮野真守", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "LLhsRrpViBI", "title": "BREAK IT! MUSIC VIDEO（Short Ver.）", "channelName": "宮野真守", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "19157:OP:6": [{"youtubeVideoId": "ljy7B38kBoU", "title": "妖怪ウォッチ｜照國神社の熊手", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "19157:ED:7": [{"youtubeVideoId": "6AnOByN1YeY", "title": "地球人", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "19157:OP:7": [{"youtubeVideoId": "FkZvPLMydAQ", "title": "妖怪ウォッチ｜ゆーがらお友達", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],

@@ -11,9 +11,8 @@ function runNode(script, args = [], nodeOptions = []) {
 try {
   const inputs = await buildInputDigest();
   const astro = "node_modules/astro/bin/astro.mjs";
-  // The catalogue type-check can exceed the default V8 heap on Workers Builds.
-  const checkOptions = process.env.WORKERS_CI === "1" ? ["--max-old-space-size=4096"] : [];
-  runNode(astro, ["check"], checkOptions);
+  // Keep the catalogue check below the 8 GB Workers build limit, with room for native memory.
+  runNode(astro, ["check"], ["--max-old-space-size=6144"]);
   runNode(astro, ["build"]);
   const policy = await generateSecurityHeaders("dist");
   console.log(`Generated CSP for ${policy.htmlFiles} HTML files.`);
