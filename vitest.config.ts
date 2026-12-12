@@ -10,6 +10,7 @@ export default getViteConfig({
   },
   test: {
     environment: "node",
-    include: ["tests/unit/**/*.test.ts"]
+    dir: "tests/unit",
+    include: ["**/*.test.ts"]
   }
 });

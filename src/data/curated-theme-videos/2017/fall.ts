@@ -1,6 +1,11 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2017FallThemeVideos = {
+  "21644:OP:3": [{"youtubeVideoId": "vLT6PQ_7B6U", "title": "ポルノグラフィティ『Montage』MUSIC VIDEO", "channelName": "ポルノグラフィティ Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21644:OP:1": [{"youtubeVideoId": "6Bf1---hbEk", "title": "UVERworld 『WE ARE GO-short ver.-』", "channelName": "UVERworld Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21644:OP:2": [{"youtubeVideoId": "kbwu-etCCg0", "title": "Colors", "channelName": "Lenny code fiction - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21644:ED:1": [{"youtubeVideoId": "F81dwXNutio", "title": "カラーFULLコンボ！ ダンス動画アニメ「パズドラクロス」Ver.第2弾", "channelName": "トミタ栞 | SHIORI TOMITA YouTube Official Channel", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21644:ED:2": [{"youtubeVideoId": "mJDzEzUEyF0", "title": "三戸なつめ 『パズル』", "channelName": "三戸なつめ Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "98436:OP:1": [{"youtubeVideoId": "lMfg2izo8xs", "title": "JUNNA「Here」Music Video (short ver.)", "channelName": "FlyingDog", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "98436:ED:1": [{"youtubeVideoId": "0AFsMUBp70Y", "title": "糸奇はな「環-cycle-」MV Short ver.", "channelName": "FlyingDog", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "98436:OP:2": [{"youtubeVideoId": "0VlaDamcZJE", "title": "May’n「You」Music Video（2chorus.ver）", "channelName": "FlyingDog", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],

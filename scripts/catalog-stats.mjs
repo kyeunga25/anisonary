@@ -26,16 +26,19 @@ try {
   const manifest = (await readFile(resolve(root, "sw.js"), "utf8")).match(/const PRECACHE_URLS = (\[[\s\S]*?\]);/);
   if (!index || !manifest) throw new Error("Missing search or offline manifest in statistics inputs.");
   const searchManifest = JSON.parse(index[1]);
-  let searchGzipBytes = 0;
-  for (const chunk of searchManifest.chunks) {
-    if (!/^\/search-index\/[a-f0-9]{64}\.json$/.test(chunk.url) || sizes.get(chunk.url.slice(1)) !== chunk.bytes) throw new Error("Search manifest references an absent or inconsistent artifact.");
-    searchGzipBytes += gzipSync(await readFile(resolve(root, chunk.url.slice(1)))).byteLength;
+  async function checkSearchFiles(entries) {
+    let gzipBytes = 0;
+    for (const { url, bytes } of entries) {
+      if (!/^\/search-index\/[a-f0-9]{64}\.json$/.test(url) || !sizes.has(url.slice(1)) || sizes.get(url.slice(1)) !== bytes) {
+        throw new Error("Search manifest references an absent or inconsistent artifact.");
+      }
+      // Only the interactive footprint report includes compression estimates.
+      if (!mode) gzipBytes += gzipSync(await readFile(resolve(root, url.slice(1)))).byteLength;
+    }
+    return gzipBytes;
   }
-  let searchRoutingGzipBytes = 0;
-  for (const bucket of searchManifest.routing.buckets) {
-    if (!/^\/search-index\/[a-f0-9]{64}\.json$/.test(bucket.url) || sizes.get(bucket.url.slice(1)) !== bucket.bytes) throw new Error("Search routing manifest references an absent or inconsistent artifact.");
-    searchRoutingGzipBytes += gzipSync(await readFile(resolve(root, bucket.url.slice(1)))).byteLength;
-  }
+  const searchGzipBytes = await checkSearchFiles(searchManifest.chunks);
+  const searchRoutingGzipBytes = await checkSearchFiles(searchManifest.routing.buckets);
   const urls = JSON.parse(manifest[1]);
   const capacity = {
     html: files.filter((file) => file.endsWith(".html")).length,

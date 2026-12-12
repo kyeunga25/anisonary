@@ -1,3 +1,4 @@
+import { anime97875 } from "@/data/curated-seeds/2017/nanbaka-season-2";
 import { senkiZesshouSymphogearAxz } from "@/data/curated-seeds/2017/senki-zesshou-symphogear-axz";
 import { dive2017 } from "@/data/curated-seeds/2017/dive-2017";
 import { tenshiNo3p } from "@/data/curated-seeds/2017/tenshi-no-3p";
@@ -67,4 +68,5 @@ export const curated2017SummerSeeds: readonly CuratedAnimeSeed[] = [
   hinalogicFromLuckAndLogic,
   senkiZesshouSymphogearAxz,
   dive2017,
+  anime97875,
 ];

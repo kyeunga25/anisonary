@@ -55,12 +55,18 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
   expect(search.status).toBe("ready");
   expect(search.entries).toHaveLength(anime.size);
   expect(new Set(search.entries.map((entry) => entry.anime.slug)).size).toBe(anime.size);
+  const seasonsBySlug = new Map<string, string[]>();
+  for (const season of curatedSeasonDetails) {
+    for (const card of season.anime) {
+      const ids = seasonsBySlug.get(card.slug) ?? [];
+      ids.push(season.id);
+      seasonsBySlug.set(card.slug, ids);
+    }
+  }
   for (const entry of search.entries) {
-    expect(entry.anime, entry.anime.slug).toEqual(anime.get(entry.anime.slug));
-    expect(entry.seasons.map((season) => season.id).sort(), entry.anime.slug).toEqual(
-      curatedSeasonDetails.filter((season) => season.anime.some((card) => card.slug === entry.anime.slug))
-        .map((season) => season.id).sort()
-    );
+    const slug = entry.anime.slug;
+    expect(entry.anime, slug).toEqual(anime.get(slug));
+    expect(entry.seasons.map((season) => season.id).sort(), slug).toEqual(seasonsBySlug.get(slug)?.sort());
   }
   const index = buildCatalogSearchIndex(search.entries);
   // A season directory counts confirmed uses in that quarter, rather than all
