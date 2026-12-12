@@ -872,22 +872,22 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "name": "STY"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
-          "url": "https://miyanomamoru.com/s/mm0608/discography/KICM-1547?ima=4644",
+          "url": "https://miyanomamoru.com/s/mm0608/discography/KICM-1547",
           "label": "宮野真守｜2014 年原唱單曲及歌曲作者",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://bushiroad-music.com/musics/brmm-10057/",
           "label": "Bushiroad Music｜先導者 G 主題集 1、原唱及角色演唱",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://www.tv-tokyo.co.jp/anime/cf-vanguard-gz/episodes/",
@@ -937,6 +937,27 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.uta-net.com/song/173853/?Aselect=2",
+          "label": "歌ネット｜演唱及詞曲編交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=A_vZDz5LKoQ",
+          "label": "宮野真守｜BREAK IT! MUSIC VIDEO",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=LLhsRrpViBI",
+          "label": "宮野真守｜BREAK IT! MUSIC VIDEO（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -947,10 +968,11 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
             "artist"
           ],
           "sourceUrls": [
-            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547?ima=4644",
-            "https://bushiroad-music.com/musics/brmm-10057/"
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547",
+            "https://bushiroad-music.com/musics/brmm-10057/",
+            "https://www.uta-net.com/song/173853/?Aselect=2"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-12",
           "targetId": "cardfight-vanguard-g-z-in-1-song"
         },
         {
@@ -971,7 +993,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
             "credits"
           ],
           "sourceUrls": [
-            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547?ima=4644",
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547",
             "https://www.tv-tokyo.co.jp/anime/cf-vanguard-g/sp/staff/index.html"
           ],
           "verifiedAt": "2026-12-04"
@@ -983,7 +1005,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
             "kind"
           ],
           "sourceUrls": [
-            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547?ima=4644",
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547",
             "https://bushiroad-music.com/musics/brmm-10057/"
           ],
           "verifiedAt": "2026-12-04",
@@ -999,7 +1021,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547?ima=4644"
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547"
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "kicm-1547"
@@ -1016,7 +1038,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://bushiroad-music.com/musics/brmm-10057/"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-12",
           "targetId": "brmm-10057"
         },
         {
@@ -1126,6 +1148,30 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1387405870"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=A_vZDz5LKoQ"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "A_vZDz5LKoQ"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=LLhsRrpViBI"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "LLhsRrpViBI"
         }
       ],
       "links": [
@@ -1206,8 +1252,8 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
         },
         {
           "id": "brmm-10057",
-          "title": "Vanguard Best Album 3",
-          "artistDisplayName": "宮野真守",
+          "title": "Vanguard Best Album 3 『カードファイト!! ヴァンガードG』主題歌集1",
+          "artistDisplayName": "Various Artists",
           "type": "compilation",
           "region": "JP",
           "date": {
@@ -1305,6 +1351,16 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "note": "商售音源及官方 MV 與第 23 話劇中剪輯分列。",
+          "resumeWhen": "取得電視版配樂表或原播掛字後核實使用長度及錄音版本。",
+          "fields": [
+            "recording_format"
+          ],
+          "checkedAt": "2026-12-12"
+        }
       ]
     },
     {
@@ -1343,7 +1399,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "groupName": "大山リュウタロウ"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1351,7 +1407,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "label": "Bushiroad Music｜先導者 G 主題集 1、原唱及角色演唱",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://www.uta-net.com/song/224665/?Aselect=2",
@@ -1436,7 +1492,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://bushiroad-music.com/musics/brmm-10057/"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-12",
           "targetId": "brmm-10057"
         }
       ],
@@ -1452,8 +1508,8 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
       "releases": [
         {
           "id": "brmm-10057",
-          "title": "Vanguard Best Album 3",
-          "artistDisplayName": "伊吹コウジ・安城マモル・大山リュウタロウ",
+          "title": "Vanguard Best Album 3 『カードファイト!! ヴァンガードG』主題歌集1",
+          "artistDisplayName": "Various Artists",
           "type": "compilation",
           "region": "JP",
           "date": {

@@ -1098,6 +1098,55 @@ export const anime21740: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://bbkbrnk.com/products/music/",
+          "label": "動畫官網｜兩版片頭及片尾單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/ZMCZ-10446",
+          "label": "Neowing｜通常盤第 4 曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://books.rakuten.co.jp/rb/13479597/",
+          "label": "楽天ブックス｜曲序與發行資料",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1074227281",
+          "label": "Apple Music JP｜日本｜單曲第 1 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1074227284",
+          "label": "Apple Music JP｜日本｜單曲伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1208934586",
+          "label": "Apple Music JP｜日本｜lead 第 10 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1313188583",
+          "label": "Apple Music JP｜日本｜LIFE of DASH 第 10 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -1312,6 +1361,67 @@ export const anime21740: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "-bL2W5eYwRA"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://bbkbrnk.com/products/music/",
+            "https://www.neowing.co.jp/product/ZMCZ-10446",
+            "https://books.rakuten.co.jp/rb/13479597/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zmcz-10446"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1074227281"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1074227281"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1074227284"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1074227284"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1208934586"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1208934586"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1313188583"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1313188583"
         }
       ],
       "links": [
@@ -1347,6 +1457,44 @@ export const anime21740: CuratedAnimeSeed = {
           "url": "https://music.apple.com/hk/song/1313188583",
           "label": "香港｜LIFE of DASH 第 10 軌",
           "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1074227281",
+          "label": "日本｜單曲第 1 曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "bubuki-buranki-hoshi-no-kyojin-ed-3-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1074227284",
+          "label": "日本｜單曲伴奏",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "bubuki-buranki-hoshi-no-kyojin-ed-3-song-inst"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1208934586",
+          "label": "日本｜lead 第 10 曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1313188583",
+          "label": "日本｜LIFE of DASH 第 10 曲",
+          "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-12"
@@ -1407,6 +1555,12 @@ export const anime21740: CuratedAnimeSeed = {
               "disc": 1,
               "position": 1,
               "recordingId": "bubuki-buranki-hoshi-no-kyojin-ed-3-song-single"
+            },
+            {
+              "title": "Beat your Heart (instrumental)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "bubuki-buranki-hoshi-no-kyojin-ed-3-song-inst"
             }
           ],
           "catalogNumber": "ZMCZ-10446",

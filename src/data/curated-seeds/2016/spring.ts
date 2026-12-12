@@ -1,3 +1,6 @@
+import { anime18845 } from "@/data/curated-seeds/2016/ninja-hattori-kun-returns-season-3";
+import { anime21241 } from "@/data/curated-seeds/2016/ushio-to-tora-2016";
+import { anime20772 } from "@/data/curated-seeds/2016/ninja-slayer-from-animation";
 import { anime21300 } from "@/data/curated-seeds/2016/terra-formars-revenge";
 import { anime21390 } from "@/data/curated-seeds/2016/gakusen-toshi-asterisk-2";
 import { anime21540 } from "@/data/curated-seeds/2016/concrete-revolutio-choujin-gensou-the-last-song";
@@ -91,4 +94,7 @@ export const curated2016SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21540,
   anime21390,
   anime21300,
+  anime20772,
+  anime21241,
+  anime18845,
 ];
