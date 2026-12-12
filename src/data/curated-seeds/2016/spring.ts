@@ -1,3 +1,7 @@
+import { anime21559 } from "@/data/curated-seeds/2016/pripara-3rd-season";
+import { anime21603 } from "@/data/curated-seeds/2016/duel-masters-vsrf";
+import { anime21602 } from "@/data/curated-seeds/2016/kamiwaza-wanda";
+import { anime21609 } from "@/data/curated-seeds/2016/12-sai-chiccha-na-mune-no-tokimeki";
 import { anime21648 } from "@/data/curated-seeds/2016/aikatsu-stars";
 import { anime21652 } from "@/data/curated-seeds/2016/future-card-buddyfight-ddd";
 import { anime21427 } from "@/data/curated-seeds/2016/kaitou-joker-3";
@@ -15,4 +19,8 @@ export const curated2016SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21427,
   anime21652,
   anime21648,
+  anime21609,
+  anime21602,
+  anime21603,
+  anime21559,
 ];

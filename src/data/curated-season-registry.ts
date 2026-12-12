@@ -1,3 +1,4 @@
+import { curated2015FallSeeds } from "@/data/curated-seeds/2015/fall";
 import { curated2016WinterSeeds } from "@/data/curated-seeds/2016/winter";
 import { curated2016SpringSeeds } from "@/data/curated-seeds/2016/spring";
 import { curated2016SummerSeeds } from "@/data/curated-seeds/2016/summer";
@@ -573,7 +574,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2017年夏アニメ",
     coverageNote: "本季先收錄已核對的跨季日本TV作品，其餘作品及用曲仍待盤點。",
     seeds: curated2017SummerSeeds,
-    animeIds: [8687, 21, 235, 19157, 21644, ...curated2016FallSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), ...curated2017SummerSeeds.map(curatedAnimeKey), ...curated2017WinterSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), ...curated2017SpringSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), 98005, 98501, 21175, 97938, 97634, 98542, 98107]
+    animeIds: [21237, 8687, 21, 235, 19157, 21644, ...curated2016FallSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), ...curated2017SummerSeeds.map(curatedAnimeKey), ...curated2017WinterSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), ...curated2017SpringSeeds.filter((seed) => seed.seasonIds.includes("2017-summer")).map(curatedAnimeKey), 98005, 98501, 21175, 97938, 97634, 98542, 98107]
   },
   {
     id: "2017-spring",
@@ -583,7 +584,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2017年春アニメ",
     coverageNote: "本季收錄已核對的日本 TV 作品與實際用曲，其餘名冊及用曲持續整理。",
     seeds: curated2017SpringSeeds,
-    animeIds: [8687, 21, 235, 19157, 21644, ...curated2017SpringSeeds.map(curatedAnimeKey), ...curated2016FallSeeds.filter((seed) => seed.seasonIds.includes("2017-spring")).map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2017-spring")).map(curatedAnimeKey), ...curated2017WinterSeeds.filter((seed) => seed.seasonIds.includes("2017-spring")).map(curatedAnimeKey), 21175, 97938, 97634, 98542, 98107]
+    animeIds: [21237, 8687, 21, 235, 19157, 21644, ...curated2017SpringSeeds.map(curatedAnimeKey), ...curated2016FallSeeds.filter((seed) => seed.seasonIds.includes("2017-spring")).map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2017-spring")).map(curatedAnimeKey), ...curated2017WinterSeeds.filter((seed) => seed.seasonIds.includes("2017-spring")).map(curatedAnimeKey), 21175, 97938, 97634, 98542, 98107]
   },
   {
     id: "2017-winter",
@@ -593,7 +594,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2017年冬アニメ",
     coverageNote: "本季先收錄已核對的日本 TV 作品與實際用曲，其餘名冊和歌曲用途持續整理。",
     seeds: curated2017WinterSeeds,
-    animeIds: [8687, 21, 235, 19157, 21175, 97634, 21644, ...curated2017WinterSeeds.map(curatedAnimeKey), ...curated2017SpringSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016FallSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016SpringSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey)]
+    animeIds: [21237, 8687, 21, 235, 19157, 21175, 97634, 21644, ...curated2017WinterSeeds.map(curatedAnimeKey), ...curated2017SpringSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016FallSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016SpringSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2017-winter")).map(curatedAnimeKey)]
   },
   {
     id: "2016-fall",
@@ -603,7 +604,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2016年秋アニメ",
     coverageNote: "本季先收錄已核對的跨季日本 TV 作品與實際用曲，其餘作品及用途持續整理。",
     seeds: curated2016FallSeeds,
-    animeIds: [8687, 21, 235, 19157, 21175, 97634, 21644, ...curated2016FallSeeds.map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2016-fall")).map(curatedAnimeKey), ...curated2016SpringSeeds.filter((seed) => seed.seasonIds.includes("2016-fall")).map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-fall")).map(curatedAnimeKey)]
+    animeIds: [21237, 8687, 21, 235, 19157, 21175, 97634, 21644, ...curated2016FallSeeds.map(curatedAnimeKey), ...curated2016SummerSeeds.filter((seed) => seed.seasonIds.includes("2016-fall")).map(curatedAnimeKey), ...curated2016SpringSeeds.filter((seed) => seed.seasonIds.includes("2016-fall")).map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-fall")).map(curatedAnimeKey), ...curated2015FallSeeds.filter((seed) => seed.seasonIds.includes("2016-fall")).map(curatedAnimeKey)]
   },
   {
     id: "2016-summer",
@@ -613,7 +614,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2016年夏アニメ",
     coverageNote: "本季先收錄已核對的日本 TV 作品與實際用曲，其餘名冊和歌曲用途持續整理。",
     seeds: curated2016SummerSeeds,
-    animeIds: [8687, 21, 235, 19157, 21175, 21644, ...curated2016SummerSeeds.map(curatedAnimeKey), ...curated2016SpringSeeds.filter((seed) => seed.seasonIds.includes("2016-summer")).map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-summer")).map(curatedAnimeKey)]
+    animeIds: [21237, 8687, 21, 235, 19157, 21175, 21644, ...curated2016SummerSeeds.map(curatedAnimeKey), ...curated2016SpringSeeds.filter((seed) => seed.seasonIds.includes("2016-summer")).map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-summer")).map(curatedAnimeKey), ...curated2015FallSeeds.filter((seed) => seed.seasonIds.includes("2016-summer")).map(curatedAnimeKey)]
   },
   {
     id: "2016-spring",
@@ -623,7 +624,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2016年春アニメ",
     coverageNote: "本季先收錄已核實的跨季日本 TV 作品與當季用曲，其餘名冊和歌曲用途持續整理。",
     seeds: curated2016SpringSeeds,
-    animeIds: [8687, 21, 235, 19157, 21175, ...curated2016SpringSeeds.map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey)]
+    animeIds: [21237, 8687, 21, 235, 19157, 21175, ...curated2016SpringSeeds.map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey), ...curated2015FallSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey)]
   },
   {
     id: "2016-winter",
@@ -633,7 +634,17 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2016年冬アニメ",
     coverageNote: "先收錄已核對的跨季電視作品及本季主題曲，季內其他首播與續播作品仍在整理。",
     seeds: curated2016WinterSeeds,
-    animeIds: [8687, 21, 235, 19157, 21175, ...curated2016WinterSeeds.map(curatedAnimeKey)]
+    animeIds: [21237, 8687, 21, 235, 19157, 21175, ...curated2016WinterSeeds.map(curatedAnimeKey), ...curated2015FallSeeds.filter((seed) => seed.seasonIds.includes("2016-winter")).map(curatedAnimeKey)]
+  },
+  {
+    id: "2015-fall",
+    year: 2015,
+    quarter: "fall",
+    titleZhHant: "秋季動畫",
+    titleJa: "2015年秋アニメ",
+    coverageNote: "先收錄已核對的跨季電視作品及本季主題曲，季內其他首播與續播作品仍在整理。",
+    seeds: curated2015FallSeeds,
+    animeIds: curated2015FallSeeds.map(curatedAnimeKey)
   }
 ] as const);
 
