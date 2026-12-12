@@ -10,15 +10,22 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
   "titleZhHant": "妖怪手錶",
   "seasonIds": [
     "2017-fall",
-    "2018-winter"
+    "2018-winter",
+    "2016-winter",
+    "2016-spring",
+    "2016-summer",
+    "2016-fall",
+    "2017-winter",
+    "2017-spring",
+    "2017-summer"
   ],
   "startDate": "2014-01-08",
   "editorialWeekday": 5,
   "broadcastTimeJst": "18:25",
-  "broadcastLabel": "OLM 製作。東京電視台 2014/1/8 週三 19:00 JST 首播，2014 春移至週五；本次登記的 2017 秋／2018 冬為週五 18:25，2018/3/30 第 214 話完結。香港版另有播放安排。",
+  "broadcastLabel": "OLM 製作。東京電視台 2014/1/8 週三 19:00 JST 首播，2014 春移至週五。2016/4/8 起週五 18:25，2018/3/30 第 214 話完結。香港版另有播放安排。",
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/anime/youkai-watch/",
   "verifiedAt": "2026-12-04",
-  "metadataVerifiedAt": "2026-12-04",
+  "metadataVerifiedAt": "2026-12-12",
   "status": "finished",
   "sourceReferenceUrls": [
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201401/22919_201401081900.html",
@@ -28,7 +35,16 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
     "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/",
     "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/index_2.html",
     "https://cal.syoboi.jp/tid/3262",
-    "https://static.viu.tv/7rtQeYNzFmOqHV2C.pdf#page=4"
+    "https://static.viu.tv/7rtQeYNzFmOqHV2C.pdf#page=4",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/22919_201601081830.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604011830.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604081825.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201607/22919_201607221825.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201707/22919_201707141825.html",
+    "https://cal.syoboi.jp/tid/3262/time",
+    "https://www.tv-tokyo.co.jp/anime/youkai-watch/news/index_2.html"
   ],
   "metadataSources": [
     {
@@ -93,6 +109,69 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-12-04"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/22919_201601081830.html",
+      "label": "テレビ東京｜第 102 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604011830.html",
+      "label": "テレビ東京｜第 114 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604081825.html",
+      "label": "テレビ東京｜第 115 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201607/22919_201607221825.html",
+      "label": "テレビ東京｜第 130 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+      "label": "テレビ東京｜第 141 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+      "label": "テレビ東京｜第 164 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201707/22919_201707141825.html",
+      "label": "テレビ東京｜第 179 話",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/3262/time",
+      "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch/news/index_2.html",
+      "label": "テレビ東京｜第 128、129 話特別編成",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
     }
   ],
   "themes": [
@@ -104,9 +183,10 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
       "titleJa": "ゴールド…なんちゃって！",
       "artistDisplayName": "キング・クリームソーダ",
       "seasonIds": [
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 第 179–201 話片頭，跨至 2017 秋；香港版的主題另待查。",
+      "usageLabel": "日本 TV 第 179–201 話片頭，2017 夏第 179–190 話、秋第 191–201 話；香港版的主題另待查。",
       "credits": [
         {
           "role": "lyrics",
@@ -140,7 +220,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "groupName": "キング・クリームソーダ"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -176,7 +256,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "label": "日本原播期別及前後段歌曲用途",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://avex.jp/kcs/profile.php",
@@ -205,6 +285,41 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201707/22919_201707141825.html",
+          "label": "テレビ東京｜第 179 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.lisani.jp/0000056322/",
+          "label": "リスアニ！｜7 月 14 日換曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1281876455",
+          "label": "Apple Music JP｜日本｜妖怪ウォッチ盤第 5 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1281876456",
+          "label": "Apple Music JP｜日本｜妖怪ウォッチ盤第 6 軌伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -357,6 +472,44 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "OIdYSlq6sa8"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201707/22919_201707141825.html",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.lisani.jp/0000056322/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-9"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1281876455"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1281876455"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1281876456"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1281876456"
         }
       ],
       "links": [
@@ -381,6 +534,26 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04",
           "recordingId": "youkai-watch-2014-op-9-song-karaoke",
           "releaseId": "mu-mo-jp-339948"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1281876455",
+          "label": "日本｜妖怪ウォッチ盤第 5 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-9-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1281876456",
+          "label": "日本｜妖怪ウォッチ盤第 6 軌伴奏",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-9-song-karaoke"
         }
       ],
       "recordings": [
@@ -455,6 +628,14 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "note": "日本實體及數位下載已定位，香港正版音源及原播剪輯比對仍待。",
           "resumeWhen": "查原聲另行配信，或附版本標籤的權利方直接曲目。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "note": "第 179 話節目表仍列前曲，依分段紀錄及新片尾公告。",
+          "resumeWhen": "查得 2017 年 7 月 14 日原播掛字時比對換曲點和剪接長度。",
+          "fields": [
+            "recording_format"
+          ],
+          "checkedAt": "2026-12-12"
         }
       ]
     },
@@ -466,9 +647,10 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
       "titleJa": "ハロ・クリダンス",
       "artistDisplayName": "妖ベックス連合軍",
       "seasonIds": [
+        "2017-summer",
         "2017-fall"
       ],
-      "usageLabel": "日本第 179–201 話片尾，跨至 2017 秋。官方影像標題以「第9弾」計數，目錄按原播使用分段。",
+      "usageLabel": "日本第 179–201 話片尾，2017 夏第 179–190 話、秋第 191–201 話。官方影像標題以「第9弾」計數，目錄按原播使用分段。",
       "credits": [
         {
           "role": "lyrics",
@@ -485,9 +667,54 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
         {
           "role": "arrangement",
           "name": "菊谷知樹"
+        },
+        {
+          "role": "group_member",
+          "name": "浅川梨奈",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "内村莉彩",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "渡邉幸愛",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "伊藤千咲美",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "村上来渚",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "森岡悠",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "髙木悠未",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "福山果奈",
+          "groupName": "妖ベックス連合軍"
+        },
+        {
+          "role": "group_member",
+          "name": "MYU",
+          "groupName": "妖ベックス連合軍"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -530,7 +757,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "label": "日本原播期別及前後段歌曲用途",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://sp-m.mu-mo.net/album/339948/",
@@ -566,6 +793,34 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201707/22919_201707141825.html",
+          "label": "テレビ東京｜第 179 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.lisani.jp/0000056322/",
+          "label": "リスアニ！｜7 月 14 日換曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://spice.eplus.jp/articles/147161",
+          "label": "SPICE｜妖ベックス連合軍九位成員",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -783,6 +1038,30 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "Ov4KLUpbics"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201707/22919_201707141825.html",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.lisani.jp/0000056322/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-10"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://spice.eplus.jp/articles/147161"
+          ],
+          "verifiedAt": "2026-12-12"
         }
       ],
       "links": [
@@ -924,6 +1203,16 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "第 179 話節目表仍列前曲，依分段紀錄及新片尾公告。",
+          "resumeWhen": "查得 2017 年 7 月 14 日原播掛字時比對換曲點和剪接長度。",
+          "fields": [
+            "recording_format"
+          ],
+          "checkedAt": "2026-12-12"
         }
       ]
     },
@@ -1622,6 +1911,3365 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           ]
         }
       ]
+    },
+    {
+      "id": "youkai-watch-2014-op-6",
+      "songId": "youkai-watch-2014-op-6-song",
+      "type": "OP",
+      "sequence": 6,
+      "titleJa": "照國神社の熊手",
+      "artistDisplayName": "キング・クリームソーダ",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring",
+        "2016-summer"
+      ],
+      "usageLabel": "第 102–129 話片頭。7 月 15 日第 128、129 話合播。",
+      "credits": [
+        {
+          "name": "キング・クリームソーダ",
+          "role": "vocals"
+        },
+        {
+          "name": "Motsu",
+          "role": "lyrics"
+        },
+        {
+          "name": "高木貴司",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "composition"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/kcs/index.php?a=disco_detail&id=1011353",
+          "label": "avex｜照國神社の熊手｜版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3262",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-3?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604011830.html",
+          "label": "テレビ東京｜第 114 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604081825.html",
+          "label": "テレビ東京｜第 115 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1089822139",
+          "label": "Apple Music JP｜日本｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1089822141",
+          "label": "Apple Music JP｜日本｜原版卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1072629504",
+          "label": "Apple Music JP｜日本｜TVサイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1193856027",
+          "label": "Apple Music JP｜日本｜合輯曲目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ljy7B38kBoU",
+          "label": "妖怪ウォッチ 公式チャンネル 妖Tube｜妖怪ウォッチ｜照國神社の熊手",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011353",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604011830.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604081825.html",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-6"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/3262",
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011353"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011353"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-6-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011353"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-6-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011353"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55123-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011353"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55124"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1089822139"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1089822139"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1089822141"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1089822141"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1072629504"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1072629504"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1072629504"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-6-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1193856027"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1193856027"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=ljy7B38kBoU"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "ljy7B38kBoU"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1089822139",
+          "label": "日本｜單曲第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-6-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1089822141",
+          "label": "日本｜原版卡拉 OK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-6-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1072629504",
+          "label": "日本｜TVサイズ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-6-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1193856027",
+          "label": "日本｜合輯曲目",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-op-6-song-single",
+          "title": "照國神社の熊手",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-op-6-song-instrumental",
+          "title": "照國神社の熊手（オリジナルカラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-op-6-song-tv",
+          "title": "照國神社の熊手（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55123-b",
+          "title": "照國神社の熊手",
+          "type": "single",
+          "artistDisplayName": "キング・クリームソーダ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "照國神社の熊手",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-6-song-single"
+            },
+            {
+              "title": "照國神社の熊手（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-op-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55123/B",
+          "date": {
+            "value": "2016-03-16",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55124",
+          "title": "照國神社の熊手",
+          "type": "single",
+          "artistDisplayName": "キング・クリームソーダ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "照國神社の熊手",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-6-song-single"
+            },
+            {
+              "title": "照國神社の熊手（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-op-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55124",
+          "date": {
+            "value": "2016-03-16",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視尺寸配信不等於每話實際剪接。逐話轉錄另列 FRAME，待內頁確認其參與方式。部分掛字使用「照国」，以發行品「照國」收錄。",
+          "resumeWhen": "取得首播掛字、日版內頁或香港平台直接曲目，核對署名、時長與實際授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "youkai-watch-2014-ed-7",
+      "songId": "youkai-watch-2014-ed-7-song",
+      "type": "ED",
+      "sequence": 7,
+      "titleJa": "地球人",
+      "artistDisplayName": "コトリ with ステッチバード",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring",
+        "2016-summer"
+      ],
+      "usageLabel": "第 102–129 話片尾。7 月 15 日第 128、129 話合播。",
+      "credits": [
+        {
+          "name": "コトリ with ステッチバード",
+          "role": "vocals"
+        },
+        {
+          "name": "高木貴司",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "composition"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/cotoriwstitchbird/disco.php",
+          "label": "avex｜地球人｜版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3262",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-3?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604011830.html",
+          "label": "テレビ東京｜第 114 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604081825.html",
+          "label": "テレビ東京｜第 115 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1089822449",
+          "label": "Apple Music JP｜日本｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1089822451",
+          "label": "Apple Music JP｜日本｜原版卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1072629375",
+          "label": "Apple Music JP｜日本｜TVサイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1193856028",
+          "label": "Apple Music JP｜日本｜合輯曲目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6AnOByN1YeY",
+          "label": "avex｜地球人",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/cotoriwstitchbird/disco.php",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604011830.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/22919_201604081825.html",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/3262",
+            "https://avex.jp/cotoriwstitchbird/disco.php"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/cotoriwstitchbird/disco.php"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-7-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/cotoriwstitchbird/disco.php"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-7-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/cotoriwstitchbird/disco.php"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55125-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/cotoriwstitchbird/disco.php"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55126"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1089822449"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1089822449"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1089822451"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1089822451"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1072629375"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1072629375"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1072629375"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-7-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1193856028"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1193856028"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=6AnOByN1YeY"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "6AnOByN1YeY"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1089822449",
+          "label": "日本｜單曲第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-7-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1089822451",
+          "label": "日本｜原版卡拉 OK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-7-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1072629375",
+          "label": "日本｜TVサイズ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-7-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1193856028",
+          "label": "日本｜合輯曲目",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-ed-7-song-single",
+          "title": "地球人",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-ed-7-song-instrumental",
+          "title": "地球人（オリジナルカラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-ed-7-song-tv",
+          "title": "地球人（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55125-b",
+          "title": "地球人",
+          "type": "single",
+          "artistDisplayName": "コトリ with ステッチバード",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "地球人",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-7-song-single"
+            },
+            {
+              "title": "地球人（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-7-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55125/B",
+          "date": {
+            "value": "2016-03-16",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55126",
+          "title": "地球人",
+          "type": "single",
+          "artistDisplayName": "コトリ with ステッチバード",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "地球人",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-7-song-single"
+            },
+            {
+              "title": "地球人（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-7-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55126",
+          "date": {
+            "value": "2016-03-16",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視尺寸配信不等於每話實際剪接。",
+          "resumeWhen": "取得首播掛字、日版內頁或香港平台直接曲目，核對署名、時長與實際授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "youkai-watch-2014-op-7",
+      "songId": "youkai-watch-2014-op-7-song",
+      "type": "OP",
+      "sequence": 7,
+      "titleJa": "ゆーがらお友達",
+      "artistDisplayName": "キング・クリームソーダ",
+      "seasonIds": [
+        "2016-summer",
+        "2016-fall"
+      ],
+      "usageLabel": "第 130–150 話片頭。7 月 22 日節目表仍列前曲，起點依逐話表與換曲公告。",
+      "credits": [
+        {
+          "name": "キング・クリームソーダ",
+          "role": "vocals"
+        },
+        {
+          "name": "Motsu",
+          "role": "lyrics"
+        },
+        {
+          "name": "高木貴司",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "composition"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/kcs/index.php?a=disco_detail&id=1014132",
+          "label": "avex｜ゆーがらお友達｜版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3262",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-3?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201607/22919_201607221825.html",
+          "label": "テレビ東京｜第 130 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+          "label": "テレビ東京｜第 141 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://barks.jp/news/769330/",
+          "label": "BARKS｜7 月 22 日起用新片尾",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1154783673",
+          "label": "Apple Music JP｜日本｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1154783675",
+          "label": "Apple Music JP｜日本｜原版卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1131481637",
+          "label": "Apple Music JP｜日本｜アニメサイズフル",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1193856029",
+          "label": "Apple Music JP｜日本｜合輯曲目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=FkZvPLMydAQ",
+          "label": "妖怪ウォッチ 公式チャンネル 妖Tube｜妖怪ウォッチ｜ゆーがらお友達",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014132",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201607/22919_201607221825.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+            "https://barks.jp/news/769330/",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/3262",
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014132"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014132"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-7-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014132"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-7-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014132"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55127-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014132"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55128"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1154783673"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1154783673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1154783675"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1154783675"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1131481637"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1131481637"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1131481637"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-7-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1193856029"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1193856029"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=FkZvPLMydAQ"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "FkZvPLMydAQ"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1154783673",
+          "label": "日本｜單曲第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-7-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1154783675",
+          "label": "日本｜原版卡拉 OK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-7-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1131481637",
+          "label": "日本｜アニメサイズフル",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-7-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1193856029",
+          "label": "日本｜合輯曲目",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-op-7-song-single",
+          "title": "ゆーがらお友達",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-op-7-song-instrumental",
+          "title": "ゆーがらお友達（オリジナルカラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-op-7-song-tv",
+          "title": "ゆーがらお友達（アニメサイズフル）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55127-b",
+          "title": "ゆーがらお友達",
+          "type": "single",
+          "artistDisplayName": "キング・クリームソーダ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ゆーがらお友達",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-7-song-single"
+            },
+            {
+              "title": "ゆーがらお友達（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-op-7-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55127/B",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55128",
+          "title": "ゆーがらお友達",
+          "type": "single",
+          "artistDisplayName": "キング・クリームソーダ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ゆーがらお友達",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-7-song-single"
+            },
+            {
+              "title": "ゆーがらお友達（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-op-7-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55128",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視尺寸配信不等於每話實際剪接。逐話轉錄另列 FRAME，待內頁確認其參與方式。",
+          "resumeWhen": "取得首播掛字、日版內頁或香港平台直接曲目，核對署名、時長與實際授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "youkai-watch-2014-ed-8",
+      "songId": "youkai-watch-2014-ed-8-song",
+      "type": "ED",
+      "sequence": 8,
+      "titleJa": "ふるさとジャポン",
+      "artistDisplayName": "LinQ",
+      "seasonIds": [
+        "2016-summer",
+        "2016-fall"
+      ],
+      "usageLabel": "第 130–150 話片尾。7 月 22 日節目表仍列前曲，起點依逐話表與換曲公告。",
+      "credits": [
+        {
+          "name": "LinQ",
+          "role": "vocals"
+        },
+        {
+          "name": "高木貴司",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "composition"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/linq/discography/detail.php?id=1014022",
+          "label": "avex｜ふるさとジャポン｜版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3262",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-3?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201607/22919_201607221825.html",
+          "label": "テレビ東京｜第 130 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+          "label": "テレビ東京｜第 141 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://barks.jp/news/769330/",
+          "label": "BARKS｜7 月 22 日起用新片尾",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1154784299",
+          "label": "Apple Music JP｜日本｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1154784301",
+          "label": "Apple Music JP｜日本｜原版卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1131481666",
+          "label": "Apple Music JP｜日本｜アニメサイズフル",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1193856031",
+          "label": "Apple Music JP｜日本｜合輯曲目",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1450677087",
+          "label": "Apple Music HK｜香港｜Love in Qyushu vol.2",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1450677087",
+          "label": "Apple Music JP｜日本｜Love in Qyushu vol.2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=trNLdKQhnEY",
+          "label": "妖怪ウォッチ 公式チャンネル 妖Tube｜妖怪ウォッチ｜ふるさとジャポン",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-8-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201607/22919_201607221825.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+            "https://barks.jp/news/769330/",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/3262",
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-8-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-8-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55129-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55130"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55131"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55132"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55133"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55134"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1154784299"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1154784299"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1154784301"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1154784301"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1131481666"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1131481666"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1131481666"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-8-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1193856031"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1193856031"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1450677087"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1450677087"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1450677087"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1450677087"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=trNLdKQhnEY"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "trNLdKQhnEY"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1154784299",
+          "label": "日本｜單曲第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-8-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1154784301",
+          "label": "日本｜原版卡拉 OK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-8-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1131481666",
+          "label": "日本｜アニメサイズフル",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-8-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1193856031",
+          "label": "日本｜合輯曲目",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1450677087",
+          "label": "香港｜Love in Qyushu vol.2",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1450677087",
+          "label": "日本｜Love in Qyushu vol.2",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-ed-8-song-single",
+          "title": "ふるさとジャポン",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-ed-8-song-instrumental",
+          "title": "ふるさとジャポン（オリジナルカラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-ed-8-song-tv",
+          "title": "ふるさとジャポン（アニメサイズフル）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55129-b",
+          "title": "ふるさとジャポン",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふるさとジャポン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-8-song-single"
+            },
+            {
+              "title": "ふるさとジャポン（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55129/B",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55130",
+          "title": "ふるさとジャポン",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふるさとジャポン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-8-song-single"
+            },
+            {
+              "title": "ふるさとジャポン（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55130",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55131",
+          "title": "ふるさとジャポン",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふるさとジャポン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-8-song-single"
+            },
+            {
+              "title": "ふるさとジャポン（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55131",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55132",
+          "title": "ふるさとジャポン",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふるさとジャポン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-8-song-single"
+            },
+            {
+              "title": "ふるさとジャポン（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55132",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55133",
+          "title": "ふるさとジャポン",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふるさとジャポン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-8-song-single"
+            },
+            {
+              "title": "ふるさとジャポン（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55133",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55134",
+          "title": "ふるさとジャポン",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふるさとジャポン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-8-song-single"
+            },
+            {
+              "title": "ふるさとジャポン（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55134",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視尺寸配信不等於每話實際剪接。",
+          "resumeWhen": "取得首播掛字、日版內頁或香港平台直接曲目，核對署名、時長與實際授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "youkai-watch-2014-op-8",
+      "songId": "youkai-watch-2014-op-8-song",
+      "type": "OP",
+      "sequence": 8,
+      "titleJa": "ばんざい！愛全開！",
+      "artistDisplayName": "キング・クリームソーダ",
+      "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "第 151–178 話片頭。2017 年 1 月 6 日起，至 7 月 7 日。Motsu 負責饒舌詞。",
+      "credits": [
+        {
+          "name": "キング・クリームソーダ",
+          "role": "vocals"
+        },
+        {
+          "name": "つんく♂",
+          "role": "lyrics"
+        },
+        {
+          "name": "Motsu",
+          "role": "lyrics"
+        },
+        {
+          "name": "はたけ",
+          "role": "composition"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/kcs/index.php?a=disco_detail&id=1014768",
+          "label": "avex｜ばんざい！愛全開！｜版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3262",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/kcs/index.php?a=news_detail&id=1044900",
+          "label": "avex｜1 月換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+          "label": "テレビ東京｜第 164 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1213812743",
+          "label": "Apple Music JP｜日本｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1213812745",
+          "label": "Apple Music JP｜日本｜原版卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1186182103",
+          "label": "Apple Music JP｜日本｜アニメサイズフル",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qjP6TTPxD_A",
+          "label": "妖怪ウォッチ 公式チャンネル 妖Tube｜妖怪ウォッチ｜ばんざい！愛全開！＆トレジャー",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014768",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-8-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=news_detail&id=1044900",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/3262",
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014768"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014768"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-8-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014768"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-8-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014768"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55146-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1014768"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55147"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1213812743"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1213812743"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1213812745"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1213812745"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1186182103"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1186182103"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1186182103"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-8-song-tv"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=qjP6TTPxD_A"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "qjP6TTPxD_A"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1213812743",
+          "label": "日本｜單曲第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-8-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1213812745",
+          "label": "日本｜原版卡拉 OK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-8-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1186182103",
+          "label": "日本｜アニメサイズフル",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-8-song-tv"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-op-8-song-single",
+          "title": "ばんざい！愛全開！",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-op-8-song-instrumental",
+          "title": "ばんざい！愛全開！（オリジナルカラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-op-8-song-tv",
+          "title": "ばんざい！愛全開！（アニメサイズフル）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55146-b",
+          "title": "ばんざい！愛全開！",
+          "type": "single",
+          "artistDisplayName": "キング・クリームソーダ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ばんざい！愛全開！",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-8-song-single"
+            },
+            {
+              "title": "ばんざい！愛全開！（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-op-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55146/B",
+          "date": {
+            "value": "2017-03-22",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55147",
+          "title": "ばんざい！愛全開！",
+          "type": "single",
+          "artistDisplayName": "キング・クリームソーダ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ばんざい！愛全開！",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-8-song-single"
+            },
+            {
+              "title": "ばんざい！愛全開！（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-op-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55147",
+          "date": {
+            "value": "2017-03-22",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視尺寸配信不等於每話實際剪接。",
+          "resumeWhen": "取得首播掛字、日版內頁或香港平台直接曲目，核對署名、時長與實際授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "youkai-watch-2014-ed-9",
+      "songId": "youkai-watch-2014-ed-9-song",
+      "type": "ED",
+      "sequence": 9,
+      "titleJa": "トレジャー",
+      "artistDisplayName": "LinQ",
+      "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "第 151–178 話片尾。2017 年 1 月 6 日起，至 7 月 7 日。",
+      "credits": [
+        {
+          "name": "LinQ",
+          "role": "vocals"
+        },
+        {
+          "name": "高木貴司",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "composition"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/linq/discography/detail.php?id=1014852",
+          "label": "avex｜トレジャー｜版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3262",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://avex.jp/linq/news/detail.php?id=1044896",
+          "label": "avex｜1 月換曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+          "label": "テレビ東京｜第 164 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1228004031",
+          "label": "Apple Music JP｜日本｜單曲第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1228004034",
+          "label": "Apple Music JP｜日本｜原版卡拉 OK",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1186181678",
+          "label": "Apple Music JP｜日本｜アニメサイズフル",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1450677106",
+          "label": "Apple Music HK｜香港｜Love in Qyushu vol.2",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1450677106",
+          "label": "Apple Music JP｜日本｜Love in Qyushu vol.2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qjP6TTPxD_A",
+          "label": "妖怪ウォッチ 公式チャンネル 妖Tube｜妖怪ウォッチ｜ばんざい！愛全開！＆トレジャー",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014852",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-9-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/news/detail.php?id=1044896",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+            "https://cal.syoboi.jp/tid/3262",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-9"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/3262",
+            "https://avex.jp/linq/discography/detail.php?id=1014852"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014852"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-9-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014852"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-9-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014852"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55152-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014852"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55153"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/linq/discography/detail.php?id=1014852"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55154"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1228004031"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1228004031"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1228004034"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1228004034"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1186181678"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1186181678"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1186181678"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-ed-9-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1450677106"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1450677106"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1450677106"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1450677106"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=qjP6TTPxD_A"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "qjP6TTPxD_A"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1228004031",
+          "label": "日本｜單曲第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-9-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1228004034",
+          "label": "日本｜原版卡拉 OK",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-9-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1186181678",
+          "label": "日本｜アニメサイズフル",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-ed-9-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1450677106",
+          "label": "香港｜Love in Qyushu vol.2",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1450677106",
+          "label": "日本｜Love in Qyushu vol.2",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-ed-9-song-single",
+          "title": "トレジャー",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-ed-9-song-instrumental",
+          "title": "トレジャー（オリジナルカラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-ed-9-song-tv",
+          "title": "トレジャー（アニメサイズフル）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55152-b",
+          "title": "トレジャー",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "トレジャー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-9-song-single"
+            },
+            {
+              "title": "トレジャー（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-9-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55152/B",
+          "date": {
+            "value": "2017-05-03",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55153",
+          "title": "トレジャー",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "トレジャー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-9-song-single"
+            },
+            {
+              "title": "トレジャー（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-9-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55153",
+          "date": {
+            "value": "2017-05-03",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55154",
+          "title": "トレジャー",
+          "type": "single",
+          "artistDisplayName": "LinQ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "トレジャー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-ed-9-song-single"
+            },
+            {
+              "title": "トレジャー（オリジナルカラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "youkai-watch-2014-ed-9-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-55154",
+          "date": {
+            "value": "2017-05-03",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視尺寸配信不等於每話實際剪接。",
+          "resumeWhen": "取得首播掛字、日版內頁或香港平台直接曲目，核對署名、時長與實際授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "youkai-watch-2014-in-1",
+      "songId": "youkai-watch-2014-op-1-song",
+      "type": "IN",
+      "sequence": 1,
+      "titleJa": "ゲラゲラポーのうた",
+      "artistDisplayName": "キング・クリームソーダ",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "第 141 話插曲，依逐話用曲表。",
+      "credits": [
+        {
+          "name": "キング・クリームソーダ",
+          "role": "vocals"
+        },
+        {
+          "name": "motsu",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "composition"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188",
+          "label": "avex｜ミュージックベスト｜曲序及版別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-3?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=jKBO5z22ybU",
+          "label": "正式影片｜ゲラゲラポーのうた",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+          "label": "テレビ東京｜第 141 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3262",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1074925787",
+          "label": "Apple Music JP｜日本｜ミュージックベスト",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/848096102",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/848096102",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/778254170",
+          "label": "Apple Music HK｜香港｜アニメオープニングver.",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/778254170",
+          "label": "Apple Music JP｜日本｜アニメオープニングver.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv",
+            "https://www.youtube.com/watch?v=jKBO5z22ybU"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201610/22919_201610071825.html",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-in-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188",
+            "https://www.mau2.com/anime/youkaiwatch-3?cast=cv",
+            "https://www.youtube.com/watch?v=jKBO5z22ybU",
+            "https://cal.syoboi.jp/tid/3262"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-1-song-album"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55121-b-d"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55122"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1074925787"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1074925787"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/848096102"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/848096102"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/848096102"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/848096102"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/778254170"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/778254170"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/778254170"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/778254170"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/778254170",
+            "https://music.apple.com/jp/song/778254170"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-op-1-song-tv"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=jKBO5z22ybU"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jKBO5z22ybU"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1074925787",
+          "label": "日本｜ミュージックベスト",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-1-song-album"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/848096102",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/848096102",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/778254170",
+          "label": "香港｜アニメオープニングver.",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-1-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/778254170",
+          "label": "日本｜アニメオープニングver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-op-1-song-tv"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-op-1-song-album",
+          "title": "ゲラゲラポーのうた",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "youkai-watch-2014-op-1-song-tv",
+          "title": "ゲラゲラポーのうた（アニメオープニングver.）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55121-b-d",
+          "title": "妖怪ウォッチ ミュージックベスト ～ファーストシーズン～",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ゲラゲラポーのうた",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-1-song-album"
+            }
+          ],
+          "catalogNumber": "AVCD-55121/B～D",
+          "date": {
+            "value": "2016-01-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55122",
+          "title": "妖怪ウォッチ ミュージックベスト ～ファーストシーズン～",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ゲラゲラポーのうた",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "youkai-watch-2014-op-1-song-album"
+            }
+          ],
+          "catalogNumber": "AVCD-55122",
+          "date": {
+            "value": "2016-01-20",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "插曲位置依逐話記錄，節目表確認該回播映，不能由發行版推定劇中剪輯。",
+          "resumeWhen": "取得第 141 話日本原聲、掛字或版權方曲目表時核對演唱段落、編曲及各區授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "youkai-watch-2014-in-2",
+      "songId": "youkai-watch-2014-in-2-song",
+      "type": "IN",
+      "sequence": 2,
+      "titleJa": "白いイカクウカ",
+      "artistDisplayName": "キング・クリームソーダ",
+      "seasonIds": [
+        "2017-winter"
+      ],
+      "usageLabel": "第 164 話插曲，依逐話用曲表。",
+      "credits": [
+        {
+          "name": "キング・クリームソーダ",
+          "role": "vocals"
+        },
+        {
+          "name": "motsu",
+          "role": "lyrics"
+        },
+        {
+          "name": "高木貴司",
+          "role": "lyrics"
+        },
+        {
+          "name": "菊谷知樹",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188",
+          "label": "avex｜ミュージックベスト｜曲序及版別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=1qpxZarjP50",
+          "label": "正式影片｜白いイカクウカ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+          "label": "テレビ東京｜第 164 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1074926022",
+          "label": "Apple Music JP｜日本｜ミュージックベスト",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+            "https://www.youtube.com/watch?v=1qpxZarjP50"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-in-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/22919_201703311825.html",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-in-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188",
+            "https://www.mau2.com/anime/youkaiwatch-4?cast=cv",
+            "https://www.youtube.com/watch?v=1qpxZarjP50"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "youkai-watch-2014-in-2-song-album"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55121-b-d"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/kcs/index.php?a=disco_detail&id=1011188"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-55122"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1074926022"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1074926022"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=1qpxZarjP50"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "1qpxZarjP50"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1074926022",
+          "label": "日本｜ミュージックベスト",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "youkai-watch-2014-in-2-song-album"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "youkai-watch-2014-in-2-song-album",
+          "title": "白いイカクウカ",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-55121-b-d",
+          "title": "妖怪ウォッチ ミュージックベスト ～ファーストシーズン～",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "白いイカクウカ",
+              "disc": 1,
+              "position": 11,
+              "recordingId": "youkai-watch-2014-in-2-song-album"
+            }
+          ],
+          "catalogNumber": "AVCD-55121/B～D",
+          "date": {
+            "value": "2016-01-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-55122",
+          "title": "妖怪ウォッチ ミュージックベスト ～ファーストシーズン～",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "白いイカクウカ",
+              "disc": 1,
+              "position": 11,
+              "recordingId": "youkai-watch-2014-in-2-song-album"
+            }
+          ],
+          "catalogNumber": "AVCD-55122",
+          "date": {
+            "value": "2016-01-20",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "插曲位置依逐話記錄，節目表確認該回播映，不能由發行版推定劇中剪輯。",
+          "resumeWhen": "取得第 164 話日本原聲、掛字或版權方曲目表時核對演唱段落、編曲及各區授權。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
     }
-  ]
+  ],
+  "broadcastBySeason": {
+    "2016-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "18:30",
+      "broadcastLabel": "東京電視台週五 18:30 JST。第 102–113 話。"
+    },
+    "2016-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "18:25",
+      "broadcastLabel": "東京電視台 4 月 1 日第 114 話仍於 18:30 播出，4 月 8 日第 115 話起週五 18:25 JST。"
+    }
+  }
 };

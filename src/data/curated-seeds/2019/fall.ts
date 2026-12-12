@@ -79866,7 +79866,9 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
       "2017-spring",
       "2017-summer",
       "2017-fall",
-      "2018-winter"
+      "2018-winter",
+      "2016-fall",
+      "2017-winter"
     ],
     "startDate": "2016-11-17",
     "titleJa": "ポケットモンスター サン＆ムーン",
@@ -79898,9 +79900,11 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
       "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_11.html",
       "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_9.html",
       "https://www.tv-tokyo.co.jp/kaisha/pdf/170403_2.pdf#page=4",
-      "https://cal.syoboi.jp/tid/4389"
+      "https://cal.syoboi.jp/tid/4389",
+      "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+      "https://www.allcinema.net/cinema/pdf/358182"
     ],
-    "metadataVerifiedAt": "2026-11-20",
+    "metadataVerifiedAt": "2026-12-12",
     "verifiedAt": "2026-11-19",
     "metadataSources": [
       {
@@ -79957,7 +79961,7 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         "label": "日本原播逐話時間交叉",
         "role": "broadcast_cross_check",
         "language": "ja",
-        "verifiedAt": "2026-11-19"
+        "verifiedAt": "2026-12-12"
       },
       {
         "url": "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
@@ -80049,6 +80053,20 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         "role": "broadcast_cross_check",
         "language": "ja",
         "verifiedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+        "label": "テレビ東京｜一小時首播",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.allcinema.net/cinema/pdf/358182",
+        "label": "allcinema｜製作與日本電視時段",
+        "role": "broadcast_cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
       }
     ],
     "themes": [
@@ -80060,11 +80078,13 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         "artistDisplayName": "サトシ with ピカチュウ（CV：松本梨香／大谷育江）",
         "songId": "pokemon-alola",
         "seasonIds": [
+          "2016-fall",
+          "2017-winter",
           "2017-spring",
           "2017-fall",
           "2018-winter"
         ],
-        "usageLabel": "日本原播第 1–29、44–60 話片頭。2017 春至第 29 話，2017 秋第 44 話恢復，同一用曲延續至 2018 冬第 60 話。",
+        "usageLabel": "日本原播第 1–29、44–60 話的片頭曲。第 44 話恢復使用。第 1、2 話，第 3、4 話及第 20、21 話分別連播，個別段落有省略或縮短的紀錄。",
         "credits": [
           {
             "name": "松本梨香",
@@ -80153,7 +80173,7 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "label": "Sony Music｜雙主打原唱、動畫尺寸及伴奏實體曲序",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-04"
+            "verifiedAt": "2026-12-12"
           },
           {
             "url": "https://itunes.apple.com/lookup?id=1690361065&country=hk",
@@ -80252,6 +80272,97 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+            "label": "テレビ東京｜一小時首播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/time",
+            "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html",
+            "label": "テレビ東京｜片尾舞蹈與第 30 話換曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E5%A4%AA%E9%99%BD%EF%BC%86%E6%9C%88%E4%BA%AE",
+            "label": "神奇寶貝百科｜連播編排及例外",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2035/Music#bgm23310",
+            "label": "PocketMonsters.net｜第 1 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2039/Music#bgm25308",
+            "label": "PocketMonsters.net｜第 2 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2036/Music#bgm25329",
+            "label": "PocketMonsters.net｜第 3 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm25687",
+            "label": "PocketMonsters.net｜第 20 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 3 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 5 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7",
+            "label": "Spotify GLOBAL｜先行數位單曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk",
+            "label": "Spotify GLOBAL｜二十週年專輯第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
           }
         ],
         "evidence": [
@@ -80749,6 +80860,85 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-12-04",
             "targetId": "secl-2227"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+              "https://cal.syoboi.jp/tid/4389/time",
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html",
+              "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E5%A4%AA%E9%99%BD%EF%BC%86%E6%9C%88%E4%BA%AE",
+              "https://www.pocketmonsters.net/episodes/viewep/2035/Music#bgm23310",
+              "https://www.pocketmonsters.net/episodes/viewep/2039/Music#bgm25308",
+              "https://www.pocketmonsters.net/episodes/viewep/2036/Music#bgm25329",
+              "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm25687"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-op-1"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk"
           }
         ],
         "recordings": [
@@ -81026,19 +81216,19 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         "followUp": [
           {
             "fields": [
-              "use_quarters"
-            ],
-            "note": "已核春、秋等公開季度及 2018 冬續播。2016 秋首播與 2017 冬續播的季度入口待登記。",
-            "resumeWhen": "盤點 2017 冬及 2016 秋日本 TV 名冊時，按日本首播與逐話紀錄補上入口。",
-            "checkedAt": "2026-12-04"
-          },
-          {
-            "fields": [
               "recording_format"
             ],
             "note": "單曲明示動畫尺寸；原播各期音畫細節與對應剪輯待核。",
             "resumeWhen": "取得日本原播版本掛字、樣本及同版發行曲表，可逐段比對時續核。",
             "checkedAt": "2026-12-04"
+          },
+          {
+            "note": "連播省略表與場景紀錄有別。第 1、3、20 話有片尾時間碼，第 2 話有片頭時間碼。",
+            "resumeWhen": "取得三組日本原播一小時特別篇或播出用曲表時，核實短版與完全省略的區別。",
+            "fields": [
+              "recording_format"
+            ],
+            "checkedAt": "2026-12-12"
           }
         ],
         "links": [
@@ -81184,8 +81374,59 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-12-04",
             "recordingId": "pokemon-alola-sun-moon-commercial",
             "releaseId": "apple-jp-1537270973"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx",
+            "label": "アローラ!!／ポーズ 第 1 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94",
+            "label": "アローラ!!／ポーズ 第 3 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-anime-size"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ",
+            "label": "アローラ!!／ポーズ 第 5 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-instrumental"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7",
+            "label": "先行數位單曲",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk",
+            "label": "二十週年專輯第 4 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-commercial"
           }
-        ]
+        ],
+        "lastVerifiedAt": "2026-12-12"
       },
       {
         "id": "pocket-monsters-sun-and-moon-op-2",
@@ -81238,14 +81479,14 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "label": "東京電視台2017/6/15起換曲與新編署名",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-12"
           },
           {
             "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
             "label": "東京電視台｜6 月 15 日第 30 話及二十週年片頭",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-04"
+            "verifiedAt": "2026-12-12"
           },
           {
             "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_11.html",
@@ -81386,6 +81627,62 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+            "label": "Sony Music｜二十週年重錄及電影、電視尺寸",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/time",
+            "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1253840456",
+            "label": "Apple Music HK｜香港｜二十週年數位單曲第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O",
+            "label": "Spotify GLOBAL｜二十週年專輯第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2",
+            "label": "Spotify GLOBAL｜二十週年專輯第 3 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq",
+            "label": "Spotify GLOBAL｜二十週年專輯第 7 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/46fm8uC585a6bppTsK465n",
+            "label": "Spotify GLOBAL｜二十週年專輯第 9 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB",
+            "label": "Spotify GLOBAL｜二十週年先行配信",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
           }
         ],
         "evidence": [
@@ -81968,6 +82265,92 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-12-04",
             "targetId": "nCipEw9XDvw"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html",
+              "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+              "https://cal.syoboi.jp/tid/4389/time"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-op-2"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1253840456"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1253840456"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/46fm8uC585a6bppTsK465n"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/46fm8uC585a6bppTsK465n"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB"
           }
         ],
         "recordings": [
@@ -82224,6 +82607,14 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "note": "香港已核二十週年原唱、抒情版與兩種伴奏。明示 TV 及電影尺寸的獨立單曲已核日本供應。",
             "resumeWhen": "權利方或正版平台公開香港區域明示兩種剪輯的曲目時逐一核對。",
             "checkedAt": "2026-12-04"
+          },
+          {
+            "note": "第 42、43 話有合聲差異紀錄，尚未確認獨立錄音。",
+            "resumeWhen": "取得原播掛字、聲軌資料或權利方版本說明後核對合聲。",
+            "fields": [
+              "recording_format"
+            ],
+            "checkedAt": "2026-12-12"
           }
         ],
         "links": [
@@ -82391,8 +82782,69 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-12-04",
             "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-tv-size",
             "releaseId": "apple-jp-1537273097"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1253840456",
+            "label": "香港｜二十週年數位單曲第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O",
+            "label": "二十週年專輯第 1 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2",
+            "label": "二十週年專輯第 3 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq",
+            "label": "二十週年專輯第 7 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/46fm8uC585a6bppTsK465n",
+            "label": "二十週年專輯第 9 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB",
+            "label": "二十週年先行配信",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial"
           }
-        ]
+        ],
+        "lastVerifiedAt": "2026-12-12"
       },
       {
         "id": "pocket-monsters-sun-and-moon-op-3",
@@ -84050,6 +84502,184 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         ]
       },
       {
+        "id": "pocket-monsters-sun-and-moon-op-5",
+        "type": "OP",
+        "sequence": 5,
+        "titleJa": "The Challenge of Life",
+        "artistDisplayName": "Dani Marcus and The Sad Truth",
+        "songId": "pokemon-the-challenge-of-life",
+        "seasonIds": [],
+        "usageLabel": "美國英語版第22季第1–53話常規片頭，對應日版第93–145話。第54話直接進劇情，沒有常規片頭。",
+        "credits": [
+          {
+            "name": "Dani Marcus",
+            "role": "vocals"
+          },
+          {
+            "name": "The Sad Truth",
+            "role": "vocals"
+          },
+          {
+            "name": "Ed Goldfarb",
+            "role": "lyrics"
+          },
+          {
+            "name": "Ed Goldfarb",
+            "role": "composition"
+          }
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
+            "label": "The Pokémon Company 美國第22季首播公告與DisneyNOW",
+            "role": "first_party",
+            "language": "en",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=LEZCmwCdn2w",
+            "label": "The Pokémon Company 正式英語片頭片段與第22季說明",
+            "role": "first_party",
+            "language": "en",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=2iOtBloqwK0",
+            "label": "The Pokémon Company 英語終回劇情片段",
+            "role": "first_party",
+            "language": "en",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
+            "label": "英語主題曲、歌唱、創作與片頭逐話範圍交叉核對",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
+            "label": "第22季播出季度與常規英語片尾交叉核對",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://bulbapedia.bulbagarden.net/wiki/EP1085",
+            "label": "第54話美日首播日期及無常規片頭交叉核對",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-11-19"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
+              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
+              "https://www.youtube.com/watch?v=2iOtBloqwK0",
+              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
+              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
+              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-the-challenge-of-life"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "title",
+              "artist",
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
+              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
+              "https://www.youtube.com/watch?v=2iOtBloqwK0",
+              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
+              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
+              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pocket-monsters-sun-and-moon-op-5"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
+              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life"
+            ],
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "artist",
+              "format",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
+              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
+              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-the-challenge-of-life-en-tv-vocal"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=LEZCmwCdn2w"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "LEZCmwCdn2w"
+          }
+        ],
+        "versionLabel": "英語版歌唱",
+        "recordings": [
+          {
+            "id": "pokemon-the-challenge-of-life-en-tv-vocal",
+            "title": "The Challenge of Life",
+            "format": "tv",
+            "kind": "vocal"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "releases",
+              "platform_links"
+            ],
+            "note": "終回伴奏報告對精確音軌的記述不同。未核到此英語歌曲的正式商業單曲。",
+            "resumeWhen": "取得美國第54話附原片尾的授權版本、原始曲表及英語原錄音正式發行後核對。",
+            "checkedAt": "2026-11-19"
+          },
+          {
+            "fields": [
+              "use_quarters"
+            ],
+            "note": "此用途屬美國英語版，按該版本保存錄音與平台資料。",
+            "resumeWhen": "取得日本電視台節目表或日本版原片掛字證明亦曾使用此英語版本時，補記對應的日本季度。",
+            "checkedAt": "2026-11-19"
+          }
+        ]
+      },
+      {
         "id": "pocket-monsters-sun-and-moon-ed-1",
         "type": "ED",
         "sequence": 1,
@@ -84057,12 +84687,14 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         "artistDisplayName": "岡崎体育",
         "songId": "pokemon-pose",
         "seasonIds": [
+          "2016-fall",
+          "2017-winter",
           "2017-spring",
           "2017-summer",
           "2017-fall",
           "2018-winter"
         ],
-        "usageLabel": "日本原播第 1–60 話片尾，延續至 2018 冬第 60 話。2017/4/27 第 24 話更新片尾動作畫面。",
+        "usageLabel": "日本原播第 1–60 話的片尾曲。第 24 話更換舞蹈畫面。第 1、2 話，第 3、4 話及第 20、21 話分別連播，個別段落有省略或縮短的紀錄。",
         "credits": [
           {
             "name": "岡崎体育",
@@ -84109,7 +84741,7 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "label": "東京電視台4/27片尾畫面更新",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-04"
+            "verifiedAt": "2026-12-12"
           },
           {
             "url": "https://music.apple.com/hk/album/%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC-%E3%82%B3%E3%82%B3-%E3%83%86%E3%83%BC%E3%83%9E%E3%82%BD%E3%83%B3%E3%82%B0%E9%9B%86/1542990923",
@@ -84151,7 +84783,7 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "label": "Sony Music｜雙主打原唱、動畫尺寸及伴奏實體曲序",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-04"
+            "verifiedAt": "2026-12-12"
           },
           {
             "url": "https://cal.syoboi.jp/tid/4389",
@@ -84222,6 +84854,76 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+            "label": "テレビ東京｜一小時首播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/time",
+            "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E5%A4%AA%E9%99%BD%EF%BC%86%E6%9C%88%E4%BA%AE",
+            "label": "神奇寶貝百科｜連播編排及例外",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2035/Music#bgm23310",
+            "label": "PocketMonsters.net｜第 1 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2039/Music#bgm25308",
+            "label": "PocketMonsters.net｜第 2 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2036/Music#bgm25329",
+            "label": "PocketMonsters.net｜第 3 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm25687",
+            "label": "PocketMonsters.net｜第 20 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 2 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 6 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
           }
         ],
         "evidence": [
@@ -84623,6 +85325,61 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-12-04",
             "targetId": "secl-2135"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+              "https://cal.syoboi.jp/tid/4389/time",
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html",
+              "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E5%A4%AA%E9%99%BD%EF%BC%86%E6%9C%88%E4%BA%AE",
+              "https://www.pocketmonsters.net/episodes/viewep/2035/Music#bgm23310",
+              "https://www.pocketmonsters.net/episodes/viewep/2039/Music#bgm25308",
+              "https://www.pocketmonsters.net/episodes/viewep/2036/Music#bgm25329",
+              "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm25687"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-ed-1"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK"
           }
         ],
         "recordings": [
@@ -84818,19 +85575,19 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         "followUp": [
           {
             "fields": [
-              "use_quarters"
-            ],
-            "note": "已核春、秋等公開季度及 2018 冬續播。2016 秋首播與 2017 冬續播的季度入口待登記。",
-            "resumeWhen": "盤點 2017 冬及 2016 秋日本 TV 名冊時，按日本首播與逐話紀錄補上入口。",
-            "checkedAt": "2026-12-04"
-          },
-          {
-            "fields": [
               "recording_format"
             ],
             "note": "單曲明示動畫尺寸；原播各期音畫細節與對應剪輯待核。",
             "resumeWhen": "取得日本原播版本掛字、樣本及同版發行曲表，可逐段比對時續核。",
             "checkedAt": "2026-12-04"
+          },
+          {
+            "note": "連播省略表與場景紀錄有別。第 1、3、20 話有片尾時間碼，第 2 話有片頭時間碼。",
+            "resumeWhen": "取得三組日本原播一小時特別篇或播出用曲表時，核實短版與完全省略的區別。",
+            "fields": [
+              "recording_format"
+            ],
+            "checkedAt": "2026-12-12"
           }
         ],
         "links": [
@@ -84943,8 +85700,39 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-12-04",
             "recordingId": "pokemon-pose-sun-moon-instrumental",
             "releaseId": "apple-jp-1538259455"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn",
+            "label": "アローラ!!／ポーズ 第 2 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-pose-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z",
+            "label": "アローラ!!／ポーズ 第 4 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-pose-sun-moon-anime-size"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK",
+            "label": "アローラ!!／ポーズ 第 6 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-pose-sun-moon-instrumental"
           }
-        ]
+        ],
+        "lastVerifiedAt": "2026-12-12"
       },
       {
         "id": "pocket-monsters-sun-and-moon-ed-2",
@@ -86802,301 +87590,6 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         ]
       },
       {
-        "id": "pocket-monsters-sun-and-moon-in-1",
-        "type": "IN",
-        "sequence": 1,
-        "titleJa": "キミの冒険",
-        "artistDisplayName": "岡崎体育",
-        "songId": "pokemon-kimi-no-bouken",
-        "seasonIds": [
-          "2019-fall"
-        ],
-        "usageLabel": "日本原播2019/11/3第146話〈ありがとうアローラ！それぞれの旅立ち！！〉劇內使用。當話無常規片頭。",
-        "credits": [
-          {
-            "name": "岡崎体育",
-            "role": "vocals"
-          },
-          {
-            "name": "岡崎体育",
-            "role": "lyrics"
-          },
-          {
-            "name": "岡崎体育",
-            "role": "composition"
-          },
-          {
-            "name": "野村陽一郎",
-            "role": "arrangement"
-          }
-        ],
-        "sourceMode": "explicit",
-        "sources": [
-          {
-            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/24340_201911031800.html",
-            "label": "東京電視台終回日期及節目配樂表",
-            "role": "first_party",
-            "language": "ja",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/",
-            "label": "東京電視台曲名與岡崎体育、野村陽一郎名義",
-            "role": "first_party",
-            "language": "ja",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://cal.syoboi.jp/tid/4389/subtitle",
-            "label": "第146話取消常規OP、曲轉插曲的逐話交叉",
-            "role": "cross_check",
-            "language": "ja",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.mau2.com/anime/pocketmonstersunandmoon-3/ep/146",
-            "label": "終回播出版曲表及插曲交叉核對",
-            "role": "cross_check",
-            "language": "ja",
-            "verifiedAt": "2026-11-19"
-          }
-        ],
-        "evidence": [
-          {
-            "target": "song",
-            "fields": [
-              "title",
-              "artist"
-            ],
-            "sourceUrls": [
-              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/24340_201911031800.html",
-              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/",
-              "https://cal.syoboi.jp/tid/4389/subtitle",
-              "https://www.mau2.com/anime/pocketmonstersunandmoon-3/ep/146"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pokemon-kimi-no-bouken"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "title",
-              "artist",
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/24340_201911031800.html",
-              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/",
-              "https://cal.syoboi.jp/tid/4389/subtitle",
-              "https://www.mau2.com/anime/pocketmonstersunandmoon-3/ep/146"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pocket-monsters-sun-and-moon-in-1"
-          },
-          {
-            "target": "credits",
-            "fields": [
-              "credits"
-            ],
-            "sourceUrls": [
-              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/"
-            ],
-            "verifiedAt": "2026-11-19"
-          }
-        ],
-        "followUp": [
-          {
-            "fields": [
-              "recordings",
-              "recording_format",
-              "releases",
-              "platform_links"
-            ],
-            "note": "節目曲表和兩個逐話交叉來源支持曲身分與位置。終回實際剪輯是否為正式單曲或其他編輯尚待比對。",
-            "resumeWhen": "取得日本原期終回正片音畫及相同版本錄音再連分集版次。",
-            "checkedAt": "2026-11-19"
-          }
-        ]
-      },
-      {
-        "id": "pocket-monsters-sun-and-moon-op-5",
-        "type": "OP",
-        "sequence": 5,
-        "titleJa": "The Challenge of Life",
-        "artistDisplayName": "Dani Marcus and The Sad Truth",
-        "songId": "pokemon-the-challenge-of-life",
-        "seasonIds": [],
-        "usageLabel": "美國英語版第22季第1–53話常規片頭，對應日版第93–145話。第54話直接進劇情，沒有常規片頭。",
-        "credits": [
-          {
-            "name": "Dani Marcus",
-            "role": "vocals"
-          },
-          {
-            "name": "The Sad Truth",
-            "role": "vocals"
-          },
-          {
-            "name": "Ed Goldfarb",
-            "role": "lyrics"
-          },
-          {
-            "name": "Ed Goldfarb",
-            "role": "composition"
-          }
-        ],
-        "sourceMode": "explicit",
-        "sources": [
-          {
-            "url": "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-            "label": "The Pokémon Company 美國第22季首播公告與DisneyNOW",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-            "label": "The Pokémon Company 正式英語片頭片段與第22季說明",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=2iOtBloqwK0",
-            "label": "The Pokémon Company 英語終回劇情片段",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-            "label": "英語主題曲、歌唱、創作與片頭逐話範圍交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-            "label": "第22季播出季度與常規英語片尾交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://bulbapedia.bulbagarden.net/wiki/EP1085",
-            "label": "第54話美日首播日期及無常規片頭交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          }
-        ],
-        "evidence": [
-          {
-            "target": "song",
-            "fields": [
-              "title",
-              "artist"
-            ],
-            "sourceUrls": [
-              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://www.youtube.com/watch?v=2iOtBloqwK0",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pokemon-the-challenge-of-life"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "title",
-              "artist",
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://www.youtube.com/watch?v=2iOtBloqwK0",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pocket-monsters-sun-and-moon-op-5"
-          },
-          {
-            "target": "credits",
-            "fields": [
-              "credits"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life"
-            ],
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "target": "recording",
-            "fields": [
-              "title",
-              "artist",
-              "format",
-              "kind"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pokemon-the-challenge-of-life-en-tv-vocal"
-          },
-          {
-            "target": "video",
-            "fields": [
-              "title",
-              "url",
-              "type"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "LEZCmwCdn2w"
-          }
-        ],
-        "versionLabel": "英語版歌唱",
-        "recordings": [
-          {
-            "id": "pokemon-the-challenge-of-life-en-tv-vocal",
-            "title": "The Challenge of Life",
-            "format": "tv",
-            "kind": "vocal"
-          }
-        ],
-        "followUp": [
-          {
-            "fields": [
-              "releases",
-              "platform_links"
-            ],
-            "note": "終回伴奏報告對精確音軌的記述不同。未核到此英語歌曲的正式商業單曲。",
-            "resumeWhen": "取得美國第54話附原片尾的授權版本、原始曲表及英語原錄音正式發行後核對。",
-            "checkedAt": "2026-11-19"
-          },
-          {
-            "fields": [
-              "use_quarters"
-            ],
-            "note": "此用途屬美國英語版，按該版本保存錄音與平台資料。",
-            "resumeWhen": "取得日本電視台節目表或日本版原片掛字證明亦曾使用此英語版本時，補記對應的日本季度。",
-            "checkedAt": "2026-11-19"
-          }
-        ]
-      },
-      {
         "id": "pocket-monsters-sun-and-moon-ed-6",
         "type": "ED",
         "sequence": 6,
@@ -87248,6 +87741,4475 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "checkedAt": "2026-11-19"
           }
         ]
+      },
+      {
+        "id": "pocket-monsters-sun-and-moon-in-1",
+        "type": "IN",
+        "sequence": 1,
+        "titleJa": "キミの冒険",
+        "artistDisplayName": "岡崎体育",
+        "songId": "pokemon-kimi-no-bouken",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "usageLabel": "日本原播2019/11/3第146話〈ありがとうアローラ！それぞれの旅立ち！！〉劇內使用。當話無常規片頭。",
+        "credits": [
+          {
+            "name": "岡崎体育",
+            "role": "vocals"
+          },
+          {
+            "name": "岡崎体育",
+            "role": "lyrics"
+          },
+          {
+            "name": "岡崎体育",
+            "role": "composition"
+          },
+          {
+            "name": "野村陽一郎",
+            "role": "arrangement"
+          }
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/24340_201911031800.html",
+            "label": "東京電視台終回日期及節目配樂表",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/",
+            "label": "東京電視台曲名與岡崎体育、野村陽一郎名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/subtitle",
+            "label": "第146話取消常規OP、曲轉插曲的逐話交叉",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.mau2.com/anime/pocketmonstersunandmoon-3/ep/146",
+            "label": "終回播出版曲表及插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/24340_201911031800.html",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.mau2.com/anime/pocketmonstersunandmoon-3/ep/146"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-kimi-no-bouken"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "title",
+              "artist",
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/24340_201911031800.html",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.mau2.com/anime/pocketmonstersunandmoon-3/ep/146"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pocket-monsters-sun-and-moon-in-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/staff/"
+            ],
+            "verifiedAt": "2026-11-19"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recordings",
+              "recording_format",
+              "releases",
+              "platform_links"
+            ],
+            "note": "節目曲表和兩個逐話交叉來源支持曲身分與位置。終回實際剪輯是否為正式單曲或其他編輯尚待比對。",
+            "resumeWhen": "取得日本原期終回正片音畫及相同版本錄音再連分集版次。",
+            "checkedAt": "2026-11-19"
+          }
+        ]
+      },
+      {
+        "id": "pocket-monsters-sun-and-moon-in-2",
+        "type": "IN",
+        "sequence": 2,
+        "titleJa": "アローラ!!",
+        "artistDisplayName": "サトシ with ピカチュウ（CV：松本梨香／大谷育江）",
+        "songId": "pokemon-alola",
+        "seasonIds": [
+          "2017-winter",
+          "2017-spring",
+          "2017-summer",
+          "2018-winter"
+        ],
+        "usageLabel": "日本版第 15、20、36、63 話劇中回用片頭曲。",
+        "credits": [
+          {
+            "name": "松本梨香",
+            "role": "vocals"
+          },
+          {
+            "name": "大谷育江",
+            "role": "vocals"
+          },
+          {
+            "name": "佐香智久",
+            "role": "lyrics"
+          },
+          {
+            "name": "佐香智久",
+            "role": "composition"
+          }
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+            "label": "Sony日本電視曲表及第7碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/subtitle",
+            "label": "日本原播逐話片頭片尾及創作名義交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/sakotomohisa/info/475023",
+            "label": "Sony公佈新系列首播、歌唱、詞曲及全曲發行",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2135",
+            "label": "原版主題曲實體單曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201704/24340_201704271855.html",
+            "label": "東京電視台｜4 月 27 日原播與當話片頭片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
+            "label": "東京電視台｜6 月 15 日第 30 話及二十週年片頭",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_11.html",
+            "label": "東京電視台｜夏末第 43 話及秋季第 44 話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_9.html",
+            "label": "東京電視台｜2018 冬原播集數",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389",
+            "label": "日本編成及片頭片尾逐話對照",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135",
+            "label": "Sony Music｜雙主打原唱、動畫尺寸及伴奏實體曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361065&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361065&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1538259516&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361073&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361073&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1538259519&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361076&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361076&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1538259521&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581026&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581026&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537257435&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537270974&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227",
+            "label": "Sony Music｜二十週年初回版原唱、抒情版、兩種伴奏及無字幕片頭",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+            "label": "テレビ東京｜一小時首播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/time",
+            "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html",
+            "label": "テレビ東京｜片尾舞蹈與第 30 話換曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E5%A4%AA%E9%99%BD%EF%BC%86%E6%9C%88%E4%BA%AE",
+            "label": "神奇寶貝百科｜連播編排及例外",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2035/Music#bgm23310",
+            "label": "PocketMonsters.net｜第 1 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2039/Music#bgm25308",
+            "label": "PocketMonsters.net｜第 2 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2036/Music#bgm25329",
+            "label": "PocketMonsters.net｜第 3 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm25687",
+            "label": "PocketMonsters.net｜第 20 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 3 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 5 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7",
+            "label": "Spotify GLOBAL｜先行數位單曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk",
+            "label": "Spotify GLOBAL｜二十週年專輯第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/cd/view/323",
+            "label": "PocketMonsters.net｜發行音源及場景關聯",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2070/Music#bgm23814",
+            "label": "PocketMonsters.net｜第 15 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm23514",
+            "label": "PocketMonsters.net｜第 20 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2119/Music#bgm24725",
+            "label": "PocketMonsters.net｜第 36 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2190/Music#bgm24920",
+            "label": "PocketMonsters.net｜第 63 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/475023",
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2135"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-alola"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/475023",
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2135"
+            ],
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "artist",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-alola-sun-moon-commercial"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "srcl-12400-12407"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pokemon-alola-sun-moon-anime-size"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pokemon-alola-sun-moon-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361065&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361065&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1690361065"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361065&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361065&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1690361065"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259516&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1538259455"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259516&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1538259516"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361073&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361073&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1690361073"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361073&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361073&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1690361073"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259519&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1538259455"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259519&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1538259519"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361076&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361076&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1690361076"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361076&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361076&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1690361076"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259521&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1538259455"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259521&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1538259521"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "secl-2135"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581026&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581026&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1324581026"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581026&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581026&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1324581026"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257435&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537257431"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257435&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537257435"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537270974&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537270973"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537270974&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537270974"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "secl-2227"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135",
+              "https://cal.syoboi.jp/tid/4389/time",
+              "https://www.pocketmonsters.net/cd/view/323",
+              "https://www.pocketmonsters.net/episodes/viewep/2070/Music#bgm23814",
+              "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm23514",
+              "https://www.pocketmonsters.net/episodes/viewep/2119/Music#bgm24725",
+              "https://www.pocketmonsters.net/episodes/viewep/2190/Music#bgm24920"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-2"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "pokemon-alola-sun-moon-commercial",
+            "title": "アローラ!!",
+            "format": "unknown",
+            "kind": "vocal"
+          },
+          {
+            "id": "pokemon-alola-sun-moon-anime-size",
+            "title": "アローラ!! -アニメサイズ-",
+            "kind": "vocal",
+            "format": "tv"
+          },
+          {
+            "id": "pokemon-alola-sun-moon-instrumental",
+            "title": "アローラ!! -Instrumental-",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "srcl-12400-12407",
+            "title": "ポケモンTVアニメ主題歌 BEST OF BEST OF BEST 1997-2023",
+            "type": "compilation",
+            "artistDisplayName": "V.A.",
+            "date": {
+              "value": "2023-02-01",
+              "precision": "day"
+            },
+            "edition": "通常盤（8CD）",
+            "catalogNumber": "SRCL-12400～12407",
+            "tracks": [
+              {
+                "title": "アローラ!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "disc": 7,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1690361060",
+            "title": "アローラ!!/ポーズ (with ピカチュウ(CV:大谷育江)) - EP",
+            "artistDisplayName": "Satoshi (CV: Rica Matsumoto) & Okazaki Taiiku",
+            "type": "single",
+            "region": "HK",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "香港串流版",
+            "tracks": [
+              {
+                "title": "アローラ!! (with ピカチュウ(CV:大谷育江))",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -アニメサイズ- (with ピカチュウ(CV:大谷育江))",
+                "recordingId": "pokemon-alola-sun-moon-anime-size",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -Instrumental- (with ピカチュウ(CV:大谷育江))",
+                "recordingId": "pokemon-alola-sun-moon-instrumental",
+                "position": 5,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-tw-1690361060",
+            "title": "アローラ!!/ポーズ (with ピカチュウ(CV:大谷育江)) - EP",
+            "artistDisplayName": "Satoshi (CV: Rica Matsumoto) & Okazaki Taiiku",
+            "type": "single",
+            "region": "TW",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "台灣串流版",
+            "tracks": [
+              {
+                "title": "アローラ!! (with ピカチュウ(CV:大谷育江))",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -アニメサイズ- (with ピカチュウ(CV:大谷育江))",
+                "recordingId": "pokemon-alola-sun-moon-anime-size",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -Instrumental- (with ピカチュウ(CV:大谷育江))",
+                "recordingId": "pokemon-alola-sun-moon-instrumental",
+                "position": 5,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1538259455",
+            "title": "アローラ!!/ポーズ - EP",
+            "artistDisplayName": "サトシwithピカチュウ(CV:松本梨香/大谷育江)/岡崎体育",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "アローラ!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -アニメサイズ-",
+                "recordingId": "pokemon-alola-sun-moon-anime-size",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -Instrumental-",
+                "recordingId": "pokemon-alola-sun-moon-instrumental",
+                "position": 5,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "secl-2135",
+            "title": "アローラ!!／ポーズ",
+            "artistDisplayName": "サトシwithピカチュウ／岡崎体育",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "日本初回 CD＋DVD",
+            "tracks": [
+              {
+                "title": "アローラ!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -アニメサイズ-",
+                "recordingId": "pokemon-alola-sun-moon-anime-size",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "アローラ!! -Instrumental-",
+                "recordingId": "pokemon-alola-sun-moon-instrumental",
+                "position": 5,
+                "disc": 1
+              }
+            ],
+            "catalogNumber": "SECL-2135～2137"
+          },
+          {
+            "id": "apple-hk-1324580237",
+            "title": "Mezase Pokemon Master",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "HK",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "香港串流版",
+            "tracks": [
+              {
+                "title": "Alola!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 4,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-tw-1324580237",
+            "title": "Mezase Pokemon Master",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "TW",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "台灣串流版",
+            "tracks": [
+              {
+                "title": "Alola!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 4,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537257431",
+            "title": "めざせポケモンマスター -20th Anniversary-",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "JP",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "アローラ!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 4,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537270973",
+            "title": "アローラ!! - Single",
+            "artistDisplayName": "サトシwithピカチュウ(CV:松本梨香/大谷育江)",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2016-11-17",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "アローラ!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "secl-2227",
+            "title": "めざせポケモンマスター -20th Anniversary-",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "JP",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "日本初回 CD＋DVD",
+            "tracks": [
+              {
+                "title": "アローラ!!",
+                "recordingId": "pokemon-alola-sun-moon-commercial",
+                "position": 4,
+                "disc": 1
+              }
+            ],
+            "catalogNumber": "SECL-2227～2228"
+          }
+        ],
+        "followUp": [
+          {
+            "note": "場景轉錄標出用曲，未將電視剪接比作發行原軌。",
+            "resumeWhen": "取得日本原播掛字或音樂清單時核對演出、節錄長度、影片與錄音。",
+            "fields": [
+              "official_video",
+              "recording_format"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1690361065",
+            "label": "香港｜アローラ!! (with ピカチュウ(CV:大谷育江))",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-commercial",
+            "releaseId": "apple-hk-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1690361065",
+            "label": "台灣｜アローラ!! (with ピカチュウ(CV:大谷育江))",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-commercial",
+            "releaseId": "apple-tw-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1538259516",
+            "label": "日本｜アローラ!!",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-commercial",
+            "releaseId": "apple-jp-1538259455"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1690361073",
+            "label": "香港｜アローラ!! -アニメサイズ- (with ピカチュウ(CV:大谷育江))",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-anime-size",
+            "releaseId": "apple-hk-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1690361073",
+            "label": "台灣｜アローラ!! -アニメサイズ- (with ピカチュウ(CV:大谷育江))",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-anime-size",
+            "releaseId": "apple-tw-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1538259519",
+            "label": "日本｜アローラ!! -アニメサイズ-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-anime-size",
+            "releaseId": "apple-jp-1538259455"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1690361076",
+            "label": "香港｜アローラ!! -Instrumental- (with ピカチュウ(CV:大谷育江))",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-instrumental",
+            "releaseId": "apple-hk-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1690361076",
+            "label": "台灣｜アローラ!! -Instrumental- (with ピカチュウ(CV:大谷育江))",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-instrumental",
+            "releaseId": "apple-tw-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1538259521",
+            "label": "日本｜アローラ!! -Instrumental-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-instrumental",
+            "releaseId": "apple-jp-1538259455"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1324581026",
+            "label": "香港｜Alola!!",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-commercial",
+            "releaseId": "apple-hk-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1324581026",
+            "label": "台灣｜Alola!!",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-commercial",
+            "releaseId": "apple-tw-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537257435",
+            "label": "日本｜アローラ!!",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-commercial",
+            "releaseId": "apple-jp-1537257431"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537270974",
+            "label": "日本｜アローラ!!",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-alola-sun-moon-commercial",
+            "releaseId": "apple-jp-1537270973"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/55AtiEVcu8JIKzdsPK7lCx",
+            "label": "アローラ!!／ポーズ 第 1 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/7DNkdwGsZAqjwLjPEw0U94",
+            "label": "アローラ!!／ポーズ 第 3 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-anime-size"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/4dovv5wHFwKkxsCI5WhkCJ",
+            "label": "アローラ!!／ポーズ 第 5 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-instrumental"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/6YeaghLA7GkSm1amWQ23m7",
+            "label": "先行數位單曲",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/6gGCPpre9PJYcqDaxNXWPk",
+            "label": "二十週年專輯第 4 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-alola-sun-moon-commercial"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12"
+      },
+      {
+        "id": "pocket-monsters-sun-and-moon-in-3",
+        "songId": "pocket-monsters-sun-and-moon-in-3-song",
+        "type": "IN",
+        "sequence": 3,
+        "titleJa": "ニャースのバラード",
+        "artistDisplayName": "ニャース（犬山イヌコ）",
+        "seasonIds": [
+          "2017-spring"
+        ],
+        "usageLabel": "第 21 話守候ニャビー的場景。",
+        "credits": [
+          {
+            "name": "犬山イヌコ",
+            "role": "vocals",
+            "groupName": "ニャース"
+          },
+          {
+            "name": "戸田昭吾",
+            "role": "lyrics"
+          },
+          {
+            "name": "たなかひろかず",
+            "role": "composition"
+          },
+          {
+            "name": "たなかひろかず",
+            "role": "arrangement"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+            "label": "Sony Music｜XY&Z 角色歌及曲位",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.hirokazutanaka.com/discography",
+            "label": "田中宏和｜創作與角色歌名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2081/Music#bgm24060",
+            "label": "PocketMonsters.net｜第 21 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://bulbapedia.bulbagarden.net/wiki/SM021",
+            "label": "Bulbapedia｜第 21 話場景",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/time",
+            "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.neowing.co.jp/product/SECL-2056",
+            "label": "Neowing｜初回生産限定盤 A CD＋DVD",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.neowing.co.jp/product/SECL-2058",
+            "label": "Neowing｜初回生産限定盤 B CD＋DVD",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.neowing.co.jp/product/SECL-2060",
+            "label": "Neowing｜通常盤 CD",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537256657",
+            "label": "Apple Music JP｜日本｜XY&Z 角色歌集第 7 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/42r3wkkXenlOVnjdPz7Sk3",
+            "label": "Spotify GLOBAL｜XY&Z 角色歌集第 7 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537269883",
+            "label": "Apple Music JP｜日本｜動畫尺寸配信",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/3dE5cADDXHumZKt3DcGEkr",
+            "label": "Spotify GLOBAL｜ニャースのバラード（アニメサイズ）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KxTJAxy2hoI",
+            "label": "ポケモン公式YouTubeチャンネル｜【公式】ニャースのバラード（うた：ニャース）プロモーションムービー",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+              "https://www.hirokazutanaka.com/discography",
+              "https://www.pocketmonsters.net/episodes/viewep/2081/Music#bgm24060",
+              "https://bulbapedia.bulbagarden.net/wiki/SM021",
+              "https://cal.syoboi.jp/tid/4389/time"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-3-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+              "https://www.hirokazutanaka.com/discography",
+              "https://www.pocketmonsters.net/episodes/viewep/2081/Music#bgm24060",
+              "https://bulbapedia.bulbagarden.net/wiki/SM021",
+              "https://cal.syoboi.jp/tid/4389/time"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-3"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+              "https://www.hirokazutanaka.com/discography",
+              "https://www.pocketmonsters.net/episodes/viewep/2081/Music#bgm24060",
+              "https://bulbapedia.bulbagarden.net/wiki/SM021",
+              "https://cal.syoboi.jp/tid/4389/time"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+              "https://www.hirokazutanaka.com/discography"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-3-song-character"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+              "https://www.neowing.co.jp/product/SECL-2056"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "secl-2056-7"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+              "https://www.neowing.co.jp/product/SECL-2058"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "secl-2058-9"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/sakotomohisa/info/473272",
+              "https://www.neowing.co.jp/product/SECL-2060"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "secl-2060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537256657"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1537256657"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/42r3wkkXenlOVnjdPz7Sk3"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/42r3wkkXenlOVnjdPz7Sk3"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537269883"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1537269883"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537269883"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-3-song-tv"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/3dE5cADDXHumZKt3DcGEkr"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/3dE5cADDXHumZKt3DcGEkr"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=KxTJAxy2hoI"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "KxTJAxy2hoI"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537256657",
+            "label": "日本｜XY&Z 角色歌集第 7 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-sun-and-moon-in-3-song-character"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/42r3wkkXenlOVnjdPz7Sk3",
+            "label": "XY&Z 角色歌集第 7 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-sun-and-moon-in-3-song-character"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537269883",
+            "label": "日本｜動畫尺寸配信",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-sun-and-moon-in-3-song-tv"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/3dE5cADDXHumZKt3DcGEkr",
+            "label": "ニャースのバラード（アニメサイズ）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-sun-and-moon-in-3-song-tv"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "pocket-monsters-sun-and-moon-in-3-song-character",
+            "title": "ニャースのバラード",
+            "kind": "character",
+            "format": "unknown"
+          },
+          {
+            "id": "pocket-monsters-sun-and-moon-in-3-song-tv",
+            "title": "ニャースのバラード（アニメサイズ）",
+            "kind": "character",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "secl-2056-7",
+            "title": "アニメ「ポケットモンスターXY&Z」キャラソンプロジェクト集vol.2 -総集編-",
+            "type": "album",
+            "artistDisplayName": "アニメ「ポケットモンスターXY&Z」キャラクターズ",
+            "region": "JP",
+            "edition": "初回生産限定盤 A CD＋DVD",
+            "tracks": [
+              {
+                "title": "ニャースのバラード",
+                "disc": 1,
+                "position": 7,
+                "recordingId": "pocket-monsters-sun-and-moon-in-3-song-character"
+              }
+            ],
+            "catalogNumber": "SECL-2056～7",
+            "date": {
+              "value": "2016-10-26",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "secl-2058-9",
+            "title": "アニメ「ポケットモンスターXY&Z」キャラソンプロジェクト集vol.2 -総集編-",
+            "type": "album",
+            "artistDisplayName": "アニメ「ポケットモンスターXY&Z」キャラクターズ",
+            "region": "JP",
+            "edition": "初回生産限定盤 B CD＋DVD",
+            "tracks": [
+              {
+                "title": "ニャースのバラード",
+                "disc": 1,
+                "position": 7,
+                "recordingId": "pocket-monsters-sun-and-moon-in-3-song-character"
+              }
+            ],
+            "catalogNumber": "SECL-2058～9",
+            "date": {
+              "value": "2016-10-26",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "secl-2060",
+            "title": "アニメ「ポケットモンスターXY&Z」キャラソンプロジェクト集vol.2 -総集編-",
+            "type": "album",
+            "artistDisplayName": "アニメ「ポケットモンスターXY&Z」キャラクターズ",
+            "region": "JP",
+            "edition": "通常盤 CD",
+            "tracks": [
+              {
+                "title": "ニャースのバラード",
+                "disc": 1,
+                "position": 7,
+                "recordingId": "pocket-monsters-sun-and-moon-in-3-song-character"
+              }
+            ],
+            "catalogNumber": "SECL-2060",
+            "date": {
+              "value": "2016-10-26",
+              "precision": "day"
+            }
+          }
+        ],
+        "followUp": [
+          {
+            "note": "XY&Z 的動畫尺寸與本集的選段仍需比較，唱片宣傳頁標示犬山イヌ子。",
+            "resumeWhen": "取得日本原片掛字或另行配信時核實演唱名義、剪接與授權地區。",
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "pocket-monsters-sun-and-moon-in-4",
+        "type": "IN",
+        "sequence": 4,
+        "titleJa": "ポーズ",
+        "artistDisplayName": "岡崎体育",
+        "songId": "pokemon-pose",
+        "seasonIds": [
+          "2017-spring",
+          "2017-summer",
+          "2018-spring"
+        ],
+        "usageLabel": "日本版第 29、40、41、69 話劇中回用片尾曲。",
+        "credits": [
+          {
+            "name": "岡崎体育",
+            "role": "vocals"
+          },
+          {
+            "name": "岡崎体育",
+            "role": "lyrics"
+          },
+          {
+            "name": "岡崎体育",
+            "role": "composition"
+          },
+          {
+            "name": "岡崎体育",
+            "role": "arrangement"
+          }
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+            "label": "Sony日本電視曲表及第7碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/subtitle",
+            "label": "日本原播逐話片頭片尾及創作名義交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2135",
+            "label": "Sony正式片尾、歌唱與原發行",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html",
+            "label": "東京電視台4/27片尾畫面更新",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC-%E3%82%B3%E3%82%B3-%E3%83%86%E3%83%BC%E3%83%9E%E3%82%BD%E3%83%B3%E3%82%B0%E9%9B%86/1542990923",
+            "label": "香港Apple Music原版上市日期與實際曲目",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E3%83%9D%E3%83%BC%E3%82%BA/1542991640",
+            "label": "香港Apple Music正版直接曲位",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201704/24340_201704271855.html",
+            "label": "東京電視台｜4 月 27 日原播與當話片頭片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_11.html",
+            "label": "東京電視台｜夏末第 43 話及秋季第 44 話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_9.html",
+            "label": "東京電視台｜2018 冬原播集數",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135",
+            "label": "Sony Music｜雙主打原唱、動畫尺寸及伴奏實體曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389",
+            "label": "日本編成及片頭片尾逐話對照",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361068&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361068&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1538259517&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361075&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361075&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1538259520&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361077&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1690361077&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1538259522&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201611/24340_201611171855.html",
+            "label": "テレビ東京｜一小時首播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/time",
+            "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E5%A4%AA%E9%99%BD%EF%BC%86%E6%9C%88%E4%BA%AE",
+            "label": "神奇寶貝百科｜連播編排及例外",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2035/Music#bgm23310",
+            "label": "PocketMonsters.net｜第 1 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2039/Music#bgm25308",
+            "label": "PocketMonsters.net｜第 2 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2036/Music#bgm25329",
+            "label": "PocketMonsters.net｜第 3 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2080/Music#bgm25687",
+            "label": "PocketMonsters.net｜第 20 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 2 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK",
+            "label": "Spotify GLOBAL｜アローラ!!／ポーズ 第 6 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/cd/view/323",
+            "label": "PocketMonsters.net｜發行音源及場景關聯",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2099/Music#bgm24535",
+            "label": "PocketMonsters.net｜第 29 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2130/Music#bgm24761",
+            "label": "PocketMonsters.net｜第 40 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2132/Music#bgm24769",
+            "label": "PocketMonsters.net｜第 41 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2203/Music#bgm24924",
+            "label": "PocketMonsters.net｜第 69 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2135",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-pose"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2135",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html"
+            ],
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "artist",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-pose-sun-moon-commercial"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "srcl-12400-12407"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "tracklist",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/%E5%8A%87%E5%A0%B4%E7%89%88%E3%83%9D%E3%82%B1%E3%83%83%E3%83%88%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC-%E3%82%B3%E3%82%B3-%E3%83%86%E3%83%BC%E3%83%9E%E3%82%BD%E3%83%B3%E3%82%B0%E9%9B%86/1542990923"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pokemon-coco-theme-songs-hk-20201223"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E3%83%9D%E3%83%BC%E3%82%BA/1542991640"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "https://music.apple.com/hk/song/%E3%83%9D%E3%83%BC%E3%82%BA/1542991640"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pokemon-pose-sun-moon-anime-size"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pokemon-pose-sun-moon-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361068&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361068&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1690361068"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361068&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361068&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1690361068"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259517&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1538259455"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259517&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1538259517"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361075&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361075&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1690361075"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361075&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361075&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1690361075"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259520&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1538259455"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259520&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1538259520"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361077&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361077&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1690361077"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361077&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1690361060"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1690361077&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1690361077"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259522&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1538259455"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1538259522&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1538259522"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "secl-2135"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/buy/SECL-2135",
+              "https://cal.syoboi.jp/tid/4389/time",
+              "https://www.pocketmonsters.net/cd/view/323",
+              "https://www.pocketmonsters.net/episodes/viewep/2099/Music#bgm24535",
+              "https://www.pocketmonsters.net/episodes/viewep/2130/Music#bgm24761",
+              "https://www.pocketmonsters.net/episodes/viewep/2132/Music#bgm24769",
+              "https://www.pocketmonsters.net/episodes/viewep/2203/Music#bgm24924"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-4"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "pokemon-pose-sun-moon-commercial",
+            "title": "ポーズ",
+            "format": "unknown",
+            "kind": "vocal"
+          },
+          {
+            "id": "pokemon-pose-sun-moon-anime-size",
+            "title": "ポーズ -アニメサイズ-",
+            "kind": "vocal",
+            "format": "tv"
+          },
+          {
+            "id": "pokemon-pose-sun-moon-instrumental",
+            "title": "ポーズ -Instrumental-",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "srcl-12400-12407",
+            "title": "ポケモンTVアニメ主題歌 BEST OF BEST OF BEST 1997-2023",
+            "type": "compilation",
+            "artistDisplayName": "V.A.",
+            "date": {
+              "value": "2023-02-01",
+              "precision": "day"
+            },
+            "edition": "通常盤（8CD）",
+            "catalogNumber": "SRCL-12400～12407",
+            "tracks": [
+              {
+                "title": "ポーズ",
+                "recordingId": "pokemon-pose-sun-moon-commercial",
+                "disc": 7,
+                "position": 5
+              }
+            ]
+          },
+          {
+            "id": "pokemon-coco-theme-songs-hk-20201223",
+            "title": "「劇場版ポケットモンスター ココ」テーマソング集",
+            "type": "soundtrack",
+            "artistDisplayName": "岡崎体育",
+            "date": {
+              "value": "2020-12-23",
+              "precision": "day"
+            },
+            "region": "HK",
+            "label": "Sony Music Labels",
+            "tracks": [
+              {
+                "title": "ポーズ",
+                "recordingId": "pokemon-pose-sun-moon-commercial",
+                "position": 7
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1690361060",
+            "title": "アローラ!!/ポーズ (with ピカチュウ(CV:大谷育江)) - EP",
+            "artistDisplayName": "Satoshi (CV: Rica Matsumoto) & Okazaki Taiiku",
+            "type": "single",
+            "region": "HK",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "香港串流版",
+            "tracks": [
+              {
+                "title": "ポーズ",
+                "recordingId": "pokemon-pose-sun-moon-commercial",
+                "position": 2,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -アニメサイズ-",
+                "recordingId": "pokemon-pose-sun-moon-anime-size",
+                "position": 4,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -Instrumental-",
+                "recordingId": "pokemon-pose-sun-moon-instrumental",
+                "position": 6,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-tw-1690361060",
+            "title": "アローラ!!/ポーズ (with ピカチュウ(CV:大谷育江)) - EP",
+            "artistDisplayName": "Satoshi (CV: Rica Matsumoto) & Okazaki Taiiku",
+            "type": "single",
+            "region": "TW",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "台灣串流版",
+            "tracks": [
+              {
+                "title": "ポーズ",
+                "recordingId": "pokemon-pose-sun-moon-commercial",
+                "position": 2,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -アニメサイズ-",
+                "recordingId": "pokemon-pose-sun-moon-anime-size",
+                "position": 4,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -Instrumental-",
+                "recordingId": "pokemon-pose-sun-moon-instrumental",
+                "position": 6,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1538259455",
+            "title": "アローラ!!/ポーズ - EP",
+            "artistDisplayName": "サトシwithピカチュウ(CV:松本梨香/大谷育江)/岡崎体育",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "ポーズ",
+                "recordingId": "pokemon-pose-sun-moon-commercial",
+                "position": 2,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -アニメサイズ-",
+                "recordingId": "pokemon-pose-sun-moon-anime-size",
+                "position": 4,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -Instrumental-",
+                "recordingId": "pokemon-pose-sun-moon-instrumental",
+                "position": 6,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "secl-2135",
+            "title": "アローラ!!／ポーズ",
+            "artistDisplayName": "サトシwithピカチュウ／岡崎体育",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2017-04-12",
+              "precision": "day"
+            },
+            "edition": "日本初回 CD＋DVD",
+            "tracks": [
+              {
+                "title": "ポーズ",
+                "recordingId": "pokemon-pose-sun-moon-commercial",
+                "position": 2,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -アニメサイズ-",
+                "recordingId": "pokemon-pose-sun-moon-anime-size",
+                "position": 4,
+                "disc": 1
+              },
+              {
+                "title": "ポーズ -Instrumental-",
+                "recordingId": "pokemon-pose-sun-moon-instrumental",
+                "position": 6,
+                "disc": 1
+              }
+            ],
+            "catalogNumber": "SECL-2135～2137"
+          }
+        ],
+        "followUp": [
+          {
+            "note": "場景轉錄標出用曲，未將電視剪接比作發行原軌。",
+            "resumeWhen": "取得日本原播掛字或音樂清單時核對演出、節錄長度、影片與錄音。",
+            "fields": [
+              "official_video",
+              "recording_format"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music 香港",
+            "label": "香港正式曲位",
+            "url": "https://music.apple.com/hk/song/%E3%83%9D%E3%83%BC%E3%82%BA/1542991640",
+            "linkType": "direct_track",
+            "region": "HK",
+            "releaseId": "pokemon-coco-theme-songs-hk-20201223",
+            "verifiedAt": "2026-11-19",
+            "availability": "available",
+            "recordingId": "pokemon-pose-sun-moon-commercial"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1690361068",
+            "label": "香港｜ポーズ",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-commercial",
+            "releaseId": "apple-hk-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1690361068",
+            "label": "台灣｜ポーズ",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-commercial",
+            "releaseId": "apple-tw-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1538259517",
+            "label": "日本｜ポーズ",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-commercial",
+            "releaseId": "apple-jp-1538259455"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1690361075",
+            "label": "香港｜ポーズ -アニメサイズ-",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-anime-size",
+            "releaseId": "apple-hk-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1690361075",
+            "label": "台灣｜ポーズ -アニメサイズ-",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-anime-size",
+            "releaseId": "apple-tw-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1538259520",
+            "label": "日本｜ポーズ -アニメサイズ-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-anime-size",
+            "releaseId": "apple-jp-1538259455"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1690361077",
+            "label": "香港｜ポーズ -Instrumental-",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-instrumental",
+            "releaseId": "apple-hk-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1690361077",
+            "label": "台灣｜ポーズ -Instrumental-",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-instrumental",
+            "releaseId": "apple-tw-1690361060"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1538259522",
+            "label": "日本｜ポーズ -Instrumental-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pokemon-pose-sun-moon-instrumental",
+            "releaseId": "apple-jp-1538259455"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/4XgsVkaWi8agN8CmXAd8vn",
+            "label": "アローラ!!／ポーズ 第 2 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-pose-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/2qzbhvHH6iFURi6WvOxJ9z",
+            "label": "アローラ!!／ポーズ 第 4 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-pose-sun-moon-anime-size"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/5qHA7DfpMnkVNBZTnZiafK",
+            "label": "アローラ!!／ポーズ 第 6 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pokemon-pose-sun-moon-instrumental"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12"
+      },
+      {
+        "id": "pocket-monsters-sun-and-moon-in-5",
+        "songId": "pocket-monsters-mezase-poke-mon-master-op-1-song",
+        "type": "IN",
+        "sequence": 5,
+        "titleJa": "めざせポケモンマスター -20th Anniversary-",
+        "artistDisplayName": "器樂版",
+        "seasonIds": [
+          "2017-summer"
+        ],
+        "usageLabel": "日本版第 42 話劇中配樂。與第 77、102 話有人聲的劇中使用分列。",
+        "credits": [
+          {
+            "name": "たなかひろかず",
+            "role": "composition"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+            "label": "Sony Music｜二十週年重錄及電影、電視尺寸",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
+            "label": "テレビ東京｜第 30 話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2141/Music#bgm24776",
+            "label": "PocketMonsters.net｜第 42 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://bulbapedia.bulbagarden.net/wiki/SM042",
+            "label": "Bulbapedia｜第 42 話場景",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
+              "https://www.pocketmonsters.net/episodes/viewep/2141/Music#bgm24776",
+              "https://bulbapedia.bulbagarden.net/wiki/SM042"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
+              "https://www.pocketmonsters.net/episodes/viewep/2141/Music#bgm24776",
+              "https://bulbapedia.bulbagarden.net/wiki/SM042"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-5"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+              "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
+              "https://www.pocketmonsters.net/episodes/viewep/2141/Music#bgm24776",
+              "https://bulbapedia.bulbagarden.net/wiki/SM042"
+            ],
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "versionLabel": "劇中器樂編曲",
+        "followUp": [
+          {
+            "note": "器樂段落未能對應到實體單曲的伴奏版本，編曲名義未定。",
+            "resumeWhen": "播出用曲單或原聲碟列明曲名與該段對應時，比對編曲、音源、影片、發行與曲位。",
+            "fields": [
+              "arrangement",
+              "recordings",
+              "releases",
+              "official_video",
+              "platform_links"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "pocket-monsters-sun-and-moon-in-6",
+        "type": "IN",
+        "sequence": 6,
+        "titleJa": "めざせポケモンマスター -20th Anniversary-",
+        "artistDisplayName": "松本梨香",
+        "songId": "pocket-monsters-mezase-poke-mon-master-op-1-song",
+        "seasonIds": [
+          "2018-spring",
+          "2018-fall"
+        ],
+        "usageLabel": "日本版第 77、102 話劇中回用片頭曲。",
+        "credits": [
+          {
+            "name": "松本梨香",
+            "role": "vocals"
+          },
+          {
+            "name": "戸田昭吾",
+            "role": "lyrics"
+          },
+          {
+            "name": "たなかひろかず",
+            "role": "composition"
+          },
+          {
+            "name": "Saku",
+            "role": "arrangement"
+          }
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+            "label": "Sony日本電視曲表及第7碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/subtitle",
+            "label": "日本原播逐話片頭片尾及創作名義交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html",
+            "label": "東京電視台2017/6/15起換曲與新編署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201706/24340_201706151855.html",
+            "label": "東京電視台｜6 月 15 日第 30 話及二十週年片頭",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/episodes/index_11.html",
+            "label": "東京電視台｜夏末第 43 話及秋季第 44 話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227",
+            "label": "Sony Music｜二十週年初回版原唱、抒情版、兩種伴奏及無字幕片頭",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389",
+            "label": "日本編成及片頭片尾逐話對照",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=nCipEw9XDvw",
+            "label": "Sony Music｜二十週年抒情版伴奏正式音源",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://music.apple.com/jp/album/1537273097",
+            "label": "Apple Music 日本｜二十週年版電影與 TV 尺寸",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581023&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581023&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537257432&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581025&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581025&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537257434&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581035&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581035&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537257438&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581037&country=hk",
+            "label": "Apple 香港｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1324581037&country=tw",
+            "label": "Apple 台灣｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537257440&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537273098&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537273099&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1537273100&country=jp",
+            "label": "Apple 日本｜曲目、發行及地區供應",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-04"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+            "label": "Sony Music｜二十週年重錄及電影、電視尺寸",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4389/time",
+            "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1253840456",
+            "label": "Apple Music HK｜香港｜二十週年數位單曲第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O",
+            "label": "Spotify GLOBAL｜二十週年專輯第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2",
+            "label": "Spotify GLOBAL｜二十週年專輯第 3 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq",
+            "label": "Spotify GLOBAL｜二十週年專輯第 7 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/46fm8uC585a6bppTsK465n",
+            "label": "Spotify GLOBAL｜二十週年專輯第 9 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB",
+            "label": "Spotify GLOBAL｜二十週年先行配信",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/cd/view/325",
+            "label": "PocketMonsters.net｜發行音源及場景關聯",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2217/Music#bgm25027",
+            "label": "PocketMonsters.net｜第 77 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.pocketmonsters.net/episodes/viewep/2275/Music#bgm27991",
+            "label": "PocketMonsters.net｜第 102 話場景用曲",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://bulbapedia.bulbagarden.net/wiki/SM077",
+            "label": "Bulbapedia｜第 77 話場景",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://bulbapedia.bulbagarden.net/wiki/SM102",
+            "label": "Bulbapedia｜第 102 話場景",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+              "https://cal.syoboi.jp/tid/4389/subtitle",
+              "https://www.tv-tokyo.co.jp/anime/pokemon_sunmoon/news/index_9.html"
+            ],
+            "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "artist",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
+            ],
+            "verifiedAt": "2026-11-19",
+            "targetId": "srcl-12400-12407"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227",
+              "https://www.youtube.com/watch?v=nCipEw9XDvw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/album/1537273097"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-tv-size"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/album/1537273097"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-movie-size"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581023&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581023&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1324581023"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581023&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581023&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1324581023"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257432&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537257431"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257432&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537257432"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581025&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581025&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1324581025"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581025&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581025&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1324581025"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257434&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537257431"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257434&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537257434"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581035&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581035&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1324581035"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581035&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581035&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1324581035"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257438&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537257431"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257438&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537257438"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581037&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-hk-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581037&country=hk"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/hk/song/1324581037"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581037&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-tw-1324580237"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1324581037&country=tw"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/tw/song/1324581037"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257440&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537257431"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537257440&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537257440"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537273098&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537273097"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537273098&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537273098"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537273099&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537273097"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537273099&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537273099"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537273100&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "apple-jp-1537273097"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1537273100&country=jp"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "https://music.apple.com/jp/song/1537273100"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/SECL-2227"
+            ],
+            "verifiedAt": "2026-12-04",
+            "targetId": "secl-2227"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1253840456"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1253840456"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/46fm8uC585a6bppTsK465n"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/46fm8uC585a6bppTsK465n"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/jlist/compilation/SEXX01499B00Z",
+              "https://cal.syoboi.jp/tid/4389/time",
+              "https://www.pocketmonsters.net/cd/view/325",
+              "https://www.pocketmonsters.net/episodes/viewep/2217/Music#bgm25027",
+              "https://www.pocketmonsters.net/episodes/viewep/2275/Music#bgm27991",
+              "https://bulbapedia.bulbagarden.net/wiki/SM077",
+              "https://bulbapedia.bulbagarden.net/wiki/SM102"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pocket-monsters-sun-and-moon-in-6"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+            "title": "めざせポケモンマスター -20th Anniversary-",
+            "format": "unknown",
+            "kind": "vocal"
+          },
+          {
+            "id": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+            "title": "めざせポケモンマスター -20th Anniversary Ballad ver.-",
+            "kind": "rearrangement",
+            "format": "unknown"
+          },
+          {
+            "id": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+            "title": "めざせポケモンマスター -20th Anniversary- (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+            "title": "めざせポケモンマスター -20th Anniversary Ballad ver.- (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-tv-size",
+            "title": "めざせポケモンマスター -20th Anniversary- [TVアニメ サイズ]",
+            "kind": "vocal",
+            "format": "tv"
+          },
+          {
+            "id": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-movie-size",
+            "title": "めざせポケモンマスター -20th Anniversary- [MOVIEサイズ]",
+            "kind": "vocal",
+            "format": "short"
+          }
+        ],
+        "releases": [
+          {
+            "id": "srcl-12400-12407",
+            "title": "ポケモンTVアニメ主題歌 BEST OF BEST OF BEST 1997-2023",
+            "type": "compilation",
+            "artistDisplayName": "V.A.",
+            "date": {
+              "value": "2023-02-01",
+              "precision": "day"
+            },
+            "edition": "通常盤（8CD）",
+            "catalogNumber": "SRCL-12400～12407",
+            "tracks": [
+              {
+                "title": "めざせポケモンマスター -20th Anniversary-",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+                "disc": 7,
+                "position": 2
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1324580237",
+            "title": "Mezase Pokemon Master",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "HK",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "香港串流版",
+            "tracks": [
+              {
+                "title": "Mezase Pokemon Master (20th Anniversary)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "Mezase Pokemon Master (20th Anniversary Ballad Version)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "Mezase Pokemon Master (Instrumental) [20th Anniversary]",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+                "position": 7,
+                "disc": 1
+              },
+              {
+                "title": "Mezase Pokemon Master (Instrumental) [20th Anniversary Ballad Version]",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+                "position": 9,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-tw-1324580237",
+            "title": "Mezase Pokemon Master",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "TW",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "台灣串流版",
+            "tracks": [
+              {
+                "title": "Mezase Pokemon Master (20th Anniversary)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "Mezase Pokemon Master (20th Anniversary Ballad Version)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "Mezase Pokemon Master (Instrumental) [20th Anniversary]",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+                "position": 7,
+                "disc": 1
+              },
+              {
+                "title": "Mezase Pokemon Master (Instrumental) [20th Anniversary Ballad Version]",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+                "position": 9,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537257431",
+            "title": "めざせポケモンマスター -20th Anniversary-",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "JP",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "めざせポケモンマスター -20th Anniversary-",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary  Ballad ver.-",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary-(Instrumental)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+                "position": 7,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary  Ballad ver.-(Instrumental)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+                "position": 9,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537273097",
+            "title": "めざせポケモンマスター -20th Anniversary- - Single",
+            "artistDisplayName": "松本梨香",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2017-06-28",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "めざせポケモンマスター -20th Anniversary-",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary- [MOVIEサイズ]",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-movie-size",
+                "position": 2,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary- [TVアニメ サイズ]",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-tv-size",
+                "position": 3,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "secl-2227",
+            "title": "めざせポケモンマスター -20th Anniversary-",
+            "artistDisplayName": "松本梨香",
+            "type": "compilation",
+            "region": "JP",
+            "date": {
+              "value": "2017-11-29",
+              "precision": "day"
+            },
+            "edition": "日本初回 CD＋DVD",
+            "tracks": [
+              {
+                "title": "めざせポケモンマスター -20th Anniversary-",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary Ballad ver.-",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+                "position": 3,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary-(Instrumental)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+                "position": 7,
+                "disc": 1
+              },
+              {
+                "title": "めざせポケモンマスター -20th Anniversary Ballad ver.-(Instrumental)",
+                "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+                "position": 9,
+                "disc": 1
+              }
+            ],
+            "catalogNumber": "SECL-2227～2228"
+          }
+        ],
+        "versionLabel": "2017年20周年編曲",
+        "followUp": [
+          {
+            "note": "場景轉錄標出用曲，未將電視剪接比作發行原軌。",
+            "resumeWhen": "取得日本原播掛字或音樂清單時核對演出、節錄長度、影片與錄音。",
+            "fields": [
+              "official_video",
+              "recording_format"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1324581023",
+            "label": "香港｜Mezase Pokemon Master (20th Anniversary)",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+            "releaseId": "apple-hk-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1324581023",
+            "label": "台灣｜Mezase Pokemon Master (20th Anniversary)",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+            "releaseId": "apple-tw-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537257432",
+            "label": "日本｜めざせポケモンマスター -20th Anniversary-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+            "releaseId": "apple-jp-1537257431"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1324581025",
+            "label": "香港｜Mezase Pokemon Master (20th Anniversary Ballad Version)",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+            "releaseId": "apple-hk-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1324581025",
+            "label": "台灣｜Mezase Pokemon Master (20th Anniversary Ballad Version)",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+            "releaseId": "apple-tw-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537257434",
+            "label": "日本｜めざせポケモンマスター -20th Anniversary  Ballad ver.-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad",
+            "releaseId": "apple-jp-1537257431"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1324581035",
+            "label": "香港｜Mezase Pokemon Master (Instrumental) [20th Anniversary]",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+            "releaseId": "apple-hk-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1324581035",
+            "label": "台灣｜Mezase Pokemon Master (Instrumental) [20th Anniversary]",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+            "releaseId": "apple-tw-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537257438",
+            "label": "日本｜めざせポケモンマスター -20th Anniversary-(Instrumental)",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental",
+            "releaseId": "apple-jp-1537257431"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1324581037",
+            "label": "香港｜Mezase Pokemon Master (Instrumental) [20th Anniversary Ballad Version]",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+            "releaseId": "apple-hk-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1324581037",
+            "label": "台灣｜Mezase Pokemon Master (Instrumental) [20th Anniversary Ballad Version]",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+            "releaseId": "apple-tw-1324580237"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537257440",
+            "label": "日本｜めざせポケモンマスター -20th Anniversary  Ballad ver.-(Instrumental)",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental",
+            "releaseId": "apple-jp-1537257431"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537273098",
+            "label": "日本｜めざせポケモンマスター -20th Anniversary-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial",
+            "releaseId": "apple-jp-1537273097"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537273099",
+            "label": "日本｜めざせポケモンマスター -20th Anniversary- [MOVIEサイズ]",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-movie-size",
+            "releaseId": "apple-jp-1537273097"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537273100",
+            "label": "日本｜めざせポケモンマスター -20th Anniversary- [TVアニメ サイズ]",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "available",
+            "verifiedAt": "2026-12-04",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-tv-size",
+            "releaseId": "apple-jp-1537273097"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1253840456",
+            "label": "香港｜二十週年數位單曲第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/0tL5rPWiY8RkuMBQ8MMf2O",
+            "label": "二十週年專輯第 1 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/1LADooppmuysOzeWK6AcX2",
+            "label": "二十週年專輯第 3 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/0DFPT7BrksixTjSru4VnKq",
+            "label": "二十週年專輯第 7 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-instrumental"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/46fm8uC585a6bppTsK465n",
+            "label": "二十週年專輯第 9 軌",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/6YOVffOCU9x4N9wWnM6ecB",
+            "label": "二十週年先行配信",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-sun-moon-commercial"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12"
       }
     ],
     "broadcastBySeason": {
@@ -87270,6 +92232,16 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         "editorialWeekday": 4,
         "broadcastTimeJst": "18:55",
         "broadcastLabel": "東京電視台系週四 18:55 JST。2017/4/6 20:00 起在「あにてれ」播後配信。"
+      },
+      "2016-fall": {
+        "editorialWeekday": 4,
+        "broadcastTimeJst": "18:55",
+        "broadcastLabel": "テレビ東京週四 18:55 JST。2016 年 11 月 17 日起第 1–8 話，首兩週各連播兩話。"
+      },
+      "2017-winter": {
+        "editorialWeekday": 4,
+        "broadcastTimeJst": "18:55",
+        "broadcastLabel": "テレビ東京週四 18:55 JST。2017 冬第 9–19 話。"
       }
     }
   },

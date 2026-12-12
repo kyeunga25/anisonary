@@ -27440,16 +27440,24 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
     "2018-winter",
     "2018-spring",
     "2018-summer",
-    "2018-fall"
+    "2018-fall",
+    "2016-winter",
+    "2016-spring",
+    "2016-summer",
+    "2016-fall",
+    "2017-winter",
+    "2017-spring",
+    "2017-summer",
+    "2017-fall"
   ],
   "verifiedAt": "2026-11-20",
-  "metadataVerifiedAt": "2026-11-20",
+  "metadataVerifiedAt": "2026-12-12",
   "startDate": "1996-01-08",
   "titleJa": "名探偵コナン",
   "titleRomaji": "Meitantei Conan",
   "editorialWeekday": 6,
   "broadcastTimeJst": "18:00",
-  "broadcastLabel": "TV系列1996-01-08首播；2026年常態週六18:00（JST）・読売テレビ／日本テレビ系",
+  "broadcastLabel": "読売テレビ、東京ムービー製作。1996 年 1 月 8 日日本首播。2016、2017 年常規週六 18:00 JST，2016 年第 804–844 話、2017 年第 845–886 話，數碼重映不重編號。2026 年常規時段亦為週六 18:00。",
   "status": "airing",
   "officialSiteUrl": "https://www.ytv.co.jp/conan30/project/",
   "anilistUrl": "https://anilist.co/anime/235",
@@ -27463,7 +27471,25 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
     "https://www.ytv.co.jp/conan/archive/k20180714.html",
     "https://www.ytv.co.jp/conan/archive/k20180811.html",
     "https://www.ytv.co.jp/conan/archive/k20180818.html",
-    "https://www.ytv.co.jp/conan/archive/k20181222.html"
+    "https://www.ytv.co.jp/conan/archive/k20181222.html",
+    "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+    "https://www.ytv.co.jp/conan/archive/k20160109.html",
+    "https://www.ytv.co.jp/conan/archive/k20160116.html",
+    "https://www.ytv.co.jp/conan/archive/k20160123.html",
+    "https://www.ytv.co.jp/conan/archive/k20160319.html",
+    "https://www.ytv.co.jp/conan/archive/k20160409.html",
+    "https://www.ytv.co.jp/conan/archive/k20160416.html",
+    "https://www.ytv.co.jp/conan/archive/k20160514.html",
+    "https://www.ytv.co.jp/conan/archive/k20160730.html",
+    "https://www.ytv.co.jp/conan/archive/k20161217.html",
+    "https://www.ytv.co.jp/conan/archive/k20170107.html",
+    "https://www.ytv.co.jp/conan/archive/k20170401.html",
+    "https://www.ytv.co.jp/conan/archive/k20170708.html",
+    "https://www.ytv.co.jp/conan/archive/k20170805.html",
+    "https://www.ytv.co.jp/conan/archive/k20170930.html",
+    "https://www.ytv.co.jp/conan/archive/k20171007.html",
+    "https://www.ytv.co.jp/conan/archive/k20171021.html",
+    "https://www.ytv.co.jp/conan/archive/k20171223.html"
   ],
   "metadataSources": [
     {
@@ -27492,7 +27518,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
       "label": "TMS製作資料｜日本TV版及播出資料",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-11-20"
+      "verifiedAt": "2026-12-12"
     },
     {
       "url": "https://www.ytv.co.jp/conan/archive/k20180106.html",
@@ -27528,6 +27554,132 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
       "role": "first_party",
       "language": "ja",
       "verifiedAt": "2026-11-20"
+    },
+    {
+      "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+      "label": "柯南百科｜逐集及數碼重映用曲",
+      "role": "broadcast_cross_check",
+      "language": "zh-Hant",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160109.html",
+      "label": "読売テレビ｜20160109 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160116.html",
+      "label": "読売テレビ｜20160116 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160123.html",
+      "label": "読売テレビ｜20160123 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160319.html",
+      "label": "読売テレビ｜20160319 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160409.html",
+      "label": "読売テレビ｜20160409 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160416.html",
+      "label": "読売テレビ｜20160416 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160514.html",
+      "label": "読売テレビ｜20160514 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20160730.html",
+      "label": "読売テレビ｜20160730 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20161217.html",
+      "label": "読売テレビ｜20161217 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20170107.html",
+      "label": "読売テレビ｜20170107 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20170401.html",
+      "label": "読売テレビ｜20170401 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20170708.html",
+      "label": "読売テレビ｜20170708 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20170805.html",
+      "label": "読売テレビ｜20170805 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20170930.html",
+      "label": "読売テレビ｜20170930 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20171007.html",
+      "label": "読売テレビ｜20171007 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20171021.html",
+      "label": "読売テレビ｜20171021 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.ytv.co.jp/conan/archive/k20171223.html",
+      "label": "読売テレビ｜20171223 播出",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
     }
   ],
   "themes": [
@@ -38230,6 +38382,5304 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
           "note": "香港原唱可串流；日本動畫盤列TV SIZE、卡拉OK和無字幕片尾。",
           "resumeWhen": "查到香港TV SIZE或卡拉OK的正版獨立曲位。",
           "checkedAt": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-op-42",
+      "songId": "meitantei-conan-op-42-song",
+      "type": "OP",
+      "sequence": 42,
+      "titleJa": "羽",
+      "artistDisplayName": "稲葉浩志",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring"
+      ],
+      "usageLabel": "日本 TV 第 804–816 話片頭。第 804、805 話為一小時編成，另用於第 37 話及春季 4 月 2、9 日等數碼重映。",
+      "credits": [
+        {
+          "name": "稲葉浩志",
+          "role": "vocals"
+        },
+        {
+          "name": "稲葉浩志",
+          "role": "lyrics"
+        },
+        {
+          "name": "稲葉浩志",
+          "role": "composition"
+        },
+        {
+          "name": "稲葉浩志",
+          "role": "arrangement"
+        },
+        {
+          "name": "徳永暁人",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/xgpzu0hwrtg/",
+          "label": "B ZONE｜羽",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160109.html",
+          "label": "読売テレビ｜20160109 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/anime/suwa_wp/2825.html",
+          "label": "読売テレビ｜製作人記錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160123.html",
+          "label": "読売テレビ｜20160123 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160409.html",
+          "label": "読売テレビ｜20160409 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/200407/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1070212780",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1070212780",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=krhKpVGUebQ",
+          "label": "Bz｜羽",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/xgpzu0hwrtg/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-42-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20160109.html",
+            "https://www.ytv.co.jp/anime/suwa_wp/2825.html",
+            "https://conan.bzone.co.jp/music/xgpzu0hwrtg/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html",
+            "https://www.ytv.co.jp/conan/archive/k20160123.html",
+            "https://www.ytv.co.jp/conan/archive/k20160409.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-42"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/200407/",
+            "https://conan.bzone.co.jp/music/xgpzu0hwrtg/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1070212780"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1070212780"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1070212780"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1070212780"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/xgpzu0hwrtg/",
+            "https://music.apple.com/hk/song/1070212780",
+            "https://music.apple.com/jp/song/1070212780"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-42-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/xgpzu0hwrtg/",
+            "https://music.apple.com/hk/song/1070212780",
+            "https://music.apple.com/jp/song/1070212780"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bmcv-4016"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/xgpzu0hwrtg/",
+            "https://music.apple.com/hk/song/1070212780",
+            "https://music.apple.com/jp/song/1070212780"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bmcv-4017"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/xgpzu0hwrtg/",
+            "https://music.apple.com/hk/song/1070212780",
+            "https://music.apple.com/jp/song/1070212780"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "bmcv-4018"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=krhKpVGUebQ"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "krhKpVGUebQ"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1070212780",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-op-42-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1070212780",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-op-42-song-studio"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-op-42-song-studio",
+          "title": "羽",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "羽",
+              "disc": 1,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "羽",
+              "disc": 1,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "bmcv-4016",
+          "title": "羽",
+          "type": "single",
+          "artistDisplayName": "稲葉浩志",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "羽",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-42-song-studio"
+            }
+          ],
+          "catalogNumber": "BMCV-4016",
+          "date": {
+            "value": "2016-01-13",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "bmcv-4017",
+          "title": "羽",
+          "type": "single",
+          "artistDisplayName": "稲葉浩志",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "羽",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-42-song-studio"
+            }
+          ],
+          "catalogNumber": "BMCV-4017",
+          "date": {
+            "value": "2016-01-13",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "bmcv-4018",
+          "title": "羽",
+          "type": "single",
+          "artistDisplayName": "稲葉浩志",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "羽",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-42-song-studio"
+            }
+          ],
+          "catalogNumber": "BMCV-4018",
+          "date": {
+            "value": "2016-01-13",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-op-43",
+      "songId": "meitantei-conan-op-43-song",
+      "type": "OP",
+      "sequence": 43,
+      "titleJa": "世界はあなたの色になる",
+      "artistDisplayName": "B'z",
+      "seasonIds": [
+        "2016-spring",
+        "2016-summer",
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 817–844 話片頭。另用於第 100、101、72、5 話數碼重映。",
+      "credits": [
+        {
+          "name": "B'z",
+          "role": "vocals"
+        },
+        {
+          "name": "稲葉浩志",
+          "role": "lyrics"
+        },
+        {
+          "name": "松本孝弘",
+          "role": "composition"
+        },
+        {
+          "name": "HIDEYUKI TERACHI",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/e_omuxxx3i/",
+          "label": "B ZONE｜世界はあなたの色になる",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160514.html",
+          "label": "読売テレビ｜20160514 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/topics/conan/orin920pmslow2xf.html",
+          "label": "読売テレビ｜歌手及電視用曲紀錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/216848/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1159249733",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://bz-vermillion.com/discography/sg_53.html",
+          "label": "B'z｜實體單曲第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1251263403",
+          "label": "Apple Music HK｜香港｜声明／Still Alive 第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1251263403",
+          "label": "Apple Music JP｜日本｜声明／Still Alive 第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=B8Sutzlr3Ew",
+          "label": "B'z - Topic｜世界はあなたの色になる",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/e_omuxxx3i/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-43-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20160514.html",
+            "https://www.ytv.co.jp/topics/conan/orin920pmslow2xf.html",
+            "https://conan.bzone.co.jp/music/e_omuxxx3i/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-43"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/216848/",
+            "https://conan.bzone.co.jp/music/e_omuxxx3i/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1159249733"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1159249733"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/e_omuxxx3i/",
+            "https://bz-vermillion.com/discography/sg_53.html",
+            "https://music.apple.com/jp/song/1159249733"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-43-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/e_omuxxx3i/",
+            "https://bz-vermillion.com/discography/sg_53.html",
+            "https://music.apple.com/jp/song/1159249733"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-e-omuxxx3i-digital"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1251263403"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1251263403"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1251263403"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1251263403"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=B8Sutzlr3Ew"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "B8Sutzlr3Ew"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1159249733",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-op-43-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1251263403",
+          "label": "香港｜声明／Still Alive 第 3 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1251263403",
+          "label": "日本｜声明／Still Alive 第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-op-43-song-studio",
+          "title": "世界はあなたの色になる",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "世界はあなたの色になる",
+              "disc": 1,
+              "position": 5
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "世界はあなたの色になる",
+              "disc": 1,
+              "position": 5
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "meitantei-conan-e-omuxxx3i-digital",
+          "title": "世界はあなたの色になる",
+          "type": "single",
+          "artistDisplayName": "B'z",
+          "region": "JP",
+          "edition": "日本數位單曲",
+          "tracks": [
+            {
+              "title": "世界はあなたの色になる",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-43-song-studio"
+            }
+          ],
+          "date": {
+            "value": "2016-10-04",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-op-44",
+      "songId": "meitantei-conan-op-44-song",
+      "type": "OP",
+      "sequence": 44,
+      "titleJa": "幾千の迷宮で 幾千の謎を解いて",
+      "artistDisplayName": "BREAKERZ",
+      "seasonIds": [
+        "2017-winter",
+        "2017-spring",
+        "2017-summer"
+      ],
+      "usageLabel": "日本 TV 第 845–868 話片頭。另用於第 8、9、220、221、16 話數碼重映。",
+      "credits": [
+        {
+          "name": "BREAKERZ",
+          "role": "vocals"
+        },
+        {
+          "name": "DAIGO",
+          "role": "lyrics"
+        },
+        {
+          "name": "AKIHIDE",
+          "role": "composition"
+        },
+        {
+          "name": "BREAKERZ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/or6zi9i50/",
+          "label": "B ZONE｜幾千の迷宮で 幾千の謎を解いて",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20170107.html",
+          "label": "読売テレビ｜20170107 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/anime/suwa_wp/3714.html",
+          "label": "読売テレビ｜製作人記錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/222248/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1192576615",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1192576615",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://breakerz-web.net/disco/sg_017.html",
+          "label": "BREAKERZ｜發行及版本",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1481545343",
+          "label": "Apple Music HK｜香港｜BREAKERZ × 名探偵コナン",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1481545343",
+          "label": "Apple Music JP｜日本｜BREAKERZ × 名探偵コナン",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=7PKBcobdcfQ",
+          "label": "BREAKERZ｜幾千の迷宮で 幾千の謎を解いて",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/or6zi9i50/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-44-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20170107.html",
+            "https://www.ytv.co.jp/anime/suwa_wp/3714.html",
+            "https://conan.bzone.co.jp/music/or6zi9i50/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-44"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/222248/",
+            "https://conan.bzone.co.jp/music/or6zi9i50/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1192576615"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1192576615"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1192576615"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1192576615"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/or6zi9i50/",
+            "https://breakerz-web.net/disco/sg_017.html",
+            "https://music.apple.com/hk/song/1192576615",
+            "https://music.apple.com/jp/song/1192576615"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-44-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/or6zi9i50/",
+            "https://breakerz-web.net/disco/sg_017.html",
+            "https://music.apple.com/hk/song/1192576615",
+            "https://music.apple.com/jp/song/1192576615"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zacl-4046"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/or6zi9i50/",
+            "https://breakerz-web.net/disco/sg_017.html",
+            "https://music.apple.com/hk/song/1192576615",
+            "https://music.apple.com/jp/song/1192576615"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zacl-6041"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/or6zi9i50/",
+            "https://breakerz-web.net/disco/sg_017.html",
+            "https://music.apple.com/hk/song/1192576615",
+            "https://music.apple.com/jp/song/1192576615"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zacl-6042"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1481545343"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1481545343"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1481545343"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1481545343"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=7PKBcobdcfQ"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "7PKBcobdcfQ"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1192576615",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-op-44-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1192576615",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-op-44-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1481545343",
+          "label": "香港｜BREAKERZ × 名探偵コナン",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1481545343",
+          "label": "日本｜BREAKERZ × 名探偵コナン",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-op-44-song-studio",
+          "title": "幾千の迷宮で 幾千の謎を解いて",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "幾千の迷宮で 幾千の謎を解いて",
+              "disc": 1,
+              "position": 6
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "幾千の迷宮で 幾千の謎を解いて",
+              "disc": 1,
+              "position": 6
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "zacl-4046",
+          "title": "幾千の迷宮で 幾千の謎を解いて",
+          "type": "single",
+          "artistDisplayName": "BREAKERZ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "幾千の迷宮で 幾千の謎を解いて",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-44-song-studio"
+            }
+          ],
+          "catalogNumber": "ZACL-4046",
+          "date": {
+            "value": "2017-01-18",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "zacl-6041",
+          "title": "幾千の迷宮で 幾千の謎を解いて",
+          "type": "single",
+          "artistDisplayName": "BREAKERZ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "幾千の迷宮で 幾千の謎を解いて",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-44-song-studio"
+            }
+          ],
+          "catalogNumber": "ZACL-6041",
+          "date": {
+            "value": "2017-01-18",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "zacl-6042",
+          "title": "幾千の迷宮で 幾千の謎を解いて",
+          "type": "single",
+          "artistDisplayName": "BREAKERZ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "幾千の迷宮で 幾千の謎を解いて",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-44-song-studio"
+            }
+          ],
+          "catalogNumber": "ZACL-6042",
+          "date": {
+            "value": "2017-01-18",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-op-45",
+      "songId": "meitantei-conan-op-45-song",
+      "type": "OP",
+      "sequence": 45,
+      "titleJa": "Lie, Lie, Lie,",
+      "artistDisplayName": "大黒摩季",
+      "seasonIds": [
+        "2017-summer",
+        "2017-fall"
+      ],
+      "usageLabel": "日本 TV 第 869–886 話片頭。亦用於第 39、40 話數碼重映。10 月 21 日重映第 38 話亦使用。",
+      "credits": [
+        {
+          "name": "大黒摩季",
+          "role": "vocals"
+        },
+        {
+          "name": "Maki Ohguro",
+          "role": "lyrics"
+        },
+        {
+          "name": "Maki Ohguro",
+          "role": "composition"
+        },
+        {
+          "name": "Rockin’ MaMa",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+          "label": "B ZONE｜Lie, Lie, Lie,",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20170805.html",
+          "label": "読売テレビ｜20170805 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20171223.html",
+          "label": "読売テレビ｜20171223 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20171021.html",
+          "label": "読売テレビ｜20171021 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/236469/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1289568093",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1289568093",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://maki-ohguro.com/disco/jbcz-4037.html",
+          "label": "大黒摩季｜BIG 盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/JBCZ-6068",
+          "label": "Neowing｜JBCZ-6068 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1444870691",
+          "label": "Apple Music HK｜香港｜MUSIC MUSCLE",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1444870691",
+          "label": "Apple Music JP｜日本｜MUSIC MUSCLE",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cQz4zV7xJVA",
+          "label": "Maki Ohguro Official Channel｜Lie, Lie, Lie,",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-45-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20170805.html",
+            "https://www.ytv.co.jp/conan/archive/k20171223.html",
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html",
+            "https://www.ytv.co.jp/conan/archive/k20171021.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-45"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/236469/",
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1289568093"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1289568093"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1289568093"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1289568093"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+            "https://maki-ohguro.com/disco/jbcz-4037.html",
+            "https://music.apple.com/hk/song/1289568093",
+            "https://music.apple.com/jp/song/1289568093"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-45-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+            "https://maki-ohguro.com/disco/jbcz-4037.html",
+            "https://music.apple.com/hk/song/1289568093",
+            "https://music.apple.com/jp/song/1289568093"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-45-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+            "https://maki-ohguro.com/disco/jbcz-4037.html",
+            "https://music.apple.com/hk/song/1289568093",
+            "https://music.apple.com/jp/song/1289568093",
+            "https://www.neowing.co.jp/product/JBCZ-6068"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-op-45-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+            "https://maki-ohguro.com/disco/jbcz-4037.html",
+            "https://music.apple.com/hk/song/1289568093",
+            "https://music.apple.com/jp/song/1289568093"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-4037"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/jfd_lk55ca/",
+            "https://maki-ohguro.com/disco/jbcz-4037.html",
+            "https://music.apple.com/hk/song/1289568093",
+            "https://music.apple.com/jp/song/1289568093",
+            "https://www.neowing.co.jp/product/JBCZ-6068"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-6068"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1444870691"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1444870691"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1444870691"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1444870691"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=cQz4zV7xJVA"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cQz4zV7xJVA"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1289568093",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-op-45-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1289568093",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-op-45-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1444870691",
+          "label": "香港｜MUSIC MUSCLE",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1444870691",
+          "label": "日本｜MUSIC MUSCLE",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-op-45-song-studio",
+          "title": "Lie, Lie, Lie,",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "meitantei-conan-op-45-song-instrumental",
+          "title": "Lie, Lie, Lie,（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "meitantei-conan-op-45-song-tv",
+          "title": "Lie, Lie, Lie,（TV Size）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "Lie, Lie, Lie,",
+              "disc": 1,
+              "position": 7
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "Lie, Lie, Lie,",
+              "disc": 1,
+              "position": 7
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-4037",
+          "title": "Lie, Lie, Lie,",
+          "type": "single",
+          "artistDisplayName": "大黒摩季",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Lie, Lie, Lie,",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-45-song-studio"
+            },
+            {
+              "title": "Lie, Lie, Lie,（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "meitantei-conan-op-45-song-instrumental"
+            }
+          ],
+          "catalogNumber": "JBCZ-4037",
+          "date": {
+            "value": "2017-09-27",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-6068",
+          "title": "Lie, Lie, Lie,",
+          "type": "single",
+          "artistDisplayName": "大黒摩季",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Lie, Lie, Lie,",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-op-45-song-studio"
+            },
+            {
+              "title": "Lie, Lie, Lie,（TV Size）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "meitantei-conan-op-45-song-tv"
+            },
+            {
+              "title": "Lie, Lie, Lie,（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "meitantei-conan-op-45-song-instrumental"
+            }
+          ],
+          "catalogNumber": "JBCZ-6068",
+          "date": {
+            "value": "2017-09-27",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-ed-50",
+      "songId": "meitantei-conan-ed-50-song",
+      "type": "ED",
+      "sequence": 50,
+      "titleJa": "運命のルーレット廻して",
+      "artistDisplayName": "La PomPon",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring"
+      ],
+      "usageLabel": "日本 TV 第 804–812 話片尾。第 804、805 話為一小時編成，另用於第 37 話及春季 4 月 2、9 日等數碼重映。此為翻唱，與 ZARD 版分列。",
+      "credits": [
+        {
+          "name": "La PomPon",
+          "role": "vocals"
+        },
+        {
+          "name": "坂井泉水",
+          "role": "lyrics"
+        },
+        {
+          "name": "栗林誠一郎",
+          "role": "composition"
+        },
+        {
+          "name": "池田大介",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+          "label": "B ZONE｜運命のルーレット廻して",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160109.html",
+          "label": "読売テレビ｜20160109 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/anime/suwa_wp/2825.html",
+          "label": "読売テレビ｜製作人記錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160123.html",
+          "label": "読売テレビ｜20160123 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160409.html",
+          "label": "読売テレビ｜20160409 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/204853/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/JBCZ-6038",
+          "label": "Neowing｜JBCZ-6038 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/JBCZ-4019",
+          "label": "Neowing｜JBCZ-4019 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/JBCZ-6039",
+          "label": "Neowing｜JBCZ-6039 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/JBCZ-6040",
+          "label": "Neowing｜JBCZ-6040 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YjfLuwFiyno",
+          "label": "La PomPon Channel｜運命のルーレット廻して（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-50-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20160109.html",
+            "https://www.ytv.co.jp/anime/suwa_wp/2825.html",
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html",
+            "https://www.ytv.co.jp/conan/archive/k20160123.html",
+            "https://www.ytv.co.jp/conan/archive/k20160409.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-50"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/204853/",
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-50-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-50-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+            "https://www.neowing.co.jp/product/JBCZ-6038"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-50-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+            "https://www.neowing.co.jp/product/JBCZ-4019"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-4019"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+            "https://www.neowing.co.jp/product/JBCZ-6038"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-6038"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+            "https://www.neowing.co.jp/product/JBCZ-6039"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-6039"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/2yhwmfn2-9/",
+            "https://www.neowing.co.jp/product/JBCZ-6040"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-6040"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=YjfLuwFiyno"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "YjfLuwFiyno"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-ed-50-song-studio",
+          "title": "運命のルーレット廻して",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "meitantei-conan-ed-50-song-instrumental",
+          "title": "運命のルーレット廻して（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "meitantei-conan-ed-50-song-tv",
+          "title": "運命のルーレット廻して（TV SIZE）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "運命のルーレット廻して",
+              "disc": 2,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "運命のルーレット廻して",
+              "disc": 2,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-4019",
+          "title": "運命のルーレット廻して／サヨナラは始まりの言葉",
+          "type": "single",
+          "artistDisplayName": "La PomPon",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "運命のルーレット廻して",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-50-song-studio"
+            },
+            {
+              "title": "運命のルーレット廻して（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "meitantei-conan-ed-50-song-instrumental"
+            }
+          ],
+          "catalogNumber": "JBCZ-4019",
+          "date": {
+            "value": "2016-03-23",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-6038",
+          "title": "運命のルーレット廻して／サヨナラは始まりの言葉",
+          "type": "single",
+          "artistDisplayName": "La PomPon",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "運命のルーレット廻して",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-50-song-studio"
+            },
+            {
+              "title": "運命のルーレット廻して（TV SIZE）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "meitantei-conan-ed-50-song-tv"
+            },
+            {
+              "title": "運命のルーレット廻して（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "meitantei-conan-ed-50-song-instrumental"
+            }
+          ],
+          "catalogNumber": "JBCZ-6038",
+          "date": {
+            "value": "2016-03-23",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-6039",
+          "title": "運命のルーレット廻して／サヨナラは始まりの言葉",
+          "type": "single",
+          "artistDisplayName": "La PomPon",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "運命のルーレット廻して",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-50-song-studio"
+            },
+            {
+              "title": "運命のルーレット廻して（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "meitantei-conan-ed-50-song-instrumental"
+            }
+          ],
+          "catalogNumber": "JBCZ-6039",
+          "date": {
+            "value": "2016-03-23",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-6040",
+          "title": "サヨナラは始まりの言葉／運命のルーレット廻して",
+          "type": "single",
+          "artistDisplayName": "La PomPon",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "運命のルーレット廻して",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "meitantei-conan-ed-50-song-studio"
+            },
+            {
+              "title": "運命のルーレット廻して（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "meitantei-conan-ed-50-song-instrumental"
+            }
+          ],
+          "catalogNumber": "JBCZ-6040",
+          "date": {
+            "value": "2016-03-23",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "platform_links"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-ed-51",
+      "songId": "meitantei-conan-ed-51-song",
+      "type": "ED",
+      "sequence": 51,
+      "titleJa": "ふたりの秒針",
+      "artistDisplayName": "焚吐",
+      "seasonIds": [
+        "2016-spring",
+        "2016-summer"
+      ],
+      "usageLabel": "日本 TV 第 813–826 話片尾。",
+      "credits": [
+        {
+          "name": "焚吐",
+          "role": "vocals"
+        },
+        {
+          "name": "焚吐",
+          "role": "lyrics"
+        },
+        {
+          "name": "焚吐",
+          "role": "composition"
+        },
+        {
+          "name": "橘井健一",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/b8o962k5rj/",
+          "label": "B ZONE｜ふたりの秒針",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160416.html",
+          "label": "読売テレビ｜20160416 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/anime/suwa_wp/3237.html",
+          "label": "読売テレビ｜製作人記錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/207454/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1105760717",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/JBCZ-6046",
+          "label": "Neowing｜JBCZ-6046 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1202119373",
+          "label": "Apple Music JP｜日本｜スケープゴート",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j1zPVAx9LmY",
+          "label": "TAKUTO OFFICIAL YOUTUBE CHANNEL｜ふたりの秒針",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/b8o962k5rj/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-51-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20160416.html",
+            "https://www.ytv.co.jp/anime/suwa_wp/3237.html",
+            "https://conan.bzone.co.jp/music/b8o962k5rj/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-51"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/207454/",
+            "https://conan.bzone.co.jp/music/b8o962k5rj/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1105760717"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1105760717"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/b8o962k5rj/",
+            "https://music.apple.com/jp/song/1105760717"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-51-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/b8o962k5rj/",
+            "https://music.apple.com/jp/song/1105760717",
+            "https://www.neowing.co.jp/product/JBCZ-6046"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-51-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/b8o962k5rj/",
+            "https://music.apple.com/jp/song/1105760717"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-6045"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/b8o962k5rj/",
+            "https://music.apple.com/jp/song/1105760717",
+            "https://www.neowing.co.jp/product/JBCZ-6046"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcz-6046"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1202119373"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1202119373"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=j1zPVAx9LmY"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "j1zPVAx9LmY"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1105760717",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-51-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1202119373",
+          "label": "日本｜スケープゴート",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-ed-51-song-studio",
+          "title": "ふたりの秒針",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "meitantei-conan-ed-51-song-tv",
+          "title": "ふたりの秒針（TV_Edit）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "ふたりの秒針",
+              "disc": 2,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "ふたりの秒針",
+              "disc": 2,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-6045",
+          "title": "ふたりの秒針",
+          "type": "single",
+          "artistDisplayName": "焚吐",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふたりの秒針",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-51-song-studio"
+            }
+          ],
+          "catalogNumber": "JBCZ-6045",
+          "date": {
+            "value": "2016-05-04",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcz-6046",
+          "title": "ふたりの秒針",
+          "type": "single",
+          "artistDisplayName": "焚吐",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ふたりの秒針",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-51-song-studio"
+            },
+            {
+              "title": "ふたりの秒針（TV_Edit）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "meitantei-conan-ed-51-song-tv"
+            }
+          ],
+          "catalogNumber": "JBCZ-6046",
+          "date": {
+            "value": "2016-05-04",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-ed-52",
+      "songId": "meitantei-conan-ed-52-song",
+      "type": "ED",
+      "sequence": 52,
+      "titleJa": "SAWAGE☆LIFE",
+      "artistDisplayName": "倉木麻衣",
+      "seasonIds": [
+        "2016-summer",
+        "2016-fall"
+      ],
+      "usageLabel": "日本 TV 第 827–842 話片尾。另用於第 100、101、72、5 話數碼重映。",
+      "credits": [
+        {
+          "name": "倉木麻衣",
+          "role": "vocals"
+        },
+        {
+          "name": "倉木麻衣",
+          "role": "lyrics"
+        },
+        {
+          "name": "Alaina Beaton",
+          "role": "composition"
+        },
+        {
+          "name": "Bobby Huff",
+          "role": "composition"
+        },
+        {
+          "name": "Taito",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/h-9cdmzfss4f/",
+          "label": "B ZONE｜SAWAGE☆LIFE",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20160730.html",
+          "label": "読売テレビ｜20160730 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/topics/conan/o24yeqcpp7dnu1nd.html",
+          "label": "読売テレビ｜歌手及電視用曲紀錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/212892/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/ED52",
+          "label": "柯南百科｜編曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1137622275",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1137622275",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mai-kuraki.com/information/20260927_00.html",
+          "label": "倉木麻衣｜9 月 27 日公告及 30 曲版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6828760248",
+          "label": "Apple Music HK｜香港｜COLLABORATION BEST 30",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6828760248",
+          "label": "Apple Music JP｜日本｜COLLABORATION BEST 30",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1298566997",
+          "label": "Apple Music HK｜香港｜COLLABORATION BEST 21",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1298566997",
+          "label": "Apple Music JP｜日本｜COLLABORATION BEST 21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mai-kuraki.com/disco/detail.html?c=al&v=VNCM-9033&k=48",
+          "label": "倉木麻衣｜版本與收錄曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1207152637",
+          "label": "Apple Music HK｜香港｜Smile",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1207152637",
+          "label": "Apple Music JP｜日本｜Smile",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=T2n3R6fxFeo",
+          "label": "【アニメ】名探偵コナン公式｜SAWAGE☆LIFE（ノンクレジットED）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/h-9cdmzfss4f/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-52-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20160730.html",
+            "https://www.ytv.co.jp/topics/conan/o24yeqcpp7dnu1nd.html",
+            "https://conan.bzone.co.jp/music/h-9cdmzfss4f/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-52"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/212892/",
+            "https://conan.bzone.co.jp/music/h-9cdmzfss4f/",
+            "https://www.conanpedia.com/zh-hant/ED52"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1137622275"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1137622275"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1137622275"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1137622275"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/h-9cdmzfss4f/",
+            "https://music.apple.com/hk/song/1137622275",
+            "https://music.apple.com/jp/song/1137622275"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-52-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/h-9cdmzfss4f/",
+            "https://music.apple.com/hk/song/1137622275",
+            "https://music.apple.com/jp/song/1137622275"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-h-9cdmzfss4f-digital"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/information/20260927_00.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9077-9079"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/information/20260927_00.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9080-9082"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6828760248"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/6828760248"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6828760248"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/6828760248"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1298566997"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1298566997"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1298566997"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1298566997"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/disco/detail.html?c=al&v=VNCM-9033&k=48"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9033"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1207152637"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1207152637"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1207152637"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1207152637"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=T2n3R6fxFeo"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "T2n3R6fxFeo"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1137622275",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-52-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1137622275",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-52-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6828760248",
+          "label": "香港｜COLLABORATION BEST 30",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6828760248",
+          "label": "日本｜COLLABORATION BEST 30",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1298566997",
+          "label": "香港｜COLLABORATION BEST 21",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1298566997",
+          "label": "日本｜COLLABORATION BEST 21",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1207152637",
+          "label": "香港｜Smile",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1207152637",
+          "label": "日本｜Smile",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-ed-52-song-studio",
+          "title": "SAWAGE☆LIFE",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "SAWAGE☆LIFE",
+              "disc": 2,
+              "position": 5
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "SAWAGE☆LIFE",
+              "disc": 2,
+              "position": 5
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "meitantei-conan-h-9cdmzfss4f-digital",
+          "title": "SAWAGE☆LIFE",
+          "type": "single",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本數位單曲",
+          "tracks": [
+            {
+              "title": "SAWAGE☆LIFE",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-52-song-studio"
+            }
+          ],
+          "date": {
+            "value": "2016-07-30",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9077-9079",
+          "title": "倉木麻衣×名探偵コナン COLLABORATION BEST 30",
+          "type": "compilation",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "SAWAGE☆LIFE",
+              "disc": 2,
+              "position": 9
+            }
+          ],
+          "catalogNumber": "VNCM-9077～9079",
+          "date": {
+            "value": "2026-11-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9080-9082",
+          "title": "倉木麻衣×名探偵コナン COLLABORATION BEST 30",
+          "type": "compilation",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "SAWAGE☆LIFE",
+              "disc": 2,
+              "position": 9
+            }
+          ],
+          "catalogNumber": "VNCM-9080～9082",
+          "date": {
+            "value": "2026-11-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9033",
+          "title": "Smile",
+          "type": "album",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "SAWAGE☆LIFE",
+              "disc": 1,
+              "position": 5
+            }
+          ],
+          "catalogNumber": "VNCM-9033",
+          "date": {
+            "value": "2017-02-15",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-ed-53",
+      "songId": "meitantei-conan-ed-53-song",
+      "type": "ED",
+      "sequence": 53,
+      "titleJa": "YESTERDAY LOVE",
+      "artistDisplayName": "倉木麻衣",
+      "seasonIds": [
+        "2016-fall",
+        "2017-winter",
+        "2017-spring"
+      ],
+      "usageLabel": "日本 TV 第 843–864 話片尾。另用於第 8、9、220、221、16 話數碼重映。",
+      "credits": [
+        {
+          "name": "倉木麻衣",
+          "role": "vocals"
+        },
+        {
+          "name": "Mai Kuraki",
+          "role": "lyrics"
+        },
+        {
+          "name": "Keiya Kubota",
+          "role": "composition"
+        },
+        {
+          "name": "Daikoh Nagato",
+          "role": "composition"
+        },
+        {
+          "name": "鶴澤夢人",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/9yelwduf82q/",
+          "label": "B ZONE｜YESTERDAY LOVE",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20161217.html",
+          "label": "読売テレビ｜20161217 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/topics/conan/o24yeqcpp7dnu1nd.html",
+          "label": "読売テレビ｜歌手及電視用曲紀錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/221976/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1192577885",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1192577885",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mai-kuraki.com/information/20260927_00.html",
+          "label": "倉木麻衣｜9 月 27 日公告及 30 曲版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6828760249",
+          "label": "Apple Music HK｜香港｜COLLABORATION BEST 30",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6828760249",
+          "label": "Apple Music JP｜日本｜COLLABORATION BEST 30",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1298566996",
+          "label": "Apple Music HK｜香港｜COLLABORATION BEST 21",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1298566996",
+          "label": "Apple Music JP｜日本｜COLLABORATION BEST 21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mai-kuraki.com/disco/detail.html?c=al&v=VNCM-9033&k=48",
+          "label": "倉木麻衣｜版本與收錄曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1207152626",
+          "label": "Apple Music HK｜香港｜Smile",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1207152626",
+          "label": "Apple Music JP｜日本｜Smile",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dbBY5y_Ji1I",
+          "label": "MaiKuraki｜YESTERDAY LOVE（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/9yelwduf82q/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-53-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20161217.html",
+            "https://www.ytv.co.jp/topics/conan/o24yeqcpp7dnu1nd.html",
+            "https://conan.bzone.co.jp/music/9yelwduf82q/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-53"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/221976/",
+            "https://conan.bzone.co.jp/music/9yelwduf82q/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1192577885"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1192577885"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1192577885"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1192577885"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/9yelwduf82q/",
+            "https://music.apple.com/hk/song/1192577885",
+            "https://music.apple.com/jp/song/1192577885"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-53-song-studio"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/9yelwduf82q/",
+            "https://music.apple.com/hk/song/1192577885",
+            "https://music.apple.com/jp/song/1192577885"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-9yelwduf82q-digital"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/information/20260927_00.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9077-9079"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/information/20260927_00.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9080-9082"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6828760249"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/6828760249"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6828760249"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/6828760249"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1298566996"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1298566996"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1298566996"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1298566996"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/disco/detail.html?c=al&v=VNCM-9033&k=48"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9033"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1207152626"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1207152626"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1207152626"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1207152626"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=dbBY5y_Ji1I"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "dbBY5y_Ji1I"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1192577885",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-53-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1192577885",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-53-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6828760249",
+          "label": "香港｜COLLABORATION BEST 30",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6828760249",
+          "label": "日本｜COLLABORATION BEST 30",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1298566996",
+          "label": "香港｜COLLABORATION BEST 21",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1298566996",
+          "label": "日本｜COLLABORATION BEST 21",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1207152626",
+          "label": "香港｜Smile",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1207152626",
+          "label": "日本｜Smile",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-ed-53-song-studio",
+          "title": "YESTERDAY LOVE",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "YESTERDAY LOVE",
+              "disc": 2,
+              "position": 6
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "YESTERDAY LOVE",
+              "disc": 2,
+              "position": 6
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "meitantei-conan-9yelwduf82q-digital",
+          "title": "YESTERDAY LOVE",
+          "type": "single",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本數位單曲",
+          "tracks": [
+            {
+              "title": "YESTERDAY LOVE",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-53-song-studio"
+            }
+          ],
+          "date": {
+            "value": "2017-01-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9077-9079",
+          "title": "倉木麻衣×名探偵コナン COLLABORATION BEST 30",
+          "type": "compilation",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "YESTERDAY LOVE",
+              "disc": 2,
+              "position": 10
+            }
+          ],
+          "catalogNumber": "VNCM-9077～9079",
+          "date": {
+            "value": "2026-11-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9080-9082",
+          "title": "倉木麻衣×名探偵コナン COLLABORATION BEST 30",
+          "type": "compilation",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "YESTERDAY LOVE",
+              "disc": 2,
+              "position": 10
+            }
+          ],
+          "catalogNumber": "VNCM-9080～9082",
+          "date": {
+            "value": "2026-11-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9033",
+          "title": "Smile",
+          "type": "album",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "YESTERDAY LOVE",
+              "disc": 1,
+              "position": 1
+            }
+          ],
+          "catalogNumber": "VNCM-9033",
+          "date": {
+            "value": "2017-02-15",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "長戸大幸是否合編待內頁。換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-ed-54",
+      "songId": "meitantei-conan-ed-54-song",
+      "type": "ED",
+      "sequence": 54,
+      "titleJa": "夢物語",
+      "artistDisplayName": "BREAKERZ",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "日本 TV 第 865–875 話片尾。亦用於第 39、40 話數碼重映。",
+      "credits": [
+        {
+          "name": "BREAKERZ",
+          "role": "vocals"
+        },
+        {
+          "name": "DAIGO",
+          "role": "lyrics"
+        },
+        {
+          "name": "AKIHIDE",
+          "role": "composition"
+        },
+        {
+          "name": "BREAKERZ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+          "label": "B ZONE｜夢物語",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20170708.html",
+          "label": "読売テレビ｜20170708 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://breakerz-web.net/disco/sg_018.html",
+          "label": "BREAKERZ｜發行及版本",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/232370/",
+          "label": "歌ネット｜創作者公開索引",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1256250708",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1256250708",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1481545344",
+          "label": "Apple Music HK｜香港｜BREAKERZ × 名探偵コナン",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1481545344",
+          "label": "Apple Music JP｜日本｜BREAKERZ × 名探偵コナン",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Fjqr2teNZG4",
+          "label": "BREAKERZ｜夢物語",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-54-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20170708.html",
+            "https://breakerz-web.net/disco/sg_018.html",
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-54"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/232370/",
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1256250708"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1256250708"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://breakerz-web.net/disco/sg_018.html",
+            "https://music.apple.com/hk/song/1256250708",
+            "https://music.apple.com/jp/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-54-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://breakerz-web.net/disco/sg_018.html",
+            "https://music.apple.com/hk/song/1256250708",
+            "https://music.apple.com/jp/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-54-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://breakerz-web.net/disco/sg_018.html",
+            "https://music.apple.com/hk/song/1256250708",
+            "https://music.apple.com/jp/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zacl-6043"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://breakerz-web.net/disco/sg_018.html",
+            "https://music.apple.com/hk/song/1256250708",
+            "https://music.apple.com/jp/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zacl-6044"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://breakerz-web.net/disco/sg_018.html",
+            "https://music.apple.com/hk/song/1256250708",
+            "https://music.apple.com/jp/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zacl-4047"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/o1uf4-8plbb/",
+            "https://breakerz-web.net/disco/sg_018.html",
+            "https://music.apple.com/hk/song/1256250708",
+            "https://music.apple.com/jp/song/1256250708"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "zacl-6045"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1481545344"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1481545344"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1481545344"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1481545344"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=Fjqr2teNZG4"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "Fjqr2teNZG4"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1256250708",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-54-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1256250708",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-54-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1481545344",
+          "label": "香港｜BREAKERZ × 名探偵コナン",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1481545344",
+          "label": "日本｜BREAKERZ × 名探偵コナン",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-ed-54-song-studio",
+          "title": "夢物語",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "meitantei-conan-ed-54-song-tv",
+          "title": "夢物語 〜TV Size Edit〜",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "夢物語",
+              "disc": 2,
+              "position": 7
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "夢物語",
+              "disc": 2,
+              "position": 7
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "zacl-6043",
+          "title": "夢物語",
+          "type": "single",
+          "artistDisplayName": "BREAKERZ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "夢物語",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-54-song-studio"
+            }
+          ],
+          "catalogNumber": "ZACL-6043",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "zacl-6044",
+          "title": "夢物語",
+          "type": "single",
+          "artistDisplayName": "BREAKERZ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "夢物語",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-54-song-studio"
+            }
+          ],
+          "catalogNumber": "ZACL-6044",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "zacl-4047",
+          "title": "夢物語",
+          "type": "single",
+          "artistDisplayName": "BREAKERZ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "夢物語",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-54-song-studio"
+            }
+          ],
+          "catalogNumber": "ZACL-4047",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "zacl-6045",
+          "title": "夢物語",
+          "type": "single",
+          "artistDisplayName": "BREAKERZ",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "夢物語",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-54-song-studio"
+            },
+            {
+              "title": "夢物語 〜TV Size Edit〜",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "meitantei-conan-ed-54-song-tv"
+            }
+          ],
+          "catalogNumber": "ZACL-6045",
+          "date": {
+            "value": "2017-07-12",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "meitantei-conan-ed-55",
+      "songId": "meitantei-conan-ed-55-song",
+      "type": "ED",
+      "sequence": 55,
+      "titleJa": "渡月橋 ～君 想ふ～",
+      "artistDisplayName": "倉木麻衣",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "日本 TV 第 876–886 話片尾。10 月 21 日重映第 38 話亦使用。",
+      "credits": [
+        {
+          "name": "倉木麻衣",
+          "role": "vocals"
+        },
+        {
+          "name": "倉木麻衣",
+          "role": "lyrics"
+        },
+        {
+          "name": "徳永暁人",
+          "role": "composition"
+        },
+        {
+          "name": "徳永暁人",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://conan.bzone.co.jp/music/6uy42ircgled/",
+          "label": "B ZONE｜渡月橋 ～君 想ふ～",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://conan.bzone.co.jp/music/vurzt68n772/",
+          "label": "B ZONE｜主題曲集 6 兩碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+          "label": "柯南百科｜逐集及數碼重映用曲",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://animeanime.jp/article/2026/04/16/98000.html",
+          "label": "アニメ！アニメ！｜主題曲時期交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20171007.html",
+          "label": "読売テレビ｜20171007 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/topics/conan/o24yeqcpp7dnu1nd.html",
+          "label": "読売テレビ｜歌手及電視用曲紀錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ytv.co.jp/conan/archive/k20171021.html",
+          "label": "読売テレビ｜20171021 播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mai-kuraki.com/disco/detail.html?c=sg&v=VNCM-6040&k=46",
+          "label": "倉木麻衣｜版本與收錄曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.conanpedia.com/zh-hant/ED55",
+          "label": "柯南百科｜編曲及片尾",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1226258283",
+          "label": "Apple Music HK｜香港｜單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1226258283",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mai-kuraki.com/information/20260927_00.html",
+          "label": "倉木麻衣｜9 月 27 日公告及 30 曲版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6828760250",
+          "label": "Apple Music HK｜香港｜COLLABORATION BEST 30",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6828760250",
+          "label": "Apple Music JP｜日本｜COLLABORATION BEST 30",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1298566995",
+          "label": "Apple Music HK｜香港｜COLLABORATION BEST 21",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1298566995",
+          "label": "Apple Music JP｜日本｜COLLABORATION BEST 21",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=p6nf7iyQugo",
+          "label": "【アニメ】名探偵コナン公式｜渡月橋 ～君 想ふ～（ノンクレジットED）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-55-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ytv.co.jp/conan/archive/k20171007.html",
+            "https://www.ytv.co.jp/topics/conan/o24yeqcpp7dnu1nd.html",
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://conan.bzone.co.jp/music/vurzt68n772/",
+            "https://www.conanpedia.com/zh-hant/Music_Usage_Record",
+            "https://animeanime.jp/article/2026/04/16/98000.html",
+            "https://www.ytv.co.jp/conan/archive/k20171021.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-55"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://www.mai-kuraki.com/disco/detail.html?c=sg&v=VNCM-6040&k=46",
+            "https://www.conanpedia.com/zh-hant/ED55"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9066-7"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/vurzt68n772/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "jbcj-9064-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1226258283"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1226258283"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1226258283"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1226258283"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://www.mai-kuraki.com/disco/detail.html?c=sg&v=VNCM-6040&k=46",
+            "https://music.apple.com/hk/song/1226258283",
+            "https://music.apple.com/jp/song/1226258283"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-55-song-studio"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://www.mai-kuraki.com/disco/detail.html?c=sg&v=VNCM-6040&k=46",
+            "https://music.apple.com/hk/song/1226258283",
+            "https://music.apple.com/jp/song/1226258283"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "meitantei-conan-ed-55-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://www.mai-kuraki.com/disco/detail.html?c=sg&v=VNCM-6040&k=46",
+            "https://music.apple.com/hk/song/1226258283",
+            "https://music.apple.com/jp/song/1226258283"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-6039"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://www.mai-kuraki.com/disco/detail.html?c=sg&v=VNCM-6040&k=46",
+            "https://music.apple.com/hk/song/1226258283",
+            "https://music.apple.com/jp/song/1226258283"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-6040"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://conan.bzone.co.jp/music/6uy42ircgled/",
+            "https://www.mai-kuraki.com/disco/detail.html?c=sg&v=VNCM-6040&k=46",
+            "https://music.apple.com/hk/song/1226258283",
+            "https://music.apple.com/jp/song/1226258283"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-6041"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/information/20260927_00.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9077-9079"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mai-kuraki.com/information/20260927_00.html"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "vncm-9080-9082"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6828760250"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/6828760250"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6828760250"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/6828760250"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1298566995"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1298566995"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1298566995"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1298566995"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=p6nf7iyQugo"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "p6nf7iyQugo"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1226258283",
+          "label": "香港｜單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-55-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1226258283",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "meitantei-conan-ed-55-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6828760250",
+          "label": "香港｜COLLABORATION BEST 30",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6828760250",
+          "label": "日本｜COLLABORATION BEST 30",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1298566995",
+          "label": "香港｜COLLABORATION BEST 21",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1298566995",
+          "label": "日本｜COLLABORATION BEST 21",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "meitantei-conan-ed-55-song-studio",
+          "title": "渡月橋 ～君 想ふ～",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "meitantei-conan-ed-55-song-instrumental",
+          "title": "渡月橋 ～君 想ふ～（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "jbcj-9066-7",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "edition": "日本通常2CD",
+          "tracks": [
+            {
+              "title": "渡月橋 ～君 想ふ～",
+              "disc": 2,
+              "position": 8
+            }
+          ],
+          "catalogNumber": "JBCJ-9066/7"
+        },
+        {
+          "id": "jbcj-9064-5",
+          "title": "名探偵コナン テーマ曲集6 ～THE BEST OF DETECTIVE CONAN 6～",
+          "type": "compilation",
+          "artistDisplayName": "V.A.",
+          "region": "JP",
+          "edition": "日本初回限定盤",
+          "tracks": [
+            {
+              "title": "渡月橋 ～君 想ふ～",
+              "disc": 2,
+              "position": 8
+            }
+          ],
+          "catalogNumber": "JBCJ-9064/5",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-6039",
+          "title": "渡月橋 ～君 想ふ～",
+          "type": "single",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "渡月橋 ～君 想ふ～",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-55-song-studio"
+            },
+            {
+              "title": "渡月橋 ～君 想ふ～（Instrumental）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "meitantei-conan-ed-55-song-instrumental"
+            }
+          ],
+          "catalogNumber": "VNCM-6039",
+          "date": {
+            "value": "2017-04-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-6040",
+          "title": "渡月橋 ～君 想ふ～",
+          "type": "single",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "渡月橋 ～君 想ふ～",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-55-song-studio"
+            },
+            {
+              "title": "渡月橋 ～君 想ふ～（Instrumental）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "meitantei-conan-ed-55-song-instrumental"
+            }
+          ],
+          "catalogNumber": "VNCM-6040",
+          "date": {
+            "value": "2017-04-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-6041",
+          "title": "渡月橋 ～君 想ふ～",
+          "type": "single",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "渡月橋 ～君 想ふ～",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "meitantei-conan-ed-55-song-studio"
+            },
+            {
+              "title": "渡月橋 ～君 想ふ～（Instrumental）",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "meitantei-conan-ed-55-song-instrumental"
+            }
+          ],
+          "catalogNumber": "VNCM-6041",
+          "date": {
+            "value": "2017-04-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9077-9079",
+          "title": "倉木麻衣×名探偵コナン COLLABORATION BEST 30",
+          "type": "compilation",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "渡月橋 ～君 想ふ～",
+              "disc": 3,
+              "position": 1
+            }
+          ],
+          "catalogNumber": "VNCM-9077～9079",
+          "date": {
+            "value": "2026-11-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "vncm-9080-9082",
+          "title": "倉木麻衣×名探偵コナン COLLABORATION BEST 30",
+          "type": "compilation",
+          "artistDisplayName": "倉木麻衣",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "渡月橋 ～君 想ふ～",
+              "disc": 3,
+              "position": 1
+            }
+          ],
+          "catalogNumber": "VNCM-9080～9082",
+          "date": {
+            "value": "2026-11-11",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "換曲及數碼重映依播出與逐話紀錄，商品版與原播剪接分列。",
+          "resumeWhen": "取得節目原播掛字、實體內頁或版權方地區曲頁，核對署名、重映變動與各區錄音。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
         }
       ]
     }

@@ -1,6 +1,7 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2019FallThemeVideos = {
+  "97634:IN:3": [{"youtubeVideoId": "KxTJAxy2hoI", "title": "【公式】ニャースのバラード（うた：ニャース）プロモーションムービー", "channelName": "ポケモン公式YouTubeチャンネル", "type": "pv", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
     "97634:OP:4": [
       {
         "youtubeVideoId": "h_5xLI7Srrc",

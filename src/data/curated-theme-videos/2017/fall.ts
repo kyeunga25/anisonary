@@ -1,6 +1,14 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2017FallThemeVideos = {
+  "19157:OP:6": [{"youtubeVideoId": "ljy7B38kBoU", "title": "妖怪ウォッチ｜照國神社の熊手", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "19157:ED:7": [{"youtubeVideoId": "6AnOByN1YeY", "title": "地球人", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "19157:OP:7": [{"youtubeVideoId": "FkZvPLMydAQ", "title": "妖怪ウォッチ｜ゆーがらお友達", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "19157:ED:8": [{"youtubeVideoId": "trNLdKQhnEY", "title": "妖怪ウォッチ｜ふるさとジャポン", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "19157:OP:8": [{"youtubeVideoId": "qjP6TTPxD_A", "title": "妖怪ウォッチ｜ばんざい！愛全開！＆トレジャー", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "19157:ED:9": [{"youtubeVideoId": "qjP6TTPxD_A", "title": "妖怪ウォッチ｜ばんざい！愛全開！＆トレジャー", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "19157:IN:1": [{"youtubeVideoId": "jKBO5z22ybU", "title": "妖怪ウォッチ｜オープニング第1弾", "channelName": "妖怪ウォッチ 公式チャンネル 妖Tube", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "19157:IN:2": [{"youtubeVideoId": "1qpxZarjP50", "title": "白いイカクウカ", "channelName": "King Creamsoda - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "21644:OP:3": [{"youtubeVideoId": "vLT6PQ_7B6U", "title": "ポルノグラフィティ『Montage』MUSIC VIDEO", "channelName": "ポルノグラフィティ Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "21644:OP:1": [{"youtubeVideoId": "6Bf1---hbEk", "title": "UVERworld 『WE ARE GO-short ver.-』", "channelName": "UVERworld Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "21644:OP:2": [{"youtubeVideoId": "kbwu-etCCg0", "title": "Colors", "channelName": "Lenny code fiction - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
