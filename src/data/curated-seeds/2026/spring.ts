@@ -35061,15 +35061,24 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "2018-winter",
     "2018-spring",
     "2018-summer",
-    "2018-fall"
+    "2018-fall",
+    "2015-fall",
+    "2016-winter",
+    "2016-spring",
+    "2016-summer",
+    "2016-fall",
+    "2017-winter",
+    "2017-spring",
+    "2017-summer",
+    "2017-fall"
   ],
   "startDate": "1992-04-13",
   "titleJa": "クレヨンしんちゃん",
   "titleRomaji": "Crayon Shin-chan",
   "editorialWeekday": 6,
   "broadcastTimeJst": "16:30",
-  "broadcastLabel": "日本TV系列1992/4/13開始；2019/10/5起朝日電視系週六16:30 JST，2020秋沿用。 2018原播為朝日電視台週五19:30–19:54 JST。",
-  "metadataVerifiedAt": "2026-11-20",
+  "broadcastLabel": "日本TV系列1992/4/13開始；2019/10/5起朝日電視系週六16:30 JST，2020秋沿用。 2018原播為朝日電視台週五19:30–19:54 JST。 2015 秋至 2017 秋朝日電視台週五 19:30–19:54，常規第 872–950 回。2016 年 3 月 4 日及 2017 年 3 月 3 日特別篇另計。",
+  "metadataVerifiedAt": "2026-12-12",
   "status": "airing",
   "officialSiteUrl": "https://www.tv-asahi.co.jp/shinchan/",
   "anilistUrl": "https://anilist.co/anime/966",
@@ -35080,7 +35089,12 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "https://www.tv-asahi.co.jp/shinchan/news/0038/",
     "https://company.tv-asahi.co.jp/hensei/2018/2018_07_3.pdf",
     "https://www.tv-asahi.co.jp/shinchan/story/backnumber/?year=2018",
-    "https://static.viu.tv/8mMnPXNqxl_tkR7t.pdf"
+    "https://static.viu.tv/8mMnPXNqxl_tkR7t.pdf",
+    "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+    "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+    "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+    "https://cal.syoboi.jp/tid/91/time",
+    "https://post.tv-asahi.co.jp/post-97884/"
   ],
   "verifiedAt": "2026-10-19",
   "metadataSources": [
@@ -35174,6 +35188,41 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "role": "localized_cross_check",
       "language": "zh-Hant",
       "verifiedAt": "2026-11-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+      "label": "テレビ朝日｜2015 年原播日與故事題名",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+      "label": "テレビ朝日｜2016 年原播日與故事題名",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+      "label": "テレビ朝日｜2017 年原播日與故事題名",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/91/time",
+      "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://post.tv-asahi.co.jp/post-97884/",
+      "label": "テレ朝POST｜週五時段及改時特別篇",
+      "language": "ja",
+      "role": "first_party",
+      "verifiedAt": "2026-12-12"
     }
   ],
   "themes": [
@@ -37922,7 +37971,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "作品方、放送方或唱片公司正式資料",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://www.mau2.com/anime/crayonsinchan-29/ep/1050",
@@ -38000,6 +38049,62 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/878",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25/ep/893",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/947",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1731331671",
+          "label": "Apple Music HK｜香港｜クレヨンしんちゃん｜第 3 曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "links": [
@@ -38013,6 +38118,15 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "releaseId": "apple-jp-1657585453",
           "availability": "available",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1731331671",
+          "label": "香港｜クレヨンしんちゃん｜第 3 曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -38172,18 +38286,52 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "apple-jp-1657585453"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://columbia.jp/prod-info/COCX-33076-7/",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/878",
+            "https://www.mau2.com/anime/crayonsinchan-25/ep/893",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/947",
+            "https://www.mau2.com/anime/crayonsinchan-25?cast=scd"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-1"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1731331671"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1731331671"
         }
       ],
       "sourceMode": "explicit",
       "seasonIds": [
+        "2015-fall",
+        "2016-spring",
+        "2016-fall",
+        "2017-fall",
         "2020-summer",
         "2020-fall",
         "2019-summer",
         "2019-fall",
         "2018-spring"
       ],
-      "usageLabel": "2020年夏、秋多回劇中使用，包括第1050、1051、1059話 2019/8/23第1006話及12/7第1016話另有劇中使用。 2018年4月27日第961話〈アクション仮面に変身だゾ〉版本由アクション仮面及祐天寺少年少女合唱団演出。",
-      "lastVerifiedAt": "2026-11-20",
+      "usageLabel": "2020年夏、秋多回劇中使用，包括第1050、1051、1059話 2019/8/23第1006話及12/7第1016話另有劇中使用。 2018年4月27日第961話〈アクション仮面に変身だゾ〉版本由アクション仮面及祐天寺少年少女合唱団演出。 第 878、893、947 回有同一名義的劇中演唱。第 909 回亦記錄本曲，當回實際演唱或音源待核。",
+      "lastVerifiedAt": "2026-12-12",
       "credits": [
         {
           "name": "本郷満",
@@ -39492,10 +39640,19 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "キミに100パーセント",
       "artistDisplayName": "きゃりーぱみゅぱみゅ",
       "seasonIds": [
+        "2015-fall",
+        "2016-winter",
+        "2016-spring",
+        "2016-summer",
+        "2016-fall",
+        "2017-winter",
+        "2017-spring",
+        "2017-summer",
+        "2017-fall",
         "2018-winter",
         "2018-spring"
       ],
-      "usageLabel": "2018日本TV第951–953話（1月12–26日）及第965–969話（6月1–29日）片頭；7月6日第970話更換。2012年起的較早使用按各季另行核對。",
+      "usageLabel": "2018日本TV第951–953話（1月12–26日）及第965–969話（6月1–29日）片頭；7月6日第970話更換。2012年起的較早使用按各季另行核對。 2015 秋起常規片頭為第 872–880、882–887、897–914、916、920、932–937、943–949 回。另有六回移至片尾。",
       "credits": [
         {
           "role": "vocals",
@@ -39514,7 +39671,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "name": "中田ヤスタカ"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -39599,7 +39756,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア｜《蠟筆小新》30周年4CD原曲曲位",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://itunes.apple.com/lookup?id=592025608&country=hk&entity=song&limit=200",
@@ -39761,6 +39918,69 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.cyclone-graphics.com/works/shinchan/",
+          "label": "サイクロングラフィックス｜片頭製作",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://wmg.jp/kyary/discography/9395",
+          "label": "Warner Music Japan｜初回盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.oricon.co.jp/news/2019308/full/",
+          "role": "cross_check",
+          "language": "ja",
+          "label": "ORICON｜單曲名稱及演唱名義",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -40654,6 +40874,52 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "dXsTd3xZi5k"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.cyclone-graphics.com/works/shinchan/",
+            "https://columbia.jp/prod-info/COCX-41902-5/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-24?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-26?cast=scd"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-op-5"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9395"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "wpcl-11288"
+        },
+        {
+          "target": "song",
+          "targetId": "crayon-shin-chan-op-5-song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.cyclone-graphics.com/works/shinchan/",
+            "https://www.oricon.co.jp/news/2019308/full/"
+          ],
+          "verifiedAt": "2026-12-12"
         }
       ],
       "recordings": [
@@ -41085,6 +41351,27 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
               "recordingId": "crayon-shin-chan-op-5-song-first-take"
             }
           ]
+        },
+        {
+          "id": "wpcl-11288",
+          "title": "キミに100パーセント / ふりそでーしょん",
+          "type": "single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "region": "JP",
+          "edition": "初回限定盤",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ],
+          "catalogNumber": "WPCL-11288",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          }
         }
       ],
       "links": [
@@ -41328,7 +41615,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "2018-winter",
         "2018-spring"
       ],
-      "usageLabel": "日本TV第954–964話（2018年2月2日至5月25日）的電影宣傳片尾。6月1日第965話恢復獨立片頭。",
+      "usageLabel": "日本TV第954–964話（2018年2月2日至5月25日）的電影宣傳片尾。6月1日第965話恢復獨立片頭。 朝日電視台明列 2 月 2 日首播電視系列專用版，與電影版及市售單曲分開。",
       "credits": [
         {
           "role": "vocals",
@@ -41359,7 +41646,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "name": "invisible manners"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -41367,7 +41654,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "朝日電視台｜2月2日電影宣傳片尾首播",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://www.kingrecords.co.jp/cs/g/gKIZM-551/",
@@ -41473,6 +41760,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.oricon.co.jp/prof/484876/products/1267904/1/",
+          "role": "cross_check",
+          "language": "ja",
+          "label": "ORICON｜單曲名稱及演唱名義",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -41806,6 +42100,30 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "EiegEWvypNk"
+        },
+        {
+          "target": "song",
+          "targetId": "crayon-shin-chan-ed-4-song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0078/",
+            "https://www.oricon.co.jp/prof/484876/products/1267904/1/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "anime_use",
+          "targetId": "crayon-shin-chan-ed-4",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0078/"
+          ],
+          "verifiedAt": "2026-12-12"
         }
       ],
       "recordings": [
@@ -42007,9 +42325,5223 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "checkedAt": "2026-11-20"
         }
       ]
+    },
+    {
+      "id": "crayon-shin-chan-ed-5",
+      "songId": "crayon-shin-chan-op-5-song",
+      "type": "ED",
+      "sequence": 5,
+      "titleJa": "キミに100パーセント",
+      "artistDisplayName": "きゃりーぱみゅぱみゅ",
+      "seasonIds": [
+        "2015-fall",
+        "2016-fall",
+        "2017-winter",
+        "2017-fall"
+      ],
+      "usageLabel": "第 881、915、917–919、950 回轉用於片尾，與通常的片頭位置分開。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "きゃりーぱみゅぱみゅ"
+        },
+        {
+          "role": "lyrics",
+          "name": "中田ヤスタカ"
+        },
+        {
+          "role": "composition",
+          "name": "中田ヤスタカ"
+        },
+        {
+          "role": "arrangement",
+          "name": "中田ヤスタカ"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://wmg.jp/kyary/discography/9397",
+          "label": "Warner Music Japan｜日本動畫單曲B盤及電視版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://kyary.asobisystem.com/discography/detail/4777/",
+          "label": "きゃりーぱみゅぱみゅ官方｜2012動畫版先行配信及單曲B盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nSCqFvQesb0",
+          "label": "Warner授權Art Track｜《なんだこれくしょん》原唱",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://ex-maniacs.tv-asahi.co.jp/ch/ex_maniacs/post-32065/",
+          "label": "朝日電視台30周年｜兩首主題曲最初電視集數",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/story/backnumber/?year=2018",
+          "label": "朝日電視台｜2018年日本原播檔案",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_(%E3%82%A2%E3%83%8B%E3%83%A1)",
+          "label": "日本動畫歌曲與節目編排資料｜逐話及片頭畫面版本",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-27",
+          "label": "2018日本逐話曲表｜片頭片尾更換及劇中歌",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26",
+          "label": "2018冬日本逐話曲表｜片頭、片尾及插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-27/ep/969",
+          "label": "2018第969話逐話紀錄｜6月29日最後使用的上代片頭",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/140147/",
+          "label": "歌ネット｜詞曲編及演唱",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://wmg.jp/kyary/discography/9396",
+          "label": "Warner Music Japan｜日本通常盤A及原曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-41902-5/",
+          "label": "日本コロムビア｜《蠟筆小新》30周年4CD原曲曲位",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=592025608&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=592025608&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=592025608&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=593338427&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=593338427&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=593338427&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=581768413&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=581768413&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=581768413&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=660107804&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=660107804&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=660107804&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1103995070&country=hk&entity=song&limit=200",
+          "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1103995070&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1103995070&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=6776130245&country=tw&entity=song&limit=200",
+          "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=6776130245&country=jp&entity=song&limit=200",
+          "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://kyary.asobisystem.com/news/detail/81807",
+          "label": "きゃりーぱみゅぱみゅ官方｜THE FIRST TAKE版本",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.oricon.co.jp/pressrelease/2854945/",
+          "label": "ASOBISYSTEM官方新聞稿｜2026年另錄表演音軌日期、名義和官方本編",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://open.spotify.com/track/3BPnFpAL02Bos8EoTLnO9R",
+          "label": "Spotify｜原演唱者及獨立曲位",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://open.spotify.com/track/1qL3lAvrurNvpif4BiYsTF",
+          "label": "Spotify｜原演唱者及獨立曲位",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://open.spotify.com/track/5c3oGSilU5FX2it4pjNBGM",
+          "label": "Spotify｜原演唱者及獨立曲位",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=dXsTd3xZi5k",
+          "label": "THE FIRST TAKE官方頻道｜2026獨立表演",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.cyclone-graphics.com/works/shinchan/",
+          "label": "サイクロングラフィックス｜片頭製作",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://wmg.jp/kyary/discography/9395",
+          "label": "Warner Music Japan｜初回盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25/ep/917",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.oricon.co.jp/news/2019308/full/",
+          "role": "cross_check",
+          "language": "ja",
+          "label": "ORICON｜單曲名稱及演唱名義",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9397",
+            "https://kyary.asobisystem.com/discography/detail/4777/",
+            "https://www.youtube.com/watch?v=nSCqFvQesb0"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.uta-net.com/song/140147/",
+            "https://wmg.jp/kyary/discography/9396",
+            "https://kyary.asobisystem.com/discography/detail/4777/"
+          ],
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9397"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9397"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9397"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "wpcl-11293"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9397"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9397"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9396"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9396"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "wpcl-11289"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-41902-5/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-41902-5/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "cocx-41902-5"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-592025608"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/592025990"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-592025608"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/592025990"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-592025608"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=592025608&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/592025990"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-593338427"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/593338428"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-593338427"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/593338428"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-593338427"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=593338427&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/593338428"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-581768413"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/581768417"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-581768413"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/581768417"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-581768413"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=581768413&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/581768417"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-660107804"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/660107971"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-660107804"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/660107971"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-660107804"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=660107804&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/660107971"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-hk-1103995070"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=hk&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/hk/song/1103995602"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-1103995070"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/1103995602"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1103995070"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1103995070&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1103995602"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=6776130245&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-first-take"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=6776130245&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-first-take"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=6776130245&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-tw-6776130245"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=6776130245&country=tw&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/tw/song/6776130612"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=6776130245&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-first-take"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=6776130245&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-6776130245"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=6776130245&country=jp&entity=song&limit=200"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/6776130612"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://kyary.asobisystem.com/news/detail/81807",
+            "https://www.oricon.co.jp/pressrelease/2854945/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "crayon-shin-chan-op-5-song-first-take"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/3BPnFpAL02Bos8EoTLnO9R"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://open.spotify.com/track/3BPnFpAL02Bos8EoTLnO9R"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1qL3lAvrurNvpif4BiYsTF"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://open.spotify.com/track/1qL3lAvrurNvpif4BiYsTF"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/5c3oGSilU5FX2it4pjNBGM"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://open.spotify.com/track/5c3oGSilU5FX2it4pjNBGM"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/discography/9395"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "wpcl-11288"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.cyclone-graphics.com/works/shinchan/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-24?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-26?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-25/ep/917"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-5"
+        },
+        {
+          "target": "song",
+          "targetId": "crayon-shin-chan-op-5-song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.cyclone-graphics.com/works/shinchan/",
+            "https://www.oricon.co.jp/news/2019308/full/"
+          ],
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-op-5-song-vocal",
+          "title": "キミに100パーセント",
+          "kind": "vocal",
+          "format": "full"
+        },
+        {
+          "id": "crayon-shin-chan-op-5-song-tv",
+          "title": "キミに100パーセント（アニメヴァージョン）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "crayon-shin-chan-op-5-song-first-take",
+          "title": "キミに100パーセント - From THE FIRST TAKE",
+          "kind": "live",
+          "format": "full"
+        }
+      ],
+      "releases": [
+        {
+          "id": "wpcl-11293",
+          "title": "キミに100パーセント / ふりそでーしょん",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "日本《蠟筆小新》通常盤B",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            },
+            {
+              "title": "キミに100パーセント（アニメヴァージョン）",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-tv"
+            }
+          ],
+          "catalogNumber": "WPCL-11293"
+        },
+        {
+          "id": "wpcl-11289",
+          "title": "キミに100パーセント / ふりそでーしょん",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "日本通常盤A",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ],
+          "catalogNumber": "WPCL-11289"
+        },
+        {
+          "id": "cocx-41902-5",
+          "title": "プリッと！こんぷりーと クレヨンしんちゃん30周年記念テーマソング集",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-11-30",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 15,
+              "disc": 2,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ],
+          "catalogNumber": "COCX-41902-5"
+        },
+        {
+          "id": "apple-hk-592025608",
+          "title": "キミに100パーセント - Single",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-592025608",
+          "title": "キミに100パーセント - Single",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-592025608",
+          "title": "キミに100パーセント - Single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-593338427",
+          "title": "Kimini 100 Percent / Furisodeshon - Single",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "Kimini 100 Percent",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-593338427",
+          "title": "Kimini 100 Percent / Furisodeshon - Single",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "Kimini 100 Percent",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-593338427",
+          "title": "Kimini 100 Percent / Furisodeshon - Single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-581768413",
+          "title": "Kimini 100 Percent (Anime Version) - Single",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2012-12-07",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "Kimini 100 Percent (Anime Version)",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-tv"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-581768413",
+          "title": "Kimini 100 Percent (Anime Version) - Single",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2012-12-07",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "Kimini 100 Percent (Anime Version)",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-tv"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-581768413",
+          "title": "Kimini 100 Percent (Anime Version) - Single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2012-12-07",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント(アニメヴァージョン)",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-tv"
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-660107804",
+          "title": "Nanda Collection",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2013-06-26",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "Kimini 100 Percent",
+              "position": 3,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-660107804",
+          "title": "Nanda Collection",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2013-06-26",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "Kimini 100 Percent",
+              "position": 3,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-660107804",
+          "title": "Nanda Collection",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2013-06-26",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 3,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1103995070",
+          "title": "KPP BEST",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2016-05-25",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 8,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1103995070",
+          "title": "KPP BEST",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2016-05-25",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 8,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1103995070",
+          "title": "KPP BEST",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2016-05-25",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "position": 8,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-6776130245",
+          "title": "キミに100パーセント - From THE FIRST TAKE - Single",
+          "artistDisplayName": "Kyary Pamyu Pamyu",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2026-06-12",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント - From THE FIRST TAKE",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-first-take"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-6776130245",
+          "title": "キミに100パーセント - From THE FIRST TAKE - Single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2026-06-12",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "キミに100パーセント - From THE FIRST TAKE",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-first-take"
+            }
+          ]
+        },
+        {
+          "id": "wpcl-11288",
+          "title": "キミに100パーセント / ふりそでーしょん",
+          "type": "single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "region": "JP",
+          "edition": "初回限定盤",
+          "tracks": [
+            {
+              "title": "キミに100パーセント",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-op-5-song-vocal"
+            }
+          ],
+          "catalogNumber": "WPCL-11288",
+          "date": {
+            "value": "2013-01-30",
+            "precision": "day"
+          }
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/592025990",
+          "label": "香港｜キミに100パーセント",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-hk-592025608",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/592025990",
+          "label": "台灣｜キミに100パーセント",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-tw-592025608",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/592025990",
+          "label": "日本｜キミに100パーセント",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-jp-592025608",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/593338428",
+          "label": "香港｜Kimini 100 Percent",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-hk-593338427",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/593338428",
+          "label": "台灣｜Kimini 100 Percent",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-tw-593338427",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/593338428",
+          "label": "日本｜キミに100パーセント",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-jp-593338427",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/581768417",
+          "label": "香港｜Kimini 100 Percent (Anime Version)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-tv",
+          "releaseId": "apple-hk-581768413",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/581768417",
+          "label": "台灣｜Kimini 100 Percent (Anime Version)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-tv",
+          "releaseId": "apple-tw-581768413",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/581768417",
+          "label": "日本｜キミに100パーセント(アニメヴァージョン)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-tv",
+          "releaseId": "apple-jp-581768413",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/660107971",
+          "label": "香港｜Kimini 100 Percent",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-hk-660107804",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/660107971",
+          "label": "台灣｜Kimini 100 Percent",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-tw-660107804",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/660107971",
+          "label": "日本｜キミに100パーセント",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-jp-660107804",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1103995602",
+          "label": "香港｜キミに100パーセント",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-hk-1103995070",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1103995602",
+          "label": "台灣｜キミに100パーセント",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-tw-1103995070",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1103995602",
+          "label": "日本｜キミに100パーセント",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "releaseId": "apple-jp-1103995070",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/6776130612",
+          "label": "台灣｜キミに100パーセント - From THE FIRST TAKE",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-first-take",
+          "releaseId": "apple-tw-6776130245",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6776130612",
+          "label": "日本｜キミに100パーセント - From THE FIRST TAKE",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-first-take",
+          "releaseId": "apple-jp-6776130245",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/3BPnFpAL02Bos8EoTLnO9R",
+          "label": "Spotify｜キミに100パーセント",
+          "region": "UNKNOWN",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-vocal",
+          "availability": "unknown",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1qL3lAvrurNvpif4BiYsTF",
+          "label": "Spotify｜キミに100パーセント",
+          "region": "UNKNOWN",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-tv",
+          "availability": "unknown",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/5c3oGSilU5FX2it4pjNBGM",
+          "label": "Spotify｜キミに100パーセント",
+          "region": "UNKNOWN",
+          "linkType": "direct_track",
+          "recordingId": "crayon-shin-chan-op-5-song-first-take",
+          "availability": "unknown",
+          "verifiedAt": "2026-11-20"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "曲目及商品版本沿用相同演唱名義的片頭歌曲。片尾長度是否與片頭一致待核。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-ed-6",
+      "songId": "crayon-shin-chan-ed-6-song",
+      "type": "ED",
+      "sequence": 6,
+      "titleJa": "友よ ～ この先もずっと･･･",
+      "artistDisplayName": "ケツメイシ",
+      "seasonIds": [
+        "2016-winter",
+        "2016-spring"
+      ],
+      "usageLabel": "2016 年 3 月 11 日第 889 回起，至 5 月 27 日第 896 回電影宣傳片尾。2 月 26 日第 888 回的轉錄亦列本曲，早於歌手公告的常規起日，待原播確認。",
+      "credits": [
+        {
+          "name": "ケツメイシ",
+          "role": "vocals"
+        },
+        {
+          "name": "ケツメイシ",
+          "role": "lyrics"
+        },
+        {
+          "name": "ケツメイシ",
+          "role": "composition"
+        },
+        {
+          "name": "田尻知之(not native)",
+          "role": "composition"
+        },
+        {
+          "name": "本澤尚之",
+          "role": "composition"
+        },
+        {
+          "name": "田尻知之",
+          "role": "arrangement"
+        },
+        {
+          "name": "本澤尚之",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.ketsume.com/news/detail.html?id=415&p=49",
+          "label": "ケツメイシ｜特別篇片頭、常規片尾、單曲版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-41902-5/",
+          "label": "日本コロムビア｜30 周年主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/205232/",
+          "label": "歌ネット｜演唱及創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/888",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1164367042",
+          "label": "Apple Music HK｜香港｜KETSUNOPOLIS 10｜第 12 曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1164367042",
+          "label": "Apple Music JP｜日本｜KETSUNOPOLIS 10｜第 12 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC",
+          "label": "Spotify GLOBAL｜友よ ～ この先もずっと･･･",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IV7usfiEbms",
+          "label": "ケツメイシ｜友よ ～ この先もずっと･･･｜MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49",
+            "https://columbia.jp/prod-info/COCX-41902-5/",
+            "https://www.uta-net.com/song/205232/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-24?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/888"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-6"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49",
+            "https://www.uta-net.com/song/205232/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-6-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-6-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-83540-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-83541"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-41902-5/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-41902-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1164367042"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1164367042"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1164367042"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1164367042"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=IV7usfiEbms"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "IV7usfiEbms"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1164367042",
+          "label": "香港｜KETSUNOPOLIS 10｜第 12 曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1164367042",
+          "label": "日本｜KETSUNOPOLIS 10｜第 12 曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC",
+          "label": "友よ ～ この先もずっと･･･",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-ed-6-song-single",
+          "title": "友よ ～ この先もずっと･･･",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "crayon-shin-chan-ed-6-song-instrumental",
+          "title": "友よ ～ この先もずっと･･･　カラオケ",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-83540-b",
+          "title": "友よ ～ この先もずっと･･･",
+          "type": "single",
+          "artistDisplayName": "ケツメイシ",
+          "region": "JP",
+          "edition": "CD＋DVD",
+          "tracks": [
+            {
+              "title": "友よ ～ この先もずっと･･･",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-6-song-single"
+            },
+            {
+              "title": "友よ ～ この先もずっと･･･　カラオケ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "crayon-shin-chan-ed-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-83540/B",
+          "date": {
+            "value": "2016-04-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-83541",
+          "title": "友よ ～ この先もずっと･･･",
+          "type": "single",
+          "artistDisplayName": "ケツメイシ",
+          "region": "JP",
+          "edition": "CD",
+          "tracks": [
+            {
+              "title": "友よ ～ この先もずっと･･･",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-6-song-single"
+            },
+            {
+              "title": "友よ ～ この先もずっと･･･　カラオケ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "crayon-shin-chan-ed-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-83541",
+          "date": {
+            "value": "2016-04-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-41902-5",
+          "title": "プリッと！こんぷりーと クレヨンしんちゃん30周年記念テーマソング集",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-11-30",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "友よ 〜 この先もずっと・・・",
+              "disc": 4,
+              "position": 9
+            }
+          ],
+          "catalogNumber": "COCX-41902-5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "第 888 回為轉錄與預告時序差異，未據以提前常規起點。",
+          "resumeWhen": "取得 2016 年 2 月 26 日日本原播、片尾曲表或電視台說明時，核對先行片尾及實際版本。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-op-6",
+      "songId": "crayon-shin-chan-ed-6-song",
+      "type": "OP",
+      "sequence": 6,
+      "titleJa": "友よ ～ この先もずっと･･･",
+      "artistDisplayName": "ケツメイシ",
+      "seasonIds": [
+        "2016-winter"
+      ],
+      "usageLabel": "2016 年 3 月 4 日 19:00 特別篇使用電影歌曲作片頭。歌手公告註明部分地區未播出。",
+      "credits": [
+        {
+          "name": "ケツメイシ",
+          "role": "vocals"
+        },
+        {
+          "name": "ケツメイシ",
+          "role": "lyrics"
+        },
+        {
+          "name": "ケツメイシ",
+          "role": "composition"
+        },
+        {
+          "name": "田尻知之(not native)",
+          "role": "composition"
+        },
+        {
+          "name": "本澤尚之",
+          "role": "composition"
+        },
+        {
+          "name": "田尻知之",
+          "role": "arrangement"
+        },
+        {
+          "name": "本澤尚之",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.ketsume.com/news/detail.html?id=415&p=49",
+          "label": "ケツメイシ｜特別篇片頭、常規片尾、單曲版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-41902-5/",
+          "label": "日本コロムビア｜30 周年主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/205232/",
+          "label": "歌ネット｜演唱及創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/888",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1164367042",
+          "label": "Apple Music HK｜香港｜KETSUNOPOLIS 10｜第 12 曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1164367042",
+          "label": "Apple Music JP｜日本｜KETSUNOPOLIS 10｜第 12 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC",
+          "label": "Spotify GLOBAL｜友よ ～ この先もずっと･･･",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=IV7usfiEbms",
+          "label": "ケツメイシ｜友よ ～ この先もずっと･･･｜MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/91/time",
+          "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49",
+            "https://columbia.jp/prod-info/COCX-41902-5/",
+            "https://www.uta-net.com/song/205232/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-6-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49",
+            "https://www.uta-net.com/song/205232/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-6-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-6-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-83540-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "avcd-83541"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-41902-5/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-41902-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1164367042"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1164367042"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1164367042"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1164367042"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ketsume.com/news/detail.html?id=415&p=49",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://cal.syoboi.jp/tid/91/time"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-op-6"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=IV7usfiEbms"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "IV7usfiEbms"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1164367042",
+          "label": "香港｜KETSUNOPOLIS 10｜第 12 曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1164367042",
+          "label": "日本｜KETSUNOPOLIS 10｜第 12 曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/3A0VFRUxhqpJeOxo0rklqC",
+          "label": "友よ ～ この先もずっと･･･",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-ed-6-song-single",
+          "title": "友よ ～ この先もずっと･･･",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "crayon-shin-chan-ed-6-song-instrumental",
+          "title": "友よ ～ この先もずっと･･･　カラオケ",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "avcd-83540-b",
+          "title": "友よ ～ この先もずっと･･･",
+          "type": "single",
+          "artistDisplayName": "ケツメイシ",
+          "region": "JP",
+          "edition": "CD＋DVD",
+          "tracks": [
+            {
+              "title": "友よ ～ この先もずっと･･･",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-6-song-single"
+            },
+            {
+              "title": "友よ ～ この先もずっと･･･　カラオケ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "crayon-shin-chan-ed-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-83540/B",
+          "date": {
+            "value": "2016-04-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "avcd-83541",
+          "title": "友よ ～ この先もずっと･･･",
+          "type": "single",
+          "artistDisplayName": "ケツメイシ",
+          "region": "JP",
+          "edition": "CD",
+          "tracks": [
+            {
+              "title": "友よ ～ この先もずっと･･･",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-6-song-single"
+            },
+            {
+              "title": "友よ ～ この先もずっと･･･　カラオケ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "crayon-shin-chan-ed-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "AVCD-83541",
+          "date": {
+            "value": "2016-04-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-41902-5",
+          "title": "プリッと！こんぷりーと クレヨンしんちゃん30周年記念テーマソング集",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-11-30",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "友よ 〜 この先もずっと・・・",
+              "disc": 4,
+              "position": 9
+            }
+          ],
+          "catalogNumber": "COCX-41902-5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "部分地區播出有別，DVD 中的舞蹈版不當作節目音源。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-ed-7",
+      "songId": "crayon-shin-chan-ed-7-song",
+      "type": "ED",
+      "sequence": 7,
+      "titleJa": "ロードムービー",
+      "artistDisplayName": "高橋優",
+      "seasonIds": [
+        "2017-winter",
+        "2017-spring"
+      ],
+      "usageLabel": "2017 年 2 月 3 日第 921 回至第 931 回電影宣傳片尾。3 月 3 日特別篇的使用位置另核。",
+      "credits": [
+        {
+          "name": "高橋優",
+          "role": "vocals"
+        },
+        {
+          "name": "高橋優",
+          "role": "lyrics"
+        },
+        {
+          "name": "高橋優",
+          "role": "composition"
+        },
+        {
+          "name": "池窪浩一",
+          "role": "arrangement"
+        },
+        {
+          "name": "高橋優",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://wmg.jp/takahashiyu/news/74807",
+          "label": "Warner Music Japan｜高橋優電視片尾起日及三種發行版別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-41902-5/",
+          "label": "日本コロムビア｜30 周年主題歌集",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/226738/",
+          "label": "歌ネット｜演唱及創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1218863058",
+          "label": "Apple Music HK｜香港｜ロードムービー（單曲版）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1218863058",
+          "label": "Apple Music JP｜日本｜ロードムービー（單曲版）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1437548120",
+          "label": "Apple Music HK｜香港｜STARTING OVER｜第 12 曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1437548120",
+          "label": "Apple Music JP｜日本｜STARTING OVER｜第 12 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eQPQ70pVgFo",
+          "label": "高橋優｜ロードムービー｜クレヨンしんちゃんコラボＭＶ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=m3yizNMZgqw",
+          "label": "高橋優｜ロードムービー｜MV short ver.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/takahashiyu/news/74807",
+            "https://columbia.jp/prod-info/COCX-41902-5/",
+            "https://www.uta-net.com/song/226738/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/takahashiyu/news/74807",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-26?cast=scd"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/takahashiyu/news/74807",
+            "https://www.uta-net.com/song/226738/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1218863058"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1218863058"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1218863058"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1218863058"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1218863058",
+            "https://music.apple.com/jp/song/1218863058"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-ed-7-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1437548120"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1437548120"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1437548120"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1437548120"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/takahashiyu/news/74807"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "wpcl-12609"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/takahashiyu/news/74807"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "wpcl-12608"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/takahashiyu/news/74807"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "wpzl-31280-1"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-41902-5/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-41902-5"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=eQPQ70pVgFo"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "eQPQ70pVgFo"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=m3yizNMZgqw"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "m3yizNMZgqw"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1218863058",
+          "label": "香港｜ロードムービー（單曲版）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "crayon-shin-chan-ed-7-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1218863058",
+          "label": "日本｜ロードムービー（單曲版）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "crayon-shin-chan-ed-7-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1437548120",
+          "label": "香港｜STARTING OVER｜第 12 曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1437548120",
+          "label": "日本｜STARTING OVER｜第 12 曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-ed-7-song-single",
+          "title": "ロードムービー（單曲版）",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "wpcl-12609",
+          "title": "ロードムービー",
+          "type": "single",
+          "artistDisplayName": "高橋優",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "ロードムービー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-7-song-single"
+            }
+          ],
+          "catalogNumber": "WPCL-12609",
+          "date": {
+            "value": "2017-04-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "wpcl-12608",
+          "title": "ロードムービー",
+          "type": "single",
+          "artistDisplayName": "高橋優",
+          "region": "JP",
+          "edition": "クレヨンしんちゃん盤",
+          "tracks": [
+            {
+              "title": "ロードムービー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-7-song-single"
+            }
+          ],
+          "catalogNumber": "WPCL-12608",
+          "date": {
+            "value": "2017-04-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "wpzl-31280-1",
+          "title": "ロードムービー",
+          "type": "single",
+          "artistDisplayName": "高橋優",
+          "region": "JP",
+          "edition": "期間生産限定盤",
+          "tracks": [
+            {
+              "title": "ロードムービー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-7-song-single"
+            }
+          ],
+          "catalogNumber": "WPZL-31280/1",
+          "date": {
+            "value": "2017-04-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-41902-5",
+          "title": "プリッと！こんぷりーと クレヨンしんちゃん30周年記念テーマソング集",
+          "artistDisplayName": "V.A.",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2022-11-30",
+            "precision": "day"
+          },
+          "edition": "日本4CD",
+          "tracks": [
+            {
+              "title": "ロードムービー",
+              "disc": 4,
+              "position": 10
+            }
+          ],
+          "catalogNumber": "COCX-41902-5"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "第 921 回起常規用於片尾。特別編成不套用常規位置。",
+          "resumeWhen": "取得 2017 年 3 月 3 日原播掛字後核對是否改作片頭，再比對電視剪輯與商品音源。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-op-7",
+      "songId": "crayon-shin-chan-op-7-song",
+      "type": "OP",
+      "sequence": 7,
+      "titleJa": "オラはにんきもの 25thMIX",
+      "artistDisplayName": "のはらしんのすけ（矢島晶子）",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "2017 年夏第 938–942 回片頭，8 月 4 日起。25 周年重編版與 1993 年原版分開。",
+      "credits": [
+        {
+          "name": "矢島晶子",
+          "role": "vocals"
+        },
+        {
+          "name": "里乃塚玲央",
+          "role": "lyrics"
+        },
+        {
+          "name": "小杉保夫",
+          "role": "composition"
+        },
+        {
+          "name": "前山田健一",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/news/0019/",
+          "label": "テレビ朝日｜25 周年編曲與演唱",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/938",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/5593/",
+          "label": "歌ネット｜演唱及創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1136169461",
+          "label": "Apple Music JP｜日本｜オラはにんきもの 25thMIX",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xjwNB5MUW-g",
+          "label": "tvasahi｜オラはにんきもの 25thMIX｜ミュージックビデオ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0019/",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938",
+            "https://www.uta-net.com/song/5593/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-op-7-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0019/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-op-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0019/",
+            "https://www.uta-net.com/song/5593/",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0019/",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-op-7-song-mix"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1136169461"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1136169461"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1136169461",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0019/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "shinchan-ora-25th-digital"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=xjwNB5MUW-g"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "xjwNB5MUW-g"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1136169461",
+          "label": "日本｜オラはにんきもの 25thMIX",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "crayon-shin-chan-op-7-song-mix"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-op-7-song-mix",
+          "title": "オラはにんきもの 25thMIX",
+          "kind": "rearrangement",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "shinchan-ora-25th-digital",
+          "title": "オラはにんきもの 25thMIX",
+          "type": "single",
+          "artistDisplayName": "のはらしんのすけ（矢島晶子）",
+          "region": "JP",
+          "edition": "日本配信單曲",
+          "tracks": [
+            {
+              "title": "オラはにんきもの 25thMIX",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-op-7-song-mix"
+            }
+          ],
+          "date": {
+            "value": "2016-08-03",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "配信早於本段 2017 年夏播出。香港目錄未核得同一單曲。",
+          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-5",
+      "songId": "crayon-shin-chan-in-5-song",
+      "type": "IN",
+      "sequence": 5,
+      "titleJa": "ぶりぶりざえもんのえかきうた",
+      "artistDisplayName": "ぶりぶりざえもん（神谷浩史）",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "2017 年 8 月 4 日起第 938–942 回片末繪畫環節。逐話紀錄作節目內用曲，未列為獨立片尾。",
+      "credits": [
+        {
+          "name": "神谷浩史",
+          "role": "vocals"
+        },
+        {
+          "name": "ムトウユージ",
+          "role": "lyrics"
+        },
+        {
+          "name": "上田靖博",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/news/0056/",
+          "label": "テレビ朝日｜8 月 4 日首播繪畫歌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/news/0061/",
+          "label": "テレビ朝日｜神谷浩史演唱、配信",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://kotobank.jp/word/%E3%81%B6%E3%82%8A%E3%81%B6%E3%82%8A%E3%81%96%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E3%81%88%E3%81%8B%E3%81%8D%E3%81%86%E3%81%9F-2878573",
+          "label": "小学館｜歌曲及詞曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/938",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1261712692",
+          "label": "Apple Music JP｜日本｜ぶりぶりざえもんのえかきうた",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0056/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0061/",
+            "https://kotobank.jp/word/%E3%81%B6%E3%82%8A%E3%81%B6%E3%82%8A%E3%81%96%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E3%81%88%E3%81%8B%E3%81%8D%E3%81%86%E3%81%9F-2878573"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-5-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0056/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938",
+            "https://www.mau2.com/anime/crayonsinchan-26?cast=scd"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-5"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0061/",
+            "https://kotobank.jp/word/%E3%81%B6%E3%82%8A%E3%81%B6%E3%82%8A%E3%81%96%E3%81%88%E3%82%82%E3%82%93%E3%81%AE%E3%81%88%E3%81%8B%E3%81%8D%E3%81%86%E3%81%9F-2878573"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0056/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0061/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-5-song-drawing"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1261712692"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1261712692"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1261712692",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0061/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "shinchan-buriburi-drawing-jp"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1261712692",
+          "label": "日本｜ぶりぶりざえもんのえかきうた",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "crayon-shin-chan-in-5-song-drawing"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-in-5-song-drawing",
+          "title": "ぶりぶりざえもんのえかきうた",
+          "kind": "character",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "shinchan-buriburi-drawing-jp",
+          "title": "ぶりぶりざえもんのえかきうた",
+          "type": "single",
+          "artistDisplayName": "ぶりぶりざえもん（神谷浩史）",
+          "region": "JP",
+          "edition": "Apple Music 日本配信版",
+          "tracks": [
+            {
+              "title": "ぶりぶりざえもんのえかきうた",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-in-5-song-drawing"
+            }
+          ],
+          "date": {
+            "value": "2017-08-05",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "朝日電視台配信公告與日本曲目日期分列。",
+          "resumeWhen": "取得單曲編曲資料、合法片末畫面或香港曲目後，比對歌唱剪輯及配信地區。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-6",
+      "songId": "crayon-shin-chan-in-6-song",
+      "type": "IN",
+      "sequence": 6,
+      "titleJa": "うさぎとかめ",
+      "artistDisplayName": "しんのすけ・風間くん・マサオくん・ボーちゃん",
+      "seasonIds": [
+        "2015-fall"
+      ],
+      "usageLabel": "第 876 回劇中童謠。四人演唱與ケンダマゴン演唱分列。",
+      "credits": [
+        {
+          "name": "矢島晶子",
+          "role": "vocals"
+        },
+        {
+          "name": "真柴摩利",
+          "role": "vocals"
+        },
+        {
+          "name": "一龍斎貞友",
+          "role": "vocals"
+        },
+        {
+          "name": "佐藤智恵",
+          "role": "vocals"
+        },
+        {
+          "name": "石原和三郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "納所弁次郎",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/876",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+          "label": "わらべ館｜日本童謡集詞曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876",
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-6"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-6-song-shinchan-scene-6"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-in-6-song-shinchan-scene-6",
+          "title": "うさぎとかめ（しんのすけ・風間くん・マサオくん・ボーちゃん）",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "矢島晶子",
+              "role": "vocals"
+            },
+            {
+              "name": "真柴摩利",
+              "role": "vocals"
+            },
+            {
+              "name": "一龍斎貞友",
+              "role": "vocals"
+            },
+            {
+              "name": "佐藤智恵",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-7",
+      "songId": "crayon-shin-chan-in-6-song",
+      "type": "IN",
+      "sequence": 7,
+      "titleJa": "うさぎとかめ",
+      "artistDisplayName": "ケンダマゴン（山田ふしぎ）",
+      "seasonIds": [
+        "2015-fall"
+      ],
+      "usageLabel": "第 876 回由ケンダマゴン演唱的童謠段落。",
+      "credits": [
+        {
+          "name": "山田ふしぎ",
+          "role": "vocals"
+        },
+        {
+          "name": "石原和三郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "納所弁次郎",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/876",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+          "label": "わらべ館｜日本童謡集詞曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876",
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-7"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-6-song-shinchan-scene-7"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-in-6-song-shinchan-scene-7",
+          "title": "うさぎとかめ（ケンダマゴン（山田ふしぎ））",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "山田ふしぎ",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-8",
+      "songId": "sore-ike-anpanman-in-6-song",
+      "type": "IN",
+      "sequence": 8,
+      "titleJa": "アロハオエ",
+      "artistDisplayName": "しんのすけ（矢島晶子）",
+      "seasonIds": [
+        "2015-fall"
+      ],
+      "usageLabel": "第 876 回劇中改詞演唱。所列詞曲為原作署名。",
+      "credits": [
+        {
+          "name": "矢島晶子",
+          "role": "vocals"
+        },
+        {
+          "name": "Liliʻuokalani",
+          "role": "lyrics"
+        },
+        {
+          "name": "Liliʻuokalani",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/876",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://digitalarchives.hawaii.gov/item/ark%3A70111/0bwc",
+          "label": "Hawaiʻi State Archives｜原曲資料",
+          "role": "first_party",
+          "language": "en",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876",
+            "https://digitalarchives.hawaii.gov/item/ark%3A70111/0bwc"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "sore-ike-anpanman-in-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://digitalarchives.hawaii.gov/item/ark%3A70111/0bwc",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/876"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "sore-ike-anpanman-in-6-song-shinchan-scene-8"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "sore-ike-anpanman-in-6-song-shinchan-scene-8",
+          "title": "アロハオエ（しんのすけ（矢島晶子））",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "矢島晶子",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-9",
+      "songId": "sore-ike-anpanman-in-6-song",
+      "type": "IN",
+      "sequence": 9,
+      "titleJa": "アロハオエ",
+      "artistDisplayName": "しんのすけ・さめ肌竜子・カナヅチお銀・えら呼吸のマリー ほか",
+      "seasonIds": [
+        "2017-summer"
+      ],
+      "usageLabel": "第 938 回劇中改詞合唱。所列詞曲為原作署名，參演人員按逐話記錄，完整名單待核。",
+      "credits": [
+        {
+          "name": "矢島晶子",
+          "role": "vocals"
+        },
+        {
+          "name": "伊倉一恵",
+          "role": "vocals"
+        },
+        {
+          "name": "星野千寿子",
+          "role": "vocals"
+        },
+        {
+          "name": "むたあきこ",
+          "role": "vocals"
+        },
+        {
+          "name": "Liliʻuokalani",
+          "role": "lyrics"
+        },
+        {
+          "name": "Liliʻuokalani",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/938",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://digitalarchives.hawaii.gov/item/ark%3A70111/0bwc",
+          "label": "Hawaiʻi State Archives｜原曲資料",
+          "role": "first_party",
+          "language": "en",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938",
+            "https://digitalarchives.hawaii.gov/item/ark%3A70111/0bwc"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "sore-ike-anpanman-in-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-9"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://digitalarchives.hawaii.gov/item/ark%3A70111/0bwc",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/938"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "sore-ike-anpanman-in-6-song-shinchan-scene-9"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "sore-ike-anpanman-in-6-song-shinchan-scene-9",
+          "title": "アロハオエ（しんのすけ・さめ肌竜子・カナヅチお銀・えら呼吸のマリー ほか）",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "矢島晶子",
+              "role": "vocals"
+            },
+            {
+              "name": "伊倉一恵",
+              "role": "vocals"
+            },
+            {
+              "name": "星野千寿子",
+              "role": "vocals"
+            },
+            {
+              "name": "むたあきこ",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-10",
+      "songId": "chibi-maruko-chan-1995-furusato-song",
+      "type": "IN",
+      "sequence": 10,
+      "titleJa": "故郷",
+      "artistDisplayName": "劇中演唱名義待核",
+      "seasonIds": [
+        "2016-winter"
+      ],
+      "usageLabel": "第 883 回劇中童謠，未確定當回演唱者及實際音源。",
+      "credits": [
+        {
+          "name": "高野辰之",
+          "role": "lyrics"
+        },
+        {
+          "name": "岡野貞一",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/883",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_007.pdf",
+          "label": "文部科学省｜唱歌曲目與詞曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/883",
+            "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_007.pdf"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "chibi-maruko-chan-1995-furusato-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/883"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-10"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.mext.go.jp/component/a_menu/education/micro_detail/__icsFiles/afieldfile/2019/03/18/1387017_007.pdf",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/883"
+          ],
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "arrangement",
+            "recordings"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-11",
+      "songId": "crayon-shin-chan-in-11-song",
+      "type": "IN",
+      "sequence": 11,
+      "titleJa": "北埼玉ブルース",
+      "artistDisplayName": "のはらひろし（藤原啓治，市售版）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "第 909 回劇中用曲。逐話曲表未註演唱，市售角色歌另列，當回音源待核。",
+      "credits": [
+        {
+          "name": "藤原啓治",
+          "role": "vocals"
+        },
+        {
+          "name": "臼井儀人",
+          "role": "lyrics"
+        },
+        {
+          "name": "前田耕一郎",
+          "role": "lyrics"
+        },
+        {
+          "name": "荒川敏行",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://columbia.jp/prod-info/COCX-33076-7/",
+          "label": "日本コロムビア｜角色歌精選雙碟",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.uta-net.com/song/132298/",
+          "label": "歌ネット｜演唱及創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25/ep/909",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1731332143",
+          "label": "Apple Music HK｜香港｜クレヨンしんちゃん｜第 10 曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1657586640",
+          "label": "Apple Music JP｜日本｜クレヨンしんちゃん｜第 10 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-33076-7/",
+            "https://www.uta-net.com/song/132298/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-11-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-25?cast=scd",
+            "https://www.mau2.com/anime/crayonsinchan-25/ep/909"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-11"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-33076-7/",
+            "https://www.uta-net.com/song/132298/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-33076-7/",
+            "https://www.uta-net.com/song/132298/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-11-song-best"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-33076-7/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "cocx-33076-7"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1731332143"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1731332143"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1657586640"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1657586640"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1731332143",
+          "label": "香港｜クレヨンしんちゃん｜第 10 曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1657586640",
+          "label": "日本｜クレヨンしんちゃん｜第 10 曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-in-11-song-best",
+          "title": "北埼玉ブルース（のはらひろし）",
+          "kind": "character",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "cocx-33076-7",
+          "title": "クレヨンしんちゃん キャラクター・ソング・ベスト!",
+          "type": "compilation",
+          "date": {
+            "value": "2005-02-23",
+            "precision": "day"
+          },
+          "artistDisplayName": "V.A.",
+          "edition": "2CD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "北埼玉ブルース",
+              "disc": 1,
+              "position": 10,
+              "recordingId": "crayon-shin-chan-in-11-song-best"
+            }
+          ],
+          "label": "日本コロムビア",
+          "catalogNumber": "COCX-33076～7"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "原唱角色名義以唱片方為準，當話使用音軌未註明。",
+          "resumeWhen": "取得第 909 回播出母帶或曲報時，核對演唱者、編曲及可用的官方影片。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "arrangement",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-12",
+      "songId": "crayon-shin-chan-in-12-song",
+      "type": "IN",
+      "sequence": 12,
+      "titleJa": "ぽんぽこちんたいそう",
+      "artistDisplayName": "体操のお兄さん（水島大宙）",
+      "seasonIds": [
+        "2016-fall"
+      ],
+      "usageLabel": "第 917 回體操角色劇中演唱。",
+      "credits": [
+        {
+          "name": "水島大宙",
+          "role": "vocals"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+          "label": "テレビ朝日｜2016 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-25/ep/917",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-25/ep/917"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-12-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-25/ep/917"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-12"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-25/ep/917"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
+            "https://www.mau2.com/anime/crayonsinchan-25/ep/917"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-12-song-shinchan-scene-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-in-12-song-shinchan-scene-12",
+          "title": "ぽんぽこちんたいそう（体操のお兄さん（水島大宙））",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "水島大宙",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "lyrics",
+            "composition",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-13",
+      "songId": "crayon-shin-chan-in-13-song",
+      "type": "IN",
+      "sequence": 13,
+      "titleJa": "あめふり",
+      "artistDisplayName": "しんのすけ（矢島晶子）",
+      "seasonIds": [
+        "2017-spring"
+      ],
+      "usageLabel": "第 932、934 回劇中改詞演唱。詞曲為原版，兩回唱詞及剪輯另核。",
+      "credits": [
+        {
+          "name": "矢島晶子",
+          "role": "vocals"
+        },
+        {
+          "name": "北原白秋",
+          "role": "lyrics"
+        },
+        {
+          "name": "中山晋平",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/932",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/934",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+          "label": "わらべ館｜日本童謡集詞曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/932",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/934",
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-13-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/932",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/934"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-13"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/932",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/934"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/932",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/934"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-13-song-shinchan-scene-13"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-in-13-song-shinchan-scene-13",
+          "title": "あめふり（しんのすけ（矢島晶子））",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "矢島晶子",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-14",
+      "songId": "mahou-shoujo-ore-in-11-song",
+      "type": "IN",
+      "sequence": 14,
+      "titleJa": "七つの子",
+      "artistDisplayName": "しんのすけ・風間くん・マサオくん・ボーちゃん・よしなが先生",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "第 945 回四名幼稚園生及老師演唱的童謠。",
+      "credits": [
+        {
+          "name": "矢島晶子",
+          "role": "vocals"
+        },
+        {
+          "name": "真柴摩利",
+          "role": "vocals"
+        },
+        {
+          "name": "一龍斎貞友",
+          "role": "vocals"
+        },
+        {
+          "name": "佐藤智恵",
+          "role": "vocals"
+        },
+        {
+          "name": "七緒はるひ",
+          "role": "vocals"
+        },
+        {
+          "name": "野口雨情",
+          "role": "lyrics"
+        },
+        {
+          "name": "本居長世",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/945",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-38904-5/",
+          "label": "日本コロムビア｜童謠收錄資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+          "label": "わらべ館｜日本童謡集詞曲名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945",
+            "https://columbia.jp/prod-info/COCX-38904-5/",
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "mahou-shoujo-ore-in-11-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-14"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-38904-5/",
+            "https://jmapps.ne.jp/warabekan/det.html?data_id=24007",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "mahou-shoujo-ore-in-11-song-shinchan-scene-14"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "mahou-shoujo-ore-in-11-song-shinchan-scene-14",
+          "title": "七つの子（しんのすけ・風間くん・マサオくん・ボーちゃん・よしなが先生）",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "矢島晶子",
+              "role": "vocals"
+            },
+            {
+              "name": "真柴摩利",
+              "role": "vocals"
+            },
+            {
+              "name": "一龍斎貞友",
+              "role": "vocals"
+            },
+            {
+              "name": "佐藤智恵",
+              "role": "vocals"
+            },
+            {
+              "name": "七緒はるひ",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-15",
+      "songId": "crayon-shin-chan-in-15-song",
+      "type": "IN",
+      "sequence": 15,
+      "titleJa": "アヒルの歌",
+      "artistDisplayName": "しんのすけ（矢島晶子）",
+      "seasonIds": [
+        "2017-fall"
+      ],
+      "usageLabel": "第 945 回劇中由しんのすけ自創並演唱。製作人員詞曲署名未核。",
+      "credits": [
+        {
+          "name": "矢島晶子",
+          "role": "vocals"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-12",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+          "label": "テレビ朝日｜2017 年原播日與故事題名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-26/ep/945",
+          "label": "まうまう☆｜逐話演出與歌曲紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-15-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-15"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
+            "https://www.mau2.com/anime/crayonsinchan-26/ep/945"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "crayon-shin-chan-in-15-song-shinchan-scene-15"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-in-15-song-shinchan-scene-15",
+          "title": "アヒルの歌（しんのすけ（矢島晶子））",
+          "kind": "character",
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "矢島晶子",
+              "role": "vocals"
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話資料有劇中演唱，未確認原播掛字及獨立發行。",
+          "resumeWhen": "取得日本原播掛字、節目用曲表或角色歌發行目錄後，逐段核對演唱名義、改詞編曲及正式音源。",
+          "fields": [
+            "recording_format",
+            "official_video",
+            "releases",
+            "platform_links",
+            "lyrics",
+            "composition",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-12"
+        }
+      ]
     }
   ],
-  "titleZhHant": "蠟筆小新"
+  "titleZhHant": "蠟筆小新",
+  "broadcastBySeason": {
+    "2015-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 872–881 回。特別編成另計。"
+    },
+    "2016-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 882–889 回。特別編成另計。"
+    },
+    "2016-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 890–899 回。特別編成另計。"
+    },
+    "2016-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 900–908 回。特別編成另計。"
+    },
+    "2016-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 909–917 回。特別編成另計。"
+    },
+    "2017-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 918–925 回。特別編成另計。"
+    },
+    "2017-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 926–936 回。特別編成另計。"
+    },
+    "2017-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 937–942 回。特別編成另計。"
+    },
+    "2017-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。常規第 943–950 回。特別編成另計。"
+    },
+    "2018-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    },
+    "2018-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    },
+    "2018-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    },
+    "2018-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    },
+    "2019-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    },
+    "2019-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    },
+    "2019-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    }
+  }
 },
   {
     "anilistId": 6149,
@@ -42051,15 +47583,24 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "2018-winter",
       "2018-spring",
       "2018-summer",
-      "2018-fall"
+      "2018-fall",
+      "2015-fall",
+      "2016-winter",
+      "2016-spring",
+      "2016-summer",
+      "2016-fall",
+      "2017-winter",
+      "2017-spring",
+      "2017-summer",
+      "2017-fall"
     ],
     "startDate": "1995-01-08",
     "titleJa": "ちびまる子ちゃん",
     "titleRomaji": "Chibi Maruko-chan (1995)",
     "editorialWeekday": 7,
     "broadcastTimeJst": "18:00",
-    "broadcastLabel": "第2期日本TV：1995/1/8起，富士電視台系週日18:00。第1243話2020/4/26首播後，5/3至6/14改播舊話；第1244話於6/21恢復新作播出，重製舊腳本的十週企劃由此開始。 2018年亦於週日18:00–18:30 JST播出。",
-    "metadataVerifiedAt": "2026-11-20",
+    "broadcastLabel": "第2期日本TV：1995/1/8起，富士電視台系週日18:00。第1243話2020/4/26首播後，5/3至6/14改播舊話；第1244話於6/21恢復新作播出，重製舊腳本的十週企劃由此開始。 2018年亦於週日18:00–18:30 JST播出。 2015 秋至 2017 秋週日 18:00。2015 年 12 月 27 日、2017 年 3 月 19 日及 10 月 1 日另有特別編成。",
+    "metadataVerifiedAt": "2026-12-12",
     "status": "airing",
     "officialSiteUrl": "https://chibimaru.tv/",
     "anilistUrl": "https://anilist.co/anime/6149",
@@ -42070,7 +47611,15 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "https://www.chibimaru.tv/news/entry/2019/006294.html",
       "https://www.chibimaru.tv/about/story/2018/",
       "https://www.nippon-animation.co.jp/nasys/wp-content/uploads/2018/07/180723_2018otanoshiminatsu.pdf",
-      "https://img.tvb.com/ti_img/event/static/programmeconnect2021/pdf/file_path_20250115162846000_61092761.pdf"
+      "https://img.tvb.com/ti_img/event/static/programmeconnect2021/pdf/file_path_20250115162846000_61092761.pdf",
+      "https://www.chibimaru.tv/about/story/2015/",
+      "https://www.chibimaru.tv/about/story/2016/",
+      "https://www.chibimaru.tv/about/story/2017/",
+      "https://www.chibimaru.tv/news/entry/2015/002650.html",
+      "https://www.fujitv.co.jp/muscat/20170214.html",
+      "https://thetv.jp/news/detail/122241/",
+      "https://www.chibimaru.tv/news/entry/2017/003032.html",
+      "https://www.nippon-animation.co.jp/work/1709/"
     ],
     "verifiedAt": "2026-10-19",
     "metadataSources": [
@@ -42164,6 +47713,62 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "role": "localized_cross_check",
         "language": "zh-Hant",
         "verifiedAt": "2026-11-20"
+      },
+      {
+        "url": "https://www.chibimaru.tv/about/story/2015/",
+        "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.chibimaru.tv/about/story/2016/",
+        "label": "ちびまる子ちゃん｜2016 年分話及特別編成",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.chibimaru.tv/about/story/2017/",
+        "label": "ちびまる子ちゃん｜2017 年分話及特別編成",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.chibimaru.tv/news/entry/2015/002650.html",
+        "label": "ちびまる子ちゃん｜25 周年年末特別篇 OP、ED",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.fujitv.co.jp/muscat/20170214.html",
+        "label": "フジテレビ｜2017 年 10 月 1 日特別篇背景歌曲、片尾末次播放",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://thetv.jp/news/detail/122241/",
+        "label": "ザテレビジョン｜劇中音樂與片尾最後播出",
+        "role": "broadcast_cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.chibimaru.tv/news/entry/2017/003032.html",
+        "label": "ちびまる子ちゃん｜連載 30 周年特別篇與常規片頭",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.nippon-animation.co.jp/work/1709/",
+        "label": "日本アニメーション｜製作及開播",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-12"
       }
     ],
     "themes": [
@@ -43486,14 +49091,21 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "titleJa": "おどるポンポコリン",
         "artistDisplayName": "ゴールデンボンバー",
         "seasonIds": [
+          "2016-spring",
+          "2016-summer",
+          "2016-fall",
+          "2017-winter",
+          "2017-spring",
+          "2017-summer",
+          "2017-fall",
           "2019-winter",
           "2018-winter",
           "2018-spring",
           "2018-summer",
           "2018-fall"
         ],
-        "usageLabel": "日本TV第2期：2019冬第1190話（3/31）仍用ゴールデンボンバー版本；4/7起改由ももいろクローバーZ演唱。 2018年常規片頭。夏季新播第1156–1167話（7月1日至9月30日），12月23日一小時特別話同樣使用。",
-        "lastVerifiedAt": "2026-11-20",
+        "usageLabel": "日本TV第2期：2019冬第1190話（3/31）仍用ゴールデンボンバー版本；4/7起改由ももいろクローバーZ演唱。 2018年常規片頭。夏季新播第1156–1167話（7月1日至9月30日），12月23日一小時特別話同樣使用。 2016 年 4 月 10 日第 1047 話起。2016 春第 1047–1058 話、夏第 1059–1070 話、秋第 1071–1083 話。2017 年冬第 1084–1093 話、春第 1094–1106 話、夏第 1107–1118 話、秋第 1119–1131 話為常規編號範圍。無編號特別篇剪接另核。",
+        "lastVerifiedAt": "2026-12-12",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -43501,7 +49113,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "label": "作品官方：ゴールデンボンバー演唱的片頭啟用及詞曲",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-12"
           },
           {
             "url": "https://www.mau2.com/anime/tibimarukochan-28/ep/1190",
@@ -43649,6 +49261,41 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2016/",
+            "label": "ちびまる子ちゃん｜2016 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2017/",
+            "label": "ちびまる子ちゃん｜2017 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://ameblo.jp/sinn-utarou/entry-12860079666.html",
+            "label": "主題歌年表｜演唱版本及使用期間",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/7fVKm1pcGylPfzKqRLyrHg",
+            "label": "Spotify GLOBAL｜おどるポンポコリン（ゴールデンボンバー）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/5B3mOaz4fSfm7cvuz6DwEa",
+            "label": "Spotify GLOBAL｜おどるポンポコリン（オリジナル・カラオケ）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
           }
         ],
         "evidence": [
@@ -44018,6 +49665,44 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "LXKzI6b384M"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2016/002774.html",
+              "https://www.chibimaru.tv/about/story/2016/",
+              "https://www.chibimaru.tv/about/story/2017/",
+              "https://ameblo.jp/sinn-utarou/entry-12860079666.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-op-3"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/7fVKm1pcGylPfzKqRLyrHg"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/7fVKm1pcGylPfzKqRLyrHg"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/5B3mOaz4fSfm7cvuz6DwEa"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/5B3mOaz4fSfm7cvuz6DwEa"
           }
         ],
         "credits": [
@@ -44250,6 +49935,26 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "releaseId": "apple-jp-1166487859",
             "availability": "available",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/7fVKm1pcGylPfzKqRLyrHg",
+            "label": "おどるポンポコリン（ゴールデンボンバー）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-golden-bomber-cd-vocal"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/5B3mOaz4fSfm7cvuz6DwEa",
+            "label": "おどるポンポコリン（オリジナル・カラオケ）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-golden-bomber-karaoke"
           }
         ],
         "followUp": [
@@ -44279,6 +49984,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "titleJa": "すすめナンセンス",
         "artistDisplayName": "PUFFY",
         "seasonIds": [
+          "2017-fall",
           "2019-winter",
           "2019-spring",
           "2019-summer",
@@ -44287,8 +49993,8 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "2018-summer",
           "2018-fall"
         ],
-        "usageLabel": "2019年第2期常規片尾。3/31第1190話及9/29第1216話可核。5/19第1197話改用〈走れ正直者〉，5/26第1198話恢復；10/6起換曲。 2018年常規片尾。夏季新播第1156–1167話（7月1日至9月30日），12月23日一小時特別話同樣使用。9月2日追悼改播的同期收看紀錄也記載PUFFY片尾。",
-        "lastVerifiedAt": "2026-11-20",
+        "usageLabel": "2019年第2期常規片尾。3/31第1190話及9/29第1216話可核。5/19第1197話改用〈走れ正直者〉，5/26第1198話恢復；10/6起換曲。 2018年常規片尾。夏季新播第1156–1167話（7月1日至9月30日），12月23日一小時特別話同樣使用。9月2日追悼改播的同期收看紀錄也記載PUFFY片尾。 2017 年 10 月 8 日第 1119 話開始，該季常規編號至第 1131 話。",
+        "lastVerifiedAt": "2026-12-12",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -44296,7 +50002,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "label": "作品官方：PUFFY常規片尾啟用",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-12"
           },
           {
             "url": "https://www.mau2.com/anime/tibimarukochan-28",
@@ -44500,6 +50206,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2017/",
+            "label": "ちびまる子ちゃん｜2017 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://ameblo.jp/sinn-utarou/entry-12860079666.html",
+            "label": "主題歌年表｜演唱版本及使用期間",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
           }
         ],
         "evidence": [
@@ -45059,6 +50779,19 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "4Ne4-hfiQHQ"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2017/003208.html",
+              "https://www.chibimaru.tv/about/story/2017/",
+              "https://ameblo.jp/sinn-utarou/entry-12860079666.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-4"
           }
         ],
         "credits": [
@@ -50645,6 +56378,4353 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "note": "歌單現有原唱、再錄、ゴールデンボンバー翻唱與伴奏。2018本回僅查到插曲曲名。",
             "resumeWhen": "取得該回合法完整音軌或逐曲使用表後，確認段落、演唱名義與播出編曲。",
             "checkedAt": "2026-11-20"
+          }
+        ]
+      },
+      {
+        "id": "chibi-maruko-chan-1995-op-4",
+        "songId": "chibi-maruko-chan-1995-odoru-ponpokorin-song",
+        "type": "OP",
+        "sequence": 4,
+        "titleJa": "おどるポンポコリン",
+        "artistDisplayName": "E-girls",
+        "seasonIds": [
+          "2015-fall",
+          "2016-winter",
+          "2016-spring"
+        ],
+        "usageLabel": "2015 秋第 1023–1034 話、2016 冬第 1035–1045 話至 4 月 3 日第 1046 話的常規片頭。2015 年 12 月 27 日一小時特別篇改用大原櫻子版。",
+        "credits": [
+          {
+            "name": "E-girls",
+            "role": "vocals"
+          },
+          {
+            "name": "さくらももこ",
+            "role": "lyrics"
+          },
+          {
+            "name": "織田哲郎",
+            "role": "composition"
+          },
+          {
+            "name": "ArmySlick",
+            "role": "arrangement"
+          },
+          {
+            "role": "vocals",
+            "groupName": "E-girls",
+            "name": "Ami"
+          },
+          {
+            "role": "vocals",
+            "groupName": "E-girls",
+            "name": "藤井夏恋"
+          },
+          {
+            "role": "vocals",
+            "groupName": "E-girls",
+            "name": "鷲尾伶菜"
+          },
+          {
+            "role": "vocals",
+            "groupName": "E-girls",
+            "name": "武部柚那"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2014/001348.html",
+            "label": "ちびまる子ちゃん｜E-girls 接唱",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://avexnet.jp/release/1007521",
+            "label": "avex｜E-girls 單曲 CD＋DVD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.cdjapan.co.jp/product/RZCD-59670",
+            "label": "CDJapan｜E-girls 單曲 CD 曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2016/002774.html",
+            "label": "ちびまる子ちゃん｜2016 年片頭更替",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2015/002650.html",
+            "label": "ちびまる子ちゃん｜25 周年年末特別篇 OP、ED",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2015/",
+            "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2016/",
+            "label": "ちびまる子ちゃん｜2016 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://ameblo.jp/sinn-utarou/entry-12860079666.html",
+            "label": "主題歌年表｜演唱版本及使用期間",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.oricon.co.jp/news/2036815/full/",
+            "label": "ORICON｜E-girls 演唱成員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.uta-net.com/song/167655/",
+            "label": "歌ネット｜演唱及創作名單",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/904132735",
+            "label": "Apple Music HK｜香港｜おどるポンポコリン（E-girls 單曲版）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/904132735",
+            "label": "Apple Music JP｜日本｜おどるポンポコリン（E-girls 單曲版）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/5bONEqxORd0jLZqBGpz1pC",
+            "label": "Spotify GLOBAL｜おどるポンポコリン（E-girls 單曲版）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/885320614",
+            "label": "Apple Music HK｜香港｜おどるポンポコリン（TVサイズ）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/885320614",
+            "label": "Apple Music JP｜日本｜おどるポンポコリン（TVサイズ）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/899414828",
+            "label": "Apple Music HK｜香港｜おどるポンポコリン（E-girls 7 月配信版）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/899414828",
+            "label": "Apple Music JP｜日本｜おどるポンポコリン（E-girls 7 月配信版）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/5nOMU0vsTkEdwkb1VAn72p",
+            "label": "Spotify GLOBAL｜E-girls｜Instrumental",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=RZOOabuQc9M",
+            "label": "avex｜E-girls｜おどるポンポコリン",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=1XKVBXhjqjY",
+            "label": "E-girls - Topic｜おどるポンポコリン (TVサイズ)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=kit6852vlvw",
+            "label": "E-girls - Topic｜おどるポンポコリン",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2014/001348.html",
+              "https://avexnet.jp/release/1007521",
+              "https://www.cdjapan.co.jp/product/RZCD-59670"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-odoru-ponpokorin-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2014/001348.html",
+              "https://www.chibimaru.tv/news/entry/2016/002774.html",
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://www.chibimaru.tv/about/story/2015/",
+              "https://www.chibimaru.tv/about/story/2016/",
+              "https://ameblo.jp/sinn-utarou/entry-12860079666.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-op-4"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2014/001348.html",
+              "https://www.oricon.co.jp/news/2036815/full/",
+              "https://www.uta-net.com/song/167655/"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/904132735"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/904132735"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/904132735"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/904132735"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/904132735",
+              "https://music.apple.com/jp/song/904132735"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-single"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/5bONEqxORd0jLZqBGpz1pC"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/5bONEqxORd0jLZqBGpz1pC"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/885320614"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/885320614"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/885320614"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/885320614"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/885320614",
+              "https://music.apple.com/jp/song/885320614"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-tv"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/899414828"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/899414828"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/899414828"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/899414828"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/899414828",
+              "https://music.apple.com/jp/song/899414828"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-july"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://avexnet.jp/release/1007521",
+              "https://www.cdjapan.co.jp/product/RZCD-59670"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-off"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/5nOMU0vsTkEdwkb1VAn72p"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/5nOMU0vsTkEdwkb1VAn72p"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avexnet.jp/release/1007521",
+              "https://www.cdjapan.co.jp/product/RZCD-59670"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "rzcd-59669-b"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avexnet.jp/release/1007521",
+              "https://www.cdjapan.co.jp/product/RZCD-59670"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "rzcd-59670"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=RZOOabuQc9M"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "RZOOabuQc9M"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=1XKVBXhjqjY"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "1XKVBXhjqjY"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=kit6852vlvw"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "kit6852vlvw"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/904132735",
+            "label": "香港｜おどるポンポコリン（E-girls 單曲版）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/904132735",
+            "label": "日本｜おどるポンポコリン（E-girls 單曲版）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-single"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/5bONEqxORd0jLZqBGpz1pC",
+            "label": "おどるポンポコリン（E-girls 單曲版）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/885320614",
+            "label": "香港｜おどるポンポコリン（TVサイズ）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-tv"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/885320614",
+            "label": "日本｜おどるポンポコリン（TVサイズ）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-tv"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/899414828",
+            "label": "香港｜おどるポンポコリン（E-girls 7 月配信版）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-july"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/899414828",
+            "label": "日本｜おどるポンポコリン（E-girls 7 月配信版）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-july"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/5nOMU0vsTkEdwkb1VAn72p",
+            "label": "E-girls｜Instrumental",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-off"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-single",
+            "title": "おどるポンポコリン（E-girls 單曲版）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-tv",
+            "title": "おどるポンポコリン（TVサイズ）",
+            "kind": "vocal",
+            "format": "tv"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-july",
+            "title": "おどるポンポコリン（E-girls 7 月配信版）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-off",
+            "title": "おどるポンポコリン（Instrumental）",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "rzcd-59669-b",
+            "title": "おどるポンポコリン",
+            "type": "single",
+            "artistDisplayName": "E-girls",
+            "region": "JP",
+            "edition": "日本 CD＋DVD",
+            "tracks": [
+              {
+                "title": "おどるポンポコリン",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-single"
+              },
+              {
+                "title": "おどるポンポコリン（Instrumental）",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-off"
+              }
+            ],
+            "catalogNumber": "RZCD-59669/B",
+            "date": {
+              "value": "2014-08-13",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "rzcd-59670",
+            "title": "おどるポンポコリン",
+            "type": "single",
+            "artistDisplayName": "E-girls",
+            "region": "JP",
+            "edition": "日本 CD",
+            "tracks": [
+              {
+                "title": "おどるポンポコリン",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-single"
+              },
+              {
+                "title": "おどるポンポコリン（Instrumental）",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-e-girls-off"
+              }
+            ],
+            "catalogNumber": "RZCD-59670",
+            "date": {
+              "value": "2014-08-13",
+              "precision": "day"
+            }
+          }
+        ],
+        "followUp": [
+          {
+            "note": "香港目錄的 7 月配信版與 8 月單曲版分別約 3:26、3:21。另列 1:26 電視尺寸，未判定每一話的實際剪輯。",
+            "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "chibi-maruko-chan-1995-op-5",
+        "songId": "chibi-maruko-chan-1995-odoru-ponpokorin-song",
+        "type": "OP",
+        "sequence": 5,
+        "titleJa": "おどるポンポコリン",
+        "artistDisplayName": "大原櫻子",
+        "seasonIds": [
+          "2015-fall"
+        ],
+        "usageLabel": "2015 年 12 月 27 日一小時特別篇片頭，採用電影歌曲及當晚限定畫面，トータス松本參與和聲。",
+        "credits": [
+          {
+            "name": "大原櫻子",
+            "role": "vocals"
+          },
+          {
+            "name": "さくらももこ",
+            "role": "lyrics"
+          },
+          {
+            "name": "織田哲郎",
+            "role": "composition"
+          },
+          {
+            "name": "亀田誠治",
+            "role": "arrangement"
+          },
+          {
+            "role": "other",
+            "name": "トータス松本（コーラス）"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2015/002650.html",
+            "label": "ちびまる子ちゃん｜25 周年年末特別篇 OP、ED",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://animeanime.jp/article/2015/11/28/25874.html",
+            "label": "アニメ！アニメ！｜年末特別篇用曲與唱片情節",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2015/",
+            "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.uta-net.com/song/199657/",
+            "label": "歌ネット｜演唱及創作名單",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1065723350",
+            "label": "Apple Music HK｜香港｜おどるポンポコリン（大原櫻子）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1065723350",
+            "label": "Apple Music JP｜日本｜おどるポンポコリン（大原櫻子）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/09TnsucrKhbEU4qQI5dkV0",
+            "label": "Spotify GLOBAL｜おどるポンポコリン（大原櫻子）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/album/1065723342",
+            "label": "Apple Music 日本｜電影專輯及收錄曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://books.rakuten.co.jp/rb/13464313/",
+            "label": "楽天ブックス｜電影原聲碟編號、曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://news.utamap.com/music/161137/",
+            "label": "うたまっぷ｜電影版、鋼琴版收錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=pwjWB6otOPw",
+            "label": "Sakurako Ohara - Topic｜おどるポンポコリン",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://animeanime.jp/article/2015/11/28/25874.html",
+              "https://www.chibimaru.tv/about/story/2015/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-odoru-ponpokorin-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://animeanime.jp/article/2015/11/28/25874.html",
+              "https://www.chibimaru.tv/about/story/2015/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-op-5"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://animeanime.jp/article/2015/11/28/25874.html",
+              "https://www.chibimaru.tv/about/story/2015/",
+              "https://www.uta-net.com/song/199657/"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723350"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1065723350"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1065723350"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1065723350"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723350",
+              "https://music.apple.com/jp/song/1065723350"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-ohara-film"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/09TnsucrKhbEU4qQI5dkV0"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/09TnsucrKhbEU4qQI5dkV0"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/album/1065723342",
+              "https://books.rakuten.co.jp/rb/13464313/",
+              "https://news.utamap.com/music/161137/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-64525"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=pwjWB6otOPw"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "pwjWB6otOPw"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1065723350",
+            "label": "香港｜おどるポンポコリン（大原櫻子）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-ohara-film"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1065723350",
+            "label": "日本｜おどるポンポコリン（大原櫻子）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-ohara-film"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/09TnsucrKhbEU4qQI5dkV0",
+            "label": "おどるポンポコリン（大原櫻子）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-ohara-film"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "chibi-maruko-chan-1995-odoru-ponpokorin-song-ohara-film",
+            "title": "おどるポンポコリン（大原櫻子）",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "vicl-64525",
+            "title": "「映画ちびまる子ちゃん イタリアから来た少年」ミュージックアルバム",
+            "type": "soundtrack",
+            "artistDisplayName": "Various Artists",
+            "region": "JP",
+            "edition": "日本 CD",
+            "tracks": [
+              {
+                "title": "おどるポンポコリン",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-odoru-ponpokorin-song-ohara-film"
+              }
+            ],
+            "catalogNumber": "VICL-64525",
+            "date": {
+              "value": "2015-12-23",
+              "precision": "day"
+            }
+          }
+        ],
+        "followUp": [
+          {
+            "note": "電視用曲與商品版分列。平台只核實曲目與收錄版本。",
+            "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "chibi-maruko-chan-1995-ed-6",
+        "songId": "chibi-maruko-chan-1995-ed-6-song",
+        "type": "ED",
+        "sequence": 6,
+        "titleJa": "キミを忘れないよ",
+        "artistDisplayName": "大原櫻子",
+        "seasonIds": [
+          "2015-fall"
+        ],
+        "usageLabel": "2015 年 12 月 27 日特別篇限定片尾。電影中為插曲，電視節目公告未指明所用剪輯。",
+        "credits": [
+          {
+            "name": "大原櫻子",
+            "role": "vocals"
+          },
+          {
+            "name": "さくらももこ",
+            "role": "lyrics"
+          },
+          {
+            "name": "亀田誠治",
+            "role": "composition"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2015/002650.html",
+            "label": "ちびまる子ちゃん｜25 周年年末特別篇 OP、ED",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://animeanime.jp/article/2015/11/28/25874.html",
+            "label": "アニメ！アニメ！｜年末特別篇用曲與唱片情節",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2015/",
+            "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.uta-net.com/song/195654/",
+            "label": "歌ネット｜演唱及創作名單",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1051172790",
+            "label": "Apple Music HK｜香港｜キミを忘れないよ（單曲版）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1051172790",
+            "label": "Apple Music JP｜日本｜キミを忘れないよ（單曲版）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1051172793",
+            "label": "Apple Music HK｜香港｜キミを忘れないよ（instrumental）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1051172793",
+            "label": "Apple Music JP｜日本｜キミを忘れないよ（instrumental）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.jvcmusic.co.jp/-/Discography/A024769/VICL-37123.html",
+            "label": "Victor｜通常盤 曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.jvcmusic.co.jp/-/Discography/A024769/VIZL-907.html",
+            "label": "Victor｜初回限定盤 A 曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.jvcmusic.co.jp/-/Discography/A024769/VIZL-908.html",
+            "label": "Victor｜初回限定盤 B 曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1120058255",
+            "label": "Apple Music HK｜香港｜《V》第 3 曲",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1120058255",
+            "label": "Apple Music JP｜日本｜《V》第 3 曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/4ClDTyw9XakQONBFENhdar",
+            "label": "Spotify GLOBAL｜《V》第 3 曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1065723351",
+            "label": "Apple Music HK｜香港｜キミを忘れないよ（ムービー・バージョン）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1065723351",
+            "label": "Apple Music JP｜日本｜キミを忘れないよ（ムービー・バージョン）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/5HZrFIY2hHPaRiSlqkeir4",
+            "label": "Spotify GLOBAL｜キミを忘れないよ（ムービー・バージョン）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.uta-net.com/song/199656/",
+            "label": "歌ネット｜演唱及創作名單",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/album/1065723342",
+            "label": "Apple Music 日本｜電影專輯及收錄曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1065723482",
+            "label": "Apple Music HK｜香港｜キミを忘れないよ（インストゥルメンタル）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1065723482",
+            "label": "Apple Music JP｜日本｜キミを忘れないよ（インストゥルメンタル）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1065723501",
+            "label": "Apple Music HK｜香港｜キミを忘れないよ（ピアノ・インストゥルメンタル）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1065723501",
+            "label": "Apple Music JP｜日本｜キミを忘れないよ（ピアノ・インストゥルメンタル）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1065723506",
+            "label": "Apple Music HK｜香港｜キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1065723506",
+            "label": "Apple Music JP｜日本｜キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/1ytXIST6wURChzfwx5nYHK",
+            "label": "Spotify GLOBAL｜キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://books.rakuten.co.jp/rb/13464313/",
+            "label": "楽天ブックス｜電影原聲碟編號、曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://news.utamap.com/music/161137/",
+            "label": "うたまっぷ｜電影版、鋼琴版收錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=iMAz3BK63bQ",
+            "label": "大原櫻子｜キミを忘れないよ｜Official Music Video",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=ZLJRiSCgljg",
+            "label": "大原櫻子｜キミを忘れないよ｜Music Video Short ver.",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=TxCxsNMU1Aw",
+            "label": "Sakurako Ohara - Topic｜キミを忘れないよ｜ムービー・バージョン",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=da1V5DVDWnE",
+            "label": "大原櫻子｜キミを忘れないよ｜ムービー・バージョン Music Video Short",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://animeanime.jp/article/2015/11/28/25874.html",
+              "https://www.chibimaru.tv/about/story/2015/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://animeanime.jp/article/2015/11/28/25874.html",
+              "https://www.chibimaru.tv/about/story/2015/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://www.uta-net.com/song/195654/"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1051172790"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1051172790"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1051172790"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1051172790"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1051172790",
+              "https://music.apple.com/jp/song/1051172790"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song-single"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1051172793"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1051172793"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1051172793"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1051172793"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1051172793",
+              "https://music.apple.com/jp/song/1051172793"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A024769/VICL-37123.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-37123"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A024769/VIZL-907.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vizl-907"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A024769/VIZL-908.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vizl-908"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1120058255"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1120058255"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1120058255"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1120058255"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/4ClDTyw9XakQONBFENhdar"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/4ClDTyw9XakQONBFENhdar"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723351"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1065723351"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1065723351"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1065723351"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723351",
+              "https://music.apple.com/jp/song/1065723351"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song-movie"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/5HZrFIY2hHPaRiSlqkeir4"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/5HZrFIY2hHPaRiSlqkeir4"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.uta-net.com/song/199656/",
+              "https://music.apple.com/jp/album/1065723342"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song-movie"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723482"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1065723482"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1065723482"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1065723482"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723482",
+              "https://music.apple.com/jp/song/1065723482"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song-ost-inst"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723501"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1065723501"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1065723501"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1065723501"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723501",
+              "https://music.apple.com/jp/song/1065723501"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song-ost-piano"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723506"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1065723506"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1065723506"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1065723506"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1065723506",
+              "https://music.apple.com/jp/song/1065723506"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-6-song-acoustic"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/1ytXIST6wURChzfwx5nYHK"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/1ytXIST6wURChzfwx5nYHK"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/album/1065723342",
+              "https://books.rakuten.co.jp/rb/13464313/",
+              "https://news.utamap.com/music/161137/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-64525"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=iMAz3BK63bQ"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "iMAz3BK63bQ"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=ZLJRiSCgljg"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "ZLJRiSCgljg"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=TxCxsNMU1Aw"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "TxCxsNMU1Aw"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=da1V5DVDWnE"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "da1V5DVDWnE"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1051172790",
+            "label": "香港｜キミを忘れないよ（單曲版）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1051172790",
+            "label": "日本｜キミを忘れないよ（單曲版）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1051172793",
+            "label": "香港｜キミを忘れないよ（instrumental）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1051172793",
+            "label": "日本｜キミを忘れないよ（instrumental）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1120058255",
+            "label": "香港｜《V》第 3 曲",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1120058255",
+            "label": "日本｜《V》第 3 曲",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/4ClDTyw9XakQONBFENhdar",
+            "label": "《V》第 3 曲",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1065723351",
+            "label": "香港｜キミを忘れないよ（ムービー・バージョン）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-movie"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1065723351",
+            "label": "日本｜キミを忘れないよ（ムービー・バージョン）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-movie"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/5HZrFIY2hHPaRiSlqkeir4",
+            "label": "キミを忘れないよ（ムービー・バージョン）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-movie"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1065723482",
+            "label": "香港｜キミを忘れないよ（インストゥルメンタル）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-ost-inst"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1065723482",
+            "label": "日本｜キミを忘れないよ（インストゥルメンタル）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-ost-inst"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1065723501",
+            "label": "香港｜キミを忘れないよ（ピアノ・インストゥルメンタル）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-ost-piano"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1065723501",
+            "label": "日本｜キミを忘れないよ（ピアノ・インストゥルメンタル）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-ost-piano"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1065723506",
+            "label": "香港｜キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-acoustic"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1065723506",
+            "label": "日本｜キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-acoustic"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/1ytXIST6wURChzfwx5nYHK",
+            "label": "キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-6-song-acoustic"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "chibi-maruko-chan-1995-ed-6-song-single",
+            "title": "キミを忘れないよ（單曲版）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-ed-6-song-instrumental",
+            "title": "キミを忘れないよ（instrumental）",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-ed-6-song-movie",
+            "title": "キミを忘れないよ（ムービー・バージョン）",
+            "kind": "vocal",
+            "format": "unknown",
+            "credits": [
+              {
+                "name": "大原櫻子",
+                "role": "vocals"
+              },
+              {
+                "name": "亀田誠治",
+                "role": "arrangement"
+              },
+              {
+                "name": "小名川高弘",
+                "role": "arrangement"
+              }
+            ]
+          },
+          {
+            "id": "chibi-maruko-chan-1995-ed-6-song-ost-inst",
+            "title": "キミを忘れないよ（インストゥルメンタル）",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-ed-6-song-ost-piano",
+            "title": "キミを忘れないよ（ピアノ・インストゥルメンタル）",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-ed-6-song-acoustic",
+            "title": "キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "vicl-37123",
+            "title": "キミを忘れないよ",
+            "type": "single",
+            "artistDisplayName": "大原櫻子",
+            "region": "JP",
+            "edition": "通常盤",
+            "tracks": [
+              {
+                "title": "キミを忘れないよ",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-single"
+              },
+              {
+                "title": "キミを忘れないよ（instrumental）",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-instrumental"
+              }
+            ],
+            "catalogNumber": "VICL-37123",
+            "date": {
+              "value": "2015-11-04",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "vizl-907",
+            "title": "キミを忘れないよ",
+            "type": "single",
+            "artistDisplayName": "大原櫻子",
+            "region": "JP",
+            "edition": "初回限定盤 A",
+            "tracks": [
+              {
+                "title": "キミを忘れないよ",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-single"
+              },
+              {
+                "title": "キミを忘れないよ（instrumental）",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-instrumental"
+              }
+            ],
+            "catalogNumber": "VIZL-907",
+            "date": {
+              "value": "2015-11-04",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "vizl-908",
+            "title": "キミを忘れないよ",
+            "type": "single",
+            "artistDisplayName": "大原櫻子",
+            "region": "JP",
+            "edition": "初回限定盤 B",
+            "tracks": [
+              {
+                "title": "キミを忘れないよ",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-single"
+              },
+              {
+                "title": "キミを忘れないよ（instrumental）",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-instrumental"
+              }
+            ],
+            "catalogNumber": "VIZL-908",
+            "date": {
+              "value": "2015-11-04",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "vicl-64525",
+            "title": "「映画ちびまる子ちゃん イタリアから来た少年」ミュージックアルバム",
+            "type": "soundtrack",
+            "artistDisplayName": "Various Artists",
+            "region": "JP",
+            "edition": "日本 CD",
+            "tracks": [
+              {
+                "title": "キミを忘れないよ（ムービー・バージョン）",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-movie"
+              },
+              {
+                "title": "キミを忘れないよ（インストゥルメンタル）",
+                "disc": 1,
+                "position": 21,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-ost-inst"
+              },
+              {
+                "title": "キミを忘れないよ（ピアノ・インストゥルメンタル）",
+                "disc": 1,
+                "position": 32,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-ost-piano"
+              },
+              {
+                "title": "キミを忘れないよ（ピアノ・アコースティック・バージョン）",
+                "disc": 1,
+                "position": 33,
+                "recordingId": "chibi-maruko-chan-1995-ed-6-song-acoustic"
+              }
+            ],
+            "catalogNumber": "VICL-64525",
+            "date": {
+              "value": "2015-12-23",
+              "precision": "day"
+            }
+          }
+        ],
+        "followUp": [
+          {
+            "note": "電影盤第 2 曲編曲署名僅適用於該錄音。第 21、32 曲是中村暢之名下的器樂版，與單曲伴奏分列。",
+            "resumeWhen": "取得當晚原播片尾掛字及唱片內頁時，核對所用版本、編曲和未列地區曲位。",
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "arrangement"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "chibi-maruko-chan-1995-in-10",
+        "songId": "chibi-maruko-chan-1995-namida-no-misao-song",
+        "type": "IN",
+        "sequence": 10,
+        "titleJa": "なみだの操",
+        "artistDisplayName": "殿さまキングス",
+        "seasonIds": [
+          "2015-fall"
+        ],
+        "usageLabel": "2015 年 12 月 27 日〈まる子、おフロで歌を歌う〉。節目介紹記載友蔵買來這首歌的唱片並與まる子一起聆聽，另有まる子及ヒロシ唱歌情節。",
+        "credits": [
+          {
+            "name": "殿さまキングス",
+            "role": "vocals"
+          },
+          {
+            "name": "千家和也",
+            "role": "lyrics"
+          },
+          {
+            "name": "彩木雅夫",
+            "role": "composition"
+          },
+          {
+            "name": "藤田はじめ",
+            "role": "arrangement"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.jvcmusic.co.jp/-/Discography/A000110/VICL-70210.html",
+            "label": "Victor｜殿さまキングス 精選輯",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://animeanime.jp/article/2015/11/28/25874.html",
+            "label": "アニメ！アニメ！｜年末特別篇用曲與唱片情節",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2015/002650.html",
+            "label": "ちびまる子ちゃん｜25 周年年末特別篇 OP、ED",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2015/",
+            "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.uta-net.com/song/3470/",
+            "label": "歌ネット｜演唱及創作名單",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.jvcmusic.co.jp/-/Discography/A000110/VEATP-39990.html",
+            "label": "Victor Entertainment｜原唱第2曲及原伴奏第21曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://open.spotify.com/intl-ja/track/3E9URR1axnQAzT5F5qB0bY",
+            "label": "Spotify｜殿さまキングス原唱精選曲目",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1631775618&country=hk&entity=song&limit=200",
+            "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1631775618&country=tw&entity=song&limit=200",
+            "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1631775618&country=jp&entity=song&limit=200",
+            "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1080524469&country=hk&entity=song&limit=200",
+            "label": "Apple Music 香港｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1080524469&country=tw&entity=song&limit=200",
+            "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1080524469&country=jp&entity=song&limit=200",
+            "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VICL-70210.html",
+              "https://animeanime.jp/article/2015/11/28/25874.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://animeanime.jp/article/2015/11/28/25874.html",
+              "https://www.chibimaru.tv/about/story/2015/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-10"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VICL-70210.html",
+              "https://www.uta-net.com/song/3470/"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VEATP-39990.html"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VEATP-39990.html"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VEATP-39990.html",
+              "https://open.spotify.com/intl-ja/track/3E9URR1axnQAzT5F5qB0bY"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VEATP-39990.html"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VEATP-39990.html"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-hk-1631775618"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/hk/song/1631775620"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-tw-1631775618"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/tw/song/1631775620"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-jp-1631775618"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/jp/song/1631775620"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/hk/song/1631775640"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/tw/song/1631775640"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1631775618&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/jp/song/1631775640"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-hk-1080524469"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=hk&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/hk/song/1080524572"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-tw-1080524469"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/tw/song/1080524572"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "format"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-jp-1080524469"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1080524469&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/jp/song/1080524572"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/intl-ja/track/3E9URR1axnQAzT5F5qB0bY"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://open.spotify.com/intl-ja/track/3E9URR1axnQAzT5F5qB0bY"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.jvcmusic.co.jp/-/Discography/A000110/VICL-70210.html"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-70210"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1631775620",
+            "label": "香港｜Namida no Misao",
+            "region": "HK",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "releaseId": "apple-hk-1631775618",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1631775620",
+            "label": "台灣｜Namida no Misao",
+            "region": "TW",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "releaseId": "apple-tw-1631775618",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1631775620",
+            "label": "日本｜なみだの操",
+            "region": "JP",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "releaseId": "apple-jp-1631775618",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1631775640",
+            "label": "香港｜Namida no Misao (Original Karaoke)",
+            "region": "HK",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke",
+            "releaseId": "apple-hk-1631775618",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1631775640",
+            "label": "台灣｜Namida no Misao (Original Karaoke)",
+            "region": "TW",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke",
+            "releaseId": "apple-tw-1631775618",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1631775640",
+            "label": "日本｜なみだの操(オリジナル・カラオケ)",
+            "region": "JP",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke",
+            "releaseId": "apple-jp-1631775618",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1080524572",
+            "label": "香港｜Namida No Misao",
+            "region": "HK",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "releaseId": "apple-hk-1080524469",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1080524572",
+            "label": "台灣｜Namida No Misao",
+            "region": "TW",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "releaseId": "apple-tw-1080524469",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1080524572",
+            "label": "日本｜なみだの操",
+            "region": "JP",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "releaseId": "apple-jp-1080524469",
+            "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/intl-ja/track/3E9URR1axnQAzT5F5qB0bY",
+            "label": "Spotify｜なみだの操",
+            "region": "UNKNOWN",
+            "linkType": "direct_track",
+            "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "availability": "unknown",
+            "verifiedAt": "2026-11-20"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings",
+            "title": "なみだの操（殿さまキングス原唱）",
+            "kind": "vocal",
+            "format": "full",
+            "credits": [
+              {
+                "role": "vocals",
+                "name": "殿さまキングス"
+              }
+            ]
+          },
+          {
+            "id": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke",
+            "title": "なみだの操（オリジナル・カラオケ）",
+            "kind": "instrumental",
+            "format": "full"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1631775618",
+            "title": "Enka Grand Deluxe Vol. 1 Original Hits \"Namida no Misao\"",
+            "artistDisplayName": "Tonosama Kings",
+            "type": "album",
+            "region": "HK",
+            "date": {
+              "value": "2022-07-13",
+              "precision": "day"
+            },
+            "edition": "香港數位版",
+            "tracks": [
+              {
+                "title": "Namida no Misao",
+                "position": 2,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+              },
+              {
+                "title": "Namida no Misao (Original Karaoke)",
+                "position": 21,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+              }
+            ]
+          },
+          {
+            "id": "apple-tw-1631775618",
+            "title": "Enka Grand Deluxe Vol. 1 Original Hits \"Namida no Misao\"",
+            "artistDisplayName": "Tonosama Kings",
+            "type": "album",
+            "region": "TW",
+            "date": {
+              "value": "2022-07-13",
+              "precision": "day"
+            },
+            "edition": "台灣數位版",
+            "tracks": [
+              {
+                "title": "Namida no Misao",
+                "position": 2,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+              },
+              {
+                "title": "Namida no Misao (Original Karaoke)",
+                "position": 21,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1631775618",
+            "title": "Enka Grand Deluxe Vol. 1 Original Hits \"Namida no Misao\"",
+            "artistDisplayName": "殿さまキングス",
+            "type": "album",
+            "region": "JP",
+            "date": {
+              "value": "2022-07-13",
+              "precision": "day"
+            },
+            "edition": "日本數位版",
+            "tracks": [
+              {
+                "title": "なみだの操",
+                "position": 2,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+              },
+              {
+                "title": "なみだの操(オリジナル・カラオケ)",
+                "position": 21,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-karaoke"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1080524469",
+            "title": "Golden Best Tonosama Kings",
+            "artistDisplayName": "殿さまキングス",
+            "type": "album",
+            "region": "HK",
+            "date": {
+              "value": "2016-02-17",
+              "precision": "day"
+            },
+            "edition": "香港數位版",
+            "tracks": [
+              {
+                "title": "Namida No Misao",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+              }
+            ]
+          },
+          {
+            "id": "apple-tw-1080524469",
+            "title": "Golden Best Tonosama Kings",
+            "artistDisplayName": "殿さまキングス",
+            "type": "album",
+            "region": "TW",
+            "date": {
+              "value": "2016-02-17",
+              "precision": "day"
+            },
+            "edition": "台灣數位版",
+            "tracks": [
+              {
+                "title": "Namida No Misao",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1080524469",
+            "title": "Golden Best Tonosama Kings",
+            "artistDisplayName": "殿さまキングス",
+            "type": "album",
+            "region": "JP",
+            "date": {
+              "value": "2016-02-17",
+              "precision": "day"
+            },
+            "edition": "日本數位版",
+            "tracks": [
+              {
+                "title": "なみだの操",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+              }
+            ]
+          },
+          {
+            "id": "vicl-70210",
+            "title": "ゴールデン☆ベスト 殿さまキングス",
+            "type": "compilation",
+            "artistDisplayName": "殿さまキングス",
+            "region": "JP",
+            "edition": "日本 CD",
+            "tracks": [
+              {
+                "title": "なみだの操",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-namida-no-misao-song-tonosama-kings"
+              }
+            ],
+            "catalogNumber": "VICL-70210",
+            "date": {
+              "value": "2016-02-17",
+              "precision": "day"
+            }
+          }
+        ],
+        "followUp": [
+          {
+            "note": "市售再版與伴奏另附，不等同劇中播放的唱片。",
+            "resumeWhen": "取得原播曲表或唱片特寫後核對唱片版次、角色演唱段落、官方音源與各地可用性。",
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "official_video"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "chibi-maruko-chan-1995-ed-5",
+        "songId": "chibi-maruko-chan-1995-ed-5-song",
+        "type": "ED",
+        "sequence": 5,
+        "titleJa": "100万年の幸せ!!",
+        "artistDisplayName": "桑田佳祐",
+        "seasonIds": [
+          "2015-fall",
+          "2016-winter",
+          "2016-spring",
+          "2016-summer",
+          "2016-fall",
+          "2017-winter",
+          "2017-spring",
+          "2017-summer",
+          "2017-fall"
+        ],
+        "usageLabel": "2015 秋第 1023–1034 話、2016 年第 1035–1083 話、2017 年第 1084–1118 話的常規片尾。2015 年 12 月 27 日特別篇換曲。2017 年 10 月 1 日一小時特別篇最後播出。",
+        "credits": [
+          {
+            "name": "桑田佳祐",
+            "role": "vocals"
+          },
+          {
+            "name": "さくらももこ",
+            "role": "lyrics"
+          },
+          {
+            "name": "桑田佳祐",
+            "role": "composition"
+          },
+          {
+            "name": "桑田佳祐",
+            "role": "arrangement"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.fujitv.co.jp/muscat/20170214.html",
+            "label": "フジテレビ｜2017 年 10 月 1 日特別篇背景歌曲、片尾末次播放",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://thetv.jp/news/detail/122241/",
+            "label": "ザテレビジョン｜劇中音樂與片尾最後播出",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://southernallstars.jp/lyrics/detail/508/",
+            "label": "桑田佳祐｜歌曲創作及收錄",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2015/002650.html",
+            "label": "ちびまる子ちゃん｜25 周年年末特別篇 OP、ED",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://ameblo.jp/sinn-utarou/entry-12860079666.html",
+            "label": "主題歌年表｜演唱版本及使用期間",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2015/",
+            "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2016/",
+            "label": "ちびまる子ちゃん｜2016 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2017/",
+            "label": "ちびまる子ちゃん｜2017 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1083793985",
+            "label": "Apple Music HK｜香港｜100万年の幸せ!!（2012 年專輯）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1083793985",
+            "label": "Apple Music JP｜日本｜100万年の幸せ!!（2012 年專輯）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://open.spotify.com/track/0xSURLXuMZHOFXW4CVp60c",
+            "label": "Spotify GLOBAL｜100万年の幸せ!!（2012 年專輯）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://southernallstars.jp/discography/artist/2/detail/238/",
+            "label": "桑田佳祐｜I LOVE YOU -now & forever-",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1653945882",
+            "label": "Apple Music HK｜香港｜100万年の幸せ!!（2022 Remaster）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1653945882",
+            "label": "Apple Music JP｜日本｜100万年の幸せ!!（2022 Remaster）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Fay3ZhHS1rU",
+            "label": "桑田佳祐｜100万年の幸せ!!（Full ver.）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=BhQWtGagmGk",
+            "label": "桑田佳祐｜100万年の幸せ!!（Short ver.）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.fujitv.co.jp/muscat/20170214.html",
+              "https://thetv.jp/news/detail/122241/",
+              "https://southernallstars.jp/lyrics/detail/508/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-5-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.fujitv.co.jp/muscat/20170214.html",
+              "https://thetv.jp/news/detail/122241/",
+              "https://www.chibimaru.tv/news/entry/2015/002650.html",
+              "https://ameblo.jp/sinn-utarou/entry-12860079666.html",
+              "https://www.chibimaru.tv/about/story/2015/",
+              "https://www.chibimaru.tv/about/story/2016/",
+              "https://www.chibimaru.tv/about/story/2017/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-5"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/lyrics/detail/508/",
+              "https://www.fujitv.co.jp/muscat/20170214.html"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1083793985"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1083793985"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1083793985"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1083793985"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1083793985",
+              "https://music.apple.com/jp/song/1083793985"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-5-song-best"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://open.spotify.com/track/0xSURLXuMZHOFXW4CVp60c"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://open.spotify.com/track/0xSURLXuMZHOFXW4CVp60c"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/discography/artist/2/detail/238/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-64000"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/discography/artist/2/detail/238/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vizl-640"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1653945882"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1653945882"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1653945882"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1653945882"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1653945882",
+              "https://music.apple.com/jp/song/1653945882"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-ed-5-song-remaster"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=Fay3ZhHS1rU"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "Fay3ZhHS1rU"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=BhQWtGagmGk"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "BhQWtGagmGk"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1083793985",
+            "label": "香港｜100万年の幸せ!!（2012 年專輯）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-5-song-best"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1083793985",
+            "label": "日本｜100万年の幸せ!!（2012 年專輯）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-5-song-best"
+          },
+          {
+            "platform": "Spotify",
+            "url": "https://open.spotify.com/track/0xSURLXuMZHOFXW4CVp60c",
+            "label": "100万年の幸せ!!（2012 年專輯）",
+            "region": "GLOBAL",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-5-song-best"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1653945882",
+            "label": "香港｜100万年の幸せ!!（2022 Remaster）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-5-song-remaster"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1653945882",
+            "label": "日本｜100万年の幸せ!!（2022 Remaster）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-ed-5-song-remaster"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "chibi-maruko-chan-1995-ed-5-song-best",
+            "title": "100万年の幸せ!!（2012 年專輯）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-ed-5-song-remaster",
+            "title": "100万年の幸せ!!（2022 Remaster）",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "vicl-64000",
+            "title": "I LOVE YOU -now & forever-",
+            "type": "album",
+            "artistDisplayName": "桑田佳祐",
+            "region": "JP",
+            "edition": "通常盤",
+            "tracks": [
+              {
+                "title": "100万年の幸せ!!",
+                "disc": 2,
+                "position": 13,
+                "recordingId": "chibi-maruko-chan-1995-ed-5-song-best"
+              }
+            ],
+            "catalogNumber": "VICL-64000",
+            "date": {
+              "value": "2012-07-18",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "vizl-640",
+            "title": "I LOVE YOU -now & forever-",
+            "type": "album",
+            "artistDisplayName": "桑田佳祐",
+            "region": "JP",
+            "edition": "完全生産限定盤",
+            "tracks": [
+              {
+                "title": "100万年の幸せ!!",
+                "disc": 2,
+                "position": 13,
+                "recordingId": "chibi-maruko-chan-1995-ed-5-song-best"
+              }
+            ],
+            "catalogNumber": "VIZL-640",
+            "date": {
+              "value": "2012-07-18",
+              "precision": "day"
+            }
+          }
+        ],
+        "followUp": [
+          {
+            "note": "電視用曲與商品版分列。平台只核實曲目與收錄版本。",
+            "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "chibi-maruko-chan-1995-in-11",
+        "songId": "chibi-maruko-chan-1995-in-11-song",
+        "type": "IN",
+        "sequence": 11,
+        "titleJa": "波乗りジョニー",
+        "artistDisplayName": "桑田佳祐（原曲）",
+        "seasonIds": [
+          "2017-fall"
+        ],
+        "usageLabel": "2017 年 10 月 1 日〈ちびまる子ちゃん×桑田佳祐〉特別篇的背景音樂。富士電視台明列曲名，未註明是否使用原唱音軌。",
+        "credits": [
+          {
+            "name": "桑田佳祐",
+            "role": "vocals"
+          },
+          {
+            "name": "桑田佳祐",
+            "role": "lyrics"
+          },
+          {
+            "name": "桑田佳祐",
+            "role": "composition"
+          },
+          {
+            "name": "桑田佳祐",
+            "role": "arrangement"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://southernallstars.jp/lyrics/detail/357/",
+            "label": "桑田佳祐｜創作署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://southernallstars.jp/discography/artist/2/detail/53/",
+            "label": "桑田佳祐｜單曲及版別",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/muscat/20170214.html",
+            "label": "フジテレビ｜2017 年 10 月 1 日特別篇背景歌曲、片尾末次播放",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://thetv.jp/news/detail/122241/",
+            "label": "ザテレビジョン｜劇中音樂與片尾最後播出",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2017/",
+            "label": "ちびまる子ちゃん｜2017 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1083422439",
+            "label": "Apple Music HK｜香港｜波乗りジョニー（單曲版）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1083422439",
+            "label": "Apple Music JP｜日本｜波乗りジョニー（單曲版）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1083793965",
+            "label": "Apple Music HK｜香港｜波乗りジョニー（2012 年專輯）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1083793965",
+            "label": "Apple Music JP｜日本｜波乗りジョニー（2012 年專輯）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://southernallstars.jp/discography/artist/2/detail/238/",
+            "label": "桑田佳祐｜I LOVE YOU -now & forever-",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1653945583",
+            "label": "Apple Music HK｜香港｜波乗りジョニー（2022 Remaster）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1653945583",
+            "label": "Apple Music JP｜日本｜波乗りジョニー（2022 Remaster）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=9ZbLT4INFpw",
+            "label": "桑田佳祐｜波乗りジョニー（Short ver.）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=UZDgeFvC1LU",
+            "label": "桑田佳祐｜波乗りジョニー [Live at TOKYO DOME, 2022]",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/lyrics/detail/357/",
+              "https://southernallstars.jp/discography/artist/2/detail/53/",
+              "https://www.fujitv.co.jp/muscat/20170214.html",
+              "https://thetv.jp/news/detail/122241/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-11-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.fujitv.co.jp/muscat/20170214.html",
+              "https://thetv.jp/news/detail/122241/",
+              "https://www.chibimaru.tv/about/story/2017/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-11"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/lyrics/detail/357/",
+              "https://southernallstars.jp/discography/artist/2/detail/53/"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1083422439"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1083422439"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1083422439"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1083422439"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1083422439",
+              "https://music.apple.com/jp/song/1083422439"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-11-song-single"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/discography/artist/2/detail/53/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-35300"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/discography/artist/2/detail/53/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vizl-60"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1083793965"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1083793965"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1083793965"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1083793965"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1083793965",
+              "https://music.apple.com/jp/song/1083793965"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-11-song-best"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/discography/artist/2/detail/238/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-64000"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/discography/artist/2/detail/238/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vizl-640"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1653945583"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1653945583"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1653945583"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1653945583"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1653945583",
+              "https://music.apple.com/jp/song/1653945583"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-11-song-remaster"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=9ZbLT4INFpw"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "9ZbLT4INFpw"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=UZDgeFvC1LU"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "UZDgeFvC1LU"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1083422439",
+            "label": "香港｜波乗りジョニー（單曲版）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-11-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1083422439",
+            "label": "日本｜波乗りジョニー（單曲版）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-11-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1083793965",
+            "label": "香港｜波乗りジョニー（2012 年專輯）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-11-song-best"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1083793965",
+            "label": "日本｜波乗りジョニー（2012 年專輯）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-11-song-best"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1653945583",
+            "label": "香港｜波乗りジョニー（2022 Remaster）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-11-song-remaster"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1653945583",
+            "label": "日本｜波乗りジョニー（2022 Remaster）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-11-song-remaster"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "chibi-maruko-chan-1995-in-11-song-single",
+            "title": "波乗りジョニー（單曲版）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-in-11-song-best",
+            "title": "波乗りジョニー（2012 年專輯）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-in-11-song-remaster",
+            "title": "波乗りジョニー（2022 Remaster）",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "vicl-35300",
+            "title": "波乗りジョニー",
+            "type": "single",
+            "artistDisplayName": "桑田佳祐",
+            "region": "JP",
+            "edition": "日本 CD",
+            "tracks": [
+              {
+                "title": "波乗りジョニー",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-in-11-song-single"
+              }
+            ],
+            "catalogNumber": "VICL-35300",
+            "date": {
+              "value": "2001-07-04",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "vizl-60",
+            "title": "波乗りジョニー",
+            "type": "single",
+            "artistDisplayName": "桑田佳祐",
+            "region": "JP",
+            "edition": "日本 CD",
+            "tracks": [
+              {
+                "title": "波乗りジョニー",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-in-11-song-single"
+              }
+            ],
+            "catalogNumber": "VIZL-60",
+            "date": {
+              "value": "2001-07-04",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "vicl-64000",
+            "title": "I LOVE YOU -now & forever-",
+            "type": "album",
+            "artistDisplayName": "桑田佳祐",
+            "region": "JP",
+            "edition": "通常盤",
+            "tracks": [
+              {
+                "title": "波乗りジョニー",
+                "disc": 1,
+                "position": 9,
+                "recordingId": "chibi-maruko-chan-1995-in-11-song-best"
+              }
+            ],
+            "catalogNumber": "VICL-64000",
+            "date": {
+              "value": "2012-07-18",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "vizl-640",
+            "title": "I LOVE YOU -now & forever-",
+            "type": "album",
+            "artistDisplayName": "桑田佳祐",
+            "region": "JP",
+            "edition": "完全生産限定盤",
+            "tracks": [
+              {
+                "title": "波乗りジョニー",
+                "disc": 1,
+                "position": 9,
+                "recordingId": "chibi-maruko-chan-1995-in-11-song-best"
+              }
+            ],
+            "catalogNumber": "VIZL-640",
+            "date": {
+              "value": "2012-07-18",
+              "precision": "day"
+            }
+          }
+        ],
+        "followUp": [
+          {
+            "note": "官方播出介紹明列為背景音樂。原唱、再版及重製發行分列，未將任何一款指為播出母帶。",
+            "resumeWhen": "取得該集片尾音樂掛字、電視台曲報或授權原播時，核對是否為器樂編奏、使用位置及相應音源。",
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "checkedAt": "2026-12-12"
+          }
+        ]
+      },
+      {
+        "id": "chibi-maruko-chan-1995-in-12",
+        "songId": "chibi-maruko-chan-1995-in-12-song",
+        "type": "IN",
+        "sequence": 12,
+        "titleJa": "勝手にシンドバッド",
+        "artistDisplayName": "サザンオールスターズ（原曲）",
+        "seasonIds": [
+          "2017-fall"
+        ],
+        "usageLabel": "2017 年 10 月 1 日〈ちびまる子ちゃん×桑田佳祐〉特別篇的背景音樂。富士電視台明列曲名，未註明是否使用原唱音軌。",
+        "credits": [
+          {
+            "name": "サザンオールスターズ",
+            "role": "vocals"
+          },
+          {
+            "name": "桑田佳祐",
+            "role": "lyrics"
+          },
+          {
+            "name": "桑田佳祐",
+            "role": "composition"
+          },
+          {
+            "name": "斉藤ノブ",
+            "role": "arrangement"
+          },
+          {
+            "name": "サザンオールスターズ",
+            "role": "arrangement"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-12",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://southernallstars.jp/lyrics/detail/115/",
+            "label": "サザンオールスターズ｜創作署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://southernallstars.jp/discography/artist/1/detail/80/",
+            "label": "サザンオールスターズ｜單曲及版別",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/muscat/20170214.html",
+            "label": "フジテレビ｜2017 年 10 月 1 日特別篇背景歌曲、片尾末次播放",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://thetv.jp/news/detail/122241/",
+            "label": "ザテレビジョン｜劇中音樂與片尾最後播出",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.chibimaru.tv/about/story/2017/",
+            "label": "ちびまる子ちゃん｜2017 年分話及特別編成",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/947358559",
+            "label": "Apple Music HK｜香港｜勝手にシンドバッド（單曲版）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/947358559",
+            "label": "Apple Music JP｜日本｜勝手にシンドバッド（單曲版）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/948136281",
+            "label": "Apple Music HK｜香港｜勝手にシンドバッド（熱い胸さわぎ）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/948136281",
+            "label": "Apple Music JP｜日本｜勝手にシンドバッド（熱い胸さわぎ）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1780260384",
+            "label": "Apple Music HK｜香港｜勝手にシンドバッド（2024 Remaster）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1780260384",
+            "label": "Apple Music JP｜日本｜勝手にシンドバッド（2024 Remaster）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/949272124",
+            "label": "Apple Music HK｜香港｜海のYeah!!｜第 1 曲",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/949272124",
+            "label": "Apple Music JP｜日本｜海のYeah!!｜第 1 曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=11XPLPc4ULE",
+            "label": "Southern All Stars - Topic｜勝手にシンドバッド [2024 Remaster]",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=hXmbqTgjPfc",
+            "label": "サザンオールスターズ｜勝手にシンドバッド｜ライブ映像 Shorts",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/lyrics/detail/115/",
+              "https://southernallstars.jp/discography/artist/1/detail/80/",
+              "https://www.fujitv.co.jp/muscat/20170214.html",
+              "https://thetv.jp/news/detail/122241/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-12-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.fujitv.co.jp/muscat/20170214.html",
+              "https://thetv.jp/news/detail/122241/",
+              "https://www.chibimaru.tv/about/story/2017/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-12"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/lyrics/detail/115/",
+              "https://southernallstars.jp/discography/artist/1/detail/80/"
+            ],
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/947358559"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/947358559"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/947358559"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/947358559"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/947358559",
+              "https://music.apple.com/jp/song/947358559"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-12-song-single"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://southernallstars.jp/discography/artist/1/detail/80/"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "vicl-36001"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/948136281"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/948136281"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/948136281"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/948136281"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/948136281",
+              "https://music.apple.com/jp/song/948136281"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-12-song-album"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1780260384"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/1780260384"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1780260384"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/1780260384"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1780260384",
+              "https://music.apple.com/jp/song/1780260384"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "chibi-maruko-chan-1995-in-12-song-remaster"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/949272124"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/hk/song/949272124"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/949272124"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "https://music.apple.com/jp/song/949272124"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=11XPLPc4ULE"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "11XPLPc4ULE"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=hXmbqTgjPfc"
+            ],
+            "verifiedAt": "2026-12-12",
+            "targetId": "hXmbqTgjPfc"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/947358559",
+            "label": "香港｜勝手にシンドバッド（單曲版）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-12-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/947358559",
+            "label": "日本｜勝手にシンドバッド（單曲版）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-12-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/948136281",
+            "label": "香港｜勝手にシンドバッド（熱い胸さわぎ）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-12-song-album"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/948136281",
+            "label": "日本｜勝手にシンドバッド（熱い胸さわぎ）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-12-song-album"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1780260384",
+            "label": "香港｜勝手にシンドバッド（2024 Remaster）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-12-song-remaster"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1780260384",
+            "label": "日本｜勝手にシンドバッド（2024 Remaster）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12",
+            "recordingId": "chibi-maruko-chan-1995-in-12-song-remaster"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/949272124",
+            "label": "香港｜海のYeah!!｜第 1 曲",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/949272124",
+            "label": "日本｜海のYeah!!｜第 1 曲",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-12"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "chibi-maruko-chan-1995-in-12-song-single",
+            "title": "勝手にシンドバッド（單曲版）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-in-12-song-album",
+            "title": "勝手にシンドバッド（熱い胸さわぎ）",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "chibi-maruko-chan-1995-in-12-song-remaster",
+            "title": "勝手にシンドバッド（2024 Remaster）",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "vicl-36001",
+            "title": "勝手にシンドバッド",
+            "type": "single",
+            "artistDisplayName": "サザンオールスターズ",
+            "region": "JP",
+            "edition": "日本 CD 再版",
+            "tracks": [
+              {
+                "title": "勝手にシンドバッド",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "chibi-maruko-chan-1995-in-12-song-single"
+              }
+            ],
+            "catalogNumber": "VICL-36001"
+          }
+        ],
+        "followUp": [
+          {
+            "note": "官方播出介紹明列為背景音樂。原唱、再版及重製發行分列，未將任何一款指為播出母帶。",
+            "resumeWhen": "取得該集片尾音樂掛字、電視台曲報或授權原播時，核對是否為器樂編奏、使用位置及相應音源。",
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "checkedAt": "2026-12-12"
           }
         ]
       }

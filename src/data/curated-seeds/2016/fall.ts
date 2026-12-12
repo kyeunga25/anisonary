@@ -1,3 +1,4 @@
+import { anime20928 } from "@/data/curated-seeds/2016/saint-seiya-ougon-tamashii-soul-of-gold";
 import { anime21839 } from "@/data/curated-seeds/2016/12-sai-chiccha-na-mune-no-tokimeki-2";
 import { anime87476 } from "@/data/curated-seeds/2016/cardfight-vanguard-g-next";
 import { anime97591 } from "@/data/curated-seeds/2016/bloodivores";
@@ -93,4 +94,5 @@ export const curated2016FallSeeds: readonly CuratedAnimeSeed[] = [
   anime97591,
   anime87476,
   anime21839,
+  anime20928,
 ];
