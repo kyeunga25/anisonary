@@ -1,3 +1,20 @@
+import { anime21196 } from "@/data/curated-seeds/2016/koutetsujou-no-kabaneri";
+import { anime21595 } from "@/data/curated-seeds/2016/sakamoto-desu-ga";
+import { anime21316 } from "@/data/curated-seeds/2016/high-school-fleet";
+import { anime21495 } from "@/data/curated-seeds/2016/tanaka-kun-wa-itsumo-kedaruge";
+import { anime21284 } from "@/data/curated-seeds/2016/flying-witch";
+import { anime21423 } from "@/data/curated-seeds/2016/kuma-miko";
+import { anime21567 } from "@/data/curated-seeds/2016/mayoiga";
+import { anime21421 } from "@/data/curated-seeds/2016/kiznaiver";
+import { anime21291 } from "@/data/curated-seeds/2016/joker-game";
+import { anime21311 } from "@/data/curated-seeds/2016/bungou-stray-dogs";
+import { anime21459 } from "@/data/curated-seeds/2016/boku-no-hero-academia";
+import { anime21360 } from "@/data/curated-seeds/2016/gyakuten-saiban";
+import { anime21357 } from "@/data/curated-seeds/2016/kyoukai-no-rinne-2";
+import { anime21664 } from "@/data/curated-seeds/2016/cardfight-vanguard-g-stride-gate-hen";
+import { anime21611 } from "@/data/curated-seeds/2016/endride";
+import { anime21658 } from "@/data/curated-seeds/2016/kidou-senshi-gundam-unicorn-re-0096";
+import { anime21355 } from "@/data/curated-seeds/2016/re-zero-kara-hajimeru-isekai-seikatsu";
 import { anime21643 } from "@/data/curated-seeds/2016/fukigen-na-mononokean";
 import { anime20680 } from "@/data/curated-seeds/2016/macross-delta";
 import { anime21394 } from "@/data/curated-seeds/2016/magi-sinbad-no-bouken";
@@ -31,4 +48,21 @@ export const curated2016SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21394,
   anime20680,
   anime21643,
+  anime21355,
+  anime21658,
+  anime21611,
+  anime21664,
+  anime21357,
+  anime21360,
+  anime21459,
+  anime21311,
+  anime21291,
+  anime21421,
+  anime21567,
+  anime21423,
+  anime21284,
+  anime21495,
+  anime21316,
+  anime21595,
+  anime21196,
 ];

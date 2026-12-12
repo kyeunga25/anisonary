@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 從 2016 秋續查標準日本 TV，並依共用來源補既有名冊、逐話、創作及平台缺口。標準 TV 後補短篇 TV、泡麵番、電視特番及詳細欄位。純網播排除，串流先行者另核日本 TV 版。 |
-| 下批位置 | 第 857 批續查 2016 夏日本 TV。從《テイルズ オブ ゼスティリア ザ クロス》《ベルセルク》共用歌曲接續。 |
+| 下批位置 | 第 862 批續查 2016 春日本 TV。集中驗收第 857–861 批。續核《ハンドレッド》《聖戦ケルベロス》《ビッグオーダー》等，分開網播與日本電視話次。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 執行中。正式站已驗收到第 851 批。本機第 856 批通過驗收，累積 101 個不同用途 ID 的實質更新，尚未發布。 |
-| 接續位置 | 已驗收正式基線為 `1e90c3231b1cae43216d0979c81c34c16df93c58`／[batch851-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch851-japanese-tv)。本機第 851 批 `be940100`，同步主分支 `45b0eb7a`。 |
-| 發布提交 | [PR #344](https://github.com/kyeunga25/anisonary/pull/344) 固定候選 `24e56ca2`，Workers 預覽 `b17ad2e8`。[main CI](https://github.com/kyeunga25/anisonary/actions/runs/48962988251) 及正式版 `0d1892e0` 驗收通過。 |
+| 執行狀態 | 執行中。正式站已驗收到第 856 批。本機第 861 批通過驗收，累積 104 個不同用途 ID 的實質更新，尚未發布。 |
+| 接續位置 | 已驗收正式基線為 `03bafa44f90ae09f70ac62870a8f2fe480433d45`／[batch856-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch856-japanese-tv)。本機第 856 批 `c3508f9e`，同步主分支 `ffab1d55`。 |
+| 發布提交 | [PR #345](https://github.com/kyeunga25/anisonary/pull/345) 固定候選 `28bf52b0`，Workers 預覽 `0ce780ab`。[main CI](https://github.com/kyeunga25/anisonary/actions/runs/48967490283) 及正式版 `e8aecf4d` 驗收通過。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -21766,3 +21766,43 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - `curated-21747`（`scared-rider-xechs`）增 `op-1、ed-1…5`。[首話雙曲及第 7、10、12 話特殊片尾](https://www.mau2.com/anime/scaredriderxechs)分列。第 7 話獨唱版依[唱片公司](https://music.ani-tone.com/release/VGCD-0198/)核對 2010 年 7 月 22 日發行。待查獨唱版編曲、第 10 話片末實況及第 5 卷特典曲序。
 - 2016 夏名冊以[繁中季表](https://youranimes.tw/bangumi/201607)、[Annict](https://annict.com/works/2016-summer)與[日文播出表](https://www.kansou.me/archive/2016_summer.html)交叉盤點。仍需核兩部新作及至少六部跨季原播，包含[原版第 14–25 話](https://www.tv-tokyo.co.jp/anime/re-zero/episodes/)及[RE:0096 續播](https://www.nagoyatv.com/gundam-unicorn/story/)。[9 月先行配信](https://anime.dream-fes.com/1st/tvinfo.html)按 TV 首播列秋季。[布袋劇](https://www.thunderboltfantasy.com/season1/introduction/)及[2006 年特番](https://ci.nii.ac.jp/ncid/BB19208325)不列本季。[跨國製作](https://www.ppi.co.jp/news/press_release20150226transformers-2/?l=j)仍待證日方實質合製。[混合節目](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201607/12914_201607160830.html)、[重播後新作](https://mjp-anime.jp/smph/tv/introduction/)及[電視特番](https://p-ch.jp/news/746/)留待分類核對。
 - 前批 `9b1e5f3a` 備份逐檔吻合。本批新增 5 部、21 個用途、18 個歌曲 ID、34 個音源、23 個發行品、8 個影片 ID、58 個平台網址。`verify:batch` 通過 51 項測試、2,688 頁及公開邊界檢查。另驗 5 部 HTML、API、搜尋、21 個錨點、春夏入口、手機鍵盤及無 JavaScript 導覽。對照第 851 批正式版新增 25 部、101 個不同用途，涉及 85 個歌曲 ID，無修改或撤回。已核對 45 個已建置季度的歸屬，待集中發布。
+
+## 第 852–856 批正式驗收｜2026-12-12
+
+- 對照 [第 851 批](https://github.com/kyeunga25/anisonary/releases/tag/batch851-japanese-tv) 新增 25 部作品、101 個用途，涉及 85 個歌曲識別碼，無修改或撤回。本機提交依次為 `2c90ee02`、`e52ea980`、`7e821fd0`、`9b1e5f3a`、`c3508f9e`。現有 2,578 部、9,361 個用途。45 季有公開頁面，各季名冊完整度另計。
+- 本機 `verify:full` 通過 51 項單元測試、9 項 E2E、依賴稽核及 Workers 乾跑。[固定候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/48966654128) 與 [主分支 CI](https://github.com/kyeunga25/anisonary/actions/runs/48967490283) 皆通過，下載產物核對摘要，兩次建置各 5,425 檔與本機逐檔一致。
+- Workers 預覽 `0ce780ab` 與正式版 `e8aecf4d` 分別比對 315 個路徑、404 回應、安全標頭及搜尋索引。兩個環境分別實測 25 部作品、101 個歌曲錨點、2 季手機鍵盤及無 JavaScript 導覽。正式版來源為 main `03bafa44`，承接 100% 流量。正式 API 驗收通過，核對 45 季入口及 101 個變動用途。已發布 [第 856 批](https://github.com/kyeunga25/anisonary/releases/tag/batch856-japanese-tv)。
+
+## 第 857 批｜2016 夏日本 TV 與 2017 年續篇交叉覆核
+
+- `curated-21221`（`tales-of-zestiria-the-x`）增 `op-1、ed-1…3、ts-1、in-1`。依[製作方](https://www.bnfw.co.jp/eye/works/562/)及[分話表](https://cal.syoboi.jp/tid/4241/subtitle)對照畫面話號 #00–12。#05 片末分類有異，只列一次。#06 的[插曲](https://www.arte-refact.com/works/6708/)待特典內頁重核署名及曲序。
+- `curated-97645`（`tales-of-zestiria-the-x-2`）增 `ed-2、ed-3、in-1、in-2、in-4`，插曲序號 3 沿用 `op-2`。依[分話紀錄](https://www.mau2.com/anime/talesofzestiriathex-2)及[演奏會曲目解說](https://www.4gamer.net/games/342/G034211/20171108026/)修正 `op-1、ed-1、op-2`，#25〈風ノ唄〉由片頭改列插曲，舊錨點保留。#13 的兩首主題歌位置及 #25 片末分類仍待原播掛字核實。現場版與電視剪輯分列。
+- `curated-21560`（`berserk-2016`）增 `op-1、ed-1…2、in-1`。日、英片尾共用歌曲，依[歌手名單](https://yanaginagi.net/discography/%E7%9E%91%E7%9B%AE%E3%81%AE%E5%BD%BC%E6%96%B9-3/)分列英語譯詞。第 8–10 話語言切換與劇中歌逐話位置待原播核實。沿用續篇兩個歌曲 ID，核對[原聲帶曲序](https://www.berserk-anime.com/1/products/cd/soundtrack.html)與港日數位曲位。
+- 正式基線紀錄 `69d1f21c` 已驗證備份。本批新增 2 部、15 個用途，修正 3 個用途，淨增 8 個歌曲 ID、16 個音源、9 個發行品、8 個影片 ID、31 個平台網址。最終 `verify:batch` 通過 51 項測試、2,690 頁及公開邊界檢查。另驗 3 部作品、18 個錨點、搜尋、公開 JSON、3 季入口、手機鍵盤及無 JavaScript 導覽。相對第 856 批正式版累積 18 個不同用途更新，未發布。
+
+## 第 858 批｜2016 春夏原播、重編版及特殊片尾
+
+- `curated-21355`（`re-zero-kara-hajimeru-isekai-seikatsu`）增 `op-1…2、ed-1…3、in-1…6`。依[東京電視台](https://www.tv-tokyo.co.jp/anime/re-zero/episodes/index_2.html)及[分話表](https://www.mau2.com/anime/rezerokarahajimeruisekaiseikatu)核原播 25 話，與 2020 年新編集版共用四個歌曲 ID。第 7、14、18 話片末插曲只列一次。第 15 話按[專題](https://times.abema.tv/articles/-/10144857)列劇伴片尾。第 11、25 話另用主題曲作插曲。MUSEUM 通常盤第 3 曲[版本標示](https://mythandroid.com/musics/15593)與[租碟目錄](https://posren.com/cd/detail-490145.html)不一，待內頁確認。
+- `curated-21658`（`kidou-senshi-gundam-unicorn-re-0096`）增 `op-1…2、ed-1…4、in-1…5`。按[電視台話次](https://www.nagoyatv.com/gundam-unicorn/story/)分季，核對第 9、18、22 話特別主題曲及[發行曲序](https://www.sunrise-inc.co.jp/work/news.php?id=11490)。第 2、7 話器樂版與歌唱版分開，第 21、22 話列管弦改編。〈ビギニング〉按作曲者及[編曲出處](https://hiroyukisawano-fansite.com/all-provided-arranged/)沿用原曲 ID。配樂位置依分話紀錄，待電視用曲表核實剪輯。
+- 前批 `9e8eee29` 已逐檔核實備份。本批增 2 部、22 個用途，涉及 20 個歌曲 ID，淨增 15 個歌曲 ID、37 個音源、16 個發行品、19 個影片 ID、87 個平台網址。`verify:batch` 通過 51 項測試、2,692 頁及公開邊界檢查。另驗兩部作品、22 個錨點、春夏入口、公開 JSON、搜尋、手機鍵盤及無 JavaScript 導覽。相對第 856 批正式版累積 37 新增、3 修正，共 40 個不同用途更新，未發布。
+
+## 第 859 批｜2016 夏新作、分期與春季續播
+
+- `curated-21417`（`active-raid`）增 `op-1、ed-1、in-1`，`curated-21534`（`active-raid-2nd`）增 `op-1、ed-1、in-1…4`。第一期冬季片頭〈Golden Life〉在夏季第二期終話作插曲。依[動畫官網](https://activeraid.net/bds/)及 [CDJapan](https://www.cdjapan.co.jp/product/VTZF-76) 逐碟核對兩期 24 款旁白版、鋼琴版及劇中歌特典。廣告版不計為新增電視動畫用途。〈戦う怒龍號の歌〉編曲及是否與附贈無伴奏版相同待內頁確認。
+- `curated-21824`（`time-travel-shoujo`）增 `op-1、ed-1`。依[動畫商品頁](https://mariwaka.com/goods/cd/)逐版核對曲序，片頭作詞取えびずん，片尾先行配信及 DVD 付盤剪輯待核母帶。`curated-21611`（`endride`）增 `op-1、ed-1…2`。核對第 13 話起換曲及[末兩話連播](https://www.animatetimes.com/news/details.php?id=1474639171)。〈世界は変わる〉[專輯收錄](https://www.jvcmusic.co.jp/nakamura_kazuyoshi/20th/)沿用配信版。
+- 前批 `95ad02ca` 備份逐檔吻合。本批增 4 部、14 個用途、13 個歌曲 ID、56 個音源、30 個發行品、22 個影片 ID，平台網址淨增 65 個（含作品預設外連）。`verify:batch` 通過 51 項測試、2,696 頁及公開邊界檢查。另驗 4 部作品、14 個錨點、3 季入口、公開 JSON、搜尋、手機鍵盤及無 JavaScript 導覽。相對第 856 批正式版累積 51 新增、3 修正，共 54 個不同用途更新，未發布。
+
+## 第 860 批｜2016 春夏換曲與春季新作
+
+- `curated-21664`（`cardfight-vanguard-g-stride-gate-hen`）增 `op-1、ed-1…2`。核實第 38 話沿用前一季片尾，[第 39 話](https://cal.syoboi.jp/tid/4185/subtitle)才換曲。`curated-21357`（`kyoukai-no-rinne-2`）及 `curated-21360`（`gyakuten-saiban`）各增 `op-1…2、ed-1…2`，分別由[第 38 話](https://cal.syoboi.jp/tid/4125/subtitle)及[第 14 話](https://www.ne.jp/asahi/game/gyakusai/anime/index.html)更換兩首主題曲。保留ジャニーズWEST原演唱名義及現行目錄對照。
+- `curated-21459`（`boku-no-hero-academia`）、`curated-21311`（`bungou-stray-dogs`）、`curated-21291`（`joker-game`）、`curated-21421`（`kiznaiver`）、`curated-21567`（`mayoiga`）各增 `op-1、ed-1`。〈名前を呼ぶよ〉與秋季共用歌曲 ID，首話片頭移至 [B 段後](https://anime-research.seesaa.net/article/437369663.html)。《キズナイーバー》與《迷家》終話無片頭，〈幻想ドライブ〉初回及通常盤品番按商品目錄核實。
+- 待確認〈Beautiful Life〉卡式帶曲序，及電視原播與數位剪輯的差異。《迷家》[特典解說](https://mayoiga.tv/product/bd/bd1.php)與[原聲帶](https://mayoiga.tv/product/cd/ost.php)未足以證明第 1、12 話的合唱及童謠錄音，取得原播掛字或正式用曲表後追核。春夏完整名冊仍待逐項對帳。
+- 前批 `67bd88ca` 備份逐檔吻合。本批增 8 部、21 個用途，淨增 20 個歌曲 ID、49 個音源、55 個發行品、31 個影片 ID、123 個平台網址。`verify:batch` 通過 51 項測試、2,704 頁及公開邊界檢查。另驗 8 部作品、21 個錨點、春夏入口、公開 JSON、搜尋、手機鍵盤及無 JavaScript 導覽。相對第 856 批正式版累積 72 新增、3 修正，共 75 個不同用途更新，未發布。
+
+## 第 861 批｜2016 春片頭位置、片末插曲與劇中演唱
+
+- `curated-21423`（`kuma-miko`）增 `op-1、ed-1`。`curated-21284`（`flying-witch`）增 `op-1、ed-1…2`，首話片頭改用於片尾。〈日常の魔法〉[原聲帶實體版](https://www.vap.co.jp/flyingwitch/goods/ost.html)第 44 曲與數位版第 41 曲分列。
+- `curated-21495`（`tanaka-kun-wa-itsumo-kedaruge`）及 `curated-21316`（`high-school-fleet`）各增 `op-1、ed-1…2、in-1`。〈ふるさと〉沿用原曲 ID，[特典](https://tanakakun.tv/goods/cd/soundtrack.php)不作合唱者證明。〈High Free Spirits〉首話片尾、常規片頭及終話插曲分列，另收錄兩款演唱會版本。
+- `curated-21595`（`sakamoto-desu-ga`）增 `op-1、ed-1、in-1…2`。第 9 話片尾另作插曲，第 10 話[劇中片頭與德語演唱](https://www.mau2.com/anime/sakamotodesuga/ep/10)分列，歌唱名義依轉錄，實際母帶及鋼琴演奏仍待電視掛字確認。
+- `curated-21196`（`koutetsujou-no-kabaneri`）增 `op-1、ed-1…3、in-1…8`。〈Through My Blood〉兩種演唱版本共用歌曲 ID。依[原聲帶曲序](https://kabaneri.com/tv/soundtrack/)區分 2016 電視版、2019 合輯及數位連續編號。第 12 話片尾與[分場紀錄](https://hiroyukisawano-fansite.com/kabaneri-12-bgm/)有差異，待原播核實，另查〈JAnoPAN〉第 4、10 話實際人聲段落。
+- 前批 `7bea630e` 已驗證備份。本批增 6 部、29 個用途，淨增 21 個歌曲 ID、57 個音源、25 個發行品、23 個影片 ID、123 個平台網址。`verify:batch` 通過 51 項測試、2,710 頁及公開邊界檢查。另驗 6 部作品、29 個錨點、春季入口、公開 JSON、搜尋、手機鍵盤及無 JavaScript 導覽。相對第 856 批正式版，新增 22 部、101 個用途，修正 3 個用途，合共 104 個實質更新涉及 89 個歌曲 ID。已對照 45 季的作品歸屬，待完整檢查及集中發布。

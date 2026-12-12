@@ -1,3 +1,7 @@
+import { anime21824 } from "@/data/curated-seeds/2016/time-travel-shoujo";
+import { anime21534 } from "@/data/curated-seeds/2016/active-raid-2nd";
+import { anime21560 } from "@/data/curated-seeds/2016/berserk-2016";
+import { anime21221 } from "@/data/curated-seeds/2016/tales-of-zestiria-the-x";
 import { anime21747 } from "@/data/curated-seeds/2016/scared-rider-xechs";
 import { anime21242 } from "@/data/curated-seeds/2016/hatsukoi-monster";
 import { anime21269 } from "@/data/curated-seeds/2016/servamp";
@@ -77,4 +81,8 @@ export const curated2016SummerSeeds: CuratedAnimeSeed[] = [
   anime21269,
   anime21242,
   anime21747,
+  anime21221,
+  anime21560,
+  anime21534,
+  anime21824,
 ];
