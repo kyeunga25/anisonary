@@ -1,3 +1,16 @@
+import { anime21300 } from "@/data/curated-seeds/2016/terra-formars-revenge";
+import { anime21390 } from "@/data/curated-seeds/2016/gakusen-toshi-asterisk-2";
+import { anime21540 } from "@/data/curated-seeds/2016/concrete-revolutio-choujin-gensou-the-last-song";
+import { anime21462 } from "@/data/curated-seeds/2016/sailor-moon-crystal-death-busters";
+import { anime21334 } from "@/data/curated-seeds/2016/sansha-sanyou";
+import { anime21177 } from "@/data/curated-seeds/2016/super-lovers";
+import { anime21321 } from "@/data/curated-seeds/2016/shounen-maid";
+import { anime21238 } from "@/data/curated-seeds/2016/anne-happy";
+import { anime21197 } from "@/data/curated-seeds/2016/bakuon";
+import { anime21290 } from "@/data/curated-seeds/2016/netoge-no-yome-wa-onnanoko-ja-nai-to-omotta";
+import { anime21445 } from "@/data/curated-seeds/2016/big-order";
+import { anime21608 } from "@/data/curated-seeds/2016/seisen-cerberus-ryuukoku-no-fatalites";
+import { anime21362 } from "@/data/curated-seeds/2016/hundred";
 import { anime21196 } from "@/data/curated-seeds/2016/koutetsujou-no-kabaneri";
 import { anime21595 } from "@/data/curated-seeds/2016/sakamoto-desu-ga";
 import { anime21316 } from "@/data/curated-seeds/2016/high-school-fleet";
@@ -65,4 +78,17 @@ export const curated2016SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21316,
   anime21595,
   anime21196,
+  anime21362,
+  anime21608,
+  anime21445,
+  anime21290,
+  anime21197,
+  anime21238,
+  anime21321,
+  anime21177,
+  anime21334,
+  anime21462,
+  anime21540,
+  anime21390,
+  anime21300,
 ];

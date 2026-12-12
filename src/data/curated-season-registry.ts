@@ -242,7 +242,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleZhHant: "冬季動畫",
     titleJa: "2026年冬アニメ",
     seeds: curated2026WinterSeeds,
-    animeIds: [2406, 1960, ...curated2026WinterAnimeIds, 185073, 106154]
+    animeIds: [2406, 1960, ...curated2026WinterAnimeIds, 185073, 106154, 21170]
   },
   {
     id: "2025-fall",
@@ -252,7 +252,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2025年秋アニメ",
     coverageNote: "本季正在盤點，先收錄已核對的部分日本 TV 新作與續播作品。其他作品與特殊主題曲仍待核對，現有筆數不是全季歌曲總數。",
     seeds: curated2025FallSeeds,
-    animeIds: [2406, 1960, ...curated2025FallAnimeIds.slice(0, 85), 185965, 178025, 177474, 21, 235, -202524301]
+    animeIds: [2406, 1960, ...curated2025FallAnimeIds.slice(0, 85), 185965, 178025, 177474, 21, 235, -202524301, 21170]
   },
   {
     id: "2025-summer",
@@ -270,7 +270,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleZhHant: "春季動畫",
     titleJa: "2025年春アニメ",
     seeds: curated2025SpringSeeds,
-    animeIds: [2406, 1960, ...curated2025SpringAnimeIds, 176642, 139825, 21, 235, 173263]
+    animeIds: [2406, 1960, ...curated2025SpringAnimeIds, 176642, 139825, 21, 235, 173263, 21321]
   },
   {
     id: "2025-winter",
