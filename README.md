@@ -4,7 +4,7 @@ Anisonary 是以 Astro + strict TypeScript 建立的日本 TV 動畫歌曲目錄
 
 The catalogue brings together Japanese TV anime songs, their creators, recordings, releases and licensed streaming links. This repository contains the public online product: season directory, anime detail pages, traceable song credits and links, per-song source ledgers, source-attributed media, browser-based cross-season search, a lightweight connection fallback, a GitHub correction flow, and delivery through Cloudflare Workers Static Assets. Current catalogue counts and quarterly field inventory are generated in [Catalogue Statistics](docs/CATALOG_STATS.md). Reviewed collection progress and incomplete coverage remain in the [Collection Checkpoint](docs/CATALOG_COLLECTION_STATUS.md).
 
-最近標記版本：**v1.31.1**。目前工作內容以 Git commit 與收集 checkpoint 追蹤。歌曲詳情支援個別歌唱者、團隊、創作名單、音源版本、發行品及欄位證據；未知欄位留空，已核對內容逐批補入。現行收錄數量只由 [自動統計](docs/CATALOG_STATS.md) 維護；季度快照不代表整季作品與歌曲已收齊。
+程式版本為 **v1.31.1**。正式目錄版本見 [發布紀錄](https://github.com/kyeunga25/anisonary/releases)。目前工作內容以 Git commit 與收集 checkpoint 追蹤。歌曲詳情支援個別歌唱者、團隊、創作名單、音源版本、發行品及欄位證據；未知欄位留空，已核對內容逐批補入。現行收錄數量只由 [自動統計](docs/CATALOG_STATS.md) 維護；季度快照不代表整季作品與歌曲已收齊。
 
 首頁、歌曲列表、季度頁與搜尋共用歌曲列，每頁最多 24 列。季度目錄直接提供各季入口；列表可按季度新舊、歌名、動畫或演唱者排序，也可篩選 OP／ED、劇中歌、主題歌與正版影片。點選歌曲列進入動畫的完整主題曲頁；跨季度搜尋可直接定位歌曲的製作名單與來源。搜尋完全在瀏覽器內進行，YouTube 只於明確操作後連線。網站與同源靜態 JSON API 共用已審閱資料，無 application backend 或 database binding。依賴安全 gate 繼續鎖定 `fast-uri` 3.1.9 並稽核開發依賴。
 
@@ -121,10 +121,9 @@ npm run backup:restore -- <backup-file> <new-directory>
 ## Environment
 
 ```text
-PUBLIC_API_BASE_URL=
+# PUBLIC_API_BASE_URL=https://your-deployment-hostname.example/api/v1
 PUBLIC_SITE_URL=https://anisonary.k-y.cc
-PUBLIC_DEFAULT_SEASON=2026-summer
-PUBLIC_TIMEZONE=Asia/Tokyo
+PUBLIC_DEFAULT_SEASON=
 ANISONARY_REQUIRE_API_DATA=false
 ```
 
@@ -174,7 +173,7 @@ Production domain: <https://anisonary.k-y.cc>. Non-production Cloudflare hostnam
 最短流程：
 
 1. 準備 Node.js 22、npm、Cloudflare account；custom domain 只在你擁有並已加入 Cloudflare 的 zone 上設定。
-2. 執行 `npm ci`，複製 `.env.example` 為不受 Git 追蹤的 `.env`，把 `PUBLIC_SITE_URL` 換成自己的最終公開 URL；正常靜態 build 保持 `PUBLIC_API_BASE_URL` 空白。
+2. 執行 `npm ci`，複製 `.env.example` 為不受 Git 追蹤的 `.env`，把 `PUBLIC_SITE_URL` 換成自己的最終公開 URL；在 shell 或 CI 同樣設定 `PUBLIC_SITE_URL`。靜態建置省略 `PUBLIC_API_BASE_URL`。
 3. 在 `wrangler.jsonc` 設定唯一 Worker `name`。只用 `workers.dev` 時移除專案原有 `routes`；使用 custom domain 時把 route 換成自己擁有的 hostname。同時更新 `public/robots.txt` 內的 sitemap hostname。
 4. 資料批次使用 `npm run verify:batch`；正式發布前安裝 Chromium，執行 `npm run verify:full`。所有型別、資料、公開邊界、產物、依賴、Cloudflare 及瀏覽器 gate 均保留。
 5. 以 `npx wrangler login` 登入，私下確認 `npx wrangler whoami` 的 account 正確，再執行 `npm run cf:deploy`。不要把登入輸出、API token 或 account metadata 貼到 issue、commit 或公開 log。
@@ -203,39 +202,12 @@ third-party anime or music material, and Anisonary branding are excluded.
 [`COPYRIGHT.md`](COPYRIGHT.md)、[`NOTICE`](NOTICE) 及
 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 
-## Project notes
+## 專案文件｜Project notes
 
-- Public product scope and release status: `docs/PROJECT_PLAN.md`
-- Static architecture and trust boundaries: `docs/ARCHITECTURE.md`
-- Privacy-safe Cloudflare self-deployment: `docs/SELF_HOSTING.md`
-- Technology, AI and reference disclosure: `docs/TECHNOLOGY_REFERENCES.md`
-- Song and media provenance contract: `docs/DATA_PROVENANCE.md`
-- Version history: `CHANGELOG.md`
-- v1.26.0 2019 fall catalogue QA: `docs/QA_V1_26_2019_FALL.md`
-- v1.25.0 2020 winter catalogue QA: `docs/QA_V1_25_2020_WINTER.md`
-- v1.24.0 2020 spring catalogue QA: `docs/QA_V1_24_2020_SPRING.md`
-- v1.23.0 2020 summer catalogue QA: `docs/QA_V1_23_2020_SUMMER.md`
-- v1.22.0 2020 fall catalogue QA: `docs/QA_V1_22_2020_FALL.md`
-- v1.21.0 2021 winter catalogue QA: `docs/QA_V1_21_2021_WINTER.md`
-- v1.20.0 2021 spring catalogue QA: `docs/QA_V1_20_2021_SPRING.md`
-- v1.19.0 2021 summer catalogue QA: `docs/QA_V1_19_2021_SUMMER.md`
-- v1.18.0 2021 fall catalogue QA: `docs/QA_V1_18_2021_FALL.md`
-- v1.2.0 theme-source and public-score-removal QA: `docs/QA_V1_2_PROVENANCE.md`
-- v1.1.0 2026 winter／2025 summer catalogue QA: `docs/QA_V1_1_SEASON_EXPANSION.md`
-- v1.0.0 static API and stable release QA: `docs/QA_V1_STATIC_API.md`
-- Phase 2 catalogue scope and source ledger: `docs/PHASE2_CATALOG.md`
-- v0.4.0 complete 2026 spring／summer catalogue QA: `docs/QA_2026_SPRING_SUMMER_CATALOG.md`
-- v0.2.0 search and media privacy QA: `docs/QA_PHASE2_SEARCH_PRIVACY.md`
-- v0.3.0 offline static catalogue QA: `docs/QA_PHASE2_OFFLINE_STATIC.md`
-- Content Security Policy build 與 browser QA: `docs/QA_CONTENT_SECURITY_POLICY.md`
-- Stable Japanese and Chinese seasonal source registry: `docs/DATA_SOURCES.md`
-- Visual system and accepted concepts: `docs/DESIGN_SYSTEM.md`
-- M0–M6 QA evidence: `docs/QA_PHASE1_M0_M6.md`
-- M7 quality QA evidence: `docs/QA_PHASE1_M7.md`
-- Phase 1 completion gate and historical measurement boundary: `docs/QA_PHASE1_COMPLETION.md`
-- GitHub and Cloudflare delivery requirements: `docs/DEPLOYMENT_CLOUDFLARE.md`
-- Public static API contract: `docs/API_HANDOFF.md`
-- Public static API v1 production check: `docs/API_PRODUCTION_CHECK.md`
+- [架構與信任邊界](docs/ARCHITECTURE.md) · [自行部署](docs/SELF_HOSTING.md) · [Cloudflare 發布](docs/DEPLOYMENT_CLOUDFLARE.md)
+- [收集流程](docs/SONG_COLLECTION_WORKFLOW.md) · [資料來源](docs/DATA_SOURCES.md) · [欄位證據](docs/DATA_PROVENANCE.md)
+- [公開 API](docs/API_HANDOFF.md) · [正式站驗收](docs/API_PRODUCTION_CHECK.md) · [內容安全政策](docs/QA_CONTENT_SECURITY_POLICY.md)
+- [版本歷史](CHANGELOG.md) · [歷次驗收與其他文件](docs/)
 
 The public repository must not contain crawlers, database dumps, unpublished data, secrets, private source adapters, private source-selection rules, or internal confidence rules.
 

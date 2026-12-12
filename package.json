@@ -20,7 +20,7 @@
     "backup": "node scripts/backup-project.mjs",
     "backup:check": "node scripts/backup-project.mjs --check",
     "backup:restore": "node scripts/backup-project.mjs --restore",
-    "api:smoke": "vitest run --config vitest.live.config.ts",
+    "api:smoke": "vitest run --dir tests/live --no-file-parallelism --testTimeout=600000",
     "api:check": "npm run api:smoke && ANISONARY_REQUIRE_API_DATA=true npm run build",
     "public:check": "node scripts/check-public-boundary.mjs",
     "public:artifact-check": "node scripts/check-public-boundary.mjs dist",
@@ -46,6 +46,7 @@
     "wrangler": "^4.151.0"
   },
   "overrides": {
+    "css-what": "8.1.0",
     "fast-uri": "3.1.9",
     "miniflare": {
       "ws": "8.23.0"

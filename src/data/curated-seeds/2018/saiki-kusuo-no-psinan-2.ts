@@ -4432,7 +4432,7 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "label": "日本 Columbia｜角色單曲第一版發行與詞曲編",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-03"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://www.mau2.com/anime/saikikusuonosainan-2/ep/24",
@@ -4474,7 +4474,7 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "label": "日本 Columbia｜第二期原聲帶TV-size及插曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-03"
+          "verifiedAt": "2026-12-12"
         },
         {
           "url": "https://itunes.apple.com/lookup?id=1399359046&country=hk",
@@ -4517,6 +4517,13 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://animeanime.jp/article/2016/11/14/31335.html",
+          "label": "アニメ！アニメ！｜照橋心美角色歌完整版配信",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -4569,13 +4576,15 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "fields": [
             "title",
             "kind",
-            "credits"
+            "credits",
+            "format"
           ],
           "sourceUrls": [
             "https://columbia.jp/prod-info/COCX-40387/",
-            "https://columbia.jp/prod-info/COKM-40051/"
+            "https://columbia.jp/prod-info/COKM-40051/",
+            "https://animeanime.jp/article/2016/11/14/31335.html"
           ],
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-12",
           "targetId": "saiki-kusuo-no-psinan-2-in-2-song-studio"
         },
         {
@@ -4871,7 +4880,7 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "id": "saiki-kusuo-no-psinan-2-in-2-song-studio",
           "title": "エンジェルウインク",
           "kind": "character",
-          "format": "unknown",
+          "format": "full",
           "credits": [
             {
               "role": "vocals",

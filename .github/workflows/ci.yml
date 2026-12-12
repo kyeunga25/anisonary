@@ -37,3 +37,4 @@ jobs:
           name: anisonary-dist
           path: dist
           if-no-files-found: error
+          retention-days: ${{ github.event_name == 'pull_request' && 14 || 0 }}

@@ -20,7 +20,7 @@ export function buildWebsiteJsonLd(site: URL | string): JsonLd {
     url,
     name: "Anisonary 動畫歌典",
     alternateName: "Anisonary",
-    description: "按季度與動畫，找到每一首 OP／ED 的官方入口。",
+    description: "按季度或動畫查找片頭曲、片尾曲、插曲及官方連結。",
     inLanguage: "zh-Hant"
   };
 }

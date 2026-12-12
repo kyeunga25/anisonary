@@ -5,11 +5,11 @@ import { dirname, relative, resolve } from "node:path";
 const inputDirectories = ["src", "public", "scripts", "tests"];
 const inputFiles = [
   "package.json", "package-lock.json", "astro.config.mjs", "tsconfig.json",
-  "playwright.config.ts", "vitest.config.ts", "vitest.live.config.ts", "wrangler.jsonc", ".nvmrc"
+  "playwright.config.ts", "vitest.config.ts", "wrangler.jsonc", ".nvmrc"
 ];
 const environmentKeys = [
   "PUBLIC_API_BASE_URL", "PUBLIC_SITE_URL", "PUBLIC_DEFAULT_SEASON",
-  "PUBLIC_TIMEZONE", "ANISONARY_REQUIRE_API_DATA", "NODE_ENV"
+  "ANISONARY_REQUIRE_API_DATA", "NODE_ENV"
 ];
 const receiptPath = ".astro/anisonary-build.json";
 

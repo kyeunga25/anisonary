@@ -373,9 +373,9 @@ test("year and quarter browsing works with a mobile keyboard, without JavaScript
   expect(notFound?.status()).toBe(404);
   await expect(page.getByRole("heading", { name: "這一頁還未收錄。" })).toBeVisible();
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
-  await page.getByRole("link", { name: "瀏覽 2026 夏季" }).click();
-  await expect(page).toHaveURL(`${origin}/seasons/2026-summer/`);
-  await expect(page.getByRole("heading", { name: "2026 夏季動畫" })).toBeVisible();
+  await page.getByRole("link", { name: "瀏覽季度目錄" }).click();
+  await expect(page).toHaveURL(`${origin}/catalog/`);
+  await expect(page.getByRole("heading", { name: "季度目錄", exact: true })).toBeVisible();
 });
 
 test("online browsing keeps a small offline fallback and removes legacy full-catalogue caches", async ({ page, context }) => {

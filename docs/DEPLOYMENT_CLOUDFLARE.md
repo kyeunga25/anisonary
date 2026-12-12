@@ -28,12 +28,12 @@ Workers Builds 是自動部署來源；repository 不另設第二套 production 
 - 搜尋 JSON 使用 v2 無損精簡格式，manifest 同時限制傳輸與還原大小。HTTP 壓縮使用標準 `Content-Encoding`，由伺服器與瀏覽器協商；本機 gzip 比較與正式環境實際流量分開記錄。
 - production build 產生 `/sw.js`；precache 只含無 query string 的斷線提示、`/_astro/` 共用資產、favicon 與 manifest，合計不超過 512 KiB。
 - navigation 採 network-first；只有連線失敗才顯示斷線提示，Service Worker 不把使用者後續瀏覽或輸入寫入 runtime cache，也不預載整站目錄。
-- `_astro` 指紋資產可長期快取；repository-owned `/assets` 使用較短快取和 stale revalidation；HTML 不設長期快取。
+- `_astro` 指紋資產可長期快取；HTML 不設長期快取。
 - production build 會掃描最終 HTML，為可執行 inline script 與 inline style element 產生 SHA-256 Content Security Policy；inline event／style attributes 及未批准的 remote media origin 會令 build 失敗。
 - static API 使用 revalidation 與 `X-Robots-Tag: noindex`，不加入 sitemap、Service Worker precache 或 permissive CORS。
 - 非正式 Workers preview hostname 回應 `X-Robots-Tag: noindex`。
 - 正式頁面預設使用 `Referrer-Policy: no-referrer`；外部海報來源只限經審核的 HTTPS origin。YouTube 只在使用者明確啟動後連線，且 iframe 僅以 `strict-origin-when-cross-origin` 傳送網站 origin，以符合 YouTube 嵌入播放器識別要求，不傳送作品頁完整路徑。
-- 首頁主視覺由 HTML／CSS 組成；Mock tests 重用 repository icon，舊 Mock raster assets 已移除，兩者都不增加 production remote media origin。
+- 首頁主視覺由 HTML／CSS 組成，無需額外的遠端圖片來源。
 
 Cloudflare 官方文件目前說明 Static Assets request 免費且不限量；Workers Static Assets 的公開限制包括 Free plan 20,000 個檔案、Paid plan 100,000 個檔案、單檔 25 MiB、`_headers` 最多 100 條規則且每行 2,000 字元。限制仍可能變動，發佈前應重新核對 [billing and limitations](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/)、[platform limits](https://developers.cloudflare.com/workers/platform/limits/) 及 [`_headers` rules](https://developers.cloudflare.com/workers/static-assets/headers/)。沒有具體產品需求前，不加入 runtime、stateful 或 tracking service，以免增加私隱、成本和攻擊面。
 
@@ -44,7 +44,6 @@ Cloudflare 官方文件目前說明 Static Assets request 免費且不限量；W
 ```text
 PUBLIC_SITE_URL=https://anisonary.k-y.cc
 PUBLIC_DEFAULT_SEASON=
-PUBLIC_TIMEZONE=Asia/Tokyo
 ANISONARY_REQUIRE_API_DATA=false
 ```
 
@@ -58,6 +57,8 @@ ANISONARY_REQUIRE_API_DATA=false
 npx playwright install chromium
 npm run verify:full
 ```
+
+PR 的靜態建置產物保留 14 天。主分支與合併佇列沿用儲存庫的保留期限。
 
 `verify:full` 是本機與 CI 共用的完整 gate，包含原有單元、型別、CSP、Service Worker、公開檔案／產物、依賴稽核、Cloudflare dry-run 及核心瀏覽器流程，並檢查 [目錄統計](./CATALOG_STATS.md) 是否過期。正常網站 build 只有一份；來源、設定、環境或產物不吻合時不重用。日常資料批次使用 `verify:batch` 更新統計；正式部署仍需當次明確授權與固定版本驗收。
 
@@ -99,11 +100,11 @@ npm run cf:deploy
 - `Content-Security-Policy`、`X-Frame-Options`、`X-Content-Type-Options`、`Referrer-Policy`、`Permissions-Policy`；
 - CSP 不包含 `unsafe-inline`、`unsafe-eval` 或 wildcard，並保持 `script-src-attr 'none'`、`style-src-attr 'none'`；
 - preview hostname 有 `X-Robots-Tag: noindex`；
-- `_astro`、`/assets` 與 `/search-index` 使用預期 cache policy，HTML 不被長期固定；搜尋索引有 `X-Robots-Tag: noindex`，清單與內容雜湊吻合；
+- `_astro` 與 `/search-index` 使用預期 cache policy，HTML 不被長期固定；搜尋索引有 `X-Robots-Tag: noindex`，清單與內容雜湊吻合；
 - `/manifest.webmanifest` 可讀取，`/sw.js` 使用 revalidation 與根 scope；只預載斷線提示和共用資產，總量不超過 512 KiB，更新時清除本產品舊版快取；
 - 搜尋結果沒有 remote poster request，搜尋字詞不離開瀏覽器；
 - YouTube 啟動前沒有 iframe 或 thumbnail request，啟動後使用 privacy-enhanced domain；
-- repository catalogue 顯示「已審閱動畫目錄」，不顯示 Mock Data notice；
+- 首頁顯示「日本 TV 動畫歌曲」，資料來源頁可查閱目錄統計與來源，沒有 Mock Data 提示。
 - 歌曲顯示 reviewed source ledger，static API 每筆 theme 同時有第一方及交叉核對來源，且不包含完整度百分比；
 - season list、所有已發布 season detail 及 anime detail JSON assets 通過 live contract，未知 API route 回應 `404`；
 - secrets、非公開基礎設施資料和私有營運記錄沒有進入 tracked files 或 build output。

@@ -4,17 +4,17 @@
 
 ## 工作階段
 
-1. 核對 Git 狀態及相關文件，從 checkpoint 的最後可靠進度接續，保留已有修改。
+1. 核對工作樹、分支、HEAD、未提交變更、checkpoint 首段與末批。分清本機驗收、已合併待驗及正式基線。草稿須先確認可讀、基底與差異相符，缺失時從已保存的公開資料和來源重建。保留既有修改。
 2. 沿用已登記的目標、固定年份、用途範圍、資料截止日及完成條件；對照既有名冊，逐項更正已核實的範圍錯誤。以權利方、製作委員會或原播電視台的資料確認日本製作或日本參與聯合製作，並核對日本電視播出的季度與歌曲用途。海外配音、授權或日本播映本身不足以認定製作地。
-3. 由新季度往舊季度選取下一批。每批預設 20–30 筆用途或約 10 部動畫；先確認曲名、演唱及動畫用途，再補創作名單、已證實音源、官方影片、收錄發行品與正版外連。
+3. 按 workflow 的「逐季對帳與補漏」從新季度往舊季度選取下一批，並併查共用來源的舊缺口。每批預設 20–30 筆用途或約 10 部動畫；先確認曲名、演唱及動畫用途，再補創作名單、已證實音源、官方影片、收錄發行品與正版外連。
 4. 新格式只需以 3–5 首真實歌曲完成相容格式、parser、公開 JSON 及頁面展示；已接通的能力直接沿用。歌曲、動畫用途、音源、發行品及平台項目分開，保持公開 ID 與 URL 穩定。
 5. 重用有效證據及原核對日期，只查真正缺口與到期項目。兩輪定向查找仍無明確證據時，記錄缺口和續查條件，繼續其他歌曲。
-6. 按變更矩陣收尾檢查一次，預覽實際新增內容，更新同一 checkpoint 的公開 ID、實際差異、驗證結果及下一批位置。
+6. 對例外話、同曲異版、製作地與撤回項目獨立複核。按變更矩陣收尾檢查一次，核對每筆變更的 JSON、頁面錨點、搜尋及相關季度，更新同一 checkpoint 的公開 ID、實際差異、驗證結果及下一批位置。
 7. 已驗證階段以範圍明確的本機 commit 及可還原備份保存；相對正式基線累積至少100個不重複用途的實質歌曲資料更新，再集中推送及發布。純日期、形式說明或待辦文字不計門檻；沿用既有 draft PR，以新固定 head 驗收發布集合。提交前排除密鑰、私人資訊、logs、原始資料及本機測試產物；必要的通用測試邏輯可以公開。
 
 ## 來源並行查核
 
-可按工作槽安排最多三個研究工作，另保留主整合工作。啟動前在同一 checkpoint 登記公開作品／用途 ID，按不重疊作品分組；研究結果只交付已查核事實、精確來源、欄位支持範圍、核對日期及缺口觸發條件。同一來源由研究工作共用已核結果，避免重複取得。
+可按工作槽安排最多三個研究工作，另保留主整合工作。按不重疊作品分組，或分查原播逐話、唱片創作名單、地區平台曲目。以既有公開 ID 對齊，研究結果只交付已查核事實、精確來源、欄位支持範圍、核對日期及缺口觸發條件。同一來源由研究工作共用已核結果，避免重複取得。
 
 研究工作不修改共用 seed、checkpoint 或建置輸出，不自行提交或發布。主整合先比對當前公開資料與既有 override，保留已核名義、用途標籤及歷史關係，再統一修改、驗證、備份、提交及走既有發布流程。動態網頁須確認普通渲染的正文；只取得 shell、搜尋摘要或訪問失敗時，不能當成完整欄位證據。
 
@@ -26,4 +26,4 @@
 
 ## English handoff
 
-Resume from the shared checkpoint. Preserve the fixed scope, evidence cutoff, stable identities and existing work. Verify song identity and anime use before enriching creators, recordings, releases and official platform appearances. Reuse valid sources, retain actual review dates and save unresolved gaps after two targeted search rounds. Run the applicable checks once and record the public changes and next position. Commit reviewed batches locally with recoverable backups. Push and publish an aggregate only after at least 100 distinct anime-song uses have verified substantive updates against the last verified production baseline; date-only, form-note and follow-up-text changes do not count. Reuse the existing draft PR and verify its new pinned head. Commit and publish only the reviewed, authorised scope; exclude credentials, private information, raw responses, logs and local test artifacts. Pause on request, save progress and resume only with explicit instruction. Keep batch completion and overall completion separate, and verify deployment independently from local builds.
+Resume the Japanese TV catalogue from the last verified checkpoint. Check the pending release and draft separately. Reconcile seasonal rosters, episode exceptions and exact regional tracks. Preserve the fixed scope, evidence cutoff, stable identities and existing work. Verify song identity and anime use before enriching creators, recordings, releases and official platform appearances. Reuse valid sources, retain actual review dates and save unresolved gaps after two targeted search rounds. Run the applicable checks once and record the public changes and next position. Commit reviewed batches locally with recoverable backups. Push and publish an aggregate only after at least 100 distinct anime-song uses have verified substantive updates against the last verified production baseline; date-only, form-note and follow-up-text changes do not count. Reuse the existing draft PR and verify its new pinned head. Commit and publish only the reviewed, authorised scope; exclude credentials, private information, raw responses, logs and local test artifacts. Pause on request, save progress and resume only with explicit instruction. Keep batch completion and overall completion separate, and verify deployment independently from local builds.

@@ -31,14 +31,13 @@ cp .env.example .env
 正常 static build 使用以下公開 build-time 設定：
 
 ```text
-PUBLIC_API_BASE_URL=
+# PUBLIC_API_BASE_URL=https://your-deployment-hostname.example/api/v1
 PUBLIC_SITE_URL=https://your-deployment-hostname.example
-PUBLIC_DEFAULT_SEASON=2026-summer
-PUBLIC_TIMEZONE=Asia/Tokyo
+PUBLIC_DEFAULT_SEASON=
 ANISONARY_REQUIRE_API_DATA=false
 ```
 
-把 `PUBLIC_SITE_URL` 換成你最後會公開的 HTTPS hostname。它會進入 canonical、Open Graph 與 sitemap，因此不得放 token、credential、private hostname 或 query string。正常 build 保持 `PUBLIC_API_BASE_URL` 空白；repository-reviewed snapshot 會同時產生 HTML 與同源 static JSON。
+把 `PUBLIC_SITE_URL` 換成最後會公開的 HTTPS 網址，在執行建置的 shell 或 CI 同步設定此環境變數，建置後核對首頁 canonical。它會進入 canonical、Open Graph 與 sitemap，因此不得放 token、credential、private hostname 或 query string。靜態建置省略 `PUBLIC_API_BASE_URL`。repository-reviewed snapshot 會同時產生 HTML 與同源 static JSON。
 
 `.env`、`.env.*`、`dist` 與 `.wrangler` 已被 `.gitignore` 排除。不要改成 force-add，也不要把 Cloudflare token、account metadata、原始 API response、database export、private source adapter 或 crawler output 放入 tracked files。
 
@@ -123,7 +122,7 @@ npm run cf:deploy
 4. Build command 設為 `npm run build`；
 5. Deploy command 設為 `npx wrangler deploy`；
 6. 若啟用 non-production branch builds，preview deploy command 使用 `npx wrangler versions upload`；
-7. 把 `PUBLIC_SITE_URL`、`PUBLIC_DEFAULT_SEASON`、`PUBLIC_TIMEZONE` 與 `ANISONARY_REQUIRE_API_DATA=false` 設為 build variables；不要把 secret 放進公開 variable；
+7. 把 `PUBLIC_SITE_URL`、`PUBLIC_DEFAULT_SEASON` 與 `ANISONARY_REQUIRE_API_DATA=false` 設為 build variables；不要把 secret 放進公開 variable；
 8. 保持 GitHub Actions 作獨立 quality gate；它不負責 deployment。
 
 Workers Builds 預設可為連接的 project 管理 deploy credential。若改用自訂 API token，只給必要權限並保存於 Cloudflare 的 secret setting；repository、workflow、README 與 build log 都不應出現 token value。

@@ -72,29 +72,32 @@ export function summarizeCatalog(seasons, anime) {
   const directVideoIds = new Set(themes.flatMap((theme) => theme.links
     .filter((link) => link.platform === "YouTube" && link.linkType === "direct_track")
     .flatMap((link) => youtubeLinkId(link.url) ? [youtubeLinkId(link.url)] : [])));
-  const scopedAnime = (memberships) => [...new Set(memberships.flatMap((season) => season.anime.map((card) => card.slug)))].map((slug) => {
-    const detail = bySlug.get(slug);
-    if (!detail || memberships.some((season) => season.anime.some((card) => card.slug === slug && card.id !== detail.id))) {
-      throw new Error("Missing or inconsistent anime in statistics inputs.");
+  function scopedAnime(seasonList) {
+    const memberships = new Map();
+    for (const season of seasonList) {
+      for (const card of season.anime) {
+        const detail = bySlug.get(card.slug);
+        if (!detail || detail.id !== card.id) throw new Error("Missing or inconsistent anime in statistics inputs.");
+        const ids = memberships.get(detail) ?? new Set();
+        if (ids.has(season.id)) throw new Error("Duplicate seasonal membership in statistics inputs.");
+        ids.add(season.id);
+        memberships.set(detail, ids);
+      }
     }
-    const memberIds = new Set(memberships.filter((season) => season.anime.some((card) => card.slug === slug)).map((season) => season.id));
-    return { ...detail, themes: detail.themes.filter((theme) => !theme.seasonIds || theme.seasonIds.some((id) => memberIds.has(id))) };
-  });
+    return Array.from(memberships, ([detail, ids]) => ({
+      ...detail,
+      themes: detail.themes.filter((theme) => !theme.seasonIds || theme.seasonIds.some((id) => ids.has(id)))
+    }));
+  }
   const quarterStats = seasons.map((season) => {
-    if (new Set(season.anime.map((card) => card.slug)).size !== season.anime.length) {
-      throw new Error("Duplicate seasonal membership in statistics inputs.");
-    }
-    const uses = season.anime.flatMap((card) => {
-      const detail = bySlug.get(card.slug);
-      if (!detail || detail.id !== card.id) throw new Error("Missing or inconsistent anime in statistics inputs.");
-      return detail.themes.filter((theme) => !theme.seasonIds || theme.seasonIds.includes(season.id));
-    });
+    const owners = scopedAnime([season]);
+    const uses = owners.flatMap((detail) => detail.themes);
     return {
       id: season.id, year: season.year, quarter: season.quarter,
       anime: season.anime.length, uses: uses.length, types: countUses(uses),
       basicSources: uses.filter(hasBasicSources).length,
       fieldEvidence: uses.filter((theme) => theme.dataStatus?.basic === "field_evidence_recorded").length,
-      progress: summarizeProgress(scopedAnime([season])),
+      progress: summarizeProgress(owners),
       recordedCreditRoles: uses.filter((theme) => ["lyrics", "composition", "arrangement"]
         .every((role) => theme.credits.some((credit) => credit.role === role))).length
     };

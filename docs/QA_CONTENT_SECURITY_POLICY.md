@@ -29,11 +29,7 @@ build 也會檢查 HTML attributes 與 remote media origins。新增 inline even
 ## Automated verification／自動驗證
 
 ```bash
-npm run lint
-npm test
-npm run build
-npm run cf:check
-npm run test:e2e
+npm run verify:full
 ```
 
 驗證覆蓋：
@@ -42,7 +38,7 @@ npm run test:e2e
 - minimal source allowlist；
 - inline attribute 與意外 remote origin 的 fail-closed 行為；
 - `_headers` 單一 CSP 注入及 Cloudflare 每行長度限制；
-- 最終 147 個 HTML 頁面沒有 inline event／style attributes；
+- 當次建置的所有 HTML 頁面沒有 inline event／style attributes；
 - 瀏覽器收到 CSP 後，theme、search、season filter、poster fallback、Service Worker 與 lazy YouTube 流程仍可操作；
 - browser console 沒有 CSP violation。
 

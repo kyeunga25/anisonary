@@ -1,0 +1,19 @@
+import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
+
+export const curated2016SpringThemeVideos: CuratedThemeVideoOverrideMap = {
+  "21236:ED:1": [{"youtubeVideoId": "tE8D3KHTE3I", "title": "シクラメン / Believe", "channelName": "shikuramenofficial", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21427:OP:1": [{"youtubeVideoId": "oElZrsf2I94", "title": "怪盗ミラクル少年ボーイ2 (TVアニメver.)", "channelName": "ARUKARA - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "c4QyjemrBJU", "title": "怪盗ミラクル少年ボーイ2", "channelName": "ARUKARA - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21427:ED:1": [{"youtubeVideoId": "TYP4JUsWaXM", "title": "Fuki Commune - 輝く夜へようこそ！ (Music Video Short ver.)", "channelName": "Victor Entertainment", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "J_u5BqAq9co", "title": "輝く夜へようこそ！", "channelName": "Fuki Commune - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:OP:1": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:ED:1": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:OP:2": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:ED:2": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:OP:3": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:ED:3": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:OP:4": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21499:ED:5": [{"youtubeVideoId": "Z13_SxiTWjM", "title": "TVアニメ「双星の陰陽師」OPED集", "channelName": "avex pictures", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21450:OP:1": [{"youtubeVideoId": "5r4W0_JVLP8", "title": "THE DU｜Crazy Noisy Bizarre Town 試聴", "channelName": "ワーナー ブラザース 公式チャンネル", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21450:OP:3": [{"youtubeVideoId": "oDba5-eFQJE", "title": "batta「chase」MUSIC VIDEO", "channelName": "ワーナー ブラザース 公式チャンネル", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21450:OP:4": [{"youtubeVideoId": "UBlWHD8LnTY", "title": "青木カレン・ハセガワダイスケ｜Great Days 音源試聴", "channelName": "ワーナー ブラザース 公式チャンネル", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21450:ED:1": [{"youtubeVideoId": "HQt6jIKNwgU", "title": "Savage Garden - I Want You (Official Video)", "channelName": "SavageGardenVEVO", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+};

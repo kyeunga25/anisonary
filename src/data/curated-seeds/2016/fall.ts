@@ -1,3 +1,13 @@
+import { anime87476 } from "@/data/curated-seeds/2016/cardfight-vanguard-g-next";
+import { anime97591 } from "@/data/curated-seeds/2016/bloodivores";
+import { anime21859 } from "@/data/curated-seeds/2016/kaitou-joker-4";
+import { anime87530 } from "@/data/curated-seeds/2016/dream-festival";
+import { anime21850 } from "@/data/curated-seeds/2016/magic-kyun-renaissance";
+import { anime21871 } from "@/data/curated-seeds/2016/vivid-strike";
+import { anime21715 } from "@/data/curated-seeds/2016/shakunetsu-no-takkyuu-musume";
+import { anime21740 } from "@/data/curated-seeds/2016/bubuki-buranki-hoshi-no-kyojin";
+import { anime21686 } from "@/data/curated-seeds/2016/watashi-ga-motete-dousunda";
+import { anime21051 } from "@/data/curated-seeds/2016/nanbaka";
 import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
 import { soushinShoujoMatoi } from "@/data/curated-seeds/2016/soushin-shoujo-matoi";
 import { longRiders } from "@/data/curated-seeds/2016/long-riders";
@@ -71,4 +81,14 @@ export const curated2016FallSeeds: readonly CuratedAnimeSeed[] = [
   stellaNoMahou,
   longRiders,
   soushinShoujoMatoi,
+  anime21051,
+  anime21686,
+  anime21740,
+  anime21715,
+  anime21871,
+  anime21850,
+  anime87530,
+  anime21859,
+  anime97591,
+  anime87476,
 ];

@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Anisonary 動畫歌典",
   "short_name": "Anisonary",
-  "description": "按季度與動畫，找到每一首 OP／ED 的官方入口。",
+  "description": "按季度或動畫查找片頭曲、片尾曲、插曲及官方連結。",
   "lang": "zh-Hant",
   "dir": "ltr",
   "start_url": "/",
@@ -22,14 +22,14 @@
     {
       "name": "跨季度搜尋",
       "short_name": "搜尋",
-      "description": "本機搜尋動畫、OP／ED 與歌手",
+      "description": "本機搜尋動畫、歌曲與歌手",
       "url": "/search/"
     },
     {
-      "name": "2026 夏季動畫",
-      "short_name": "2026 夏季",
-      "description": "瀏覽已核對的 2026 夏季目錄",
-      "url": "/seasons/2026-summer/"
+      "name": "季度目錄",
+      "short_name": "季度",
+      "description": "按年份和季度瀏覽動畫歌曲",
+      "url": "/catalog/"
     },
     {
       "name": "資料來源",

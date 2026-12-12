@@ -66,9 +66,25 @@ Anisonary 是可追溯的日本 TV 動畫歌曲目錄：讀者可以由一列歌
 
 季度報告維持全部已公開用途的分母，另說明本批優先種類與延後項目；沒有來源支持的作品格式與完整作品聯集，不建立假定的「標準 TV 總數」。整季全部種類完成與優先 TV 階段完成分開判定。明確指定年份與種類優先於下列一般新季度規則。
 
-日期已進入新季度時，先處理新季度；已知新公告、更正、下架及發行日到期的資料可插隊。一般整理順序是秋 → 夏 → 春 → 冬，再進入上一年；以執行當日與實際 registry 決定，不永久固定於某一季。作品首播季度、歌曲發行日期與影片上架日期分開處理。
+固定範圍按秋 → 夏 → 春 → 冬倒序接續。截止日後的新公告另記差異，後來取得的資料可用來佐證截止日前的事實，保留實際查閱日期。電視首播、串流先行、唱片發行、影片上架與目前地區供應分別核對。
 
 預設每批 20–30 筆主題曲用途，或約 10 套動畫；輪替歌很多時減少作品數。先完成一批，再接下一批。創作名單或 album 資訊缺失不阻擋身分與用途已證實的歌曲；核心身分有衝突則只暫停該筆。沒有官方影片也可發布歌曲。
+
+## 逐季對帳與補漏
+
+固定 2007–2026 年共 80 季。以 [收集進度](./CATALOG_COLLECTION_STATUS.md) 記錄各季對帳結果，以 [目錄統計](./CATALOG_STATS.md) 定位已存資料的缺口。兩者分工如下。
+
+| 對帳單位 | 核對方法 | 尚未解決時 |
+| --- | --- | --- |
+| 季度與作品 | 比對不同來源的季度名冊、原播台節目表與上季續播名單，按作品 ID 合併別名。逐一核對聯集中缺列及多列的作品、分割季度、延播與跨年集數，另列延後的短篇及特番。 | 製作地與日本 TV 編成各須有依據。純網播、海外製作僅在日本播出、單純配音或外包均不足以入選。串流先行者核實同一作品的日本電視版。未決項目只記數量與缺少的證據，未審核名單不公開。 |
+| 作品與集數 | 依原播版分話核對 OP、ED、插曲與其他實際用途。以已證實的連續區間整理，逐項查首末話、換曲前後、缺號、重疊、總集篇、特別話及更換演唱者的例外。 | 區分已公告、已播出、有證據不設該用途、待核。未播不推集數，沒列曲名不推無歌。不同版、話數編號或來源衝突僅保留能證實的範圍。 |
+| 歌曲與版本 | 由用途追到歌曲、詞曲作者、各版演唱及編曲、發行品的版本／碟／軌、官方影片與各區正版曲目。再由平台曲目反查演唱、版本名與曲序，排查同名誤接和漏列的 TV size、全曲、角色版等。 | 先核香港，再查其他有授權的地區。平台目錄、實際可播放、購買與影片嵌入分開判定。未證實同一錄音時保留已知曲目或發行關係，不推錄音 ID 或可用性。 |
+
+**每批並行補漏。** 沿季度接點推進，同時依現有公開 JSON 將相關舊缺口按作品、歌曲、發行品與共用來源合併查核。優先處理可能漏收或錯收的作品、無用途作品、基本證據及用途季度，再處理缺歌曲 ID、創作者、音源和地區曲目。同時檢視 `pendingFields` 與 `followUp`，有一條平台連結仍可能缺另一版本。跨季用同一用途 ID 去重，缺少歌曲 ID 的用途先逐筆辨識。不可把不同待辦欄的數字相加推算歌曲缺口。
+
+**證據複核。** 保留可定位的頁面、話數或曲序與欄位依據。搜尋摘要、同稿轉載及模型推論不能充當獨立佐證。標明實際查看的材料層次，分清標題／簡介、逐話轉錄、原片掛字與聽到的音軌。對製作地、首末話例外、來源衝突、共用歌曲或錄音 ID、撤回項目，合入前從原始來源反向複核結論。兩輪後仍不明時寫明缺哪一項證據及何時再查，不用推測填空。
+
+**季度收尾。** 逐季保留名冊依據、涵蓋類型、已核對範圍、未決差異與續查條件。以清單差集檢查缺漏，再由公開 JSON 反查作品頁、搜尋與季度入口。首輪結束後回查未結項及延後類別。所有季度名冊與必需用途對帳完成、已核實的適用詳細資料可在正式站與公開 JSON 查到、其餘可選欄位已逐項交代查證限制並通過正式驗收，才可記為整體完成。
 
 ## 要保存的五種關係
 
@@ -162,7 +178,7 @@ flowchart LR
 3. **核心先行**：逐歌核對曲名、演唱名義、動畫用途、第一方及 cross-check；關聯到穩定 theme ID。跨季作品保持一個動畫頁。可以使用既有有效 cross-check，不需要每次再找兩個全新網站。
 4. **同次補齊**：從已開啟官方音樂／發行頁取得 credits、音源版本、發行品及 smart link。只為真正缺失的欄位進行定向查找；記錄可證實的官方不同影片及平台項目。
 5. **差異合入**：更新確切 seed／來源／影片／已支援的新欄位。先比對既有 override，避免 seed 修改被舊 override 蓋掉。沿用證據保留日期，只有實際重新查閱的來源更新日期；批次時間不代表全部欄位重新驗證。
-6. **收尾一次**：按下表跑必要檢查，預覽本批有代表性的歌曲、版本和發行品，確認新增資料確實出現在網頁與 JSON。失敗只處理本批相關原因；不修改正常程式或降低資料 gate 遷就舊測試。
+6. **收尾一次**：按下表跑必要檢查，逐一比對新增及修正用途的公開 JSON、作品頁錨點與關聯資料，核對搜尋與受影響季度入口。撤回項目按完整 ID 及路徑檢查，避免誤傷同名或相近識別。失敗只處理本批相關原因；不修改正常程式或降低資料 gate 遷就舊測試。
 7. **留接點**：更新同一進度表的批次 ID、已展示的 theme ID、完成層次、未解缺口類別、續查觸發條件、檢查結果與下一批。未審核候選或原始取回資料只留在獲授權的非公開工作區；沒有這種工作區時，不把它們寫進公開文件。
 
 已授權本機提交時，每個通過必要檢查的階段建立一個範圍明確的 commit，簡短記錄資料差異、驗證範圍及仍有的缺口。只提交該階段相關內容；既有無關修改及未驗證資料保留在工作區。checkpoint 記錄已建立的 commit 與批次對應，推送及部署另按明確授權處理。
@@ -176,6 +192,7 @@ flowchart LR
 - checkpoint 保存正式基線、待發布 commit／用途集合、累積數及驗證狀態，清楚區分本機已提交、已推送草稿、預覽已驗及正式發布。未整合研究不計入門檻。
 - 達標後把已審閱 commit 集中推送至既有發布分支，優先沿用對應 draft PR；更新固定 head、範圍與說明，不建立重複 PR、不強制覆寫遠端。
 - 每批仍執行變更矩陣要求的單元、建置、公開邊界及資料預覽；完整發布 gate、必要 CI、Workers Builds、遠端預覽及 production 驗收在發布集合收尾執行。可沿用來源相同的有效證據，不為每個小批次重跑發布流程。
+- 固定候選的 CI 及 Workers 預覽通過才可按授權合併。合併後先確認 main 來源提交、CI 產物和生效的 Workers 版本，再核對正式頁面、API、搜尋、錨點與海報牆。未驗收前保留原基線，將已合併範圍單列，避免重送。整體最後不足門檻的尾批按最後有效授權處理。
 - 工作階段因停止條件結束時，保存本機 commit、可還原備份與可靠接點；門檻未到不為收尾而額外推送或部署。
 
 遇到一筆難題就保留其原有 reviewed 資料／略過未知欄位，繼續其餘歌曲。沒有新證據且沒有到期觸發的記錄不重查。對已公開作品的缺口，續查條件可寫「single 發售」、「官方曲目表出現」、「新官方影片」、「來源恢復」；不以另一輪開始為理由重查。
@@ -206,7 +223,7 @@ flowchart LR
 
 ## English handoff
 
-The long-term target is the latest twenty calendar years, with the range and evidence cutoff fixed when a goal starts. Work newest to oldest in bounded batches. Publish verified song identities and anime uses first, then enrich credits, recording variants, releases and official platform appearances. Keep media presentation separate from recording identity. Preserve stable IDs, field evidence and actual source dates. Implement the minimal optional schema once with a small real-data slice; do not migrate the entire catalogue first. Reuse valid evidence, revisit only changes or due items, and run checks once per applicable batch. Save the current goal, acceptance criteria and checkpoint. Start or resume on explicit instruction; stop new work promptly on pause or stop, preserve progress, and wait for a resume instruction. A batch size is not the completion criterion for a larger goal. Keep unreviewed inputs and collection tooling outside the public repository; commit, push and deployment require the current task's authorization.
+The active scope covers non-adult Japanese TV anime from 2007 through 2026, with a 2026-10-14 cutoff. Reconcile all 80 seasons, verify Japanese production and TV broadcast separately, and check episode exceptions and regional track identities before closing outstanding gaps. Work newest to oldest in bounded batches. Publish verified song identities and anime uses first, then enrich credits, recording variants, releases and official platform appearances. Keep media presentation separate from recording identity. Preserve stable IDs, field evidence and actual source dates. Implement the minimal optional schema once with a small real-data slice; do not migrate the entire catalogue first. Reuse valid evidence, revisit only changes or due items, and run checks once per applicable batch. Save the current goal, acceptance criteria and checkpoint. Start or resume on explicit instruction; stop new work promptly on pause or stop, preserve progress, and wait for a resume instruction. A batch size is not the completion criterion for a larger goal. Keep unreviewed inputs and collection tooling outside the public repository; commit, push and deployment require the current task's authorization.
 
 跨季續播保留原始seed與公開ID，以季度registry的anime ID關聯既有作品，歌曲使用有證據的`seasonIds`；新增季度seed時保留registry內引用其他季度seed的既有ID，不以本檔seed清單覆蓋續播關聯。尚未逐曲確認用途季度時，可明列`seasonIds: []`並保存`use_quarters`續查條件；保留全站搜尋及動畫頁歌曲，不自動掛入作品的新季度。舊記錄省略欄位的相容行為不變，只在實際處理作品時逐筆採用，不批量搬移歷史資料。
 
