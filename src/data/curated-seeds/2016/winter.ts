@@ -1,3 +1,7 @@
+import { anime21202 } from "@/data/curated-seeds/2016/kono-subarashii-sekai-ni-shukufuku-wo";
+import { anime21319 } from "@/data/curated-seeds/2016/ao-no-kanata-no-four-rhythm";
+import { anime21258 } from "@/data/curated-seeds/2016/akagami-no-shirayuki-hime-2nd-season";
+import { anime21188 } from "@/data/curated-seeds/2016/saijaku-muhai-no-bahamut";
 import { anime21201 } from "@/data/curated-seeds/2016/schwarzesmarken";
 import { anime21428 } from "@/data/curated-seeds/2016/hai-to-gensou-no-grimgar";
 import { anime21256 } from "@/data/curated-seeds/2016/dimension-w";
@@ -45,4 +49,8 @@ export const curated2016WinterSeeds: readonly CuratedAnimeSeed[] = [
   anime21256,
   anime21428,
   anime21201,
+  anime21188,
+  anime21258,
+  anime21319,
+  anime21202,
 ];
