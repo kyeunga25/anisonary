@@ -14,7 +14,7 @@ export const anime21341: CuratedAnimeSeed = {
   "startDate": "2016-01-15",
   "editorialWeekday": 5,
   "broadcastTimeJst": "25:55",
-  "broadcastLabel": "ポリゴン・ピクチュアズ 製作。TBS 於節目日 2016 年 1 月 15 日起週五 25:55 JST、MBS 於週五 26:10 播出。冬季第 1–11 話，春季第 12、13 話於 4 月 1、8 日在 TBS 改為 25:57、26:40。日本 Netflix 自 1 月 19 日起上架。",
+  "broadcastLabel": "ポリゴン・ピクチュアズ 製作。節目日 2016 年 1 月 15 日首話延後 15 分鐘，TBS 26:10、MBS 26:25、CBC 26:58 JST。通常為週五 TBS 25:55、MBS 26:10。冬季第 1–11 話，春季第 12、13 話於 4 月 1、8 日在 TBS 改為 25:57、26:40。日本 Netflix 自 1 月 19 日起上架。",
   "officialSiteUrl": "https://www.ppi.co.jp/works/ajin_tv/?l=j",
   "verifiedAt": "2026-12-12",
   "metadataVerifiedAt": "2026-12-12",
@@ -46,14 +46,14 @@ export const anime21341: CuratedAnimeSeed = {
       "label": "動畫官網｜時段異動",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://cal.syoboi.jp/tid/4044/time",
       "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
       "role": "broadcast_cross_check",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://animeanime.jp/article/2016/01/19/26612.html",

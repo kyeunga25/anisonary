@@ -1,3 +1,7 @@
+import { anime21364 } from "@/data/curated-seeds/2016/gate-jieitai-kanochi-nite-kaku-tatakaeri-part-2";
+import { anime21264 } from "@/data/curated-seeds/2016/phantasy-star-online-2-the-animation";
+import { anime21365 } from "@/data/curated-seeds/2016/dagashi-kashi";
+import { anime20880 } from "@/data/curated-seeds/2016/durarara-x2-ketsu";
 import { anime21202 } from "@/data/curated-seeds/2016/kono-subarashii-sekai-ni-shukufuku-wo";
 import { anime21319 } from "@/data/curated-seeds/2016/ao-no-kanata-no-four-rhythm";
 import { anime21258 } from "@/data/curated-seeds/2016/akagami-no-shirayuki-hime-2nd-season";
@@ -53,4 +57,8 @@ export const curated2016WinterSeeds: readonly CuratedAnimeSeed[] = [
   anime21258,
   anime21319,
   anime21202,
+  anime20880,
+  anime21365,
+  anime21264,
+  anime21364,
 ];
