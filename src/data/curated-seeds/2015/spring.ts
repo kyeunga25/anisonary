@@ -1,3 +1,19 @@
+import { anime20662 } from "@/data/curated-seeds/2015/uta-no-prince-sama-maji-love-revolutions";
+import { anime20983 } from "@/data/curated-seeds/2015/mikagura-gakuen-kumikyoku";
+import { anime20930 } from "@/data/curated-seeds/2015/etotama";
+import { anime20839 } from "@/data/curated-seeds/2015/triage-x";
+import { anime20876 } from "@/data/curated-seeds/2015/nisekoi-2";
+import { anime21004 } from "@/data/curated-seeds/2015/kaitou-joker-2";
+import { anime20654 } from "@/data/curated-seeds/2015/hello-kiniro-mosaic";
+import { anime20727 } from "@/data/curated-seeds/2015/kekkai-sensen";
+import { anime20912 } from "@/data/curated-seeds/2015/hibike-euphonium";
+import { anime20979 } from "@/data/curated-seeds/2015/gunslinger-stratos-the-animation";
+import { anime20762 } from "@/data/curated-seeds/2015/sidonia-no-kishi-daikyuu-wakusei-seneki";
+import { anime20792 } from "@/data/curated-seeds/2015/fate-stay-night-unlimited-blade-works-2nd-season";
+import { anime20964 } from "@/data/curated-seeds/2015/punch-line";
+import { anime20872 } from "@/data/curated-seeds/2015/plastic-memories";
+import { anime20920 } from "@/data/curated-seeds/2015/dungeon-ni-deai-wo-motomeru-no-wa-machigatteiru-darou-ka";
+import { anime20698 } from "@/data/curated-seeds/2015/yahari-ore-no-seishun-love-come-wa-machigatteiru-zoku";
 import { anime17919 } from "@/data/curated-seeds/2015/houkago-no-pleiades";
 import { anime20966 } from "@/data/curated-seeds/2015/yamada-kun-to-7-nin-no-majo";
 import { anime20814 } from "@/data/curated-seeds/2015/re-kan";
@@ -45,4 +61,20 @@ export const curated2015SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime20814,
   anime20966,
   anime17919,
+  anime20698,
+  anime20920,
+  anime20872,
+  anime20964,
+  anime20792,
+  anime20762,
+  anime20979,
+  anime20912,
+  anime20727,
+  anime20654,
+  anime21004,
+  anime20876,
+  anime20839,
+  anime20930,
+  anime20983,
+  anime20662,
 ];
