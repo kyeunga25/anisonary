@@ -49,7 +49,9 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
     "2017-winter",
     "2017-spring",
     "2017-summer",
-    "2017-fall"
+    "2017-fall",
+    "2015-spring",
+    "2015-summer"
   ],
   "startDate": "1988-10-03",
   "titleJa": "それいけ！アンパンマン",
@@ -63,10 +65,10 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
   "anilistUrl": "https://anilist.co/anime/1960/Sore-Ike-Anpanman",
   "editorialWeekday": 5,
   "broadcastTimeJst": "10:55",
-  "broadcastLabel": "1988/10/3日本電視台首播。關東日本電視台原播週五10:55–11:25 JST；2020/5/8至7月底改播舊話，8/7恢復新話。 2018年日本電視台同為週五10:55–11:25 JST，10月5日第1424話為TV三十周年編成。 2015 秋至 2016 冬日本電視台關東時段為週五 16:20，2016 年 4 月起改為週五 10:55。2016 年 7 月 15、22 日及 2017 年 7 月 21、28 日改播電影前後篇。",
+  "broadcastLabel": "1988/10/3日本電視台首播。關東日本電視台原播週五10:55–11:25 JST；2020/5/8至7月底改播舊話，8/7恢復新話。 2018年日本電視台同為週五10:55–11:25 JST，10月5日第1424話為TV三十周年編成。 2015 春至 2016 冬日本電視台關東時段為週五 16:20，2016 年 4 月起改為週五 10:55。2016 年 7 月 15、22 日及 2017 年 7 月 21、28 日改播電影前後篇。",
   "status": "airing",
   "verifiedAt": "2026-11-16",
-  "metadataVerifiedAt": "2026-12-12",
+  "metadataVerifiedAt": "2026-12-20",
   "sourceReferenceUrls": [
     "https://img.tvb.com/ti_img/event/static/programmeconnect2020/pdf/file_path_20200408101703000_15757497.pdf",
     "https://www.ntv.co.jp/anpanman/",
@@ -111,7 +113,12 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
     "https://tgws.plus/anpandb/tv-1314b",
     "https://tgws.plus/anpandb/tv-1318b",
     "https://tgws.plus/anpandb/tv-1322b",
-    "https://tgws.plus/anpandb/tv-1326b"
+    "https://tgws.plus/anpandb/tv-1326b",
+    "https://www.mau2.com/anime/soreikeanpanman-27",
+    "https://www.videor.co.jp/tvrating/2015/04/1597.html",
+    "https://www.videor.co.jp/tvrating/2015/07/1532.html",
+    "https://www.videor.co.jp/tvrating/2015/07/1522.html",
+    "https://www.videor.co.jp/tvrating/2015/07/1517.html"
   ],
   "themes": [
     {
@@ -414,7 +421,7 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "label": "日本テレビ｜2015 年分話及節目安排",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.ntv.co.jp/anpanman/tv_info/2016.html",
@@ -464,6 +471,13 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/soreikeanpanman-27",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -1144,6 +1158,18 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "sore-ike-anpanman-op-1"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-op-1"
         }
       ],
       "sourceMode": "explicit",
@@ -1248,6 +1274,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         }
       ],
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2015-fall",
         "2016-winter",
         "2016-spring",
@@ -1294,8 +1322,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         "2018-summer",
         "2018-fall"
       ],
-      "usageLabel": "日本電視版常規片頭，2020冬至2026秋（截至10/14）；2019年10月更新畫面時沿用本曲。VAP繁中題名為〈麵包超人進行曲〉。2019年日本原播常規片頭涵蓋冬季第1436–1447話、春季第1448–1460話、夏季第1461–1471話及秋季第1472–1483話。10月4日第1472話起更換片頭畫面。 2018年常規片頭為冬季第1387–1399話、春季第1400–1412話、夏季第1413–1423話、秋季第1424–1435話。10月5日第1424話開始更換30周年片頭畫面，沿用同曲。7月13日及20日改播電影上下篇。 2015 秋至 2017 秋第 1283–1386 話常規片頭，三年聖誕特別篇亦沿用。電影分播另計。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 春第 1259–1271 話、夏第 1272–1282 話。7 月 17、24 日電影分播另計。日本電視版常規片頭，2020冬至2026秋（截至10/14）；2019年10月更新畫面時沿用本曲。VAP繁中題名為〈麵包超人進行曲〉。2019年日本原播常規片頭涵蓋冬季第1436–1447話、春季第1448–1460話、夏季第1461–1471話及秋季第1472–1483話。10月4日第1472話起更換片頭畫面。 2018年常規片頭為冬季第1387–1399話、春季第1400–1412話、夏季第1413–1423話、秋季第1424–1435話。10月5日第1424話開始更換30周年片頭畫面，沿用同曲。7月13日及20日改播電影上下篇。 2015 秋至 2017 秋第 1283–1386 話常規片頭，三年聖誕特別篇亦沿用。電影分播另計。",
+      "lastVerifiedAt": "2026-12-20",
       "releases": [
         {
           "id": "apple-hk-1609208257",
@@ -1894,7 +1922,7 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "label": "日本テレビ｜2015 年分話及節目安排",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.ntv.co.jp/anpanman/tv_info/2016.html",
@@ -1923,6 +1951,13 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/soreikeanpanman-27",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -2540,6 +2575,18 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "sore-ike-anpanman-ed-1"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-ed-1"
         }
       ],
       "sourceMode": "explicit",
@@ -2622,6 +2669,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         }
       ],
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2015-fall",
         "2016-winter",
         "2016-spring",
@@ -2650,8 +2699,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         "2018-summer",
         "2018-fall"
       ],
-      "usageLabel": "日本電視版輪替片尾。包括2020春第1500話、2021夏第1544話、2026冬第1721話。2019年輪替話數為冬季第1437、1441、1445話，春季第1449、1453、1457話，夏季第1461、1465、1469話，秋季第1473、1477、1481話。 2018年輪替為冬季第1389、1393、1397話；春季第1401、1405、1409話；夏季第1413、1417、1421話；秋季第1425、1429、1433話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1283、1287、1291、1295、1299、1303、1307、1311、1315、1319、1323、1327、1332、1335、1340、1344、1348、1353、1357、1361、1365、1369、1373、1377、1381、1385 話。2015 年 12 月 18 日另用聖誕畫面。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 春第 1259、1263、1267、1271 話、夏第 1275、1279 話。日本電視版輪替片尾。包括2020春第1500話、2021夏第1544話、2026冬第1721話。2019年輪替話數為冬季第1437、1441、1445話，春季第1449、1453、1457話，夏季第1461、1465、1469話，秋季第1473、1477、1481話。 2018年輪替為冬季第1389、1393、1397話；春季第1401、1405、1409話；夏季第1413、1417、1421話；秋季第1425、1429、1433話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1283、1287、1291、1295、1299、1303、1307、1311、1315、1319、1323、1327、1332、1335、1340、1344、1348、1353、1357、1361、1365、1369、1373、1377、1381、1385 話。2015 年 12 月 18 日另用聖誕畫面。",
+      "lastVerifiedAt": "2026-12-20",
       "releases": [
         {
           "id": "apple-hk-1609208257",
@@ -3250,6 +3299,20 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.ntv.co.jp/anpanman/tv_info/2015.html",
+          "label": "日本テレビ｜2015 年分話及節目安排",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/soreikeanpanman-27",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -3868,6 +3931,18 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "sore-ike-anpanman-ed-2"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-ed-2"
         }
       ],
       "sourceMode": "explicit",
@@ -3954,6 +4029,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         }
       ],
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2015-fall",
         "2016-winter",
         "2016-spring",
@@ -3991,8 +4068,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         "2018-summer",
         "2018-fall"
       ],
-      "usageLabel": "日本電視版輪替片尾。包括2020夏第1503話、2021夏第1547話、2026春第1732話。另有電視台音樂部2023年春至秋、2024年冬夏秋、2025年春夏及2026年10月的具名曲表。2019年輪替話數為冬季第1436、1440、1444話，春季第1448、1452、1456、1460話，夏季第1464、1468話，秋季第1472、1476、1480、1483話。12月20日聖誕特輯未列片尾曲，12月27日第1483話使用本曲。 2018年輪替為冬季第1388、1392、1396話；春季第1400、1404、1408、1412話；夏季第1416、1420話；秋季第1424、1428、1432話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1284、1288、1292、1296、1300、1308、1312、1316、1320、1324、1328、1331、1336、1339、1343、1347、1351、1352、1356、1360、1364、1368、1372、1376、1380、1384 話。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 春第 1260、1264、1268 話、夏第 1272、1276、1280 話。日本電視版輪替片尾。包括2020夏第1503話、2021夏第1547話、2026春第1732話。另有電視台音樂部2023年春至秋、2024年冬夏秋、2025年春夏及2026年10月的具名曲表。2019年輪替話數為冬季第1436、1440、1444話，春季第1448、1452、1456、1460話，夏季第1464、1468話，秋季第1472、1476、1480、1483話。12月20日聖誕特輯未列片尾曲，12月27日第1483話使用本曲。 2018年輪替為冬季第1388、1392、1396話；春季第1400、1404、1408、1412話；夏季第1416、1420話；秋季第1424、1428、1432話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1284、1288、1292、1296、1300、1308、1312、1316、1320、1324、1328、1331、1336、1339、1343、1347、1351、1352、1356、1360、1364、1368、1372、1376、1380、1384 話。",
+      "lastVerifiedAt": "2026-12-20",
       "releases": [
         {
           "id": "apple-hk-1609208257",
@@ -4534,7 +4611,7 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "label": "日本テレビ｜2015 年分話及節目安排",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.ntv.co.jp/anpanman/tv_info/2016.html",
@@ -4549,6 +4626,13 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/soreikeanpanman-27",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -5104,6 +5188,18 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "sore-ike-anpanman-ed-3"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-ed-3"
         }
       ],
       "sourceMode": "explicit",
@@ -5168,6 +5264,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         }
       ],
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2015-fall",
         "2016-winter",
         "2016-spring",
@@ -5196,8 +5294,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         "2018-summer",
         "2018-fall"
       ],
-      "usageLabel": "日本電視版輪替片尾。包括2020冬第1485話、2021夏第1545話、2026夏第1738話。2019年輪替話數為冬季第1438、1442、1446話，春季第1450、1454、1458話，夏季第1462、1466、1470話，秋季第1474、1478、1482話。 2018年輪替為冬季第1390、1394、1398話；春季第1402、1406、1410話；夏季第1414、1418、1422話；秋季第1426、1430、1434話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1285、1289、1293、1297、1301、1305、1309、1313、1317、1321、1325、1329、1333、1337、1341、1345、1349、1354、1358、1362、1366、1370、1374、1378、1382、1386 話。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 春第 1261、1265、1269 話、夏第 1273、1277、1281 話。日本電視版輪替片尾。包括2020冬第1485話、2021夏第1545話、2026夏第1738話。2019年輪替話數為冬季第1438、1442、1446話，春季第1450、1454、1458話，夏季第1462、1466、1470話，秋季第1474、1478、1482話。 2018年輪替為冬季第1390、1394、1398話；春季第1402、1406、1410話；夏季第1414、1418、1422話；秋季第1426、1430、1434話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1285、1289、1293、1297、1301、1305、1309、1313、1317、1321、1325、1329、1333、1337、1341、1345、1349、1354、1358、1362、1366、1370、1374、1378、1382、1386 話。",
+      "lastVerifiedAt": "2026-12-20",
       "releases": [
         {
           "id": "apple-hk-1609208257",
@@ -5741,7 +5839,7 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "label": "日本テレビ｜2015 年分話及節目安排",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.ntv.co.jp/anpanman/tv_info/2016.html",
@@ -5756,6 +5854,13 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/soreikeanpanman-27",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -6297,6 +6402,18 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "sore-ike-anpanman-ed-4"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-ed-4"
         }
       ],
       "sourceMode": "explicit",
@@ -6365,6 +6482,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         }
       ],
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2015-fall",
         "2016-winter",
         "2016-spring",
@@ -6394,8 +6513,8 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
         "2018-summer",
         "2018-fall"
       ],
-      "usageLabel": "日本電視版輪替片尾。包括2020春第1498話、2021夏第1546話、2026冬第1719話。日本電視台音樂部2023年2月曲表亦列本曲。2019年輪替話數為冬季第1439、1443、1447話，春季第1451、1455、1459話，夏季第1463、1467、1471話，秋季第1475、1479話。 2018年輪替為冬季第1387、1391、1395、1399話；春季第1403、1407、1411話；夏季第1415、1419、1423話；秋季第1427、1431、1435話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1286、1290、1294、1298、1302、1306、1310、1314、1318、1322、1326、1330、1334、1338、1342、1346、1350、1355、1359、1363、1367、1371、1375、1379、1383 話。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 春第 1262、1266、1270 話、夏第 1274、1278、1282 話。日本電視版輪替片尾。包括2020春第1498話、2021夏第1546話、2026冬第1719話。日本電視台音樂部2023年2月曲表亦列本曲。2019年輪替話數為冬季第1439、1443、1447話，春季第1451、1455、1459話，夏季第1463、1467、1471話，秋季第1475、1479話。 2018年輪替為冬季第1387、1391、1395、1399話；春季第1403、1407、1411話；夏季第1415、1419、1423話；秋季第1427、1431、1435話。 12月21日聖誕特別話另用〈ジングルベル〉。 2015 秋至 2017 秋第 1286、1290、1294、1298、1302、1306、1310、1314、1318、1322、1326、1330、1334、1338、1342、1346、1350、1355、1359、1363、1367、1371、1375、1379、1383 話。",
+      "lastVerifiedAt": "2026-12-20",
       "releases": [
         {
           "id": "apple-hk-1609208257",
@@ -20594,6 +20713,252 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "checkedAt": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "sore-ike-anpanman-in-35",
+      "songId": "sore-ike-anpanman-ed-2-song",
+      "type": "IN",
+      "sequence": 35,
+      "titleJa": "アンパンマンたいそう",
+      "artistDisplayName": "こねこたち",
+      "seasonIds": [
+        "2015-spring"
+      ],
+      "usageLabel": "2015 年第 1265 話後段〈かぜこんこんとねこのくに〉劇中演唱。",
+      "credits": [
+        {
+          "name": "こねこたち",
+          "role": "vocals"
+        },
+        {
+          "name": "やなせたかし",
+          "role": "lyrics"
+        },
+        {
+          "name": "魚住勉",
+          "role": "lyrics"
+        },
+        {
+          "name": "馬飼野康二",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.ntv.co.jp/anpanman/tv_info/2015/20150515.html",
+          "label": "日本テレビ｜2015 年 05 月 15 日故事與演唱",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/soreikeanpanman-27/ep/1265",
+          "label": "まうまう☆｜第 1265 話掛字轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I01213008000148280",
+          "label": "實體歌詞本的逐曲署名核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-16"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CaqHOvgAnO0",
+          "label": "權利方官方影片及簡介",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-16"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015/20150515.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27/ep/1265"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015/20150515.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27/ep/1265"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-in-35"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015/20150515.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27/ep/1265"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://ndlsearch.ndl.go.jp/books/R100000001-I01213008000148280",
+            "https://www.youtube.com/watch?v=CaqHOvgAnO0"
+          ],
+          "verifiedAt": "2026-11-16"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "日本電視台指小貓們邊唱邊做體操。個別演唱者未列名，當話片尾為〈サンサンたいそう〉。",
+          "resumeWhen": "取得該話原播掛字或角色演唱曲表時，逐一確認配唱、編曲和發行對應。",
+          "fields": [
+            "arrangement",
+            "recordings",
+            "official_video",
+            "releases",
+            "platform_links"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "sore-ike-anpanman-in-36",
+      "songId": "sore-ike-anpanman-ed-4-song",
+      "type": "IN",
+      "sequence": 36,
+      "titleJa": "ドレミファアンパンマン",
+      "artistDisplayName": "ドレミ姫（川澄綾子）ほか",
+      "seasonIds": [
+        "2015-summer"
+      ],
+      "usageLabel": "2015 年第 1280 話後段〈SLマンとドレミひめ〉劇中演唱。",
+      "credits": [
+        {
+          "name": "川澄綾子",
+          "role": "vocals"
+        },
+        {
+          "name": "やなせたかし",
+          "role": "lyrics"
+        },
+        {
+          "name": "TSUKASA",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.ntv.co.jp/anpanman/tv_info/2015/20150911.html",
+          "label": "日本テレビ｜2015 年 09 月 11 日故事與演唱",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/soreikeanpanman-27/ep/1280",
+          "label": "まうまう☆｜第 1280 話掛字轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000001-I01213008000148280",
+          "label": "實體歌詞本的逐曲署名核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-16"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GUTHk7IjI6A",
+          "label": "權利方官方影片及簡介",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-16"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015/20150911.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27/ep/1280"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-ed-4-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015/20150911.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27/ep/1280"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sore-ike-anpanman-in-36"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.ntv.co.jp/anpanman/tv_info/2015/20150911.html",
+            "https://www.mau2.com/anime/soreikeanpanman-27/ep/1280"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://ndlsearch.ndl.go.jp/books/R100000001-I01213008000148280",
+            "https://www.youtube.com/watch?v=GUTHk7IjI6A"
+          ],
+          "verifiedAt": "2026-11-16"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "官方簡介記述登車時演唱，曲名及角色署名依分話轉錄，其他演唱者待核。當話片尾為〈アンパンマンたいそう〉。",
+          "resumeWhen": "取得該話原播掛字或角色演唱曲表時，逐一確認配唱、編曲和發行對應。",
+          "fields": [
+            "arrangement",
+            "recordings",
+            "official_video",
+            "releases",
+            "platform_links"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
     }
   ],
   "metadataSources": [
@@ -20749,7 +21114,7 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
       "label": "日本テレビ｜2015 年分話及節目安排",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://www.ntv.co.jp/anpanman/tv_info/2016.html",
@@ -21016,6 +21381,41 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
       "role": "broadcast_cross_check",
       "language": "ja",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.mau2.com/anime/soreikeanpanman-27",
+      "label": "まうまう☆｜逐話轉錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.videor.co.jp/tvrating/2015/04/1597.html",
+      "label": "ビデオリサーチ｜關東台播時段",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.videor.co.jp/tvrating/2015/07/1532.html",
+      "label": "ビデオリサーチ｜關東台播時段",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.videor.co.jp/tvrating/2015/07/1522.html",
+      "label": "ビデオリサーチ｜關東台播時段",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.videor.co.jp/tvrating/2015/07/1517.html",
+      "label": "ビデオリサーチ｜關東台播時段",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "broadcastBySeason": {
@@ -21063,6 +21463,16 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
       "editorialWeekday": 5,
       "broadcastTimeJst": "10:55",
       "broadcastLabel": "日本テレビ週五 10:55 JST。第 1376–1386 話，特別節目另計。"
+    },
+    "2015-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "16:20",
+      "broadcastLabel": "日本テレビ週五 16:20 JST。第 1259–1271 話。"
+    },
+    "2015-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "16:20",
+      "broadcastLabel": "日本テレビ週五 16:20 JST。第 1272–1282 話，7 月 17、24 日分播劇場版前後篇。"
     }
   }
 };

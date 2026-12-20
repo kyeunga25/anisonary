@@ -53,7 +53,9 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
     "2017-winter",
     "2017-spring",
     "2017-summer",
-    "2017-fall"
+    "2017-fall",
+    "2015-spring",
+    "2015-summer"
   ],
   "startDate": "1969-10-05",
   "titleJa": "サザエさん",
@@ -67,7 +69,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
   "status": "airing",
   "officialSiteUrl": "https://www.fujitv.co.jp/sazaesan/intro.html",
   "anilistUrl": "https://anilist.co/anime/2406/Sazae-san",
-  "broadcastLabel": "1969/10/5富士電視台首播。日本電視週日18:30–19:00 JST。2020/5/17–6/14以重播代替新話，6/21恢復新話。 2018年富士電視台同為週日18:30–19:00 JST。9月9日於FNS27小時特別節目內播出。 2015 秋至 2017 秋富士電視台週日 18:30。2016 年 3 月 27 日原作 70 周年及 2017 年 3 月 26 日放送 2400 回兩次紀念特別篇均改為 18:00–19:00。重播表與原播紀錄編號有異，以首播日期與故事題名對照。",
+  "broadcastLabel": "1969/10/5富士電視台首播。日本電視週日18:30–19:00 JST。2020/5/17–6/14以重播代替新話，6/21恢復新話。 2018年富士電視台同為週日18:30–19:00 JST。9月9日於FNS27小時特別節目內播出。 2015 春至 2017 秋富士電視台週日 18:30。2016 年 3 月 27 日原作 70 周年及 2017 年 3 月 26 日放送 2400 回兩次紀念特別篇均改為 18:00–19:00。重播表與原播紀錄編號有異，以首播日期與故事題名對照。 2015 年 7 月 26 日第 2346 回在 FNS27時間テレビ 內播映，節目表列 18:10。",
   "sourceReferenceUrls": [
     "https://www.momokids.com.tw/program-view.php?infoid=402&lmenuid=2&qpmid=1",
     "https://anilist.co/anime/2406/Sazae-san",
@@ -85,10 +87,16 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
     "https://w.atwiki.jp/sazaesannokiroku/pages/146.html",
     "https://eiken-anime.jp/?p=329",
     "https://eiken-anime.jp/blog?page_id=790",
-    "https://eiken-anime.jp/blog?page_id=563"
+    "https://eiken-anime.jp/blog?page_id=563",
+    "https://www.mau2.com/anime/sazaesan-46",
+    "https://www.fujitv.co.jp/company/action/pdf/b201504.pdf",
+    "https://www.fujitv.co.jp/company/action/pdf/201506.pdf",
+    "https://www.fujitv.co.jp/company/action/pdf/201509.pdf",
+    "https://www.fujitv.co.jp/odaiba_animefes2024/gw/sazaesan.html",
+    "https://cal.syoboi.jp/tid/1168/time"
   ],
   "verifiedAt": "2026-11-16",
-  "metadataVerifiedAt": "2026-12-12",
+  "metadataVerifiedAt": "2026-12-20",
   "themes": [
     {
       "type": "OP",
@@ -201,7 +209,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "動畫官方50周年年表與播出日",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.mau2.com/anime/sazaesan-50",
@@ -299,7 +307,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "日本TV官方片頭紀錄｜岡山縣、鹿兒島縣與靜岡縣",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://eiken-anime.jp/?p=1852",
@@ -362,7 +370,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "サザエさんの記録｜2015 年逐日編排及故事題名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://w.atwiki.jp/sazaesannokiroku/pages/145.html",
@@ -391,6 +399,13 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/sazaesan-46",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -947,6 +962,20 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "tycn-60100"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sazaesan.jp/history.html",
+            "https://w.atwiki.jp/sazaesannokiroku/pages/144.html",
+            "https://www.mau2.com/anime/sazaesan-46",
+            "https://www.sazaesan.jp/trip.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sazae-san-op-1"
         }
       ],
       "sourceMode": "explicit",
@@ -969,6 +998,8 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         }
       ],
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2015-fall",
         "2016-winter",
         "2016-spring",
@@ -1015,8 +1046,8 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         "2018-summer",
         "2018-fall"
       ],
-      "usageLabel": "富士電視台原系列常規片頭，2020冬至2026秋（截至2026/10/14）。2020年畫面依次為愛知冬篇、東京春篇、東京夏篇、大分與熊本阿蘇。2019年富士台原播例包括冬季3月31日第2498回〈アポなしの達人〉、春季4月7日第2499回〈波平ダンス教室〉、夏季8月25日第2519回〈悩ましき日記〉及秋季10月6日第2525回〈ぼくは正直者〉。集數依日本節目指南，分集用曲表分別編為2527、2528、2548、2554，以各回故事題名對應。 2018年富士電視台四季常規原播沿用，包括7月1日含作品No.7777〈あさひが丘の織姫さま〉及9月9日FNS27小時節目〈わが家のみそ汁紀行〉。 2018年冬岡山縣、春夏鹿兒島縣及秋靜岡縣為畫面變更。 常規首末日。2015 秋 10/4–12/20。2016 年 1/10–3/20、4/3–6/26、7/3–9/25、10/2–12/25。2017 年 1/8–3/12、4/2–6/25、7/2–9/24、10/8–12/24。2016/10/23、2017/10/29 停播。片頭依次取景宮崎、佐賀、三重、兵庫、岡山，沿用同曲。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 春第 2330–2342 回、夏第 2343–2355 回。兩季片頭取景富山縣。第 2346 回按分話表歸入常規曲，特別編成的實播剪輯待核。富士電視台原系列常規片頭，2020冬至2026秋（截至2026/10/14）。2020年畫面依次為愛知冬篇、東京春篇、東京夏篇、大分與熊本阿蘇。2019年富士台原播例包括冬季3月31日第2498回〈アポなしの達人〉、春季4月7日第2499回〈波平ダンス教室〉、夏季8月25日第2519回〈悩ましき日記〉及秋季10月6日第2525回〈ぼくは正直者〉。集數依日本節目指南，分集用曲表分別編為2527、2528、2548、2554，以各回故事題名對應。 2018年富士電視台四季常規原播沿用，包括7月1日含作品No.7777〈あさひが丘の織姫さま〉及9月9日FNS27小時節目〈わが家のみそ汁紀行〉。 2018年冬岡山縣、春夏鹿兒島縣及秋靜岡縣為畫面變更。 常規首末日。2015 秋 10/4–12/20。2016 年 1/10–3/20、4/3–6/26、7/3–9/25、10/2–12/25。2017 年 1/8–3/12、4/2–6/25、7/2–9/24、10/8–12/24。2016/10/23、2017/10/29 停播。片頭依次取景宮崎、佐賀、三重、兵庫、岡山，沿用同曲。",
+      "lastVerifiedAt": "2026-12-20",
       "recordings": [
         {
           "id": "sazae-san-op-1-song-tycn60100-vocal",
@@ -1367,7 +1398,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "動畫官方50周年年表與播出日",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.mau2.com/anime/sazaesan-50",
@@ -1528,7 +1559,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "サザエさんの記録｜2015 年逐日編排及故事題名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://w.atwiki.jp/sazaesannokiroku/pages/145.html",
@@ -1564,6 +1595,13 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/sazaesan-46",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -2103,6 +2141,19 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "cocx-39255-6"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sazaesan.jp/history.html",
+            "https://w.atwiki.jp/sazaesannokiroku/pages/144.html",
+            "https://www.mau2.com/anime/sazaesan-46"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sazae-san-ed-1"
         }
       ],
       "sourceMode": "explicit",
@@ -2125,6 +2176,8 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         }
       ],
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2015-fall",
         "2016-winter",
         "2016-spring",
@@ -2171,8 +2224,8 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         "2018-summer",
         "2018-fall"
       ],
-      "usageLabel": "富士電視台原系列常規片尾，2020冬至2026秋（截至2026/10/14）。2019年富士台原播例包括冬季3月31日第2498回〈アポなしの達人〉、春季4月7日第2499回〈波平ダンス教室〉、夏季8月25日第2519回〈悩ましき日記〉及秋季10月6日第2525回〈ぼくは正直者〉。集數依日本節目指南，分集用曲表分別編為2527、2528、2548、2554，以各回故事題名對應。 2018年富士電視台四季常規原播沿用，包括7月1日含作品No.7777〈あさひが丘の織姫さま〉及9月9日FNS27小時節目〈わが家のみそ汁紀行〉。 常規首末日。2015 秋 10/4–12/20。2016 年 1/10–3/20、4/3–6/26、7/3–9/25、10/2–12/25。2017 年 1/8–3/12、4/2–6/25、7/2–9/24、10/8–12/24。2016/10/23、2017/10/29 停播。常規電視剪輯採用第 2、3 段。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 春第 2330–2342 回、夏第 2343–2355 回。第 2346 回按分話表歸入常規曲，特別編成的實播剪輯待核。富士電視台原系列常規片尾，2020冬至2026秋（截至2026/10/14）。2019年富士台原播例包括冬季3月31日第2498回〈アポなしの達人〉、春季4月7日第2499回〈波平ダンス教室〉、夏季8月25日第2519回〈悩ましき日記〉及秋季10月6日第2525回〈ぼくは正直者〉。集數依日本節目指南，分集用曲表分別編為2527、2528、2548、2554，以各回故事題名對應。 2018年富士電視台四季常規原播沿用，包括7月1日含作品No.7777〈あさひが丘の織姫さま〉及9月9日FNS27小時節目〈わが家のみそ汁紀行〉。 常規首末日。2015 秋 10/4–12/20。2016 年 1/10–3/20、4/3–6/26、7/3–9/25、10/2–12/25。2017 年 1/8–3/12、4/2–6/25、7/2–9/24、10/8–12/24。2016/10/23、2017/10/29 停播。常規電視剪輯採用第 2、3 段。",
+      "lastVerifiedAt": "2026-12-20",
       "recordings": [
         {
           "id": "sazae-san-ed-1-song-tycn60100-vocal",
@@ -2512,7 +2565,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "label": "動畫官方50周年年表與播出日",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://www.fujitv.co.jp/company/action/pdf/201803.pdf",
@@ -2568,7 +2621,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "label": "サザエさんの記録｜2015 年逐日編排及故事題名",
       "role": "broadcast_cross_check",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://w.atwiki.jp/sazaesannokiroku/pages/145.html",
@@ -2604,6 +2657,48 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "role": "first_party",
       "language": "ja",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.mau2.com/anime/sazaesan-46",
+      "label": "まうまう☆｜逐話轉錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/b201504.pdf",
+      "label": "富士電視台｜節目編成 b201504",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/201506.pdf",
+      "label": "富士電視台｜節目編成 201506",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/201509.pdf",
+      "label": "富士電視台｜節目編成 201509",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/odaiba_animefes2024/gw/sazaesan.html",
+      "label": "富士電視台｜磯野家カッパ伝説首播日",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/1168/time",
+      "label": "しょぼいカレンダー｜特別節目時段",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ]
 },

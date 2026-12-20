@@ -134,6 +134,9 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
   // Every original word remains searchable, including all of its substrings.
   for (const [position, entry] of search.entries.entries()) {
     const work = index[position]!;
+    const memberships = entry.seasons.map(({ id }) => id);
+    const useSeasons = (theme: { seasonIds?: string[] }) => [...(theme.seasonIds ?? memberships)].sort();
+    expect(work.themes.map(useSeasons), work.slug).toEqual(entry.anime.themes.map(useSeasons));
     const originalFields = [
       entry.seasons.map((season) => buildAnimeSearchText(entry.anime, season)).join(" "),
       ...entry.anime.themes.map(buildThemeSearchText)

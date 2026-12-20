@@ -50447,15 +50447,17 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "2017-winter",
       "2017-spring",
       "2017-summer",
-      "2017-fall"
+      "2017-fall",
+      "2015-spring",
+      "2015-summer"
     ],
     "startDate": "1995-01-08",
     "titleJa": "ちびまる子ちゃん",
     "titleRomaji": "Chibi Maruko-chan (1995)",
     "editorialWeekday": 7,
     "broadcastTimeJst": "18:00",
-    "broadcastLabel": "第2期日本TV：1995/1/8起，富士電視台系週日18:00。第1243話2020/4/26首播後，5/3至6/14改播舊話；第1244話於6/21恢復新作播出，重製舊腳本的十週企劃由此開始。 2018年亦於週日18:00–18:30 JST播出。 2015 秋至 2017 秋週日 18:00。2015 年 12 月 27 日、2017 年 3 月 19 日及 10 月 1 日另有特別編成。",
-    "metadataVerifiedAt": "2026-12-12",
+    "broadcastLabel": "第2期日本TV：1995/1/8起，富士電視台系週日18:00。第1243話2020/4/26首播後，5/3至6/14改播舊話；第1244話於6/21恢復新作播出，重製舊腳本的十週企劃由此開始。 2018年亦於週日18:00–18:30 JST播出。 2015 春至 2017 秋週日 18:00。2015 年 12 月 27 日、2017 年 3 月 19 日及 10 月 1 日另有特別編成。 2015 年 7 月 26 日未列新話。",
+    "metadataVerifiedAt": "2026-12-20",
     "status": "airing",
     "officialSiteUrl": "https://chibimaru.tv/",
     "anilistUrl": "https://anilist.co/anime/6149",
@@ -50474,7 +50476,11 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "https://www.fujitv.co.jp/muscat/20170214.html",
       "https://thetv.jp/news/detail/122241/",
       "https://www.chibimaru.tv/news/entry/2017/003032.html",
-      "https://www.nippon-animation.co.jp/work/1709/"
+      "https://www.nippon-animation.co.jp/work/1709/",
+      "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B3%E3%81%BE%E3%82%8B%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93#%E4%B8%BB%E9%A1%8C%E6%AD%8C",
+      "https://www.fujitv.co.jp/company/action/pdf/b201504.pdf",
+      "https://www.fujitv.co.jp/company/action/pdf/201506.pdf",
+      "https://www.fujitv.co.jp/company/action/pdf/201509.pdf"
     ],
     "verifiedAt": "2026-10-19",
     "metadataSources": [
@@ -50574,7 +50580,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
         "role": "first_party",
         "language": "ja",
-        "verifiedAt": "2026-12-12"
+        "verifiedAt": "2026-12-20"
       },
       {
         "url": "https://www.chibimaru.tv/about/story/2016/",
@@ -50624,6 +50630,34 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "role": "first_party",
         "language": "ja",
         "verifiedAt": "2026-12-12"
+      },
+      {
+        "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B3%E3%81%BE%E3%82%8B%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93#%E4%B8%BB%E9%A1%8C%E6%AD%8C",
+        "label": "日本語版維基百科｜主題曲輪替",
+        "role": "broadcast_cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.fujitv.co.jp/company/action/pdf/b201504.pdf",
+        "label": "富士電視台｜節目編成 b201504",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.fujitv.co.jp/company/action/pdf/201506.pdf",
+        "label": "富士電視台｜節目編成 201506",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-20"
+      },
+      {
+        "url": "https://www.fujitv.co.jp/company/action/pdf/201509.pdf",
+        "label": "富士電視台｜節目編成 201509",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-20"
       }
     ],
     "themes": [
@@ -59244,11 +59278,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "titleJa": "おどるポンポコリン",
         "artistDisplayName": "E-girls",
         "seasonIds": [
+          "2015-spring",
+          "2015-summer",
           "2015-fall",
           "2016-winter",
           "2016-spring"
         ],
-        "usageLabel": "2015 秋第 1023–1034 話、2016 冬第 1035–1045 話至 4 月 3 日第 1046 話的常規片頭。2015 年 12 月 27 日一小時特別篇改用大原櫻子版。",
+        "usageLabel": "2015 春第 998–1010 話、夏第 1011–1022 話。夏季舞蹈活動不另計錄音。2015 秋第 1023–1034 話、2016 冬第 1035–1045 話至 4 月 3 日第 1046 話的常規片頭。2015 年 12 月 27 日一小時特別篇改用大原櫻子版。",
         "credits": [
           {
             "name": "E-girls",
@@ -59287,7 +59323,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "name": "武部柚那"
           }
         ],
-        "lastVerifiedAt": "2026-12-12",
+        "lastVerifiedAt": "2026-12-20",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -59295,7 +59331,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "label": "ちびまる子ちゃん｜E-girls 接唱",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-12"
+            "verifiedAt": "2026-12-20"
           },
           {
             "url": "https://avexnet.jp/release/1007521",
@@ -59316,7 +59352,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "label": "ちびまる子ちゃん｜2016 年片頭更替",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-12"
+            "verifiedAt": "2026-12-20"
           },
           {
             "url": "https://www.chibimaru.tv/news/entry/2015/002650.html",
@@ -59330,7 +59366,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-12"
+            "verifiedAt": "2026-12-20"
           },
           {
             "url": "https://www.chibimaru.tv/about/story/2016/",
@@ -59436,6 +59472,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B3%E3%81%BE%E3%82%8B%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93#%E4%B8%BB%E9%A1%8C%E6%AD%8C",
+            "label": "日本語版維基百科｜主題曲輪替",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-20"
+          },
+          {
+            "url": "https://www.chibimaru.tv/news/entry/2015/002539.html",
+            "label": "動畫官網｜夏季片頭舞蹈活動",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-20"
           }
         ],
         "evidence": [
@@ -59697,6 +59747,21 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-12-12",
             "targetId": "kit6852vlvw"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/about/story/2015/",
+              "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B3%E3%81%BE%E3%82%8B%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93#%E4%B8%BB%E9%A1%8C%E6%AD%8C",
+              "https://www.chibimaru.tv/news/entry/2014/001348.html",
+              "https://www.chibimaru.tv/news/entry/2015/002539.html",
+              "https://www.chibimaru.tv/news/entry/2016/002774.html"
+            ],
+            "verifiedAt": "2026-12-20",
+            "targetId": "chibi-maruko-chan-1995-op-4"
           }
         ],
         "links": [
@@ -62098,6 +62163,8 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "titleJa": "100万年の幸せ!!",
         "artistDisplayName": "桑田佳祐",
         "seasonIds": [
+          "2015-spring",
+          "2015-summer",
           "2015-fall",
           "2016-winter",
           "2016-spring",
@@ -62108,7 +62175,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "2017-summer",
           "2017-fall"
         ],
-        "usageLabel": "2015 秋第 1023–1034 話、2016 年第 1035–1083 話、2017 年第 1084–1118 話的常規片尾。2015 年 12 月 27 日特別篇換曲。2017 年 10 月 1 日一小時特別篇最後播出。",
+        "usageLabel": "2015 春第 998–1010 話、夏第 1011–1022 話。2015 秋第 1023–1034 話、2016 年第 1035–1083 話、2017 年第 1084–1118 話的常規片尾。2015 年 12 月 27 日特別篇換曲。2017 年 10 月 1 日一小時特別篇最後播出。",
         "credits": [
           {
             "name": "桑田佳祐",
@@ -62127,7 +62194,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "role": "arrangement"
           }
         ],
-        "lastVerifiedAt": "2026-12-12",
+        "lastVerifiedAt": "2026-12-20",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -62170,7 +62237,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "label": "ちびまる子ちゃん｜2015 年分話及特別編成",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-12"
+            "verifiedAt": "2026-12-20"
           },
           {
             "url": "https://www.chibimaru.tv/about/story/2016/",
@@ -62241,6 +62308,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-12-12"
+          },
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B3%E3%81%BE%E3%82%8B%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93#%E4%B8%BB%E9%A1%8C%E6%AD%8C",
+            "label": "日本語版維基百科｜主題曲輪替",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-20"
+          },
+          {
+            "url": "https://chibimaru.tv/news/entry/2012/001398.html",
+            "label": "動畫官網｜桑田佳祐片尾曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-20"
           }
         ],
         "evidence": [
@@ -62425,6 +62506,19 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-12-12",
             "targetId": "BhQWtGagmGk"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.chibimaru.tv/about/story/2015/",
+              "https://ja.wikipedia.org/wiki/%E3%81%A1%E3%81%B3%E3%81%BE%E3%82%8B%E5%AD%90%E3%81%A1%E3%82%83%E3%82%93#%E4%B8%BB%E9%A1%8C%E6%AD%8C",
+              "https://chibimaru.tv/news/entry/2012/001398.html"
+            ],
+            "verifiedAt": "2026-12-20",
+            "targetId": "chibi-maruko-chan-1995-ed-5"
           }
         ],
         "links": [

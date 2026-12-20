@@ -54,6 +54,7 @@ PUBLIC_API_BASE_URL=https://anisonary.k-y.cc/api/v1 npm run api:check
 - `broadcastTimeJst` 保留 `25:00+` 的編輯播出時間；
 - poster／banner 使用核准 AniList media origin；其他 external link 使用無 credential 的絕對 HTTPS URL；
 - YouTube 只回傳 video ID，不回傳任意 embed HTML；
+- 長篇跨季用途可累積分話來源。`theme.sources[]` 及去重的 `sourceLabels[]` 各限 100 項，`usageLabel` 上限 1,000 字元。單一回應仍限 4 MiB。
 - `theme.sources[]` 公開 `label`、HTTPS `url`、`language`、`role` 及 ISO 8601 `verifiedAt`；
 - `theme.songId`、`recordings[]`、`releases[]`、`evidence[]` 是可選的歌曲、音源、收錄及欄位來源關係；舊記錄可以省略。發行品日期保留 year／month／day 精度，`tracks[]` 只列與本曲相關的收錄，不是完整曲目表；
 - `theme.dataStatus` 是可選的逐用途欄位盤點，依據為 `stored_fields_and_evidence`。`basic`、`details` 及 `pendingFields` 必須與實際欄位／證據一致，parser 拒絕膨脹或矛盾的狀態；不能視為所有版本已完整。`followUp[]` 可保存公開缺口、續查條件及獨立 `checkedAt`，不改動來源日期。舊 payload 省略整個欄位仍可使用；完整狀態定義見歌曲 workflow；
