@@ -1,6 +1,7 @@
 import { curated2013FallSeeds } from "@/data/curated-seeds/2013/fall";
 import { curated2014FallSeeds } from "@/data/curated-seeds/2014/fall";
 import { curated2014SpringSeeds } from "@/data/curated-seeds/2014/spring";
+import { curated2014WinterSeeds } from "@/data/curated-seeds/2014/winter";
 import { curated2015WinterSeeds } from "@/data/curated-seeds/2015/winter";
 import { curated2015SpringSeeds } from "@/data/curated-seeds/2015/spring";
 import { curated2015SummerSeeds } from "@/data/curated-seeds/2015/summer";
@@ -114,5 +115,6 @@ export const curatedAnimeSeeds: CuratedCatalogAnimeSeed[] = [
   ...curated2015WinterSeeds,
   ...curated2014FallSeeds,
   ...curated2014SpringSeeds,
+  ...curated2014WinterSeeds,
   ...curated2013FallSeeds
 ];

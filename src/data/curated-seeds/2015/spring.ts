@@ -1,3 +1,8 @@
+import { anime20745 } from "@/data/curated-seeds/2015/high-school-dxd-born";
+import { anime21006 } from "@/data/curated-seeds/2015/grisaia-no-rakuen";
+import { anime21056 } from "@/data/curated-seeds/2015/koukaku-kidoutai-arise-alternative-architecture";
+import { anime20988 } from "@/data/curated-seeds/2015/tesagure-bukatsumono-spin-off-purupurun-sharm-to-asobou";
+import { anime20843 } from "@/data/curated-seeds/2015/show-by-rock";
 import { anime20662 } from "@/data/curated-seeds/2015/uta-no-prince-sama-maji-love-revolutions";
 import { anime20983 } from "@/data/curated-seeds/2015/mikagura-gakuen-kumikyoku";
 import { anime20930 } from "@/data/curated-seeds/2015/etotama";
@@ -77,4 +82,9 @@ export const curated2015SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime20930,
   anime20983,
   anime20662,
+  anime20843,
+  anime20988,
+  anime21056,
+  anime21006,
+  anime20745,
 ];

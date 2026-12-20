@@ -10,6 +10,10 @@ function compactSearchText(normalized: string): string {
   return words.filter((word) => !words.some((other) => other.length > word.length && other.includes(word))).join(" ");
 }
 
+function withoutDisplayWords(text: string, display: string): string {
+  return text.split(" ").filter((word) => !display.includes(word)).join(" ");
+}
+
 export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
   if (entries.length > MAX_CATALOG_ANIME) throw new Error("Catalogue search entry limit exceeded");
   return entries.map(({ anime, season, seasons }) => ({
@@ -24,11 +28,12 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
     searchText: compactSearchText(normalizeCatalogSearchText(seasons.map((membership) => buildAnimeSearchText(anime, membership)).join(" "))),
     themes: anime.themes.map((theme) => {
       const titleSearchText = compactSearchText(normalizeCatalogSearchText([theme.titleJa, theme.titleZhHant, theme.titleRomaji, theme.usageLabel, theme.versionLabel, ...(theme.recordings ?? []).map((recording) => recording.title), ...(theme.releases ?? []).map((release) => release.title)].filter(Boolean).join(" ")));
-      // Artist words already reach the routing table via creatorSearchText.
-      // Reuse the display field for global matches without exposing role labels.
+      // Display fields are already present on every row. Keep only the
+      // additional words needed for each scope, including role labels only
+      // in creator searches. Tokens never span a space.
+      const title = normalizeCatalogSearchText(theme.titleJa);
       const artist = normalizeCatalogSearchText(theme.artistDisplayName);
-      const searchText = compactSearchText(buildThemeSearchText(theme))
-        .split(" ").filter((word) => !titleSearchText.includes(word) && !artist.includes(word)).join(" ");
+      const searchText = withoutDisplayWords(compactSearchText(buildThemeSearchText(theme)), `${titleSearchText} ${artist}`);
       // Missing memberships inherit all work seasons in the search index.
       // An explicit empty list still means the use has no confirmed quarter.
       const useSeasons = theme.seasonIds;
@@ -48,8 +53,8 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
         )),
         credits: theme.credits.filter((credit) => credit.role !== "vocals").map((credit) => `${creditRoleLabel(credit.role)}：${credit.name}`).join(" · "),
         searchText,
-        titleSearchText,
-        creatorSearchText: compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" ")))
+        titleSearchText: withoutDisplayWords(titleSearchText, title),
+        creatorSearchText: withoutDisplayWords(compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" "))), artist)
       };
     })
   }));
@@ -71,8 +76,18 @@ export function serializeCatalogSearchIndex(index: CatalogSearchIndex): string {
   return serialized;
 }
 
-export function allThemeSearchText(theme: CatalogSearchIndex[number]["themes"][number]): string {
-  return `${theme.titleSearchText} ${normalizeCatalogSearchText(theme.artistDisplayName)} ${theme.searchText}`;
+type IndexedTheme = CatalogSearchIndex[number]["themes"][number];
+
+export function songSearchText(theme: IndexedTheme): string {
+  return `${normalizeCatalogSearchText(theme.titleJa)} ${theme.titleSearchText}`;
+}
+
+export function creatorSearchText(theme: IndexedTheme): string {
+  return `${normalizeCatalogSearchText(theme.artistDisplayName)} ${theme.creatorSearchText}`;
+}
+
+export function allThemeSearchText(theme: IndexedTheme): string {
+  return `${songSearchText(theme)} ${normalizeCatalogSearchText(theme.artistDisplayName)} ${theme.searchText}`;
 }
 
 export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchOptions) {
@@ -93,8 +108,8 @@ export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchO
       )) return false;
       if (options.type !== "all" && theme.type !== options.type) return false;
       if (options.scope === "anime") return animeMatches;
-      if (options.scope === "songs") return matchesCatalogSearchTokens(theme.titleSearchText, tokens);
-      if (options.scope === "creators") return matchesCatalogSearchTokens(theme.creatorSearchText, tokens);
+      if (options.scope === "songs") return matchesCatalogSearchTokens(songSearchText(theme), tokens);
+      if (options.scope === "creators") return matchesCatalogSearchTokens(creatorSearchText(theme), tokens);
       return animeMatches || matchesCatalogSearchTokens(`${anime.searchText} ${allThemeSearchText(theme)}`, tokens);
     });
     const includeEmpty = options.type === "all" && (options.scope === "all" || options.scope === "anime") && animeMatches;

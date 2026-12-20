@@ -5,8 +5,9 @@ import { curatedAnimeDetails, curatedSeasonDetails, curatedSeasons } from "@/dat
 import { curatedAnimeSeeds } from "@/data/curated-seeds";
 import { loadCatalogSearchData } from "@/data/page-data";
 import { publicJsonResponse } from "@/data/public-api-assets";
-import { allThemeSearchText, buildCatalogSearchIndex, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
-import { buildAnimeSearchText, buildThemeSearchText } from "@/utils/catalog-search";
+import { allThemeSearchText, buildCatalogSearchIndex, creatorSearchText, serializeCatalogSearchIndex, songSearchText } from "@/utils/catalog-search-index";
+import { creditRoleLabel } from "@/utils/theme";
+import { buildAnimeSearchText, buildThemeSearchText, normalizeCatalogSearchText } from "@/utils/catalog-search";
 import { groupAnimeForBrowse } from "@/utils/anime-browse";
 import { groupCatalogYears } from "@/utils/catalog-directory";
 import { getPlaylistRows, playlistRowHref, playlistSeasonLabel } from "@/utils/song-playlist";
@@ -139,9 +140,22 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
     expect(work.themes.map(useSeasons), work.slug).toEqual(entry.anime.themes.map(useSeasons));
     const originalFields = [
       entry.seasons.map((season) => buildAnimeSearchText(entry.anime, season)).join(" "),
-      ...entry.anime.themes.map(buildThemeSearchText)
+      ...entry.anime.themes.map(buildThemeSearchText),
+      ...entry.anime.themes.map((theme) => normalizeCatalogSearchText([
+        theme.titleJa, theme.titleZhHant, theme.titleRomaji, theme.usageLabel, theme.versionLabel,
+        ...(theme.recordings ?? []).map((recording) => recording.title),
+        ...(theme.releases ?? []).map((release) => release.title)
+      ].filter(Boolean).join(" "))),
+      ...entry.anime.themes.map((theme) => normalizeCatalogSearchText([
+        theme.artistDisplayName,
+        ...theme.credits.flatMap((credit) => [credit.name, credit.groupName, creditRoleLabel(credit.role)]),
+        ...(theme.recordings ?? []).flatMap((recording) => recording.credits?.map((credit) => credit.name) ?? [])
+      ].filter(Boolean).join(" ")))
     ];
-    const indexedFields = [work.searchText, ...work.themes.map(allThemeSearchText)];
+    const indexedFields = [
+      work.searchText, ...work.themes.map(allThemeSearchText),
+      ...work.themes.map(songSearchText), ...work.themes.map(creatorSearchText)
+    ];
     for (const [field, original] of originalFields.entries()) {
       const indexed = indexedFields[field]!;
       const dropped = original.split(" ").find((word) => !indexed.includes(word));
