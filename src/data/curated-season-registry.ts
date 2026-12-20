@@ -629,7 +629,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2016年春アニメ",
     coverageNote: "本季先收錄已核實的跨季日本 TV 作品與當季用曲，其餘名冊和歌曲用途持續整理。",
     seeds: curated2016SpringSeeds,
-    animeIds: [21, 235, 966, 1960, 2406, 6149, 8687, 19157, 21175, 21237, ...curated2016SpringSeeds.map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey), ...curated2015FallSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey), 20729]
+    animeIds: [21, 235, 966, 1960, 2406, 6149, 8687, 19157, 21175, 21237, ...curated2016SpringSeeds.map(curatedAnimeKey), ...curated2016WinterSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey), ...curated2015FallSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey), ...curated2015SummerSeeds.filter((seed) => seed.seasonIds.includes("2016-spring")).map(curatedAnimeKey), 20729]
   },
   {
     id: "2016-winter",
@@ -649,7 +649,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2015年秋アニメ",
     coverageNote: "先收錄已核對的跨季電視作品及本季主題曲，季內其他首播與續播作品仍在整理。",
     seeds: curated2015FallSeeds,
-    animeIds: [21, 8687, 20552, 21175, 21237, 966, 1960, 2406, 6149, ...curated2015FallSeeds.map(curatedAnimeKey), 20729, ...curated2015SummerSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey), ...curated2015SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey), ...curated2015WinterSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey)]
+    animeIds: [235, 21, 8687, 20552, 21175, 21237, 966, 1960, 2406, 6149, ...curated2015FallSeeds.map(curatedAnimeKey), 20729, ...curated2015SummerSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey), ...curated2015SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey), ...curated2015WinterSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-fall")).map(curatedAnimeKey)]
   },
   {
     id: "2015-summer",
@@ -659,7 +659,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2015年夏アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2015SummerSeeds,
-    animeIds: [1960, 2406, 6149, 21, 8687, 20552, 21175, 20729, ...curated2015SummerSeeds.map(curatedAnimeKey), ...curated2015SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-summer")).map(curatedAnimeKey), ...curated2015WinterSeeds.filter((seed) => seed.seasonIds.includes("2015-summer")).map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-summer")).map(curatedAnimeKey)]
+    animeIds: [235, 1960, 2406, 6149, 21, 8687, 20552, 21175, 20729, ...curated2015SummerSeeds.map(curatedAnimeKey), ...curated2015SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-summer")).map(curatedAnimeKey), ...curated2015WinterSeeds.filter((seed) => seed.seasonIds.includes("2015-summer")).map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-summer")).map(curatedAnimeKey)]
   },
   {
     id: "2015-spring",
@@ -669,7 +669,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2015年春アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2015SpringSeeds,
-    animeIds: [1960, 2406, 6149, 21, 8687, 20552, 20729, ...curated2015SpringSeeds.map(curatedAnimeKey), ...curated2015WinterSeeds.filter((seed) => seed.seasonIds.includes("2015-spring")).map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-spring")).map(curatedAnimeKey)]
+    animeIds: [235, 1960, 2406, 6149, 21, 8687, 20552, 20729, ...curated2015SpringSeeds.map(curatedAnimeKey), ...curated2015WinterSeeds.filter((seed) => seed.seasonIds.includes("2015-spring")).map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-spring")).map(curatedAnimeKey)]
   },
   {
     id: "2015-winter",
@@ -679,7 +679,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2015年冬アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2015WinterSeeds,
-    animeIds: [20729, ...curated2015WinterSeeds.map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-winter")).map(curatedAnimeKey)]
+    animeIds: [235, 20729, ...curated2015WinterSeeds.map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2015-winter")).map(curatedAnimeKey)]
   },
   {
     id: "2014-fall",
@@ -689,7 +689,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2014年秋アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2014FallSeeds,
-    animeIds: [...curated2014FallSeeds.map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey)]
+    animeIds: [235, ...curated2014FallSeeds.map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey)]
   },
   {
     id: "2014-summer",
@@ -699,7 +699,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2014年夏アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: [],
-    animeIds: [...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey)]
+    animeIds: [235, ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey)]
   },
   {
     id: "2014-spring",
@@ -709,7 +709,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2014年春アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2014SpringSeeds,
-    animeIds: [...curated2014SpringSeeds.map(curatedAnimeKey)]
+    animeIds: [235, ...curated2014SpringSeeds.map(curatedAnimeKey)]
   }
 ] as const);
 
