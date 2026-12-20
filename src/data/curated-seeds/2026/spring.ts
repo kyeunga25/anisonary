@@ -12865,16 +12865,19 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "2017-summer",
     "2017-fall",
     "2018-winter",
-    "2018-spring"
+    "2018-spring",
+    "2015-spring",
+    "2015-summer",
+    "2015-fall"
   ],
   "verifiedAt": "2026-10-19",
-  "metadataVerifiedAt": "2026-12-12",
+  "metadataVerifiedAt": "2026-12-20",
   "startDate": "1999-10-20",
   "titleJa": "ONE PIECE",
   "titleRomaji": "ONE PIECE",
   "editorialWeekday": 7,
   "broadcastTimeJst": "23:15",
-  "broadcastLabel": "東映アニメーション製作動畫。日本 TV 1999 年首播，2016–2019 年富士電視台一般時段為週日 09:30 JST。2017 年 10 月 1 日換曲特集 09:00 開播。エルバフ編 2026/4/5 起為週日 23:15 JST。",
+  "broadcastLabel": "東映アニメーション製作動畫。日本 TV 1999 年首播，2015–2019 年富士電視台一般時段為週日 09:30 JST。2017 年 10 月 1 日換曲特集 09:00 開播。エルバフ編 2026/4/5 起為週日 23:15 JST。",
   "status": "airing",
   "anilistUrl": "https://anilist.co/anime/21",
   "sourceReferenceUrls": [
@@ -12889,7 +12892,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "https://one-piece.com/anime/index.html?category=&page=14&sort=desc",
     "https://one-piece.com/anime/index.html?category=&page=15&sort=desc",
     "https://one-piece.com/anime/index.html?category=&page=16&sort=desc",
-    "https://one-piece.com/anime/index.html?category=&page=17&sort=desc"
+    "https://one-piece.com/anime/index.html?category=&page=17&sort=desc",
+    "https://one-piece.com/news/o20150330_2145/index.html",
+    "https://www.mau2.com/anime/onepiece-16",
+    "https://www.mau2.com/anime/onepiece-17",
+    "https://www.fujitv.co.jp/company/action/pdf/b201504.pdf",
+    "https://www.fujitv.co.jp/company/action/pdf/201509.pdf",
+    "https://www.fujitv.co.jp/company/action/pdf/b201510.pdf"
   ],
   "metadataSources": [
     {
@@ -12946,7 +12955,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "label": "東映アニメーション｜日本 TV 逐話",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://one-piece.com/news/o20160606_3853/index.html",
@@ -12996,6 +13005,48 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "role": "first_party",
       "language": "ja",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://one-piece.com/news/o20150330_2145/index.html",
+      "label": "ONE PIECE.com｜4 月 5 日起更換主題歌",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.mau2.com/anime/onepiece-16",
+      "label": "まうまう☆｜逐話轉錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.mau2.com/anime/onepiece-17",
+      "label": "まうまう☆｜逐話轉錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/b201504.pdf",
+      "label": "富士電視台｜編成表 b201504 第 7 頁",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/201509.pdf",
+      "label": "富士電視台｜編成表 201509 第 7 頁",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/b201510.pdf",
+      "label": "富士電視台｜編成表 b201510 第 7 頁",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "themes": [
@@ -17604,10 +17655,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "Hard Knock Days",
       "artistDisplayName": "GENERATIONS from EXILE TRIBE",
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
+        "2015-fall",
         "2016-winter",
         "2016-spring"
       ],
-      "usageLabel": "日本 TV 第 687–746 話片頭。2016 冬第 725–734 話，春第 735–746 話。",
+      "usageLabel": "2015 春第 687–699 話、夏第 700–711 話、秋第 712–724 話。日本 TV 第 687–746 話片頭。2016 冬第 725–734 話，春第 735–746 話。",
       "credits": [
         {
           "name": "GENERATIONS from EXILE TRIBE",
@@ -17630,7 +17684,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -17638,7 +17692,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "ONE PIECE.com｜Hard Knock Days 起用",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://avex.jp/onepiece/products/musicDetail.php?id=1016297",
@@ -17666,7 +17720,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "まうまう☆｜逐話演出與歌曲紀錄",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://m.tribe-m.jp/static/discography/generations/single/hard_knock_days/index",
@@ -17723,6 +17777,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/onep/episode/list/",
+          "label": "東映動畫｜分話播映日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/onepiece-16",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -17949,6 +18017,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "6eHuPYOJ2ZE"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/onep/episode/list/",
+            "https://one-piece.com/news/o20150330_2145/index.html",
+            "https://www.mau2.com/anime/onepiece-16",
+            "https://www.mau2.com/anime/onepiece-17"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "one-piece-op-18"
         }
       ],
       "links": [
@@ -18144,14 +18226,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       ],
       "followUp": [
         {
-          "note": "第 687–724 話等早期編成待接入。",
-          "resumeWhen": "補 2015 季度時查早期首播、插曲例外及各版授權。",
+          "note": "第 745 話另有劇中用途，未延伸至 2015 年。",
+          "resumeWhen": "取得原播剪輯或平台地區授權更新時，核對音源及配信區域。",
           "fields": [
             "recording_format",
-            "platform_availability",
-            "use_quarters"
+            "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-20"
         }
       ]
     },
@@ -21576,6 +21657,21 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "editorialWeekday": 7,
       "broadcastTimeJst": "09:30",
       "broadcastLabel": "富士電視台週日 09:30 JST。第 856–866 話。"
+    },
+    "2015-spring": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 687–699 話。"
+    },
+    "2015-summer": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 700–711 話。"
+    },
+    "2015-fall": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:30",
+      "broadcastLabel": "富士電視台週日 09:30 JST。第 712–724 話。"
     }
   }
 },
@@ -21629,7 +21725,10 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "2017-fall",
     "2018-winter",
     "2018-spring",
-    "2018-fall"
+    "2018-fall",
+    "2015-spring",
+    "2015-summer",
+    "2015-fall"
   ],
   "startDate": "2005-04-15",
   "titleJa": "ドラえもん",
@@ -21637,7 +21736,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
   "editorialWeekday": 6,
   "broadcastTimeJst": "17:00",
   "broadcastLabel": "日本TV系列2005/4/15首播。2019年9月前通常為週五19:00，10/5起改為週六17:00（テレビ朝日系，JST）。",
-  "metadataVerifiedAt": "2026-12-12",
+  "metadataVerifiedAt": "2026-12-20",
   "status": "airing",
   "officialSiteUrl": "https://www.tv-asahi.co.jp/doraemon/",
   "anilistUrl": "https://anilist.co/anime/8687",
@@ -21659,7 +21758,17 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201710.html",
     "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201801.html",
     "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201804.html",
-    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html"
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201810.html",
+    "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+    "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+    "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+    "https://www.tv-asahi.co.jp/doraemon/story/0410/",
+    "https://www.tv-asahi.co.jp/doraemon/story/0414/",
+    "https://www.tv-asahi.co.jp/doraemon/story/0424/",
+    "https://www.tv-asahi.co.jp/doraemon/story/0425/",
+    "https://www.tv-asahi.co.jp/doraemon/story/0426/"
   ],
   "verifiedAt": "2026-10-19",
   "metadataSources": [
@@ -21837,6 +21946,76 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "role": "broadcast_cross_check",
       "language": "ja",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+      "label": "テレビ朝日｜2015 年放送表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+      "label": "ドラちゃんのおへや｜2015 年 04 月起逐回紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+      "label": "ドラちゃんのおへや｜2015 年 07 月起逐回紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+      "label": "ドラちゃんのおへや｜2015 年 10 月起逐回紀錄",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+      "label": "テレビ朝日｜放送記錄 0397",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/0410/",
+      "label": "テレビ朝日｜放送記錄 0410",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/0414/",
+      "label": "テレビ朝日｜放送記錄 0414",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/0424/",
+      "label": "テレビ朝日｜放送記錄 0424",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/0425/",
+      "label": "テレビ朝日｜放送記錄 0425",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/doraemon/story/0426/",
+      "label": "テレビ朝日｜放送記錄 0426",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "themes": [
@@ -22307,6 +22486,8 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "夢をかなえてドラえもん",
       "artistDisplayName": "mao",
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
         "2016-spring",
         "2016-summer",
         "2017-winter",
@@ -22475,10 +22656,38 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+          "label": "テレビ朝日｜2015 年放送表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+          "label": "ドラちゃんのおへや｜2015 年 04 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+          "label": "ドラちゃんのおへや｜2015 年 07 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bDZIJRRHyFc",
+          "label": "【公式】ドラえもん / 藤子・F・不二雄チャンネル｜「夢をかなえてドラえもん」オープニング映像 総集編",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
-      "usageLabel": "片頭見第 377–380、383–384、386–392、411、413–416、418–420、422–433、435–437、442–443 回。另見 2017/3/3、4/7、7/28 及 2018/1/7、3/2 特別編成。2017/7/28 更換畫面。 2019/9/6生日特別篇使用原主題曲作片頭；部分地方台另播片頭前四曲串燒。2024/11/16起恢復為日本TV常規片頭（mao），11/9實播位置為片尾。",
+      "lastVerifiedAt": "2026-12-20",
+      "usageLabel": "2015 年 5 月 1 日第 341 回、7 月 24 日夏祭特番使用片頭，兩回均無片尾。片頭見第 377–380、383–384、386–392、411、413–416、418–420、422–433、435–437、442–443 回。另見 2017/3/3、4/7、7/28 及 2018/1/7、3/2 特別編成。2017/7/28 更換畫面。 2019/9/6生日特別篇使用原主題曲作片頭；部分地方台另播片頭前四曲串燒。2024/11/16起恢復為日本TV常規片頭（mao），11/9實播位置為片尾。",
       "evidence": [
         {
           "target": "song",
@@ -22676,6 +22885,31 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "doraemon-2005-op-2"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-2"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=bDZIJRRHyFc"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "bDZIJRRHyFc"
         }
       ],
       "followUp": [
@@ -22683,12 +22917,11 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "fields": [
             "use_quarters",
             "recording_format",
-            "official_video",
             "platform_availability"
           ],
-          "note": "2007–2015 年初期播出與角色合唱版待接入。2019 年 3 月 15 日片尾另記。",
+          "note": "2007 至 2015 冬的播出與角色合唱版待接入。2019 年 3 月 15 日片尾另記。",
           "resumeWhen": "補早年季度時按原播掛字核對演唱名義、各版配信及換曲。",
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-20"
         }
       ],
       "credits": [
@@ -25381,7 +25614,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "作品方、放送方或唱片公司正式資料",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://columbia.jp/doraemonthemesong/",
@@ -25500,7 +25733,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア｜2014單曲原唱、角色演唱及各伴奏曲位",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.joox.com/hk/artist/IaCj8BN3u%2BVj2oHwCCmzVQ%3D%3D/songs",
@@ -25557,6 +25790,48 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+          "label": "テレビ朝日｜2015 年放送表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+          "label": "ドラちゃんのおへや｜2015 年 04 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+          "label": "ドラちゃんのおへや｜2015 年 07 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+          "label": "ドラちゃんのおへや｜2015 年 10 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=T9R-NPhRi1M",
+          "label": "mao - Topic｜夢をかなえてドラえもん｜mao",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=r2dHXNMNxZk",
+          "label": "ドラえもん、のび太、しずか、ジャイアン、スネ夫／mao - Topic｜夢をかなえてドラえもん｜2014 年角色版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -26113,17 +26388,60 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "doraemon-2005-ed-13"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+            "https://columbia.jp/prod-info/COCC-16954/",
+            "https://columbia.jp/prod-info/COCC-15982/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-ed-13"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=T9R-NPhRi1M"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "T9R-NPhRi1M"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=r2dHXNMNxZk"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "r2dHXNMNxZk"
         }
       ],
       "sourceMode": "explicit",
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
+        "2015-fall",
         "2016-spring",
         "2018-fall",
         "2019-winter",
         "2018-summer"
       ],
-      "usageLabel": "第 381、382 回及 2018 年 12 月 31 日特別篇片尾，依逐回表。 2019年3月15日日本TV〈化石大発見！〉所在編排的特別片尾。使用mao演唱、ひまわりキッズ和聲的歌曲；當次片末剪輯與商業版的對應待原播音軌核對。 2018年9月14日第461回（第952–953段故事）亦用mao和ひまわりキッズ版作片尾，原播有片末剪輯。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2015 年第 342–349、350、351、354、355–357 回片尾。第 381、382 回及 2018 年 12 月 31 日特別篇片尾，依逐回表。 2019年3月15日日本TV〈化石大発見！〉所在編排的特別片尾。使用mao演唱、ひまわりキッズ和聲的歌曲；當次片末剪輯與商業版的對應待原播音軌核對。 2018年9月14日第461回（第952–953段故事）亦用mao和ひまわりキッズ版作片尾，原播有片末剪輯。",
+      "lastVerifiedAt": "2026-12-20",
       "credits": [
         {
           "name": "mao",
@@ -28526,11 +28844,12 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "ハッピー☆ラッキー・バースデー!",
       "artistDisplayName": "水田わさび、大原めぐみ、かかずゆみ、木村昴、関智一",
       "seasonIds": [
+        "2015-summer",
         "2016-summer",
         "2019-summer",
         "2018-summer"
       ],
-      "usageLabel": "2016 年 9 月 2 日生日特別篇片尾。 2019年日本TV9/6生日特別篇中新作〈未来の迷宮 おかし城〉的片尾，播於接續重播的2017故事之前。 2018年9月7日日本19:00–19:54生日特輯〈クジラとまぼろしのパイプ島〉第951段故事片尾。",
+      "usageLabel": "2015 年 9 月 4 日生日特番第 722 段故事片尾。2016 年 9 月 2 日生日特別篇片尾。 2019年日本TV9/6生日特別篇中新作〈未来の迷宮 おかし城〉的片尾，播於接續重播的2017故事之前。 2018年9月7日日本19:00–19:54生日特輯〈クジラとまぼろしのパイプ島〉第951段故事片尾。",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -28672,6 +28991,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/0414/",
+          "label": "テレビ朝日｜放送記錄 0414",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+          "label": "ドラちゃんのおへや｜2015 年 07 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -28909,6 +29242,18 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "doraemon-2005-ed-11"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/story/0414/",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-ed-11"
         }
       ],
       "links": [
@@ -28956,7 +29301,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "verifiedAt": "2026-11-20"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "credits": [
         {
           "name": "水田わさび",
@@ -30747,10 +31092,11 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "ウンタカダンス",
       "artistDisplayName": "ウンタカ！ドラドラ団",
       "seasonIds": [
+        "2015-fall",
         "2016-winter",
         "2016-spring"
       ],
-      "usageLabel": "第 365–370、375、376 回片尾。4 月 1 日特別編成另有真人舞蹈企劃。",
+      "usageLabel": "2015 年 10 月 30 日至 12 月 4 日第 358–363 回及 12 月 31 日除夕特番。10 月 23 日只有預告，第 364 回無片尾。第 365–370、375、376 回片尾。4 月 1 日特別編成另有真人舞蹈企劃。",
       "credits": [
         {
           "name": "ウンタカ！ドラドラ団",
@@ -30794,7 +31140,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "groupName": "ウンタカ！ドラドラ団"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -30802,7 +31148,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "Universal Music｜單曲及各演唱版本",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.universal-music.co.jp/untaka-doradoradan/biography/",
@@ -30816,7 +31162,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "電影官網｜電視片尾及單曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
@@ -30866,6 +31212,62 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+          "label": "テレビ朝日｜2015 年放送表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+          "label": "ドラちゃんのおへや｜2015 年 10 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/0425/",
+          "label": "テレビ朝日｜放送記錄 0425",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/0426/",
+          "label": "テレビ朝日｜放送記錄 0426",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://animeanime.jp/article/2016/02/05/26842.html",
+          "label": "アニメ！アニメ！｜電視播出日期",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mzO6SRXvQqo",
+          "label": "Untaka! DoraDoraDan - Topic｜ウンタカダンス",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=GnvW-YwTXnQ",
+          "label": "Untaka! DoraDoraDan - Topic｜ウンタカダンス（エヴァちゃん）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4OBjzyuGM-o",
+          "label": "Untaka! DoraDoraDan - Topic｜ウンタカダンス（棚橋弘至・真壁刀義・小島よしお）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -31022,6 +31424,70 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "Vn4GyRCCNbQ"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/0425/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0426/",
+            "https://doraeiga.com/2016/news/",
+            "https://animeanime.jp/article/2016/02/05/26842.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-ed-16"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://www.universal-music.co.jp/untaka-doradoradan/products/upch-80427/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "upch-80427"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=mzO6SRXvQqo"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "mzO6SRXvQqo"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=GnvW-YwTXnQ"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "GnvW-YwTXnQ"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=4OBjzyuGM-o"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "4OBjzyuGM-o"
         }
       ],
       "links": [
@@ -31089,7 +31555,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "type": "single",
           "artistDisplayName": "ウンタカ！ドラドラ団",
           "region": "JP",
-          "edition": "日本 CD",
+          "edition": "日本 CD＋DVD（MV、舞蹈教學）",
           "tracks": [
             {
               "title": "ウンタカダンス",
@@ -31125,14 +31591,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       ],
       "followUp": [
         {
-          "note": "2015 秋片尾待接入。日本曲頁僅確認目錄。",
-          "resumeWhen": "核對 2015 年 10 月 30 日起的日本原播、各演唱剪接與地區供應。",
+          "note": "第 363 回劇中胖虎演唱的曲名另待確認。日本曲目僅確認目錄。",
+          "resumeWhen": "取得原片或分話用曲表後核對劇中曲及各版剪接，地區供應更新後再查。",
           "fields": [
             "recording_format",
-            "platform_availability",
-            "use_quarters"
+            "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-20"
         }
       ]
     },
@@ -34184,13 +34649,16 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "titleJa": "びっくりラッキーマンボ!",
       "artistDisplayName": "水田わさび、大原めぐみ、かかずゆみ、木村昴、関智一",
       "seasonIds": [
+        "2015-spring",
+        "2015-summer",
+        "2015-fall",
         "2016-winter",
         "2016-spring",
         "2016-summer",
         "2016-fall",
         "2017-winter"
       ],
-      "usageLabel": "資料廣播遊戲單元用曲。2017 年 1 月 13 日改電影企劃，逐回停用情況待核。",
+      "usageLabel": "2015 年 4 月 10 日起。7 月 24 日真人參與遊戲，不據此推定改唱。資料廣播遊戲單元用曲。2017 年 1 月 13 日改電影企劃，逐回停用情況待核。",
       "credits": [
         {
           "name": "水田わさび",
@@ -34225,7 +34693,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -34240,7 +34708,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "日本コロムビア｜COCX-40818-21",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://columbia.jp/prod-info/COCX-40272-3/",
@@ -34261,7 +34729,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "ドラえもん放映リスト｜2015-spring 逐回播出紀錄",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201601.html",
@@ -34325,6 +34793,27 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+          "label": "テレビ朝日｜2015 年放送表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+          "label": "ドラちゃんのおへや｜2015 年 07 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+          "label": "ドラちゃんのおへや｜2015 年 10 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -34457,6 +34946,21 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "UJk-Xa4zSxY"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201510.html",
+            "https://columbia.jp/prod-info/COCX-40818-21/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-ts-1"
         }
       ],
       "links": [
@@ -34533,14 +35037,13 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       ],
       "followUp": [
         {
-          "note": "以單元期間列季，未逐回確認，與正式片頭和片尾分列。",
-          "resumeWhen": "取得完整資料廣播紀錄時查較早及後續季度、暫停回次和區域授權。",
+          "note": "按遊戲單元期間列季，未主張每回均有演唱。",
+          "resumeWhen": "取得資料廣播逐回紀錄、錄音說明或各區公告時核對停用回次和授權。",
           "fields": [
             "recording_format",
-            "platform_availability",
-            "use_quarters"
+            "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-20"
         }
       ]
     },
@@ -34940,6 +35443,2343 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "checkedAt": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "doraemon-2005-op-6",
+      "songId": "doraemon-2005-op-6-song",
+      "type": "OP",
+      "sequence": 6,
+      "titleJa": "360°",
+      "artistDisplayName": "miwa",
+      "seasonIds": [
+        "2015-spring"
+      ],
+      "usageLabel": "2015 年 4 月 10 日 19:00 特番片頭，無片尾。",
+      "credits": [
+        {
+          "name": "miwa",
+          "role": "vocals"
+        },
+        {
+          "name": "miwa",
+          "role": "lyrics"
+        },
+        {
+          "name": "miwa",
+          "role": "composition"
+        },
+        {
+          "name": "NAOKI-T",
+          "role": "composition"
+        },
+        {
+          "name": "NAOKI-T",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+          "label": "Sony Music｜單曲三版與電視片尾版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://doraeiga.com/2015/dance/",
+          "label": "電影官網｜35 週年版角色和聲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/180554/",
+          "label": "歌ネット｜詞曲編",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+          "label": "テレビ朝日｜放送記錄 0397",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+          "label": "テレビ朝日｜2015 年放送表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+          "label": "ドラちゃんのおへや｜2015 年 04 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537452318",
+          "label": "Apple Music｜香港｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537452318",
+          "label": "Apple Music｜日本｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537452321",
+          "label": "Apple Music｜香港｜360°～instrumental～",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537452321",
+          "label": "Apple Music｜日本｜360°～instrumental～",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537535675",
+          "label": "Apple Music｜香港｜ONENESS｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537535675",
+          "label": "Apple Music｜日本｜ONENESS｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1538283673",
+          "label": "Apple Music｜香港｜miwa THE BEST｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1538283673",
+          "label": "Apple Music｜日本｜miwa THE BEST｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537531623",
+          "label": "Apple Music｜香港｜Single｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537531623",
+          "label": "Apple Music｜日本｜Single｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=65DnmpAEpDw",
+          "label": "miwa official YouTube channel｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xOd6XAU43QQ",
+          "label": "Sony Music (Japan)｜360° Short Ver.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=mdGEG3k6Dik",
+          "label": "miwa - Topic｜360°｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452318"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537452318"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537452318"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537452318"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452318",
+            "https://music.apple.com/jp/song/1537452318"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452321"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537452321"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537452321"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537452321"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452321",
+            "https://music.apple.com/jp/song/1537452321"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8775-8776"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8777"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-35th"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-tv-ending"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-35th-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8778-8779"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537535675"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537535675"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537535675"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537535675"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1538283673"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1538283673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1538283673"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1538283673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537531623"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537531623"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537531623"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537531623"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=65DnmpAEpDw"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "65DnmpAEpDw"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=xOd6XAU43QQ"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "xOd6XAU43QQ"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=mdGEG3k6Dik"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "mdGEG3k6Dik"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537452318",
+          "label": "香港｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537452318",
+          "label": "日本｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537452321",
+          "label": "香港｜360°～instrumental～",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537452321",
+          "label": "日本｜360°～instrumental～",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537535675",
+          "label": "香港｜ONENESS｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537535675",
+          "label": "日本｜ONENESS｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538283673",
+          "label": "香港｜miwa THE BEST｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538283673",
+          "label": "日本｜miwa THE BEST｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537531623",
+          "label": "香港｜Single｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537531623",
+          "label": "日本｜Single｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-op-6-song-single",
+          "title": "360°",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-instrumental",
+          "title": "360°～instrumental～",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-35th",
+          "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-tv-ending",
+          "title": "360°～TVエンディングバージョン～",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-35th-karaoke",
+          "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～オリジナルカラオケ",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "srcl-8775-8776",
+          "title": "360°",
+          "type": "single",
+          "artistDisplayName": "miwa",
+          "region": "JP",
+          "edition": "初回生産限定盤 CD＋DVD（MV、拍攝花絮）",
+          "tracks": [
+            {
+              "title": "360°",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-op-6-song-single"
+            },
+            {
+              "title": "360°～instrumental～",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "doraemon-2005-op-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8775～8776",
+          "date": {
+            "value": "2015-02-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8777",
+          "title": "360°",
+          "type": "single",
+          "artistDisplayName": "miwa",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "tracks": [
+            {
+              "title": "360°",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-op-6-song-single"
+            },
+            {
+              "title": "360°～instrumental～",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "doraemon-2005-op-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8777",
+          "date": {
+            "value": "2015-02-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8778-8779",
+          "title": "360°",
+          "type": "single",
+          "artistDisplayName": "miwa",
+          "region": "JP",
+          "edition": "期間限定盤 CD＋DVD（電視片尾及舞蹈教學）",
+          "tracks": [
+            {
+              "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-op-6-song-35th"
+            },
+            {
+              "title": "360°",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "doraemon-2005-op-6-song-single"
+            },
+            {
+              "title": "360°～TVエンディングバージョン～",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "doraemon-2005-op-6-song-tv-ending"
+            },
+            {
+              "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～オリジナルカラオケ",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "doraemon-2005-op-6-song-35th-karaoke"
+            }
+          ],
+          "catalogNumber": "SRCL-8778～8779",
+          "date": {
+            "value": "2015-02-25",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "另有電視片尾版及角色和聲版，未將特番片頭直接對應至任何商品剪輯。",
+          "resumeWhen": "取得原播掛字、唱片內頁、獨立錄音資料或平台分區更新時比對。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-23",
+      "songId": "doraemon-2005-op-6-song",
+      "type": "ED",
+      "sequence": 23,
+      "titleJa": "360°",
+      "artistDisplayName": "miwa",
+      "seasonIds": [
+        "2015-spring"
+      ],
+      "usageLabel": "2015 年 4 月 17 日及 24 日第 339、340 回片尾，兩回均無片頭。",
+      "credits": [
+        {
+          "name": "miwa",
+          "role": "vocals"
+        },
+        {
+          "name": "miwa",
+          "role": "lyrics"
+        },
+        {
+          "name": "miwa",
+          "role": "composition"
+        },
+        {
+          "name": "NAOKI-T",
+          "role": "composition"
+        },
+        {
+          "name": "NAOKI-T",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+          "label": "Sony Music｜單曲三版與電視片尾版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://doraeiga.com/2015/dance/",
+          "label": "電影官網｜35 週年版角色和聲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/180554/",
+          "label": "歌ネット｜詞曲編",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+          "label": "テレビ朝日｜放送記錄 0397",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+          "label": "テレビ朝日｜2015 年放送表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html",
+          "label": "ドラちゃんのおへや｜2015 年 04 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537452318",
+          "label": "Apple Music｜香港｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537452318",
+          "label": "Apple Music｜日本｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537452321",
+          "label": "Apple Music｜香港｜360°～instrumental～",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537452321",
+          "label": "Apple Music｜日本｜360°～instrumental～",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537535675",
+          "label": "Apple Music｜香港｜ONENESS｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537535675",
+          "label": "Apple Music｜日本｜ONENESS｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1538283673",
+          "label": "Apple Music｜香港｜miwa THE BEST｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1538283673",
+          "label": "Apple Music｜日本｜miwa THE BEST｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537531623",
+          "label": "Apple Music｜香港｜Single｜360°",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537531623",
+          "label": "Apple Music｜日本｜Single｜360°",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8ez5qsylxO4",
+          "label": "miwa - Topic｜360°｜ONENESS",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452318"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537452318"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537452318"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537452318"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452318",
+            "https://music.apple.com/jp/song/1537452318"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452321"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537452321"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537452321"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537452321"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537452321",
+            "https://music.apple.com/jp/song/1537452321"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8775-8776"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8777"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-35th"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-tv-ending"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-op-6-song-35th-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8778-8779"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537535675"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537535675"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537535675"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537535675"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1538283673"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1538283673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1538283673"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1538283673"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537531623"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537531623"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537531623"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537531623"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/miwa/info/450160",
+            "https://doraeiga.com/2015/dance/",
+            "https://www.uta-net.com/song/180554/",
+            "https://www.tv-asahi.co.jp/doraemon/story/0397/",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201504.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-ed-23"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=8ez5qsylxO4"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "8ez5qsylxO4"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537452318",
+          "label": "香港｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537452318",
+          "label": "日本｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537452321",
+          "label": "香港｜360°～instrumental～",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537452321",
+          "label": "日本｜360°～instrumental～",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "doraemon-2005-op-6-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537535675",
+          "label": "香港｜ONENESS｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537535675",
+          "label": "日本｜ONENESS｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538283673",
+          "label": "香港｜miwa THE BEST｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538283673",
+          "label": "日本｜miwa THE BEST｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537531623",
+          "label": "香港｜Single｜360°",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537531623",
+          "label": "日本｜Single｜360°",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "doraemon-2005-op-6-song-single",
+          "title": "360°",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-instrumental",
+          "title": "360°～instrumental～",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-35th",
+          "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～",
+          "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-tv-ending",
+          "title": "360°～TVエンディングバージョン～",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "doraemon-2005-op-6-song-35th-karaoke",
+          "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～オリジナルカラオケ",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "srcl-8775-8776",
+          "title": "360°",
+          "type": "single",
+          "artistDisplayName": "miwa",
+          "region": "JP",
+          "edition": "初回生産限定盤 CD＋DVD（MV、拍攝花絮）",
+          "tracks": [
+            {
+              "title": "360°",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-op-6-song-single"
+            },
+            {
+              "title": "360°～instrumental～",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "doraemon-2005-op-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8775～8776",
+          "date": {
+            "value": "2015-02-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8777",
+          "title": "360°",
+          "type": "single",
+          "artistDisplayName": "miwa",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "tracks": [
+            {
+              "title": "360°",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-op-6-song-single"
+            },
+            {
+              "title": "360°～instrumental～",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "doraemon-2005-op-6-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8777",
+          "date": {
+            "value": "2015-02-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8778-8779",
+          "title": "360°",
+          "type": "single",
+          "artistDisplayName": "miwa",
+          "region": "JP",
+          "edition": "期間限定盤 CD＋DVD（電視片尾及舞蹈教學）",
+          "tracks": [
+            {
+              "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "doraemon-2005-op-6-song-35th"
+            },
+            {
+              "title": "360°",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "doraemon-2005-op-6-song-single"
+            },
+            {
+              "title": "360°～TVエンディングバージョン～",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "doraemon-2005-op-6-song-tv-ending"
+            },
+            {
+              "title": "360°～映画ドラえもん３５周年記念スペシャルバージョン～オリジナルカラオケ",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "doraemon-2005-op-6-song-35th-karaoke"
+            }
+          ],
+          "catalogNumber": "SRCL-8778～8779",
+          "date": {
+            "value": "2015-02-25",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "另有電視片尾版及角色和聲版，未將特番片頭直接對應至任何商品剪輯。",
+          "resumeWhen": "取得原播掛字、唱片內頁、獨立錄音資料或平台分區更新時比對。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "doraemon-2005-ed-24",
+      "songId": "karakai-jouzu-no-takagi-san-3-ed-3-song",
+      "type": "ED",
+      "sequence": 24,
+      "titleJa": "ひまわりの約束",
+      "artistDisplayName": "秦 基博",
+      "seasonIds": [
+        "2015-summer"
+      ],
+      "usageLabel": "2015 年 8 月 21、28 日第 352、353 回片尾，配合 8 月 30 日電影播映。",
+      "credits": [
+        {
+          "name": "秦 基博",
+          "role": "vocals"
+        },
+        {
+          "name": "秦 基博",
+          "role": "lyrics"
+        },
+        {
+          "name": "秦 基博",
+          "role": "composition"
+        },
+        {
+          "name": "秦 基博",
+          "role": "arrangement"
+        },
+        {
+          "name": "皆川真人",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+          "label": "秦 基博｜單曲與製作署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://takagi3.me/3rd/news/20220129_01.html",
+          "label": "高木さん３ 官網｜原唱與翻唱關係",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+          "label": "テレビ朝日｜2015 年放送表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+          "label": "ドラちゃんのおへや｜2015 年 07 月起逐回紀錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29",
+          "label": "日本語版維基百科｜片尾輪替與分話",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1445016747",
+          "label": "Apple Music｜香港｜ひまわりの約束",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1445016747",
+          "label": "Apple Music｜日本｜ひまわりの約束",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1445016753",
+          "label": "Apple Music｜香港｜ひまわりの約束 (Backing Track)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1445016753",
+          "label": "Apple Music｜日本｜ひまわりの約束 (Backing Track)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.office-augusta.com/hata/discography/?id=319&page_no=1",
+          "label": "秦 基博｜evergreen 弾き語り",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1440894959",
+          "label": "Apple Music｜香港｜ひまわりの約束 (evergreen ver.)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1440894959",
+          "label": "Apple Music｜日本｜ひまわりの約束 (evergreen ver.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1442955976",
+          "label": "Apple Music｜香港｜青の光景｜ひまわりの約束",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1442955976",
+          "label": "Apple Music｜日本｜青の光景｜ひまわりの約束",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1444625425",
+          "label": "Apple Music｜香港｜秦 基博と映画主題歌｜ひまわりの約束",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1444625425",
+          "label": "Apple Music｜日本｜秦 基博と映画主題歌｜ひまわりの約束",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rKsQ-3N-Bks",
+          "label": "hatamotohiroVEVO｜ひまわりの約束",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=nzRBk50ke7o",
+          "label": "hatamotohiroVEVO｜ひまわりの約束 弾き語り Ver.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6ZKlfeJSCmU",
+          "label": "秦 基博｜ひまわりの約束｜コエカタマリン Ver.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=v5kUIlf9dlc",
+          "label": "台灣索尼音樂 Sony Music Taiwan｜向日葵的約定（中文字幕短版）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "doraemon-2005-ed-24"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1445016747"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1445016747"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1445016747"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1445016747"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1445016747",
+            "https://music.apple.com/jp/song/1445016747"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-backing"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1445016753"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1445016753"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1445016753"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1445016753"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1445016753",
+            "https://music.apple.com/jp/song/1445016753"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-backing"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "aucl-164"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=320&page_no=1",
+            "https://takagi3.me/3rd/news/20220129_01.html",
+            "https://www.tv-asahi.co.jp/doraemon/story/bk/2015.html",
+            "https://hanaballoon.com/dorachan/data/anime/mizuta/list/data/201507.html",
+            "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%81%88%E3%82%82%E3%82%93_%282005%E5%B9%B4%E3%81%AE%E3%83%86%E3%83%AC%E3%83%93%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "aucl-165"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=319&page_no=1"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=319&page_no=1"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1440894959"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1440894959"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1440894959"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1440894959"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1440894959",
+            "https://music.apple.com/jp/song/1440894959"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=319&page_no=1"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "aucl-30022-23"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.office-augusta.com/hata/discography/?id=319&page_no=1"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "aucl-167-8"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1442955976"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1442955976"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1442955976"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1442955976"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1444625425"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1444625425"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1444625425"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1444625425"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=rKsQ-3N-Bks"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "rKsQ-3N-Bks"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=nzRBk50ke7o"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "nzRBk50ke7o"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=6ZKlfeJSCmU"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "6ZKlfeJSCmU"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=v5kUIlf9dlc"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "v5kUIlf9dlc"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1445016747",
+          "label": "香港｜ひまわりの約束",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1445016747",
+          "label": "日本｜ひまわりの約束",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1445016753",
+          "label": "香港｜ひまわりの約束 (Backing Track)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-backing"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1445016753",
+          "label": "日本｜ひまわりの約束 (Backing Track)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-backing"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1440894959",
+          "label": "香港｜ひまわりの約束 (evergreen ver.)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1440894959",
+          "label": "日本｜ひまわりの約束 (evergreen ver.)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1442955976",
+          "label": "香港｜青の光景｜ひまわりの約束",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1442955976",
+          "label": "日本｜青の光景｜ひまわりの約束",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1444625425",
+          "label": "香港｜秦 基博と映画主題歌｜ひまわりの約束",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1444625425",
+          "label": "日本｜秦 基博と映画主題歌｜ひまわりの約束",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single",
+          "title": "ひまわりの約束",
+          "kind": "vocal",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "秦 基博"
+            }
+          ]
+        },
+        {
+          "id": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-backing",
+          "title": "ひまわりの約束 (Backing Track)",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen",
+          "title": "ひまわりの約束 (evergreen ver.)",
+          "kind": "vocal",
+          "format": "unknown",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "秦 基博"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "aucl-164",
+          "title": "ひまわりの約束",
+          "type": "single",
+          "artistDisplayName": "秦 基博",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "tracks": [
+            {
+              "title": "ひまわりの約束",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single"
+            },
+            {
+              "title": "ひまわりの約束 (Backing Track)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-backing"
+            }
+          ],
+          "catalogNumber": "AUCL-164",
+          "date": {
+            "value": "2014-08-06",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "aucl-165",
+          "title": "ひまわりの約束",
+          "type": "single",
+          "artistDisplayName": "秦 基博",
+          "region": "JP",
+          "edition": "期間生産限定盤 CD",
+          "tracks": [
+            {
+              "title": "ひまわりの約束",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-single"
+            },
+            {
+              "title": "ひまわりの約束 (Backing Track)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-backing"
+            }
+          ],
+          "catalogNumber": "AUCL-165",
+          "date": {
+            "value": "2014-08-06",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "aucl-30022-23",
+          "title": "evergreen",
+          "type": "album",
+          "artistDisplayName": "秦 基博",
+          "region": "JP",
+          "edition": "初回生産限定盤 2Blu-spec CD2",
+          "tracks": [
+            {
+              "title": "ひまわりの約束 (evergreen ver.)",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen"
+            }
+          ],
+          "catalogNumber": "AUCL-30022～23",
+          "date": {
+            "value": "2014-10-29",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "aucl-167-8",
+          "title": "evergreen",
+          "type": "album",
+          "artistDisplayName": "秦 基博",
+          "region": "JP",
+          "edition": "通常盤 2CD",
+          "tracks": [
+            {
+              "title": "ひまわりの約束 (evergreen ver.)",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "karakai-jouzu-no-takagi-san-3-ed-3-song-hata-evergreen"
+            }
+          ],
+          "catalogNumber": "AUCL-167～8",
+          "date": {
+            "value": "2014-10-29",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "與高木さん翻唱共用歌曲 ID。此處為秦 基博版本，另列彈唱錄音。未將電影本篇另計為電視用途。",
+          "resumeWhen": "取得原播掛字、唱片內頁、獨立錄音資料或平台分區更新時比對。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
     }
   ],
   "titleZhHant": "多啦A夢",
@@ -35018,6 +37858,21 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "editorialWeekday": 5,
       "broadcastTimeJst": "19:00",
       "broadcastLabel": "テレビ朝日週五 19:00 JST。第 489–493 回，按播出回次計，特別編成另列。"
+    },
+    "2015-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 339–349 回，另有 4 月 10 日特番。"
+    },
+    "2015-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 350–354 回，另有 7 月 24 日及 9 月 4 日特番。"
+    },
+    "2015-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:00",
+      "broadcastLabel": "テレビ朝日週五 19:00 JST。第 355–364 回均無片頭。第 364 回亦無片尾。另有 12 月 31 日週四 16:30 除夕特番。"
     }
   }
 },

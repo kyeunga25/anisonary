@@ -14,10 +14,17 @@ export const anime20849: CuratedAnimeSeed = {
   "startDate": "2015-07-12",
   "editorialWeekday": 7,
   "broadcastTimeJst": "22:30",
+  "broadcastBySeason": {
+    "2016-winter": {
+      "editorialWeekday": 6,
+      "broadcastTimeJst": "18:30",
+      "broadcastLabel": "TOKYO MX 於 2016 年 3 月 5–26 日週六 18:30 JST 播出メテオライト編第 10–13 話。"
+    }
+  },
   "broadcastLabel": "ufotable 製作動畫。TOKYO MX 於 2015 年 7 月 12 日至 9 月 27 日週日 22:30 JST 播出第 1–9 話。四次 EXTRA 特別節目另計。2016 年 1、2 月重播前九話，3 月 5、12、19、26 日週六 18:30 播出メテオライト編第 10–13 話。",
   "officialSiteUrl": "https://www.bs11.jp/anime/god-eater/",
   "verifiedAt": "2026-12-12",
-  "metadataVerifiedAt": "2026-12-12",
+  "metadataVerifiedAt": "2026-12-20",
   "status": "finished",
   "sourceReferenceUrls": [
     "https://www.bs11.jp/anime/god-eater/",
@@ -53,14 +60,14 @@ export const anime20849: CuratedAnimeSeed = {
       "label": "ファミ通｜續播安排",
       "role": "broadcast_cross_check",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://www.animatetimes.com/news/details.php?id=1451277125",
       "label": "アニメイトタイムズ｜新話編排",
       "role": "broadcast_cross_check",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://anilist.co/anime/20849",
