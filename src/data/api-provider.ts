@@ -23,6 +23,7 @@ const DEFAULT_TIMEOUT_MS = 10_000;
 const MAX_TIMEOUT_MS = 60_000;
 const MAX_RESPONSE_BYTES = 4 * 1024 * 1024;
 const MAX_TEXT_LENGTH = 500;
+const MAX_THEME_SOURCES = 100;
 const seasonIdPattern = /^\d{4}-(winter|spring|summer|fall)$/;
 const slugPattern = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const broadcastTimePattern = /^(?:[01]\d|2\d):[0-5]\d$/;
@@ -520,9 +521,9 @@ function parseTheme(value: unknown): PublicTheme {
     credits: array(item.credits, 0, 50).map(parseCreatorCredit),
     videos: array(item.videos, 0, 50).map(parseVideo),
     links: array(item.links, 0, 50).map(parseExternalLink),
-    sources: array(item.sources, 1, 50).map(parseThemeSource),
+    sources: array(item.sources, 1, MAX_THEME_SOURCES).map(parseThemeSource),
     reviewState: oneOf(item.reviewState, ["reviewed"] as const),
-    sourceLabels: array(item.sourceLabels, 1, 50).map((label) => text(label))
+    sourceLabels: array(item.sourceLabels, 1, MAX_THEME_SOURCES).map((label) => text(label))
   };
 
   unique(theme.sourceLabels);
@@ -539,7 +540,7 @@ function parseTheme(value: unknown): PublicTheme {
 
   const titleRomaji = optionalText(item.titleRomaji);
   const titleZhHant = optionalText(item.titleZhHant);
-  const usageLabel = optionalText(item.usageLabel);
+  const usageLabel = optionalText(item.usageLabel, 1_000);
   const versionLabel = optionalText(item.versionLabel);
   const releaseDate = optionalIso8601(item.releaseDate);
   const lastVerifiedAt = optionalIso8601(item.lastVerifiedAt);

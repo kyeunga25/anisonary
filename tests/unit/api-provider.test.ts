@@ -28,7 +28,14 @@ it("rejects unsafe or inconsistent external API data and bounds failed requests"
     fetchMock.mockImplementation(async () => publicJsonResponse(payload));
     await expect(provider.getSeason(season.id)).rejects.toThrow("invalid season payload");
   }
-  for (const payload of [unsafeAnime, inconsistentAnime, { ...anime, themes: [] }]) {
+  const excessSources = structuredClone(anime);
+  const theme = excessSources.themes[0]!;
+  while (theme.sources.length <= 100) {
+    theme.sources.push({ ...theme.sources[0]!, url: `https://catalog.example/source/${theme.sources.length}` });
+  }
+  const excessUsage = structuredClone(anime);
+  excessUsage.themes[0]!.usageLabel = "a".repeat(1_001);
+  for (const payload of [unsafeAnime, inconsistentAnime, excessSources, excessUsage, { ...anime, themes: [] }]) {
     fetchMock.mockImplementation(async () => publicJsonResponse(payload));
     await expect(provider.getAnime(anime.slug)).rejects.toThrow("invalid anime payload");
   }

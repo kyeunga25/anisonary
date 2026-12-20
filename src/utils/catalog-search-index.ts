@@ -28,9 +28,14 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
       // already covered there, including artist names and catalogue numbers.
       const searchText = compactSearchText(buildThemeSearchText(theme))
         .split(" ").filter((word) => !titleSearchText.includes(word)).join(" ");
+      // Missing memberships inherit all work seasons in the search index.
+      // An explicit empty list still means the use has no confirmed quarter.
+      const useSeasons = theme.seasonIds;
+      const coversWork = useSeasons?.length === seasons.length && seasons.length > 0
+        && seasons.every(({ id }) => useSeasons.includes(id));
       return {
         id: theme.id,
-        ...(theme.seasonIds ? { seasonIds: theme.seasonIds } : {}),
+        ...(useSeasons && !coversWork ? { seasonIds: useSeasons } : {}),
         type: theme.type,
         sequence: theme.sequence,
         titleJa: theme.titleJa,

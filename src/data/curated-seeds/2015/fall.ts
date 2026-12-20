@@ -1,3 +1,8 @@
+import { anime21045 } from "@/data/curated-seeds/2015/dance-with-devils";
+import { anime21116 } from "@/data/curated-seeds/2015/valkyrie-drive-mermaid";
+import { anime21287 } from "@/data/curated-seeds/2015/soukyuu-no-fafner-exodus-2";
+import { anime20913 } from "@/data/curated-seeds/2015/k-return-of-kings";
+import { anime21118 } from "@/data/curated-seeds/2015/starmyu";
 import { anime20771 } from "@/data/curated-seeds/2015/shomin-sample";
 import { anime20991 } from "@/data/curated-seeds/2015/hidan-no-aria-aa";
 import { anime20704 } from "@/data/curated-seeds/2015/taimadou-gakuen-35-shiken-shoutai";
@@ -67,4 +72,9 @@ export const curated2015FallSeeds: readonly CuratedAnimeSeed[] = [
   anime20704,
   anime20991,
   anime20771,
+  anime21118,
+  anime20913,
+  anime21287,
+  anime21116,
+  anime21045,
 ];
