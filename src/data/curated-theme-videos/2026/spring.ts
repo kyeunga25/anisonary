@@ -2,6 +2,8 @@ import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/t
 
 export const curated2026SpringThemeVideos = {
   "966:ED:6": [{"youtubeVideoId": "IV7usfiEbms", "title": "友よ ～ この先もずっと･･･｜MV", "channelName": "ケツメイシ", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "966:OP:8": [{"youtubeVideoId": "paHGjIe2Wms", "title": "ファミリーパーティー｜Music Video", "channelName": "Kyary Pamyu Pamyu ( きゃりーぱみゅぱみゅ )", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "966:ED:8": [{"youtubeVideoId": "Hx045zhgiqI", "title": "OLA!!｜Music Video", "channelName": "yuzuofficial", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "966:OP:6": [{"youtubeVideoId": "IV7usfiEbms", "title": "友よ ～ この先もずっと･･･｜MV", "channelName": "ケツメイシ", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "966:ED:7": [{"youtubeVideoId": "eQPQ70pVgFo", "title": "ロードムービー｜クレヨンしんちゃんコラボＭＶ", "channelName": "高橋優", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "m3yizNMZgqw", "title": "ロードムービー｜MV short ver.", "channelName": "高橋優", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "966:OP:7": [{"youtubeVideoId": "xjwNB5MUW-g", "title": "オラはにんきもの 25thMIX｜ミュージックビデオ", "channelName": "tvasahi", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],

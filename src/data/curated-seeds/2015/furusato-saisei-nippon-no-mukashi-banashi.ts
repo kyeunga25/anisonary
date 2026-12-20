@@ -13,12 +13,19 @@ export const anime13163: CuratedAnimeSeed = {
     "2016-spring",
     "2016-summer",
     "2016-fall",
-    "2017-winter"
+    "2017-winter",
+    "2014-winter",
+    "2014-spring",
+    "2014-summer",
+    "2014-fall",
+    "2015-winter",
+    "2015-spring",
+    "2015-summer"
   ],
   "startDate": "2012-04-01",
   "editorialWeekday": 7,
   "broadcastTimeJst": "09:00",
-  "broadcastLabel": "テレビ東京、博報堂、トマソン 製作，トマソン 製作動畫。週日 09:00 JST，以半小時節目為一回。現列第 182–258 回，較早播出待補。新春傑作選另計。",
+  "broadcastLabel": "テレビ東京、博報堂、トマソン 製作，トマソン 製作動畫。週日 09:00 JST，以半小時節目為一回。現列第 92–258 回，較早播出待補。新春傑作選另計。",
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/anime/mukashibanashi/news/index.html",
   "verifiedAt": "2026-12-12",
   "metadataVerifiedAt": "2026-12-12",
@@ -31,7 +38,15 @@ export const anime13163: CuratedAnimeSeed = {
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201603/10239_201603270900.html",
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201604/10239_201604030900.html",
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/10239_201703260900.html",
-    "https://cal.syoboi.jp/tid/2512/time"
+    "https://cal.syoboi.jp/tid/2512/time",
+    "https://www.asahi-kasei.co.jp/j-koho/press/20140414/index/",
+    "https://cal.syoboi.jp/tid/2512",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201401/10239_201401050730.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201501/10239_201501040730.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/10239_201503290900.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201507/10239_201507050900.html",
+    "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_22.html",
+    "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_13.html"
   ],
   "metadataSources": [
     {
@@ -96,6 +111,62 @@ export const anime13163: CuratedAnimeSeed = {
       "role": "identifier",
       "language": "en",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.asahi-kasei.co.jp/j-koho/press/20140414/index/",
+      "label": "旭化成｜放送時段及主題歌",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/2512",
+      "label": "しょぼいカレンダー｜播期與用曲",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201401/10239_201401050730.html",
+      "label": "テレビ東京｜2014 年 01 月 05 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201501/10239_201501040730.html",
+      "label": "テレビ東京｜2015 年 01 月 04 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/10239_201503290900.html",
+      "label": "テレビ東京｜2015 年 03 月 29 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201507/10239_201507050900.html",
+      "label": "テレビ東京｜2015 年 07 月 05 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_22.html",
+      "label": "テレビ東京｜分話表 22",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_13.html",
+      "label": "テレビ東京｜分話表 13",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "themes": [
@@ -108,9 +179,16 @@ export const anime13163: CuratedAnimeSeed = {
       "artistDisplayName": "中川翔子（コーラス：INSPi）",
       "seasonIds": [
         "2015-fall",
-        "2016-winter"
+        "2016-winter",
+        "2014-winter",
+        "2014-spring",
+        "2014-summer",
+        "2014-fall",
+        "2015-winter",
+        "2015-spring",
+        "2015-summer"
       ],
-      "usageLabel": "本期已核第 182–207 回片頭，2016 年 3 月 27 日為換曲前末回。",
+      "usageLabel": "已核第 92–207 回片頭，2016 年 3 月 27 日為換曲前末回。",
       "credits": [
         {
           "name": "中川翔子",
@@ -137,7 +215,7 @@ export const anime13163: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -187,7 +265,7 @@ export const anime13163: CuratedAnimeSeed = {
           "label": "しょぼいカレンダー｜主題曲及製作",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://music.apple.com/hk/song/1539174584",
@@ -216,6 +294,62 @@ export const anime13163: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.asahi-kasei.co.jp/j-koho/press/20140414/index/",
+          "label": "旭化成｜放送時段及主題歌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/2512/time",
+          "label": "しょぼいカレンダー｜放送時段",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201401/10239_201401050730.html",
+          "label": "テレビ東京｜2014 年 01 月 05 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201501/10239_201501040730.html",
+          "label": "テレビ東京｜2015 年 01 月 04 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/10239_201503290900.html",
+          "label": "テレビ東京｜2015 年 03 月 29 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201507/10239_201507050900.html",
+          "label": "テレビ東京｜2015 年 07 月 05 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_22.html",
+          "label": "テレビ東京｜分話表 22",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_13.html",
+          "label": "テレビ東京｜分話表 13",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -357,6 +491,25 @@ export const anime13163: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "https://music.apple.com/jp/song/1539174587"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi-kasei.co.jp/j-koho/press/20140414/index/",
+            "https://cal.syoboi.jp/tid/2512",
+            "https://cal.syoboi.jp/tid/2512/time",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201401/10239_201401050730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201501/10239_201501040730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/10239_201503290900.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201507/10239_201507050900.html",
+            "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_22.html",
+            "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_13.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "furusato-saisei-nippon-no-mukashi-banashi-op-1"
         }
       ],
       "links": [
@@ -1322,9 +1475,16 @@ export const anime13163: CuratedAnimeSeed = {
         "2016-spring",
         "2016-summer",
         "2016-fall",
-        "2017-winter"
+        "2017-winter",
+        "2014-winter",
+        "2014-spring",
+        "2014-summer",
+        "2014-fall",
+        "2015-winter",
+        "2015-spring",
+        "2015-summer"
       ],
-      "usageLabel": "已核第 182–258 回片尾，演唱為すたーふらわー。",
+      "usageLabel": "已核第 92–258 回片尾，演唱為すたーふらわー。",
       "credits": [
         {
           "role": "vocals",
@@ -1347,7 +1507,7 @@ export const anime13163: CuratedAnimeSeed = {
           "name": "MEG.ME"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1481,14 +1641,14 @@ export const anime13163: CuratedAnimeSeed = {
           "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://cal.syoboi.jp/tid/2512",
           "label": "しょぼいカレンダー｜主題曲及製作",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://news.utamap.com/music/135985/",
@@ -1503,6 +1663,55 @@ export const anime13163: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.asahi-kasei.co.jp/j-koho/press/20140414/index/",
+          "label": "旭化成｜放送時段及主題歌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201401/10239_201401050730.html",
+          "label": "テレビ東京｜2014 年 01 月 05 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201501/10239_201501040730.html",
+          "label": "テレビ東京｜2015 年 01 月 04 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/10239_201503290900.html",
+          "label": "テレビ東京｜2015 年 03 月 29 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201507/10239_201507050900.html",
+          "label": "テレビ東京｜2015 年 07 月 05 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_22.html",
+          "label": "テレビ東京｜分話表 22",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_13.html",
+          "label": "テレビ東京｜分話表 13",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -1817,6 +2026,25 @@ export const anime13163: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-05",
           "targetId": "PN6faEJfji4"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.asahi-kasei.co.jp/j-koho/press/20140414/index/",
+            "https://cal.syoboi.jp/tid/2512",
+            "https://cal.syoboi.jp/tid/2512/time",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201401/10239_201401050730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201501/10239_201501040730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/10239_201503290900.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201507/10239_201507050900.html",
+            "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_22.html",
+            "https://www.tv-tokyo.co.jp/anime/mukashibanashi/episodes/index_13.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "furusato-saisei-nippon-no-mukashi-banashi-ed-2"
         }
       ],
       "links": [
@@ -2142,6 +2370,41 @@ export const anime13163: CuratedAnimeSeed = {
       "editorialWeekday": 7,
       "broadcastTimeJst": "09:00",
       "broadcastLabel": "テレビ東京週日 09:00 JST。第 247–258 回。1 月 1 日停播，1 月 8 日恢復。3 月 26 日完結。"
+    },
+    "2014-winter": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:00",
+      "broadcastLabel": "テレビ東京・日曜｜通常 09:00。第 92–104 回。1 月 5 日改於 07:30。"
+    },
+    "2014-spring": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:00",
+      "broadcastLabel": "テレビ東京・日曜｜通常 09:00。第 105–116 回。6 月 22 日休播。"
+    },
+    "2014-summer": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:00",
+      "broadcastLabel": "テレビ東京・日曜｜通常 09:00。第 117–129 回。"
+    },
+    "2014-fall": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:00",
+      "broadcastLabel": "テレビ東京・日曜｜通常 09:00。第 130–142 回。"
+    },
+    "2015-winter": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:00",
+      "broadcastLabel": "テレビ東京・日曜｜通常 09:00。第 143–155 回。1 月 4 日改於 07:30，末回為傑作選。"
+    },
+    "2015-spring": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:00",
+      "broadcastLabel": "テレビ東京・日曜｜通常 09:00。第 156–168 回。"
+    },
+    "2015-summer": {
+      "editorialWeekday": 7,
+      "broadcastTimeJst": "09:00",
+      "broadcastLabel": "テレビ東京・日曜｜通常 09:00。第 169–181 回。末回為傑作選。"
     }
   }
 };

@@ -13,12 +13,19 @@ export const anime1735: CuratedAnimeSeed = {
     "2016-spring",
     "2016-summer",
     "2016-fall",
-    "2017-winter"
+    "2017-winter",
+    "2014-winter",
+    "2014-spring",
+    "2014-summer",
+    "2014-fall",
+    "2015-winter",
+    "2015-spring",
+    "2015-summer"
   ],
   "startDate": "2007-02-15",
   "editorialWeekday": 4,
   "broadcastTimeJst": "19:30",
-  "broadcastLabel": "テレビ東京及 studioぴえろ 製作。2015 秋週四 19:30 JST，2016 年 4 月 7 日起 19:25。此處採《疾風伝》期內話數，東京電視台通算另加 220。現列第 432–500 話，較早集數待補。",
+  "broadcastLabel": "テレビ東京及 studioぴえろ 製作。2014 冬至 2016 冬週四 19:30 JST，2016 年 4 月 7 日起 19:25。此處採《疾風伝》期內話數，東京電視台通算另加 220。現列第 344–500 話，較早集數待補。",
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/anime/naruto/staff/",
   "verifiedAt": "2026-12-12",
   "metadataVerifiedAt": "2026-12-12",
@@ -32,7 +39,15 @@ export const anime1735: CuratedAnimeSeed = {
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201609/18654_201609291855.html",
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201702/18654_201702161855.html",
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/18654_201703231925.html",
-    "https://www.tv-tokyo.co.jp/anime/naruto/news/news10/"
+    "https://www.tv-tokyo.co.jp/anime/naruto/news/news10/",
+    "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+    "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+    "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+    "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+    "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+    "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+    "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+    "https://cal.syoboi.jp/tid/1106/time"
   ],
   "metadataSources": [
     {
@@ -104,6 +119,62 @@ export const anime1735: CuratedAnimeSeed = {
       "role": "identifier",
       "language": "en",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+      "label": "テレビ東京｜通算話數及原播日期 29",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+      "label": "テレビ東京｜通算話數及原播日期 30",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+      "label": "テレビ東京｜通算話數及原播日期 31",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+      "label": "テレビ東京｜通算話數及原播日期 32",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+      "label": "テレビ東京｜通算話數及原播日期 33",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+      "label": "テレビ東京｜通算話數及原播日期 34",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+      "label": "テレビ東京｜通算話數及原播日期 35",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/1106/time",
+      "label": "しょぼいカレンダー｜放送時段",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "themes": [
@@ -6062,6 +6133,5113 @@ export const anime1735: CuratedAnimeSeed = {
           "checkedAt": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "naruto-shippuuden-op-14",
+      "songId": "naruto-shippuuden-op-14-song",
+      "type": "OP",
+      "sequence": 14,
+      "titleJa": "月の大きさ",
+      "artistDisplayName": "乃木坂46",
+      "seasonIds": [
+        "2014-winter"
+      ],
+      "usageLabel": "《疾風伝》第 344–356 話片頭。",
+      "credits": [
+        {
+          "name": "乃木坂46",
+          "role": "vocals"
+        },
+        {
+          "name": "秋元康",
+          "role": "lyrics"
+        },
+        {
+          "name": "古川貴浩",
+          "role": "composition"
+        },
+        {
+          "name": "古川貴浩",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+          "label": "テレビ東京｜2013 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.oricon.co.jp/prof/556578/lyrics/134302/",
+          "label": "ORICON｜歌曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 29",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537524740",
+          "label": "Apple Music｜香港｜月の大きさ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537524740",
+          "label": "Apple Music｜日本｜月の大きさ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537525176",
+          "label": "Apple Music｜香港｜バレッタ Type B｜月の大きさ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537525176",
+          "label": "Apple Music｜日本｜バレッタ Type B｜月の大きさ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537524797",
+          "label": "Apple Music｜香港｜バレッタ Type C｜月の大きさ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537524797",
+          "label": "Apple Music｜日本｜バレッタ Type C｜月の大きさ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537524863",
+          "label": "Apple Music｜香港｜バレッタ Type D｜月の大きさ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537524863",
+          "label": "Apple Music｜日本｜バレッタ Type D｜月の大きさ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-14-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-14"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537524740"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537524740"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537524740"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537524740"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537524740",
+            "https://music.apple.com/jp/song/1537524740"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-14-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537525176"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537525176"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537525176"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537525176"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537524797"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537524797"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537524797"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537524797"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537524863"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537524863"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537524863"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537524863"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8423-4"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8425-6"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8427-8"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8429"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-14-song-anime"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd07/index.html",
+            "https://www.oricon.co.jp/prof/556578/lyrics/134302/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8430"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537524740",
+          "label": "香港｜月の大きさ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537524740",
+          "label": "日本｜月の大きさ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537525176",
+          "label": "香港｜バレッタ Type B｜月の大きさ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537525176",
+          "label": "日本｜バレッタ Type B｜月の大きさ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537524797",
+          "label": "香港｜バレッタ Type C｜月の大きさ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537524797",
+          "label": "日本｜バレッタ Type C｜月の大きさ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537524863",
+          "label": "香港｜バレッタ Type D｜月の大きさ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537524863",
+          "label": "日本｜バレッタ Type D｜月の大きさ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-14-song-single"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-op-14-song-single",
+          "title": "月の大きさ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-op-14-song-instrumental",
+          "title": "月の大きさ（off vocal ver.）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-op-14-song-anime",
+          "title": "月の大きさ～アニメ版～",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "srcl-8423-4",
+          "title": "バレッタ",
+          "type": "single",
+          "artistDisplayName": "乃木坂46",
+          "region": "JP",
+          "edition": "Type A",
+          "tracks": [
+            {
+              "title": "月の大きさ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "naruto-shippuuden-op-14-song-single"
+            },
+            {
+              "title": "月の大きさ（off vocal ver.）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-op-14-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8423～4",
+          "date": {
+            "value": "2013-11-27",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8425-6",
+          "title": "バレッタ",
+          "type": "single",
+          "artistDisplayName": "乃木坂46",
+          "region": "JP",
+          "edition": "Type B",
+          "tracks": [
+            {
+              "title": "月の大きさ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "naruto-shippuuden-op-14-song-single"
+            },
+            {
+              "title": "月の大きさ（off vocal ver.）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-op-14-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8425～6",
+          "date": {
+            "value": "2013-11-27",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8427-8",
+          "title": "バレッタ",
+          "type": "single",
+          "artistDisplayName": "乃木坂46",
+          "region": "JP",
+          "edition": "Type C",
+          "tracks": [
+            {
+              "title": "月の大きさ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "naruto-shippuuden-op-14-song-single"
+            },
+            {
+              "title": "月の大きさ（off vocal ver.）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-op-14-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8427～8",
+          "date": {
+            "value": "2013-11-27",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8429",
+          "title": "バレッタ",
+          "type": "single",
+          "artistDisplayName": "乃木坂46",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "月の大きさ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "naruto-shippuuden-op-14-song-single"
+            },
+            {
+              "title": "月の大きさ（off vocal ver.）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-op-14-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8429",
+          "date": {
+            "value": "2013-11-27",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8430",
+          "title": "バレッタ",
+          "type": "single",
+          "artistDisplayName": "乃木坂46",
+          "region": "JP",
+          "edition": "アニメ「NARUTO」盤",
+          "tracks": [
+            {
+              "title": "月の大きさ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "naruto-shippuuden-op-14-song-single"
+            },
+            {
+              "title": "月の大きさ～アニメ版～",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "naruto-shippuuden-op-14-song-anime"
+            },
+            {
+              "title": "月の大きさ（off vocal ver.）",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-op-14-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8430",
+          "date": {
+            "value": "2013-11-27",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "第 333 話起使用，本次先列 2014 年部分。待續查 2013 秋，配信 Type D 不直接對應實體版。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-op-15",
+      "songId": "naruto-shippuuden-op-15-song",
+      "type": "OP",
+      "sequence": 15,
+      "titleJa": "紅蓮",
+      "artistDisplayName": "DOES",
+      "seasonIds": [
+        "2014-spring",
+        "2014-summer"
+      ],
+      "usageLabel": "《疾風伝》第 357–379 話片頭。",
+      "credits": [
+        {
+          "name": "DOES",
+          "role": "vocals"
+        },
+        {
+          "name": "氏原ワタル",
+          "role": "lyrics"
+        },
+        {
+          "name": "氏原ワタル",
+          "role": "composition"
+        },
+        {
+          "name": "DOES",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+          "label": "テレビ東京｜2014 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+          "label": "テレビ東京｜2014 春主題歌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 30",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 31",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536452261",
+          "label": "Apple Music｜香港｜紅蓮",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536452261",
+          "label": "Apple Music｜日本｜紅蓮",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536488717",
+          "label": "Apple Music 日本｜曲位與發行名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536488717",
+          "label": "Apple Music｜香港｜紅蓮（「NARUTO-ナルト- 疾風伝」OP ver.）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536453786",
+          "label": "Apple Music 日本｜曲位與發行名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536453786",
+          "label": "Apple Music｜香港｜DOES｜紅蓮",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536452261"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536452261"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536452261"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536452261"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536452261",
+            "https://music.apple.com/jp/song/1536452261"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15-song-single"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kscl-2422"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536488717"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536488717"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536488717"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536488717"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536488717"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536488717",
+            "https://music.apple.com/jp/song/1536488717"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536453786"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15-song-album"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536453786"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536453786"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536453786"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536453786"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536453786",
+            "https://music.apple.com/jp/song/1536453786"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-15-song-album"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536452261",
+          "label": "香港｜紅蓮",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-15-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536452261",
+          "label": "日本｜紅蓮",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-15-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536488717",
+          "label": "香港｜紅蓮（「NARUTO-ナルト- 疾風伝」OP ver.）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-15-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536488717",
+          "label": "日本｜紅蓮（「NARUTO-ナルト- 疾風伝」OP ver.）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-15-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536453786",
+          "label": "香港｜DOES｜紅蓮",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-15-song-album"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536453786",
+          "label": "日本｜DOES｜紅蓮",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-15-song-album"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-op-15-song-single",
+          "title": "紅蓮",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-op-15-song-tv",
+          "title": "紅蓮（「NARUTO-ナルト- 疾風伝」OP ver.）",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "naruto-shippuuden-op-15-song-album",
+          "title": "DOES｜紅蓮",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "kscl-2422",
+          "title": "紅蓮",
+          "type": "single",
+          "artistDisplayName": "DOES",
+          "region": "JP",
+          "edition": "NARUTO 盤",
+          "tracks": [
+            {
+              "title": "紅蓮",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-op-15-song-single"
+            }
+          ],
+          "catalogNumber": "KSCL-2422",
+          "date": {
+            "value": "2014-07-02",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以日本首播期內話數列換曲。兩話合播不推定播放兩次，市售錄音與原播剪輯另核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-op-16",
+      "songId": "naruto-shippuuden-op-16-song",
+      "type": "OP",
+      "sequence": 16,
+      "titleJa": "シルエット",
+      "artistDisplayName": "KANA-BOON",
+      "seasonIds": [
+        "2014-fall",
+        "2015-winter"
+      ],
+      "usageLabel": "《疾風伝》第 380–405 話片頭。",
+      "credits": [
+        {
+          "name": "KANA-BOON",
+          "role": "vocals"
+        },
+        {
+          "name": "谷口鮪",
+          "role": "lyrics"
+        },
+        {
+          "name": "谷口鮪",
+          "role": "composition"
+        },
+        {
+          "name": "KANA-BOON",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+          "label": "テレビ東京｜2014 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/174736/",
+          "label": "歌ネット｜歌曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 32",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 33",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536455325",
+          "label": "Apple Music｜香港｜シルエット",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536455325",
+          "label": "Apple Music｜日本｜シルエット",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536490000",
+          "label": "Apple Music 日本｜曲位與發行名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536490000",
+          "label": "Apple Music｜香港｜シルエット-TV SIZE-",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1538157315",
+          "label": "Apple Music 日本｜曲位與發行名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1538157315",
+          "label": "Apple Music｜香港｜TIME｜シルエット",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZFoJYI7Q4iA",
+          "label": "KANA-BOON Official YouTube Channel｜シルエット｜Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/174736/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/174736/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/174736/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/174736/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536455325"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536455325"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536455325"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536455325"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536455325",
+            "https://music.apple.com/jp/song/1536455325"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16-song-single"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/174736/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kscl-2517-9"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/174736/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kscl-2520"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536490000"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536490000"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536490000"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536490000"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536490000"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536490000",
+            "https://music.apple.com/jp/song/1536490000"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1538157315"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16-song-album"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1538157315"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1538157315"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1538157315"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1538157315"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1538157315",
+            "https://music.apple.com/jp/song/1538157315"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-16-song-album"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=ZFoJYI7Q4iA"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "ZFoJYI7Q4iA"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536455325",
+          "label": "香港｜シルエット",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-16-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536455325",
+          "label": "日本｜シルエット",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-16-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536490000",
+          "label": "香港｜シルエット-TV SIZE-",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-16-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536490000",
+          "label": "日本｜シルエット-TV SIZE-",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-16-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1538157315",
+          "label": "香港｜TIME｜シルエット",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-16-song-album"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1538157315",
+          "label": "日本｜TIME｜シルエット",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-16-song-album"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-op-16-song-single",
+          "title": "シルエット",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-op-16-song-tv",
+          "title": "シルエット-TV SIZE-",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "naruto-shippuuden-op-16-song-album",
+          "title": "TIME｜シルエット",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "kscl-2517-9",
+          "title": "シルエット",
+          "type": "single",
+          "artistDisplayName": "KANA-BOON",
+          "region": "JP",
+          "edition": "初回生産限定盤",
+          "tracks": [
+            {
+              "title": "シルエット",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-op-16-song-single"
+            }
+          ],
+          "catalogNumber": "KSCL-2517～9",
+          "date": {
+            "value": "2014-11-26",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "kscl-2520",
+          "title": "シルエット",
+          "type": "single",
+          "artistDisplayName": "KANA-BOON",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "シルエット",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-op-16-song-single"
+            }
+          ],
+          "catalogNumber": "KSCL-2520",
+          "date": {
+            "value": "2014-11-26",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以日本首播期內話數列換曲。兩話合播不推定播放兩次，市售錄音與原播剪輯另核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-op-17",
+      "songId": "naruto-shippuuden-op-17-song",
+      "type": "OP",
+      "sequence": 17,
+      "titleJa": "風",
+      "artistDisplayName": "山猿",
+      "seasonIds": [
+        "2015-spring",
+        "2015-summer"
+      ],
+      "usageLabel": "《疾風伝》第 406–431 話片頭。",
+      "credits": [
+        {
+          "name": "山猿",
+          "role": "vocals"
+        },
+        {
+          "name": "山猿",
+          "role": "lyrics"
+        },
+        {
+          "name": "山猿",
+          "role": "composition"
+        },
+        {
+          "name": "L!TH!UM",
+          "role": "composition"
+        },
+        {
+          "name": "L!TH!UM",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+          "label": "テレビ東京｜2015 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/189505/",
+          "label": "歌ネット｜歌曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/yamazaru/info/454699",
+          "label": "Sony Music｜單曲版別與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+          "label": "テレビ東京｜通算話數及原播日期 34",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+          "label": "テレビ東京｜通算話數及原播日期 35",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536312243",
+          "label": "Apple Music｜香港｜風",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536312243",
+          "label": "Apple Music｜日本｜風",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536312456",
+          "label": "Apple Music｜香港｜風 (Instrumental)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536312456",
+          "label": "Apple Music｜日本｜風 (Instrumental)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536311897",
+          "label": "Apple Music 日本｜曲位與發行名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536311897",
+          "label": "Apple Music｜香港｜風（アニメOPテーマver.）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/189505/",
+            "https://www.sonymusic.co.jp/artist/yamazaru/info/454699",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/189505/",
+            "https://www.sonymusic.co.jp/artist/yamazaru/info/454699",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/189505/",
+            "https://www.sonymusic.co.jp/artist/yamazaru/info/454699",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/189505/",
+            "https://www.sonymusic.co.jp/artist/yamazaru/info/454699"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536312243"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536312243"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536312243"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536312243"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536312243",
+            "https://music.apple.com/jp/song/1536312243"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/189505/",
+            "https://www.sonymusic.co.jp/artist/yamazaru/info/454699"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536312456"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536312456"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536312456"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536312456"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536312456",
+            "https://music.apple.com/jp/song/1536312456"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/189505/",
+            "https://www.sonymusic.co.jp/artist/yamazaru/info/454699"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "escl-4464-5"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/189505/",
+            "https://www.sonymusic.co.jp/artist/yamazaru/info/454699"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "escl-4466"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536311897"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536311897"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536311897"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536311897"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536311897"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536311897",
+            "https://music.apple.com/jp/song/1536311897"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-op-17-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536312243",
+          "label": "香港｜風",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536312243",
+          "label": "日本｜風",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536312456",
+          "label": "香港｜風 (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-17-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536312456",
+          "label": "日本｜風 (Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-17-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536311897",
+          "label": "香港｜風（アニメOPテーマver.）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-17-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536311897",
+          "label": "日本｜風（アニメOPテーマver.）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-op-17-song-tv"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-op-17-song-single",
+          "title": "風",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-op-17-song-instrumental",
+          "title": "風 (Instrumental)",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-op-17-song-tv",
+          "title": "風（アニメOPテーマver.）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "escl-4464-5",
+          "title": "風",
+          "type": "single",
+          "artistDisplayName": "山猿",
+          "region": "JP",
+          "edition": "初回生産限定盤",
+          "tracks": [
+            {
+              "title": "風",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-op-17-song-single"
+            },
+            {
+              "title": "風 (Instrumental)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-op-17-song-instrumental"
+            }
+          ],
+          "catalogNumber": "ESCL-4464～5",
+          "date": {
+            "value": "2015-07-08",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "escl-4466",
+          "title": "風",
+          "type": "single",
+          "artistDisplayName": "山猿",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "風",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-op-17-song-single"
+            },
+            {
+              "title": "風 (Instrumental)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-op-17-song-instrumental"
+            }
+          ],
+          "catalogNumber": "ESCL-4466",
+          "date": {
+            "value": "2015-07-08",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "電視台唱片頁將發行年寫成 2014，採廠牌公告 2015 年。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-ed-28",
+      "songId": "naruto-shippuuden-ed-28-song",
+      "type": "ED",
+      "sequence": 28,
+      "titleJa": "虹",
+      "artistDisplayName": "真空ホロウ",
+      "seasonIds": [
+        "2014-winter"
+      ],
+      "usageLabel": "《疾風伝》第 344–356 話片尾。",
+      "credits": [
+        {
+          "name": "真空ホロウ",
+          "role": "vocals"
+        },
+        {
+          "name": "松本明人",
+          "role": "lyrics"
+        },
+        {
+          "name": "真空ホロウ",
+          "role": "composition"
+        },
+        {
+          "name": "真空ホロウ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+          "label": "テレビ東京｜2014 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/157537/",
+          "label": "歌ネット｜歌曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 29",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536270580",
+          "label": "Apple Music｜香港｜虹",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536270580",
+          "label": "Apple Music｜日本｜虹",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/157537/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-28-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/157537/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-28"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/157537/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes29/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/157537/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-28-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536270580"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536270580"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536270580"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536270580"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536270580",
+            "https://music.apple.com/jp/song/1536270580"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-28-song-single"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/157537/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "escl-4150"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536270580",
+          "label": "香港｜虹",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-28-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536270580",
+          "label": "日本｜虹",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-28-song-single"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-ed-28-song-single",
+          "title": "虹",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "escl-4150",
+          "title": "虹",
+          "type": "single",
+          "artistDisplayName": "真空ホロウ",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "tracks": [
+            {
+              "title": "虹",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-28-song-single"
+            }
+          ],
+          "catalogNumber": "ESCL-4150",
+          "date": {
+            "value": "2014-02-19",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以日本首播期內話數列換曲。兩話合播不推定播放兩次，市售錄音與原播剪輯另核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-ed-29",
+      "songId": "naruto-shippuuden-ed-29-song",
+      "type": "ED",
+      "sequence": 29,
+      "titleJa": "FLAME",
+      "artistDisplayName": "DISH//",
+      "seasonIds": [
+        "2014-spring"
+      ],
+      "usageLabel": "《疾風伝》第 357–366 話片尾。",
+      "credits": [
+        {
+          "name": "DISH//",
+          "role": "vocals"
+        },
+        {
+          "name": "小倉しんこう",
+          "role": "lyrics"
+        },
+        {
+          "name": "小倉しんこう",
+          "role": "composition"
+        },
+        {
+          "name": "小倉しんこう",
+          "role": "arrangement"
+        },
+        {
+          "name": "梅原新",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+          "label": "テレビ東京｜2014 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+          "label": "テレビ東京｜2014 春主題歌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555",
+          "label": "Sony Music｜初回 A 盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 30",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537735878",
+          "label": "Apple Music｜香港｜FLAME",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537735878",
+          "label": "Apple Music｜日本｜FLAME",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537735881",
+          "label": "Apple Music｜香港｜FLAME＜Instrumental＞",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537735881",
+          "label": "Apple Music｜日本｜FLAME＜Instrumental＞",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-29-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-29"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes30/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-29-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537735878"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537735878"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537735878"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537735878"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537735878",
+            "https://music.apple.com/jp/song/1537735878"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-29-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-29-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537735881"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537735881"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537735881"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537735881"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537735881",
+            "https://music.apple.com/jp/song/1537735881"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-29-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8557-8"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.tv-tokyo.co.jp/anime/naruto/news/news08/",
+            "https://www.sonymusic.co.jp/artist/DISH/discography/buy/SRCL-8555"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8555-6"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537735878",
+          "label": "香港｜FLAME",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-29-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537735878",
+          "label": "日本｜FLAME",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-29-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537735881",
+          "label": "香港｜FLAME＜Instrumental＞",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-29-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537735881",
+          "label": "日本｜FLAME＜Instrumental＞",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-29-song-instrumental"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-ed-29-song-single",
+          "title": "FLAME",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-29-song-instrumental",
+          "title": "FLAME＜Instrumental＞",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "srcl-8557-8",
+          "title": "FLAME / サイショの恋～モテたくて～",
+          "type": "single",
+          "artistDisplayName": "DISH//",
+          "region": "JP",
+          "edition": "初回生産限定盤 B（アニメ盤）",
+          "tracks": [
+            {
+              "title": "FLAME",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-29-song-single"
+            },
+            {
+              "title": "FLAME＜Instrumental＞",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-ed-29-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8557～8",
+          "date": {
+            "value": "2014-06-25",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8555-6",
+          "title": "サイショの恋～モテたくて～ / FLAME",
+          "type": "single",
+          "artistDisplayName": "DISH//",
+          "region": "JP",
+          "edition": "初回生産限定盤 A",
+          "tracks": [
+            {
+              "title": "FLAME",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "naruto-shippuuden-ed-29-song-single"
+            }
+          ],
+          "catalogNumber": "SRCL-8555～6",
+          "date": {
+            "value": "2014-06-25",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以日本首播期內話數列換曲。兩話合播不推定播放兩次，市售錄音與原播剪輯另核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-ed-30",
+      "songId": "naruto-shippuuden-ed-30-song",
+      "type": "ED",
+      "sequence": 30,
+      "titleJa": "Never Change feat.Lyu:Lyu",
+      "artistDisplayName": "SHUN",
+      "seasonIds": [
+        "2014-summer"
+      ],
+      "usageLabel": "《疾風伝》第 367–379 話片尾。",
+      "credits": [
+        {
+          "name": "SHUN",
+          "role": "vocals"
+        },
+        {
+          "role": "vocals",
+          "name": "Lyu:Lyu"
+        },
+        {
+          "name": "SHUN",
+          "role": "lyrics"
+        },
+        {
+          "name": "コヤマヒデカズ",
+          "role": "lyrics"
+        },
+        {
+          "name": "SHUN",
+          "role": "composition"
+        },
+        {
+          "name": "Lyu:Lyu",
+          "role": "composition"
+        },
+        {
+          "name": "7th Avenue",
+          "role": "composition"
+        },
+        {
+          "name": "Yudai Ohta",
+          "role": "arrangement"
+        },
+        {
+          "name": "7th Avenue",
+          "role": "arrangement"
+        },
+        {
+          "name": "Lyu:Lyu",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+          "label": "テレビ東京｜2014 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/167224/",
+          "label": "歌ネット｜歌曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 31",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537252431",
+          "label": "Apple Music｜香港｜Never Change feat.Lyu:Lyu",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537252431",
+          "label": "Apple Music｜日本｜Never Change feat.Lyu:Lyu",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-30-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-30"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes31/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-30-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537252431"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537252431"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537252431"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537252431"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537252431",
+            "https://music.apple.com/jp/song/1537252431"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-30-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-30-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-30-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "secl-1541-42"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-30-song-gap"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://www.uta-net.com/song/167224/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "secl-1543"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537252431",
+          "label": "香港｜Never Change feat.Lyu:Lyu",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-30-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537252431",
+          "label": "日本｜Never Change feat.Lyu:Lyu",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-30-song-single"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-ed-30-song-single",
+          "title": "Never Change feat.Lyu:Lyu",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-30-song-instrumental",
+          "title": "Never Change feat.Lyu:Lyu -Instrumental-",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-30-song-tv",
+          "title": "Never Change feat.Lyu:Lyu -TV size ver.-",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "naruto-shippuuden-ed-30-song-gap",
+          "title": "Never Change feat.Lyu:Lyu -g.a.p mix-",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "secl-1541-42",
+          "title": "Never Change feat.Lyu:Lyu",
+          "type": "single",
+          "artistDisplayName": "SHUN",
+          "region": "JP",
+          "edition": "期間生産限定盤",
+          "tracks": [
+            {
+              "title": "Never Change feat.Lyu:Lyu",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-30-song-single"
+            },
+            {
+              "title": "Never Change feat.Lyu:Lyu -TV size ver.-",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-ed-30-song-tv"
+            },
+            {
+              "title": "Never Change feat.Lyu:Lyu -Instrumental-",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-ed-30-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SECL-1541～42",
+          "date": {
+            "value": "2014-07-23",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "secl-1543",
+          "title": "Never Change feat.Lyu:Lyu",
+          "type": "single",
+          "artistDisplayName": "SHUN",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "tracks": [
+            {
+              "title": "Never Change feat.Lyu:Lyu",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-30-song-single"
+            },
+            {
+              "title": "Never Change feat.Lyu:Lyu -g.a.p mix-",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-ed-30-song-gap"
+            }
+          ],
+          "catalogNumber": "SECL-1543",
+          "date": {
+            "value": "2014-07-23",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以日本首播期內話數列換曲。兩話合播不推定播放兩次，市售錄音與原播剪輯另核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-ed-31",
+      "songId": "naruto-shippuuden-ed-31-song",
+      "type": "ED",
+      "sequence": 31,
+      "titleJa": "だめだめだ",
+      "artistDisplayName": "トミタ栞",
+      "seasonIds": [
+        "2014-fall"
+      ],
+      "usageLabel": "《疾風伝》第 380–393 話片尾。",
+      "credits": [
+        {
+          "name": "トミタ栞",
+          "role": "vocals"
+        },
+        {
+          "name": "aio",
+          "role": "lyrics"
+        },
+        {
+          "name": "aio",
+          "role": "composition"
+        },
+        {
+          "name": "aio",
+          "role": "arrangement"
+        },
+        {
+          "name": "Ikoman",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+          "label": "テレビ東京｜2014 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://animemusicranking.com/ja/anime/2984/",
+          "label": "アニソンチャート｜主題曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 32",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536272179",
+          "label": "Apple Music｜香港｜だめだめだ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536272179",
+          "label": "Apple Music｜日本｜だめだめだ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536272183",
+          "label": "Apple Music｜香港｜だめだめだ (Instrumental)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536272183",
+          "label": "Apple Music｜日本｜だめだめだ (Instrumental)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536272182",
+          "label": "Apple Music｜香港｜だめだめだ (NARUTO Ver.)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536272182",
+          "label": "Apple Music｜日本｜だめだめだ (NARUTO Ver.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://animemusicranking.com/ja/anime/2984/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://animemusicranking.com/ja/anime/2984/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://animemusicranking.com/ja/anime/2984/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes32/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://animemusicranking.com/ja/anime/2984/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536272179"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536272179"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536272179"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536272179"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536272179",
+            "https://music.apple.com/jp/song/1536272179"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://animemusicranking.com/ja/anime/2984/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536272183"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536272183"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536272183"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536272183"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536272183",
+            "https://music.apple.com/jp/song/1536272183"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31-song-instrumental"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://animemusicranking.com/ja/anime/2984/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31-song-naruto"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536272182"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536272182"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536272182"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536272182"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536272182",
+            "https://music.apple.com/jp/song/1536272182"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-31-song-naruto"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd08/index.html",
+            "https://animemusicranking.com/ja/anime/2984/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "escl-4341-42"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536272179",
+          "label": "香港｜だめだめだ",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-31-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536272179",
+          "label": "日本｜だめだめだ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-31-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536272183",
+          "label": "香港｜だめだめだ (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-31-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536272183",
+          "label": "日本｜だめだめだ (Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-31-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536272182",
+          "label": "香港｜だめだめだ (NARUTO Ver.)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-31-song-naruto"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536272182",
+          "label": "日本｜だめだめだ (NARUTO Ver.)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-31-song-naruto"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-ed-31-song-single",
+          "title": "だめだめだ",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-31-song-instrumental",
+          "title": "だめだめだ (Instrumental)",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-31-song-naruto",
+          "title": "だめだめだ (NARUTO Ver.)",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "escl-4341-42",
+          "title": "だめだめだ",
+          "type": "single",
+          "artistDisplayName": "トミタ栞",
+          "region": "JP",
+          "edition": "初回生産限定盤",
+          "tracks": [
+            {
+              "title": "だめだめだ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-31-song-single"
+            },
+            {
+              "title": "だめだめだ (NARUTO Ver.)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-ed-31-song-naruto"
+            },
+            {
+              "title": "だめだめだ (Instrumental)",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-ed-31-song-instrumental"
+            }
+          ],
+          "catalogNumber": "ESCL-4341～42",
+          "date": {
+            "value": "2014-12-10",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以日本首播期內話數列換曲。兩話合播不推定播放兩次，市售錄音與原播剪輯另核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-ed-32",
+      "songId": "naruto-shippuuden-ed-32-song",
+      "type": "ED",
+      "sequence": 32,
+      "titleJa": "Spinning World",
+      "artistDisplayName": "ダイアナガーネット",
+      "seasonIds": [
+        "2015-winter"
+      ],
+      "usageLabel": "《疾風伝》第 394–405 話片尾。",
+      "credits": [
+        {
+          "name": "ダイアナガーネット",
+          "role": "vocals"
+        },
+        {
+          "name": "井上ジョー",
+          "role": "lyrics"
+        },
+        {
+          "name": "井上ジョー",
+          "role": "composition"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+          "label": "テレビ東京｜2015 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+          "label": "Sony Music｜SRCL-8679 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+          "label": "Sony Music｜SRCL-8681 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/inouejoe/info/447949",
+          "label": "Sony Music｜單曲版別與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+          "label": "テレビ東京｜通算話數及原播日期 33",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537734490",
+          "label": "Apple Music｜香港｜Spinning World",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537734490",
+          "label": "Apple Music｜日本｜Spinning World",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537734493",
+          "label": "Apple Music｜香港｜Spinning World (Instrumental)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537734493",
+          "label": "Apple Music｜日本｜Spinning World (Instrumental)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-32-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-32"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes33/index.html",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-32-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537734490"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537734490"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537734490"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537734490"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537734490",
+            "https://music.apple.com/jp/song/1537734490"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-32-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-32-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537734493"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537734493"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537734493"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537734493"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537734493",
+            "https://music.apple.com/jp/song/1537734493"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-32-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8681"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-32-song-anime"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8679",
+            "https://www.sonymusic.co.jp/artist/dianagarnet/discography/buy/SRCL-8681",
+            "https://www.sonymusic.co.jp/artist/inouejoe/info/447949"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "srcl-8679-80"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537734490",
+          "label": "香港｜Spinning World",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-32-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537734490",
+          "label": "日本｜Spinning World",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-32-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537734493",
+          "label": "香港｜Spinning World (Instrumental)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-32-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537734493",
+          "label": "日本｜Spinning World (Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-32-song-instrumental"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-ed-32-song-single",
+          "title": "Spinning World",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-32-song-instrumental",
+          "title": "Spinning World (Instrumental)",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-32-song-anime",
+          "title": "Spinning World (Anime Ver.)",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "srcl-8681",
+          "title": "Spinning World",
+          "type": "single",
+          "artistDisplayName": "ダイアナガーネット",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "tracks": [
+            {
+              "title": "Spinning World",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-32-song-single"
+            },
+            {
+              "title": "Spinning World (Instrumental)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-ed-32-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8681",
+          "date": {
+            "value": "2015-02-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "srcl-8679-80",
+          "title": "Spinning World",
+          "type": "single",
+          "artistDisplayName": "ダイアナガーネット",
+          "region": "JP",
+          "edition": "期間生産限定盤",
+          "tracks": [
+            {
+              "title": "Spinning World",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-32-song-single"
+            },
+            {
+              "title": "Spinning World (Anime Ver.)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-ed-32-song-anime"
+            },
+            {
+              "title": "Spinning World (Instrumental)",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-ed-32-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SRCL-8679～80",
+          "date": {
+            "value": "2015-02-11",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "一般盤依 Sony 目錄採 SRCL-8681。製作人為井上ジョー，編曲另待內頁確認。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-ed-33",
+      "songId": "naruto-shippuuden-ed-33-song",
+      "type": "ED",
+      "sequence": 33,
+      "titleJa": "言葉のいらない約束",
+      "artistDisplayName": "sana",
+      "seasonIds": [
+        "2015-spring"
+      ],
+      "usageLabel": "《疾風伝》第 406–417 話片尾。",
+      "credits": [
+        {
+          "name": "sana",
+          "role": "vocals"
+        },
+        {
+          "name": "HoneyWorks",
+          "role": "lyrics"
+        },
+        {
+          "name": "HoneyWorks",
+          "role": "composition"
+        },
+        {
+          "name": "HoneyWorks",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+          "label": "テレビ東京｜2015 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://honeyworks.jp/news/909/",
+          "label": "HoneyWorks｜歌曲製作",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+          "label": "テレビ東京｜通算話數及原播日期 34",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537331831",
+          "label": "Apple Music｜香港｜言葉のいらない約束",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537331831",
+          "label": "Apple Music｜日本｜言葉のいらない約束",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537331833",
+          "label": "Apple Music｜香港｜言葉のいらない約束（Instrumental）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537331833",
+          "label": "Apple Music｜日本｜言葉のいらない約束（Instrumental）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1537332980",
+          "label": "Apple Music 日本｜曲位與發行名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1537332980",
+          "label": "Apple Music｜香港｜言葉のいらない約束 (TV size)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://honeyworks.jp/news/909/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://honeyworks.jp/news/909/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://honeyworks.jp/news/909/",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes34/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://honeyworks.jp/news/909/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537331831"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537331831"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537331831"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537331831"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537331831",
+            "https://music.apple.com/jp/song/1537331831"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://honeyworks.jp/news/909/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537331833"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537331833"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537331833"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537331833"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537331833",
+            "https://music.apple.com/jp/song/1537331833"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://honeyworks.jp/news/909/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "smcl-381"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://honeyworks.jp/news/909/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "smcl-382"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537332980"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537332980"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1537332980"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1537332980"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1537332980"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1537332980",
+            "https://music.apple.com/jp/song/1537332980"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-33-song-tv"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537331831",
+          "label": "香港｜言葉のいらない約束",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-33-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537331831",
+          "label": "日本｜言葉のいらない約束",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-33-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537331833",
+          "label": "香港｜言葉のいらない約束（Instrumental）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-33-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537331833",
+          "label": "日本｜言葉のいらない約束（Instrumental）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-33-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1537332980",
+          "label": "香港｜言葉のいらない約束 (TV size)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-33-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1537332980",
+          "label": "日本｜言葉のいらない約束 (TV size)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-33-song-tv"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-ed-33-song-single",
+          "title": "言葉のいらない約束",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-33-song-instrumental",
+          "title": "言葉のいらない約束（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-33-song-tv",
+          "title": "言葉のいらない約束 (TV size)",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "smcl-381",
+          "title": "言葉のいらない約束 / 暁月夜 -アカツキヅクヨ-",
+          "type": "single",
+          "artistDisplayName": "sana / HoneyWorks",
+          "region": "JP",
+          "edition": "sana 盤",
+          "tracks": [
+            {
+              "title": "言葉のいらない約束",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-33-song-single"
+            },
+            {
+              "title": "言葉のいらない約束（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "naruto-shippuuden-ed-33-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SMCL-381",
+          "date": {
+            "value": "2015-05-27",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "smcl-382",
+          "title": "言葉のいらない約束 / 暁月夜 -アカツキヅクヨ-",
+          "type": "single",
+          "artistDisplayName": "sana / HoneyWorks",
+          "region": "JP",
+          "edition": "NARUTO 盤",
+          "tracks": [
+            {
+              "title": "言葉のいらない約束",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-33-song-single"
+            },
+            {
+              "title": "言葉のいらない約束（Instrumental）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "naruto-shippuuden-ed-33-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SMCL-382",
+          "date": {
+            "value": "2015-05-27",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "以日本首播期內話數列換曲。兩話合播不推定播放兩次，市售錄音與原播剪輯另核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "naruto-shippuuden-ed-34",
+      "songId": "naruto-shippuuden-ed-34-song",
+      "type": "ED",
+      "sequence": 34,
+      "titleJa": "虹の空",
+      "artistDisplayName": "FLOW",
+      "seasonIds": [
+        "2015-summer"
+      ],
+      "usageLabel": "《疾風伝》第 418–431 話片尾。",
+      "credits": [
+        {
+          "name": "FLOW",
+          "role": "vocals"
+        },
+        {
+          "name": "Kohshi Asakawa",
+          "role": "lyrics"
+        },
+        {
+          "name": "Takeshi Asakawa",
+          "role": "composition"
+        },
+        {
+          "name": "nishi-ken",
+          "role": "arrangement"
+        },
+        {
+          "name": "FLOW",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+          "label": "テレビ東京｜2015 年主題歌、版別及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/191998/",
+          "label": "歌ネット｜歌曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://books.rakuten.co.jp/rb/13259171/",
+          "label": "楽天ブックス｜動畫盤曲序及長度",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190",
+          "label": "FLOW｜曲序預告",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+          "label": "テレビ東京｜通算話數及原播日期 35",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-8",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/narutosippuuden-9",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536458222",
+          "label": "Apple Music｜香港｜虹の空",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536458222",
+          "label": "Apple Music｜日本｜虹の空",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1536491294",
+          "label": "Apple Music｜香港｜虹の空 (Anime Edition)｜虹の空",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1536491294",
+          "label": "Apple Music｜日本｜虹の空 (Anime Edition)｜虹の空",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aChQIVU3P1g",
+          "label": "Sony Music (Japan)｜虹の空｜Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-34-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-34"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190",
+            "https://www.tv-tokyo.co.jp/anime/naruto/episodes/episodes35/",
+            "https://www.mau2.com/anime/narutosippuuden-8",
+            "https://www.mau2.com/anime/narutosippuuden-9"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-34-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536458222"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536458222"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536458222"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536458222"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536458222",
+            "https://music.apple.com/jp/song/1536458222"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-34-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-34-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kscl-2597-8"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kscl-2599"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "naruto-shippuuden-ed-34-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/naruto/goods/cd/cd09/index.html",
+            "https://www.uta-net.com/song/191998/",
+            "https://books.rakuten.co.jp/rb/13259171/",
+            "https://www.flow-official.jp/news/detail.php?bu=.%2F&id=190"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kscl-2600"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1536491294"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1536491294"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1536491294"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1536491294"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=aChQIVU3P1g"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "aChQIVU3P1g"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536458222",
+          "label": "香港｜虹の空",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-34-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536458222",
+          "label": "日本｜虹の空",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-34-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1536491294",
+          "label": "香港｜虹の空 (Anime Edition)｜虹の空",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-34-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1536491294",
+          "label": "日本｜虹の空 (Anime Edition)｜虹の空",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "naruto-shippuuden-ed-34-song-single"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "naruto-shippuuden-ed-34-song-single",
+          "title": "虹の空",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-34-song-instrumental",
+          "title": "虹の空 -Instrumental-",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "naruto-shippuuden-ed-34-song-tv",
+          "title": "虹の空 -TV SIZE-",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "kscl-2597-8",
+          "title": "虹の空",
+          "type": "single",
+          "artistDisplayName": "FLOW",
+          "region": "JP",
+          "edition": "初回生産限定盤",
+          "tracks": [
+            {
+              "title": "虹の空",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-34-song-single"
+            },
+            {
+              "title": "虹の空 -Instrumental-",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-ed-34-song-instrumental"
+            }
+          ],
+          "catalogNumber": "KSCL-2597～8",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "kscl-2599",
+          "title": "虹の空",
+          "type": "single",
+          "artistDisplayName": "FLOW",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "虹の空",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-34-song-single"
+            },
+            {
+              "title": "虹の空 -Instrumental-",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-ed-34-song-instrumental"
+            }
+          ],
+          "catalogNumber": "KSCL-2599",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "kscl-2600",
+          "title": "虹の空",
+          "type": "single",
+          "artistDisplayName": "FLOW",
+          "region": "JP",
+          "edition": "期間生産限定盤",
+          "tracks": [
+            {
+              "title": "虹の空",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "naruto-shippuuden-ed-34-song-single"
+            },
+            {
+              "title": "虹の空 -TV SIZE-",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "naruto-shippuuden-ed-34-song-tv"
+            },
+            {
+              "title": "虹の空 -Instrumental-",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "naruto-shippuuden-ed-34-song-instrumental"
+            }
+          ],
+          "catalogNumber": "KSCL-2600",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "動畫盤末兩曲按東京電視台及商品曲長列第 4 軌電視版、第 5 軌伴奏，樂團預告次序相反。待實碟再核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
     }
   ],
   "broadcastBySeason": {
@@ -6094,6 +11272,41 @@ export const anime1735: CuratedAnimeSeed = {
       "editorialWeekday": 4,
       "broadcastTimeJst": "19:25",
       "broadcastLabel": "テレビ東京週四 19:25 JST。第 488–500 話。2 月 16 日第 494、495 話合播，18:55 開始。"
+    },
+    "2014-winter": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ東京・木曜｜通常 19:30。第 344–356 話。346、347 話及 353、354 話分別合播。"
+    },
+    "2014-spring": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ東京・木曜｜通常 19:30。第 357–366 話。"
+    },
+    "2014-summer": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ東京・木曜｜通常 19:30。第 367–379 話。376、377 話合播。"
+    },
+    "2014-fall": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ東京・木曜｜通常 19:30。第 380–393 話。389、390 話合播。"
+    },
+    "2015-winter": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ東京・木曜｜通常 19:30。第 394–405 話。"
+    },
+    "2015-spring": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ東京・木曜｜通常 19:30。第 406–417 話。"
+    },
+    "2015-summer": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ東京・木曜｜通常 19:30。第 418–431 話。422、423 話及 427、428 話分別合播。"
     }
   }
 };

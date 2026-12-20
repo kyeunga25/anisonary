@@ -1,3 +1,4 @@
+import { curated2013FallThemeVideos } from "@/data/curated-theme-videos/2013/fall";
 import { curated2014FallThemeVideos } from "@/data/curated-theme-videos/2014/fall";
 import { curated2014SpringThemeVideos } from "@/data/curated-theme-videos/2014/spring";
 import { curated2015WinterThemeVideos } from "@/data/curated-theme-videos/2015/winter";
@@ -220,6 +221,7 @@ export const curatedThemeVideoRegistry = validateCuratedThemeVideoRegistry([
   { seasonId: "2015-winter", overrides: curated2015WinterThemeVideos },
   { seasonId: "2014-fall", overrides: curated2014FallThemeVideos },
   { seasonId: "2014-spring", overrides: curated2014SpringThemeVideos },
+  { seasonId: "2013-fall", overrides: curated2013FallThemeVideos },
 ] as const);
 
 export const curatedThemeVideoOverrides: CuratedThemeVideoOverrideMap =
