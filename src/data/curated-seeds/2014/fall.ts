@@ -1,3 +1,5 @@
+import { anime202424 } from "@/data/curated-seeds/2014/nano-invaders";
+import { anime20739 } from "@/data/curated-seeds/2014/gundam-build-fighters-try";
 import { anime20794 } from "@/data/curated-seeds/2014/aikatsu-3";
 import { anime20921 } from "@/data/curated-seeds/2014/cardfight-vanguard-g";
 import { anime20838 } from "@/data/curated-seeds/2014/tribe-cool-crew";
@@ -11,4 +13,6 @@ export const curated2014FallSeeds: readonly CuratedAnimeSeed[] = [
   anime20838,
   anime20921,
   anime20794,
+  anime20739,
+  anime202424,
 ];
