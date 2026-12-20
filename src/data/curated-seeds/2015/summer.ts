@@ -1,3 +1,14 @@
+import { anime21086 } from "@/data/curated-seeds/2015/venus-project-climax";
+import { anime21033 } from "@/data/curated-seeds/2015/jitsu-wa-watashi-wa";
+import { anime21093 } from "@/data/curated-seeds/2015/monster-musume-no-iru-nichijou";
+import { anime20995 } from "@/data/curated-seeds/2015/to-love-ru-darkness-2nd";
+import { anime20910 } from "@/data/curated-seeds/2015/shimoneta-to-iu-gainen-ga-sonzai-shinai-taikutsu-na-sekai";
+import { anime20807 } from "@/data/curated-seeds/2015/prison-school";
+import { anime20951 } from "@/data/curated-seeds/2015/joukamachi-no-dandelion";
+import { anime20796 } from "@/data/curated-seeds/2015/junjou-romantica-3";
+import { anime20774 } from "@/data/curated-seeds/2015/kuusen-madoushi-kouhosei-no-kyoukan";
+import { anime21055 } from "@/data/curated-seeds/2015/chaos-dragon-sekiryuu-seneki";
+import { anime21115 } from "@/data/curated-seeds/2015/aquarion-logos";
 import { anime21094 } from "@/data/curated-seeds/2015/the-idolmaster-cinderella-girls-2nd-season";
 import { anime20560 } from "@/data/curated-seeds/2015/senki-zesshou-symphogear-gx";
 import { anime20845 } from "@/data/curated-seeds/2015/fate-kaleid-liner-prisma-illya-2wei-herz";
@@ -43,4 +54,15 @@ export const curated2015SummerSeeds: readonly CuratedAnimeSeed[] = [
   anime20845,
   anime20560,
   anime21094,
+  anime21115,
+  anime21055,
+  anime20774,
+  anime20796,
+  anime20951,
+  anime20807,
+  anime20910,
+  anime20995,
+  anime21093,
+  anime21033,
+  anime21086,
 ];

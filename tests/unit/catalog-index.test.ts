@@ -6,7 +6,7 @@ import { loadCatalogSearchData } from "@/data/page-data";
 import { buildCatalogSearchAssets } from "@/data/catalog-search-assets";
 import { MAX_SEARCH_CHUNK_BYTES, MAX_SEARCH_INDEX_BYTES, MAX_SEARCH_MANIFEST_BYTES } from "@/data/catalog-limits";
 import { createCatalogIndexLoader } from "@/scripts/catalog-index-loader";
-import { buildCatalogSearchIndex, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
+import { allThemeSearchText, buildCatalogSearchIndex, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
 import { parseSearchIndexManifest, selectSearchChunks } from "@/utils/catalog-search-manifest";
 import { decodeCatalogSearchChunk, encodeCatalogSearchChunk } from "@/utils/catalog-search-codec";
 import { SEARCH_ROUTING_BUCKETS, catalogSearchFeatureHash, catalogSearchQueryFeatures, decodeSearchRoutingBucket, searchRoutingMembership } from "@/utils/catalog-search-routing";
@@ -92,7 +92,7 @@ it("conservatively routes every indexed substring", async () => {
   manifest.chunks.forEach((chunk, position) => {
     const features = new Set<number>();
     for (const anime of index.slice(offset, offset + chunk.entries)) {
-      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [theme.searchText, theme.titleSearchText, theme.creatorSearchText])]) {
+      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), theme.creatorSearchText])]) {
         // Enumerate independently of the builder's feature iterator, so an
         // omitted character length or position cannot make both sides pass.
         for (let start = 0; start < text.length; start += 1) {
