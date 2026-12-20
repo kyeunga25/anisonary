@@ -17,15 +17,17 @@ export const dragonBallSuper: CuratedAnimeSeed = {
     "2016-spring",
     "2016-summer",
     "2016-fall",
-    "2017-winter"
+    "2017-winter",
+    "2015-summer",
+    "2015-fall"
   ],
   "startDate": "2015-07-05",
   "editorialWeekday": 7,
   "broadcastTimeJst": "09:00",
-  "broadcastLabel": "東映動畫製作，2015/7/5 起在日本富士電視台系週日 09:00 JST 播出，2018/3/25 第 131 話完結。2017/10/8 第 109、110 話採一小時編成。2016 冬第 26–36 話、春第 37–49 話、夏第 50–59 話、秋第 60–72 話，2017 冬第 73–83 話。第 66、108 話依富士台播出日。",
+  "broadcastLabel": "東映動畫製作，2015/7/5 起在日本富士電視台系週日 09:00 JST 播出，2018/3/25 第 131 話完結。2017/10/8 第 109、110 話採一小時編成。2015 夏第 1–12 話、秋第 13–25 話，7 月 26 日無新話。2016 冬第 26–36 話、春第 37–49 話、夏第 50–59 話、秋第 60–72 話，2017 冬第 73–83 話。第 66、108 話依富士台播出日。",
   "officialSiteUrl": "https://www.toei-anim.co.jp/tv/dragon_s/",
   "verifiedAt": "2026-12-03",
-  "metadataVerifiedAt": "2026-12-12",
+  "metadataVerifiedAt": "2026-12-20",
   "status": "finished",
   "sourceReferenceUrls": [
     "https://www.toei-anim.co.jp/tv/dragon_s/about/",
@@ -38,7 +40,9 @@ export const dragonBallSuper: CuratedAnimeSeed = {
     "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/",
     "https://www.fujitv.co.jp/b_hp/dragonball_super/backnumber/115000004-66.html",
     "https://www.fujitv.co.jp/b_hp/dragonball_super/backnumber/115000004-108.html",
-    "https://cal.syoboi.jp/tid/3830/time"
+    "https://cal.syoboi.jp/tid/3830/time",
+    "https://www.fujitv.co.jp/company/action/pdf/201509.pdf",
+    "https://www.fujitv.co.jp/company/action/pdf/b201510.pdf"
   ],
   "metadataSources": [
     {
@@ -53,7 +57,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "label": "東映動畫｜日本原播日期及一小時特別節目",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://www.toei-anim.co.jp/tv/dragon_s/episode/summary/131/",
@@ -95,7 +99,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "label": "日本編成及逐話主題歌換曲",
       "role": "broadcast_cross_check",
       "language": "ja",
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/",
@@ -124,6 +128,20 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "role": "broadcast_cross_check",
       "language": "ja",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/201509.pdf",
+      "label": "富士電視台｜編成表 201509 第 7 頁",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.fujitv.co.jp/company/action/pdf/b201510.pdf",
+      "label": "富士電視台｜編成表 b201510 第 7 頁",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "themes": [
@@ -5440,13 +5458,15 @@ export const dragonBallSuper: CuratedAnimeSeed = {
       "titleJa": "超絶☆ダイナミック!",
       "artistDisplayName": "吉井和哉",
       "seasonIds": [
+        "2015-summer",
+        "2015-fall",
         "2016-winter",
         "2016-spring",
         "2016-summer",
         "2016-fall",
         "2017-winter"
       ],
-      "usageLabel": "第 1–76 話片頭，2016 冬自第 26 話起，至 2017 年 1 月 29 日。",
+      "usageLabel": "2015 夏第 1–12 話，秋第 13–25 話。第 1–76 話片頭，2016 冬自第 26 話起，至 2017 年 1 月 29 日。",
       "credits": [
         {
           "name": "吉井和哉",
@@ -5465,7 +5485,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5508,7 +5528,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "label": "しょぼいカレンダー｜分段與創作名單",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://music.apple.com/hk/song/1040758066",
@@ -5565,6 +5585,34 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+          "label": "東映動畫｜主題曲換曲話數",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+          "label": "東映動畫｜歌曲與創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-39463-4/",
+          "label": "日本コロムビア｜COCX-39463-4",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-39493-4/",
+          "label": "日本コロムビア｜COCX-39493-4",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -5805,6 +5853,49 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "uO5TYG4BBOk"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-op-1"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-39463-4/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-39463-4"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-39493-4/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-39493-4"
         }
       ],
       "links": [
@@ -6002,18 +6093,58 @@ export const dragonBallSuper: CuratedAnimeSeed = {
             "value": "2015-07-05",
             "precision": "day"
           }
+        },
+        {
+          "id": "cocx-39463-4",
+          "title": "ドラゴンボール超 オリジナルサウンドトラック",
+          "type": "soundtrack",
+          "artistDisplayName": "住友紀人",
+          "region": "JP",
+          "edition": "2CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!(TV size)",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-op-1-song-tv"
+            }
+          ],
+          "catalogNumber": "COCX-39463-4",
+          "date": {
+            "value": "2016-02-24",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-39493-4",
+          "title": "ドラゴンボール 神 BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "通常盤 2CD",
+          "tracks": [
+            {
+              "title": "超絶☆ダイナミック!",
+              "disc": 2,
+              "position": 12
+            }
+          ],
+          "catalogNumber": "COCX-39493-4",
+          "date": {
+            "value": "2016-02-24",
+            "precision": "day"
+          }
         }
       ],
       "followUp": [
         {
-          "note": "2015 夏秋第 1–25 話待接入。原播剪輯與商品音源分列。",
-          "resumeWhen": "補 2015 夏秋名冊時核對早期季度。取得逐話掛字或權利方錄音清單時核對剪接及各地供應。",
+          "note": "原播剪輯與商品音源分列。",
+          "resumeWhen": "取得掛字、錄音清單或地區授權更新後比對。",
           "fields": [
             "recording_format",
-            "platform_availability",
-            "use_quarters"
+            "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-20"
         }
       ]
     },
@@ -6046,7 +6177,7 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6125,6 +6256,13 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-39493-4/",
+          "label": "日本コロムビア｜COCX-39493-4",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -6292,6 +6430,21 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "ZQkCktP8TS8"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-39493-4/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-39493-4"
         }
       ],
       "links": [
@@ -6404,6 +6557,26 @@ export const dragonBallSuper: CuratedAnimeSeed = {
           "catalogNumber": "COCX-40305",
           "date": {
             "value": "2018-02-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-39493-4",
+          "title": "ドラゴンボール 神 BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "通常盤 2CD",
+          "tracks": [
+            {
+              "title": "薄紅",
+              "disc": 2,
+              "position": 15
+            }
+          ],
+          "catalogNumber": "COCX-39493-4",
+          "date": {
+            "value": "2016-02-24",
             "precision": "day"
           }
         }
@@ -8741,6 +8914,1142 @@ export const dragonBallSuper: CuratedAnimeSeed = {
             "platform_links"
           ],
           "checkedAt": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-1",
+      "songId": "dragon-ball-super-ed-1-song",
+      "type": "ED",
+      "sequence": 1,
+      "titleJa": "ハローハローハロー",
+      "artistDisplayName": "グッドモーニングアメリカ",
+      "seasonIds": [
+        "2015-summer"
+      ],
+      "usageLabel": "第 1–12 話片尾",
+      "credits": [
+        {
+          "name": "グッドモーニングアメリカ",
+          "role": "vocals"
+        },
+        {
+          "name": "金廣真悟",
+          "role": "lyrics"
+        },
+        {
+          "name": "金廣真悟",
+          "role": "composition"
+        },
+        {
+          "name": "グッドモーニングアメリカ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+          "label": "東映動畫｜主題曲換曲話數",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+          "label": "東映動畫｜歌曲與創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜播期與用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/artist-info/goodmorningamerica/discography/COCA-17044.html",
+          "label": "日本コロムビア｜單曲及伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/190306/",
+          "label": "歌ネット｜詞曲編",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1023303560",
+          "label": "Apple Music｜日本｜ハローハローハロー",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1023303562",
+          "label": "Apple Music｜日本｜ハローハローハロー（カラオケ）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-39463-4/",
+          "label": "日本コロムビア｜COCX-39463-4",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1011177038",
+          "label": "Apple Music｜單曲 TV 版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1049217345",
+          "label": "Apple Music｜香港｜グッドモーニングアメリカ｜ハローハローハロー",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1049217345",
+          "label": "Apple Music｜日本｜グッドモーニングアメリカ｜ハローハローハロー",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Yvy47jU6DXc",
+          "label": "グッドモーニングアメリカオフィシャルYouTube｜ハローハローハロー",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜COCX-40305",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-39493-4/",
+          "label": "日本コロムビア｜COCX-39493-4",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://columbia.jp/artist-info/goodmorningamerica/discography/COCA-17044.html",
+            "https://www.uta-net.com/song/190306/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://columbia.jp/artist-info/goodmorningamerica/discography/COCA-17044.html",
+            "https://www.uta-net.com/song/190306/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://columbia.jp/artist-info/goodmorningamerica/discography/COCA-17044.html",
+            "https://www.uta-net.com/song/190306/"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://columbia.jp/artist-info/goodmorningamerica/discography/COCA-17044.html",
+            "https://www.uta-net.com/song/190306/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1023303560"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1023303560"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1023303560"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://columbia.jp/artist-info/goodmorningamerica/discography/COCA-17044.html",
+            "https://www.uta-net.com/song/190306/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song-karaoke"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1023303562"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1023303562"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1023303562"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song-karaoke"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://columbia.jp/artist-info/goodmorningamerica/discography/COCA-17044.html",
+            "https://www.uta-net.com/song/190306/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "coca-17044"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-39463-4/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-39463-4/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-39463-4"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1011177038"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song-digital-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1011177038"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1011177038"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1011177038"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-1-song-digital-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1049217345"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1049217345"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1049217345"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1049217345"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=Yvy47jU6DXc"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "Yvy47jU6DXc"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-39493-4/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-39493-4"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1023303560",
+          "label": "日本｜ハローハローハロー",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "dragon-ball-super-ed-1-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1023303562",
+          "label": "日本｜ハローハローハロー（カラオケ）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "dragon-ball-super-ed-1-song-karaoke"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1011177038",
+          "label": "日本｜ハローハローハロー (TVサイズ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "dragon-ball-super-ed-1-song-digital-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1049217345",
+          "label": "香港｜グッドモーニングアメリカ｜ハローハローハロー",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1049217345",
+          "label": "日本｜グッドモーニングアメリカ｜ハローハローハロー",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-1-song-single",
+          "title": "ハローハローハロー",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-1-song-karaoke",
+          "title": "ハローハローハロー（カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-1-song-tv",
+          "title": "ハローハローハロー(TV size)",
+          "kind": "vocal",
+          "format": "tv"
+        },
+        {
+          "id": "dragon-ball-super-ed-1-song-digital-tv",
+          "title": "ハローハローハロー (TVサイズ)",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "coca-17044",
+          "title": "ハローハローハロー",
+          "type": "single",
+          "artistDisplayName": "グッドモーニングアメリカ",
+          "region": "JP",
+          "edition": "CD",
+          "tracks": [
+            {
+              "title": "ハローハローハロー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-1-song-single"
+            },
+            {
+              "title": "ハローハローハロー（カラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "dragon-ball-super-ed-1-song-karaoke"
+            }
+          ],
+          "catalogNumber": "COCA-17044",
+          "date": {
+            "value": "2015-08-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-39463-4",
+          "title": "ドラゴンボール超 オリジナルサウンドトラック",
+          "type": "soundtrack",
+          "artistDisplayName": "住友紀人",
+          "region": "JP",
+          "edition": "2CD",
+          "tracks": [
+            {
+              "title": "ハローハローハロー(TV size)",
+              "disc": 2,
+              "position": 30,
+              "recordingId": "dragon-ball-super-ed-1-song-tv"
+            }
+          ],
+          "catalogNumber": "COCX-39463-4",
+          "date": {
+            "value": "2016-02-24",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "ハローハローハロー",
+              "disc": 1,
+              "position": 2
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-39493-4",
+          "title": "ドラゴンボール 神 BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "通常盤 2CD",
+          "tracks": [
+            {
+              "title": "ハローハローハロー",
+              "disc": 2,
+              "position": 13
+            }
+          ],
+          "catalogNumber": "COCX-39493-4",
+          "date": {
+            "value": "2016-02-24",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "單曲及合輯按唱片曲序分列。未以音源長度推斷實播剪輯，地區曲目僅代表目錄。",
+          "resumeWhen": "取得原播掛字、唱片內頁、獨立錄音資料或平台分區更新時比對。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "dragon-ball-super-ed-2",
+      "songId": "dragon-ball-super-ed-2-song",
+      "type": "ED",
+      "sequence": 2,
+      "titleJa": "スターリングスター",
+      "artistDisplayName": "KEYTALK",
+      "seasonIds": [
+        "2015-fall"
+      ],
+      "usageLabel": "第 13–25 話片尾",
+      "credits": [
+        {
+          "name": "KEYTALK",
+          "role": "vocals"
+        },
+        {
+          "name": "首藤義勝",
+          "role": "lyrics"
+        },
+        {
+          "name": "首藤義勝",
+          "role": "composition"
+        },
+        {
+          "name": "KEYTALK",
+          "role": "arrangement"
+        },
+        {
+          "name": "NARASAKI",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+          "label": "東映動畫｜主題曲換曲話數",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+          "label": "東映動畫｜歌曲與創作者",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3830",
+          "label": "しょぼいカレンダー｜播期與用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/-/Discography/A024518/VICL-37103.html",
+          "label": "Victor｜KEYTALK 單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.toei-anim.co.jp/tv/dragon_s/news/news2015090401.html",
+          "label": "東映動畫｜新片尾主題曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/195178/",
+          "label": "歌ネット｜詞曲編",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1044962218",
+          "label": "Apple Music｜香港｜スターリングスター",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1044962218",
+          "label": "Apple Music｜日本｜スターリングスター",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1208772827",
+          "label": "Apple Music｜香港｜PARADISE｜スターリングスター",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1208772827",
+          "label": "Apple Music｜日本｜PARADISE｜スターリングスター",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1084607659",
+          "label": "Apple Music｜日本武道館現場版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1084607659",
+          "label": "Apple Music｜香港｜スターリングスター（日本武道館 Live）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OCaDLEsqRhY",
+          "label": "Victor Entertainment｜スターリングスター",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=cch6uCZUotg",
+          "label": "KEYTALK - Topic｜スターリングスター",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-40305/",
+          "label": "日本コロムビア｜COCX-40305",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCX-39493-4/",
+          "label": "日本コロムビア｜COCX-39493-4",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://www.jvcmusic.co.jp/-/Discography/A024518/VICL-37103.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2015090401.html",
+            "https://www.uta-net.com/song/195178/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://www.jvcmusic.co.jp/-/Discography/A024518/VICL-37103.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2015090401.html",
+            "https://www.uta-net.com/song/195178/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://www.jvcmusic.co.jp/-/Discography/A024518/VICL-37103.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2015090401.html",
+            "https://www.uta-net.com/song/195178/"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://www.jvcmusic.co.jp/-/Discography/A024518/VICL-37103.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2015090401.html",
+            "https://www.uta-net.com/song/195178/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-2-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1044962218"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1044962218"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1044962218"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1044962218"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1044962218",
+            "https://music.apple.com/jp/song/1044962218"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-2-song-single"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.toei-anim.co.jp/tv/dragon_s/goods/cd.html",
+            "https://lineup.toei-anim.co.jp/ja/tv/dragon_super/song/",
+            "https://cal.syoboi.jp/tid/3830",
+            "https://www.jvcmusic.co.jp/-/Discography/A024518/VICL-37103.html",
+            "https://www.toei-anim.co.jp/tv/dragon_s/news/news2015090401.html",
+            "https://www.uta-net.com/song/195178/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "vicl-37103"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1208772827"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1208772827"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1208772827"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1208772827"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1084607659"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-2-song-budokan"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1084607659"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1084607659"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1084607659"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1084607659"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1084607659",
+            "https://music.apple.com/jp/song/1084607659"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "dragon-ball-super-ed-2-song-budokan"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=OCaDLEsqRhY"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "OCaDLEsqRhY"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=cch6uCZUotg"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cch6uCZUotg"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40305/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-40305"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-39493-4/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "cocx-39493-4"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1044962218",
+          "label": "香港｜スターリングスター",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "dragon-ball-super-ed-2-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1044962218",
+          "label": "日本｜スターリングスター",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "dragon-ball-super-ed-2-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1208772827",
+          "label": "香港｜PARADISE｜スターリングスター",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1208772827",
+          "label": "日本｜PARADISE｜スターリングスター",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1084607659",
+          "label": "香港｜スターリングスター（日本武道館 Live）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "dragon-ball-super-ed-2-song-budokan"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1084607659",
+          "label": "日本｜スターリングスター（日本武道館 Live）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "dragon-ball-super-ed-2-song-budokan"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "dragon-ball-super-ed-2-song-single",
+          "title": "スターリングスター",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "dragon-ball-super-ed-2-song-budokan",
+          "title": "スターリングスター（日本武道館 Live）",
+          "kind": "live",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "vicl-37103",
+          "title": "スターリングスター",
+          "type": "single",
+          "artistDisplayName": "KEYTALK",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "tracks": [
+            {
+              "title": "スターリングスター",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dragon-ball-super-ed-2-song-single"
+            }
+          ],
+          "catalogNumber": "VICL-37103",
+          "date": {
+            "value": "2015-10-14",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-40305",
+          "title": "ドラゴンボール超 超・主題歌集",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "スターリングスター",
+              "disc": 1,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "COCX-40305",
+          "date": {
+            "value": "2018-02-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "cocx-39493-4",
+          "title": "ドラゴンボール 神 BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "通常盤 2CD",
+          "tracks": [
+            {
+              "title": "スターリングスター",
+              "disc": 2,
+              "position": 14
+            }
+          ],
+          "catalogNumber": "COCX-39493-4",
+          "date": {
+            "value": "2016-02-24",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "單曲及合輯按唱片曲序分列。未以音源長度推斷實播剪輯，地區曲目僅代表目錄。",
+          "resumeWhen": "取得原播掛字、唱片內頁、獨立錄音資料或平台分區更新時比對。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
         }
       ]
     }

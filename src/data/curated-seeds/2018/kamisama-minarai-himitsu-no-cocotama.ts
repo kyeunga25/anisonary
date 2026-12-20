@@ -19,7 +19,8 @@ export const anime21237: CuratedCatalogAnimeSeed = {
     "2016-fall",
     "2017-winter",
     "2017-spring",
-    "2017-summer"
+    "2017-summer",
+    "2015-fall"
   ],
   "startDate": "2015-10-01",
   "editorialWeekday": 4,
@@ -27,7 +28,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
   "broadcastLabel": "OLM製作。東京電視台2015年10月1日週四18:00 JST首播，2016年4月7日起改為週四17:55。全139話於2018年6月28日播畢。2018年7–8月原時段播出精選重編《ヒミツのここたま 夏だ！おおはしゃぎスペシャル》，含新作欄目《みならいここたま道》。",
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201806/23764_201806281755.html",
   "verifiedAt": "2026-11-20",
-  "metadataVerifiedAt": "2026-12-12",
+  "metadataVerifiedAt": "2026-12-20",
   "status": "finished",
   "themes": [
     {
@@ -4595,11 +4596,12 @@ export const anime21237: CuratedCatalogAnimeSeed = {
       "titleJa": "ここんぽいぽいここったま！",
       "artistDisplayName": "メロリーとここたまファイブ",
       "seasonIds": [
+        "2015-fall",
         "2016-winter",
         "2016-spring",
         "2018-spring"
       ],
-      "usageLabel": "第 1–34 話片尾。逐話紀錄另列第 139 話尾聲，當日節目表仍標常規第四首片尾。",
+      "usageLabel": "2015 秋第 1–13 話，2016 年 1 月 7 日第 14 話續用。第 1–34 話片尾。逐話紀錄另列第 139 話尾聲，當日節目表仍標常規第四首片尾。",
       "credits": [
         {
           "role": "vocals",
@@ -4638,7 +4640,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "name": "shilo"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4674,7 +4676,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "label": "RENOTE｜逐話曲目與夏季重編剪輯",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.yesasia.com/us/tv-anime-kamisamaminarai-himitsu-no-cocotama-op-ed-korokorokokotama/1044978661-0-0-0-en/info.html",
@@ -4723,7 +4725,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "label": "テレビ東京｜ここたま｜第 1 話",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://music.apple.com/jp/song/1543858417",
@@ -4780,6 +4782,34 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201512/23764_201512241800.html",
+          "label": "テレビ東京｜節目表 20151224",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/23764_201601071800.html",
+          "label": "テレビ東京｜節目表 20160107",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://w.atwiki.jp/3kshiki/pages/540.html",
+          "label": "アニメ関連音楽情報｜分話用途及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=anUJehRR03M",
+          "label": "Release - Topic｜ここんぽいぽいここったま！",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -5209,6 +5239,33 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "https://open.spotify.com/track/0HrwEOY1BXByv2ZyVqTCJR"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201510/23764_201510011800.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201512/23764_201512241800.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/23764_201601071800.html",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=anUJehRR03M"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "anUJehRR03M"
         }
       ],
       "recordings": [
@@ -5543,22 +5600,13 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "checkedAt": "2026-11-20"
         },
         {
-          "note": "2015 秋第 1–13 話待接入，末話片尾與節目表有別。",
-          "resumeWhen": "加入 2015 秋名冊時補早季，並以授權末話核對尾聲音軌。",
-          "fields": [
-            "use_quarters"
-          ],
-          "checkedAt": "2026-12-12"
-        },
-        {
-          "note": "日本 Apple Music 及 Spotify 按曲目列出，未確認香港相同原盤的播放權。",
-          "resumeWhen": "取得唱片內頁、伴奏長度、發行方獨立影片或分區公告後，再核實錄音及港區平台。",
+          "note": "第 139 話尾聲與當日節目表有別，香港未確認同一原盤供應。",
+          "resumeWhen": "取得授權末話音軌、唱片內頁或地區上架公告再核。",
           "fields": [
             "recording_format",
-            "platform_availability",
-            "official_video"
+            "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-20"
         }
       ]
     },
@@ -7347,13 +7395,14 @@ export const anime21237: CuratedCatalogAnimeSeed = {
       "titleJa": "ころころここたま！",
       "artistDisplayName": "ERIKA",
       "seasonIds": [
+        "2015-fall",
         "2016-winter",
         "2016-spring",
         "2016-summer",
         "2016-fall",
         "2017-winter"
       ],
-      "usageLabel": "第 1–76 話片頭。第 27 話起播出時段提前五分鐘。",
+      "usageLabel": "2015 秋第 1–13 話，2016 年 1 月 7 日第 14 話續用。第 1–76 話片頭。第 27 話起播出時段提前五分鐘。",
       "credits": [
         {
           "name": "ERIKA",
@@ -7372,7 +7421,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7408,7 +7457,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "label": "テレビ東京｜ここたま｜第 1 話",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201703/23764_201703301755.html",
@@ -7429,7 +7478,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "label": "RENOTE｜逐曲分段與換曲",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.animate-onlineshop.jp/products/detail.php?product_id=1398504",
@@ -7535,6 +7584,34 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201512/23764_201512241800.html",
+          "label": "テレビ東京｜節目表 20151224",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/23764_201601071800.html",
+          "label": "テレビ東京｜節目表 20160107",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://w.atwiki.jp/3kshiki/pages/540.html",
+          "label": "アニメ関連音楽情報｜分話用途及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=qObajbkDBPU",
+          "label": "erika - Topic｜ころころここたま！",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -7847,6 +7924,33 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "https://open.spotify.com/track/7aTW2rCSKbAXpzqI7jHFIR"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201510/23764_201510011800.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201512/23764_201512241800.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/23764_201601071800.html",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-op-1"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=qObajbkDBPU"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "qObajbkDBPU"
         }
       ],
       "links": [
@@ -8121,15 +8225,13 @@ export const anime21237: CuratedCatalogAnimeSeed = {
       ],
       "followUp": [
         {
-          "note": "2015 秋第 1–13 話待接入。LACM-14492 依詞作者及零售資料列 6 月 22 日，唱片目錄另記 6 月 29 日。",
-          "resumeWhen": "補入 2015 秋時核對首季、角色翻唱及單曲發行公告。追查港區曲頁、伴奏與官方影片。",
+          "note": "LACM-14492 依詞作者及零售資料列 6 月 22 日，唱片目錄另記 6 月 29 日。第 10 話後半角色合唱曲名有歧異。",
+          "resumeWhen": "取得發行日異動公告、授權原播掛字或分區曲頁後複核。",
           "fields": [
             "recording_format",
-            "platform_availability",
-            "official_video",
-            "use_quarters"
+            "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-20"
         }
       ]
     },
@@ -9495,6 +9597,1390 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "checkedAt": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "kamisama-minarai-himitsu-no-cocotama-in-5",
+      "songId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song",
+      "type": "IN",
+      "sequence": 5,
+      "titleJa": "ここんぽいぽいここったま！",
+      "artistDisplayName": "メロリーとここたまファイブ",
+      "seasonIds": [
+        "2015-fall"
+      ],
+      "usageLabel": "第 6 話劇中另用，節目表只列片尾，分話紀錄另記劇中使用。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "潘めぐみ"
+        },
+        {
+          "role": "vocals",
+          "name": "豊崎愛生"
+        },
+        {
+          "role": "vocals",
+          "name": "かかずゆみ"
+        },
+        {
+          "role": "vocals",
+          "name": "愛河里花子"
+        },
+        {
+          "role": "vocals",
+          "name": "柚木涼香"
+        },
+        {
+          "role": "vocals",
+          "name": "村瀬迪与"
+        },
+        {
+          "role": "lyrics",
+          "name": "松井洋平"
+        },
+        {
+          "role": "composition",
+          "name": "shilo"
+        },
+        {
+          "role": "arrangement",
+          "name": "shilo"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/65993/",
+          "label": "バンダイナムコミュージックライブ｜LACM-14419 曲序、歌唱及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://akihata.jp/works/music/24034/",
+          "label": "畑亜貴｜精選專輯、創作者及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/himitunokokotama-3/ep/139",
+          "label": "まうまう☆｜第139話原播片頭與片尾",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.yesasia.com/us/tv-anime-kamisamaminarai-himitsu-no-cocotama-op-ed-korokorokokotama/1044978661-0-0-0-en/info.html",
+          "label": "YesAsia｜首張實體單曲及卡拉OK曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1054283854&country=jp",
+          "label": "Apple 日本｜發行品、曲序與地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/LACA-15729",
+          "label": "CDJapan｜精選實體曲序與電視剪輯",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://music.orimyu.com/php/cd/CdTop.php?cd=SPB00207234",
+          "label": "オリミュウ｜精選下載曲目及曲長",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1410728213&country=jp",
+          "label": "Apple 日本｜發行品、曲序與地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1543859635&country=jp",
+          "label": "Apple 日本｜發行品、曲序與地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1543858417",
+          "label": "Apple Music JP｜日本｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/1W9Cim7SZy65L3W9uXJCcz",
+          "label": "Spotify GLOBAL｜單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/2FoBt8PCynVe3wkVnKPBK4",
+          "label": "Spotify GLOBAL｜精選 TV サイズ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/67978/",
+          "label": "バンダイナムコミュージックライブ｜LACA-15729 曲序、歌唱及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+          "label": "バンダイナムコミュージックライブ｜LACA-9477 曲序、歌唱及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1165274835",
+          "label": "Apple Music JP｜日本｜原聲碟第 2 碟第 41 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1543865653",
+          "label": "Apple Music JP｜日本｜原聲碟第 2 碟第 41 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://open.spotify.com/track/0HrwEOY1BXByv2ZyVqTCJR",
+          "label": "Spotify GLOBAL｜原聲碟第 2 碟第 41 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201511/23764_201511051800.html",
+          "label": "テレビ東京｜節目表 20151105",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://w.atwiki.jp/3kshiki/pages/540.html",
+          "label": "アニメ関連音楽情報｜分話用途及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://renote.net/articles/3287/page/11",
+          "label": "RENOTE｜劇中用曲及登場場面",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/",
+            "https://akihata.jp/works/music/24034/",
+            "https://www.mau2.com/anime/himitunokokotama-3/ep/139"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/",
+            "https://akihata.jp/works/music/24034/"
+          ],
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/",
+            "https://www.yesasia.com/us/tv-anime-kamisamaminarai-himitsu-no-cocotama-op-ed-korokorokokotama/1044978661-0-0-0-en/info.html"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "lacm-14419"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/",
+            "https://www.yesasia.com/us/tv-anime-kamisamaminarai-himitsu-no-cocotama-op-ed-korokorokokotama/1044978661-0-0-0-en/info.html"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "lacm-14419"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-karaoke"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1054283854&country=jp",
+            "https://catalog.bandainamcomusiclive.co.jp/release/65993/",
+            "https://www.yesasia.com/us/tv-anime-kamisamaminarai-himitsu-no-cocotama-op-ed-korokorokokotama/1044978661-0-0-0-en/info.html"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1054283854&country=jp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1054282915"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1054283854&country=jp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%82%93%E3%81%BD%E3%81%84%E3%81%BD%E3%81%84%E3%81%93%E3%81%93%E3%81%A3%E3%81%9F%E3%81%BE/1054282915?i=1054283854&app=itunes"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://akihata.jp/works/music/24034/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "format"
+          ],
+          "sourceUrls": [
+            "https://akihata.jp/works/music/24034/",
+            "https://www.cdjapan.co.jp/product/LACA-15729",
+            "https://music.orimyu.com/php/cd/CdTop.php?cd=SPB00207234"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://akihata.jp/works/music/24034/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "laca-15729"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://akihata.jp/works/music/24034/",
+            "https://www.cdjapan.co.jp/product/LACA-15729",
+            "https://music.orimyu.com/php/cd/CdTop.php?cd=SPB00207234"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "laca-15729"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1410728213&country=jp",
+            "https://akihata.jp/works/music/24034/",
+            "https://www.cdjapan.co.jp/product/LACA-15729"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1410728213&country=jp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1410727592"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1410728213&country=jp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%82%93%E3%81%BD%E3%81%84%E3%81%BD%E3%81%84%E3%81%93%E3%81%93%E3%81%A3%E3%81%9F%E3%81%BE-%E3%83%86%E3%83%AC%E3%83%93%E3%82%B5%E3%82%A4%E3%82%BA/1410727592?i=1410728213&app=itunes"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1543859635&country=jp",
+            "https://akihata.jp/works/music/24034/",
+            "https://www.cdjapan.co.jp/product/LACA-15729"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1543859635&country=jp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "apple-jp-1543859626"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type",
+            "availability"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1543859635&country=jp"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "https://music.apple.com/jp/song/1543859635"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://akihata.jp/works/music/24034/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://akihata.jp/works/music/24034/"
+          ],
+          "verifiedAt": "2026-11-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1543858417"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1543858417"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/1W9Cim7SZy65L3W9uXJCcz"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/1W9Cim7SZy65L3W9uXJCcz"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/2FoBt8PCynVe3wkVnKPBK4"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/2FoBt8PCynVe3wkVnKPBK4"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67978/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "laca-15729"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "laca-9477"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1165274835"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1165274835"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1543865653"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1543865653"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/track/0HrwEOY1BXByv2ZyVqTCJR"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://open.spotify.com/track/0HrwEOY1BXByv2ZyVqTCJR"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201511/23764_201511051800.html",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-5"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal",
+          "title": "ここんぽいぽいここったま！",
+          "kind": "character",
+          "format": "full",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "潘めぐみ"
+            },
+            {
+              "role": "vocals",
+              "name": "豊崎愛生"
+            },
+            {
+              "role": "vocals",
+              "name": "かかずゆみ"
+            },
+            {
+              "role": "vocals",
+              "name": "愛河里花子"
+            },
+            {
+              "role": "vocals",
+              "name": "柚木涼香"
+            },
+            {
+              "role": "vocals",
+              "name": "村瀬迪与"
+            },
+            {
+              "role": "lyrics",
+              "name": "松井洋平"
+            },
+            {
+              "role": "composition",
+              "name": "shilo"
+            },
+            {
+              "role": "arrangement",
+              "name": "shilo"
+            }
+          ]
+        },
+        {
+          "id": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-karaoke",
+          "title": "ここんぽいぽいここったま！（カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv",
+          "title": "ここんぽいぽいここったま！（テレビサイズ）",
+          "kind": "character",
+          "format": "tv",
+          "credits": [
+            {
+              "role": "vocals",
+              "name": "潘めぐみ"
+            },
+            {
+              "role": "vocals",
+              "name": "豊崎愛生"
+            },
+            {
+              "role": "vocals",
+              "name": "かかずゆみ"
+            },
+            {
+              "role": "vocals",
+              "name": "愛河里花子"
+            },
+            {
+              "role": "vocals",
+              "name": "柚木涼香"
+            },
+            {
+              "role": "vocals",
+              "name": "村瀬迪与"
+            },
+            {
+              "role": "lyrics",
+              "name": "松井洋平"
+            },
+            {
+              "role": "composition",
+              "name": "shilo"
+            },
+            {
+              "role": "arrangement",
+              "name": "shilo"
+            }
+          ]
+        }
+      ],
+      "releases": [
+        {
+          "id": "lacm-14419",
+          "title": "ころころここたま！ / ここんぽいぽいここったま！",
+          "artistDisplayName": "Various Artists",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2015-11-11",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "ここんぽいぽいここったま！",
+              "position": 2,
+              "disc": 1,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+            },
+            {
+              "title": "ここんぽいぽいここったま！（カラオケ）",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-karaoke"
+            }
+          ],
+          "catalogNumber": "LACM-14419"
+        },
+        {
+          "id": "apple-jp-1054282915",
+          "title": "ころころここたま!/ここんぽいぽいここったま! - Single",
+          "artistDisplayName": "ERIKA, メロリー & ここたまファイブ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2015-11-11",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
+          "tracks": [
+            {
+              "title": "ここんぽいぽいここったま!",
+              "position": 2,
+              "disc": 1,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+            }
+          ]
+        },
+        {
+          "id": "laca-15729",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』ベストセレクション♪",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-07-25",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "ここんぽいぽいここったま！（テレビサイズ）",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+            }
+          ],
+          "catalogNumber": "LACA-15729"
+        },
+        {
+          "id": "apple-jp-1410727592",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』ベストセレクション♪",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-07-25",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
+          "tracks": [
+            {
+              "title": "ここんぽいぽいここったま! (テレビサイズ)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1543859626",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』ベストセレクション♪",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-07-25",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "ここんぽいぽいここったま! (テレビサイズ)",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+            }
+          ]
+        },
+        {
+          "id": "laca-9477",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』オリジナルサウンドトラック 1",
+          "type": "soundtrack",
+          "artistDisplayName": "中西亮輔",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ここんぽいぽいここったま！（テレビサイズ）",
+              "disc": 2,
+              "position": 41,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+            }
+          ],
+          "catalogNumber": "LACA-9477",
+          "date": {
+            "value": "2016-10-26",
+            "precision": "day"
+          }
+        }
+      ],
+      "links": [
+        {
+          "platform": "iTunes Store",
+          "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%82%93%E3%81%BD%E3%81%84%E3%81%BD%E3%81%84%E3%81%93%E3%81%93%E3%81%A3%E3%81%9F%E3%81%BE/1054282915?i=1054283854&app=itunes",
+          "label": "日本｜ここんぽいぽいここったま!",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal",
+          "releaseId": "apple-jp-1054282915",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "iTunes Store",
+          "url": "https://music.apple.com/jp/album/%E3%81%93%E3%81%93%E3%82%93%E3%81%BD%E3%81%84%E3%81%BD%E3%81%84%E3%81%93%E3%81%93%E3%81%A3%E3%81%9F%E3%81%BE-%E3%83%86%E3%83%AC%E3%83%93%E3%82%B5%E3%82%A4%E3%82%BA/1410727592?i=1410728213&app=itunes",
+          "label": "日本｜ここんぽいぽいここったま! (テレビサイズ)",
+          "region": "JP",
+          "linkType": "digital_purchase",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv",
+          "releaseId": "apple-jp-1410727592",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1543859635",
+          "label": "日本｜ここんぽいぽいここったま! (テレビサイズ)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv",
+          "releaseId": "apple-jp-1543859626",
+          "availability": "available",
+          "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1543858417",
+          "label": "日本｜單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/1W9Cim7SZy65L3W9uXJCcz",
+          "label": "單曲",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-vocal"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/2FoBt8PCynVe3wkVnKPBK4",
+          "label": "精選 TV サイズ",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1165274835",
+          "label": "日本｜原聲碟第 2 碟第 41 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1543865653",
+          "label": "日本｜原聲碟第 2 碟第 41 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        },
+        {
+          "platform": "Spotify",
+          "url": "https://open.spotify.com/track/0HrwEOY1BXByv2ZyVqTCJR",
+          "label": "原聲碟第 2 碟第 41 軌",
+          "region": "GLOBAL",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-ed-1-song-tv"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "第 6 話劇中使用依兩份分話紀錄，未確認是否以常規片尾原盤播放。第 10 話後段翻唱說法不一，第 15 話後段亦待核。",
+          "resumeWhen": "取得授權原片或用曲表後核對角色演唱與剪輯，分區上架時再核曲目。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "use_quarters"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "kamisama-minarai-himitsu-no-cocotama-in-3",
+      "songId": "kamisama-minarai-himitsu-no-cocotama-in-3-song",
+      "type": "IN",
+      "sequence": 3,
+      "titleJa": "ぼくはラキたま！",
+      "artistDisplayName": "ラキたま（潘めぐみ）",
+      "seasonIds": [
+        "2015-fall"
+      ],
+      "usageLabel": "第 1 話誕生場面",
+      "credits": [
+        {
+          "name": "ラキたま（潘めぐみ）",
+          "role": "vocals"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+          "label": "バンダイナムコミュージックライブ｜原聲帶曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+          "label": "アニメイト｜唱片資料",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://w.atwiki.jp/3kshiki/pages/540.html",
+          "label": "アニメ関連音楽情報｜分話用途及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://renote.net/articles/3287/page/11",
+          "label": "RENOTE｜劇中用曲及登場場面",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE",
+          "label": "日本語版維基百科｜角色短唱及出場話數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1165274750",
+          "label": "Apple Music｜日本｜ぼくはラキたま！",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11",
+            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-3-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11",
+            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-3"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11",
+            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-3-song-ost"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1165274750"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1165274750"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1165274750"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-3-song-ost"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "laca-9477"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1165274750",
+          "label": "日本｜ぼくはラキたま！",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-in-3-song-ost"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kamisama-minarai-himitsu-no-cocotama-in-3-song-ost",
+          "title": "ぼくはラキたま！",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "laca-9477",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』オリジナルサウンドトラック 1",
+          "type": "soundtrack",
+          "artistDisplayName": "中西亮輔",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ぼくはラキたま！",
+              "disc": 1,
+              "position": 47,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-in-3-song-ost"
+            }
+          ],
+          "catalogNumber": "LACA-9477",
+          "date": {
+            "value": "2016-10-26",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "角色演唱依分話紀錄。原聲帶列中西亮輔，未將專輯名義當作角色歌手。個別作者及實播音軌待核。",
+          "resumeWhen": "取得原播掛字、唱片內頁、獨立錄音資料或平台分區更新時比對。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "lyrics",
+            "composition",
+            "arrangement"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "kamisama-minarai-himitsu-no-cocotama-in-4",
+      "songId": "kamisama-minarai-himitsu-no-cocotama-in-4-song",
+      "type": "IN",
+      "sequence": 4,
+      "titleJa": "メロリー応援歌",
+      "artistDisplayName": "メロリー（豊崎愛生）",
+      "seasonIds": [
+        "2015-fall"
+      ],
+      "usageLabel": "第 3 話起不定期出現，初次有ラキたま（潘めぐみ）一同演唱。",
+      "credits": [
+        {
+          "name": "メロリー（豊崎愛生）",
+          "role": "vocals"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+          "label": "バンダイナムコミュージックライブ｜原聲帶曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+          "label": "アニメイト｜唱片資料",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://w.atwiki.jp/3kshiki/pages/540.html",
+          "label": "アニメ関連音楽情報｜分話用途及署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://renote.net/articles/3287/page/11",
+          "label": "RENOTE｜劇中用曲及登場場面",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE",
+          "label": "日本語版維基百科｜角色短唱及出場話數",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1165274753",
+          "label": "Apple Music｜日本｜メロリー応援歌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11",
+            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-4-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11",
+            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-4"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595",
+            "https://w.atwiki.jp/3kshiki/pages/540.html",
+            "https://renote.net/articles/3287/page/11",
+            "https://ja.wikipedia.org/wiki/%E3%81%8B%E3%81%BF%E3%81%95%E3%81%BE%E3%81%BF%E3%81%AA%E3%82%89%E3%81%84_%E3%83%92%E3%83%9F%E3%83%84%E3%81%AE%E3%81%93%E3%81%93%E3%81%9F%E3%81%BE"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-4-song-ost"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1165274753"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/1165274753"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1165274753"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kamisama-minarai-himitsu-no-cocotama-in-4-song-ost"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+            "https://www.animate-onlineshop.jp/products/detail.php?product_id=1416595"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "laca-9477"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1165274753",
+          "label": "日本｜メロリー応援歌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-in-4-song-ost"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "kamisama-minarai-himitsu-no-cocotama-in-4-song-ost",
+          "title": "メロリー応援歌",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "laca-9477",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』オリジナルサウンドトラック 1",
+          "type": "soundtrack",
+          "artistDisplayName": "中西亮輔",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "メロリー応援歌",
+              "disc": 1,
+              "position": 50,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-in-4-song-ost"
+            }
+          ],
+          "catalogNumber": "LACA-9477",
+          "date": {
+            "value": "2016-10-26",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "角色演唱依分話紀錄。原聲帶列中西亮輔，未將專輯名義當作角色歌手。個別作者及實播音軌待核。",
+          "resumeWhen": "取得逐話掛字、用曲表或唱片內頁後，分辨後續季度的歌詞變化、合唱、錄音及個別作者。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "lyrics",
+            "composition",
+            "arrangement",
+            "use_quarters"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
     }
   ],
   "sourceReferenceUrls": [
@@ -9515,7 +11001,11 @@ export const anime21237: CuratedCatalogAnimeSeed = {
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201704/23764_201704061755.html",
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201801/23764_201801041725.html",
     "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201804/23764_201804051755.html",
-    "https://cal.syoboi.jp/tid/3892/time"
+    "https://cal.syoboi.jp/tid/3892/time",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201512/23764_201512241800.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/23764_201601071800.html",
+    "https://w.atwiki.jp/3kshiki/pages/540.html",
+    "https://renote.net/articles/3287/page/11"
   ],
   "metadataSources": [
     {
@@ -9614,7 +11104,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
       "label": "テレビ東京｜ここたま｜第 1 話",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-20"
     },
     {
       "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201606/23764_201606021755.html",
@@ -9657,6 +11147,34 @@ export const anime21237: CuratedCatalogAnimeSeed = {
       "role": "broadcast_cross_check",
       "language": "ja",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201512/23764_201512241800.html",
+      "label": "テレビ東京｜節目表 20151224",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201601/23764_201601071800.html",
+      "label": "テレビ東京｜節目表 20160107",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://w.atwiki.jp/3kshiki/pages/540.html",
+      "label": "アニメ関連音楽情報｜分話用途及署名",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://renote.net/articles/3287/page/11",
+      "label": "RENOTE｜劇中用曲及登場場面",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "broadcastBySeason": {
@@ -9714,6 +11232,11 @@ export const anime21237: CuratedCatalogAnimeSeed = {
       "editorialWeekday": 4,
       "broadcastTimeJst": "17:55",
       "broadcastLabel": "テレビ東京週四 17:55 JST。夏季精選重編及新單元。"
+    },
+    "2015-fall": {
+      "editorialWeekday": 4,
+      "broadcastTimeJst": "18:00",
+      "broadcastLabel": "テレビ東京週四 18:00 JST。10 月 1 日至 12 月 24 日第 1–13 話。"
     }
   }
 };

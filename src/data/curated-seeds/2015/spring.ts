@@ -1,3 +1,4 @@
+import { anime20829 } from "@/data/curated-seeds/2015/owari-no-seraph";
 import { anime20985 } from "@/data/curated-seeds/2015/pripara-2nd-season";
 import { anime21024 } from "@/data/curated-seeds/2015/duel-masters-vsr";
 import { anime21157 } from "@/data/curated-seeds/2015/future-card-buddyfight-100";
@@ -13,4 +14,5 @@ export const curated2015SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21157,
   anime21024,
   anime20985,
+  anime20829,
 ];
