@@ -37925,14 +37925,21 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "2017-winter",
     "2017-spring",
     "2017-summer",
-    "2017-fall"
+    "2017-fall",
+    "2014-winter",
+    "2014-spring",
+    "2014-summer",
+    "2014-fall",
+    "2015-winter",
+    "2015-spring",
+    "2015-summer"
   ],
   "startDate": "1992-04-13",
   "titleJa": "クレヨンしんちゃん",
   "titleRomaji": "Crayon Shin-chan",
   "editorialWeekday": 6,
   "broadcastTimeJst": "16:30",
-  "broadcastLabel": "日本TV系列1992/4/13開始；2019/10/5起朝日電視系週六16:30 JST，2020秋沿用。 2018原播為朝日電視台週五19:30–19:54 JST。 2015 秋至 2017 秋朝日電視台週五 19:30–19:54，常規第 872–950 回。2016 年 3 月 4 日及 2017 年 3 月 3 日特別篇另計。",
+  "broadcastLabel": "朝日電視系 1992/4/13 開始；2019/10/5起朝日電視系週六16:30 JST，2020秋沿用。 2018原播為朝日電視台週五19:30–19:54 JST。 2014 冬至 2017 秋朝日電視台週五 19:30–19:54，常規第 819–950 回。2016 年 3 月 4 日及 2017 年 3 月 3 日特別篇另計。",
   "metadataVerifiedAt": "2026-12-12",
   "status": "airing",
   "officialSiteUrl": "https://www.tv-asahi.co.jp/shinchan/",
@@ -37949,7 +37956,10 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
     "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
     "https://www.tv-asahi.co.jp/shinchan/contents/story/index2017.html",
     "https://cal.syoboi.jp/tid/91/time",
-    "https://post.tv-asahi.co.jp/post-97884/"
+    "https://post.tv-asahi.co.jp/post-97884/",
+    "https://www.tv-asahi.co.jp/ch/contents/anime/0009/",
+    "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+    "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html"
   ],
   "verifiedAt": "2026-10-19",
   "metadataSources": [
@@ -38078,6 +38088,27 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "language": "ja",
       "role": "first_party",
       "verifiedAt": "2026-12-12"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/ch/contents/anime/0009/",
+      "label": "テレ朝チャンネル｜地上波首播日及電視網",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+      "label": "テレビ朝日｜2013 年度分話表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+      "label": "テレビ朝日｜2014 年度分話表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-20"
     }
   ],
   "themes": [
@@ -40910,7 +40941,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "テレビ朝日｜2015 年原播日與故事題名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
@@ -40960,6 +40991,27 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "zh-Hant",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-23",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+          "label": "テレビ朝日｜2014 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "links": [
@@ -41171,6 +41223,20 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "https://music.apple.com/hk/song/1731331671"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-in-1"
         }
       ],
       "sourceMode": "explicit",
@@ -41183,10 +41249,12 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "2020-fall",
         "2019-summer",
         "2019-fall",
-        "2018-spring"
+        "2018-spring",
+        "2014-spring",
+        "2015-spring"
       ],
-      "usageLabel": "2020年夏、秋多回劇中使用，包括第1050、1051、1059話 2019/8/23第1006話及12/7第1016話另有劇中使用。 2018年4月27日第961話〈アクション仮面に変身だゾ〉版本由アクション仮面及祐天寺少年少女合唱団演出。 第 878、893、947 回有同一名義的劇中演唱。第 909 回亦記錄本曲，當回實際演唱或音源待核。",
-      "lastVerifiedAt": "2026-12-12",
+      "usageLabel": "2020年夏、秋多回劇中使用，包括第1050、1051、1059話 2019/8/23第1006話及12/7第1016話另有劇中使用。 2018年4月27日第961話〈アクション仮面に変身だゾ〉版本由アクション仮面及祐天寺少年少女合唱団演出。 第 878、893、947 回有同一名義的劇中演唱。第 909 回亦記錄本曲，當回實際演唱或音源待核。 第 830、861 回亦有使用，兩回的演唱者及剪輯待核。",
+      "lastVerifiedAt": "2026-12-20",
       "credits": [
         {
           "name": "本郷満",
@@ -41283,6 +41351,14 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "note": "朝日電視台音樂部的1993年合輯經2022年重新數位發行。日本Apple Music核對原唱。第968、978話亦有同曲紀錄。",
           "resumeWhen": "取得第968、978話地上波原播的音軌及掛字以確認實際演唱版本，並查核香港曲位。",
           "checkedAt": "2026-11-20"
+        },
+        {
+          "fields": [
+            "basic_evidence"
+          ],
+          "note": "第 830、861 回僅據逐話曲表記錄使用，未指定原唱錄音。",
+          "resumeWhen": "核對朝日電視台原播音軌或分話掛字。",
+          "checkedAt": "2026-12-20"
         }
       ]
     },
@@ -42505,9 +42581,16 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
         "2017-summer",
         "2017-fall",
         "2018-winter",
-        "2018-spring"
+        "2018-spring",
+        "2014-winter",
+        "2014-spring",
+        "2014-summer",
+        "2014-fall",
+        "2015-winter",
+        "2015-spring",
+        "2015-summer"
       ],
-      "usageLabel": "2018日本TV第951–953話（1月12–26日）及第965–969話（6月1–29日）片頭；7月6日第970話更換。2012年起的較早使用按各季另行核對。 2015 秋起常規片頭為第 872–880、882–887、897–914、916、920、932–937、943–949 回。另有六回移至片尾。",
+      "usageLabel": "第 819–823、832–849、863–880、882–887、897–914、916、920、932–937、943–949、951–953、965–969 回片頭。2018 年 7 月 6 日第 970 回換曲。另有六回移至片尾，2014 年前的播出另核。",
       "credits": [
         {
           "role": "vocals",
@@ -42526,7 +42609,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "name": "中田ヤスタカ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -42786,7 +42869,7 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "label": "テレビ朝日｜2015 年原播日與故事題名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-20"
         },
         {
           "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2016.html",
@@ -42836,6 +42919,48 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "language": "ja",
           "label": "ORICON｜單曲名稱及演唱名義",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-22",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-23",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+          "label": "クレヨンしんちゃん｜電影聯動用曲及特別篇對照",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+          "label": "テレビ朝日｜2013 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+          "label": "テレビ朝日｜2014 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -43775,6 +43900,23 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
             "https://www.oricon.co.jp/news/2019308/full/"
           ],
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.mau2.com/anime/crayonsinchan-22",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-op-5"
         }
       ],
       "recordings": [
@@ -50312,6 +50454,970 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
           "checkedAt": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "crayon-shin-chan-op-8",
+      "songId": "crayon-shin-chan-op-8-song",
+      "type": "OP",
+      "sequence": 8,
+      "titleJa": "ファミリーパーティー",
+      "artistDisplayName": "きゃりーぱみゅぱみゅ",
+      "seasonIds": [
+        "2014-winter",
+        "2014-spring"
+      ],
+      "usageLabel": "2014 年 3 月 7 日特別篇及第 824–831 回片頭。第 825、827 回另配布偶舞蹈畫面。",
+      "credits": [
+        {
+          "name": "きゃりーぱみゅぱみゅ",
+          "role": "vocals"
+        },
+        {
+          "name": "中田ヤスタカ",
+          "role": "lyrics"
+        },
+        {
+          "name": "中田ヤスタカ",
+          "role": "composition"
+        },
+        {
+          "name": "中田ヤスタカ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://wmg.jp/kyary/news/55253",
+          "label": "Warner Music Japan｜電影主題曲及版別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://wmg.jp/discography/11846",
+          "label": "Warner Music Japan｜一般盤曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+          "label": "テレビ朝日｜2013 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+          "label": "テレビ朝日｜2014 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-22",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-23",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+          "label": "クレヨンしんちゃん｜電影聯動用曲及特別篇對照",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/852208682",
+          "label": "Apple Music｜香港｜ファミリーパーティー",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/852208682",
+          "label": "Apple Music｜日本｜ファミリーパーティー",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=paHGjIe2Wms",
+          "label": "Kyary Pamyu Pamyu ( きゃりーぱみゅぱみゅ )｜ファミリーパーティー｜Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.mau2.com/anime/crayonsinchan-22",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-op-8-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.mau2.com/anime/crayonsinchan-22",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-op-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2013.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.mau2.com/anime/crayonsinchan-22",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-op-8-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/852208682"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/852208682"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/852208682"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/852208682"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/852208682",
+            "https://music.apple.com/jp/song/852208682"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-op-8-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-op-8-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "wpzl-30834-5"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "wpzl-30852-3"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/kyary/news/55253",
+            "https://wmg.jp/discography/11846"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "wpcl-11792"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=paHGjIe2Wms"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "paHGjIe2Wms"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/852208682",
+          "label": "香港｜ファミリーパーティー",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "crayon-shin-chan-op-8-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/852208682",
+          "label": "日本｜ファミリーパーティー",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "crayon-shin-chan-op-8-song-single"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-op-8-song-single",
+          "title": "ファミリーパーティー",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "crayon-shin-chan-op-8-song-instrumental",
+          "title": "ファミリーパーティー -instrumental-",
+          "kind": "instrumental",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "wpzl-30834-5",
+          "title": "ファミリーパーティー",
+          "type": "single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "region": "JP",
+          "edition": "初回限定盤 A",
+          "tracks": [
+            {
+              "title": "ファミリーパーティー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-op-8-song-single"
+            },
+            {
+              "title": "ファミリーパーティー -instrumental-",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "crayon-shin-chan-op-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "WPZL-30834/5",
+          "date": {
+            "value": "2014-04-16",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "wpzl-30852-3",
+          "title": "ファミリーパーティー",
+          "type": "single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "region": "JP",
+          "edition": "初回限定盤 B",
+          "tracks": [
+            {
+              "title": "ファミリーパーティー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-op-8-song-single"
+            },
+            {
+              "title": "ファミリーパーティー -instrumental-",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "crayon-shin-chan-op-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "WPZL-30852/3",
+          "date": {
+            "value": "2014-04-16",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "wpcl-11792",
+          "title": "ファミリーパーティー",
+          "type": "single",
+          "artistDisplayName": "きゃりーぱみゅぱみゅ",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "ファミリーパーティー",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-op-8-song-single"
+            },
+            {
+              "title": "ファミリーパーティー -instrumental-",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "crayon-shin-chan-op-8-song-instrumental"
+            }
+          ],
+          "catalogNumber": "WPCL-11792",
+          "date": {
+            "value": "2014-04-16",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "實體與數碼曲序按版別處理。未以影像或單曲長度推斷 full，曲目頁僅代表目錄。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-ed-8",
+      "songId": "crayon-shin-chan-ed-8-song",
+      "type": "ED",
+      "sequence": 8,
+      "titleJa": "OLA!!",
+      "artistDisplayName": "ゆず",
+      "seasonIds": [
+        "2015-winter",
+        "2015-spring"
+      ],
+      "usageLabel": "第 850–862 回片尾。2015 年 2 月 6 日至 5 月 29 日，常規片頭停用。",
+      "credits": [
+        {
+          "name": "ゆず",
+          "role": "vocals"
+        },
+        {
+          "name": "北川悠仁",
+          "role": "lyrics"
+        },
+        {
+          "name": "北川悠仁",
+          "role": "composition"
+        },
+        {
+          "role": "group_member",
+          "name": "北川悠仁",
+          "groupName": "ゆず"
+        },
+        {
+          "role": "group_member",
+          "name": "岩沢厚治",
+          "groupName": "ゆず"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://yuzu-official.com/contents/discography/526de7db-c210-4c53-95ec-5c12b06057c8",
+          "label": "ゆず｜兩款單曲及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/news/0094/",
+          "label": "テレビ朝日｜ゆず 演唱及作品關係",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.uta-net.com/song/184064/",
+          "label": "歌ネット｜歌曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://books.rakuten.co.jp/rb/13143020/",
+          "label": "楽天ブックス｜しんちゃん盤",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+          "label": "テレビ朝日｜2014 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-22",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-23",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
+          "label": "クレヨンしんちゃん｜電影聯動用曲及特別篇對照",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/978384254",
+          "label": "Apple Music｜日本｜OLA!!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Hx045zhgiqI",
+          "label": "yuzuofficial｜OLA!!｜Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://yuzu-official.com/contents/discography/526de7db-c210-4c53-95ec-5c12b06057c8",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0094/",
+            "https://www.uta-net.com/song/184064/",
+            "https://books.rakuten.co.jp/rb/13143020/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-22",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-ed-8-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://yuzu-official.com/contents/discography/526de7db-c210-4c53-95ec-5c12b06057c8",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0094/",
+            "https://www.uta-net.com/song/184064/",
+            "https://books.rakuten.co.jp/rb/13143020/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-22",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-ed-8"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://yuzu-official.com/contents/discography/526de7db-c210-4c53-95ec-5c12b06057c8",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0094/",
+            "https://www.uta-net.com/song/184064/",
+            "https://books.rakuten.co.jp/rb/13143020/",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-22",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24",
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%AC%E3%83%A8%E3%83%B3%E3%81%97%E3%82%93%E3%81%A1%E3%82%83%E3%82%93_%28%E3%82%A2%E3%83%8B%E3%83%A1%29"
+          ],
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://yuzu-official.com/contents/discography/526de7db-c210-4c53-95ec-5c12b06057c8",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0094/",
+            "https://www.uta-net.com/song/184064/",
+            "https://books.rakuten.co.jp/rb/13143020/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-ed-8-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/978384254"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/jp/song/978384254"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/978384254"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-ed-8-song-single"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://yuzu-official.com/contents/discography/526de7db-c210-4c53-95ec-5c12b06057c8",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0094/",
+            "https://www.uta-net.com/song/184064/",
+            "https://books.rakuten.co.jp/rb/13143020/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sncc-89933"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://yuzu-official.com/contents/discography/526de7db-c210-4c53-95ec-5c12b06057c8",
+            "https://www.tv-asahi.co.jp/shinchan/contents/news/0094/",
+            "https://www.uta-net.com/song/184064/",
+            "https://books.rakuten.co.jp/rb/13143020/"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "sncc-89934"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=Hx045zhgiqI"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "Hx045zhgiqI"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/978384254",
+          "label": "日本｜OLA!!",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "crayon-shin-chan-ed-8-song-single"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "crayon-shin-chan-ed-8-song-single",
+          "title": "OLA!!",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "sncc-89933",
+          "title": "OLA!! / ポケット",
+          "type": "single",
+          "artistDisplayName": "ゆず",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "OLA!!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-8-song-single"
+            }
+          ],
+          "catalogNumber": "SNCC-89933",
+          "date": {
+            "value": "2015-04-15",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "sncc-89934",
+          "title": "OLA!!",
+          "type": "single",
+          "artistDisplayName": "ゆず",
+          "region": "JP",
+          "edition": "クレヨンしんちゃん盤",
+          "tracks": [
+            {
+              "title": "OLA!!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "crayon-shin-chan-ed-8-song-single"
+            }
+          ],
+          "catalogNumber": "SNCC-89934",
+          "date": {
+            "value": "2015-04-15",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "編曲有前山田健一單獨及與北川悠仁合署兩種記錄，待實碟內頁。3 月 6 日特別篇的使用位置待核。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-16",
+      "songId": "crayon-shin-chan-in-16-song",
+      "type": "IN",
+      "sequence": 16,
+      "titleJa": "変犬！ロボドッグ！",
+      "artistDisplayName": "劇中演唱名義待核",
+      "seasonIds": [
+        "2014-spring"
+      ],
+      "usageLabel": "第 825 回劇中歌。",
+      "credits": [],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-23/ep/825",
+          "label": "まうまう☆｜第 825 話掛字轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-23",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+          "label": "テレビ朝日｜2014 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title"
+          ],
+          "sourceUrls": [
+            "https://www.mau2.com/anime/crayonsinchan-23/ep/825",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-in-16-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2014.html",
+            "https://www.mau2.com/anime/crayonsinchan-23/ep/825",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-in-16"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話轉錄列為劇中歌，節目表僅供核對話次。演唱及製作名義待原播掛字核實。",
+          "resumeWhen": "取得原播片尾、電視台用曲表或正式發行曲目後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "basic_evidence"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "crayon-shin-chan-in-17",
+      "songId": "crayon-shin-chan-in-17-song",
+      "type": "IN",
+      "sequence": 17,
+      "titleJa": "マクラちゃん体操",
+      "artistDisplayName": "真倉たかし（平川大輔）、真倉そば子（岡村明美）",
+      "seasonIds": [
+        "2015-spring"
+      ],
+      "usageLabel": "第 859 回劇中歌。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "真倉たかし（平川大輔）"
+        },
+        {
+          "role": "vocals",
+          "name": "真倉そば子（岡村明美）"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-20",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24/ep/859",
+          "label": "まうまう☆｜第 859 話掛字轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-23",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.mau2.com/anime/crayonsinchan-24",
+          "label": "まうまう☆｜逐話轉錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+          "label": "テレビ朝日｜2015 年度分話表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/859",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-in-17-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-asahi.co.jp/shinchan/contents/story/index2015.html",
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/859",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "crayon-shin-chan-in-17"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.mau2.com/anime/crayonsinchan-24/ep/859",
+            "https://www.mau2.com/anime/crayonsinchan-23",
+            "https://www.mau2.com/anime/crayonsinchan-24"
+          ],
+          "verifiedAt": "2026-12-20"
+        }
+      ],
+      "followUp": [
+        {
+          "note": "逐話轉錄列為劇中歌，節目表僅供核對話次。演唱及製作名義待原播掛字核實。",
+          "resumeWhen": "取得原播片尾、電視台用曲表或正式發行曲目後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability",
+            "basic_evidence"
+          ],
+          "checkedAt": "2026-12-20"
+        }
+      ]
     }
   ],
   "titleZhHant": "蠟筆小新",
@@ -50395,6 +51501,41 @@ export const curated2026SpringSeeds: CuratedAnimeSeed[] = [
       "editorialWeekday": 5,
       "broadcastTimeJst": "19:30",
       "broadcastLabel": "テレビ朝日週五 19:30 JST。特別編成另計。"
+    },
+    "2014-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日・金曜｜通常 19:30。第 819–824 回，3 月 7 日特別篇另計。"
+    },
+    "2014-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日・金曜｜通常 19:30。第 825–835 回。"
+    },
+    "2014-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日・金曜｜通常 19:30。第 836–840 回。"
+    },
+    "2014-fall": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日・金曜｜通常 19:30。第 841–847 回。"
+    },
+    "2015-winter": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日・金曜｜通常 19:30。第 848–855 回。"
+    },
+    "2015-spring": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日・金曜｜通常 19:30。第 856–866 回。"
+    },
+    "2015-summer": {
+      "editorialWeekday": 5,
+      "broadcastTimeJst": "19:30",
+      "broadcastLabel": "テレビ朝日・金曜｜通常 19:30。第 867–871 回。"
     }
   }
 },

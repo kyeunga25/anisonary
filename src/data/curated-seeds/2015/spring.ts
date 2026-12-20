@@ -1,3 +1,8 @@
+import { anime17919 } from "@/data/curated-seeds/2015/houkago-no-pleiades";
+import { anime20966 } from "@/data/curated-seeds/2015/yamada-kun-to-7-nin-no-majo";
+import { anime20814 } from "@/data/curated-seeds/2015/re-kan";
+import { anime20820 } from "@/data/curated-seeds/2015/mahou-shoujo-lyrical-nanoha-vivid";
+import { anime14751 } from "@/data/curated-seeds/2015/bishoujo-senshi-sailor-moon-crystal";
 import { anime181642 } from "@/data/curated-seeds/2015/tamagotchi-tamatomo-daishuu-go";
 import { anime21028 } from "@/data/curated-seeds/2015/eikoku-ikka-nihon-wo-taberu";
 import { anime21134 } from "@/data/curated-seeds/2015/jewelpet-magical-change";
@@ -35,4 +40,9 @@ export const curated2015SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime21134,
   anime21028,
   anime181642,
+  anime14751,
+  anime20820,
+  anime20814,
+  anime20966,
+  anime17919,
 ];

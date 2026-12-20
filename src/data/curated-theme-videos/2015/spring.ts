@@ -68,4 +68,9 @@ export const curated2015SpringThemeVideos: CuratedThemeVideoOverrideMap = {
   "21134:ED:1": [{"youtubeVideoId": "pm03p817DjQ", "title": "Tell me tell me!!｜Music Video", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "21134:ED:2": [{"youtubeVideoId": "EVPJUqZdPPk", "title": "Baby, Love me!｜Music Video (short ver.)", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "21134:ED:3": [{"youtubeVideoId": "zrAW-ChXMKU", "title": "マジカル☆キス", "channelName": "X21 - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "14751:OP:1": [{"youtubeVideoId": "c0Va228UhRs", "title": "MOON PRIDE｜Music Video", "channelName": "Momoiro Clover Z Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "20820:OP:1": [{"youtubeVideoId": "8HW1pSvag2E", "title": "Angel Blossom｜Music Video", "channelName": "水樹奈々", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "20966:OP:1": [{"youtubeVideoId": "lugIPQPGwgI", "title": "くちづけDiamond｜Music Video", "channelName": "A-Sketch MUSIC LABEL", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "20966:ED:1": [{"youtubeVideoId": "1BOfoSc7nBM", "title": "CANDY MAGIC｜Music Video", "channelName": "みみめめMIMI", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "17919:OP:1": [{"youtubeVideoId": "Ymm8j05hrCM", "title": "TVアニメ「放課後のプレアデス」OP映像", "channelName": "Warner Bros. Japan Anime", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 };
