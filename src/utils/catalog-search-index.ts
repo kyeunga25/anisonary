@@ -24,10 +24,11 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
     searchText: compactSearchText(normalizeCatalogSearchText(seasons.map((membership) => buildAnimeSearchText(anime, membership)).join(" "))),
     themes: anime.themes.map((theme) => {
       const titleSearchText = compactSearchText(normalizeCatalogSearchText([theme.titleJa, theme.titleZhHant, theme.titleRomaji, theme.usageLabel, theme.versionLabel, ...(theme.recordings ?? []).map((recording) => recording.title), ...(theme.releases ?? []).map((release) => release.title)].filter(Boolean).join(" ")));
-      // The global scope also searches titleSearchText. Store only words not
-      // already covered there, including artist names and catalogue numbers.
+      // Artist words already reach the routing table via creatorSearchText.
+      // Reuse the display field for global matches without exposing role labels.
+      const artist = normalizeCatalogSearchText(theme.artistDisplayName);
       const searchText = compactSearchText(buildThemeSearchText(theme))
-        .split(" ").filter((word) => !titleSearchText.includes(word)).join(" ");
+        .split(" ").filter((word) => !titleSearchText.includes(word) && !artist.includes(word)).join(" ");
       // Missing memberships inherit all work seasons in the search index.
       // An explicit empty list still means the use has no confirmed quarter.
       const useSeasons = theme.seasonIds;
@@ -71,7 +72,7 @@ export function serializeCatalogSearchIndex(index: CatalogSearchIndex): string {
 }
 
 export function allThemeSearchText(theme: CatalogSearchIndex[number]["themes"][number]): string {
-  return `${theme.titleSearchText} ${theme.searchText}`;
+  return `${theme.titleSearchText} ${normalizeCatalogSearchText(theme.artistDisplayName)} ${theme.searchText}`;
 }
 
 export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchOptions) {

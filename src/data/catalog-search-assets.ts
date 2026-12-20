@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import { MAX_SEARCH_CHUNK_BYTES } from "@/data/catalog-limits";
-import { serializeCatalogSearchIndex, type CatalogSearchIndex } from "@/utils/catalog-search-index";
+import { allThemeSearchText, serializeCatalogSearchIndex, type CatalogSearchIndex } from "@/utils/catalog-search-index";
 import { serializeSearchIndexManifest, type SearchIndexManifest } from "@/utils/catalog-search-manifest";
 import { decodeCatalogSearchChunk, encodeCatalogSearchChunk } from "@/utils/catalog-search-codec";
 import { SEARCH_ROUTING_BUCKETS, decodeSearchRoutingBucket, encodeSearchRoutingBucket, forEachCatalogSearchFeature, searchRoutingMembership } from "@/utils/catalog-search-routing";
@@ -43,7 +43,7 @@ export function buildCatalogSearchAssets(index: CatalogSearchIndex) {
   const features = new Map<number, Uint8Array>();
   records.forEach((records, chunk) => {
     for (const anime of records) {
-      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [theme.searchText, theme.titleSearchText, theme.creatorSearchText])]) {
+      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), theme.creatorSearchText])]) {
         forEachCatalogSearchFeature(text, (feature) => {
           let memberships = features.get(feature);
           if (!memberships) { memberships = new Uint8Array(Math.ceil(chunks.length / 8)); features.set(feature, memberships); }
