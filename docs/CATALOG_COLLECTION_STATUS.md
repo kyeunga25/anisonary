@@ -12,11 +12,11 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 本輪目標 | 從 2016 秋續查標準日本 TV，並依共用來源補既有名冊、逐話、創作及平台缺口。標準 TV 後補短篇 TV、泡麵番、電視特番及詳細欄位。純網播排除，串流先行者另核日本 TV 版。 |
-| 下批位置 | 第 925 批續查 2014 秋跨 2015 冬《SHIROBAKO》《四月は君の嘘》《寄生獣 セイの格率》等。 |
+| 下批位置 | 第 931 批續查 2014 秋《異能バトルは日常系のなかで》《グリザイアの果実》《繰繰れ！コックリさん》《オオカミ少女と黒王子》，另按新取得的電視掛字補第 930 批差異。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 執行中。正式站已驗收到第 919 批。本機第 924 批通過驗收，累積 112 個不同用途 ID 的實質更新，尚未發布。 |
-| 接續位置 | 已驗收正式基線為 `86ee54582f426cbc7d987c19adcd845e9102d3b7`／[batch919-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch919-japanese-tv)。本機第 919 批 `0472fc17`，同步主分支 `5db0a6bc`。 |
-| 發布提交 | [PR #358](https://github.com/kyeunga25/anisonary/pull/358) 已合併。候選 `e22c3515`、預覽 `b886b6a0`、[main CI](https://github.com/kyeunga25/anisonary/actions/runs/50665400367) 及正式版 `6a283241` 驗收通過。 |
+| 執行狀態 | 執行中。正式站已驗收到第 924 批。本機第 925–930 批已通過驗收，累積 108 個不同用途 ID 的實質更新，已達集中發布門檻，等待集中驗收。 |
+| 接續位置 | 已驗收正式基線為 `d9d13324a69a1e2caa1b9c5e0c26313607d56bc6`／[batch924-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch924-japanese-tv)。本機第 924 批 `415f31ea`，同步主分支 `c3f4fd4a`。 |
+| 發布提交 | [PR #359](https://github.com/kyeunga25/anisonary/pull/359) 已合併。候選 `3cd15f69`、預覽 `855cf2cc`、[main CI](https://github.com/kyeunga25/anisonary/actions/runs/50672669194) 及正式版 `585b91b1` 驗收通過。 |
 | 本機提交 | 第514批 `7299508`、正式驗收 `a2ce9f1`，第515批 `399ff7a`，第516批 `9688971`，第517批 `f6cb767`，第518批 `3892367`，第519批 `706d4c6`，第520批 `2c910bf`，第521批 `e11cba5`，第522批 `9001bc4`，第523批 `32e2503`，第524批 `0d3f536`，第525批 `3f019b8`，第526批 `bcef49f`，第527批 `7ece6dc`，第528批 `c2d7c8e`，第529批 `57ccee6`，第530批 `a20e4b2`，第531批 `6153b27`，第532批 `e7ea86d`，第533批 `1f7d327`，第534批 `cbef8a1`，第535批 `8ded9da`，第536批 `3b0718a`，第537批 `5b1593f`，第538批 `18ff155`，第539批 `25b05c9`，第540批 `eca5c3f`，第541批 `ec23e3b`，第542批 `02c70f0`，第543批 `c64071b`，第544批 `dafb7e4`，第545批 `15454eb`，第546批 `92e0d6d`，第547批 `efd36c5`，第548批 `94d3ffd`，第549批 `718975d`，第550批 `6575cec`，第551批 `d9294c3`。，第552批 `9afad83`，第553批 `cd10ec9`，第554批 `fdd42d1`，第555批 `d2629cc`，第556批 `90b06b4`，第557批 `f3b075e`，第558批 `141464e`，第559批 `20cdd25`，第560批 `0425f45`，第561批 `4c90632`，第562批 `50127cd`，第563批 `d55efc6`，第564批 `37325da`，第565批 `a119fdc`，第566批 `b8cd685`，第567批 `4068cbb`，第568批 `e34017d`，第569批 `1df64c3`，第570批 `ef64dee`，第571批 `628c5d9`，第572批 `acab1f4`，第573批 `4b95104`，第574批 `0393e44`，第575批 `cf154cc`，第576批 `20cd240`，第577批 `868ab07`，第578批 `f5678f3`，第579批 `3159800`，第580批 `0be6c56` |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
@@ -22328,3 +22328,60 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - `curated-20944`（`op-1、ed-1、in-1`）按[電視台](https://www.tv-tokyo.co.jp/anime/sengokumusou/sp/music/index.html)及[末話轉錄](https://www.mau2.com/anime/sengokumusou/ep/12)區分常規片頭與末話劇中使用。待電視版字幕確認編曲。2014 年《真田の章》另列特番待核。
 - 第 923 批 `d9c137d4` 已備份。本批增 4 部、24 個用途、22 個歌曲 ID、36 個音源 ID、25 個發行品 ID、14 個影片 ID、71 個網址。`verify:batch` 通過 51 項測試、2,920 頁與公開邊界。另核 53 季、分話、共用 ID、JSON、搜尋、24 個錨點及手機無腳本冬季入口。
 - 相對 `86ee5458` 新增 21 部、112 個用途、96 個歌曲 ID，沿用一個歌曲 ID，既有作品 JSON 未改。2015 冬常規新作已比對[中文年表](https://zh.wikipedia.org/wiki/2015年日本動畫列表)、[季度清單](https://youranimes.tw/bangumi/201501)、[英文年表](https://en.wikipedia.org/wiki/2015_in_anime)及[冬番編成](https://gigazine.net/news/20141206-anime-2015winter/)。續播、長篇、特番、短篇及詳細欄位仍須核對。
+
+## 第 925 批｜2014 秋跨 2015 冬及未決分話
+
+- `curated-20623`（`op-1、ed-1`）11 月 26 日連播第 8、9 話，第 24 話無一般片頭。三浦大知單曲按[官方署名](https://avex.jp/daichi/best/all/)分開詞、曲與編曲。第 18 話片中使用待原播音軌或正式用曲表確認，暫不另計。
+- `curated-20665`（`op-1…2、ed-1…3、in-1…3`）第 12 話換曲。依[原聲帶](https://www.kimiuso.jp/music/soundtrack2.html)、[曲表](https://cal.syoboi.jp/tid/3546)及[分話表](https://w.atwiki.jp/3kshiki/pages/243.html)，第一首 ENA 劇中歌採第 11 話，彙總另列第 10 話。末話演奏版與 acoustic 片尾共用原曲 ID，分列編曲。首話未掛字段落、第 4 話角色演唱及劇中器樂段落待原播或使用表核實，原作附錄另計。
+- `curated-20812`（`op-1…3、ed-1…3`）[劇中作品片頭](https://www.pa-works.jp/pa-action/281/)與首話片尾分開。第 12、23、24 話無一般片頭。第 14 話兩種分話記錄不一致，第 16 話片段與第 19 話片尾待取得原播掛字或官方分話表再補，未將附錄 OVA 算作電視用曲。
+- 第 924 批 `415f31ea` 已備份。[PR #359](https://github.com/kyeunga25/anisonary/pull/359) 固定於第 920–924 批，候選 `3cd15f69` 通過 [CI](https://github.com/kyeunga25/anisonary/actions/runs/50670789881)，5,883 檔與本機相同。預覽起初回傳 HTTP 500／1101，同一份靜態產物的預覽 `e99b3479` 已比對 339 路徑、404、標頭、搜尋、112 個錨點與冬季入口。本批不在該候選內。
+- 本批新增 3 部、16 個用途、13 個歌曲 ID、26 個音源 ID、18 個發行品 ID、13 個影片 ID、35 個網址。移出兩項缺第一方用曲證據的分話後重跑 `verify:batch`，51 項測試、2,923 頁與公開邊界通過。另核 53 季、分話覆蓋、音源與曲位、JSON、搜尋、16 個錨點及兩季手機無腳本入口。跨季用途按 ID 去重，既有作品未改。
+
+## 第 920–924 批正式驗收｜2026-12-21
+
+- 相對第 919 批新增 21 部、112 個用途、96 個歌曲 ID、258 個音源 ID、128 個發行品 ID、69 個影片 ID、413 個網址。沿用一個歌曲 ID，既有作品 JSON 未變更。已備份。本機 `verify:full` 通過 51 項測試、2,920 頁、9 項端對端測試、依賴稽核與 Workers 試建。
+- [候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/50670789881) 及主分支 CI 產物摘要與壓縮檔驗證通過，各 5,883 個檔案與固定本機建置相同。兩個 Workers 預覽初次回應 1101，恢復後均通過。原預覽複驗無重試。
+- [正式站](https://anisonary.k-y.cc/)版本與主分支建置相同，流量 100%。339 路徑及 404 比對完成，經兩次重試後無差異。標頭、完整 API、搜尋、112 個錨點、冬季手機無腳本入口與鍵盤導覽通過。正式驗收與之後的本機批次分開計算。
+
+## 第 926 批｜跨年換曲與跨作錄音
+
+- `curated-20770`（`op-1…2、ed-1…2`）依[動畫官網](https://www.marv.jp/special/yona/news.html)及[分話資料](https://cal.syoboi.jp/tid/3515)，第 15 話才換曲，第 24 話無片頭。前期片頭為器樂，另記第 16、21、22 話未掛字器樂線索。〈夜〉[單曲](https://www.marv.jp/titles/mc/1454/)三版分列。〈暁の華〉TV edit 保留發行名稱，待核電視剪輯與母帶。
+- `curated-20723`（`op-1…2、ed-1…2、in-1`）1 月 19 日停播。第 13 話起[換曲](https://yowapeda.com/news/release/index_9.html)。〈栄光への一秒〉與〈恋のヒメヒメぺったんこ〉分別沿用 `yowamushi-pedal-glory-line-in-2-song` 及 `yowamushi-pedal-glory-line-in-4-song` 的歌曲、音源和發行品。第 5 話角色演唱待原片或分話用曲表核實，不套用原唱錄音。
+- `curated-20789`（`op-1…2、ed-1…3、in-1`）第 1 話片尾與第 2–12 話片頭共用，第 24 話無片頭。1 月 4 日特番另計。〈Perfect Time〉依[澤野弘之解說](https://1st.7-taizai.net/music/sound1_comment.html)只確認首話人聲段落。兩張原聲帶分列，其他分話待確認實際使用的人聲及編曲。
+- 第 925 批 `369fbcde` 及第 924 批正式驗收 `e576d44c` 已備份。本批新增 3 部、15 個用途、12 個歌曲 ID、27 個音源 ID、18 個發行品 ID、11 個影片 ID、59 個網址。另沿用 2 個歌曲 ID。
+- 本機 `verify:batch` 通過，51 項測試、2,926 頁及公開邊界通過。另核 53 季快照、三部各 24 話的片頭片尾及季度、共用歌曲與音源、12 個共用 Apple Music 曲目連結、發行曲序、搜尋、15 個錨點及兩季手機無腳本鍵盤入口。相對正式版 `d9d13324` 累積新增 31 個用途，既有作品未變更。本批未推送，無 CI、預覽及正式驗收。
+
+## 第 927 批｜首播連排與跨年換曲
+
+- `curated-20806`（`op-1…2、ed-1…3、in-1…5`）依[第 13 話播期](https://www.crossange.com/news/?id=8684)、[同期換曲報道](https://anime.eiga.com/news/100000/)與[逐話記錄](https://w.atwiki.jp/3kshiki/pages/270.html)採第 13 話換曲，保留[製作方回顧](https://www.sunrise-world.net/titles/pickup_362.php)的差異。第 25 話片尾共用前期片頭。〈光ノ歌〉兩位演唱者共用歌曲，未套用另一角色的音源。第 23 話曲名及第 5 話〈Necessary〉編曲待原播掛字覆核。〈凛麗〉依[出版方](https://www.sunrise-music.co.jp/list/detail.php?id=299)分列三盤，動畫盤第 3 曲為 TV size。《エデン》沿用 `kicm-1567`，連同既有〈No Limit〉核對第 2–4 曲。
+- `curated-20753`（`op-1…2、ed-1…2`）[テレビ東京](https://www.tv-tokyo.co.jp/anime/garo-honoo/episodes/index_2.html)第 13 話起換曲，12 月 26 日特別編另待分話音樂表。第 24 話標題含前期片尾名，仍用〈FOCUS〉。[後期單曲](https://www.billboard-japan.com/goods/detail/478870)依發行記錄採 LACM-14300，另記原聲帶兩碟 4 首 TV 版。
+- `curated-20658`（`op-1…2、ed-1、in-1`）[網播特別版](https://www.sunrise-world.net/news/news.php?id=8271)獨立處理。[首兩話連播](https://www.sunrise-inc.co.jp/work/news.php?id=8346)依[分話記錄](https://w.atwiki.jp/3kshiki/pages/260.html)扣除首話片尾及第 2 話片頭，第 3 話插曲由[音樂出版方](https://www.sunrise-music.co.jp/list/detail.php?id=302)確認。第 14 話已於秋季換曲。待各版用曲表確認剪輯。
+- 新增 3 部、18 個用途、16 個歌曲 ID、31 個音源 ID、26 個發行品 ID、6 個影片 ID、40 個網址。既有作品 JSON 未改。核對 75 話及跨季、共用歌曲和發行曲序，分話依文字資料，未以轉錄代替原片觀察。
+- 本機 `verify:batch`、51 項測試、2,929 頁、公開邊界、53 季快照、搜尋、18 個錨點及兩季手機無腳本鍵盤入口通過。相對正式版 `d9d13324` 累積 49 個新增用途，尚未推送，無本批 CI、Workers 預覽或正式驗收。
+
+## 第 928 批｜兩季連播、首季共用主題曲及第 0 話
+
+- `curated-20671`（`op-1、ed-1、in-1`）[第二系列](https://tounomamare.com/log_anime)片頭沿用第一系列歌曲。第 20 話五十鈴插曲依[作者說明](https://tounomamare.com/archives/197)與[原聲帶](https://www.famitsu.com/news/201502/23072337.html)分列劇中版及完整版。第 21 話及其他角色翻唱待原播掛字。
+- `curated-20617`（`op-1、ed-1、in-1`）[首播](https://cal.syoboi.jp/tid/3529/time)兩話連排，扣除第 1 話片尾、第 2 話片頭。依[NHK 發行資料](https://www.nhk-ep.com/products/detail/h20396A1)、[場景考證](https://animestyle.jp/2021/02/09/19060/)與分話表記第 16、17 話搖籃曲。較早清唱、末話英文歌和作詞姓名異字待原片或唱片內頁。
+- `curated-20790`（`op-1…2、ed-1…2`）[第 13 話](https://www.ytv.co.jp/magickaito/story/13.html)換曲。分列動畫盤與一般盤第 4 曲的 TV 版及伴奏，〈アイのシナリオ〉發行日期依[製作方](https://honeyworks.jp/news/875/)。
+- `curated-20818`（`op-1、ed-1`）[第 13 話](https://cal.syoboi.jp/tid/3554/time)跨至 2015 年 1 月 5 日，兩首均沿用 `kaitou-joker-2` 對應歌曲、音源、發行品及 MV，未倒推第二季分話例外。
+- `curated-19603`（`op-1、ed-1…2、in-1`）第 0 話片尾共用片頭曲，第 10 話無片頭。[第 12 話](https://www.aniplex.co.jp/lineup/lisa/news/detail/?id=33101)插曲延至片尾只計一次。核對[七款單曲](https://www.fate-sn.com/ubw/music/first.html)及影碟特典。分話按文字資料核對，未親見正片。
+- 新增 5 部、16 個用途、13 個歌曲 ID、29 個音源 ID、24 個發行品 ID、9 個影片 ID、43 個網址。另沿用 2 個歌曲 ID。既有作品 JSON 未變更。第 927 批 `8d8bcb0f` 已備份。
+- 本機 `verify:batch`、51 項測試、2,934 頁、公開邊界、53 季快照、101 話及共用 ID、曲序、搜尋、16 個錨點和兩季手機無腳本鍵盤入口通過。相對正式版 `d9d13324` 累積 65 個新增用途，尚未推送，無本批 CI、Workers 預覽或正式驗收。
+
+## 第 929 批｜六季長篇續播與合輯共用
+
+- `curated-18689`（`op-1…3、ed-1…6`）核對[製作](https://madhouse.co.jp/works/tv_diaace/)與首季 75 話。依[第 51 話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201410/22856_201410050830.html)及[第 52 話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201410/22856_201410120830.html)區分秋季首兩話用曲。[第 62、63 話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201412/22856_201412280800.html)連播的個別剪輯待原片。沿用 `diamond-no-ace-second-season` 的六組歌曲及音源，補齊[ダイヤのBEST](https://canime.jp/product/PCCG000001649/)第 1–9 曲，〈PROMISED FIELD〉分列三人版及個別演唱版本。
+- `curated-20548`（`op-1、ed-1`）依[テレビ東京](https://www.tv-tokyo.co.jp/anime/dw_avengers/staff/)核實東映動畫製作及日本電視版。51 話沒有換歌，按[唱片公司](https://www.sonymusic.co.jp/artist/TMRevolution/info/440642)列四盤、六個音源，不以片尾畫面期別重計歌曲。
+- `curated-20577`（`op-1、ed-1…2、in-1…2`）第 27 話換片尾。依[第 10 話](https://www.toei-anim.co.jp/tv/happinesscharge_precure/episode/summary/10/)、[第 38 話](https://www.toei-anim.co.jp/tv/happinesscharge_precure/episode/summary/38/)及[分話表](https://cal.syoboi.jp/tid/3275)核實角色歌曲。第 44 話另有電影曲使用線索，官方場景介紹未指明曲名，待電視版掛字或分話曲表。合唱場景未作新發行。
+- 新增 3 部、16 個用途、10 個歌曲 ID、27 個音源 ID、17 個發行品 ID、7 個影片 ID、63 個網址，沿用 6 個歌曲 ID。季表以 2013 秋作品登記季度帶入續播，53 季原有作品和次序均保留。分話按文字資料核對。部分零售目錄僅可查索引，曲序另對發行方及平台。第 928 批 `a374dc9c` 已備份。
+- 本機 `verify:batch`、51 項測試、2,937 頁、公開邊界、175 話、共用 ID、發行曲序、搜尋、16 個錨點與六季手機無腳本鍵盤入口均通過。相對正式版 `d9d13324` 累積 81 個新增用途。尚未推送，無本批 CI、Workers 預覽或正式驗收。
+
+## 第 930 批｜2014 秋分話版本及跨四季續播
+
+- `curated-20800`（`op-1…2、ed-1…8、in-1…6`）[首播](https://yuyuyu.tv/season1/onair/)連排按[分話表](https://w.atwiki.jp/3kshiki/pages/269.html)與[時碼](https://w.atwiki.jp/yukiyuna/pages/28.html)記首兩話無片頭，首話以片頭曲作結。第 4 話四首劇中歌與有聲劇伴分開，〈祈りの歌〉第 9 話連至片尾只計一次。管弦版作曲按[精選輯](https://yuyuyu.tv/season2/product/cd/bestalbum.php)，[第 5 卷](https://yuyuyu.tv/season1/bddvd/bddvd_05.php)署名分歧待原片或訂正公告。區分四人、五人、獨唱及最終話版本。
+- `curated-20602`（`op-1、ed-1、in-1`）[TBS](https://www.tbs.co.jp/anime/amaburi/) 首播延期，第 9 話劇中歌與[角色單曲](https://www.tbs.co.jp/anime/amaburi/goods/cd_1.html)分開。器樂插入段和第 13 話未掛字片段待原片或分話用曲表，未將唱片演唱當作劇中歌。
+- `curated-20672`（`op-1、ed-1…3`）[BS11](https://www.bs11.jp/anime/post-209/) 全 13 話，以[形象專輯](https://sora-no-method.jp/product/imagealbum.php)和[演唱方](https://fhana.jp/blog/?m=201504)核實第 7、11 話特別片尾。第 13 話另有插曲記錄，[單曲頁](https://sora-no-method.jp/product/op.php)只確認形象曲，待首播掛字或製作方用曲表。
+- `curated-20552`（新增 `op-1…2、ed-1…2`）補第 1–49 話，依[第 30 話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html)和[第 31 話](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html)分換曲，〈Burn!〉與結局片尾共用歌曲及發行資料。〈Future fighter!〉電視版[實體](https://www.billboard-japan.com/goods/detail/471034)第 26 軌，[日本數碼版](https://music.apple.com/jp/song/1469013223)第 25 軌。
+- 新增 3 部、27 個用途、19 個歌曲 ID、59 個音源 ID、24 個發行品 ID、2 個影片 ID、72 個網址。分話依文字與時碼資料核對，未以平台目錄推定可播放。第 929 批 `1602d70e` 已備份。修正新用途的來源核對日期後，通過本機 `verify:batch`、51 項測試、2,940 頁、公開邊界、87 話、36 個錨點、搜尋、手機無腳本與鍵盤季度入口。原有 9 個用途及其證據未改動。
+- 相對 `d9d13324`，第 925–930 批累積新增 20 部、108 個用途、83 個歌曲 ID，沿用 11 個歌曲 ID。既有用途無刪改，所有季度既有作品次序不變。待集中驗收，尚未計入正式基線。

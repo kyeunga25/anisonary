@@ -15,15 +15,19 @@ export const anime20552: CuratedAnimeSeed = {
     "2017-winter",
     "2015-spring",
     "2015-summer",
-    "2015-fall"
+    "2015-fall",
+    "2014-spring",
+    "2014-summer",
+    "2014-fall",
+    "2015-winter"
   ],
   "startDate": "2014-04-06",
   "editorialWeekday": 7,
   "broadcastTimeJst": "17:30",
-  "broadcastLabel": "ぎゃろっぷ 負責動畫製作，テレビ東京・NAS 製作。東京電視台週日 17:30 JST，2017 年 3 月 26 日第 148 話完結。2015 春第 50–62 話、夏第 63–75 話、秋第 76–87 話，12 月 6 日無新話。2016 年 1 月 10 日續播第 88 話。2016 年 4 月 3 日第 99、100 話提前至 17:00 合播。",
+  "broadcastLabel": "ぎゃろっぷ 負責動畫製作，テレビ東京・NAS 製作。東京電視台週日 17:30 JST，2017 年 3 月 26 日第 148 話完結。2015 春第 50–62 話、夏第 63–75 話、秋第 76–87 話，12 月 6 日無新話。2016 年 1 月 10 日續播第 88 話。2016 年 4 月 3 日第 99、100 話提前至 17:00 合播。 2014 春第 1–12 話、夏第 13–25 話、秋第 26–37 話及 2015 冬第 38–49 話。2014 年 11 月 9 日第 31 話更換片頭及片尾。",
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/anime/yugioh-arcv/",
   "verifiedAt": "2026-12-12",
-  "metadataVerifiedAt": "2026-12-20",
+  "metadataVerifiedAt": "2026-12-21",
   "status": "finished",
   "sourceReferenceUrls": [
     "https://www.tv-tokyo.co.jp/anime/yugioh-arcv/",
@@ -42,7 +46,11 @@ export const anime20552: CuratedAnimeSeed = {
     "https://www.tv-tokyo.co.jp/anime/yugioh-arcv/sp/episodes/index_8.html",
     "https://www.tv-tokyo.co.jp/anime/yugioh-arcv/sp/episodes/index_9.html",
     "https://www.tv-tokyo.co.jp/anime/yugioh-arcv/sp/episodes/index_10.html",
-    "https://cal.syoboi.jp/tid/3351"
+    "https://cal.syoboi.jp/tid/3351",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+    "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html"
   ],
   "metadataSources": [
     {
@@ -78,7 +86,7 @@ export const anime20552: CuratedAnimeSeed = {
       "label": "しょぼいカレンダー｜首播時段、用曲及掛字轉錄",
       "role": "broadcast_cross_check",
       "language": "ja",
-      "verifiedAt": "2026-12-12"
+      "verifiedAt": "2026-12-21"
     },
     {
       "url": "https://anilist.co/anime/20552",
@@ -170,6 +178,34 @@ export const anime20552: CuratedAnimeSeed = {
       "role": "broadcast_cross_check",
       "language": "ja",
       "verifiedAt": "2026-12-20"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+      "label": "テレビ東京｜2014 年 04 月 06 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+      "label": "テレビ東京｜2014 年 11 月 02 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+      "label": "テレビ東京｜2014 年 11 月 09 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-21"
+    },
+    {
+      "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html",
+      "label": "テレビ東京｜2015 年 03 月 29 日節目表",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-21"
     }
   ],
   "themes": [
@@ -5001,6 +5037,1759 @@ export const anime20552: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "yu-gi-oh-arc-v-op-1",
+      "songId": "yu-gi-oh-arc-v-op-1-song",
+      "type": "OP",
+      "sequence": 1,
+      "titleJa": "Believe×Believe",
+      "artistDisplayName": "超特急",
+      "seasonIds": [
+        "2014-spring",
+        "2014-summer",
+        "2014-fall"
+      ],
+      "usageLabel": "第 1–30 話片頭。",
+      "credits": [
+        {
+          "name": "超特急",
+          "role": "vocals"
+        },
+        {
+          "name": "フジノタカフミ",
+          "role": "lyrics"
+        },
+        {
+          "name": "フジノタカフミ",
+          "role": "composition"
+        },
+        {
+          "name": "MEG.ME",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-21",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://bullettrain.jp/discography/detail/8/",
+          "label": "超特急｜首支片頭曲三盤",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+          "label": "テレビ東京｜2014 年 04 月 06 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+          "label": "テレビ東京｜2014 年 11 月 02 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.marv.jp/titles/av/9269/",
+          "label": "マーベラス｜VOCAL BEST 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3351",
+          "label": "しょぼいカレンダー｜播期與用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/1437/",
+          "label": "マーベラス｜單曲或原聲帶資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/460138",
+          "label": "Billboard JAPAN｜實體原聲帶曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/8/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-op-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/8/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-op-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/8/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/8/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-op-1-song-single"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/8/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "sdmc-0153"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/8/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "sdmc-0154"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/8/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "sdmc-0155"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9269/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjsa-01239"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1437/",
+            "https://www.billboard-japan.com/goods/detail/460138"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-op-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1437/",
+            "https://www.billboard-japan.com/goods/detail/460138"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjsa-01117"
+        }
+      ],
+      "links": [],
+      "recordings": [
+        {
+          "id": "yu-gi-oh-arc-v-op-1-song-single",
+          "title": "Believe×Believe",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-arc-v-op-1-song-tv",
+          "title": "Believe×Believe（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "sdmc-0153",
+          "title": "Believe×Believe",
+          "type": "single",
+          "artistDisplayName": "超特急",
+          "region": "JP",
+          "edition": "通常盤 A",
+          "tracks": [
+            {
+              "title": "Believe×Believe",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-op-1-song-single"
+            }
+          ],
+          "catalogNumber": "SDMC-0153",
+          "date": {
+            "value": "2014-06-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "sdmc-0154",
+          "title": "Believe×Believe",
+          "type": "single",
+          "artistDisplayName": "超特急",
+          "region": "JP",
+          "edition": "通常盤 B",
+          "tracks": [
+            {
+              "title": "Believe×Believe",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-op-1-song-single"
+            }
+          ],
+          "catalogNumber": "SDMC-0154",
+          "date": {
+            "value": "2014-06-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "sdmc-0155",
+          "title": "Believe×Believe",
+          "type": "single",
+          "artistDisplayName": "超特急",
+          "region": "JP",
+          "edition": "ツアー盤",
+          "tracks": [
+            {
+              "title": "Believe×Believe",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-op-1-song-single"
+            }
+          ],
+          "catalogNumber": "SDMC-0155",
+          "date": {
+            "value": "2014-06-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "mjsa-01239",
+          "title": "遊☆戯☆王ARC-V VOCAL BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Believe×Believe",
+              "disc": 1,
+              "position": 1
+            }
+          ],
+          "catalogNumber": "MJSA-01239",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "mjsa-01117",
+          "title": "遊☆戯☆王ARC-V SOUND DUEL 1",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Believe×Believe（TVサイズ）",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-op-1-song-tv"
+            }
+          ],
+          "catalogNumber": "MJSA-01117",
+          "date": {
+            "value": "2014-08-20",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "實體與數碼曲序按版別處理。未以影像或單曲長度推斷 full，曲目頁僅代表目錄。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "yu-gi-oh-arc-v-op-2",
+      "songId": "yu-gi-oh-arc-v-op-2-song",
+      "type": "OP",
+      "sequence": 2,
+      "titleJa": "Burn!",
+      "artistDisplayName": "超特急",
+      "seasonIds": [
+        "2014-fall",
+        "2015-winter"
+      ],
+      "usageLabel": "第 31–49 話片頭。",
+      "credits": [
+        {
+          "name": "超特急",
+          "role": "vocals"
+        },
+        {
+          "name": "Kenji Kabashima",
+          "role": "lyrics"
+        },
+        {
+          "name": "Kenji Kabashima",
+          "role": "composition"
+        },
+        {
+          "name": "APAZZI",
+          "role": "composition"
+        },
+        {
+          "name": "APAZZI",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-21",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://bullettrain.jp/discography/detail/10/",
+          "label": "超特急｜三版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://marv.jp/titles/av/9269/",
+          "label": "マーベラス｜VOCAL BEST 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3351",
+          "label": "しょぼいカレンダー｜分段與創作名單",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/1457/",
+          "label": "マーベラス｜SOUND DUEL 2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/MJSA-1128",
+          "label": "Neowing｜CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1449565220",
+          "label": "Apple Music HK｜香港｜New Mix",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1449565220",
+          "label": "Apple Music JP｜日本｜New Mix",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1651332097",
+          "label": "Apple Music HK｜香港｜Re-ver.",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1651332097",
+          "label": "Apple Music JP｜日本｜Re-ver.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+          "label": "テレビ東京｜2014 年 11 月 09 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html",
+          "label": "テレビ東京｜2015 年 03 月 29 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/10/",
+            "https://marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "yu-gi-oh-arc-v-op-2-song"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/3351",
+            "https://bullettrain.jp/discography/detail/10/"
+          ],
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://marv.jp/titles/av/9269/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "mjsa-01239"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/10/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "yu-gi-oh-arc-v-op-2-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/10/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "yu-gi-oh-arc-v-op-2-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/10/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "sdmc-0167"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/10/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "sdmc-0168"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bullettrain.jp/discography/detail/10/"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "sdmc-0169"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1457/",
+            "https://www.neowing.co.jp/product/MJSA-1128"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "yu-gi-oh-arc-v-op-2-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1457/",
+            "https://www.neowing.co.jp/product/MJSA-1128"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "mjsa-01128"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1449565220"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1449565220"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1449565220"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1449565220"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1651332097"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1651332097"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1651332097"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1651332097"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html",
+            "https://bullettrain.jp/discography/detail/10/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-op-2"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1449565220",
+          "label": "香港｜New Mix",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1449565220",
+          "label": "日本｜New Mix",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1651332097",
+          "label": "香港｜Re-ver.",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1651332097",
+          "label": "日本｜Re-ver.",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "yu-gi-oh-arc-v-op-2-song-single",
+          "title": "Burn!",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-arc-v-op-2-song-instrumental",
+          "title": "Burn!（Instrumental）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-arc-v-op-2-song-tv",
+          "title": "Burn!（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "mjsa-01239",
+          "title": "遊☆戯☆王ARC-V VOCAL BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Burn!",
+              "disc": 1,
+              "position": 3
+            }
+          ],
+          "catalogNumber": "MJSA-01239",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "sdmc-0167",
+          "title": "Star Gear／EBiDAY EBiNAI／Burn!",
+          "type": "single",
+          "artistDisplayName": "超特急",
+          "region": "JP",
+          "edition": "A",
+          "tracks": [
+            {
+              "title": "Burn!",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "yu-gi-oh-arc-v-op-2-song-single"
+            }
+          ],
+          "catalogNumber": "SDMC-0167",
+          "date": {
+            "value": "2014-11-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "sdmc-0168",
+          "title": "Star Gear／EBiDAY EBiNAI／Burn!",
+          "type": "single",
+          "artistDisplayName": "超特急",
+          "region": "JP",
+          "edition": "B",
+          "tracks": [
+            {
+              "title": "Burn!",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "yu-gi-oh-arc-v-op-2-song-single"
+            }
+          ],
+          "catalogNumber": "SDMC-0168",
+          "date": {
+            "value": "2014-11-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "sdmc-0169",
+          "title": "Star Gear／EBiDAY EBiNAI／Burn!",
+          "type": "single",
+          "artistDisplayName": "超特急",
+          "region": "JP",
+          "edition": "C（遊☆戯☆王 ARC-V 盤）",
+          "tracks": [
+            {
+              "title": "Burn!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-op-2-song-single"
+            },
+            {
+              "title": "Burn!（Instrumental）",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "yu-gi-oh-arc-v-op-2-song-instrumental"
+            }
+          ],
+          "catalogNumber": "SDMC-0169",
+          "date": {
+            "value": "2014-11-12",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "mjsa-01128",
+          "title": "遊☆戯☆王ARC-V SOUND DUEL 2",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Burn!（TVサイズ）",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-op-2-song-tv"
+            }
+          ],
+          "catalogNumber": "MJSA-01128",
+          "date": {
+            "value": "2015-01-14",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "與結局片尾共用歌曲和發行資料，兩次播映剪輯分開處理。",
+          "resumeWhen": "取得第 31 話片頭掛字、官方影像或地區音源更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "yu-gi-oh-arc-v-ed-1",
+      "songId": "yu-gi-oh-arc-v-ed-1-song",
+      "type": "ED",
+      "sequence": 1,
+      "titleJa": "One Step",
+      "artistDisplayName": "P☆Cute",
+      "seasonIds": [
+        "2014-spring",
+        "2014-summer",
+        "2014-fall"
+      ],
+      "usageLabel": "第 1–30 話片尾。",
+      "credits": [
+        {
+          "name": "P☆Cute",
+          "role": "vocals"
+        },
+        {
+          "name": "大森祥子",
+          "role": "lyrics"
+        },
+        {
+          "name": "小野貴光",
+          "role": "composition"
+        },
+        {
+          "name": "玉木千尋",
+          "role": "arrangement"
+        },
+        {
+          "name": "闇津ますみ",
+          "role": "group_member",
+          "groupName": "P☆Cute"
+        },
+        {
+          "name": "白咲るり",
+          "role": "group_member",
+          "groupName": "P☆Cute"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-21",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/mc/1430/",
+          "label": "マーベラス｜單曲或原聲帶資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+          "label": "テレビ東京｜2014 年 04 月 06 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+          "label": "テレビ東京｜2014 年 11 月 02 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.marv.jp/titles/av/9269/",
+          "label": "マーベラス｜VOCAL BEST 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3351",
+          "label": "しょぼいカレンダー｜播期與用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/887330740",
+          "label": "Apple Music｜日本｜One Step",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/887330742",
+          "label": "Apple Music｜日本｜One Step（オリジナル・カラオケ）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/1437/",
+          "label": "マーベラス｜單曲或原聲帶資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/460138",
+          "label": "Billboard JAPAN｜實體原聲帶曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1430/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1430/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1430/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201404/23144_201404061730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411021730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1430/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-1-song-single"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/887330740"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "https://music.apple.com/jp/song/887330740"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/887330740"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-1-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1430/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-1-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/887330742"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "https://music.apple.com/jp/song/887330742"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/887330742"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-1-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1430/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjss-09123"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9269/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjsa-01239"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1437/",
+            "https://www.billboard-japan.com/goods/detail/460138"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-1-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1437/",
+            "https://www.billboard-japan.com/goods/detail/460138"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjsa-01117"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/887330740",
+          "label": "日本｜One Step",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-21",
+          "recordingId": "yu-gi-oh-arc-v-ed-1-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/887330742",
+          "label": "日本｜One Step（オリジナル・カラオケ）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-21",
+          "recordingId": "yu-gi-oh-arc-v-ed-1-song-instrumental"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "yu-gi-oh-arc-v-ed-1-song-single",
+          "title": "One Step",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-arc-v-ed-1-song-instrumental",
+          "title": "One Step（オリジナル・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-arc-v-ed-1-song-tv",
+          "title": "One Step（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "mjss-09123",
+          "title": "One Step／お楽しみはこれから！",
+          "type": "single",
+          "artistDisplayName": "P☆Cute",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "One Step",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-ed-1-song-single"
+            },
+            {
+              "title": "One Step（オリジナル・カラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "yu-gi-oh-arc-v-ed-1-song-instrumental"
+            }
+          ],
+          "catalogNumber": "MJSS-09123",
+          "date": {
+            "value": "2014-06-11",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "mjsa-01239",
+          "title": "遊☆戯☆王ARC-V VOCAL BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "One Step",
+              "disc": 1,
+              "position": 2
+            }
+          ],
+          "catalogNumber": "MJSA-01239",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "mjsa-01117",
+          "title": "遊☆戯☆王ARC-V SOUND DUEL 1",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "One Step（TVサイズ）",
+              "disc": 1,
+              "position": 27,
+              "recordingId": "yu-gi-oh-arc-v-ed-1-song-tv"
+            }
+          ],
+          "catalogNumber": "MJSA-01117",
+          "date": {
+            "value": "2014-08-20",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "實體與數碼曲序按版別處理。未以影像或單曲長度推斷 full，曲目頁僅代表目錄。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "yu-gi-oh-arc-v-ed-2",
+      "songId": "yu-gi-oh-arc-v-ed-2-song",
+      "type": "ED",
+      "sequence": 2,
+      "titleJa": "Future fighter!",
+      "artistDisplayName": "榊遊矢（CV：小野賢章）×赤馬零児（CV：細谷佳正）",
+      "seasonIds": [
+        "2014-fall",
+        "2015-winter"
+      ],
+      "usageLabel": "第 31–49 話片尾。",
+      "credits": [
+        {
+          "role": "vocals",
+          "name": "榊遊矢（CV：小野賢章）"
+        },
+        {
+          "role": "vocals",
+          "name": "赤馬零児（CV：細谷佳正）"
+        },
+        {
+          "name": "フジノタカフミ",
+          "role": "lyrics"
+        },
+        {
+          "name": "フジノタカフミ",
+          "role": "composition"
+        },
+        {
+          "name": "ハマサキユウジ",
+          "role": "arrangement"
+        }
+      ],
+      "lastVerifiedAt": "2026-12-21",
+      "sourceMode": "explicit",
+      "sources": [
+        {
+          "url": "https://www.marv.jp/titles/mc/1453/",
+          "label": "マーベラス｜單曲或原聲帶資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+          "label": "テレビ東京｜2014 年 11 月 09 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html",
+          "label": "テレビ東京｜2015 年 03 月 29 日節目表",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.marv.jp/titles/av/9269/",
+          "label": "マーベラス｜VOCAL BEST 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3351",
+          "label": "しょぼいカレンダー｜播期與用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/1457/",
+          "label": "マーベラス｜單曲或原聲帶資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/471034",
+          "label": "Billboard JAPAN｜實體原聲帶曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1469013223",
+          "label": "Apple Music｜香港｜Future fighter!（TVサイズ）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1469013223",
+          "label": "Apple Music｜日本｜Future fighter!（TVサイズ）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "label": "Apple Music｜日本｜Future fighter!",
+          "url": "https://music.apple.com/jp/song/945256505",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "label": "Apple Music｜日本｜Future fighter!（オリジナル・カラオケ）",
+          "url": "https://music.apple.com/jp/song/945256507",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-21"
+        }
+      ],
+      "evidence": [
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1453/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1453/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1453/",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201411/23144_201411091730.html",
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/23144_201503291730.html",
+            "https://www.marv.jp/titles/av/9269/",
+            "https://cal.syoboi.jp/tid/3351"
+          ],
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1453/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-2-song-single"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1453/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-2-song-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1453/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjss-09135"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/av/9269/"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjsa-01239"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1457/",
+            "https://www.billboard-japan.com/goods/detail/471034"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-2-song-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1469013223"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "https://music.apple.com/hk/song/1469013223"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1469013223"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "https://music.apple.com/jp/song/1469013223"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind",
+            "format"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1469013223",
+            "https://music.apple.com/jp/song/1469013223"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "yu-gi-oh-arc-v-ed-2-song-tv"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/1457/",
+            "https://www.billboard-japan.com/goods/detail/471034"
+          ],
+          "verifiedAt": "2026-12-21",
+          "targetId": "mjsa-01128"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/945256505",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/945256505"
+          ],
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "target": "recording",
+          "targetId": "yu-gi-oh-arc-v-ed-2-song-single",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/945256505"
+          ],
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/945256507",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/945256507"
+          ],
+          "verifiedAt": "2026-12-21"
+        },
+        {
+          "target": "recording",
+          "targetId": "yu-gi-oh-arc-v-ed-2-song-instrumental",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/945256507"
+          ],
+          "verifiedAt": "2026-12-21"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1469013223",
+          "label": "香港｜Future fighter!（TVサイズ）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-21",
+          "recordingId": "yu-gi-oh-arc-v-ed-2-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1469013223",
+          "label": "日本｜Future fighter!（TVサイズ）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-21",
+          "recordingId": "yu-gi-oh-arc-v-ed-2-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/945256505",
+          "label": "日本｜Future fighter!",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-21",
+          "recordingId": "yu-gi-oh-arc-v-ed-2-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/945256507",
+          "label": "日本｜Future fighter!（オリジナル・カラオケ）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-21",
+          "recordingId": "yu-gi-oh-arc-v-ed-2-song-instrumental"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "yu-gi-oh-arc-v-ed-2-song-single",
+          "title": "Future fighter!",
+          "kind": "vocal",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-arc-v-ed-2-song-instrumental",
+          "title": "Future fighter!（オリジナル・カラオケ）",
+          "kind": "instrumental",
+          "format": "unknown"
+        },
+        {
+          "id": "yu-gi-oh-arc-v-ed-2-song-tv",
+          "title": "Future fighter!（TVサイズ）",
+          "kind": "vocal",
+          "format": "tv"
+        }
+      ],
+      "releases": [
+        {
+          "id": "mjss-09135",
+          "title": "Future fighter!",
+          "type": "single",
+          "artistDisplayName": "榊遊矢（CV：小野賢章）×赤馬零児（CV：細谷佳正）",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Future fighter!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yu-gi-oh-arc-v-ed-2-song-single"
+            },
+            {
+              "title": "Future fighter!（オリジナル・カラオケ）",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "yu-gi-oh-arc-v-ed-2-song-instrumental"
+            }
+          ],
+          "catalogNumber": "MJSS-09135",
+          "date": {
+            "value": "2014-12-17",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "mjsa-01239",
+          "title": "遊☆戯☆王ARC-V VOCAL BEST",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Future fighter!",
+              "disc": 1,
+              "position": 4
+            }
+          ],
+          "catalogNumber": "MJSA-01239",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "mjsa-01128",
+          "title": "遊☆戯☆王ARC-V SOUND DUEL 2",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "Future fighter!（TVサイズ）",
+              "disc": 1,
+              "position": 26,
+              "recordingId": "yu-gi-oh-arc-v-ed-2-song-tv"
+            }
+          ],
+          "catalogNumber": "MJSA-01128",
+          "date": {
+            "value": "2015-01-14",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "note": "SOUND DUEL 2 實體第 26 軌，Apple Music 日本版第 25 軌，曲序不互套。",
+          "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "checkedAt": "2026-12-21"
         }
       ]
     }
