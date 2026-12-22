@@ -1,5 +1,6 @@
 import { curated2013FallSeeds } from "@/data/curated-seeds/2013/fall";
 import { curated2014FallSeeds } from "@/data/curated-seeds/2014/fall";
+import { curated2014SummerSeeds } from "@/data/curated-seeds/2014/summer";
 import { curated2014SpringSeeds } from "@/data/curated-seeds/2014/spring";
 import { curated2014WinterSeeds } from "@/data/curated-seeds/2014/winter";
 import { curated2015WinterSeeds } from "@/data/curated-seeds/2015/winter";
@@ -691,7 +692,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2014年秋アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2014FallSeeds,
-    animeIds: [...curated2013FallSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey), 235, 966, 1735, 13163, 19157, ...curated2014FallSeeds.map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey), ...curated2014WinterSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey), 20552]
+    animeIds: [...curated2013FallSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey), 235, 966, 1735, 13163, 19157, ...curated2014FallSeeds.map(curatedAnimeKey), ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey), ...curated2014WinterSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey), 20552, ...curated2014SummerSeeds.filter((seed) => seed.seasonIds.includes("2014-fall")).map(curatedAnimeKey)]
   },
   {
     id: "2014-summer",
@@ -700,8 +701,8 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleZhHant: "夏季動畫",
     titleJa: "2014年夏アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
-    seeds: [],
-    animeIds: [...curated2013FallSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), 235, ...curated2014FallSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), 966, 1735, 13163, 19157, ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), ...curated2014WinterSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), 20552]
+    seeds: curated2014SummerSeeds,
+    animeIds: [...curated2013FallSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), 235, ...curated2014FallSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), 966, 1735, 13163, 19157, ...curated2014SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), ...curated2014WinterSeeds.filter((seed) => seed.seasonIds.includes("2014-summer")).map(curatedAnimeKey), 20552, ...curated2014SummerSeeds.map(curatedAnimeKey)]
   },
   {
     id: "2014-spring",
