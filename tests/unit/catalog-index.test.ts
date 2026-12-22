@@ -183,9 +183,9 @@ it("routes literal overrides, empty works and UTF-16 substrings without losing c
   const firstYear = Math.max(...first.seasons.map((season) => season.year));
   const second = structuredClone(index.find((anime) => Math.max(...anime.seasons.map((season) => season.year)) !== firstYear)!);
   first.searchText = "境界😀 astralprefix i̇stanbul";
-  first.themes[0]!.searchText = "mixedneedle";
-  first.themes[0]!.titleSearchText = "完整歌名測試";
-  first.themes[0]!.creatorSearchText = "創作者測試";
+  first.themes[0]!.terms[0] = "mixedneedle";
+  first.themes[0]!.terms[1] = "完整歌名測試";
+  first.themes[0]!.terms[2] = "創作者測試";
   second.themes = [];
   second.searchText = "empty-work-name";
   const original = [first, second];
@@ -296,9 +296,9 @@ it("preserves literal overrides and bounds decoded expansion before accepting a 
   sample.searchText = "既有搜尋文字";
   const theme = sample.themes[0]!;
   theme.id = "legacy-use-id";
-  theme.searchText = "既有多語搜尋 ＡＢＣ";
-  theme.titleSearchText = "別名與其他發行品";
-  theme.creatorSearchText = "既有創作者名義";
+  theme.terms[0] = "既有多語搜尋 ＡＢＣ";
+  theme.terms[1] = "別名與其他發行品";
+  theme.terms[2] = "既有創作者名義";
   const legacy = serializeCatalogSearchIndex([sample]);
   const source = encodeCatalogSearchChunk([sample]);
   expect(serializeCatalogSearchIndex(decodeCatalogSearchChunk(source, 1, Buffer.byteLength(legacy)))).toBe(legacy);

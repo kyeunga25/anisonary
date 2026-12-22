@@ -43,9 +43,9 @@ export function encodeCatalogSearchChunk(index: CatalogSearchIndex): string {
       const row: PackedTheme = [
         suffix(theme.id, `${entry.slug}-`), types.indexOf(theme.type), theme.sequence, theme.titleJa,
         theme.artistDisplayName, Number(theme.hasOfficialVideo), theme.credits,
-        suffix(theme.searchText, themePrefix(theme.type, theme.sequence, theme.titleJa)),
-        suffix(theme.titleSearchText, prefixText(theme.titleJa)),
-        suffix(theme.creatorSearchText, prefixText(theme.artistDisplayName))
+        suffix(theme.terms[0], themePrefix(theme.type, theme.sequence, theme.titleJa)),
+        suffix(theme.terms[1], prefixText(theme.titleJa)),
+        suffix(theme.terms[2], prefixText(theme.artistDisplayName))
       ];
       if (theme.seasonIds) row.push(theme.seasonIds.map((id) => ids.get(id) ?? id));
       return row;
@@ -152,9 +152,12 @@ export function decodeCatalogSearchChunk(source: string, entries: number, decode
       ) : undefined;
       const theme: CatalogSearchIndex[number]["themes"][number] = {
         id, ...(seasonIds ? { seasonIds } : {}), type, sequence, titleJa, artistDisplayName, hasOfficialVideo: row[5] === 1,
-        credits: text(row[6]), searchText: expand(row[7], themePrefix(type, sequence, titleJa)),
-        titleSearchText: expand(row[8], prefixText(titleJa)),
-        creatorSearchText: expand(row[9], prefixText(artistDisplayName))
+        credits: text(row[6]),
+        terms: [
+          expand(row[7], themePrefix(type, sequence, titleJa)),
+          expand(row[8], prefixText(titleJa)),
+          expand(row[9], prefixText(artistDisplayName))
+        ]
       };
       return theme;
     });
