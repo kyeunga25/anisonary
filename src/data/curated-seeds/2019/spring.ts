@@ -85547,7 +85547,7 @@ export const curated2019SpringSeeds: CuratedCatalogAnimeSeed[] = [
             "type": "compilation",
             "artistDisplayName": "Various Artists",
             "region": "JP",
-            "edition": "完全生產限定5LP，第5碟A面，曲序沿官方全套連號",
+            "edition": "完全生產限定5LP，曲序沿官方全套連號。各碟 A 面為 1–4、9–12、17–20、24–27、33–37，其餘為 B 面",
             "date": {
               "value": "2019-12-25",
               "precision": "day"
@@ -87251,7 +87251,7 @@ export const curated2019SpringSeeds: CuratedCatalogAnimeSeed[] = [
             "type": "compilation",
             "artistDisplayName": "Various Artists",
             "region": "JP",
-            "edition": "完全生產限定5LP，第5碟A面，曲序沿官方全套連號",
+            "edition": "完全生產限定5LP，曲序沿官方全套連號。各碟 A 面為 1–4、9–12、17–20、24–27、33–37，其餘為 B 面",
             "date": {
               "value": "2019-12-25",
               "precision": "day"
