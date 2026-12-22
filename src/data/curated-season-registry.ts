@@ -1,3 +1,4 @@
+import { curated2013SpringSeeds } from "@/data/curated-seeds/2013/spring";
 import { curated2013SummerSeeds } from "@/data/curated-seeds/2013/summer";
 import { curated2013FallSeeds } from "@/data/curated-seeds/2013/fall";
 import { curated2014FallSeeds } from "@/data/curated-seeds/2014/fall";
@@ -723,7 +724,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2014年冬アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2014WinterSeeds,
-    animeIds: [...curated2013SummerSeeds.filter((seed) => seed.seasonIds.includes("2014-winter")).map(curatedAnimeKey), ...curated2013FallSeeds.filter((seed) => seed.seasonIds.includes("2014-winter")).map(curatedAnimeKey), 966, 1735, 13163, 19157, ...curated2014WinterSeeds.map(curatedAnimeKey)]
+    animeIds: [...curated2013SpringSeeds.filter((seed) => seed.seasonIds.includes("2014-winter")).map(curatedAnimeKey), ...curated2013SummerSeeds.filter((seed) => seed.seasonIds.includes("2014-winter")).map(curatedAnimeKey), ...curated2013FallSeeds.filter((seed) => seed.seasonIds.includes("2014-winter")).map(curatedAnimeKey), 966, 1735, 13163, 19157, ...curated2014WinterSeeds.map(curatedAnimeKey)]
   },
   {
     id: "2013-fall",
@@ -733,7 +734,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2013年秋アニメ",
     coverageNote: "先收錄已核實的跨季日本電視動畫及對應話數，其他首播和續播作品仍在整理。",
     seeds: curated2013FallSeeds,
-    animeIds: [...curated2013SummerSeeds.filter((seed) => seed.seasonIds.includes("2013-fall")).map(curatedAnimeKey), ...curated2013FallSeeds.map(curatedAnimeKey)]
+    animeIds: [...curated2013SpringSeeds.filter((seed) => seed.seasonIds.includes("2013-fall")).map(curatedAnimeKey), ...curated2013SummerSeeds.filter((seed) => seed.seasonIds.includes("2013-fall")).map(curatedAnimeKey), ...curated2013FallSeeds.map(curatedAnimeKey)]
   },
   {
     id: "2013-summer",
@@ -743,7 +744,17 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2013年夏アニメ",
     coverageNote: "已收錄部分日本電視動畫及其分話用曲，首播、續播與跨季資料仍在核對。",
     seeds: curated2013SummerSeeds,
-    animeIds: curated2013SummerSeeds.map(curatedAnimeKey)
+    animeIds: [...curated2013SpringSeeds.filter((seed) => seed.seasonIds.includes("2013-summer")).map(curatedAnimeKey), ...curated2013SummerSeeds.map(curatedAnimeKey)]
+  },
+  {
+    id: "2013-spring",
+    year: 2013,
+    quarter: "spring",
+    titleZhHant: "春季動畫",
+    titleJa: "2013年春アニメ",
+    coverageNote: "已收錄部分日本電視動畫及其分話用曲，首播、續播與跨季資料仍在核對。",
+    seeds: curated2013SpringSeeds,
+    animeIds: curated2013SpringSeeds.map(curatedAnimeKey)
   }
 ] as const);
 
