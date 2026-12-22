@@ -1,3 +1,4 @@
+import { anime18295 } from "@/data/curated-seeds/2013/kakumeiki-valvrave-2";
 import { anime19151 } from "@/data/curated-seeds/2013/walkure-romanze";
 import { anime17265 } from "@/data/curated-seeds/2013/log-horizon";
 import { anime18195 } from "@/data/curated-seeds/2013/little-busters-refrain";
@@ -71,4 +72,5 @@ export const curated2013FallSeeds: readonly CuratedAnimeSeed[] = [
   anime18195,
   anime17265,
   anime19151,
+  anime18295,
 ];
