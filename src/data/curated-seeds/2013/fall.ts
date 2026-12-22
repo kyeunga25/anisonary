@@ -1,3 +1,6 @@
+import { anime19151 } from "@/data/curated-seeds/2013/walkure-romanze";
+import { anime17265 } from "@/data/curated-seeds/2013/log-horizon";
+import { anime18195 } from "@/data/curated-seeds/2013/little-busters-refrain";
 import { anime18179 } from "@/data/curated-seeds/2013/yowamushi-pedal";
 import { anime18497 } from "@/data/curated-seeds/2013/yozakura-quartet-hana-no-uta";
 import { anime18677 } from "@/data/curated-seeds/2013/yuushibu";
@@ -65,4 +68,7 @@ export const curated2013FallSeeds: readonly CuratedAnimeSeed[] = [
   anime18677,
   anime18497,
   anime18179,
+  anime18195,
+  anime17265,
+  anime19151,
 ];
