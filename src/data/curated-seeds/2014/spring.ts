@@ -1,3 +1,19 @@
+import { anime105049 } from "@/data/curated-seeds/2014/go-go-tamagotchi";
+import { anime20784 } from "@/data/curated-seeds/2014/lady-jewelpet";
+import { anime20905 } from "@/data/curated-seeds/2014/tenkai-knights";
+import { anime20655 } from "@/data/curated-seeds/2014/hero-bank";
+import { anime20621 } from "@/data/curated-seeds/2014/majin-bone";
+import { anime21023 } from "@/data/curated-seeds/2014/duel-masters-vs";
+import { anime20556 } from "@/data/curated-seeds/2014/ryuugajou-nanana-no-maizoukin";
+import { anime20541 } from "@/data/curated-seeds/2014/mekakucity-actors";
+import { anime19111 } from "@/data/curated-seeds/2014/love-live-school-idol-project-2nd-season";
+import { anime20529 } from "@/data/curated-seeds/2014/bokura-wa-minna-kawaisou";
+import { anime20619 } from "@/data/curated-seeds/2014/blade-and-soul";
+import { anime20618 } from "@/data/curated-seeds/2014/break-blade";
+import { anime20587 } from "@/data/curated-seeds/2014/fuun-ishin-dai-shogun";
+import { anime20607 } from "@/data/curated-seeds/2014/ping-pong-the-animation";
+import { anime20588 } from "@/data/curated-seeds/2014/kenzen-robo-daimidaler";
+import { anime20492 } from "@/data/curated-seeds/2014/kiniro-no-corda-blue-sky";
 import { anime20547 } from "@/data/curated-seeds/2014/soul-eater-not";
 import { anime20517 } from "@/data/curated-seeds/2014/gochuumon-wa-usagi-desu-ka";
 import { anime20534 } from "@/data/curated-seeds/2014/gokukoku-no-brynhildr";
@@ -57,4 +73,20 @@ export const curated2014SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime20534,
   anime20517,
   anime20547,
+  anime20492,
+  anime20588,
+  anime20607,
+  anime20587,
+  anime20618,
+  anime20619,
+  anime20529,
+  anime19111,
+  anime20541,
+  anime20556,
+  anime21023,
+  anime20621,
+  anime20655,
+  anime20905,
+  anime20784,
+  anime105049,
 ];
