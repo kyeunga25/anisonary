@@ -72,4 +72,6 @@ export const curated2014SummerThemeVideos: CuratedThemeVideoOverrideMap = {
   "20711:IN:1": [{"youtubeVideoId": "0k18rpFGJQ4", "title": "羽多野 渉 / Hikari (Short ver.)", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "20713:OP:2": [{"youtubeVideoId": "4qcAXBg5yGo", "title": "Next Chance to Move On", "channelName": "Shihoko Hirata - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "20713:ED:2": [{"youtubeVideoId": "t9cdObkWRRk", "title": "Dazzling Smile", "channelName": "Shihoko Hirata - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "20666:OP:1": [{"youtubeVideoId": "v3UdjC4o_Ds", "title": "岡村靖幸「ビバナミダ：2 minutes version」", "channelName": "yasuyukiINFO", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "20666:ED:1": [{"youtubeVideoId": "7uHeqEqUmGs", "title": "やくしまるえつこ『X次元へようこそ』MV (Short ver.)", "channelName": "FlyingDog", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 };

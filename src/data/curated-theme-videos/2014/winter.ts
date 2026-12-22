@@ -10,4 +10,6 @@ export const curated2014WinterThemeVideos: CuratedThemeVideoOverrideMap = {
   "20577:ED:1": [{"youtubeVideoId": "Z_FUkjj3FRg", "title": "プリキュア・メモリ", "channelName": "Release - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "20577:ED:2": [{"youtubeVideoId": "3P_5y19e2VQ", "title": "パーティ ハズカム", "channelName": "Release - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "20577:IN:1": [{"youtubeVideoId": "byquf3M23fQ", "title": "しあわせごはん愛のうた", "channelName": "Release - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "20057:OP:1": [{"youtubeVideoId": "v3UdjC4o_Ds", "title": "岡村靖幸「ビバナミダ：2 minutes version」", "channelName": "yasuyukiINFO", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "20057:ED:1": [{"youtubeVideoId": "7uHeqEqUmGs", "title": "やくしまるえつこ『X次元へようこそ』MV (Short ver.)", "channelName": "FlyingDog", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 };
