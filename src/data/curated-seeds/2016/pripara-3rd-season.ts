@@ -22512,7 +22512,7 @@ export const anime21559: CuratedAnimeSeed = {
           "role": "vocals"
         },
         {
-          "name": "池田伸人",
+          "name": "池畑伸人",
           "role": "lyrics"
         },
         {
@@ -22524,7 +22524,7 @@ export const anime21559: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-22",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -22596,6 +22596,20 @@ export const anime21559: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/21577_201503281000.html",
+          "label": "テレビ東京｜第一期第 38 話片尾署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.joysound.com/web/search/song/417727",
+          "label": "JOYSOUND｜歌曲詞曲署名",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-22"
         }
       ],
       "evidence": [
@@ -22636,13 +22650,10 @@ export const anime21559: CuratedAnimeSeed = {
             "credits"
           ],
           "sourceUrls": [
-            "https://www.mau2.com/anime/puripara-3/ep/125",
-            "https://avex.jp/pripara/discography/detail.php?id=1010630",
-            "https://tower.jp/item/3854403",
-            "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%AA%E3%83%91%E3%83%A9_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
-            "https://zh.wikipedia.org/wiki/%E6%98%9F%E5%85%89%E6%A8%82%E5%9C%92"
+            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201503/21577_201503281000.html",
+            "https://www.joysound.com/web/search/song/417727"
           ],
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-22"
         },
         {
           "target": "recording",

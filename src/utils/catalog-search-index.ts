@@ -14,6 +14,19 @@ function withoutDisplayWords(text: string, display: string): string {
   return text.split(" ").filter((word) => !display.includes(word)).join(" ");
 }
 
+// Use the same extraction for indexing and matching. Keep the role labels
+// out of general search, and keep any name fragments missing from the display
+// (including names that contain the separator) in the per-scope fields.
+function displayedCreditNames(credits: string): string {
+  if (!credits) return "";
+  return normalizeCatalogSearchText(credits.split(" · ").map((item) => item.slice(item.indexOf("：") + 1)).join(" "));
+}
+
+function usageTerms(type: string, sequence: number): string {
+  const key = type.toLowerCase();
+  return `${key} ${key}${sequence} theme`;
+}
+
 export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
   if (entries.length > MAX_CATALOG_ANIME) throw new Error("Catalogue search entry limit exceeded");
   return entries.map(({ anime, season, seasons }) => ({
@@ -33,7 +46,9 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
       // in creator searches. Tokens never span a space.
       const title = normalizeCatalogSearchText(theme.titleJa);
       const artist = normalizeCatalogSearchText(theme.artistDisplayName);
-      const searchText = withoutDisplayWords(compactSearchText(buildThemeSearchText(theme)), `${titleSearchText} ${artist}`);
+      const credits = theme.credits.filter((credit) => credit.role !== "vocals").map((credit) => `${creditRoleLabel(credit.role)}：${credit.name}`).join(" · ");
+      const people = `${artist} ${displayedCreditNames(credits)}`;
+      const searchText = withoutDisplayWords(compactSearchText(buildThemeSearchText(theme)), `${titleSearchText} ${people} ${usageTerms(theme.type, theme.sequence)}`);
       // Missing memberships inherit all work seasons in the search index.
       // An explicit empty list still means the use has no confirmed quarter.
       const useSeasons = theme.seasonIds;
@@ -51,10 +66,10 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
           && theme.evidence?.some((evidence) => evidence.target === "link" && evidence.targetId === link.url
             && evidence.sourceUrls.some((url) => theme.sources.some((source) => source.url === url && source.role === "first_party")))
         )),
-        credits: theme.credits.filter((credit) => credit.role !== "vocals").map((credit) => `${creditRoleLabel(credit.role)}：${credit.name}`).join(" · "),
+        credits,
         searchText,
         titleSearchText: withoutDisplayWords(titleSearchText, title),
-        creatorSearchText: withoutDisplayWords(compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" "))), artist)
+        creatorSearchText: withoutDisplayWords(compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" "))), people)
       };
     })
   }));
@@ -83,11 +98,11 @@ export function songSearchText(theme: IndexedTheme): string {
 }
 
 export function creatorSearchText(theme: IndexedTheme): string {
-  return `${normalizeCatalogSearchText(theme.artistDisplayName)} ${theme.creatorSearchText}`;
+  return `${normalizeCatalogSearchText(theme.artistDisplayName)} ${displayedCreditNames(theme.credits)} ${theme.creatorSearchText}`;
 }
 
 export function allThemeSearchText(theme: IndexedTheme): string {
-  return `${songSearchText(theme)} ${normalizeCatalogSearchText(theme.artistDisplayName)} ${theme.searchText}`;
+  return `${songSearchText(theme)} ${normalizeCatalogSearchText(theme.artistDisplayName)} ${displayedCreditNames(theme.credits)} ${usageTerms(theme.type, theme.sequence)} ${theme.searchText}`;
 }
 
 export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchOptions) {

@@ -1,3 +1,5 @@
+import { anime20742 } from "@/data/curated-seeds/2014/pripara";
+import { anime20666 } from "@/data/curated-seeds/2014/space-dandy-2";
 import { anime20713 } from "@/data/curated-seeds/2014/persona4-the-golden-animation";
 import { anime20711 } from "@/data/curated-seeds/2014/re-hamatora";
 import { anime20677 } from "@/data/curated-seeds/2014/dramatical-murder";
@@ -63,4 +65,6 @@ export const curated2014SummerSeeds: readonly CuratedAnimeSeed[] = [
   anime20677,
   anime20711,
   anime20713,
+  anime20666,
+  anime20742,
 ];

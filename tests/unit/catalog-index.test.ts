@@ -6,7 +6,8 @@ import { loadCatalogSearchData } from "@/data/page-data";
 import { buildCatalogSearchAssets } from "@/data/catalog-search-assets";
 import { MAX_SEARCH_CHUNK_BYTES, MAX_SEARCH_INDEX_BYTES, MAX_SEARCH_MANIFEST_BYTES } from "@/data/catalog-limits";
 import { createCatalogIndexLoader } from "@/scripts/catalog-index-loader";
-import { allThemeSearchText, buildCatalogSearchIndex, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
+import { allThemeSearchText, buildCatalogSearchIndex, creatorSearchText, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
+import { buildThemeSearchText, normalizeCatalogSearchText } from "@/utils/catalog-search";
 import { parseSearchIndexManifest, selectSearchChunks } from "@/utils/catalog-search-manifest";
 import { decodeCatalogSearchChunk, encodeCatalogSearchChunk } from "@/utils/catalog-search-codec";
 import { SEARCH_ROUTING_BUCKETS, catalogSearchFeatureHash, catalogSearchQueryFeatures, decodeSearchRoutingBucket, searchRoutingMembership } from "@/utils/catalog-search-routing";
@@ -14,9 +15,24 @@ import { getPlaylistRows, playlistRowHref, type PlaylistOptions } from "@/utils/
 
 const fixture = loadCatalogSearchData(new CuratedProvider(), true).then((data) => {
   const index = buildCatalogSearchIndex(data.entries);
-  return { index, ...buildCatalogSearchAssets(index) };
+  const missing: string[] = [];
+  for (const [position, entry] of data.entries.entries()) {
+    for (const [i, theme] of entry.anime.themes.entries()) {
+      const row = index[position]!.themes[i]!;
+      const all = allThemeSearchText(row);
+      const creators = creatorSearchText(row);
+      const names = normalizeCatalogSearchText(theme.credits.map((credit) => credit.name).join(" "));
+      if (buildThemeSearchText(theme).split(" ").some((word) => !all.includes(word))
+        || names.split(" ").some((word) => !creators.includes(word))) missing.push(theme.id);
+    }
+  }
+  return { index, missing, ...buildCatalogSearchAssets(index) };
 });
 const defaults: PlaylistOptions = { query: "", scope: "all", type: "all", year: "", quarter: "", sort: "newest", videoOnly: false, weekday: "", includeEmpty: true };
+
+it("preserves all use terms and credit names in the matching search scopes", async () => {
+  expect((await fixture).missing).toEqual([]);
+});
 
 it("partitions every reviewed record within the compressed search budgets", async () => {
   const { index, chunks, manifest, routes } = await fixture;
@@ -92,7 +108,7 @@ it("conservatively routes every indexed substring", async () => {
   manifest.chunks.forEach((chunk, position) => {
     const features = new Set<number>();
     for (const anime of index.slice(offset, offset + chunk.entries)) {
-      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), theme.creatorSearchText])]) {
+      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), creatorSearchText(theme)])]) {
         // Enumerate independently of the builder's feature iterator, so an
         // omitted character length or position cannot make both sides pass.
         for (let start = 0; start < text.length; start += 1) {
