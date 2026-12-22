@@ -207,7 +207,7 @@ flowchart LR
 | 依賴、CI 或 Cloudflare 設定 | 上述相應項目，加一次 `npm audit`／`npm run cf:check` | 只檢查實際改動涉及的環節 |
 | 正式發布 | `npm run verify:full` 及既有發布文件的實際 live 驗收 | 只有該任務已有提交／部署授權才執行外部寫入 |
 
-`verify:batch` 包含原有 `npm test`、完整 build、公開邊界與 diff 檢查，另從公開 JSON 更新 [CATALOG_STATS.md](./CATALOG_STATS.md)。`npm test` 已涵蓋 `catalog:check`；build 已涵蓋型別、CSP、Service Worker 與產物 gate。驗證入口只在本機 Curated 模式自動重用來源、設定、環境與全部產物雜湊吻合的 build；外部 API 同網址的內容可能變更，因此每輪重新 build。非空 `PUBLIC_API_BASE_URL` 或實際 `.env`／`.env.*` 檔的同名賦值（包含空值）均停用自動重用，明確 `.example` 模板除外。同輪統計與明確 `test:e2e:built` 仍可驗證剛產出的收據；過程中輸入改變即停止；不快取單元、稽核或 E2E 結果。`npm run build` 可明確重建。
+`verify:batch` 包含原有 `npm test`、完整 build、公開邊界與 diff 檢查，另從公開 JSON 更新 [CATALOG_STATS.md](./CATALOG_STATS.md)。`npm test` 已涵蓋目錄測試；build 已涵蓋型別、CSP、Service Worker 與產物 gate。驗證入口只在本機 Curated 模式自動重用來源、設定、環境與全部產物雜湊吻合的 build；外部 API 同網址的內容可能變更，因此每輪重新 build。非空 `PUBLIC_API_BASE_URL` 或實際 `.env`／`.env.*` 檔的同名賦值（包含空值）均停用自動重用，明確 `.example` 模板除外。同輪統計與明確 `test:e2e:built` 仍可驗證剛產出的收據；過程中輸入改變即停止；不快取單元、稽核或 E2E 結果。`npm run build` 可明確重建。
 
 `test:e2e:built` 直接測該份已驗證正常產物，另依序建立獨立 API 錯誤情境；不再重建正常網站或沿用佔用相同 port 的其他服務。`test:e2e` 可獨立完整建置後執行。`verify:full`／相容的 `check` 與 CI 共用入口，額外保留 audit、Cloudflare dry-run、統計過期檢查及核心 E2E。`api:smoke` 仍只用於指定 HTTP 環境，並非每批必要步驟。
 

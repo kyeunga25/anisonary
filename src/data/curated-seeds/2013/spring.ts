@@ -1,3 +1,14 @@
+import { anime17873 } from "@/data/curated-seeds/2013/pocket-monsters-best-wishes-season-2-decolora-adventure";
+import { gundamSeedDestinyHDRemasterSeed } from "@/data/curated-seeds/2013/gundam-seed-destiny-hd-remaster";
+import { anime17705 } from "@/data/curated-seeds/2013/dd-hokuto-no-ken";
+import { anime18155 } from "@/data/curated-seeds/2013/line-town";
+import { anime16355 } from "@/data/curated-seeds/2013/dansai-bunri-no-crime-edge";
+import { anime17917 } from "@/data/curated-seeds/2013/danball-senki-wars";
+import { anime21022 } from "@/data/curated-seeds/2013/duel-masters-victory-v3";
+import { anime17497 } from "@/data/curated-seeds/2013/jewelpet-happiness";
+import { anime17969 } from "@/data/curated-seeds/2013/tanken-driland-1000-nen-no-mahou";
+import { anime17703 } from "@/data/curated-seeds/2013/danchi-tomoo";
+import { anime17249 } from "@/data/curated-seeds/2013/pretty-rhythm-rainbow-live";
 import { anime16035 } from "@/data/curated-seeds/2013/karneval";
 import { anime14921 } from "@/data/curated-seeds/2013/rdg-red-data-girl";
 import { anime12711 } from "@/data/curated-seeds/2013/uta-no-prince-sama-maji-love-2000";
@@ -23,9 +34,9 @@ import { anime17505 } from "@/data/curated-seeds/2013/mushibugyou";
 import { anime16049 } from "@/data/curated-seeds/2013/toaru-kagaku-no-railgun-s";
 import { anime15225 } from "@/data/curated-seeds/2013/hentai-ouji-to-warawanai-neko";
 import { anime17389 } from "@/data/curated-seeds/2013/kingdom-2nd-season";
-import type { CuratedAnimeSeed } from "@/data/curated-seeds/types";
+import type { CuratedCatalogAnimeSeed } from "@/data/curated-seeds/types";
 
-export const curated2013SpringSeeds: readonly CuratedAnimeSeed[] = [
+export const curated2013SpringSeeds: readonly CuratedCatalogAnimeSeed[] = [
   anime17389,
   anime15225,
   anime16049,
@@ -51,4 +62,15 @@ export const curated2013SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime12711,
   anime14921,
   anime16035,
+  anime17249,
+  anime17703,
+  anime17969,
+  anime17497,
+  anime21022,
+  anime17917,
+  anime16355,
+  anime18155,
+  anime17705,
+  gundamSeedDestinyHDRemasterSeed,
+  anime17873,
 ];

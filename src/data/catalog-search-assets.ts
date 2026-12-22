@@ -43,7 +43,7 @@ export function buildCatalogSearchAssets(index: CatalogSearchIndex) {
   const features = new Map<number, Uint8Array>();
   records.forEach((records, chunk) => {
     for (const anime of records) {
-      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), theme.creatorSearchText])]) {
+      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), theme.terms[2]])]) {
         forEachCatalogSearchFeature(text, (feature) => {
           let memberships = features.get(feature);
           if (!memberships) { memberships = new Uint8Array(Math.ceil(chunks.length / 8)); features.set(feature, memberships); }

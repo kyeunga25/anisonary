@@ -27,6 +27,10 @@ function usageTerms(type: string, sequence: number): string {
   return `${key} ${key}${sequence} theme`;
 }
 
+// Avoid repeating three long field names for every use in the decoded index.
+// The wire codec still carries the same three independent text fields.
+type ExtraTerms = [general: string, song: string, creators: string];
+
 export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
   if (entries.length > MAX_CATALOG_ANIME) throw new Error("Catalogue search entry limit exceeded");
   return entries.map(({ anime, season, seasons }) => ({
@@ -67,9 +71,11 @@ export function buildCatalogSearchIndex(entries: CatalogSearchData["entries"]) {
             && evidence.sourceUrls.some((url) => theme.sources.some((source) => source.url === url && source.role === "first_party")))
         )),
         credits,
-        searchText,
-        titleSearchText: withoutDisplayWords(titleSearchText, title),
-        creatorSearchText: withoutDisplayWords(compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" "))), people)
+        terms: [
+          searchText,
+          withoutDisplayWords(titleSearchText, title),
+          withoutDisplayWords(compactSearchText(normalizeCatalogSearchText([theme.artistDisplayName, ...theme.credits.map((credit) => `${credit.name} ${credit.groupName ?? ""} ${creditRoleLabel(credit.role)}`), ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))].join(" "))), people)
+        ] satisfies ExtraTerms
       };
     })
   }));
@@ -94,15 +100,15 @@ export function serializeCatalogSearchIndex(index: CatalogSearchIndex): string {
 type IndexedTheme = CatalogSearchIndex[number]["themes"][number];
 
 export function songSearchText(theme: IndexedTheme): string {
-  return `${normalizeCatalogSearchText(theme.titleJa)} ${theme.titleSearchText}`;
+  return `${normalizeCatalogSearchText(theme.titleJa)} ${theme.terms[1]}`;
 }
 
 export function creatorSearchText(theme: IndexedTheme): string {
-  return `${normalizeCatalogSearchText(theme.artistDisplayName)} ${displayedCreditNames(theme.credits)} ${theme.creatorSearchText}`;
+  return `${normalizeCatalogSearchText(theme.artistDisplayName)} ${displayedCreditNames(theme.credits)} ${theme.terms[2]}`;
 }
 
 export function allThemeSearchText(theme: IndexedTheme): string {
-  return `${songSearchText(theme)} ${normalizeCatalogSearchText(theme.artistDisplayName)} ${displayedCreditNames(theme.credits)} ${usageTerms(theme.type, theme.sequence)} ${theme.searchText}`;
+  return `${songSearchText(theme)} ${normalizeCatalogSearchText(theme.artistDisplayName)} ${displayedCreditNames(theme.credits)} ${usageTerms(theme.type, theme.sequence)} ${theme.terms[0]}`;
 }
 
 export function searchCatalog(index: CatalogSearchIndex, options: CatalogSearchOptions) {
