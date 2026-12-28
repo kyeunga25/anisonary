@@ -4424,7 +4424,7 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "groupName": "補作詞"
         }
       ],
-      "lastVerifiedAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4523,6 +4523,13 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "label": "アニメ！アニメ！｜照橋心美角色歌完整版配信",
           "role": "cross_check",
           "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1171275482",
+          "label": "Apple Music HK｜香港｜角色歌下載版第 2 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
           "verifiedAt": "2026-12-12"
         }
       ],
@@ -4805,6 +4812,18 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "https://music.apple.com/jp/song/1399359048"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1171275482"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1171275482"
         }
       ],
       "links": [
@@ -4873,6 +4892,16 @@ export const saikiKusuoNoPsinan2: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-03",
           "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-instrumental",
           "releaseId": "apple-jp-1399358904"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1171275482",
+          "label": "香港｜角色歌下載版第 2 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-studio"
         }
       ],
       "recordings": [

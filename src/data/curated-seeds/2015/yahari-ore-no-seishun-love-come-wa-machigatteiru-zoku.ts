@@ -1914,7 +1914,7 @@ export const anime20698: CuratedAnimeSeed = {
       "seasonIds": [
         "2015-spring"
       ],
-      "usageLabel": "第 10 話插曲",
+      "usageLabel": "第 10 話插曲，沿用第一期片頭歌曲。",
       "credits": [
         {
           "name": "やなぎなぎ",
@@ -1941,7 +1941,7 @@ export const anime20698: CuratedAnimeSeed = {
           "label": "TBS｜第一期單曲及角色專輯",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.tbs.co.jp/anime/oregairu/2nd/onair/",
@@ -1969,7 +1969,7 @@ export const anime20698: CuratedAnimeSeed = {
           "label": "アニメ関連音楽情報｜分話用途及署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.tbs.co.jp/anime/oregairu/2nd/staffcast/",
@@ -1983,28 +1983,42 @@ export const anime20698: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜ユキトキ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1804639603",
           "label": "Apple Music｜日本｜ユキトキ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1804639886",
           "label": "Apple Music｜香港｜ユキトキ（Instrumental）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1804639886",
           "label": "Apple Music｜日本｜ユキトキ（Instrumental）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1804639583",
+          "label": "Apple Music 香港目錄｜ユキトキ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.tbs.co.jp/anime/oregairu/2nd/story/story10.html",
+          "label": "TBS 第二期第 10 話節目資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2031,14 +2045,11 @@ export const anime20698: CuratedAnimeSeed = {
             "usage"
           ],
           "sourceUrls": [
-            "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html",
-            "https://www.tbs.co.jp/anime/oregairu/2nd/onair/",
-            "https://cal.syoboi.jp/tid/3698",
-            "https://www.mau2.com/anime/yahariorenoseishunlovekomehamatigatteiru-2",
+            "https://www.tbs.co.jp/anime/oregairu/2nd/story/story10.html",
             "https://w.atwiki.jp/3kshiki/pages/332.html",
-            "https://www.tbs.co.jp/anime/oregairu/2nd/staffcast/"
+            "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html"
           ],
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-27",
           "targetId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-zoku-in-2"
         },
         {
@@ -2080,7 +2091,7 @@ export const anime20698: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804639603"
           ],
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1804639603"
         },
         {
@@ -2092,7 +2103,7 @@ export const anime20698: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1804639603"
           ],
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1804639603"
         },
         {
@@ -2119,7 +2130,7 @@ export const anime20698: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804639886"
           ],
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1804639886"
         },
         {
@@ -2131,7 +2142,7 @@ export const anime20698: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1804639886"
           ],
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1804639886"
         },
         {
@@ -2148,6 +2159,21 @@ export const anime20698: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1804639583",
+            "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1804639583"
         }
       ],
       "links": [
@@ -2158,8 +2184,9 @@ export const anime20698: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-21",
-          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single",
+          "releaseId": "apple-hk-1804639583"
         },
         {
           "platform": "Apple Music",
@@ -2168,7 +2195,7 @@ export const anime20698: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-27",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single"
         },
         {
@@ -2178,8 +2205,9 @@ export const anime20698: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-21",
-          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental",
+          "releaseId": "apple-hk-1804639583"
         },
         {
           "platform": "Apple Music",
@@ -2188,7 +2216,7 @@ export const anime20698: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-21",
+          "verifiedAt": "2026-12-27",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
         }
       ],
@@ -2234,17 +2262,44 @@ export const anime20698: CuratedAnimeSeed = {
           ],
           "label": "NBCUniversal Entertainment Japan",
           "catalogNumber": "GNCA-0269"
+        },
+        {
+          "id": "apple-hk-1804639583",
+          "title": "ユキトキ",
+          "type": "single",
+          "date": {
+            "value": "2013-04-17",
+            "precision": "day"
+          },
+          "artistDisplayName": "やなぎなぎ",
+          "edition": "香港區數位版",
+          "region": "HK",
+          "tracks": [
+            {
+              "title": "ユキトキ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single"
+            },
+            {
+              "title": "ユキトキ（Instrumental）",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
+            }
+          ],
+          "label": "NBCUniversal Entertainment Japan"
         }
       ],
       "followUp": [
         {
-          "note": "實體與數碼曲序按版別處理。未以影像或單曲長度推斷 full，曲目頁僅代表目錄。",
+          "note": "第 10 話仍用〈春擬き〉作片頭及〈エブリデイワールド〉作片尾。插曲剪輯與商品錄音的對應、曲目實際播放權待核。",
           "resumeWhen": "取得原播片尾或音樂使用表、錄音版本說明或各地區曲目授權更新後再核。",
           "fields": [
             "recording_format",
             "platform_availability"
           ],
-          "checkedAt": "2026-12-21"
+          "checkedAt": "2026-12-27"
         }
       ]
     },

@@ -1,6 +1,10 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2022SpringThemeVideos = {
+  "138459:ED:1": [{"youtubeVideoId":"oLrA0ZvlSgQ","title":"東京サニーパーティー｜HoneyWorks 官方 MV","channelName":"HoneyWorks OFFICIAL","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "138459:ED:5": [{"youtubeVideoId":"plVT6mq7v6I","title":"ヒロイン育成計画｜第 12 話三人版官方 Art Track","channelName":"HoneyWorks meets Sphere - Topic","type":"art_track","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "138459:ED:3": [{"youtubeVideoId":"SdNFbiGwLQc","title":"ロメオ｜榎本虎太朗、柴崎健版官方 Art Track","channelName":"HoneyWorks meets Sphere - Topic","type":"art_track","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "138459:ED:2": [{"youtubeVideoId":"nWhEgiKiDGM","title":"可愛くなりたい｜第 6 話雙人版官方 Art Track","channelName":"HoneyWorks meets Sphere - Topic","type":"art_track","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "140960:OP:1": [{ youtubeVideoId: "U_rWZK_8vUY", title: "『SPY×FAMILY』オープニング主題歌アニメ映像／“SPY × FAMILY” Opening theme song animation", type: "creditless_op", channelName: "TOHO animation チャンネル", officialStatus: "official", embeddable: true }],
   "140960:ED:1": [{ youtubeVideoId: "nRKJBpFFsuI", title: "星野源「喜劇」:『SPY×FAMILY』エンディング主題歌 アニメ映像（ノンクレジット）／“SPY × FAMILY” Ending theme song animation", type: "creditless_ed", channelName: "TOHO animation チャンネル", officialStatus: "official", embeddable: true }],
   "141774:OP:1": [{ youtubeVideoId: "XicdpSmxuT0", title: "TVアニメ「パリピ孔明」OPテーマ「チキチキバンバン」ノンテロップ映像", type: "creditless_op", channelName: "avex pictures", officialStatus: "official", embeddable: true }, {"youtubeVideoId":"TpwcPI09I4g","title":"QUEENDOM / チキチキバンバン (MUSIC VIDEO)【TVアニメ「パリピ孔明」OPテーマ】","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false},{"youtubeVideoId":"58VyD_I5tcA","title":"QUEENDOM / チキチキバンバン(Full ver.) Art Track【TVアニメ「パリピ孔明」OPテーマ】","channelName":"avex","type":"art_track","officialStatus":"official","embeddable":false}],
@@ -78,4 +82,5 @@ export const curated2022SpringThemeVideos = {
   "143203:ED:1": [{"youtubeVideoId":"BgkoQdcpG88","title":"Natumi. 「pARTs」Music Video(アニメ『境界戦機』第二部エンディングテーマ)","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false}],
   "143203:OP:1": [{"youtubeVideoId":"DsW7amhx9Lg","title":"Overload - 富金原佑菜 Music Video","channelName":"富金原佑菜 ふきんばらゆうな","type":"music_video","officialStatus":"official","embeddable":false}],
   "179870:OP:1": [{"youtubeVideoId":"iNsuprKtLgY","title":"おしりたんてい「ププツとフムッとかいけつダンス」みんなでおどろう！アニメver.","channelName":"とうあにパーク【東映アニメーション公式キッズチャンネル】","type":"other","officialStatus":"official","embeddable":false}],
+  "143203:ED:2": [{"youtubeVideoId":"NS6j_cBvCY8","title":"blank paper /\" enemy\"MUSIC VIDEO","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;

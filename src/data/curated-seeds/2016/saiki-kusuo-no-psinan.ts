@@ -3659,7 +3659,7 @@ export const anime21804: CuratedAnimeSeed = {
           "groupName": "補作詞"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3674,7 +3674,7 @@ export const anime21804: CuratedAnimeSeed = {
           "label": "日本コロムビア｜第二張原聲碟及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://animeanime.jp/article/2016/11/14/31335.html",
@@ -3752,6 +3752,48 @@ export const anime21804: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1399359046&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1399359048&country=hk",
+          "label": "Apple 香港｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1399359046&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1399359048&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1399359046&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1399359048&country=tw",
+          "label": "Apple 台灣｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -3911,6 +3953,171 @@ export const anime21804: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "https://music.apple.com/hk/song/1399359048"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359046&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1399358904"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359048&country=hk"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-hk-1399358904"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359046&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1399358904"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359048&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-jp-1399358904"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359046&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1399358904"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359048&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "apple-tw-1399358904"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359046&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1399359046"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359046&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1399359046"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359048&country=jp"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/jp/song/1399359048"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1399359048&country=tw"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "https://music.apple.com/tw/song/1399359048"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1399358904",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40387/"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1399358904",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40387/"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1399358904",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCX-40387/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -3953,6 +4160,50 @@ export const anime21804: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1399359046",
+          "label": "日本｜エンジェルウインク",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-studio",
+          "releaseId": "apple-jp-1399358904"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1399359046",
+          "label": "台灣｜Angel Wink",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-studio",
+          "releaseId": "apple-tw-1399358904"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1399359048",
+          "label": "日本｜エンジェルウインク (Instrumental)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-instrumental",
+          "releaseId": "apple-jp-1399358904"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1399359048",
+          "label": "台灣｜Angel Wink (Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-03",
+          "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-instrumental",
+          "releaseId": "apple-tw-1399358904"
         }
       ],
       "recordings": [
@@ -4024,6 +4275,84 @@ export const anime21804: CuratedAnimeSeed = {
             "value": "2018-06-27",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1399358904",
+          "title": "The Disastrous Life of Saiki K. Original Soundtrack 2",
+          "artistDisplayName": "Saikic Lover",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Angel Wink",
+              "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-studio",
+              "position": 37,
+              "disc": 1
+            },
+            {
+              "title": "Angel Wink (Instrumental)",
+              "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-instrumental",
+              "position": 39,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1399358904",
+          "title": "The Disastrous Life of Saiki K. Original Soundtrack 2",
+          "artistDisplayName": "斉木ックラバー",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "エンジェルウインク",
+              "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-studio",
+              "position": 37,
+              "disc": 1
+            },
+            {
+              "title": "エンジェルウインク (Instrumental)",
+              "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-instrumental",
+              "position": 39,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1399358904",
+          "title": "The Disastrous Life of Saiki K. Original Soundtrack 2",
+          "artistDisplayName": "Saikic Lover",
+          "type": "soundtrack",
+          "region": "TW",
+          "date": {
+            "value": "2018-06-27",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Angel Wink",
+              "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-studio",
+              "position": 37,
+              "disc": 1
+            },
+            {
+              "title": "Angel Wink (Instrumental)",
+              "recordingId": "saiki-kusuo-no-psinan-2-in-2-song-instrumental",
+              "position": 39,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [

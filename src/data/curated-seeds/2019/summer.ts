@@ -1515,396 +1515,5077 @@ const curated2019SummerSeedRows: Summer2019SeedInput[] = [
     broadcastTimeJst: "22:00",
     themes: [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "Good Morning World!",
-        artistDisplayName: "BURNOUT SYNDROMES",
-"followUp": [],
-"songId": "dr-stone-op-1-song",
-"seasonIds": [
-  "2019-summer"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
-    "url": "https://dr-stone.jp/music/1st/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/dr_stone",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "動畫官方網站",
-    "url": "https://dr-stone.jp/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
-    "url": "https://dr-stone.jp/music/1st/1c-op/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "dr-stone-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/1c-op/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/1c-op/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "dr-stone-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "type": "OP",
+        "sequence": 1,
+        "titleJa": "Good Morning World!",
+        "artistDisplayName": "BURNOUT SYNDROMES",
+        "followUp": [],
+        "songId": "dr-stone-op-1-song",
+        "seasonIds": [
+          "2019-summer"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
+            "url": "https://dr-stone.jp/music/1st/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/dr_stone",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "動畫官方網站",
+            "url": "https://dr-stone.jp/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
+            "url": "https://dr-stone.jp/music/1st/1c-op/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
+            "language": "multi",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://burnoutsyndromes.com/news/detail/365",
+            "label": "BURNOUT SYNDROMES：2019年單曲三版完整曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/news/636/",
+            "label": "動畫官方：前半片頭曲 CD 及動畫盤",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://burnoutsyndromes.com/news/detail/1192",
+            "label": "BURNOUT SYNDROMES：ROCKET 兩版 CD 第3軌原曲與第4軌新版分列",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1538136295",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1571636015",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1677341084",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1538137366",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1745487202",
+            "label": "Apple Music 香港曲目「Good Morning World! (Live at Namba Hatch, 2020)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6767143828",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1538136295",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1571636015",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1677341084",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1538137366",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1745487202",
+            "label": "Apple Music 日本曲目「Good Morning World! (Live at Namba Hatch, 2020)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6767143828",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1538136283",
+            "label": "Apple Music 香港發行「Good Morning World! - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1571636010",
+            "label": "Apple Music 香港發行「TOKYO」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1677340371",
+            "label": "Apple Music 香港發行「The WORLD is Mine」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1538137361",
+            "label": "Apple Music 香港發行「BURNOUT SYNDROMEZ」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1745486776",
+            "label": "Apple Music 香港發行「THIS IS BURNOUT SYNDROMES-Live in JAPAN-」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1896399170",
+            "label": "Apple Music 香港發行「ROCKET - EP」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=yQEUGxngQN4",
+            "label": "BURNOUT SYNDROMES：Good Morning World! 官方 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-26",
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/1c-op/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-op-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/1c-op/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-op-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/1c-op/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-op-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/1c-op/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-instrumental",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-anime-size",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-karaoke",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-anime-size-karaoke",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "good-morning-world-escl-5270",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "good-morning-world-escl-5272",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "good-morning-world-escl-5273",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "dr-stone-science-future-part-3-ed-1-escl-6245",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/1192"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "dr-stone-science-future-part-3-ed-1-escl-6246-6248",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/1192"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-single",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1538136295",
+              "https://music.apple.com/jp/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-live-japan",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1745487202",
+              "https://music.apple.com/jp/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1538136283",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1538136283",
+              "https://music.apple.com/hk/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1571636010",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1571636010",
+              "https://music.apple.com/hk/song/1571636015"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1677340371",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1677340371",
+              "https://music.apple.com/hk/song/1677341084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1538137361",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1538137361",
+              "https://music.apple.com/hk/song/1538137366"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1745486776",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1745486776",
+              "https://music.apple.com/hk/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1896399170",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1896399170",
+              "https://music.apple.com/hk/song/6767143828"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1538136295",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1571636015",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1571636015"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1677341084",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1677341084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1538137366",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1538137366"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1745487202",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6767143828",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6767143828"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1538136295",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1571636015",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1571636015"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1677341084",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1677341084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1538137366",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1538137366"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1745487202",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6767143828",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6767143828"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://www.youtube.com/watch?v=yQEUGxngQN4",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=yQEUGxngQN4"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第1–13話片頭曲（第1話在工作人員表後播放片頭映像）",
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "BURNOUT SYNDROMES"
+          },
+          {
+            "role": "lyrics",
+            "name": "熊谷和海"
+          },
+          {
+            "role": "composition",
+            "name": "熊谷和海"
+          },
+          {
+            "role": "arrangement",
+            "name": "いしわたり淳治"
+          },
+          {
+            "role": "arrangement",
+            "name": "熊谷和海"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "good-morning-world-instrumental",
+            "title": "Good Morning World! (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "good-morning-world-anime-size",
+            "title": "Good Morning World! (Anime Size)",
+            "kind": "vocal",
+            "format": "tv"
+          },
+          {
+            "id": "good-morning-world-karaoke",
+            "title": "Good Morning World! (KARAOKE)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "good-morning-world-anime-size-karaoke",
+            "title": "Good Morning World! (Anime Size KARAOKE)",
+            "kind": "instrumental",
+            "format": "tv"
+          },
+          {
+            "id": "good-morning-world-single",
+            "title": "Good Morning World!",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "good-morning-world-live-japan",
+            "title": "Good Morning World! (Live at Namba Hatch, 2020)",
+            "kind": "live",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "good-morning-world-escl-5270",
+            "title": "Good Morning World!",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-5270〜5271",
+            "edition": "初回生産限定盤（CD＋DVD）",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1
+              },
+              {
+                "title": "Good Morning World! (Instrumental)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "good-morning-world-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "good-morning-world-escl-5272",
+            "title": "Good Morning World!",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-5272",
+            "edition": "通常盤（CD）",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "good-morning-world-escl-5273",
+            "title": "Good Morning World!",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-5273〜5274",
+            "edition": "Dr.STONE 盤（期間生産限定盤 CD＋DVD）",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1
+              },
+              {
+                "title": "Good Morning World! (Anime Size)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "good-morning-world-anime-size"
+              },
+              {
+                "title": "Good Morning World! (KARAOKE)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "good-morning-world-karaoke"
+              },
+              {
+                "title": "Good Morning World! (Anime Size KARAOKE)",
+                "disc": 1,
+                "position": 5,
+                "recordingId": "good-morning-world-anime-size-karaoke"
+              }
+            ]
+          },
+          {
+            "id": "dr-stone-science-future-part-3-ed-1-escl-6245",
+            "title": "ROCKET",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2026-05-20",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-6245",
+            "edition": "初回生産限定盤",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 3
+              }
+            ]
+          },
+          {
+            "id": "dr-stone-science-future-part-3-ed-1-escl-6246-6248",
+            "title": "ROCKET",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2026-05-20",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-6246〜6248",
+            "edition": "期間生産限定盤",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 3
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1538136283",
+            "title": "Good Morning World! - Single",
+            "type": "single",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "good-morning-world-single"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1571636010",
+            "title": "TOKYO",
+            "type": "album",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2021-06-23",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 2
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1677340371",
+            "title": "The WORLD is Mine",
+            "type": "compilation",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2023-03-29",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 13
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1538137361",
+            "title": "BURNOUT SYNDROMEZ",
+            "type": "compilation",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2020-03-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 5
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1745486776",
+            "title": "THIS IS BURNOUT SYNDROMES-Live in JAPAN-",
+            "type": "album",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2021-03-03",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World! (Live at Namba Hatch, 2020)",
+                "disc": 1,
+                "position": 13,
+                "recordingId": "good-morning-world-live-japan"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1896399170",
+            "title": "ROCKET - EP",
+            "type": "ep",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-05-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 3
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（Good Morning World! - Single）",
+            "url": "https://music.apple.com/hk/song/1538136295",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-single",
+            "releaseId": "apple-hk-1538136283"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（TOKYO）",
+            "url": "https://music.apple.com/hk/song/1571636015",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1571636010"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（The WORLD is Mine）",
+            "url": "https://music.apple.com/hk/song/1677341084",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1677340371"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（BURNOUT SYNDROMEZ）",
+            "url": "https://music.apple.com/hk/song/1538137366",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1538137361"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World! (Live at Namba Hatch, 2020)",
+            "url": "https://music.apple.com/hk/song/1745487202",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-live-japan",
+            "releaseId": "apple-hk-1745486776"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（ROCKET - EP）",
+            "url": "https://music.apple.com/hk/song/6767143828",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1896399170"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（Good Morning World! - Single）",
+            "url": "https://music.apple.com/jp/song/1538136295",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-single"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（TOKYO）",
+            "url": "https://music.apple.com/jp/song/1571636015",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（The WORLD is Mine）",
+            "url": "https://music.apple.com/jp/song/1677341084",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（BURNOUT SYNDROMEZ）",
+            "url": "https://music.apple.com/jp/song/1538137366",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World! (Live at Namba Hatch, 2020)",
+            "url": "https://music.apple.com/jp/song/1745487202",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-live-japan"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（ROCKET - EP）",
+            "url": "https://music.apple.com/jp/song/6767143828",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "YouTube",
+            "label": "Good Morning World! 官方 MV",
+            "url": "https://www.youtube.com/watch?v=yQEUGxngQN4",
+            "linkType": "direct_track",
+            "region": "GLOBAL",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          }
+        ]
       },
       {
-        type: "OP",
-        sequence: 2,
-        titleJa: "三原色",
-        artistDisplayName: "PELICAN FANCLUB",
-"followUp": [],
-"songId": "dr-stone-op-2-song",
-"seasonIds": [
-  "2019-fall"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
-    "url": "https://dr-stone.jp/music/1st/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/dr_stone",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "動畫官方網站",
-    "url": "https://dr-stone.jp/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
-    "url": "https://dr-stone.jp/music/1st/2c-op/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "dr-stone-op-2-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/2c-op/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-op-2",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/2c-op/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "dr-stone-op-2-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-op-2",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "type": "OP",
+        "sequence": 2,
+        "titleJa": "三原色",
+        "artistDisplayName": "PELICAN FANCLUB",
+        "followUp": [],
+        "songId": "dr-stone-op-2-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
+            "url": "https://dr-stone.jp/music/1st/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/dr_stone",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "動畫官方網站",
+            "url": "https://dr-stone.jp/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
+            "url": "https://dr-stone.jp/music/1st/2c-op/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
+            "language": "multi",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223",
+            "label": "Sony列原曲、Anime Size、兩種伴奏及第一季主題曲署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1536508658",
+            "label": "香港區Apple Music發行與曲序：三原色",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1536508659",
+            "label": "Apple Music 香港｜三原色",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1536508659",
+            "label": "Apple Music 日本曲目「三原色」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1536508109",
+            "label": "Apple Music 香港發行「三原色 - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1536508110",
+            "label": "Apple Music 香港曲目「三原色」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1607264533",
+            "label": "Apple Music 香港發行「解放のヒント」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1607264616",
+            "label": "Apple Music 香港曲目「三原色」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1536508110",
+            "label": "Apple Music 日本曲目「三原色」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1607264616",
+            "label": "Apple Music 日本曲目「三原色」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-26",
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-op-2-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/2c-op/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-op-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/2c-op/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-op-2-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-op-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-op-2-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/2c-op/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-op-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/2c-op/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "dr-stone-op-2-song-single"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "dr-stone-op-2-song-anime-size"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "dr-stone-op-2-song-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "dr-stone-op-2-song-anime-size-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "kscl-3223"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/PELICANFANCLUB/discography/buy/KSCL-3223",
+              "https://music.apple.com/hk/album/1536508658"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "apple-hk-1536508658"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1536508659"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "https://music.apple.com/hk/song/1536508659"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1536508659",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1536508659"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1536508659",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1536508659"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1536508658",
+            "fields": [
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1536508659",
+              "https://music.apple.com/jp/song/1536508659"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1536508109",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1536508109",
+              "https://music.apple.com/hk/song/1536508110"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1607264533",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1607264533",
+              "https://music.apple.com/hk/song/1607264616"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1536508110",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1536508110"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1607264616",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1607264616"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1536508110",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1536508110"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1607264616",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1607264616"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第14–24話片頭曲",
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "PELICAN FANCLUB"
+          },
+          {
+            "role": "lyrics",
+            "name": "エンドウアンリ"
+          },
+          {
+            "role": "composition",
+            "name": "PELICAN FANCLUB"
+          },
+          {
+            "role": "arrangement",
+            "name": "PELICAN FANCLUB"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "dr-stone-op-2-song-single",
+            "title": "三原色",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "dr-stone-op-2-song-anime-size",
+            "title": "三原色 (Anime Size)",
+            "kind": "vocal",
+            "format": "tv"
+          },
+          {
+            "id": "dr-stone-op-2-song-instrumental",
+            "title": "三原色 (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "dr-stone-op-2-song-anime-size-instrumental",
+            "title": "三原色 (Anime Size Instrumental)",
+            "kind": "instrumental",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "kscl-3223",
+            "title": "三原色",
+            "type": "single",
+            "artistDisplayName": "PELICAN FANCLUB",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "region": "JP",
+            "edition": "期間生產限定動畫盤 CD",
+            "tracks": [
+              {
+                "title": "三原色",
+                "position": 1,
+                "recordingId": "dr-stone-op-2-song-single"
+              },
+              {
+                "title": "三原色 (Anime Size)",
+                "position": 3,
+                "recordingId": "dr-stone-op-2-song-anime-size"
+              },
+              {
+                "title": "三原色 (Instrumental)",
+                "position": 4,
+                "recordingId": "dr-stone-op-2-song-instrumental"
+              },
+              {
+                "title": "三原色 (Anime Size Instrumental)",
+                "position": 5,
+                "recordingId": "dr-stone-op-2-song-anime-size-instrumental"
+              }
+            ],
+            "label": "Ki/oon Music",
+            "catalogNumber": "KSCL-3223"
+          },
+          {
+            "id": "apple-hk-1536508658",
+            "title": "三原色",
+            "type": "single",
+            "artistDisplayName": "PELICAN FANCLUB",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "region": "HK",
+            "edition": "香港區數位版",
+            "tracks": [
+              {
+                "title": "三原色",
+                "position": 1,
+                "recordingId": "dr-stone-op-2-song-single",
+                "disc": 1
+              }
+            ],
+            "label": "Ki/oon Music"
+          },
+          {
+            "id": "apple-hk-1536508109",
+            "title": "三原色 - Single",
+            "type": "single",
+            "artistDisplayName": "PELICAN FANCLUB",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2019-10-04",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "三原色",
+                "disc": 1,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1607264533",
+            "title": "解放のヒント",
+            "type": "album",
+            "artistDisplayName": "PELICAN FANCLUB",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2022-03-02",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "三原色",
+                "disc": 1,
+                "position": 9
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・三原色",
+            "url": "https://music.apple.com/hk/song/1536508659",
+            "linkType": "direct_track",
+            "region": "HK",
+            "releaseId": "apple-hk-1536508658",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-op-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・三原色",
+            "url": "https://music.apple.com/jp/song/1536508659",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-op-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・三原色（三原色 - Single）",
+            "url": "https://music.apple.com/hk/song/1536508110",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1536508109"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・三原色（解放のヒント）",
+            "url": "https://music.apple.com/hk/song/1607264616",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1607264533"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・三原色（三原色 - Single）",
+            "url": "https://music.apple.com/jp/song/1536508110",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・三原色（解放のヒント）",
+            "url": "https://music.apple.com/jp/song/1607264616",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "LIFE",
-        artistDisplayName: "Rude-α",
-"followUp": [],
-"songId": "dr-stone-ed-1-song",
-"seasonIds": [
-  "2019-summer"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
-    "url": "https://dr-stone.jp/music/1st/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/dr_stone",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "動畫官方網站",
-    "url": "https://dr-stone.jp/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
-    "url": "https://dr-stone.jp/music/1st/1c-ed/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "dr-stone-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/1c-ed/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/1c-ed/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "dr-stone-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "type": "ED",
+        "sequence": 1,
+        "titleJa": "LIFE",
+        "artistDisplayName": "Rude-α",
+        "followUp": [],
+        "songId": "dr-stone-ed-1-song",
+        "seasonIds": [
+          "2019-summer"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
+            "url": "https://dr-stone.jp/music/1st/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/dr_stone",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "動畫官方網站",
+            "url": "https://dr-stone.jp/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
+            "url": "https://dr-stone.jp/music/1st/1c-ed/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
+            "language": "multi",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1537258597",
+            "label": "Apple Music 香港曲目「LIFE」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1538261890",
+            "label": "Apple Music 香港曲目「LIFE」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1537258600",
+            "label": "Apple Music 香港曲目「LIFE (Instrumental)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537258597",
+            "label": "Apple Music 日本曲目「LIFE」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1538261890",
+            "label": "Apple Music 日本曲目「LIFE」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537258600",
+            "label": "Apple Music 日本曲目「LIFE (Instrumental)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1537258596",
+            "label": "Apple Music 香港發行「LIFE - EP」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1538261732",
+            "label": "Apple Music 香港發行「23」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-26",
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/1c-ed/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-ed-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/1c-ed/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-ed-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/1c-ed/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-ed-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/1c-ed/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "rude-alpha-life-single",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537258597",
+              "https://music.apple.com/jp/song/1537258597"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "rude-alpha-life-instrumental",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537258600",
+              "https://music.apple.com/jp/song/1537258600"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1537258596",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1537258596",
+              "https://music.apple.com/hk/song/1537258597",
+              "https://music.apple.com/hk/song/1537258600"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1538261732",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1538261732",
+              "https://music.apple.com/hk/song/1538261890"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1537258597",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537258597"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1538261890",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1538261890"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1537258600",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537258600"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1537258597",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537258597"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1538261890",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1538261890"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1537258600",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537258600"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第2–13話片尾曲",
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "Rude-α"
+          },
+          {
+            "role": "lyrics",
+            "name": "Rude-α"
+          },
+          {
+            "role": "lyrics",
+            "name": "Loren Kaori"
+          },
+          {
+            "role": "composition",
+            "name": "shin sakiura"
+          },
+          {
+            "role": "composition",
+            "name": "Rude-α"
+          },
+          {
+            "role": "arrangement",
+            "name": "shin sakiura"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "rude-alpha-life-single",
+            "title": "LIFE",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "rude-alpha-life-instrumental",
+            "title": "LIFE (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1537258596",
+            "title": "LIFE - EP",
+            "type": "ep",
+            "artistDisplayName": "Rude-α",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2019-07-31",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "LIFE",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "rude-alpha-life-single"
+              },
+              {
+                "title": "LIFE (Instrumental)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "rude-alpha-life-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1538261732",
+            "title": "23",
+            "type": "album",
+            "artistDisplayName": "Rude-α",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2020-03-04",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "LIFE",
+                "disc": 1,
+                "position": 7
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・LIFE（LIFE - EP）",
+            "url": "https://music.apple.com/hk/song/1537258597",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "rude-alpha-life-single",
+            "releaseId": "apple-hk-1537258596"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・LIFE（23）",
+            "url": "https://music.apple.com/hk/song/1538261890",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1538261732"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・LIFE (Instrumental)",
+            "url": "https://music.apple.com/hk/song/1537258600",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "rude-alpha-life-instrumental",
+            "releaseId": "apple-hk-1537258596"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・LIFE（LIFE - EP）",
+            "url": "https://music.apple.com/jp/song/1537258597",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "rude-alpha-life-single"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・LIFE（23）",
+            "url": "https://music.apple.com/jp/song/1538261890",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・LIFE (Instrumental)",
+            "url": "https://music.apple.com/jp/song/1537258600",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "rude-alpha-life-instrumental"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 2,
-        titleJa: "夢のような",
-        artistDisplayName: "佐伯ユウスケ",
-"followUp": [],
-"songId": "dr-stone-ed-2-song",
-"seasonIds": [
-  "2019-fall"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
-    "url": "https://dr-stone.jp/music/1st/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/dr_stone",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "動畫官方網站",
-    "url": "https://dr-stone.jp/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-07"
-  },
-  {
-    "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
-    "url": "https://dr-stone.jp/music/1st/2c-ed/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "dr-stone-ed-2-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/2c-ed/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-ed-2",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://dr-stone.jp/music/1st/2c-ed/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "dr-stone-ed-2-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "dr-stone-ed-2",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "type": "ED",
+        "sequence": 2,
+        "titleJa": "夢のような",
+        "artistDisplayName": "佐伯ユウスケ",
+        "followUp": [],
+        "songId": "dr-stone-ed-2-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "《Dr.STONE 新石紀》第一方音樂資料：曲目、用途與演唱版本",
+            "url": "https://dr-stone.jp/music/1st/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/dr_stone",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "動畫官方網站",
+            "url": "https://dr-stone.jp/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-07"
+          },
+          {
+            "label": "TVアニメ「Dr.STONE」公式サイト：原文歌曲與用途",
+            "url": "https://dr-stone.jp/music/1st/2c-ed/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80",
+            "language": "multi",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1484769947",
+            "label": "Apple Music 香港曲目「夢のような」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1484769949",
+            "label": "Apple Music 香港曲目「夢のような(Instrumental)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1481922488",
+            "label": "Apple Music 香港曲目「夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1484769947",
+            "label": "Apple Music 日本曲目「夢のような」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1484769949",
+            "label": "Apple Music 日本曲目「夢のような(Instrumental)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1481922488",
+            "label": "Apple Music 日本曲目「夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1484769945",
+            "label": "Apple Music 香港發行「夢のような (TVアニメ「Dr.STONE」第2クールエンディングテーマ) - EP」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1481922486",
+            "label": "Apple Music 香港發行「夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ) - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-26",
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-ed-2-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/2c-ed/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-ed-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/1st/2c-ed/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-ed-2-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-ed-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/Dr.STONE_%E6%96%B0%E7%9F%B3%E7%B4%80"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "dr-stone-ed-2-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/2c-ed/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-ed-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://dr-stone.jp/music/1st/2c-ed/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "yusuke-saeki-yume-no-youna",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1484769947",
+              "https://music.apple.com/jp/song/1484769947"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "yusuke-saeki-yume-no-youna-instrumental",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1484769949",
+              "https://music.apple.com/jp/song/1484769949"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "yusuke-saeki-yume-no-youna-tv",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1481922488",
+              "https://music.apple.com/jp/song/1481922488"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1484769945",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1484769945",
+              "https://music.apple.com/hk/song/1484769947",
+              "https://music.apple.com/hk/song/1484769949"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1481922486",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1481922486",
+              "https://music.apple.com/hk/song/1481922488"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1484769947",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1484769947"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1484769949",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1484769949"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1481922488",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1481922488"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1484769947",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1484769947"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1484769949",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1484769949"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1481922488",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1481922488"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第14–24話片尾曲",
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "佐伯ユウスケ"
+          },
+          {
+            "role": "lyrics",
+            "name": "佐伯ユウスケ"
+          },
+          {
+            "role": "composition",
+            "name": "佐伯ユウスケ"
+          },
+          {
+            "role": "arrangement",
+            "name": "佐伯ユウスケ"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "yusuke-saeki-yume-no-youna",
+            "title": "夢のような",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "yusuke-saeki-yume-no-youna-instrumental",
+            "title": "夢のような(Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "yusuke-saeki-yume-no-youna-tv",
+            "title": "夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ)",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1484769945",
+            "title": "夢のような (TVアニメ「Dr.STONE」第2クールエンディングテーマ) - EP",
+            "type": "ep",
+            "artistDisplayName": "佐伯ユウスケ",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "夢のような",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "yusuke-saeki-yume-no-youna"
+              },
+              {
+                "title": "夢のような(Instrumental)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "yusuke-saeki-yume-no-youna-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1481922486",
+            "title": "夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ) - Single",
+            "type": "single",
+            "artistDisplayName": "佐伯ユウスケ",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2019-10-05",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ)",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "yusuke-saeki-yume-no-youna-tv"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・夢のような",
+            "url": "https://music.apple.com/hk/song/1484769947",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "yusuke-saeki-yume-no-youna",
+            "releaseId": "apple-hk-1484769945"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・夢のような(Instrumental)",
+            "url": "https://music.apple.com/hk/song/1484769949",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "yusuke-saeki-yume-no-youna-instrumental",
+            "releaseId": "apple-hk-1484769945"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ)",
+            "url": "https://music.apple.com/hk/song/1481922488",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "yusuke-saeki-yume-no-youna-tv",
+            "releaseId": "apple-hk-1481922486"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・夢のような",
+            "url": "https://music.apple.com/jp/song/1484769947",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "yusuke-saeki-yume-no-youna"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・夢のような(Instrumental)",
+            "url": "https://music.apple.com/jp/song/1484769949",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "yusuke-saeki-yume-no-youna-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・夢のような(TV size) (TVアニメ「Dr.STONE」第2クールエンディングテーマ)",
+            "url": "https://music.apple.com/jp/song/1481922488",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "yusuke-saeki-yume-no-youna-tv"
+          }
+        ]
+      },
+      {
+        "titleJa": "One Small Step",
+        "artistDisplayName": "リリアン・ワインバーグ（Song Performed by Laura Pitt-Pulford）",
+        "songId": "dr-stone-stone-wars-in-1-song",
+        "credits": [
+          {
+            "name": "Kanata Okajima",
+            "role": "lyrics"
+          },
+          {
+            "name": "JAKAZ",
+            "role": "lyrics"
+          },
+          {
+            "name": "堤博明",
+            "role": "composition"
+          },
+          {
+            "name": "堤博明",
+            "role": "arrangement"
+          },
+          {
+            "name": "Laura Pitt-Pulford",
+            "role": "vocals"
+          }
+        ],
+        "sourceMode": "explicit",
+        "id": "dr-stone-in-1",
+        "type": "IN",
+        "sequence": 1,
+        "sources": [
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+            "label": "動畫官方：原聲帶2收錄曲、演唱名義及 EP24 Mix",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/news/896/",
+            "label": "動畫官方：第16話插曲及原聲帶2",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://ioliteblog.com/dr-stone-theme-song/",
+            "label": "エンタミーティア：第1期插曲及第16、24話使用紀錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2020s/762102.html",
+            "label": "製作公司列原期歌曲及詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5845/subtitle",
+            "label": "原期用曲與名單交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "url": "https://dr-stone.jp/music/soundtrack/soundtrack3/",
+            "label": "官方原聲帶3公布同曲memories版本",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1490402300",
+            "label": "香港區Apple Music發行與曲序：TVアニメ「Dr.STONE」オリジナルサウンドトラック2",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1490402493",
+            "label": "Apple Music 香港｜One Small Step",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1490404135",
+            "label": "Apple Music 香港｜One Small Step EP24 Mix",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1558608760",
+            "label": "香港區Apple Music發行與曲序：『Dr. Stone』 (Original Soundtrack 3)",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1558608783",
+            "label": "Apple Music 香港｜One Small Step -memories-",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1490402493",
+            "label": "Apple Music 日本曲目「One Small Step」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1490404135",
+            "label": "Apple Music 日本曲目「One Small Step EP24 Mix」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1558608783",
+            "label": "Apple Music 日本曲目「One Small Step -memories-」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-stone-wars-in-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://dr-stone.jp/news/896/",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://ioliteblog.com/dr-stone-theme-song/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-in-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://dr-stone.jp/news/896/",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://ioliteblog.com/dr-stone-theme-song/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2020s/762102.html",
+              "https://cal.syoboi.jp/tid/5845/subtitle"
+            ],
+            "verifiedAt": "2026-11-14"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "dr-stone-stone-wars-in-1-song-ost2"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "dr-stone-stone-wars-in-1-song-ep24-mix"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/soundtrack/soundtrack3/"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "dr-stone-stone-wars-in-1-song-memories"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://music.apple.com/hk/album/1490402300"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "apple-hk-1490402300"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490402493"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "https://music.apple.com/hk/song/1490402493"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490404135"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "https://music.apple.com/hk/song/1490404135"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://dr-stone.jp/music/soundtrack/soundtrack3/",
+              "https://music.apple.com/hk/album/1558608760"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "apple-hk-1558608760"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1558608783"
+            ],
+            "verifiedAt": "2026-11-14",
+            "targetId": "https://music.apple.com/hk/song/1558608783"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1490402493",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490402493"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1490404135",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490404135"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1558608783",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1558608783"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1490402493",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1490402493"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1490404135",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1490404135"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1558608783",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1558608783"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1490402300",
+            "fields": [
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490402493",
+              "https://music.apple.com/jp/song/1490402493"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1490402300",
+            "fields": [
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490404135",
+              "https://music.apple.com/jp/song/1490404135"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1558608760",
+            "fields": [
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1558608783",
+              "https://music.apple.com/jp/song/1558608783"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第16、24話插曲",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "recordings": [
+          {
+            "id": "dr-stone-stone-wars-in-1-song-ost2",
+            "title": "One Small Step",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "dr-stone-stone-wars-in-1-song-ep24-mix",
+            "title": "One Small Step EP24 Mix",
+            "kind": "remix",
+            "format": "unknown"
+          },
+          {
+            "id": "dr-stone-stone-wars-in-1-song-memories",
+            "title": "One Small Step -memories-",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1490402300",
+            "title": "TVアニメ「Dr.STONE」オリジナルサウンドトラック2",
+            "type": "soundtrack",
+            "artistDisplayName": "加藤達也・堤博明・YUKI KANESAKA",
+            "date": {
+              "value": "2019-12-14",
+              "precision": "day"
+            },
+            "region": "HK",
+            "edition": "香港區數位版",
+            "tracks": [
+              {
+                "title": "One Small Step",
+                "position": 3,
+                "recordingId": "dr-stone-stone-wars-in-1-song-ost2",
+                "disc": 1
+              },
+              {
+                "title": "One Small Step EP24 Mix",
+                "position": 57,
+                "recordingId": "dr-stone-stone-wars-in-1-song-ep24-mix",
+                "disc": 1
+              }
+            ],
+            "label": "TOHO animation RECORDS"
+          },
+          {
+            "id": "apple-hk-1558608760",
+            "title": "『Dr. Stone』 (Original Soundtrack 3)",
+            "type": "soundtrack",
+            "artistDisplayName": "加藤達也・堤博明・YUKI KANESAKA",
+            "date": {
+              "value": "2021-03-26",
+              "precision": "day"
+            },
+            "region": "HK",
+            "edition": "香港區數位版",
+            "tracks": [
+              {
+                "title": "One Small Step -memories-",
+                "position": 8,
+                "recordingId": "dr-stone-stone-wars-in-1-song-memories",
+                "disc": 1
+              }
+            ],
+            "label": "TOHO animation RECORDS"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・One Small Step",
+            "url": "https://music.apple.com/hk/song/1490402493",
+            "linkType": "direct_track",
+            "region": "HK",
+            "releaseId": "apple-hk-1490402300",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-stone-wars-in-1-song-ost2"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・One Small Step EP24 Mix",
+            "url": "https://music.apple.com/hk/song/1490404135",
+            "linkType": "direct_track",
+            "region": "HK",
+            "releaseId": "apple-hk-1490402300",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-stone-wars-in-1-song-ep24-mix"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・One Small Step -Memories-",
+            "url": "https://music.apple.com/hk/song/1558608783",
+            "linkType": "direct_track",
+            "region": "HK",
+            "releaseId": "apple-hk-1558608760",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-stone-wars-in-1-song-memories"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・One Small Step",
+            "url": "https://music.apple.com/jp/song/1490402493",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-stone-wars-in-1-song-ost2"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・One Small Step EP24 Mix",
+            "url": "https://music.apple.com/jp/song/1490404135",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-stone-wars-in-1-song-ep24-mix"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・One Small Step -memories-",
+            "url": "https://music.apple.com/jp/song/1558608783",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-stone-wars-in-1-song-memories"
+          }
+        ]
+      },
+      {
+        "id": "dr-stone-in-2",
+        "songId": "dr-stone-in-2-song",
+        "type": "IN",
+        "sequence": 2,
+        "titleJa": "Trash is a Treasure",
+        "artistDisplayName": "リリアン・ワインバーグ（Song Performed by Laura Pitt-Pulford）",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+            "label": "動畫官方：原聲帶2收錄曲、演唱名義及 EP24 Mix",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1490402311",
+            "label": "Apple Music 香港曲目「Trash is a Treasure」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1490402311",
+            "label": "Apple Music 日本曲目「Trash is a Treasure」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1490402300",
+            "label": "Apple Music 香港發行「TVアニメ「Dr.STONE」オリジナルサウンドトラック2」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-in-2-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-in-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "dr-stone-in-2-song-ost2",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490402311",
+              "https://music.apple.com/jp/song/1490402311",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1490402300",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1490402300",
+              "https://music.apple.com/hk/song/1490402311"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1490402311",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490402311"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1490402311",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1490402311"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第17話插曲",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "Laura Pitt-Pulford"
+          },
+          {
+            "role": "lyrics",
+            "name": "YUKI KANESAKA"
+          },
+          {
+            "role": "composition",
+            "name": "YUKI KANESAKA"
+          },
+          {
+            "role": "arrangement",
+            "name": "YUKI KANESAKA"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "dr-stone-in-2-song-ost2",
+            "title": "Trash is a Treasure",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1490402300",
+            "title": "TVアニメ「Dr.STONE」オリジナルサウンドトラック2",
+            "type": "soundtrack",
+            "artistDisplayName": "加藤達也・堤博明・YUKI KANESAKA",
+            "region": "HK",
+            "edition": "香港區數位版",
+            "date": {
+              "value": "2019-12-14",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Trash is a Treasure",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "dr-stone-in-2-song-ost2"
+              }
+            ],
+            "label": "TOHO animation RECORDS"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Trash is a Treasure",
+            "url": "https://music.apple.com/hk/song/1490402311",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-in-2-song-ost2",
+            "releaseId": "apple-hk-1490402300"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Trash is a Treasure",
+            "url": "https://music.apple.com/jp/song/1490402311",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-in-2-song-ost2"
+          }
+        ]
+      },
+      {
+        "id": "dr-stone-in-3",
+        "songId": "dr-stone-in-3-song",
+        "type": "IN",
+        "sequence": 3,
+        "titleJa": "Won't give up",
+        "artistDisplayName": "リリアン・ワインバーグ（Song Performed by Laura Pitt-Pulford）",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+            "label": "動畫官方：原聲帶2收錄曲、演唱名義及 EP24 Mix",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1490402484",
+            "label": "Apple Music 香港曲目「Won't Give Up」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1490402484",
+            "label": "Apple Music 日本曲目「Won't Give Up」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1490402300",
+            "label": "Apple Music 香港發行「TVアニメ「Dr.STONE」オリジナルサウンドトラック2」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-in-3-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-in-3",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "dr-stone-in-3-song-ost2",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490402484",
+              "https://music.apple.com/jp/song/1490402484",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1490402300",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1490402300",
+              "https://music.apple.com/hk/song/1490402484"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1490402484",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490402484"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1490402484",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1490402484"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第17話插曲",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "Laura Pitt-Pulford"
+          },
+          {
+            "role": "lyrics",
+            "name": "Kanata Okajima"
+          },
+          {
+            "role": "lyrics",
+            "name": "JAKAZ"
+          },
+          {
+            "role": "composition",
+            "name": "加藤達也"
+          },
+          {
+            "role": "arrangement",
+            "name": "加藤達也"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "dr-stone-in-3-song-ost2",
+            "title": "Won't Give Up",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1490402300",
+            "title": "TVアニメ「Dr.STONE」オリジナルサウンドトラック2",
+            "type": "soundtrack",
+            "artistDisplayName": "加藤達也・堤博明・YUKI KANESAKA",
+            "region": "HK",
+            "edition": "香港區數位版",
+            "date": {
+              "value": "2019-12-14",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Won't Give Up",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "dr-stone-in-3-song-ost2"
+              }
+            ],
+            "label": "TOHO animation RECORDS"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Won't Give Up",
+            "url": "https://music.apple.com/hk/song/1490402484",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-in-3-song-ost2",
+            "releaseId": "apple-hk-1490402300"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Won't Give Up",
+            "url": "https://music.apple.com/jp/song/1490402484",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-in-3-song-ost2"
+          }
+        ]
+      },
+      {
+        "id": "dr-stone-in-4",
+        "songId": "dr-stone-in-4-song",
+        "type": "IN",
+        "sequence": 4,
+        "titleJa": "カンデンマンガン（Kung Dang Manganese）",
+        "artistDisplayName": "あさぎりゲン（CV：河西健吾）",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+            "label": "動畫官方：原聲帶2收錄曲、演唱名義及 EP24 Mix",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://times.abema.tv/articles/-/7032206?page=1",
+            "label": "ABEMA TIMES：第23話錳電池之歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1490404084",
+            "label": "Apple Music 香港曲目「カンデンマンガン(Kung Dang Manganese)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1490404084",
+            "label": "Apple Music 日本曲目「カンデンマンガン(Kung Dang Manganese)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1490402300",
+            "label": "Apple Music 香港發行「TVアニメ「Dr.STONE」オリジナルサウンドトラック2」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-in-4-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://times.abema.tv/articles/-/7032206?page=1"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-in-4",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://times.abema.tv/articles/-/7032206?page=1"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "dr-stone-in-4-song-ost2",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490404084",
+              "https://music.apple.com/jp/song/1490404084",
+              "https://dr-stone.jp/music/soundtrack/soundtrack2/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1490402300",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1490402300",
+              "https://music.apple.com/hk/song/1490404084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1490404084",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1490404084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1490404084",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1490404084"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第23話插曲",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "河西健吾"
+          },
+          {
+            "role": "lyrics",
+            "name": "YUKI KANESAKA"
+          },
+          {
+            "role": "lyrics",
+            "name": "稲垣理一郎"
+          },
+          {
+            "role": "composition",
+            "name": "YUKI KANESAKA"
+          },
+          {
+            "role": "arrangement",
+            "name": "YUKI KANESAKA"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "dr-stone-in-4-song-ost2",
+            "title": "カンデンマンガン(Kung Dang Manganese)",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1490402300",
+            "title": "TVアニメ「Dr.STONE」オリジナルサウンドトラック2",
+            "type": "soundtrack",
+            "artistDisplayName": "加藤達也・堤博明・YUKI KANESAKA",
+            "region": "HK",
+            "edition": "香港區數位版",
+            "date": {
+              "value": "2019-12-14",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "カンデンマンガン(Kung Dang Manganese)",
+                "disc": 1,
+                "position": 56,
+                "recordingId": "dr-stone-in-4-song-ost2"
+              }
+            ],
+            "label": "TOHO animation RECORDS"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・カンデンマンガン(Kung Dang Manganese)",
+            "url": "https://music.apple.com/hk/song/1490404084",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-in-4-song-ost2",
+            "releaseId": "apple-hk-1490402300"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・カンデンマンガン(Kung Dang Manganese)",
+            "url": "https://music.apple.com/jp/song/1490404084",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "dr-stone-in-4-song-ost2"
+          }
+        ]
+      },
+      {
+        "titleJa": "Good Morning World!",
+        "artistDisplayName": "BURNOUT SYNDROMES",
+        "songId": "dr-stone-op-1-song",
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "BURNOUT SYNDROMES"
+          },
+          {
+            "role": "lyrics",
+            "name": "熊谷和海"
+          },
+          {
+            "role": "composition",
+            "name": "熊谷和海"
+          },
+          {
+            "role": "arrangement",
+            "name": "いしわたり淳治"
+          },
+          {
+            "role": "arrangement",
+            "name": "熊谷和海"
+          }
+        ],
+        "sourceMode": "explicit",
+        "id": "dr-stone-in-5",
+        "type": "IN",
+        "sequence": 5,
+        "sources": [
+          {
+            "url": "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+            "label": "TMS：第1期日本電視播期、逐曲使用話數、角色演唱及創作名單",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/music/1st/1c-op/",
+            "label": "動畫官方：第1期前半片頭曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5361/subtitle",
+            "label": "しょぼいカレンダー：第1話片頭映像位置、第23話插曲及前後半用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.mau2.com/anime/drstone/ep/23",
+            "label": "アニメ声優情報：第23話插曲與演出",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://burnoutsyndromes.com/news/detail/365",
+            "label": "BURNOUT SYNDROMES：2019年單曲三版完整曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://dr-stone.jp/news/636/",
+            "label": "動畫官方：前半片頭曲 CD 及動畫盤",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://burnoutsyndromes.com/news/detail/1192",
+            "label": "BURNOUT SYNDROMES：ROCKET 兩版 CD 第3軌原曲與第4軌新版分列",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1538136295",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1538136295",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1745487202",
+            "label": "Apple Music 香港曲目「Good Morning World! (Live at Namba Hatch, 2020)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1745487202",
+            "label": "Apple Music 日本曲目「Good Morning World! (Live at Namba Hatch, 2020)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1538136283",
+            "label": "Apple Music 香港發行「Good Morning World! - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1571636010",
+            "label": "Apple Music 香港發行「TOKYO」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1571636015",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1677340371",
+            "label": "Apple Music 香港發行「The WORLD is Mine」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1677341084",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1538137361",
+            "label": "Apple Music 香港發行「BURNOUT SYNDROMEZ」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1538137366",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1745486776",
+            "label": "Apple Music 香港發行「THIS IS BURNOUT SYNDROMES-Live in JAPAN-」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1896399170",
+            "label": "Apple Music 香港發行「ROCKET - EP」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6767143828",
+            "label": "Apple Music 香港曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1571636015",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1677341084",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1538137366",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6767143828",
+            "label": "Apple Music 日本曲目「Good Morning World!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "dr-stone-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/1st/1c-op/",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://www.mau2.com/anime/drstone/ep/23"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "dr-stone-in-5",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://dr-stone.jp/music/1st/1c-op/",
+              "https://cal.syoboi.jp/tid/5361/subtitle",
+              "https://www.mau2.com/anime/drstone/ep/23"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.tms-e.co.jp/alltitles/2010s/762101.html",
+              "https://cal.syoboi.jp/tid/5361/subtitle"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-instrumental",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-anime-size",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-karaoke",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-anime-size-karaoke",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "good-morning-world-escl-5270",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "good-morning-world-escl-5272",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "good-morning-world-escl-5273",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/365",
+              "https://dr-stone.jp/news/636/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "dr-stone-science-future-part-3-ed-1-escl-6245",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/1192"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "dr-stone-science-future-part-3-ed-1-escl-6246-6248",
+            "fields": [
+              "title",
+              "type",
+              "date",
+              "artist",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://burnoutsyndromes.com/news/detail/1192"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-single",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1538136295",
+              "https://music.apple.com/jp/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "good-morning-world-live-japan",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1745487202",
+              "https://music.apple.com/jp/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1538136283",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1538136283",
+              "https://music.apple.com/hk/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1571636010",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1571636010",
+              "https://music.apple.com/hk/song/1571636015"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1677340371",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1677340371",
+              "https://music.apple.com/hk/song/1677341084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1538137361",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1538137361",
+              "https://music.apple.com/hk/song/1538137366"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1745486776",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1745486776",
+              "https://music.apple.com/hk/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1896399170",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1896399170",
+              "https://music.apple.com/hk/song/6767143828"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1538136295",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1571636015",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1571636015"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1677341084",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1677341084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1538137366",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1538137366"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1745487202",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6767143828",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6767143828"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1538136295",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1538136295"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1571636015",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1571636015"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1677341084",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1677341084"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1538137366",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1538137366"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1745487202",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1745487202"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6767143828",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6767143828"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第23話插曲（前半片頭曲）",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "recordings": [
+          {
+            "id": "good-morning-world-instrumental",
+            "title": "Good Morning World! (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "good-morning-world-anime-size",
+            "title": "Good Morning World! (Anime Size)",
+            "kind": "vocal",
+            "format": "tv"
+          },
+          {
+            "id": "good-morning-world-karaoke",
+            "title": "Good Morning World! (KARAOKE)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "good-morning-world-anime-size-karaoke",
+            "title": "Good Morning World! (Anime Size KARAOKE)",
+            "kind": "instrumental",
+            "format": "tv"
+          },
+          {
+            "id": "good-morning-world-single",
+            "title": "Good Morning World!",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "good-morning-world-live-japan",
+            "title": "Good Morning World! (Live at Namba Hatch, 2020)",
+            "kind": "live",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "good-morning-world-escl-5270",
+            "title": "Good Morning World!",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-5270〜5271",
+            "edition": "初回生産限定盤（CD＋DVD）",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1
+              },
+              {
+                "title": "Good Morning World! (Instrumental)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "good-morning-world-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "good-morning-world-escl-5272",
+            "title": "Good Morning World!",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-5272",
+            "edition": "通常盤（CD）",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "good-morning-world-escl-5273",
+            "title": "Good Morning World!",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-5273〜5274",
+            "edition": "Dr.STONE 盤（期間生産限定盤 CD＋DVD）",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1
+              },
+              {
+                "title": "Good Morning World! (Anime Size)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "good-morning-world-anime-size"
+              },
+              {
+                "title": "Good Morning World! (KARAOKE)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "good-morning-world-karaoke"
+              },
+              {
+                "title": "Good Morning World! (Anime Size KARAOKE)",
+                "disc": 1,
+                "position": 5,
+                "recordingId": "good-morning-world-anime-size-karaoke"
+              }
+            ]
+          },
+          {
+            "id": "dr-stone-science-future-part-3-ed-1-escl-6245",
+            "title": "ROCKET",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2026-05-20",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-6245",
+            "edition": "初回生産限定盤",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 3
+              }
+            ]
+          },
+          {
+            "id": "dr-stone-science-future-part-3-ed-1-escl-6246-6248",
+            "title": "ROCKET",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "type": "single",
+            "date": {
+              "value": "2026-05-20",
+              "precision": "day"
+            },
+            "catalogNumber": "ESCL-6246〜6248",
+            "edition": "期間生産限定盤",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 3
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1538136283",
+            "title": "Good Morning World! - Single",
+            "type": "single",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2019-08-21",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "good-morning-world-single"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1571636010",
+            "title": "TOKYO",
+            "type": "album",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2021-06-23",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 2
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1677340371",
+            "title": "The WORLD is Mine",
+            "type": "compilation",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2023-03-29",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 13
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1538137361",
+            "title": "BURNOUT SYNDROMEZ",
+            "type": "compilation",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2020-03-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 5
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1745486776",
+            "title": "THIS IS BURNOUT SYNDROMES-Live in JAPAN-",
+            "type": "album",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2021-03-03",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World! (Live at Namba Hatch, 2020)",
+                "disc": 1,
+                "position": 13,
+                "recordingId": "good-morning-world-live-japan"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1896399170",
+            "title": "ROCKET - EP",
+            "type": "ep",
+            "artistDisplayName": "BURNOUT SYNDROMES",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-05-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Good Morning World!",
+                "disc": 1,
+                "position": 3
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（Good Morning World! - Single）",
+            "url": "https://music.apple.com/hk/song/1538136295",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-single",
+            "releaseId": "apple-hk-1538136283"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（TOKYO）",
+            "url": "https://music.apple.com/hk/song/1571636015",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1571636010"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（The WORLD is Mine）",
+            "url": "https://music.apple.com/hk/song/1677341084",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1677340371"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（BURNOUT SYNDROMEZ）",
+            "url": "https://music.apple.com/hk/song/1538137366",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1538137361"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World! (Live at Namba Hatch, 2020)",
+            "url": "https://music.apple.com/hk/song/1745487202",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-live-japan",
+            "releaseId": "apple-hk-1745486776"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Good Morning World!（ROCKET - EP）",
+            "url": "https://music.apple.com/hk/song/6767143828",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-1896399170"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（Good Morning World! - Single）",
+            "url": "https://music.apple.com/jp/song/1538136295",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-single"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（TOKYO）",
+            "url": "https://music.apple.com/jp/song/1571636015",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（The WORLD is Mine）",
+            "url": "https://music.apple.com/jp/song/1677341084",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（BURNOUT SYNDROMEZ）",
+            "url": "https://music.apple.com/jp/song/1538137366",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World! (Live at Namba Hatch, 2020)",
+            "url": "https://music.apple.com/jp/song/1745487202",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "good-morning-world-live-japan"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Good Morning World!（ROCKET - EP）",
+            "url": "https://music.apple.com/jp/song/6767143828",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          }
+        ]
       }
     ],
 "broadcastLabel": "2019年日本TV第1期，TOKYO MX週五22:00–22:30為完整常規30分鐘節目時段，非淨片長；前、後半用曲分列於2019夏與秋，後期版本另計。",
@@ -4211,110 +8892,112 @@ metadataVerifiedAt: "2026-09-07",
     ]
   },
   {
-    anilistId: 107068,
-    slug: "karakai-jouzu-no-takagi-san-2",
-    startDate: "2019-07-07",
-    titleJa: "からかい上手の高木さん②",
-    titleZhHant: "擅長捉弄人的高木同學 第二季",
-    titleRomaji: "Karakai Jouzu no Takagi-san 2",
-    officialSiteUrl: "https://takagi3.me/2nd/",
-    animeThemesUrl: "https://animethemes.moe/anime/karakai_jouzu_no_takagi_san_2",
-    identifierSource: {
-      label: "AnimeThemes：作品識別交叉連結",
-      url: "https://api.animethemes.moe/anime/karakai_jouzu_no_takagi_san_2?include=resources",
-      language: "en"
+    "anilistId": 107068,
+    "slug": "karakai-jouzu-no-takagi-san-2",
+    "startDate": "2019-07-07",
+    "titleJa": "からかい上手の高木さん②",
+    "titleZhHant": "擅長捉弄人的高木同學 第二季",
+    "titleRomaji": "Karakai Jouzu no Takagi-san 2",
+    "officialSiteUrl": "https://takagi3.me/2nd/",
+    "animeThemesUrl": "https://animethemes.moe/anime/karakai_jouzu_no_takagi_san_2",
+    "identifierSource": {
+      "label": "AnimeThemes：作品識別交叉連結",
+      "url": "https://api.animethemes.moe/anime/karakai_jouzu_no_takagi_san_2?include=resources",
+      "language": "en"
     },
-    broadcastTimeJst: "23:30",
-    themes: [
+    "broadcastTimeJst": "23:30",
+    "broadcastLabel": "シンエイ動画動畫製作、からかい上手の高木さん2製作委員会製作。TOKYO MX 2019-07-07（日）23:30 首播，9/22 同時段播第 12 話。Netflix 日本版於 7/7 另行開始配信。",
+    "metadataVerifiedAt": "2026-12-27",
+    "metadataSources": [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "ゼロセンチメートル",
-        artistDisplayName: "大原ゆい子",
-        releaseDate: "2019-07-17",
-        credits: [
-          {
-            name: "大原ゆい子",
-            role: "vocals"
-          },
-          {
-            name: "大原ゆい子",
-            role: "lyrics"
-          },
-          {
-            name: "大原ゆい子",
-            role: "composition"
-          },
-          {
-            name: "吉田穣",
-            role: "arrangement"
-          }
-        ]
+        "label": "動畫官方網站：作品與播出資料",
+        "url": "https://takagi3.me/2nd/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-07"
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "奏（かなで）",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "label": "AnimeThemes：作品識別交叉連結",
+        "url": "https://api.animethemes.moe/anime/karakai_jouzu_no_takagi_san_2?include=resources",
+        "language": "en",
+        "role": "identifier",
+        "verifiedAt": "2026-09-07"
       },
       {
-        type: "ED",
-        sequence: 2,
-        titleJa: "粉雪",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "label": "繁體中文季度列表交叉對照",
+        "url": "https://youranimes.tw/bangumi/201907",
+        "language": "zh-Hant",
+        "role": "localized_cross_check",
+        "verifiedAt": "2026-09-07"
       },
       {
-        type: "ED",
-        sequence: 3,
-        titleJa: "キセキ",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "label": "AnimeThemes：OP／ED 曲目交叉核對",
+        "url": "https://animethemes.moe/anime/karakai_jouzu_no_takagi_san_2",
+        "language": "en",
+        "role": "theme_cross_check",
+        "verifiedAt": "2026-09-07"
       },
       {
-        type: "ED",
-        sequence: 4,
-        titleJa: "ありがとう",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "label": "季度首播公開來源",
+        "url": "https://acgsecrets.hk/bangumi/201907/",
+        "language": "zh-Hant",
+        "role": "broadcast_cross_check",
+        "verifiedAt": "2026-09-07"
       },
       {
-        type: "ED",
-        sequence: 5,
-        titleJa: "STARS",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "label": "季度首播公開來源",
+        "url": "https://www.kansou.me/archive/2019_summer.html",
+        "language": "ja",
+        "role": "broadcast_cross_check",
+        "verifiedAt": "2026-09-07"
       },
       {
-        type: "ED",
-        sequence: 6,
-        titleJa: "あなたに",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html",
+        "label": "TMS｜日本製作、主題曲與原播期間",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-27"
       },
       {
-        type: "ED",
-        sequence: 7,
-        titleJa: "言わないけどね。",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "url": "https://www.youtube.com/watch?v=tRUdfiUQkx4",
+        "label": "TOHO｜節目原播、配信與片頭公告",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-27"
       },
       {
-        type: "ED",
-        sequence: 8,
-        titleJa: "やさしい気持ち",
-        artistDisplayName: "高木さん（CV：高橋李依）",
-        releaseDate: "2019-09-25",
-        versionLabel: "高木さん（CV：高橋李依）翻唱版"
+        "url": "https://cal.syoboi.jp/tid/5347/time",
+        "label": "しょぼいカレンダー｜TOKYO MX 逐話時段",
+        "role": "broadcast_cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.allcinema.net/cinema/366822",
+        "label": "allcinema｜原播日期及時段",
+        "role": "broadcast_cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-27"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1559358629",
+        "label": "アニメイトタイムズ｜日本播出及作品演員",
+        "role": "broadcast_cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-27"
       }
+    ],
+    "themes": [
+      {"id": "karakai-jouzu-no-takagi-san-2-op-1", "type": "OP", "sequence": 1, "titleJa": "ゼロセンチメートル", "artistDisplayName": "大原ゆい子", "songId": "karakai-jouzu-no-takagi-san-2-op-1-song", "seasonIds": ["2019-summer"], "usageLabel": "日本原播季片頭曲，第 12 話〈夏祭り〉亦列此曲。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00912/", "label": "TOHO｜片頭動畫盤原始曲序和詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.cdjapan.co.jp/product/THCS-60245", "label": "CDJapan｜片頭藝人盤曲序及品番", "role": "cross_check", "language": "en", "verifiedAt": "2026-12-27"}, {"url": "https://www.billboard-japan.com/goods/detail/617817", "label": "Billboard Japan｜片頭動畫盤品番及曲序", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.tvguide.or.jp/db/anime/takagi3/season2/episode12/", "label": "TVガイドWeb｜第12話片頭對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜片頭及分話片尾交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=tRUdfiUQkx4", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットOP「ゼロセンチメートル」／大原ゆい子", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=ke7de6mo6VE", "label": "大原ゆい子「ゼロセンチメートル」ミュージックビデオ／「からかい上手の高木さん２」オープニングテーマ", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1470387627", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1470387628", "label": "Apple Music｜香港｜ゼロセンチメートル", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1470387633", "label": "Apple Music｜香港｜ゼロセンチメートル -Instrumental-", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1470387478", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1470387479", "label": "Apple Music｜香港｜ゼロセンチメートル", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1470387484", "label": "Apple Music｜香港｜ゼロセンチメートル - Instrumental", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1470386177", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1470386184", "label": "Apple Music｜香港｜ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」)", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1470387627", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1470387628", "label": "Apple Music｜日本｜ゼロセンチメートル", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1470387633", "label": "Apple Music｜日本｜ゼロセンチメートル -Instrumental-", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1470387478", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1470387479", "label": "Apple Music｜日本｜ゼロセンチメートル", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1470387484", "label": "Apple Music｜日本｜ゼロセンチメートル - Instrumental", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1470386177", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1470386184", "label": "Apple Music｜日本｜ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」)", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-op-1-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-op-1"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://www.tms-e.co.jp/alltitles/2010s/748102.html"], "verifiedAt": "2026-12-27"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=tRUdfiUQkx4"], "verifiedAt": "2026-12-27", "targetId": "tRUdfiUQkx4"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=ke7de6mo6VE"], "verifiedAt": "2026-12-27", "targetId": "ke7de6mo6VE"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=tRUdfiUQkx4", "https://www.tvguide.or.jp/db/anime/takagi3/season2/episode12/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-op-1"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://www.youtube.com/watch?v=ke7de6mo6VE"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio"}, {"target": "recording", "fields": ["title", "kind"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://www.cdjapan.co.jp/product/THCS-60245"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://www.youtube.com/watch?v=ke7de6mo6VE"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-op-1-song-tv"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://www.youtube.com/watch?v=ke7de6mo6VE", "https://www.cdjapan.co.jp/product/THCS-60245"], "verifiedAt": "2026-12-27", "targetId": "thcs-60245"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://www.billboard-japan.com/goods/detail/617817"], "verifiedAt": "2026-12-27", "targetId": "thcs-60246"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1470387627"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1470387628", "https://music.apple.com/hk/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1470387628"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1470387633", "https://music.apple.com/hk/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1470387633"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1470387478"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1470387478"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1470387479", "https://music.apple.com/hk/album/1470387478"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1470387479"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1470387484", "https://music.apple.com/hk/album/1470387478"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1470387484"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1470386177"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1470386177"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1470386184", "https://music.apple.com/hk/album/1470386177"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1470386184"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1470387627"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1470387628", "https://music.apple.com/jp/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1470387628"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1470387633", "https://music.apple.com/jp/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1470387633"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1470387478"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1470387478"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1470387479", "https://music.apple.com/jp/album/1470387478"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1470387479"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1470387484", "https://music.apple.com/jp/album/1470387478"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1470387484"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1470386177"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1470386177"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1470386184", "https://music.apple.com/jp/album/1470386177"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1470386184"}], "recordings": [{"id": "karakai-jouzu-no-takagi-san-2-op-1-song-studio", "title": "ゼロセンチメートル", "kind": "vocal", "format": "full"}, {"id": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental", "title": "ゼロセンチメートル（Instrumental）", "kind": "instrumental", "format": "unknown"}, {"id": "karakai-jouzu-no-takagi-san-2-op-1-song-tv", "title": "ゼロセンチメートル（TV size）", "kind": "vocal", "format": "tv"}], "releases": [{"id": "thcs-60245", "title": "ゼロセンチメートル（アーティスト盤）", "type": "single", "artistDisplayName": "大原ゆい子", "date": {"value": "2019-07-17", "precision": "day"}, "region": "JP", "edition": "アーティスト盤 CD", "tracks": [{"title": "ゼロセンチメートル", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio"}, {"title": "ゼロセンチメートル（Instrumental）", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental"}], "catalogNumber": "THCS-60245"}, {"id": "thcs-60246", "title": "ゼロセンチメートル（アニメ盤）", "type": "single", "artistDisplayName": "大原ゆい子", "date": {"value": "2019-07-17", "precision": "day"}, "region": "JP", "edition": "アニメ盤 CD", "tracks": [{"title": "ゼロセンチメートル", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio"}, {"title": "ゼロセンチメートル（Instrumental）", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental"}], "catalogNumber": "THCS-60246"}, {"id": "apple-hk-1470387627", "title": "ゼロセンチメートル(アニメ盤) (TVアニメ「からかい上手の高木さん2」) - EP", "type": "ep", "artistDisplayName": "Yuiko Ohara", "date": {"value": "2019-07-17", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "ゼロセンチメートル", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio"}, {"title": "ゼロセンチメートル -Instrumental-", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental"}]}, {"id": "apple-hk-1470387478", "title": "ゼロセンチメートル(アーティスト盤) (TVアニメ「からかい上手の高木さん2」) - EP", "type": "ep", "artistDisplayName": "Yuiko Ohara", "date": {"value": "2019-07-17", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "ゼロセンチメートル", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio"}, {"title": "ゼロセンチメートル - Instrumental", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental"}]}, {"id": "apple-hk-1470386177", "title": "ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」) - Single", "type": "single", "artistDisplayName": "Yuiko Ohara", "date": {"value": "2019-07-08", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」)", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-tv"}]}, {"id": "apple-jp-1470387627", "title": "ゼロセンチメートル(アニメ盤) (TVアニメ「からかい上手の高木さん2」) - EP", "type": "ep", "artistDisplayName": "大原ゆい子", "date": {"value": "2019-07-17", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "ゼロセンチメートル", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio"}, {"title": "ゼロセンチメートル -Instrumental-", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental"}]}, {"id": "apple-jp-1470387478", "title": "ゼロセンチメートル(アーティスト盤) (TVアニメ「からかい上手の高木さん2」) - EP", "type": "ep", "artistDisplayName": "大原ゆい子", "date": {"value": "2019-07-17", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "ゼロセンチメートル", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio"}, {"title": "ゼロセンチメートル - Instrumental", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental"}]}, {"id": "apple-jp-1470386177", "title": "ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」) - Single", "type": "single", "artistDisplayName": "大原ゆい子", "date": {"value": "2019-07-08", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」)", "disc": 1, "position": 1, "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-tv"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1470387628", "label": "香港｜ゼロセンチメートル", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio", "releaseId": "apple-hk-1470387627"}, {"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1470387633", "label": "香港｜ゼロセンチメートル -Instrumental-", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental", "releaseId": "apple-hk-1470387627"}, {"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1470387479", "label": "香港｜ゼロセンチメートル", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio", "releaseId": "apple-hk-1470387478"}, {"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1470387484", "label": "香港｜ゼロセンチメートル - Instrumental", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental", "releaseId": "apple-hk-1470387478"}, {"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1470386184", "label": "香港｜ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」)", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-tv", "releaseId": "apple-hk-1470386177"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1470387628", "label": "日本｜ゼロセンチメートル", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio", "releaseId": "apple-jp-1470387627"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1470387633", "label": "日本｜ゼロセンチメートル -Instrumental-", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental", "releaseId": "apple-jp-1470387627"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1470387479", "label": "日本｜ゼロセンチメートル", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-studio", "releaseId": "apple-jp-1470387478"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1470387484", "label": "日本｜ゼロセンチメートル - Instrumental", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-instrumental", "releaseId": "apple-jp-1470387478"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1470386184", "label": "日本｜ゼロセンチメートル(TV size) (TVアニメ「からかい上手の高木さん2」)", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-op-1-song-tv", "releaseId": "apple-jp-1470386177"}], "releaseDate": "2019-07-17", "credits": [{"role": "vocals", "name": "大原ゆい子"}, {"role": "lyrics", "name": "大原ゆい子"}, {"role": "composition", "name": "大原ゆい子"}, {"role": "arrangement", "name": "吉田穣"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "商品 TV size、完整單曲與無字幕片頭分列。伴奏的確切長度版本及地區播放權限待核。", "resumeWhen": "取得發行方的伴奏長度說明、原播剪輯對照或地區播放及嵌入授權資料後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-1", "type": "ED", "sequence": 1, "titleJa": "奏（かなで）", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "isshuukan-friends-ed-1-song", "seasonIds": ["2019-summer"], "usageLabel": "第 1 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=JnfcxDO7Y4A", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「奏（かなで）」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131129", "label": "Apple Music｜香港｜奏(かなで)", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131129", "label": "Apple Music｜日本｜奏(かなで)", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "isshuukan-friends-ed-1-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-1"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=JnfcxDO7Y4A"], "verifiedAt": "2026-12-27", "targetId": "JnfcxDO7Y4A"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=JnfcxDO7Y4A", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-1"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "isshuukan-friends-ed-1-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131129", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131129"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131129", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131129"}], "recordings": [{"id": "isshuukan-friends-ed-1-song-takagi-season2-cover", "title": "奏（かなで）", "kind": "character", "format": "full"}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "奏（かなで）", "disc": 1, "position": 1, "recordingId": "isshuukan-friends-ed-1-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "奏(かなで)", "disc": 1, "position": 1, "recordingId": "isshuukan-friends-ed-1-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "奏(かなで)", "disc": 1, "position": 1, "recordingId": "isshuukan-friends-ed-1-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131129", "label": "香港｜奏(かなで)", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "isshuukan-friends-ed-1-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131129", "label": "日本｜奏(かなで)", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "isshuukan-friends-ed-1-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "大橋卓弥"}, {"role": "lyrics", "name": "常田真太郎"}, {"role": "composition", "name": "大橋卓弥"}, {"role": "composition", "name": "常田真太郎"}, {"role": "arrangement", "name": "久下真音"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-2", "type": "ED", "sequence": 2, "titleJa": "粉雪", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "karakai-jouzu-no-takagi-san-2-ed-2-song", "seasonIds": ["2019-summer"], "usageLabel": "第 2 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=GJPMqJf6fOo", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「粉雪」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131130", "label": "Apple Music｜香港｜粉雪", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131130", "label": "Apple Music｜日本｜粉雪", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-2-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-2"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=GJPMqJf6fOo"], "verifiedAt": "2026-12-27", "targetId": "GJPMqJf6fOo"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=GJPMqJf6fOo", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-2"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-2-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131130", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131130"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131130", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131130"}], "recordings": [{"id": "karakai-jouzu-no-takagi-san-2-ed-2-song-takagi-season2-cover", "title": "粉雪", "kind": "character", "format": "full"}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "粉雪", "disc": 1, "position": 2, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-2-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "粉雪", "disc": 1, "position": 2, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-2-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "粉雪", "disc": 1, "position": 2, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-2-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131130", "label": "香港｜粉雪", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-2-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131130", "label": "日本｜粉雪", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-2-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "藤巻亮太"}, {"role": "composition", "name": "藤巻亮太"}, {"role": "arrangement", "name": "久下真音"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-3", "type": "ED", "sequence": 3, "titleJa": "キセキ", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "karakai-jouzu-no-takagi-san-2-ed-3-song", "seasonIds": ["2019-summer"], "usageLabel": "第 3、4 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=ZhJWZuFZ5oc", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「キセキ」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131131", "label": "Apple Music｜香港｜キセキ", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131131", "label": "Apple Music｜日本｜キセキ", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-3-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-3"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=ZhJWZuFZ5oc"], "verifiedAt": "2026-12-27", "targetId": "ZhJWZuFZ5oc"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=ZhJWZuFZ5oc", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-3"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-3-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131131", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131131"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131131", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131131"}], "recordings": [{"id": "karakai-jouzu-no-takagi-san-2-ed-3-song-takagi-season2-cover", "title": "キセキ", "kind": "character", "format": "full"}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "キセキ", "disc": 1, "position": 3, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-3-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "キセキ", "disc": 1, "position": 3, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-3-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "キセキ", "disc": 1, "position": 3, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-3-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131131", "label": "香港｜キセキ", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-3-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131131", "label": "日本｜キセキ", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-3-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "GReeeeN"}, {"role": "composition", "name": "GReeeeN"}, {"role": "arrangement", "name": "久下真音"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-4", "type": "ED", "sequence": 4, "titleJa": "ありがとう", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "karakai-jouzu-no-takagi-san-2-ed-4-song", "seasonIds": ["2019-summer"], "usageLabel": "第 5、6 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=6nbC_2rBy60", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「ありがとう」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131132", "label": "Apple Music｜香港｜ありがとう", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131132", "label": "Apple Music｜日本｜ありがとう", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-4-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-4"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=6nbC_2rBy60"], "verifiedAt": "2026-12-27", "targetId": "6nbC_2rBy60"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=6nbC_2rBy60", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-4"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-4-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131132", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131132"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131132", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131132"}], "recordings": [{"id": "karakai-jouzu-no-takagi-san-2-ed-4-song-takagi-season2-cover", "title": "ありがとう", "kind": "character", "format": "full"}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "ありがとう", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-4-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "ありがとう", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-4-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "ありがとう", "disc": 1, "position": 4, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-4-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131132", "label": "香港｜ありがとう", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-4-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131132", "label": "日本｜ありがとう", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-4-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "水野良樹"}, {"role": "composition", "name": "水野良樹"}, {"role": "arrangement", "name": "久下真音"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-5", "type": "ED", "sequence": 5, "titleJa": "STARS", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "karakai-jouzu-no-takagi-san-2-ed-5-song", "seasonIds": ["2019-summer"], "usageLabel": "第 7 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=_b_BWG6fk08", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「ＳＴＡＲＳ」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131133", "label": "Apple Music｜香港｜STARS", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131133", "label": "Apple Music｜日本｜STARS", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-5-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-5"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=_b_BWG6fk08"], "verifiedAt": "2026-12-27", "targetId": "_b_BWG6fk08"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=_b_BWG6fk08", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-5"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-5-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131133", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131133"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131133", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131133"}], "recordings": [{"id": "karakai-jouzu-no-takagi-san-2-ed-5-song-takagi-season2-cover", "title": "STARS", "kind": "character", "format": "full"}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "STARS", "disc": 1, "position": 5, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-5-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "STARS", "disc": 1, "position": 5, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-5-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "STARS", "disc": 1, "position": 5, "recordingId": "karakai-jouzu-no-takagi-san-2-ed-5-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131133", "label": "香港｜STARS", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-5-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131133", "label": "日本｜STARS", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-ed-5-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "秋元康"}, {"role": "composition", "name": "川口大輔"}, {"role": "arrangement", "name": "久下真音"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-6", "type": "ED", "sequence": 6, "titleJa": "あなたに", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song", "seasonIds": ["2019-summer"], "usageLabel": "第 8、9 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=w6pnvtuwwoI", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「あなたに」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131135", "label": "Apple Music｜香港｜あなたに", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131135", "label": "Apple Music｜日本｜あなたに", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-6"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=w6pnvtuwwoI"], "verifiedAt": "2026-12-27", "targetId": "w6pnvtuwwoI"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=w6pnvtuwwoI", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-6"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131135", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131135"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131135", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131135"}], "recordings": [{"id": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song-takagi-season2-cover", "title": "あなたに", "kind": "character", "format": "full"}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "あなたに", "disc": 1, "position": 6, "recordingId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "あなたに", "disc": 1, "position": 6, "recordingId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "あなたに", "disc": 1, "position": 6, "recordingId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131135", "label": "香港｜あなたに", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131135", "label": "日本｜あなたに", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "okinawa-de-suki-ni-natta-ko-ga-hougen-sugite-tsura-sugiru-ed-2-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "上江洌清作"}, {"role": "composition", "name": "MONGOL800"}, {"role": "arrangement", "name": "久下真音"}], "followUp": [{"fields": ["arrangement"], "note": "商品頁只明列久下真音及「他」。", "resumeWhen": "發行方公開完整內頁或原播字幕顯示其餘編曲者後再核。", "checkedAt": "2026-12-27"}, {"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-7", "type": "ED", "sequence": 7, "titleJa": "言わないけどね。", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "karakai-jouzu-no-takagi-san-op-1-song", "seasonIds": ["2019-summer"], "usageLabel": "第 10、11 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.crunchyroll.com/zh-tw/news/latest/2019/4/30/watch-karakai-jozu-no-takagi-san-1st-season-op-songs-anime-version-mv", "label": "Crunchyroll｜第一季同曲片頭的大原ゆい子版", "role": "cross_check", "language": "en", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=-6Ia7DRtB-0", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「言わないけどね。」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131136", "label": "Apple Music｜香港｜言わないけどね。", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131136", "label": "Apple Music｜日本｜言わないけどね。", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-op-1-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-7"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=-6Ia7DRtB-0"], "verifiedAt": "2026-12-27", "targetId": "-6Ia7DRtB-0"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=-6Ia7DRtB-0", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-7"}, {"target": "recording", "fields": ["title", "kind", "format", "credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-op-1-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131136", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131136"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131136", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131136"}], "recordings": [{"id": "karakai-jouzu-no-takagi-san-op-1-song-takagi-season2-cover", "title": "言わないけどね。", "kind": "character", "format": "full", "credits": [{"role": "arrangement", "name": "吉田穣"}]}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "言わないけどね。", "disc": 1, "position": 7, "recordingId": "karakai-jouzu-no-takagi-san-op-1-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "言わないけどね。", "disc": 1, "position": 7, "recordingId": "karakai-jouzu-no-takagi-san-op-1-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "言わないけどね。", "disc": 1, "position": 7, "recordingId": "karakai-jouzu-no-takagi-san-op-1-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131136", "label": "香港｜言わないけどね。", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-op-1-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131136", "label": "日本｜言わないけどね。", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-op-1-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "大原ゆい子"}, {"role": "composition", "name": "大原ゆい子"}], "followUp": [{"fields": ["arrangement"], "note": "TOHO 商品頁及交叉資料的完整錄音署名為吉田穣。TMS 作品資料另列久下真音，原播片尾編曲署名待核。", "resumeWhen": "取得第 10、11 話掛字、製作方分話 cue sheet 或權利方修正頁後再核。", "checkedAt": "2026-12-27"}, {"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-ed-8", "type": "ED", "sequence": 8, "titleJa": "やさしい気持ち", "artistDisplayName": "高木さん（CV：高橋李依）", "songId": "tsuki-ga-kirei-in-2-song", "seasonIds": ["2019-summer"], "usageLabel": "第 12 話片尾，高木さん角色翻唱。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00983/", "label": "TOHO｜翻唱專輯實體曲序及詞曲編", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.oricon.co.jp/prof/616255/products/1331407/1/", "label": "ORICON｜翻唱專輯品番及發行日期", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜分話片尾與演出交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=1sQutrB-Aws", "label": "TVアニメ『からかい上手の高木さん２』ノンクレジットED「やさしい気持ち」／高木さん（CV：高橋李依）", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1479131127", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1479131141", "label": "Apple Music｜香港｜やさしい気持ち", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1479131127", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1479131141", "label": "Apple Music｜日本｜やさしい気持ち", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "tsuki-ga-kirei-in-2-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-8"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=1sQutrB-Aws"], "verifiedAt": "2026-12-27", "targetId": "1sQutrB-Aws"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.youtube.com/watch?v=1sQutrB-Aws", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-ed-8"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "tsuki-ga-kirei-in-2-song-takagi-season2-cover"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00983/", "https://www.oricon.co.jp/prof/616255/products/1331407/1/"], "verifiedAt": "2026-12-27", "targetId": "thca-60250"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1479131141", "https://music.apple.com/hk/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1479131141"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1479131127"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1479131141", "https://music.apple.com/jp/album/1479131127"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1479131141"}], "recordings": [{"id": "tsuki-ga-kirei-in-2-song-takagi-season2-cover", "title": "やさしい気持ち", "kind": "character", "format": "full"}], "releases": [{"id": "thca-60250", "title": "「からかい上手の高木さん2」Cover Song Collection", "type": "album", "artistDisplayName": "高木さん（CV：高橋李依）", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "日本 CD", "tracks": [{"title": "やさしい気持ち", "disc": 1, "position": 8, "recordingId": "tsuki-ga-kirei-in-2-song-takagi-season2-cover"}], "catalogNumber": "THCA-60250"}, {"id": "apple-hk-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "やさしい気持ち", "disc": 1, "position": 8, "recordingId": "tsuki-ga-kirei-in-2-song-takagi-season2-cover"}]}, {"id": "apple-jp-1479131127", "title": "からかい上手の高木さん2 Cover song collection", "type": "album", "artistDisplayName": "高木さん(CV:高橋李依)", "date": {"value": "2019-09-25", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "やさしい気持ち", "disc": 1, "position": 8, "recordingId": "tsuki-ga-kirei-in-2-song-takagi-season2-cover"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1479131141", "label": "香港｜やさしい気持ち", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "tsuki-ga-kirei-in-2-song-takagi-season2-cover", "releaseId": "apple-hk-1479131127"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1479131141", "label": "日本｜やさしい気持ち", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "tsuki-ga-kirei-in-2-song-takagi-season2-cover", "releaseId": "apple-jp-1479131127"}], "releaseDate": "2019-09-25", "versionLabel": "高木さん（CV：高橋李依）翻唱版", "credits": [{"role": "vocals", "name": "高橋李依"}, {"role": "lyrics", "name": "Chara"}, {"role": "composition", "name": "Chara"}, {"role": "arrangement", "name": "久下真音"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "另有完整角色翻唱及無字幕片尾。原播剪輯和完整錄音的對應待證。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]},
+      {"id": "karakai-jouzu-no-takagi-san-2-in-1", "type": "IN", "sequence": 1, "titleJa": "君と光", "artistDisplayName": "大原ゆい子", "songId": "karakai-jouzu-no-takagi-san-2-in-1-song", "seasonIds": ["2019-summer"], "usageLabel": "第 12 話〈夏祭り〉插曲。片尾另用「やさしい気持ち」。", "lastVerifiedAt": "2026-12-27", "sourceMode": "explicit", "sources": [{"url": "https://www.tms-e.co.jp/alltitles/2010s/748102.html", "label": "TMS｜製作署名、用曲及逐話片尾", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://cal.syoboi.jp/tid/5347/subtitle", "label": "しょぼいカレンダー｜日文逐話用曲對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://yuiko-ohara.com/news/190923/", "label": "大原ゆい子官網｜第12話插曲及只收於動畫盤的公告", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://tohoentertainmentonline.com/shop/g/gTASC00912/", "label": "TOHO｜動畫盤第3軌及第6軌", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.billboard-japan.com/goods/detail/617817", "label": "Billboard Japan｜動畫盤品番及曲序", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/", "label": "アニしま｜終話作中插曲與單曲交叉對照", "role": "cross_check", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://www.youtube.com/watch?v=Udm0ZdnZGs0", "label": "大原ゆい子「君と光」ミュージックビデオ からかい上手の高木さんver.", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/album/1470387627", "label": "Apple Music｜香港｜發行品曲序", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1470387632", "label": "Apple Music｜香港｜君と光", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/hk/song/1470387636", "label": "Apple Music｜香港｜君と光 -Instrumental-", "role": "first_party", "language": "zh-Hant", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/album/1470387627", "label": "Apple Music｜日本｜發行品曲序", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1470387632", "label": "Apple Music｜日本｜君と光", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}, {"url": "https://music.apple.com/jp/song/1470387636", "label": "Apple Music｜日本｜君と光 -Instrumental-", "role": "first_party", "language": "ja", "verifiedAt": "2026-12-27"}], "evidence": [{"target": "song", "fields": ["title", "artist"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-in-1-song"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://www.tms-e.co.jp/alltitles/2010s/748102.html", "https://cal.syoboi.jp/tid/5347/subtitle"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-in-1"}, {"target": "credits", "fields": ["credits"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://www.tms-e.co.jp/alltitles/2010s/748102.html"], "verifiedAt": "2026-12-27"}, {"target": "anime_use", "fields": ["usage"], "sourceUrls": ["https://yuiko-ohara.com/news/190923/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-in-1"}, {"target": "video", "fields": ["title", "type"], "sourceUrls": ["https://www.youtube.com/watch?v=Udm0ZdnZGs0"], "verifiedAt": "2026-12-27", "targetId": "Udm0ZdnZGs0"}, {"target": "recording", "fields": ["title", "kind", "format"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://anime-song-info.com/201907-summer-anime-takagi3-op-ed-song/"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-in-1-song-studio"}, {"target": "recording", "fields": ["title", "kind"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://www.billboard-japan.com/goods/detail/617817"], "verifiedAt": "2026-12-27", "targetId": "karakai-jouzu-no-takagi-san-2-in-1-song-instrumental"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist", "catalog_number"], "sourceUrls": ["https://tohoentertainmentonline.com/shop/g/gTASC00912/", "https://www.billboard-japan.com/goods/detail/617817"], "verifiedAt": "2026-12-27", "targetId": "thcs-60246"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/hk/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "apple-hk-1470387627"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1470387632", "https://music.apple.com/hk/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1470387632"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/hk/song/1470387636", "https://music.apple.com/hk/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/hk/song/1470387636"}, {"target": "release", "fields": ["title", "type", "artist", "date", "edition", "tracklist"], "sourceUrls": ["https://music.apple.com/jp/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "apple-jp-1470387627"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1470387632", "https://music.apple.com/jp/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1470387632"}, {"target": "link", "fields": ["url", "type"], "sourceUrls": ["https://music.apple.com/jp/song/1470387636", "https://music.apple.com/jp/album/1470387627"], "verifiedAt": "2026-12-27", "targetId": "https://music.apple.com/jp/song/1470387636"}], "recordings": [{"id": "karakai-jouzu-no-takagi-san-2-in-1-song-studio", "title": "君と光", "kind": "vocal", "format": "full"}, {"id": "karakai-jouzu-no-takagi-san-2-in-1-song-instrumental", "title": "君と光（Instrumental）", "kind": "instrumental", "format": "unknown"}], "releases": [{"id": "thcs-60246", "title": "ゼロセンチメートル（アニメ盤）", "type": "single", "artistDisplayName": "大原ゆい子", "date": {"value": "2019-07-17", "precision": "day"}, "region": "JP", "edition": "アニメ盤 CD", "tracks": [{"title": "君と光", "disc": 1, "position": 3, "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-studio"}, {"title": "君と光（Instrumental）", "disc": 1, "position": 6, "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-instrumental"}], "catalogNumber": "THCS-60246"}, {"id": "apple-hk-1470387627", "title": "ゼロセンチメートル(アニメ盤) (TVアニメ「からかい上手の高木さん2」) - EP", "type": "ep", "artistDisplayName": "Yuiko Ohara", "date": {"value": "2019-07-17", "precision": "day"}, "region": "HK", "edition": "Apple Music 數位版", "tracks": [{"title": "君と光", "disc": 1, "position": 3, "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-studio"}, {"title": "君と光 -Instrumental-", "disc": 1, "position": 6, "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-instrumental"}]}, {"id": "apple-jp-1470387627", "title": "ゼロセンチメートル(アニメ盤) (TVアニメ「からかい上手の高木さん2」) - EP", "type": "ep", "artistDisplayName": "大原ゆい子", "date": {"value": "2019-07-17", "precision": "day"}, "region": "JP", "edition": "Apple Music 數位版", "tracks": [{"title": "君と光", "disc": 1, "position": 3, "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-studio"}, {"title": "君と光 -Instrumental-", "disc": 1, "position": 6, "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-instrumental"}]}], "links": [{"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1470387632", "label": "香港｜君と光", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-studio", "releaseId": "apple-hk-1470387627"}, {"platform": "Apple Music", "url": "https://music.apple.com/hk/song/1470387636", "label": "香港｜君と光 -Instrumental-", "linkType": "direct_track", "region": "HK", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-instrumental", "releaseId": "apple-hk-1470387627"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1470387632", "label": "日本｜君と光", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-studio", "releaseId": "apple-jp-1470387627"}, {"platform": "Apple Music", "url": "https://music.apple.com/jp/song/1470387636", "label": "日本｜君と光 -Instrumental-", "linkType": "direct_track", "region": "JP", "availability": "unknown", "verifiedAt": "2026-12-27", "recordingId": "karakai-jouzu-no-takagi-san-2-in-1-song-instrumental", "releaseId": "apple-jp-1470387627"}], "releaseDate": "2019-07-17", "credits": [{"role": "vocals", "name": "大原ゆい子"}, {"role": "lyrics", "name": "大原ゆい子"}, {"role": "composition", "name": "大原ゆい子"}, {"role": "arrangement", "name": "MANYO"}], "followUp": [{"fields": ["platform_availability", "recording_format"], "note": "官方作品版 MV、單曲完整音源與劇中剪輯分列。", "resumeWhen": "取得權利方的原播剪輯對照、經授權正片掛字或地區實際播放及嵌入狀態後再核。", "checkedAt": "2026-12-27"}]}
     ]
   },
   {

@@ -7035,7 +7035,7 @@ export const showByRockSeason2: CuratedAnimeSeed = {
           "name": "藤本功一"
         }
       ],
-      "lastVerifiedAt": "2026-12-05",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7128,6 +7128,20 @@ export const showByRockSeason2: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://showbyrock-anime.com/music/352/",
+          "label": "動畫官網｜第一期 OST Plus 實體雙碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://animestyle.jp/news/2015/08/11/9255/",
+          "label": "WEBアニメスタイル｜第一期原聲帶與 TV 尺寸交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -7476,6 +7490,22 @@ export const showByRockSeason2: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-05",
           "targetId": "uW-U-Rj1mWI"
+        },
+        {
+          "target": "release",
+          "targetId": "pccg-01478",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://showbyrock-anime.com/music/352/",
+            "https://animestyle.jp/news/2015/08/11/9255/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -7764,6 +7794,27 @@ export const showByRockSeason2: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        },
+        {
+          "id": "pccg-01478",
+          "title": "TVアニメ「SHOW BY ROCK!!」OST Plus",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "2 CD",
+          "tracks": [
+            {
+              "title": "キミと☆Are You Ready?（第一期 TV edit）",
+              "disc": 1,
+              "position": 7,
+              "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv"
+            }
+          ],
+          "catalogNumber": "PCCG-01478",
+          "date": {
+            "value": "2015-07-22",
+            "precision": "day"
+          }
         }
       ],
       "followUp": [

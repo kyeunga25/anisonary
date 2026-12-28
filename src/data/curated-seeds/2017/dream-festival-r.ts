@@ -1796,14 +1796,14 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "Sunrise Music｜《Real Dream》發行曲序與詞曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/dorifesu-2",
           "label": "版面所列日本原音逐話主題、劇中曲及演出",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4726",
@@ -1831,7 +1831,7 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "BN Pictures｜第 11 話及演出",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=94",
@@ -1852,7 +1852,49 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "Sunrise Music｜第一期原聲帶錄音、創作者及演唱",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1512282189",
+          "label": "Apple Music 日本｜單曲碟 1 曲 2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=206",
+          "label": "SUNRISE Music｜DearDream 單曲 LACM-14534 曲1、2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1512292214",
+          "label": "Apple Music 日本｜Real Dream碟 1 曲 12",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://books.rakuten.co.jp/rb/14341664/",
+          "label": "樂天書店｜LACM-14534 日本實體曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1188995263",
+          "label": "Apple Music 日本｜第一期原聲帶碟 2 曲 16",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4726/time",
+          "label": "しょぼいカレンダー｜R 第 11 話改用第一期片尾",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1952,9 +1994,109 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "laca-9482-83"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1512282189",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=206"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1512282189"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1512292214",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=157"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1512292214"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=206",
+            "https://books.rakuten.co.jp/rb/14341664/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "lacm-14534"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1188995263",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1188995263"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/story/story_11.html",
+            "https://cal.syoboi.jp/tid/4726/time",
+            "https://www.mau2.com/anime/dorifesu-2",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=206"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-r-ed-5"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1512282189",
+          "label": "日本｜シンアイなる夢へ！（單曲，碟 1 曲 2）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-ed-5-song-original",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1512292214",
+          "label": "日本｜シンアイなる夢へ！（Real Dream，碟 1 曲 12）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-ed-5-song-original",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1188995263",
+          "label": "日本｜シンアイなる夢へ！（第一期原聲帶，碟 2 曲 16）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-ed-5-song-season-one-tv",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        }
+      ],
       "recordings": [
         {
           "id": "dream-festival-r-ed-5-song-original",
@@ -2011,6 +2153,38 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
             }
           ],
           "catalogNumber": "LACA-9482～9483"
+        },
+        {
+          "id": "lacm-14534",
+          "title": "PLEASURE FLAG／シンアイなる夢へ！",
+          "type": "single",
+          "artistDisplayName": "DearDream",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "シンアイなる夢へ！",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "dream-festival-r-ed-5-song-original"
+            }
+          ],
+          "catalogNumber": "LACM-14534",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "note": "第 11 話另用第一期片尾歌曲。日本發行另列全長版及第一期原聲帶 TV Size，R 第 11 話實際剪輯仍待核。",
+          "resumeWhen": "取得授權原播片尾音軌與版本資料後比對。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -5170,14 +5344,14 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "Sunrise Music｜《Real Dream》發行曲序與詞曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/dorifesu-2",
           "label": "版面所列日本原音逐話主題、劇中曲及演出",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4726",
@@ -5198,7 +5372,7 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "BN Pictures｜第 12 話及演出",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=94",
@@ -5213,6 +5387,34 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1512282186",
+          "label": "Apple Music 日本｜單曲碟 1 曲 1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.sunrise-music.co.jp/list/detail.php?id=206",
+          "label": "SUNRISE Music｜DearDream 單曲 LACM-14534 曲1、2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1512291647",
+          "label": "Apple Music 日本｜Real Dream碟 1 曲 2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://books.rakuten.co.jp/rb/14341664/",
+          "label": "樂天書店｜LACM-14534 日本實體曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5283,9 +5485,85 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "laca-15635"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1512282186",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=206"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1512282186"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1512291647",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=157"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1512291647"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sunrise-music.co.jp/list/detail.php?id=206",
+            "https://books.rakuten.co.jp/rb/14341664/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "lacm-14534"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/story/story_12.html",
+            "https://www.mau2.com/anime/dorifesu-2",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=206"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-r-in-11"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1512282186",
+          "label": "日本｜PLEASURE FLAG（單曲，碟 1 曲 1）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-in-11-song-original",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1512291647",
+          "label": "日本｜PLEASURE FLAG（Real Dream，碟 1 曲 2）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-in-11-song-original",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        }
+      ],
       "recordings": [
         {
           "id": "dream-festival-r-in-11-song-original",
@@ -5315,6 +5593,27 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
             }
           ],
           "catalogNumber": "LACA-15635"
+        },
+        {
+          "id": "lacm-14534",
+          "title": "PLEASURE FLAG／シンアイなる夢へ！",
+          "type": "single",
+          "artistDisplayName": "DearDream",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "PLEASURE FLAG",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "dream-festival-r-in-11-song-original"
+            }
+          ],
+          "catalogNumber": "LACM-14534",
+          "date": {
+            "value": "2016-09-28",
+            "precision": "day"
+          }
         }
       ]
     },
@@ -5359,14 +5658,14 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "Sunrise Music｜KUROFUNE 原單曲及錄音",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/dorifesu-2",
           "label": "版面所列日本原音逐話主題、劇中曲及演出",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4726",
@@ -5387,7 +5686,7 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "BN Pictures｜第 12 話及演出",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=94",
@@ -5409,6 +5708,13 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1512282344",
+          "label": "Apple Music 日本｜單曲碟 1 曲 1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5518,6 +5824,32 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "dream-festival-r-in-12-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1512282344",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=188"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1512282344"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/story/story_12.html",
+            "https://www.mau2.com/anime/dorifesu-2",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=188"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-r-in-12"
         }
       ],
       "links": [
@@ -5531,6 +5863,16 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04",
           "recordingId": "dream-festival-r-in-12-song-original",
           "releaseId": "apple-jp-1174167865"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1512282344",
+          "label": "日本｜ARRIVAL -KUROFUNE Sail Away-（單曲，碟 1 曲 1）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-in-12-song-original",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -5642,14 +5984,14 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "Sunrise Music｜第一期原聲帶錄音、創作者及演唱",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/dorifesu-2",
           "label": "版面所列日本原音逐話主題、劇中曲及演出",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4726",
@@ -5670,7 +6012,7 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "BN Pictures｜第 12 話及演出",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=94",
@@ -5685,6 +6027,13 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1188995265",
+          "label": "Apple Music 日本｜第一期原聲帶碟 2 曲 18",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5757,9 +6106,46 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "laca-9482-83"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1188995265",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1188995265"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/story/story_12.html",
+            "https://www.mau2.com/anime/dorifesu-2",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-r-in-13"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1188995265",
+          "label": "日本｜グローリーストーリー（第一期原聲帶，碟 2 曲 18）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-in-13-song-season-one-tv",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        }
+      ],
       "recordings": [
         {
           "id": "dream-festival-r-in-13-song-season-one-tv",
@@ -5839,14 +6225,14 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "Sunrise Music｜第一期原聲帶錄音、創作者及演唱",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/dorifesu-2",
           "label": "版面所列日本原音逐話主題、劇中曲及演出",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4726",
@@ -5867,7 +6253,7 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "BN Pictures｜第 12 話及演出",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=94",
@@ -5882,6 +6268,20 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1188995266",
+          "label": "Apple Music 日本｜奏、いつき與千弦 TV Size碟 2 曲 19",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1188995270",
+          "label": "Apple Music 日本｜奏與慎 TV Size碟 2 曲 20",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5968,9 +6368,69 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "dream-festival-r-in-14-song-kanade-shin-tv"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1188995266",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1188995266"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1188995270",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1188995270"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/story/story_12.html",
+            "https://www.mau2.com/anime/dorifesu-2",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-r-in-14"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1188995266",
+          "label": "日本｜2032（奏、いつき與千弦 TV Size，碟 2 曲 19）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-in-14-song-kanade-itsuki-chizuru-tv",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1188995270",
+          "label": "日本｜2032（奏與慎 TV Size，碟 2 曲 20）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-in-14-song-kanade-shin-tv",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        }
+      ],
       "recordings": [
         {
           "id": "dream-festival-r-in-14-song-kanade-itsuki-chizuru-tv",
@@ -6043,9 +6503,9 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "fields": [
             "recording_format"
           ],
-          "note": "首期已發行兩種 TV 歌唱版本。第二期官方第 12 話故事頁明示曲名。",
+          "note": "第一期原聲帶碟 2 曲 19 為奏、いつき、千弦三人版，曲 20 為奏、慎兩人版。R 第 12 話官網明載慎選了〈2032〉，實際播出採用哪組演唱與哪段錄音仍待核。",
           "resumeWhen": "比對第 12 話授權原片的歌唱聲部與兩種已發行 TV 錄音，確認實際版本。",
-          "checkedAt": "2026-12-04"
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -6090,14 +6550,14 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "Sunrise Music｜KUROFUNE 原單曲及錄音",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/dorifesu-2",
           "label": "版面所列日本原音逐話主題、劇中曲及演出",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4726",
@@ -6118,7 +6578,7 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "label": "BN Pictures｜第 12 話及演出",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=94",
@@ -6140,6 +6600,13 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1512282345",
+          "label": "Apple Music 日本｜單曲碟 1 曲 2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -6249,6 +6716,32 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "dream-festival-r-in-15-song-instrumental"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1512282345",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=188"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1512282345"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/story/story_12.html",
+            "https://www.mau2.com/anime/dorifesu-2",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=188"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-r-in-15"
         }
       ],
       "links": [
@@ -6262,6 +6755,16 @@ export const dreamFestivalR2017: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04",
           "recordingId": "dream-festival-r-in-15-song-original",
           "releaseId": "apple-jp-1174167865"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1512282345",
+          "label": "日本｜君はミ・アモール（單曲，碟 1 曲 2）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "dream-festival-r-in-15-song-original",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [

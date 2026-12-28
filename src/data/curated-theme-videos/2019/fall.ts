@@ -1,6 +1,9 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2019FallThemeVideos = {
+  "101227:ED:1": [{"youtubeVideoId":"XKfXPWatQC4","title":"ゲンザイ↑バンザイ↑｜avex 官方 MV","channelName":"avex pictures","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "101227:OP:1": [{"youtubeVideoId":"LIxxULJ92PY","title":"スマイルスキル＝スキスキル！｜avex 官方 MV","channelName":"avex pictures","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "110229:OP:1": [{"youtubeVideoId":"p6HWwmPJdi4","title":"Can now, Can now｜第二期片頭映像","channelName":"アニプレックス チャンネル","type":"other","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"Cd3nPXDRntA","title":"Can now, Can now｜MV YouTube Edit","channelName":"アニプレックス チャンネル","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "97634:IN:3": [{"youtubeVideoId": "KxTJAxy2hoI", "title": "【公式】ニャースのバラード（うた：ニャース）プロモーションムービー", "channelName": "ポケモン公式YouTubeチャンネル", "type": "pv", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
     "97634:OP:4": [
       {
@@ -12,18 +15,6 @@ export const curated2019FallThemeVideos = {
         "embeddable": false,
         "embedAvailability": "unknown",
         "recordingId": "pokemon-kimi-no-bouken-sun-moon-commercial"
-      }
-    ],
-    "97634:OP:5": [
-      {
-        "youtubeVideoId": "LEZCmwCdn2w",
-        "title": "Pokémon the Series: Sun & Moon—Ultra Legends: Opening Theme",
-        "channelName": "The Official Pokémon YouTube channel",
-        "type": "other",
-        "officialStatus": "official",
-        "embeddable": false,
-        "embedAvailability": "unknown",
-        "recordingId": "pokemon-the-challenge-of-life-en-tv-vocal"
       }
     ],
   "110810:ED:1": [
@@ -207,29 +198,6 @@ export const curated2019FallThemeVideos = {
       "title": "melt｜官方完整 MV",
       "channelName": "SennaRin Official YouTube Channel",
       "type": "full_music_video",
-      "officialStatus": "official",
-      "embeddable": false,
-      "embedAvailability": "unknown"
-    }
-  ],
-  "109616:OP:2": [
-    {
-      "youtubeVideoId": "GF6BXTluSIU",
-      "title": "無限の住人 武闘編｜唱片官方 Art Track",
-      "channelName": "人間椅子",
-      "type": "art_track",
-      "officialStatus": "official",
-      "embeddable": false,
-      "embedAvailability": "unknown",
-      "recordingId": "mugen-no-juunin-immortal-op-2-song-butouhen-digital-full"
-    }
-  ],
-  "109616:OP:1": [
-    {
-      "youtubeVideoId": "pOJvBzRKKuk",
-      "title": "SURVIVE OF VISION｜清春官方 MV",
-      "channelName": "清春",
-      "type": "music_video",
       "officialStatus": "official",
       "embeddable": false,
       "embedAvailability": "unknown"
@@ -1204,16 +1172,6 @@ export const curated2019FallThemeVideos = {
       embeddable: true,
     },
   ],
-  "108598:OP:1": [
-    {
-      youtubeVideoId: "l8lSVrxah8w",
-      title: "謎女「wit and love」",
-      type: "full_music_video",
-      channelName: "Warner Music Japan",
-      officialStatus: "official",
-      embeddable: true,
-    },
-  ],
   "108759:OP:1": [
     {
       youtubeVideoId: "bdqfcQE5zek",
@@ -1622,4 +1580,10 @@ export const curated2019FallThemeVideos = {
   "97634:OP:3": [{"youtubeVideoId": "a1DIT39DShs", "title": "ЯeaL「未来コネクション」Music Video", "channelName": "ЯeaL official YouTube channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "97634:ED:3": [{"youtubeVideoId": "EdhwS0FZNAw", "title": "ポルノグラフィティ「ブレス」Short Ver.", "channelName": "PORNOGRAFFITTI Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "97634:OP:2": [{"youtubeVideoId": "nCipEw9XDvw", "title": "めざせポケモンマスター -20th Anniversary Ballad ver.- (Instrumental)｜Sony Music 音源", "channelName": "松本梨香", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "pocket-monsters-mezase-poke-mon-master-op-1-song-20th-ballad-instrumental"}],
+  "104052:OP:1": [{"youtubeVideoId":"rwjb3mTRL_4","title":"中島 愛 - 水槽 (Full Ver.)","channelName":"FlyingDog","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "104052:ED:1": [{"youtubeVideoId":"i8t-F_mYfGE","title":"AIKI from bless4「籠の中の僕らは」Music Video","channelName":"FlyingDog","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "100246:OP:1": [{"youtubeVideoId":"bedyMVzqIgc","title":"小倉唯「Destiny」MUSIC VIDEO(Full ver.)","channelName":"小倉 唯 YouTube OFFICIAL CHANNEL","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "112153:ED:4": [{"youtubeVideoId":"ajjN7eAnyZE","title":"After the Rain〈1・2・3〉官方MV","channelName":"まふまふちゃんねる","type":"full_music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "112153:ED:6": [{"youtubeVideoId":"Iepb3R9kW3s","title":"【公式】サトシ＆ゴウ「１・２・３」テレビアニメ「ポケットモンスター」オープニングテーマ","channelName":"Sony Music (Japan)","type":"other","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "112153:IN:2": [{"youtubeVideoId":"ajjN7eAnyZE","title":"After the Rain〈1・2・3〉官方MV","channelName":"まふまふちゃんねる","type":"full_music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;

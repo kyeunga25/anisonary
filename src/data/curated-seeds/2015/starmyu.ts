@@ -2243,7 +2243,7 @@ export const anime21118: CuratedAnimeSeed = {
           "groupName": "team鳳"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2286,21 +2286,21 @@ export const anime21118: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜☆SHOW TIME All-Star☆｜☆☆永遠★STAGE☆☆",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1804614584",
           "label": "Apple Music｜日本｜☆SHOW TIME All-Star☆｜☆☆永遠★STAGE☆☆",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/tw/song/1804614584",
           "label": "Apple Music｜台灣｜☆SHOW TIME All-Star☆｜☆☆永遠★STAGE☆☆",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.youtube.com/watch?v=OfcRQrYhmus",
@@ -2308,6 +2308,27 @@ export const anime21118: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1804614584&country=hk",
+          "label": "Apple 香港｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1804614584&country=jp",
+          "label": "Apple 日本｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=1804614584&country=tw",
+          "label": "Apple 台灣｜光碟與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -2473,6 +2494,81 @@ export const anime21118: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "OfcRQrYhmus"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1804614584&country=hk"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-hk-1804605833"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1804605833",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1804614584"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1804614584&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-1804605833"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1804605833",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1804614584"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=1804614584&country=tw"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-tw-1804605833"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1804605833",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1804614584"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -2597,6 +2693,66 @@ export const anime21118: CuratedAnimeSeed = {
             "value": "2021-10-10",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1804605833",
+          "title": "MUSICAL SONG SERIES [SHOW TIME All-Star]",
+          "artistDisplayName": "群星",
+          "type": "compilation",
+          "region": "HK",
+          "date": {
+            "value": "2021-10-10",
+            "precision": "day"
+          },
+          "edition": "香港下載版",
+          "tracks": [
+            {
+              "title": "EIEN STAGE",
+              "recordingId": "starmyu-eien-stage-song-team-ootori-full",
+              "position": 13,
+              "disc": 6
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1804605833",
+          "title": "MUSICAL SONG SERIES [SHOW TIME All-Star]",
+          "artistDisplayName": "Various Artists",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2021-10-10",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
+          "tracks": [
+            {
+              "title": "☆☆永遠★STAGE☆☆",
+              "recordingId": "starmyu-eien-stage-song-team-ootori-full",
+              "position": 13,
+              "disc": 6
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1804605833",
+          "title": "MUSICAL SONG SERIES [SHOW TIME All-Star]",
+          "artistDisplayName": "群星",
+          "type": "compilation",
+          "region": "TW",
+          "date": {
+            "value": "2021-10-10",
+            "precision": "day"
+          },
+          "edition": "台灣下載版",
+          "tracks": [
+            {
+              "title": "EIEN STAGE",
+              "recordingId": "starmyu-eien-stage-song-team-ootori-full",
+              "position": 13,
+              "disc": 6
+            }
+          ]
         }
       ],
       "followUp": [

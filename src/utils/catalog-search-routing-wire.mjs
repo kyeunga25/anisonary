@@ -1,4 +1,14 @@
 export const SEARCH_ROUTING_BUCKETS = 64;
+export const SEARCH_ROUTING_VERSION = 2;
+export const MAX_ROUTING_FEATURE = 0x1ffffff;
+
+/**
+ * @param {number} feature
+ * @param {1|2} version
+ */
+export function routingFeature(feature, version) {
+  return version === SEARCH_ROUTING_VERSION ? feature & MAX_ROUTING_FEATURE : feature;
+}
 
 const invalid = () => new Error("Invalid search routing bucket");
 const maxQuotient = Math.floor(0xffffffff / SEARCH_ROUTING_BUCKETS);
@@ -9,11 +19,14 @@ const byteKey = (/** @type {Uint8Array} */ bytes) => String.fromCharCode(...byte
  * @param {unknown} payload
  * @param {{ bucket: number, chunks: number, records: number }} descriptor
  * @param {number} maxBytes
+ * @param {1|2} routingVersion
  */
-export function decodeRoutingData(payload, { bucket, chunks, records }, maxBytes) {
+export function decodeRoutingData(payload, { bucket, chunks, records }, maxBytes, routingVersion = 1) {
   const value = /** @type {{ version?: number, chunks?: number, bucket?: number, data?: string } | null} */ (payload);
   const width = Math.ceil(chunks / 8);
   const stride = 4 + width;
+  const maxFeature = routingVersion === SEARCH_ROUTING_VERSION ? MAX_ROUTING_FEATURE : 0xffffffff;
+  if (routingVersion !== 1 && routingVersion !== SEARCH_ROUTING_VERSION) throw invalid();
   if (!Number.isSafeInteger(chunks) || chunks < 1 || chunks > 10_000
     || !Number.isSafeInteger(records) || records < 1 || records * stride > maxBytes
     || !Number.isInteger(bucket) || bucket < 0 || bucket >= SEARCH_ROUTING_BUCKETS
@@ -33,7 +46,7 @@ export function decodeRoutingData(payload, { bucket, chunks, records }, maxBytes
     let previous = -1;
     for (let offset = 0; offset < packed.length; offset += stride) {
       const feature = view.getUint32(offset, true);
-      if (feature <= previous || feature % SEARCH_ROUTING_BUCKETS !== bucket
+      if (feature > maxFeature || feature <= previous || feature % SEARCH_ROUTING_BUCKETS !== bucket
         || !validMembership(packed.subarray(offset + 4, offset + stride))) throw invalid();
       previous = feature;
     }
@@ -74,7 +87,7 @@ export function decodeRoutingData(payload, { bucket, chunks, records }, maxBytes
     const delta = readUint();
     const bitmap = readUint();
     quotient += delta;
-    if (!delta || quotient > maxQuotient || bitmap >= bitmapCount) throw invalid();
+    if (!delta || quotient > maxQuotient || quotient * SEARCH_ROUTING_BUCKETS + bucket > maxFeature || bitmap >= bitmapCount) throw invalid();
     used.add(bitmap);
     view.setUint32(i * stride, quotient * SEARCH_ROUTING_BUCKETS + bucket, true);
     const start = dictionaryStart + bitmap * width;

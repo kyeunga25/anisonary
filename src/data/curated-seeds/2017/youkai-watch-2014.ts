@@ -292,7 +292,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "groupName": "キング・クリームソーダ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -314,7 +314,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "label": "商售 CD｜妖怪ウォッチ盤 AVCD-55164 的曲序",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch/episodes/index_2.html",
@@ -342,7 +342,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "label": "avex mu-mo｜日本六曲配信，包括片頭及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://sp-m.mu-mo.net/music/3859158/",
@@ -384,14 +384,14 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "label": "Apple Music JP｜日本｜妖怪ウォッチ盤第 5 軌",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1281876456",
           "label": "Apple Music JP｜日本｜妖怪ウォッチ盤第 6 軌伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -458,9 +458,10 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://sp-m.mu-mo.net/album/339948/"
+            "https://sp-m.mu-mo.net/album/339948/",
+            "https://www.cdjapan.co.jp/product/AVCD-55164"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-27",
           "targetId": "avcd-55164"
         },
         {
@@ -582,6 +583,21 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "https://music.apple.com/jp/song/1281876456"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1281876455",
+            "https://music.apple.com/jp/song/1281876456"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1281876435"
         }
       ],
       "links": [
@@ -646,7 +662,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
         {
           "id": "avcd-55164",
           "title": "ハロ・クリダンス",
-          "artistDisplayName": "キング・クリームソーダ",
+          "artistDisplayName": "妖ベックス連合軍",
           "type": "single",
           "region": "JP",
           "date": {
@@ -659,6 +675,12 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
               "title": "ゴールド…なんちゃって！",
               "recordingId": "youkai-watch-2014-op-9-song-studio",
               "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "ゴールド…なんちゃって！（オリジナルカラオケ）",
+              "recordingId": "youkai-watch-2014-op-9-song-karaoke",
+              "position": 6,
               "disc": 1
             }
           ],
@@ -675,6 +697,32 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
             "precision": "day"
           },
           "edition": "日本數位下載版",
+          "tracks": [
+            {
+              "title": "ゴールド…なんちゃって！",
+              "recordingId": "youkai-watch-2014-op-9-song-studio",
+              "position": 5,
+              "disc": 1
+            },
+            {
+              "title": "ゴールド…なんちゃって！（オリジナルカラオケ）",
+              "recordingId": "youkai-watch-2014-op-9-song-karaoke",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1281876435",
+          "title": "ハロ・クリダンス - EP",
+          "artistDisplayName": "妖ベックス連合軍",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-09-27",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
           "tracks": [
             {
               "title": "ゴールド…なんちゃって！",
@@ -708,6 +756,14 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
             "recording_format"
           ],
           "checkedAt": "2026-12-12"
+        },
+        {
+          "fields": [
+            "platform_availability"
+          ],
+          "note": "已確認日本發行與目錄曲目，香港目錄及兩地的實際播放權限待核。",
+          "resumeWhen": "取得相應地區的正式供應清單或播放授權說明後再核對。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -4717,7 +4773,7 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-20",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4789,6 +4845,13 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1074925787",
+          "label": "Apple Music｜香港｜ゲラゲラポーのうた",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-20"
         }
       ],
       "evidence": [
@@ -4958,6 +5021,18 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "jKBO5z22ybU"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1074925787"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "https://music.apple.com/hk/song/1074925787"
         }
       ],
       "links": [
@@ -5008,6 +5083,16 @@ export const youkaiWatch2014: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "youkai-watch-2014-op-1-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1074925787",
+          "label": "香港｜ゲラゲラポーのうた",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-20",
+          "recordingId": "youkai-watch-2014-op-1-song-album"
         }
       ],
       "recordings": [

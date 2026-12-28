@@ -71,7 +71,15 @@ export const curated2025FallThemeVideos = {
       "embedAvailability": "unknown"
     }
   ],
+  "183385:ED:1": [{"youtubeVideoId":"7fNDrLOl_nI","title":"リリィ｜比名子原版無字幕片尾","type":"creditless_ed","channelName":"株式会社インフィニット","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"NUH5CN0G0Lg","title":"リリィ｜比名子原版全長 MV","type":"full_music_video","channelName":"ぽにきゃん-Anime PONY CANYON","officialStatus":"official","embeddable":false,"embedAvailability":"unknown","recordingId":"watatabe-lily-hinako-full"},{"youtubeVideoId":"n0kcyUKIkSg","title":"リリィ｜第 8 話後悔の傷口特殊片尾映像","type":"creditless_ed","channelName":"株式会社インフィニット","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"b4ypHVf8Rs4","title":"リリィ［Special ver.］｜上映會合唱版片尾映像","type":"other","channelName":"ぽにきゃん-Anime PONY CANYON","officialStatus":"official","embeddable":false,"embedAvailability":"unknown","recordingId":"watatabe-lily-special"}],
+  "183385:ED:3": [{"youtubeVideoId":"6zZI6mzSNTo","title":"リリィ［Another ver.］｜第 11 話無字幕片尾","type":"creditless_ed","channelName":"株式会社インフィニット","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"aSQ7y43uOYA","title":"リリィ［Another ver.］｜汐莉全長 MV","type":"full_music_video","channelName":"ぽにきゃん-Anime PONY CANYON","officialStatus":"official","embeddable":false,"embedAvailability":"unknown","recordingId":"watatabe-lily-shiori-full"}],
+  "183385:IN:1": [{"youtubeVideoId":"XwP4_Di0ZnU","title":"灯る｜第 5 話官方插曲 MV","type":"music_video","channelName":"Stem Music Inc.","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "183385:IN:2": [{"youtubeVideoId":"2_UuztBtx44","title":"通り雨のように｜第 7 話官方插曲 MV","type":"music_video","channelName":"Stem Music Inc.","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "183385:IN:4": [{"youtubeVideoId":"OaV6g25SmS4","title":"愛し子｜第 12 話官方插曲 MV","type":"music_video","channelName":"Stem Music Inc.","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "183385:IN:5": [{"youtubeVideoId":"rbK_vlK7RqM","title":"波の唄｜第 1 話官方插曲 MV","type":"music_video","channelName":"Stem Music Inc.","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "183385:OP:1": [{"youtubeVideoId":"11CW6yxaU8E","title":"贄-nie-｜吉乃、無字幕片頭","type":"creditless_op","channelName":"株式会社インフィニット","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"Yk6szHbYQl4","title":"贄-nie-｜吉乃官方 MV","type":"music_video","channelName":"吉乃","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "183385:ED:2": [
+    {"youtubeVideoId":"DZRKVZy2P8A","title":"太陽、なってあげよっか？♡｜第 4 話無字幕片尾","type":"creditless_ed","channelName":"株式会社インフィニット","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},
     {
       "youtubeVideoId": "fqtcbzj8bbc",
       "title": "太陽、なってあげよっか？♡ フルサイズMusic Video",

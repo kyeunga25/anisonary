@@ -2684,7 +2684,7 @@ export const talesZestiria2Seed: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-spring"
       ],
-      "usageLabel": "第二期終話 #25 插曲，沿用第一期片頭曲。該話未設片頭，於 2017 春季特別編排播出。",
+      "usageLabel": "第二期終話 #25 插曲，沿用第一期片頭曲。該話未設片頭，2017/4/29 21:30 於 TOKYO MX 特別編排播出。",
       "credits": [
         {
           "role": "vocals",
@@ -2703,7 +2703,7 @@ export const talesZestiria2Seed: CuratedAnimeSeed = {
           "name": "FLOW"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2845,6 +2845,20 @@ export const talesZestiria2Seed: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://spice.eplus.jp/articles/74178",
+          "label": "SPICE｜雙主打及版本編號",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://anime.eiga.com/news/104457/",
+          "label": "Anime Hack｜終話 #25 劇場先行與 TOKYO MX 電視播出時刻",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3306,6 +3320,33 @@ export const talesZestiria2Seed: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "tales-of-zestiria-the-x-2-op-2"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.flow-official.jp/news/detail.php?id=605",
+            "https://spice.eplus.jp/articles/74178"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "kscl-2759-2760"
+        },
+        {
+          "target": "anime_use",
+          "targetId": "tales-of-zestiria-the-x-2-op-2",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.eiga.com/news/104457/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -3690,6 +3731,33 @@ export const talesZestiria2Seed: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        },
+        {
+          "id": "kscl-2759-2760",
+          "title": "風ノ唄／BURN",
+          "type": "single",
+          "artistDisplayName": "FLOW",
+          "region": "JP",
+          "edition": "初回生產限定盤",
+          "tracks": [
+            {
+              "title": "風ノ唄",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "tales-of-zestiria-the-x-2-op-2-song-original"
+            },
+            {
+              "title": "風ノ唄 -Instrumental-",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "tales-of-zestiria-the-x-2-op-2-song-instrumental"
+            }
+          ],
+          "catalogNumber": "KSCL-2759～2760",
+          "date": {
+            "value": "2016-08-24",
+            "precision": "day"
+          }
         }
       ],
       "followUp": [

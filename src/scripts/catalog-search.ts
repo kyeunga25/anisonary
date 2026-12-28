@@ -1,5 +1,6 @@
 import { getPlaylistRows, PLAYLIST_PAGE_SIZE, playlistRowHref, playlistSeasonLabel, type PlaylistOptions, type PlaylistRow } from "@/utils/song-playlist";
 import { createCatalogIndexLoader } from "@/scripts/catalog-index-loader";
+import { normalizeCatalogSearchText } from "@/utils/catalog-search";
 import { themeTypeLabel } from "@/utils/theme";
 
 for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]")) {
@@ -20,6 +21,7 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
   const pageStatus = root.querySelector<HTMLElement>("[data-search-page]");
   const animeCount = root.querySelector<HTMLElement>("[data-catalog-anime-count]");
   const themeCount = root.querySelector<HTMLElement>("[data-catalog-theme-count]");
+  const exactTitles = root.querySelector<HTMLElement>("[data-search-exact-titles]");
   const empty = root.querySelector<HTMLElement>("[data-catalog-search-empty]");
   const details = root.querySelector<HTMLDetailsElement>(".playlist-filters");
   const tabs = Array.from(root.querySelectorAll<HTMLAnchorElement>("[data-playlist-season]"));
@@ -50,6 +52,7 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
   let selectedQuarter = initialQuarter;
   let currentPage = 1;
   let matches: PlaylistRow[] = [];
+  let exactTitleRows: PlaylistRow[] = [];
   let hasApplied = false;
   let revision = 0;
   let requestedPage = 1;
@@ -72,7 +75,7 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
     item.dataset.catalogResult = "";
     if (theme) item.dataset.themeResult = "";
     const link = element("a", "song-row");
-    link.href = playlistRowHref(row, root.dataset.playlistMode === "search");
+    link.href = playlistRowHref(row);
     const count = element("span", "song-row__number", String(number).padStart(2, "0"));
     count.setAttribute("aria-hidden", "true");
     const title = element("span", "song-row__song");
@@ -99,11 +102,25 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
     item.append(link);
     return item;
   };
+  const renderExactTitles = (pageRows?: PlaylistRow[]) => {
+    if (!exactTitles) return;
+    const visibleSlugs = new Set(pageRows?.map((row) => row.animeSlug));
+    const links = pageRows ? exactTitleRows.filter((row) => !visibleSlugs.has(row.animeSlug)).map((row) => {
+      const link = element("a", "", row.animeTitle);
+      link.href = `/anime/${encodeURIComponent(row.animeSlug)}/`;
+      if (!row.anime.titleZhHant) link.lang = "ja";
+      return link;
+    }) : [];
+    exactTitles.replaceChildren(...(links.length ? [element("span", "", "片名完全符合"), ...links] : []));
+    exactTitles.hidden = links.length === 0;
+  };
   const renderPage = (moveFocus = false) => {
     const fragment = document.createDocumentFragment();
     const offset = (currentPage - 1) * PLAYLIST_PAGE_SIZE;
-    matches.slice(offset, offset + PLAYLIST_PAGE_SIZE).forEach((row, i) => fragment.append(renderRow(row, offset + i + 1)));
+    const pageRows = matches.slice(offset, offset + PLAYLIST_PAGE_SIZE);
+    pageRows.forEach((row, i) => fragment.append(renderRow(row, offset + i + 1)));
     results.replaceChildren(fragment);
+    renderExactTitles(pageRows);
     const pages = Math.max(1, Math.ceil(matches.length / PLAYLIST_PAGE_SIZE));
     if (previous) previous.disabled = currentPage === 1;
     if (next) next.disabled = currentPage >= pages;
@@ -121,6 +138,10 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
     if (loadMessage) loadMessage.textContent = state === "loading" ? "正在載入搜尋資料…" : "搜尋資料暫時無法取得。已顯示的歌曲仍可開啟，亦可重試或按季度瀏覽。";
     if (retry) retry.hidden = state !== "error";
     if (fallback) fallback.hidden = state !== "error";
+    if (state !== "ready") {
+      exactTitleRows = [];
+      renderExactTitles();
+    }
     if (state === "loading") {
       if (previous) previous.disabled = true;
       if (next) next.disabled = true;
@@ -129,6 +150,8 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
   const restoreInitial = () => {
     revision += 1;
     hasApplied = false;
+    exactTitleRows = [];
+    renderExactTitles();
     currentPage = 1;
     results.replaceChildren(...initialRows.slice(0, PLAYLIST_PAGE_SIZE).map((row) => row.cloneNode(true)));
     if (animeCount) animeCount.textContent = initialAnimeCount;
@@ -167,8 +190,21 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
     matches = getPlaylistRows(index, options);
     hasApplied = true;
     currentPage = Math.min(targetPage, Math.max(1, Math.ceil(matches.length / PLAYLIST_PAGE_SIZE)));
-    if (animeCount) animeCount.textContent = String(new Set(matches.map((row) => row.anime.slug)).size);
-    if (themeCount) themeCount.textContent = String(matches.filter((row) => row.theme).length);
+    const exactQuery = exactTitles && (options.scope === "all" || options.scope === "anime")
+      ? normalizeCatalogSearchText(options.query) : "";
+    const animeSlugs = new Set<string>();
+    exactTitleRows = [];
+    for (const row of matches) {
+      if (animeSlugs.has(row.animeSlug)) continue;
+      animeSlugs.add(row.animeSlug);
+      if (!exactQuery) continue;
+      const { titleJa, titleZhHant, titleRomaji } = row.anime;
+      if ([titleJa, titleZhHant, titleRomaji].some((title) => title && normalizeCatalogSearchText(title) === exactQuery)) {
+        exactTitleRows.push(row);
+      }
+    }
+    if (animeCount) animeCount.textContent = String(animeSlugs.size);
+    if (themeCount) themeCount.textContent = String(matches.filter((row) => row.themeId !== undefined).length);
     if (empty) empty.hidden = matches.length !== 0;
     if (clear) clear.disabled = !input.value && options.year === initialYear && options.quarter === initialQuarter
       && options.scope === "all" && options.type === "all" && !options.videoOnly && !options.weekday && options.sort === root.dataset.initialSort;
@@ -179,6 +215,8 @@ for (const root of document.querySelectorAll<HTMLElement>("[data-catalog-search]
   input.addEventListener("input", (event) => {
     clearTimeout(timer);
     revision += 1;
+    exactTitleRows = [];
+    renderExactTitles();
     if (!(event as InputEvent).isComposing) timer = setTimeout(() => void applySearch(), 120);
   });
   input.addEventListener("compositionend", () => { clearTimeout(timer); timer = setTimeout(() => void applySearch(), 120); });

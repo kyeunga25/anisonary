@@ -3044,14 +3044,14 @@ export const anime87530: CuratedAnimeSeed = {
           "label": "サンライズミュージック｜電視版插曲、演唱組合與原聲雙碟",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=188",
           "label": "サンライズミュージック｜KUROFUNE 單曲、二人版及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://anime.dream-fes.com/1st/staff-cast.html",
@@ -3094,6 +3094,41 @@ export const anime87530: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1174167865",
+          "label": "Apple Music 日本｜KUROFUNE 2016 三曲數位單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1174167870",
+          "label": "Apple Music 日本｜2016 年數位單曲碟 1 曲 2",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.suruga-ya.jp/product/detail/120095398",
+          "label": "駿河屋｜LACM-14559 版別及曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://anime.dream-fes.com/1st/story/story_07.html",
+          "label": "動畫官網｜第一期第 7 話節目資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.mau2.com/anime/dorifesu",
+          "label": "まうまう｜第一期逐話用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3230,6 +3265,36 @@ export const anime87530: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "https://music.apple.com/jp/song/1512282345"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1174167865",
+            "https://music.apple.com/jp/song/1174167870",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=188",
+            "https://www.suruga-ya.jp/product/detail/120095398"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1174167865"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/1st/story/story_07.html",
+            "https://www.mau2.com/anime/dorifesu",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-in-7"
         }
       ],
       "links": [
@@ -3322,6 +3387,26 @@ export const anime87530: CuratedAnimeSeed = {
             "value": "2016-11-23",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-jp-1174167865",
+          "title": "ARRIVAL -KUROFUNE Sail Away- /君はミ・アモール - Single",
+          "artistDisplayName": "KUROFUNE",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2016-11-23",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
+          "tracks": [
+            {
+              "title": "君はミ・アモール",
+              "recordingId": "dream-festival-r-in-15-song-original",
+              "position": 2,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -4496,14 +4581,14 @@ export const anime87530: CuratedAnimeSeed = {
           "label": "サンライズミュージック｜電視版插曲、演唱組合與原聲雙碟",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=188",
           "label": "サンライズミュージック｜KUROFUNE 單曲、二人版及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://anime.dream-fes.com/1st/staff-cast.html",
@@ -4553,6 +4638,41 @@ export const anime87530: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1174167865",
+          "label": "Apple Music 日本｜KUROFUNE 2016 三曲數位單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1174167869",
+          "label": "Apple Music 日本｜2016 年數位單曲碟 1 曲 1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.suruga-ya.jp/product/detail/120095398",
+          "label": "駿河屋｜LACM-14559 版別及曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://anime.dream-fes.com/1st/story/story_12.html",
+          "label": "動畫官網｜第一期終話節目資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.mau2.com/anime/dorifesu",
+          "label": "まうまう｜第一期逐話用曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -4701,6 +4821,36 @@ export const anime87530: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "ifJgBfy51wM"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1174167865",
+            "https://music.apple.com/jp/song/1174167869",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=188",
+            "https://www.suruga-ya.jp/product/detail/120095398"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1174167865"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://anime.dream-fes.com/1st/story/story_12.html",
+            "https://www.mau2.com/anime/dorifesu",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=167"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "dream-festival-in-11"
         }
       ],
       "links": [
@@ -4793,6 +4943,26 @@ export const anime87530: CuratedAnimeSeed = {
             "value": "2016-11-23",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-jp-1174167865",
+          "title": "ARRIVAL -KUROFUNE Sail Away- /君はミ・アモール - Single",
+          "artistDisplayName": "KUROFUNE",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2016-11-23",
+            "precision": "day"
+          },
+          "edition": "日本下載版",
+          "tracks": [
+            {
+              "title": "ARRIVAL -KUROFUNE Sail Away-",
+              "recordingId": "dream-festival-r-in-12-song-original",
+              "position": 1,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [

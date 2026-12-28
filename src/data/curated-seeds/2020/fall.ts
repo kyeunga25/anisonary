@@ -20204,7 +20204,7 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             "label": "正式創作、演唱或發行署名",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-15"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://animecca.jp/ja/works/haikyutuzatoppu-tid5782",
@@ -20380,6 +20380,16 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             "availability": "unknown",
             "verifiedAt": "2026-11-15",
             "recordingId": "haikyuu-to-the-top-2-ed-2-song-yosuke-new-version-instrumental"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1535535212",
+            "platform": "Apple Music",
+            "label": "日本｜イマジネーション",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "haikyuu-to-the-top-2-ed-2-song-original-single-full"
           }
         ],
         "sourceMode": "explicit",
@@ -20699,6 +20709,18 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-15",
             "targetId": "apple-hk-1728595881"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1535535212",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1535535212"
+            ],
+            "verifiedAt": "2026-12-27"
           }
         ],
         "followUp": [
@@ -20712,7 +20734,7 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             "checkedAt": "2026-11-15"
           }
         ],
-        "lastVerifiedAt": "2026-11-15",
+        "lastVerifiedAt": "2026-12-27",
         "usageLabel": "第25話特別片尾｜沿用第一季片頭歌曲",
         "releaseDate": "2014-04-27",
         "recordings": [
@@ -40139,29 +40161,29 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
         "seasonIds": [
           "2020-fall"
         ],
-        "usageLabel": "日本TVPartⅡ第1–8話（全作第16–23話）的原版片頭。日本TV四晚各播兩話，12月25日播第24話；連播中段是否剪短及終話音樂位置待電視版掛字。",
+        "usageLabel": "PartⅡ第 1–8 話（全作第 16–23 話）原版片頭。TOKYO MX 於 12 月 21–24 日每晚連播兩話，12 月 25 日播第 24 話。",
         "sourceMode": "explicit",
         "sources": [
           {
             "url": "https://pierrot.jp/archive/2015/tv10_37.html",
-            "label": "studioぴえろ：日本製作、Netflix先行日期與兩部各自話數",
+            "label": "studioぴえろ｜PartⅠ、Ⅱ原配信日期、話數、製作與音樂",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://s.mxtv.jp/jyushin/timetable/2012.pdf",
-            "label": "TOKYO MX：12月21–25日連播兩種節目長度",
+            "label": "TOKYO MX｜PartⅡ 2020 年 12 月 21–25 日節目編成",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://www.animatetimes.com/tag/details.php?id=7536",
-            "label": "animate Times：兩部日本電視播期與兩首主題曲",
+            "label": "animate Times｜兩段日本電視播期及兩首器樂主題曲",
             "language": "ja",
             "role": "cross_check",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://aniphoria.com/anime/hero-mask-part-ii",
@@ -40218,6 +40240,20 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             "language": "ja",
             "role": "first_party",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://tiwaha.blog.fc2.com/blog-category-444.html",
+            "label": "TOKYO MX 同期逐日觀察｜PartⅡ連播及第 24 話",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/420566",
+            "label": "OTOTOY｜Sotsu Music 高解析原聲帶 Vol.2 第 26、27 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "evidence": [
@@ -40230,9 +40266,9 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
               "https://pierrot.jp/archive/2015/tv10_37.html",
               "https://s.mxtv.jp/jyushin/timetable/2012.pdf",
               "https://www.animatetimes.com/tag/details.php?id=7536",
-              "https://aniphoria.com/anime/hero-mask-part-ii"
+              "https://tiwaha.blog.fc2.com/blog-category-444.html"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-27",
             "targetId": "hero-mask-2nd-season-op-1"
           },
           {
@@ -40369,6 +40405,32 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "31Y0N0hbTcw"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/420566"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "ototoy-jp-420566"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/420566"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/420566"
           }
         ],
         "recordings": [
@@ -40422,6 +40484,17 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             "releaseId": "awa-jp-18827d3e643bf15b5364",
             "availability": "available",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "OTOTOY",
+            "label": "日本｜原聲帶 Vol.2（高解析下載）",
+            "linkType": "digital_purchase",
+            "region": "JP",
+            "releaseId": "ototoy-jp-420566",
+            "recordingId": "hero-mask-tv-2020-op-1-song-ost",
+            "url": "https://ototoy.jp/_/default/p/420566",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "releases": [
@@ -40484,18 +40557,39 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
                 "recordingId": "hero-mask-tv-2020-op-1-song-ost"
               }
             ]
+          },
+          {
+            "id": "ototoy-jp-420566",
+            "title": "オリジナルアニメーション「HERO MASK」オリジナルサウンドトラック Vol.2",
+            "artistDisplayName": "加藤久貴",
+            "type": "soundtrack",
+            "region": "JP",
+            "edition": "OTOTOY 日本數位版（24 bit／48 kHz）",
+            "date": {
+              "value": "2019-08-24",
+              "precision": "day"
+            },
+            "label": "Sotsu Music",
+            "tracks": [
+              {
+                "title": "Hero Mask",
+                "disc": 1,
+                "position": 26,
+                "recordingId": "hero-mask-tv-2020-op-1-song-ost"
+              }
+            ]
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-27",
         "followUp": [
           {
             "fields": [
               "use_quarters",
-              "recordings"
+              "recording_format"
             ],
-            "note": "日本TV四晚各播兩話，12月25日播第24話；連播中段是否剪短及終話音樂位置待電視版掛字。",
-            "resumeWhen": "可公開核對TOKYO MX原播各話掛字或完整時段音軌時，核對連播與原版剪輯。",
-            "checkedAt": "2026-11-20"
+            "note": "TOKYO MX 連播及終話有節目表和同期實況。各話片頭實際剪輯及第 24 話的音樂位置仍待核。",
+            "resumeWhen": "取得實際 TOKYO MX 原播各話掛字或完整時段音軌後，逐話核對連播段落及錄音。",
+            "checkedAt": "2026-12-27"
           }
         ],
         "youtubeUrl": "https://www.youtube.com/watch?v=31Y0N0hbTcw"
@@ -40510,29 +40604,29 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
         "seasonIds": [
           "2020-fall"
         ],
-        "usageLabel": "日本TVPartⅡ第1–8話（全作第16–23話）的原版片尾。日本TV四晚各播兩話，12月25日播第24話；連播中段是否剪短及終話音樂位置待電視版掛字。",
+        "usageLabel": "PartⅡ第 1–8 話（全作第 16–23 話）原版片尾。TOKYO MX 於 12 月 21–24 日每晚連播兩話，12 月 25 日播第 24 話。",
         "sourceMode": "explicit",
         "sources": [
           {
             "url": "https://pierrot.jp/archive/2015/tv10_37.html",
-            "label": "studioぴえろ：日本製作、Netflix先行日期與兩部各自話數",
+            "label": "studioぴえろ｜PartⅠ、Ⅱ原配信日期、話數、製作與音樂",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://s.mxtv.jp/jyushin/timetable/2012.pdf",
-            "label": "TOKYO MX：12月21–25日連播兩種節目長度",
+            "label": "TOKYO MX｜PartⅡ 2020 年 12 月 21–25 日節目編成",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://www.animatetimes.com/tag/details.php?id=7536",
-            "label": "animate Times：兩部日本電視播期與兩首主題曲",
+            "label": "animate Times｜兩段日本電視播期及兩首器樂主題曲",
             "language": "ja",
             "role": "cross_check",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://aniphoria.com/anime/hero-mask-part-ii",
@@ -40582,6 +40676,20 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             "language": "ja",
             "role": "first_party",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://tiwaha.blog.fc2.com/blog-category-444.html",
+            "label": "TOKYO MX 同期逐日觀察｜PartⅡ連播及第 24 話",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/420566",
+            "label": "OTOTOY｜Sotsu Music 高解析原聲帶 Vol.2 第 26、27 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "evidence": [
@@ -40594,9 +40702,9 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
               "https://pierrot.jp/archive/2015/tv10_37.html",
               "https://s.mxtv.jp/jyushin/timetable/2012.pdf",
               "https://www.animatetimes.com/tag/details.php?id=7536",
-              "https://aniphoria.com/anime/hero-mask-part-ii"
+              "https://tiwaha.blog.fc2.com/blog-category-444.html"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-27",
             "targetId": "hero-mask-2nd-season-ed-1"
           },
           {
@@ -40721,6 +40829,32 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "https://s.awa.fm/track/79aac2b552bf0fe0a992"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/420566"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "ototoy-jp-420566"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/420566"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/420566"
           }
         ],
         "recordings": [
@@ -40774,6 +40908,17 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
             "releaseId": "awa-jp-18827d3e643bf15b5364",
             "availability": "available",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "OTOTOY",
+            "label": "日本｜原聲帶 Vol.2（高解析下載）",
+            "linkType": "digital_purchase",
+            "region": "JP",
+            "releaseId": "ototoy-jp-420566",
+            "recordingId": "hero-mask-tv-2020-ed-1-song-ost",
+            "url": "https://ototoy.jp/_/default/p/420566",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "releases": [
@@ -40836,18 +40981,39 @@ const curated2020FallSeedRows: CuratedAnimeSeed[] = [
                 "recordingId": "hero-mask-tv-2020-ed-1-song-ost"
               }
             ]
+          },
+          {
+            "id": "ototoy-jp-420566",
+            "title": "オリジナルアニメーション「HERO MASK」オリジナルサウンドトラック Vol.2",
+            "artistDisplayName": "加藤久貴",
+            "type": "soundtrack",
+            "region": "JP",
+            "edition": "OTOTOY 日本數位版（24 bit／48 kHz）",
+            "date": {
+              "value": "2019-08-24",
+              "precision": "day"
+            },
+            "label": "Sotsu Music",
+            "tracks": [
+              {
+                "title": "End Credits",
+                "disc": 1,
+                "position": 27,
+                "recordingId": "hero-mask-tv-2020-ed-1-song-ost"
+              }
+            ]
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-27",
         "followUp": [
           {
             "fields": [
               "use_quarters",
-              "recordings"
+              "recording_format"
             ],
-            "note": "日本TV四晚各播兩話，12月25日播第24話；連播中段是否剪短及終話音樂位置待電視版掛字。",
-            "resumeWhen": "可公開核對TOKYO MX原播各話掛字或完整時段音軌時，核對連播與原版剪輯。",
-            "checkedAt": "2026-11-20"
+            "note": "TOKYO MX 連播及終話有節目表和同期實況。各話片尾實際剪輯及第 24 話的音樂位置仍待核。",
+            "resumeWhen": "取得實際 TOKYO MX 原播各話掛字或完整時段音軌後，逐話核對連播段落及錄音。",
+            "checkedAt": "2026-12-27"
           }
         ]
       }

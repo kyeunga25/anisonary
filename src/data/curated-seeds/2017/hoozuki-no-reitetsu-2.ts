@@ -643,7 +643,7 @@ export const hoozukiNoReitetsu2: CuratedAnimeSeed = {
           "name": "サイトウ“JxJx”ジュン"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -651,7 +651,7 @@ export const hoozukiNoReitetsu2: CuratedAnimeSeed = {
           "label": "サイトウ“JxJx”ジュン｜第一期歌曲原創作與唱名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.youtube.com/watch?v=ePSz2NODsdc",
@@ -708,6 +708,34 @@ export const hoozukiNoReitetsu2: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.kingrecords.co.jp/cs/artist/artist.aspx?artist=44434",
+          "label": "King Records｜鬼灯の冷徹發行目錄與百鬼夜行上市日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.animatetimes.com/news/details.php?id=1414668053",
+          "label": "animate Times｜兩款百鬼夜行品番、第 1 軌演唱及第 9 軌另版",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/KICM-3274",
+          "label": "Neowing｜KICM-3274 通常盤與第一碟曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/813487185",
+          "label": "Apple Music 香港｜地獄の沙汰も君次第 確切曲目與曲序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -807,6 +835,66 @@ export const hoozukiNoReitetsu2: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/813487185"
+        },
+        {
+          "target": "release",
+          "targetId": "kica-3232",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.kingrecords.co.jp/cs/artist/artist.aspx?artist=44434",
+            "https://www.animatetimes.com/news/details.php?id=1414668053"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "kica-93232",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.kingrecords.co.jp/cs/artist/artist.aspx?artist=44434",
+            "https://www.animatetimes.com/news/details.php?id=1414668053"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "kicm-3274",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://junsaitomusic.com/works/post/159",
+            "https://www.neowing.co.jp/product/KICM-3274"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/813487185",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/813487185"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -820,6 +908,16 @@ export const hoozukiNoReitetsu2: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04",
           "recordingId": "hoozuki-no-reitetsu-op-1-song-studio",
           "releaseId": "apple-jp-813487179"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/813487185",
+          "platform": "Apple Music",
+          "label": "香港｜地獄の沙汰も君次第",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "hoozuki-no-reitetsu-op-1-song-studio"
         }
       ],
       "recordings": [
@@ -869,6 +967,69 @@ export const hoozukiNoReitetsu2: CuratedAnimeSeed = {
               "recordingId": "hoozuki-no-reitetsu-op-1-song-studio",
               "position": 1,
               "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "kica-3232",
+          "title": "百鬼夜行 ～地獄の沙汰もYOU次第～",
+          "type": "compilation",
+          "artistDisplayName": "地獄の沙汰オールスターズ＆ピーチ・マキ",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "catalogNumber": "KICA-3232",
+          "date": {
+            "value": "2014-12-03",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "地獄の沙汰も君次第",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "hoozuki-no-reitetsu-op-1-song-studio"
+            }
+          ]
+        },
+        {
+          "id": "kica-93232",
+          "title": "百鬼夜行 ～地獄の沙汰もYOU次第～",
+          "type": "compilation",
+          "artistDisplayName": "地獄の沙汰オールスターズ＆ピーチ・マキ",
+          "region": "JP",
+          "edition": "初回限定盤 CD＋DVD",
+          "catalogNumber": "KICA-93232",
+          "date": {
+            "value": "2014-12-03",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "地獄の沙汰も君次第",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "hoozuki-no-reitetsu-op-1-song-studio"
+            }
+          ]
+        },
+        {
+          "id": "kicm-3274",
+          "title": "地獄の沙汰も君次第",
+          "type": "single",
+          "artistDisplayName": "地獄の沙汰オールスターズ",
+          "region": "JP",
+          "edition": "通常盤 CD",
+          "catalogNumber": "KICM-3274",
+          "date": {
+            "value": "2014-02-19",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "地獄の沙汰も君次第",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "hoozuki-no-reitetsu-op-1-song-studio"
             }
           ]
         }

@@ -91,7 +91,7 @@ export const anime20605: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -162,14 +162,14 @@ export const anime20605: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜unravel (acoustic version)",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1535618658",
           "label": "Apple Music｜日本｜unravel (acoustic version)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1535634685",
@@ -240,6 +240,62 @@ export const anime20605: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/lingtositesigure/info/470159",
+          "label": "Sony Music｜《Signal》兩版曲序及既有 acoustic 錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/lingtositesigure/info/454186",
+          "label": "Sony Music｜2015 年 acoustic 配信與作者、導演說明",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1535618656",
+          "label": "Apple Music 香港｜發行版別與曲目清單",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1535618656",
+          "label": "Apple Music 日本｜發行版別與曲目清單",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1535618656",
+          "label": "Apple Music 台灣｜發行版別與曲目清單",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1535618658",
+          "label": "Apple Music 台灣｜2015 年 acoustic 單曲 確切曲目與曲序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1535544497",
+          "label": "Apple Music 香港｜Signal 第 3 軌 acoustic 確切曲目與曲序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1535544497",
+          "label": "Apple Music 日本｜Signal 第 3 軌 acoustic 確切曲目與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -585,6 +641,131 @@ export const anime20605: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "ZG2jP6pGUQU"
+        },
+        {
+          "target": "release",
+          "targetId": "aicl-3152",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/470159"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "aicl-3153",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/470159"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "unravel-acoustic-2015",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/454186"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1535618656",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1535618656",
+            "https://music.apple.com/hk/song/1535618658"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1535618656",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1535618656",
+            "https://music.apple.com/jp/song/1535618658"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1535618656",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1535618656",
+            "https://music.apple.com/tw/song/1535618658"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/1535544497",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1535544497"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/1535544497",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1535544497"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1535618658",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1535618658"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -616,7 +797,8 @@ export const anime20605: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
-          "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+          "recordingId": "tokyo-ghoul-op-1-song-acoustic",
+          "releaseId": "apple-hk-1535618656"
         },
         {
           "url": "https://music.apple.com/jp/song/1535618658",
@@ -626,7 +808,8 @@ export const anime20605: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
-          "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+          "recordingId": "tokyo-ghoul-op-1-song-acoustic",
+          "releaseId": "apple-jp-1535618656"
         },
         {
           "url": "https://music.apple.com/hk/song/1535634685",
@@ -667,6 +850,37 @@ export const anime20605: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
           "recordingId": "tokyo-ghoul-op-1-song-ex"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1535544497",
+          "label": "香港｜unravel (acoustic version)（Signal）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1535544497",
+          "label": "日本｜unravel (acoustic version)（Signal）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1535618658",
+          "label": "台灣｜unravel (acoustic version)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "tokyo-ghoul-op-1-song-acoustic",
+          "releaseId": "apple-tw-1535618656"
         }
       ],
       "recordings": [
@@ -822,6 +1036,128 @@ export const anime20605: CuratedAnimeSeed = {
               "disc": 1,
               "position": 9,
               "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ]
+        },
+        {
+          "id": "aicl-3152",
+          "title": "Signal",
+          "type": "single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ],
+          "catalogNumber": "AICL-3152",
+          "date": {
+            "value": "2016-09-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "aicl-3153",
+          "title": "Signal",
+          "type": "single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "region": "JP",
+          "edition": "期間限定盤",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ],
+          "catalogNumber": "AICL-3153",
+          "date": {
+            "value": "2016-09-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "unravel-acoustic-2015",
+          "title": "unravel (acoustic version)",
+          "type": "single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "region": "JP",
+          "edition": "數碼單曲",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ],
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "apple-hk-1535618656",
+          "title": "unravel (acoustic version) - Single",
+          "artistDisplayName": "TK from Ling tosite sigure",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1535618656",
+          "title": "unravel (acoustic version) - Single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1535618656",
+          "title": "unravel (acoustic version) - Single",
+          "artistDisplayName": "TK from Ling tosite sigure",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic",
+              "position": 1,
+              "disc": 1
             }
           ]
         }

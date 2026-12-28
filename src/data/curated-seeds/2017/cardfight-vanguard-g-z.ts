@@ -872,7 +872,7 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "name": "STY"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -958,6 +958,13 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/931360898",
+          "label": "Apple Music 香港｜BREAK IT! 單曲第 1 軌｜宮野真守",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1172,6 +1179,18 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "LLhsRrpViBI"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/931360898",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/931360898"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -1218,6 +1237,16 @@ export const cardfightVanguardGZ: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04",
           "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
           "releaseId": "apple-jp-1387405858"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/931360898",
+          "label": "香港｜BREAK IT! 單曲第 1 軌｜宮野真守",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "cardfight-vanguard-g-z-in-1-song-studio"
         }
       ],
       "recordings": [

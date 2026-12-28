@@ -11991,8 +11991,406 @@ export const curated2026FallSeeds: CuratedAnimeSeed[] = [
         ]
       }
     ]
+  },
+  {
+    "anilistId": 214968,
+    "id": "curated-214968",
+    "slug": "nezumi-kun-no-chokki-tv-2nd-season",
+    "seasonIds": [
+      "2026-fall"
+    ],
+    "verifiedAt": "2026-12-26",
+    "metadataVerifiedAt": "2026-12-26",
+    "startDate": "2026-10-03",
+    "titleJa": "ねずみくんのチョッキ 第2期",
+    "editorialWeekday": 6,
+    "broadcastTimeJst": "09:30",
+    "broadcastLabel": "日本短篇 TV 第2期。NHK Eテレ 10月3日起週六09:30–09:35。10月10日播出本期第2話。",
+    "status": "airing",
+    "officialSiteUrl": "https://www.poplar.co.jp/pr/anime-nezumikun/",
+    "anilistUrl": "https://anilist.co/anime/214968",
+    "sourceReferenceUrls": [],
+    "metadataSources": [
+      {
+        "label": "ポプラ社：第2期、Creadom8 製作及10月3日首播",
+        "url": "https://prtimes.jp/main/html/rd/p/000001279.000031579.html",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "MANTANWEB：第2期 NHK Eテレ 時段",
+        "url": "https://mantan-web.jp/article/20260810dog00m200024000a.html",
+        "language": "ja",
+        "role": "broadcast_cross_check",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "しょぼいカレンダー：週六09:30–09:35",
+        "url": "https://cal.syoboi.jp/tid/8063",
+        "language": "ja",
+        "role": "broadcast_cross_check",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "WEBザテレビジョン：10月3日第2期第1話",
+        "url": "https://thetv.jp/program/0001078725/1/",
+        "language": "ja",
+        "role": "broadcast_cross_check",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "WEBザテレビジョン：10月10日第2期第2話",
+        "url": "https://thetv.jp/program/0001078725/2/",
+        "language": "ja",
+        "role": "broadcast_cross_check",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "themes": [
+      {
+        "titleJa": "グッドラック！マイフレンド feat.ムロツヨシ & さかなクン",
+        "artistDisplayName": "東京スカパラダイスオーケストラ",
+        "songId": "nezumi-kun-no-chokki-tv-ed-1-song",
+        "credits": [
+          {
+            "name": "ムロツヨシ",
+            "role": "vocals"
+          },
+          {
+            "name": "茂木欣一",
+            "role": "vocals"
+          },
+          {
+            "name": "谷中敦",
+            "role": "lyrics"
+          },
+          {
+            "name": "NARGO",
+            "role": "composition"
+          },
+          {
+            "name": "東京スカパラダイスオーケストラ",
+            "role": "arrangement"
+          },
+          {
+            "name": "さかなクン（ソプラノサックス）",
+            "role": "other"
+          }
+        ],
+        "sourceMode": "explicit",
+        "id": "nezumi-kun-no-chokki-tv-2nd-season-ed-1",
+        "type": "ED",
+        "sequence": 1,
+        "sources": [
+          {
+            "url": "https://prtimes.jp/main/html/rd/p/000001279.000031579.html",
+            "label": "ポプラ社：第2期主題曲、歌手與製作資料",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.poplar.co.jp/pr/anime-nezumikun/",
+            "label": "ポプラ社：兩期主題曲及分話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://animemusicranking.com/ja/anime/7216/",
+            "label": "アニソンチャート：第2期片尾曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://mikiki.tokyo.jp/articles/-/46275",
+            "label": "Mikiki：2026年秋季第2期主題曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/8063",
+            "label": "しょぼいカレンダー：第2期首播與分話",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "label": "avex 官方公告：作品關聯、歌手與完整演奏創作 credit",
+            "url": "https://avexnet.jp/news/1031751",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1886361689",
+            "label": "Apple Music 香港曲目「グッドラック!マイフレンド feat. ムロツヨシ & さかなクン」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1886361689",
+            "label": "Apple Music 日本曲目「グッドラック!マイフレンド feat. ムロツヨシ & さかなクン」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/1886361688",
+            "label": "Apple Music 香港發行「グッドラック!マイフレンド feat. ムロツヨシ & さかなクン - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://tokyoska.lnk.to/GoodLuckMyFriend",
+            "label": "官方配信頁：各平台曲目與發行入口",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "nezumi-kun-no-chokki-tv-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000001279.000031579.html",
+              "https://www.poplar.co.jp/pr/anime-nezumikun/",
+              "https://animemusicranking.com/ja/anime/7216/",
+              "https://mikiki.tokyo.jp/articles/-/46275",
+              "https://cal.syoboi.jp/tid/8063"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "nezumi-kun-no-chokki-tv-2nd-season-ed-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000001279.000031579.html",
+              "https://www.poplar.co.jp/pr/anime-nezumikun/",
+              "https://animemusicranking.com/ja/anime/7216/",
+              "https://mikiki.tokyo.jp/articles/-/46275",
+              "https://cal.syoboi.jp/tid/8063"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000001279.000031579.html",
+              "https://avexnet.jp/news/1031751"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "song",
+            "targetId": "nezumi-kun-no-chokki-tv-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000001279.000031579.html",
+              "https://animemusicranking.com/ja/anime/7216/",
+              "https://mikiki.tokyo.jp/articles/-/46275"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "tsupo-good-luck-my-friend",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1886361689",
+              "https://music.apple.com/jp/song/1886361689"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-1886361688",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/1886361688",
+              "https://music.apple.com/hk/song/1886361689"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/1886361689",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1886361689"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1886361689",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1886361689"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "tsupo-good-luck-my-friend",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000001279.000031579.html",
+              "https://avexnet.jp/news/1031751"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://mora.jp/package/43000002/ANTCD-A0000019595_F/",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://tokyoska.lnk.to/GoodLuckMyFriend"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://tokyoska.lnk.to/GoodLuckMyFriend",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://tokyoska.lnk.to/GoodLuckMyFriend"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第2期片尾曲",
+        "seasonIds": [
+          "2026-fall"
+        ],
+        "recordings": [
+          {
+            "id": "tsupo-good-luck-my-friend",
+            "title": "グッドラック!マイフレンド feat. ムロツヨシ & さかなクン",
+            "kind": "vocal",
+            "format": "unknown",
+            "credits": [
+              {
+                "name": "ムロツヨシ",
+                "role": "vocals"
+              },
+              {
+                "name": "茂木欣一",
+                "role": "vocals"
+              }
+            ]
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-1886361688",
+            "title": "グッドラック!マイフレンド feat. ムロツヨシ & さかなクン - Single",
+            "type": "single",
+            "artistDisplayName": "Tokyo Ska Paradise Orchestra",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-04-08",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "グッドラック!マイフレンド feat. ムロツヨシ & さかなクン",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "tsupo-good-luck-my-friend"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・グッドラック!マイフレンド feat. ムロツヨシ & さかなクン",
+            "url": "https://music.apple.com/hk/song/1886361689",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "tsupo-good-luck-my-friend",
+            "releaseId": "apple-hk-1886361688"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・グッドラック!マイフレンド feat. ムロツヨシ & さかなクン",
+            "url": "https://music.apple.com/jp/song/1886361689",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "tsupo-good-luck-my-friend"
+          },
+          {
+            "platform": "mora",
+            "label": "mora 日本發行頁",
+            "url": "https://mora.jp/package/43000002/ANTCD-A0000019595_F/",
+            "linkType": "direct_album",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "avex",
+            "label": "グッドラック！マイフレンド 官方配信",
+            "url": "https://tokyoska.lnk.to/GoodLuckMyFriend",
+            "linkType": "official_landing_page",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          }
+        ]
+      }
+    ]
   }
 ];
 
 // Continuing works retain their original seed and public identity.
-export const curated2026FallAnimeIds: number[] = [...([191788, 189123, 205909, 199426, 206401, 159042, 172192, 185756, 187402, 195604, 213805, 176314, 209502, 206949, 160803, 152677, 180894, 209872, 178868, 207191, 191656, 202250, 209463, 187316, 205896, 186742, 178083, 169581, 186541, 200455, 202079, 211778, 209499, 204389, 195571, 216557, 212888, 204011, 212799, 195516, 179876, 187990, 199007, 199068, 199594, 200294, 204650, 207329, 209562, 212503, 213068, 206814, 177634, 178749, 182578, 180082, 180136, 203490, 209219, 216895, 188034, 203473, 206523, 235, 202957, 158871, 142274, 8687, 966, 6149]), 176509, -3000029315, -3000027702, 182616, 210031, 207809, 171110];
+export const curated2026FallAnimeIds: number[] = [...([191788, 189123, 205909, 199426, 206401, 159042, 172192, 185756, 187402, 195604, 213805, 176314, 209502, 206949, 160803, 152677, 180894, 209872, 178868, 207191, 191656, 202250, 209463, 187316, 205896, 186742, 178083, 169581, 186541, 200455, 202079, 211778, 209499, 204389, 195571, 216557, 212888, 204011, 212799, 195516, 179876, 187990, 199007, 199068, 199594, 200294, 204650, 207329, 209562, 212503, 213068, 206814, 177634, 178749, 182578, 180082, 180136, 203490, 209219, 216895, 188034, 203473, 206523, 235, 202957, 158871, 142274, 8687, 966, 6149]), 176509, -3000029315, -3000027702, 182616, 210031, 207809, 171110, 214968];

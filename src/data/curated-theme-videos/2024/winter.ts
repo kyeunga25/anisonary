@@ -1,6 +1,8 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2024WinterThemeVideos = {
+  "159926:ED:1": [{"youtubeVideoId":"6uY701d3XCw","title":"Tielle〈La Muse perdue〉Art Track","type":"art_track","channelName":"Tielle","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "159926:OP:1": [{"youtubeVideoId":"L2W70-SyYbA","title":"coldrain〈NEW DAWN〉官方MV","type":"music_video","channelName":"coldrain","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"CO_teQjYKFY","title":"coldrain〈NEW DAWN〉Art Track","type":"art_track","channelName":"coldrain","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "137908:ED:1": [{"youtubeVideoId":"5nJVDHnyfow","title":"TVアニメ『治癒魔法の間違った使い方』ノンクレジットED｜ChouCho「Green jade」","type":"creditless_ed","channelName":"GREE Entertainment ANIME & GAME【公式】","officialStatus":"official","embeddable":true},{"youtubeVideoId":"KwLqZ1SwWVY","title":"Green jade 官方MV","channelName":"ChouCho","type":"music_video","officialStatus":"official","embeddable":false}],
   "137908:OP:1": [{"youtubeVideoId":"iuhnEHkEO0s","title":"TVアニメ『治癒魔法の間違った使い方』ノンクレジットOP｜waterweed「Cure」","type":"creditless_op","channelName":"GREE Entertainment ANIME & GAME【公式】","officialStatus":"official","embeddable":true},{"youtubeVideoId":"5meiM9GisNE","title":"Cure 官方Visualizer","channelName":"waterweed","type":"other","officialStatus":"official","embeddable":false}],
   "139518:ED:1": [{"youtubeVideoId":"PNqxji2AYPg","title":"TVアニメ『月が導く異世界道中　第二幕』ノンクレジット版第一夜特殊エンディング映像｜深澄 真（cv.花江夏樹）、識（cv.津田健次郎）「ああ人生に涙あり」","type":"creditless_ed","channelName":"MBS animation 公式チャンネル","officialStatus":"official","embeddable":true}],

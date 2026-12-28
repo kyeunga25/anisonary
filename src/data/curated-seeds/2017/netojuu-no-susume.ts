@@ -22,7 +22,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
   "sourceReferenceUrls": [
     "https://www.nhn-comico.com/news/index.nhn?docid=10739400&m=read",
     "https://www.youtube.com/watch?v=6B8Ie4bxabo",
-    "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-80.html",
+    "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-80.html",
     "https://www.mau2.com/anime/netojuunosusume",
     "https://zh.wikipedia.org/wiki/%E7%B6%B2%E8%B7%AF%E5%8B%9D%E5%88%A9%E7%B5%84"
   ],
@@ -42,11 +42,11 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
       "verifiedAt": "2026-12-04"
     },
     {
-      "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-80.html",
+      "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-80.html",
       "label": "FlyingDog｜10 話監督剪輯、獨立番外及發行",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-12-04"
+      "verifiedAt": "2026-12-28"
     },
     {
       "url": "https://www.mau2.com/anime/netojuunosusume",
@@ -81,7 +81,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 第 1–10 話片頭。第 11 話為 Blu-ray 番外，另查其實際音樂位置。",
+      "usageLabel": "日本 TV 第 1–10 話片頭。第 11 話分兩段，為 Blu-ray 附錄，未計入電視用途。",
       "credits": [
         {
           "role": "vocals",
@@ -100,7 +100,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "name": "フジファブリック"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -108,7 +108,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "label": "FlyingDog｜原盤發行及原唱、伴奏曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.youtube.com/watch?v=JNhuiwq342U",
@@ -122,7 +122,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "label": "逐話曲目｜10 話電視版",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.youtube.com/watch?v=6B8Ie4bxabo",
@@ -132,18 +132,18 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-80.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-80.html",
           "label": "FlyingDog｜10 話監督剪輯、獨立番外及發行",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://mora.jp/topics/news/netoju-oped/",
           "label": "mora 日本｜FlyingDog 原始歌曲公告及製作名義",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E8%B7%AF%E5%8B%9D%E5%88%A9%E7%B5%84",
@@ -196,7 +196,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           ],
           "sourceUrls": [
             "https://www.youtube.com/watch?v=6B8Ie4bxabo",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-80.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-80.html",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35261.html",
             "https://www.mau2.com/anime/netojuunosusume"
           ],
@@ -490,11 +490,11 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
       "followUp": [
         {
           "fields": [
-            "basic_evidence"
+            "recording_format"
           ],
-          "note": "第 11 話包含兩段番外，未併入日本 TV 第 1–10 話。",
-          "resumeWhen": "在授權 Blu-ray 或正版特典能逐段核對該話用曲時補同曲的新用途。",
-          "checkedAt": "2026-12-04"
+          "note": "電視正篇與導演剪輯盤分開。影碟番外的用曲與原播錄音不能互相推定。",
+          "resumeWhen": "取得原播版及影碟版的音軌或官方錄音對照後，再核對實際長度及剪輯。",
+          "checkedAt": "2026-12-28"
         }
       ]
     },
@@ -508,7 +508,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 第 1–10 話片尾。第 11 話為 Blu-ray 番外，另查其實際音樂位置。",
+      "usageLabel": "日本 TV 第 1–10 話片尾。第 11 話分兩段，為 Blu-ray 附錄，未計入電視用途。",
       "credits": [
         {
           "role": "vocals",
@@ -527,7 +527,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "name": "クリープハイプ"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -535,7 +535,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "label": "FlyingDog｜原盤發行及原唱、伴奏曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.youtube.com/watch?v=JNhuiwq342U",
@@ -549,7 +549,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "label": "逐話曲目｜10 話電視版",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.youtube.com/watch?v=6B8Ie4bxabo",
@@ -559,18 +559,18 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-80.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-80.html",
           "label": "FlyingDog｜10 話監督剪輯、獨立番外及發行",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://mora.jp/topics/news/netoju-oped/",
           "label": "mora 日本｜FlyingDog 原始歌曲公告及製作名義",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://zh.wikipedia.org/wiki/%E7%B6%B2%E8%B7%AF%E5%8B%9D%E5%88%A9%E7%B5%84",
@@ -623,7 +623,7 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
           ],
           "sourceUrls": [
             "https://www.youtube.com/watch?v=6B8Ie4bxabo",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-80.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-80.html",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A025341/VTCL-35262.html",
             "https://www.mau2.com/anime/netojuunosusume"
           ],
@@ -917,11 +917,11 @@ export const netojuuNoSusume: CuratedAnimeSeed = {
       "followUp": [
         {
           "fields": [
-            "basic_evidence"
+            "recording_format"
           ],
-          "note": "第 11 話包含兩段番外，未併入日本 TV 第 1–10 話。",
-          "resumeWhen": "在授權 Blu-ray 或正版特典能逐段核對該話用曲時補同曲的新用途。",
-          "checkedAt": "2026-12-04"
+          "note": "電視正篇與導演剪輯盤分開。影碟番外的用曲與原播錄音不能互相推定。",
+          "resumeWhen": "取得原播版及影碟版的音軌或官方錄音對照後，再核對實際長度及剪輯。",
+          "checkedAt": "2026-12-28"
         }
       ]
     }

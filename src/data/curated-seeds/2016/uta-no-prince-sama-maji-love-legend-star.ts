@@ -4109,7 +4109,7 @@ export const utapriLegendStar: CuratedAnimeSeed = {
           "name": "中山真斗"
         }
       ],
-      "lastVerifiedAt": "2026-12-05",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4153,6 +4153,20 @@ export const utapriLegendStar: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/628326840",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "label": "Apple Music 香港｜夢追人へのSymphony（單曲） 碟1曲2"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/628326842",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "label": "Apple Music 香港｜夢追人へのSymphony（off vocal） 碟1曲4"
         }
       ],
       "evidence": [
@@ -4285,6 +4299,30 @@ export const utapriLegendStar: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-05",
           "targetId": "https://music.apple.com/jp/song/628326842"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/628326840",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/628326840"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/628326842",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/628326842"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -4309,6 +4347,26 @@ export const utapriLegendStar: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-05",
           "recordingId": "uta-no-prince-sama-maji-love-legend-star-in-10-song-off-vocal",
           "releaseId": "apple-jp-628325979"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/628326840",
+          "platform": "Apple Music",
+          "label": "香港｜夢追人へのSymphony（單曲）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "uta-no-prince-sama-maji-love-legend-star-in-10-song-single"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/628326842",
+          "platform": "Apple Music",
+          "label": "香港｜夢追人へのSymphony（off vocal）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "uta-no-prince-sama-maji-love-legend-star-in-10-song-off-vocal"
         }
       ],
       "recordings": [
@@ -4388,6 +4446,15 @@ export const utapriLegendStar: CuratedAnimeSeed = {
           "note": "作曲與既有唱片一致；第四期原播是否沿用第二期發行的錄音尚未核定。",
           "resumeWhen": "取得第 10 話正版原片及第二期發行音軌，可比對演唱與剪輯。",
           "checkedAt": "2026-12-05"
+        },
+        {
+          "fields": [
+            "platform_availability",
+            "official_video"
+          ],
+          "note": "已核港、日商品曲頁，實際播放權限及同曲官方影片仍未確定。",
+          "resumeWhen": "有地區播放授權資料或權利方提供明列歌曲和演出名義的影片時再查。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },

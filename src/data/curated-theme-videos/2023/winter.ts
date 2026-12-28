@@ -99,4 +99,6 @@ export const curated2023WinterThemeVideos = {
   "156067:ED:1": [{"youtubeVideoId":"7wt080JOlrQ","title":"内田雄馬「Happy-go-Journey」MUSIC VIDEO","channelName":"内田雄馬 OFFICIAL","type":"music_video","officialStatus":"official","embeddable":false}],
   "156067:OP:1": [{"youtubeVideoId":"KeJ4sIFqetU","title":"贅沢な匙","channelName":"Yuri Kuriyama - Topic","type":"art_track","officialStatus":"official","embeddable":false}],
   "158870:OP:1": [{"youtubeVideoId":"kbsRaNXfsew","title":"めざせポケモンマスター -with my friends-｜公式オープニングテーマ","channelName":"Sony Music (Japan)","type":"other","officialStatus":"official","embeddable":false}],
+  "144553:ED:4": [{"youtubeVideoId":"DZDt8zk3804","title":"【最強陰陽師】TV アニメ「最強陰陽師の異世界転生記」ノンクレジットED｜イーファ( CV.和氣あず未 )× アミュ( CV.稗田寧々 )× メイベル ( CV.鬼頭明里 )「リンク」","channelName":"Asmik Ace","type":"creditless_ed","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "145665:ED:1": [{"youtubeVideoId":"sb0oFhm1H1U","title":"アニメ『NieR:Automata Ver1.1a』ノンクレジットエンディングムービー","channelName":"アニプレックス チャンネル","type":"creditless_ed","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;

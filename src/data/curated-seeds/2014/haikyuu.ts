@@ -112,7 +112,7 @@ export const anime20464: CuratedAnimeSeed = {
           "groupName": "SPYAIR"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -120,7 +120,7 @@ export const anime20464: CuratedAnimeSeed = {
           "label": "Sony Music｜イマジネーション兩版單曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://haikyu.jp/season1/index.html",
@@ -155,7 +155,7 @@ export const anime20464: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜イマジネーション",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1535535212",
@@ -205,6 +205,13 @@ export const anime20464: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1535535210",
+          "label": "Apple Music 香港｜發行版別與曲目清單",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -440,6 +447,22 @@ export const anime20464: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "my5OTQpYgu0"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1535535210",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1535535210",
+            "https://music.apple.com/hk/song/1535535212",
+            "https://www.sonymusic.co.jp/artist/spyair/info/439425"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -451,7 +474,8 @@ export const anime20464: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
-          "recordingId": "haikyuu-to-the-top-2-ed-2-song-original-single-full"
+          "recordingId": "haikyuu-to-the-top-2-ed-2-song-original-single-full",
+          "releaseId": "apple-hk-1535535210"
         },
         {
           "url": "https://music.apple.com/jp/song/1535535212",
@@ -640,6 +664,27 @@ export const anime20464: CuratedAnimeSeed = {
               "position": 1
             }
           ]
+        },
+        {
+          "id": "apple-hk-1535535210",
+          "title": "イマジネーション",
+          "type": "ep",
+          "date": {
+            "value": "2014-04-30",
+            "precision": "day"
+          },
+          "artistDisplayName": "SPYAIR",
+          "edition": "香港區數位版",
+          "region": "HK",
+          "tracks": [
+            {
+              "title": "イマジネーション",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "haikyuu-to-the-top-2-ed-2-song-original-single-full"
+            }
+          ],
+          "label": "Sony Music Labels Inc."
         }
       ],
       "followUp": [

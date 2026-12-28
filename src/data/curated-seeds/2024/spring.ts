@@ -108,7 +108,7 @@ export const curated2024SpringSeeds: CuratedCatalogAnimeSeed[] = [
   {"anilistId":143271,"id":"curated-143271","slug":"mahouka-koukou-no-rettousei-3rd-season","seasonIds":["2024-spring"],"startDate":"2024-04-05","titleJa":"魔法科高校の劣等生 第3シーズン","titleZhHant":"魔法科高中的劣等生 第3季","titleRomaji":"Mahouka Koukou no Rettousei 3rd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx143271-o5wry0ohH9R3.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/143271-llmIgJN9tu3l.jpg","editorialWeekday":5,"broadcastLabel":"第3季TOKYO MX／とちぎテレビ／群馬テレビ／BS112024年4月5日週五23:30起","status":"finished","officialSiteUrl":"https://mahouka.jp/3rd/","anilistUrl":"https://anilist.co/anime/143271","imageSourceUrl":"https://anilist.co/anime/143271","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/11026","https://bgm.tv/subject/364522"],"animeThemesUrl":"https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season","themes":[{"type":"OP","sequence":1,"titleJa":"Shouted Serenade","artistDisplayName":"LiSA","id":"mahouka-koukou-no-rettousei-3rd-season-op-1","songId":"mahouka-koukou-no-rettousei-3rd-season-op-1-song","sources":[{"label":"アニプレックス チャンネル 官方影片","url":"https://www.youtube.com/watch?v=GFW7P55j0-g","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://mahouka.jp/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://mahouka.jp/3rd/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=fR7e0N1UkRI","label":"官方原MV｜LiSA","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004","label":"LiSA 官方｜單曲三版、明示TV與Instrumental逐曲表","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=wkBL3LkY3zY","label":"官方原期完結紀念合作影片｜LiSA","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/yagikairi/info/564598","label":"Sony Music｜6月28日全四首完結紀念合作影片及最終話播出","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3","label":"まうまう｜全季逐話主題曲及三章輪替","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://anisonlist.net/the-irregular-at-magic-high-school/","label":"AnisonList｜原TV全季逐話曲表","language":"en","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29","label":"中文逐曲及第1話片尾交叉","language":"zh-Hant","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/news/?id=65110","label":"製作方｜本期四首原主題曲及各實體發行","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254553/","label":"リスアニ｜同核四首發行、盤別、原TV章別","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/lisa/info/562210","label":"Sony Music｜LiSA 4月6日先行配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lisa.lnk.to/ShoutedSerenade_DG","label":"LiSA 官方｜原期單曲數碼配信一覽","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lisa.lnk.to/Shouted_Serenade_PKG","label":"LiSA 官方｜實體單曲正式入口","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3/ep/1","label":"まうまう｜第1話特別片尾候補","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3/ep/13","label":"まうまう｜6月28日末話正式OP及ED","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/package/","label":"製作方｜雙七篇第1卷與特典角色歌","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://news.aniplex.co.jp/detail.html?id=69632","label":"Aniplex｜三章集數分組與2026年紀念再配信、無存檔","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/package/?page=ost","label":"製作方｜本期三章原聲帶劇伴","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://mahouka.jp/3rd/","linkType":"official_landing_page","region":"JP"},{"url":"https://lisa.lnk.to/ShoutedSerenade_DG","label":"〈Shouted Serenade〉先行配信","linkType":"official_landing_page","region":"UNKNOWN","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown","releaseId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-digital-20240406"},{"url":"https://lisa.lnk.to/Shouted_Serenade_PKG","label":"〈Shouted Serenade〉三盤官方入口","linkType":"official_landing_page","region":"JP","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"LiSA","role":"lyrics"},{"name":"田淵智也","role":"lyrics"},{"name":"田淵智也","role":"composition"},{"name":"堀江晶太","role":"arrangement"},{"name":"LiSA","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/","https://mahouka.jp/3rd/onair/"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://mahouka.jp/3rd/music/"],"verifiedAt":"2026-10-20"},{"target":"video","targetId":"fR7e0N1UkRI","fields":["url","title","type"],"sourceUrls":["https://www.youtube.com/watch?v=fR7e0N1UkRI","https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"wkBL3LkY3zY","fields":["url","title","type"],"sourceUrls":["https://www.youtube.com/watch?v=wkBL3LkY3zY","https://www.sonymusic.co.jp/artist/yagikairi/info/564598"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-op-1","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/","https://www.mau2.com/anime/mahoukakoukounorettousei-3","https://anisonlist.net/the-irregular-at-magic-high-school/"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"mahouka-koukou-no-rettousei-3rd-season-op-1-song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/","https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-op-1","fields":["usage"],"sourceUrls":["https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004","https://mahouka.jp/3rd/news/?id=65110"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-cd","fields":["title","kind"],"sourceUrls":["https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-instrumental","fields":["title","kind"],"sourceUrls":["https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-tv","fields":["title","kind","format"],"sourceUrls":["https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2490-1","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004","https://mahouka.jp/3rd/music/","https://www.lisani.jp/0000254553/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2492","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004","https://mahouka.jp/3rd/music/","https://www.lisani.jp/0000254553/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2493-4","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://k.lxixsxa.com/s/n29/page/rls_shoutedserenade?ima=0000&link=ROBO004","https://mahouka.jp/3rd/music/","https://www.lisani.jp/0000254553/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-digital-20240406","fields":["title","artist","type","date","tracklist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/lisa/info/562210","https://lisa.lnk.to/ShoutedSerenade_DG"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://lisa.lnk.to/ShoutedSerenade_DG","fields":["url","type"],"sourceUrls":["https://lisa.lnk.to/ShoutedSerenade_DG"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://lisa.lnk.to/Shouted_Serenade_PKG","fields":["url","type"],"sourceUrls":["https://lisa.lnk.to/Shouted_Serenade_PKG"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈Shouted Serenade〉：官方Music明列LiSA與田淵智也共同作詞、田淵智也曲、堀江晶太編；本曲與歷季主題曲分開。","resumeWhen":"詳細階段重用本頁原single三種edition逐曲表補錄音、收錄及確切平台。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-cd","title":"Shouted Serenade","format":"unknown","kind":"vocal"},{"id":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-instrumental","title":"Shouted Serenade -Instrumental-","format":"unknown","kind":"instrumental"},{"id":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-tv","title":"Shouted Serenade -TV ver.-","format":"tv","kind":"vocal"}],"releases":[{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2490-1","title":"Shouted Serenade","type":"single","artistDisplayName":"LiSA","date":{"value":"2024-05-22","precision":"day"},"edition":"初回生産限定盤 CD+GOODS","tracks":[{"position":1,"title":"Shouted Serenade","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-cd"},{"position":4,"title":"Shouted Serenade -Instrumental-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-instrumental"}],"catalogNumber":"VVCL-2490/1","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2492","title":"Shouted Serenade","type":"single","artistDisplayName":"LiSA","date":{"value":"2024-05-22","precision":"day"},"edition":"通常盤 CD","tracks":[{"position":1,"title":"Shouted Serenade","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-cd"},{"position":4,"title":"Shouted Serenade -Instrumental-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-instrumental"}],"catalogNumber":"VVCL-2492","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2493-4","title":"Shouted Serenade","type":"single","artistDisplayName":"LiSA","date":{"value":"2024-05-22","precision":"day"},"edition":"期間生産限定盤 CD+Blu-ray","tracks":[{"position":1,"title":"Shouted Serenade","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-cd"},{"position":4,"title":"Shouted Serenade -Instrumental-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-instrumental"},{"position":5,"title":"Shouted Serenade -TV ver.-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-tv"}],"catalogNumber":"VVCL-2493/4","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-shouted-serenade-digital-20240406","title":"Shouted Serenade","type":"single","artistDisplayName":"LiSA","date":{"value":"2024-04-06","precision":"day"},"edition":"原期先行數碼單曲","tracks":[{"position":1,"title":"Shouted Serenade"}]}]},{"type":"ED","sequence":1,"titleJa":"recall","artistDisplayName":"八木海莉","id":"mahouka-koukou-no-rettousei-3rd-season-ed-1","songId":"mahouka-koukou-no-rettousei-3rd-season-ed-1-song","sources":[{"label":"アニプレックス チャンネル 官方影片","url":"https://www.youtube.com/watch?v=V6XRkxO-OPY","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://mahouka.jp/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://mahouka.jp/3rd/music/?page=ed01","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=RADvWaefL_U","label":"官方原MV｜八木海莉","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sma.co.jp/s/sma/news/detail/106398?ima=0000&link=ROBO004","label":"Sony Music Artists｜4月19日原MV發布及官方連結","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=Lg6mEPifiYk","label":"官方原期完結紀念合作影片｜八木海莉","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/yagikairi/info/564598","label":"Sony Music｜6月28日全四首完結紀念合作影片及最終話播出","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3","label":"まうまう｜全季逐話主題曲及三章輪替","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://anisonlist.net/the-irregular-at-magic-high-school/","label":"AnisonList｜原TV全季逐話曲表","language":"en","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29","label":"中文逐曲及第1話片尾交叉","language":"zh-Hant","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/yagikairi/info/562058","label":"Sony Music｜八木海莉單曲詞曲編、Anime version及伴奏","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/news/?id=65110","label":"製作方｜本期四首原主題曲及各實體發行","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E6%B5%B7%E8%8E%89","label":"中文八木海莉作品表｜recall正式詞曲編及日期","language":"zh-Hant","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/yagikairi/info/562350","label":"Sony Music｜recall 完整版4月13日先行配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/yagikairi/info/561859","label":"Sony Music｜recall Anime version 3月25日先行配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://music.bugs.co.kr/album/34498444?wl_ref=S_tr_01_04","label":"Bugs｜3月25日Anime version發行及平台商品","language":"multi","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254553/","label":"リスアニ｜同核四首發行、盤別、原TV章別","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://yagikairi.lnk.to/CI6Sfr","label":"八木海莉官方｜實體單曲正式入口","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://kmu.lnk.to/recall","label":"八木海莉官方｜數碼曲目配信一覽","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3/ep/1","label":"まうまう｜第1話特別片尾候補","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://news.aniplex.co.jp/detail.html?id=69632","label":"Aniplex｜三章集數分組與2026年紀念再配信、無存檔","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://mahouka.jp/3rd/","linkType":"official_landing_page","region":"JP"},{"url":"https://yagikairi.lnk.to/CI6Sfr","label":"〈recall〉期間生産限定盤","linkType":"official_landing_page","region":"JP","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown","releaseId":"mahouka-koukou-no-rettousei-3rd-season-kscl-3508-9"},{"url":"https://kmu.lnk.to/recall","label":"〈recall〉官方數碼配信一覽","linkType":"official_landing_page","region":"UNKNOWN","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"八木海莉","role":"vocals"},{"name":"八木海莉","role":"lyrics"},{"name":"八木海莉","role":"composition"},{"name":"TAAR","role":"arrangement"}],"usageLabel":"ダブルセブン編片尾曲","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed01"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed01","https://mahouka.jp/3rd/onair/"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-1"},{"target":"video","targetId":"RADvWaefL_U","fields":["url","title","type"],"sourceUrls":["https://www.youtube.com/watch?v=RADvWaefL_U","https://www.sma.co.jp/s/sma/news/detail/106398?ima=0000&link=ROBO004"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"Lg6mEPifiYk","fields":["url","title","type"],"sourceUrls":["https://www.youtube.com/watch?v=Lg6mEPifiYk","https://www.sonymusic.co.jp/artist/yagikairi/info/564598"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-1","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed01","https://www.mau2.com/anime/mahoukakoukounorettousei-3","https://anisonlist.net/the-irregular-at-magic-high-school/"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-1-song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed01","https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-1","fields":["usage"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/562058","https://mahouka.jp/3rd/news/?id=65110"],"verifiedAt":"2026-11-07"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/562058","https://zh.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E6%B5%B7%E8%8E%89"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-recall-full","fields":["title","kind","format"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/562350","https://www.sonymusic.co.jp/artist/yagikairi/info/562058"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-recall-anime-version","fields":["title","kind","format"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/561859","https://www.sonymusic.co.jp/artist/yagikairi/info/562058","https://music.bugs.co.kr/album/34498444?wl_ref=S_tr_01_04"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-recall-instrumental","fields":["title","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/562058"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-kscl-3508-9","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/562058","https://mahouka.jp/3rd/music/?page=ed01","https://www.lisani.jp/0000254553/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://yagikairi.lnk.to/CI6Sfr","fields":["url","type"],"sourceUrls":["https://yagikairi.lnk.to/CI6Sfr"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-recall-anime-digital-20240325","fields":["title","artist","type","date","tracklist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/561859","https://music.bugs.co.kr/album/34498444?wl_ref=S_tr_01_04"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-recall-full-digital-20240413","fields":["title","artist","type","date","tracklist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/yagikairi/info/562350","https://zh.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E6%B5%B7%E8%8E%89"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://kmu.lnk.to/recall","fields":["url","type"],"sourceUrls":["https://kmu.lnk.to/recall"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈recall〉：官方Music明列ダブルセブン編ED及八木海莉；創作感言未當完整詞曲編職位名單。","resumeWhen":"詳細階段重用本曲single逐曲表補詞曲編、版本及平台，其他篇章ED另列。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"mahouka-koukou-no-rettousei-3rd-season-recall-full","title":"recall","format":"full","kind":"vocal"},{"id":"mahouka-koukou-no-rettousei-3rd-season-recall-anime-version","title":"recall - Anime version -","format":"tv","kind":"vocal"},{"id":"mahouka-koukou-no-rettousei-3rd-season-recall-instrumental","title":"recall -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"mahouka-koukou-no-rettousei-3rd-season-kscl-3508-9","title":"recall","type":"single","artistDisplayName":"八木海莉","date":{"value":"2024-05-08","precision":"day"},"edition":"期間生産限定盤 CD+Blu-ray","tracks":[{"position":1,"title":"recall"},{"position":3,"title":"recall -Anime version-"},{"position":4,"title":"recall -Instrumental-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-recall-instrumental"}],"catalogNumber":"KSCL-3508/9","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-recall-anime-digital-20240325","title":"recall - Anime version -","type":"single","artistDisplayName":"八木海莉","date":{"value":"2024-03-25","precision":"day"},"edition":"先行數碼單曲","tracks":[{"position":1,"title":"recall - Anime version -","recordingId":"mahouka-koukou-no-rettousei-3rd-season-recall-anime-version"}]},{"id":"mahouka-koukou-no-rettousei-3rd-season-recall-full-digital-20240413","title":"recall","type":"single","artistDisplayName":"八木海莉","date":{"value":"2024-04-13","precision":"day"},"edition":"原期先行數碼單曲（完整版）","tracks":[{"position":1,"title":"recall","recordingId":"mahouka-koukou-no-rettousei-3rd-season-recall-full"}]}]},{"type":"ED","sequence":2,"titleJa":"スノーノワール","artistDisplayName":"三月のパンタシア","id":"mahouka-koukou-no-rettousei-3rd-season-ed-2","songId":"mahouka-koukou-no-rettousei-3rd-season-ed-2-song","sources":[{"label":"アニプレックス チャンネル 官方影片","url":"https://www.youtube.com/watch?v=-h7x_irpKfE","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://mahouka.jp/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://mahouka.jp/3rd/music/?page=ed02","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=OCHtx1vfXFc","label":"官方原期完結紀念合作影片｜三月のパンタシア","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/yagikairi/info/564598","label":"Sony Music｜6月28日全四首完結紀念合作影片及最終話播出","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3","label":"まうまう｜全季逐話主題曲及三章輪替","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://anisonlist.net/the-irregular-at-magic-high-school/","label":"AnisonList｜原TV全季逐話曲表","language":"en","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29","label":"中文逐曲及第1話片尾交叉","language":"zh-Hant","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563696","label":"Sony Music｜單曲發行、詞曲編、TV size及伴奏","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/news/?id=65110","label":"製作方｜本期四首原主題曲及各實體發行","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://ssl.sme.co.jp/artist/sangatsunophantasia/info/563137","label":"Sony Music｜5月10日MV公告、みあ實唱及詞曲編","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563012","label":"Sony Music｜5月4日已上架、主唱及逐曲詞曲編","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.joqr.co.jp/ag/article/125156/","label":"文化放送｜みあ就原期發行、實唱與MV受訪","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254553/","label":"リスアニ｜同核四首發行、盤別、原TV章別","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://3pasi.lnk.to/WGtc7k","label":"三月のパンタシア官方｜實體單曲入口","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/jp/album/1746685636","label":"Apple Music 日本｜スノーノワール單曲平台商品","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://3pasi.lnk.to/SnowNoir","label":"三月のパンタシア官方｜數碼配信一覽","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/564614","label":"Sony Music｜愛の不可思議兩版實際日期、逐曲署名和CD／MV軌位","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://news.aniplex.co.jp/detail.html?id=69632","label":"Aniplex｜三章集數分組與2026年紀念再配信、無存檔","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://mahouka.jp/3rd/","linkType":"official_landing_page","region":"JP"},{"url":"https://3pasi.lnk.to/WGtc7k","label":"〈スノーノワール〉期間生産限定盤","linkType":"official_landing_page","region":"JP","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown","releaseId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2471-2"},{"url":"https://3pasi.lnk.to/SnowNoir","label":"〈スノーノワール〉先行配信","linkType":"official_landing_page","region":"UNKNOWN","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown","releaseId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-digital-20240504"},{"url":"https://music.apple.com/jp/album/1746685636","label":"Apple Music 日本｜先行單曲","linkType":"direct_album","region":"JP","platform":"Apple Music","verifiedAt":"2026-11-07","availability":"unknown","releaseId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-digital-20240504"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"三月のパンタシア","role":"vocals"},{"name":"みあ","role":"lyrics"},{"name":"くぅ(NEE)","role":"lyrics"},{"name":"くぅ(NEE)","role":"composition"},{"name":"くぅ(NEE)","role":"arrangement"},{"name":"みあ","role":"vocals"}],"titleRomaji":"Snow Noir","usageLabel":"スティープルチェース編片尾曲","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed02"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed02","https://mahouka.jp/3rd/onair/"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-2"},{"target":"video","targetId":"OCHtx1vfXFc","fields":["url","title","type"],"sourceUrls":["https://www.youtube.com/watch?v=OCHtx1vfXFc","https://www.sonymusic.co.jp/artist/yagikairi/info/564598"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-2","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed02","https://www.mau2.com/anime/mahoukakoukounorettousei-3","https://anisonlist.net/the-irregular-at-magic-high-school/"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-2-song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed02","https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-2","fields":["usage"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563696","https://mahouka.jp/3rd/news/?id=65110"],"verifiedAt":"2026-11-07"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563696","https://ssl.sme.co.jp/artist/sangatsunophantasia/info/563137","https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563012","https://www.joqr.co.jp/ag/article/125156/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-cd","fields":["title","kind","credits"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563696","https://ssl.sme.co.jp/artist/sangatsunophantasia/info/563137"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-tv","fields":["title","kind","format"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563696","https://www.lisani.jp/0000254553/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-instrumental","fields":["title","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563696","https://www.lisani.jp/0000254553/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2471-2","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563696","https://www.lisani.jp/0000254553/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://3pasi.lnk.to/WGtc7k","fields":["url","type"],"sourceUrls":["https://3pasi.lnk.to/WGtc7k"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-digital-20240504","fields":["title","artist","type","date","tracklist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/563012","https://music.apple.com/jp/album/1746685636","https://www.joqr.co.jp/ag/article/125156/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://3pasi.lnk.to/SnowNoir","fields":["url","type"],"sourceUrls":["https://3pasi.lnk.to/SnowNoir"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://music.apple.com/jp/album/1746685636","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/album/1746685636"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2530-2","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/564614"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2533","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://www.sonymusic.co.jp/artist/sangatsunophantasia/info/564614"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈スノーノワール〉：官方Music明列スティープルチェース編ED及三月のパンタシア；一般團體介紹不直接當本曲歌唱或詞曲編名單。","resumeWhen":"詳細階段重用本篇章single逐曲職位及錄音表補詞曲編、版本和確切平台。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-cd","title":"スノーノワール","format":"unknown","kind":"vocal","credits":[{"name":"みあ","role":"vocals"}]},{"id":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-tv","title":"スノーノワール -TV size-","format":"tv","kind":"vocal"},{"id":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-instrumental","title":"スノーノワール -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2471-2","title":"スノーノワール","type":"single","artistDisplayName":"三月のパンタシア","date":{"value":"2024-05-29","precision":"day"},"edition":"期間生産限定盤 CD+DVD","tracks":[{"position":1,"title":"スノーノワール","recordingId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-cd"},{"position":2,"title":"スノーノワール -TV size-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-tv"},{"position":3,"title":"スノーノワール -Instrumental-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-instrumental"}],"catalogNumber":"VVCL-2471/2","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-snow-noir-digital-20240504","title":"スノーノワール","type":"single","artistDisplayName":"三月のパンタシア","date":{"value":"2024-05-04","precision":"day"},"edition":"原期先行數碼單曲","tracks":[{"position":1,"title":"スノーノワール"}]},{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2530-2","title":"愛の不可思議","type":"album","artistDisplayName":"三月のパンタシア","date":{"value":"2024-08-21","precision":"day"},"edition":"完全生産限定盤 CD+LIVE Blu-ray+小說","tracks":[{"position":6,"title":"スノーノワール"}],"catalogNumber":"VVCL-2530/2","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2533","title":"愛の不可思議","type":"album","artistDisplayName":"三月のパンタシア","date":{"value":"2024-08-21","precision":"day"},"edition":"通常盤 CD","tracks":[{"position":6,"title":"スノーノワール"}],"catalogNumber":"VVCL-2533","region":"JP"}]},{"type":"ED","sequence":3,"titleJa":"紫苑の花束を","artistDisplayName":"ASCA","id":"mahouka-koukou-no-rettousei-3rd-season-ed-3","songId":"mahouka-koukou-no-rettousei-3rd-season-ed-3-song","sources":[{"label":"アニプレックス チャンネル 官方影片","url":"https://www.youtube.com/watch?v=dEqc2M6g6cw","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://mahouka.jp/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://mahouka.jp/3rd/music/?page=ed03","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=IbmrFglLWNk","label":"官方原MV｜ASCA","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/asca/info/563819","label":"Sony Music｜6月1日先行配信及官方MV","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=dtZrBQ2-C-U","label":"官方原期完結紀念合作影片｜ASCA","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/yagikairi/info/564598","label":"Sony Music｜6月28日全四首完結紀念合作影片及最終話播出","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3","label":"まうまう｜全季逐話主題曲及三章輪替","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://anisonlist.net/the-irregular-at-magic-high-school/","label":"AnisonList｜原TV全季逐話曲表","language":"en","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29","label":"中文逐曲及第1話片尾交叉","language":"zh-Hant","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/asca/info/561861","label":"Sony Music｜ASCA單曲三版、逐曲署名及TV size","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://mahouka.jp/3rd/news/?id=65110","label":"製作方｜本期四首原主題曲及各實體發行","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F","label":"中文曲目表｜ASCA章別、詞曲編、發行及版別","language":"zh-Hans","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.suruga-ya.jp/product/detail/120158265","label":"駿河屋｜VVCL-2506實際CD曲序","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.generasia.com/wiki/Shion_no_Hanataba_wo","label":"generasia｜ASCA各實體盤的器樂軌序","language":"en","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://asca.lnk.to/FGX0Ja","label":"ASCA官方｜實體單曲入口","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/jp/album/1751738628","label":"Apple Music 日本｜ASCA後續數碼EP商品","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://asca.lnk.to/ShionnoHanatabao","label":"ASCA官方｜數碼配信一覽","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://news.aniplex.co.jp/detail.html?id=69632","label":"Aniplex｜三章集數分組與2026年紀念再配信、無存檔","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/mahoukakoukounorettousei-3/ep/13","label":"まうまう｜6月28日末話正式OP及ED","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://mahouka.jp/3rd/","linkType":"official_landing_page","region":"JP"},{"url":"https://asca.lnk.to/FGX0Ja","label":"〈紫苑の花束を〉官方實體盤入口","linkType":"official_landing_page","region":"JP","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown"},{"url":"https://asca.lnk.to/ShionnoHanatabao","label":"〈紫苑の花束を〉官方數碼配信","linkType":"official_landing_page","region":"UNKNOWN","platform":"Sony Music","verifiedAt":"2026-11-07","availability":"unknown","releaseId":"mahouka-koukou-no-rettousei-3rd-season-shion-digital-ep-20240626"},{"url":"https://music.apple.com/jp/album/1751738628","label":"Apple Music 日本｜數碼EP","linkType":"direct_album","region":"JP","platform":"Apple Music","verifiedAt":"2026-11-07","availability":"unknown","releaseId":"mahouka-koukou-no-rettousei-3rd-season-shion-digital-ep-20240626"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"ASCA","role":"vocals"},{"name":"ASCA","role":"lyrics"},{"name":"minami rumi","role":"lyrics"},{"name":"篤志","role":"composition"},{"name":"篤志","role":"arrangement"}],"titleRomaji":"Shion no Hanataba wo","usageLabel":"古都内乱編片尾曲","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed03"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed03","https://mahouka.jp/3rd/onair/"],"verifiedAt":"2026-10-20","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-3"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/mahouka_koukou_no_rettousei_3rd_season"],"verifiedAt":"2026-08-30","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-3"},{"target":"video","targetId":"IbmrFglLWNk","fields":["url","title","type"],"sourceUrls":["https://www.youtube.com/watch?v=IbmrFglLWNk","https://www.sonymusic.co.jp/artist/asca/info/563819"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"dtZrBQ2-C-U","fields":["url","title","type"],"sourceUrls":["https://www.youtube.com/watch?v=dtZrBQ2-C-U","https://www.sonymusic.co.jp/artist/yagikairi/info/564598"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-3","fields":["usage"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed03","https://www.mau2.com/anime/mahoukakoukounorettousei-3","https://anisonlist.net/the-irregular-at-magic-high-school/"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-3-song","fields":["title","artist"],"sourceUrls":["https://mahouka.jp/3rd/music/?page=ed03","https://zh.wikipedia.org/wiki/%E9%AD%94%E6%B3%95%E7%A7%91%E9%AB%98%E4%B8%AD%E7%9A%84%E5%8A%A3%E7%AD%89%E7%94%9F_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"mahouka-koukou-no-rettousei-3rd-season-ed-3","fields":["usage"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/561861","https://mahouka.jp/3rd/news/?id=65110"],"verifiedAt":"2026-11-07"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/561861","https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-shion-cd","fields":["title","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/561861","https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"mahouka-koukou-no-rettousei-3rd-season-shion-tv","fields":["title","kind","format"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/561861","https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F","https://www.suruga-ya.jp/product/detail/120158265"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2503-4","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/561861","https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F","https://www.generasia.com/wiki/Shion_no_Hanataba_wo"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2505","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/561861","https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F","https://www.generasia.com/wiki/Shion_no_Hanataba_wo"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2506-7","fields":["title","artist","type","date","tracklist","edition","catalog_number"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/561861","https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F","https://www.suruga-ya.jp/product/detail/120158265"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://asca.lnk.to/FGX0Ja","fields":["url","type"],"sourceUrls":["https://asca.lnk.to/FGX0Ja"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-shion-digital-20240601","fields":["title","artist","type","date","tracklist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/asca/info/563819","https://moegirl.icu/%E5%B0%86%E7%B4%AB%E8%8B%91%E7%9A%84%E8%8A%B1%E6%9D%9F"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"mahouka-koukou-no-rettousei-3rd-season-shion-digital-ep-20240626","fields":["title","artist","type","date","tracklist"],"sourceUrls":["https://music.apple.com/jp/album/1751738628","https://asca.lnk.to/ShionnoHanatabao"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://asca.lnk.to/ShionnoHanatabao","fields":["url","type"],"sourceUrls":["https://asca.lnk.to/ShionnoHanatabao"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://music.apple.com/jp/album/1751738628","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/album/1751738628"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈紫苑の花束を〉：官方Music明列古都内乱編ED及ASCA；其他季Howling用途與本曲分開。","resumeWhen":"詳細階段重用本曲官方single逐曲職位、錄音與收錄表補其餘欄位。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"mahouka-koukou-no-rettousei-3rd-season-shion-cd","title":"紫苑の花束を","format":"unknown","kind":"vocal"},{"id":"mahouka-koukou-no-rettousei-3rd-season-shion-tv","title":"紫苑の花束を -TV size-","format":"tv","kind":"vocal"}],"releases":[{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2503-4","title":"紫苑の花束を","type":"single","artistDisplayName":"ASCA","date":{"value":"2024-06-26","precision":"day"},"edition":"初回生産限定盤 CD+Blu-ray","tracks":[{"position":1,"title":"紫苑の花束を","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shion-cd"},{"position":4,"title":"紫苑の花束を -Instrumental-"}],"catalogNumber":"VVCL-2503/4","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2505","title":"紫苑の花束を","type":"single","artistDisplayName":"ASCA","date":{"value":"2024-06-26","precision":"day"},"edition":"通常盤 CD","tracks":[{"position":1,"title":"紫苑の花束を","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shion-cd"},{"position":4,"title":"紫苑の花束を -Instrumental-"}],"catalogNumber":"VVCL-2505","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-vvcl-2506-7","title":"紫苑の花束を","type":"single","artistDisplayName":"ASCA","date":{"value":"2024-06-26","precision":"day"},"edition":"期間生産限定盤 CD+Blu-ray（動畫盤）","tracks":[{"position":1,"title":"紫苑の花束を","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shion-cd"},{"position":4,"title":"紫苑の花束を -TV size-","recordingId":"mahouka-koukou-no-rettousei-3rd-season-shion-tv"},{"position":5,"title":"紫苑の花束を -Instrumental-"}],"catalogNumber":"VVCL-2506/7","region":"JP"},{"id":"mahouka-koukou-no-rettousei-3rd-season-shion-digital-20240601","title":"紫苑の花束を","type":"single","artistDisplayName":"ASCA","date":{"value":"2024-06-01","precision":"day"},"edition":"原期先行數碼曲目","tracks":[{"position":1,"title":"紫苑の花束を"}]},{"id":"mahouka-koukou-no-rettousei-3rd-season-shion-digital-ep-20240626","title":"紫苑の花束を","type":"ep","artistDisplayName":"ASCA","date":{"value":"2024-06-26","precision":"day"},"edition":"數碼EP","tracks":[{"position":1,"title":"紫苑の花束を"},{"position":4,"title":"紫苑の花束を (Instrumental)"}]}]}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://mahouka.jp/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://mahouka.jp/3rd/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://mahouka.jp/3rd/music/?page=ed01","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://mahouka.jp/3rd/music/?page=ed02","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://mahouka.jp/3rd/music/?page=ed03","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"broadcastTimeJst":"23:30"},
   {"anilistId":156023,"id":"curated-156023","slug":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii","seasonIds":["2024-spring"],"startDate":"2024-04-05","titleJa":"魔王の俺が奴隷エルフを嫁にしたんだが、どう愛でればいい？","titleZhHant":"身為魔王的我娶了奴隸精靈為妻，該如何表白我的愛？","titleRomaji":"Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx156023-cY4NC8gCcAg7.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/156023-0LHytkAZy4mL.jpg","editorialWeekday":5,"broadcastLabel":"TOKYO MX2024年4月4日週四24:30起（曆日4月5日00:30）；ABEMA第1話同時、第2話起先行一週","status":"finished","officialSiteUrl":"https://madome-anime.com/","anilistUrl":"https://anilist.co/anime/156023","imageSourceUrl":"https://anilist.co/anime/156023","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/11410","https://bgm.tv/subject/406251"],"animeThemesUrl":"https://animethemes.moe/anime/maou_no_ore_ga_dorei_elf_wo_yome_ni_shitanda_ga_dou_medereba_ii","themes":[{"type":"OP","sequence":1,"titleJa":"ワカラナイアイ","artistDisplayName":"The Brow Beat","id":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1","songId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1-song","sources":[{"label":"TMSアニメ公式チャンネル 官方影片","url":"https://www.youtube.com/watch?v=0POKPNl1zy4","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://madome-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/maou_no_ore_ga_dorei_elf_wo_yome_ni_shitanda_ga_dou_medereba_ii","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://madome-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.atpress.ne.jp/news/389666","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://thebrowbeat.jp/news/detail/5738","label":"The Brow Beat 官方MV及同曲詞曲編","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://thebrowbeat.jp/news/detail/6634","label":"The Brow Beat 專輯兩版曲序與品番","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://madome-anime.com/","linkType":"official_landing_page","region":"JP"},{"platform":"動畫官方網站","label":"ワカラナイアイ 官方配信入口","url":"https://madome-anime.com/music/","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"The Brow Beat","role":"vocals"},{"name":"Ryuji","role":"lyrics"},{"name":"コバヤシユウジ","role":"lyrics"},{"name":"宮田'レフティ'リョウ","role":"composition"},{"name":"コバヤシユウジ","role":"composition"},{"name":"宮田'レフティ'リョウ","role":"arrangement"}],"titleRomaji":"Wakaranai Ai","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://madome-anime.com/music/"],"verifiedAt":"2026-10-20","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://madome-anime.com/music/","https://www.atpress.ne.jp/news/389666"],"verifiedAt":"2026-10-20","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/maou_no_ore_ga_dorei_elf_wo_yome_ni_shitanda_ga_dou_medereba_ii"],"verifiedAt":"2026-08-30","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/maou_no_ore_ga_dorei_elf_wo_yome_ni_shitanda_ga_dou_medereba_ii"],"verifiedAt":"2026-08-30","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://thebrowbeat.jp/news/detail/5738"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://madome-anime.com/music/"],"verifiedAt":"2026-11-07","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://madome-anime.com/music/"],"verifiedAt":"2026-11-07","targetId":"wakaranai-ai-20240508"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://thebrowbeat.jp/news/detail/6634"],"verifiedAt":"2026-11-07","targetId":"the-brow-beat-20250409-limited"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://thebrowbeat.jp/news/detail/6634"],"verifiedAt":"2026-11-07","targetId":"the-brow-beat-20250409-regular"},{"target":"link","fields":["url","type"],"sourceUrls":["https://madome-anime.com/music/"],"verifiedAt":"2026-11-07","targetId":"https://madome-anime.com/music/"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://thebrowbeat.jp/news/detail/5738"],"verifiedAt":"2026-11-07","targetId":"cSLevMrV1Yo"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"原期數位單曲與翌年實體專輯分列。官方另公告會場 M 卡，收錄明細未核。","resumeWhen":"唱片公司具名刊出 M 卡、另行發行的 TV 剪輯或已核地區的直接曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1-song-original","title":"ワカラナイアイ","format":"unknown","kind":"vocal"}],"releases":[{"id":"wakaranai-ai-20240508","title":"ワカラナイアイ","type":"single","artistDisplayName":"The Brow Beat","date":{"value":"2024-05-08","precision":"day"},"tracks":[{"title":"ワカラナイアイ","recordingId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-op-1-song-original"}],"edition":"數位單曲"},{"id":"the-brow-beat-20250409-limited","title":"生き死に、死に生き","type":"album","artistDisplayName":"The Brow Beat","date":{"value":"2025-04-09","precision":"day"},"tracks":[{"title":"ワカラナイアイ","position":2}],"catalogNumber":"MUCD-8184/5","edition":"初回受注限定盤"},{"id":"the-brow-beat-20250409-regular","title":"生き死に、死に生き","type":"album","artistDisplayName":"The Brow Beat","date":{"value":"2025-04-09","precision":"day"},"tracks":[{"title":"ワカラナイアイ","position":2}],"catalogNumber":"MUCD-1528","edition":"通常盤"}]},{"type":"ED","sequence":1,"titleJa":"ブルースター","artistDisplayName":"山本彩","id":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1","songId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1-song","sources":[{"label":"TMSアニメ公式チャンネル 官方影片","url":"https://www.youtube.com/watch?v=PxvVGXxF-Rg","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://madome-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/maou_no_ore_ga_dorei_elf_wo_yome_ni_shitanda_ga_dou_medereba_ii","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://madome-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.atpress.ne.jp/news/389666","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://fc.yamamotosayaka.jp/news/detail/418","label":"山本彩官方MV公告及詞曲","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://api.uta-net.com/song/352106/","label":"歌ネット逐曲完整編曲名單","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.qobuz.com/jp-ja/album/tweedia-sayaka-yamamoto/o54vox474t1mc","label":"Qobuz 日本數位單曲","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://madome-anime.com/","linkType":"official_landing_page","region":"JP"},{"platform":"Qobuz","label":"ブルースター 數位單曲","url":"https://www.qobuz.com/jp-ja/album/tweedia-sayaka-yamamoto/o54vox474t1mc","linkType":"direct_album","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"杉山勝彦","role":"arrangement"},{"name":"山本彩","role":"vocals"},{"name":"山本彩","role":"lyrics"},{"name":"山本彩","role":"composition"},{"name":"尾上榛","role":"arrangement"},{"name":"小名川高弘","role":"arrangement"}],"titleRomaji":"Blue Star","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://madome-anime.com/music/"],"verifiedAt":"2026-10-20","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://madome-anime.com/music/","https://www.atpress.ne.jp/news/389666"],"verifiedAt":"2026-10-20","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/maou_no_ore_ga_dorei_elf_wo_yome_ni_shitanda_ga_dou_medereba_ii"],"verifiedAt":"2026-08-30","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/maou_no_ore_ga_dorei_elf_wo_yome_ni_shitanda_ga_dou_medereba_ii"],"verifiedAt":"2026-08-30","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://madome-anime.com/music/"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://fc.yamamotosayaka.jp/news/detail/418","https://api.uta-net.com/song/352106/"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://madome-anime.com/music/"],"verifiedAt":"2026-11-07","targetId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://madome-anime.com/music/","https://www.qobuz.com/jp-ja/album/tweedia-sayaka-yamamoto/o54vox474t1mc"],"verifiedAt":"2026-11-07","targetId":"tweedia-yamamoto-20240327"},{"target":"link","fields":["url","type"],"sourceUrls":["https://www.qobuz.com/jp-ja/album/tweedia-sayaka-yamamoto/o54vox474t1mc"],"verifiedAt":"2026-11-07","targetId":"https://www.qobuz.com/jp-ja/album/tweedia-sayaka-yamamoto/o54vox474t1mc"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://fc.yamamotosayaka.jp/news/detail/418"],"verifiedAt":"2026-11-07","targetId":"FVyb7few4Bk"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1-song-original","title":"ブルースター","format":"unknown","kind":"vocal"}],"releases":[{"id":"tweedia-yamamoto-20240327","title":"ブルースター","type":"single","artistDisplayName":"山本彩","date":{"value":"2024-03-27","precision":"day"},"tracks":[{"title":"ブルースター","recordingId":"maou-no-ore-ga-dorei-elf-wo-yome-ni-shitanda-ga-dou-medereba-ii-ed-1-song-original","position":1}],"edition":"數位單曲"}]}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://www.atpress.ne.jp/news/389666","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://madome-anime.com/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"broadcastTimeJst":"00:30"},
   {"anilistId":156822,"id":"curated-156822","slug":"tensei-shitara-slime-datta-ken-3rd-season","seasonIds":["2024-spring","2024-summer"],"startDate":"2024-04-05","titleJa":"転生したらスライムだった件 第3期","titleZhHant":"關於我轉生變成史萊姆這檔事 第3季","titleRomaji":"Tensei Shitara Slime Datta Ken 3rd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx156822-Jzo2ITWgm4kM.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/156822-y0wPQIl3AHDA.jpg","editorialWeekday":5,"broadcastLabel":"第3期原TV2024年4月5日起；後半用曲自春末延續至夏，現行第4期另列，原精確時段待補","status":"finished","officialSiteUrl":"https://www.ten-sura.com/anime/tensura","anilistUrl":"https://anilist.co/anime/156822","imageSourceUrl":"https://anilist.co/anime/156822","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/10176","https://bgm.tv/subject/407573"],"animeThemesUrl":"https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season","themes":[{"type":"OP","sequence":1,"titleJa":"PEACEKEEPER","artistDisplayName":"STEREO DIVE FOUNDATION","id":"tensei-shitara-slime-datta-ken-3rd-season-op-1","songId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song","sources":[{"label":"isekai channel @バンダイナムコフィルムワークス and Bandai Namco Filmworks Channel 官方影片","url":"https://www.youtube.com/watch?v=ZqSHUCpwnmQ","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://www.ten-sura.com/anime/tensura","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10584","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/71534/","label":"Bandai Namco Music Live 單曲曲序、TV size 與伴奏","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://stereodivefoundation.jp/discography/peacekeeper-2/","label":"STEREO DIVE FOUNDATION 先行數位單曲","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/LZC-2876","label":"原聲帶 Disc 1 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.ten-sura.com/anime/tensura","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"原聲帶 Disc 1 官方配信","url":"https://lnk.to/LZC-2876","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"STEREO DIVE FOUNDATION","label":"PEACEKEEPER 官方先行配信入口","url":"https://stereodivefoundation.jp/discography/peacekeeper-2/","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"R・O・N","role":"lyrics"},{"name":"R・O・N","role":"composition"},{"name":"R・O・N","role":"arrangement"},{"name":"STEREO DIVE FOUNDATION","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"anime_use","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1","fields":["usage"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71534/"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71534/"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71534/"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71534/"],"verifiedAt":"2026-11-07","targetId":"peacekeeper-lacm-24538"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://stereodivefoundation.jp/discography/peacekeeper-2/"],"verifiedAt":"2026-11-07","targetId":"peacekeeper-sdf-20240405"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensura-s3-ost-lzc-2876"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/LZC-2876"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/LZC-2876"},{"target":"link","fields":["url","type"],"sourceUrls":["https://stereodivefoundation.jp/discography/peacekeeper-2/"],"verifiedAt":"2026-11-07","targetId":"https://stereodivefoundation.jp/discography/peacekeeper-2/"}],"followUp":[{"fields":["platform_availability"],"note":"單曲分列 TV size 與伴奏，動畫原聲帶另收 TV size。","resumeWhen":"正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-original","title":"PEACEKEEPER","format":"full","kind":"vocal"},{"id":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-tv","title":"PEACEKEEPER (TV size)","format":"tv","kind":"vocal"},{"id":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-instrumental","title":"PEACEKEEPER (Instrumental)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"peacekeeper-lacm-24538","title":"PEACEKEEPER","type":"single","artistDisplayName":"STEREO DIVE FOUNDATION","date":{"value":"2024-05-29","precision":"day"},"tracks":[{"title":"PEACEKEEPER","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-original","position":1},{"title":"PEACEKEEPER (TV size)","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-tv","position":3},{"title":"PEACEKEEPER (Instrumental)","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-instrumental","position":4}],"label":"Lantis","catalogNumber":"LACM-24538"},{"id":"peacekeeper-sdf-20240405","title":"PEACEKEEPER","type":"single","artistDisplayName":"STEREO DIVE FOUNDATION","date":{"value":"2024-04-05","precision":"day"},"tracks":[{"title":"PEACEKEEPER","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-original","position":1}],"edition":"數位先行單曲"},{"id":"tensura-s3-ost-lzc-2876","title":"転生したら音楽だった件３ Disc1","type":"soundtrack","artistDisplayName":"藤間仁","date":{"value":"2024-09-27","precision":"day"},"tracks":[{"title":"PEACEKEEPER（TV size）","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song-tv","position":11}],"catalogNumber":"LZC-2876"}]},{"type":"OP","sequence":2,"titleJa":"レナセールセレナーデ","artistDisplayName":"ももいろクローバーZ","id":"tensei-shitara-slime-datta-ken-3rd-season-op-2","songId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song","sources":[{"label":"isekai channel @バンダイナムコフィルムワークス 官方影片","url":"https://www.youtube.com/watch?v=drryAMQ_dfY","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://www.ten-sura.com/anime/tensura","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10584","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10211","label":"動畫官網第二部分主題曲公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.ten-sura.com/anime/tensura/story/no60","label":"動畫官網第60話資料","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/tenseisitaraslimedattaken-s3/ep/60","label":"6月21日首播、第60話片頭片尾署名","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://news.kingrecords.co.jp/2024/08/31730/","label":"King Records 兩版單曲、TV尺寸及官方影片","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.momoclo.net/archives/news/240626_01","label":"ももいろクローバーZ 官方6月28日配信公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/LZC-2955","label":"原聲帶 Disc 2 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://mcz.lnk.to/22ndSG","label":"レナセールセレナーデ 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.ten-sura.com/anime/tensura","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"原聲帶 Disc 2 官方配信","url":"https://lnk.to/LZC-2955","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Linkfire","label":"レナセールセレナーデ 官方配信","url":"https://mcz.lnk.to/22ndSG","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring","2024-summer"],"credits":[{"name":"大森元貴","role":"lyrics"},{"name":"大森元貴","role":"composition"},{"name":"山下洋介","role":"arrangement"},{"name":"ももいろクローバーZ","role":"vocals"}],"titleRomaji":"Renasale Serenade","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"anime_use","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2","fields":["usage"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10211","https://www.ten-sura.com/anime/tensura/story/no60","https://www.mau2.com/anime/tenseisitaraslimedattaken-s3/ep/60"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://news.kingrecords.co.jp/2024/08/31730/"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://news.kingrecords.co.jp/2024/08/31730/"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://news.kingrecords.co.jp/2024/08/31730/"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://news.kingrecords.co.jp/2024/08/31730/"],"verifiedAt":"2026-11-07","targetId":"renacer-momoclo-kizm-809"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://news.kingrecords.co.jp/2024/08/31730/"],"verifiedAt":"2026-11-07","targetId":"renacer-momoclo-kicm-2157"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://www.momoclo.net/archives/news/240626_01","https://news.kingrecords.co.jp/2024/08/31730/"],"verifiedAt":"2026-11-07","targetId":"renacer-momoclo-20240628"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensura-s3-ost-lzc-2955"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/LZC-2955"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/LZC-2955"},{"target":"link","fields":["url","type"],"sourceUrls":["https://mcz.lnk.to/22ndSG"],"verifiedAt":"2026-11-07","targetId":"https://mcz.lnk.to/22ndSG"}],"followUp":[{"fields":["platform_availability"],"note":"第60話首播仍屬春季，夏季續用。TV尺寸見転スラ盤與原聲帶第二卷。","resumeWhen":"正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","usageLabel":"第二部分片頭曲，自第60話（6月21日）換曲","recordings":[{"id":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-original","title":"レナセールセレナーデ","format":"full","kind":"vocal"},{"id":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-tv","title":"レナセールセレナーデ（TV size）","format":"tv","kind":"vocal"},{"id":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-instrumental","title":"レナセールセレナーデ（off vocal ver.）","format":"unknown","kind":"instrumental"}],"releases":[{"id":"renacer-momoclo-kizm-809","title":"レナセールセレナーデ","type":"single","artistDisplayName":"ももいろクローバーZ","date":{"value":"2024-08-28","precision":"day"},"tracks":[{"title":"レナセールセレナーデ","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-original","position":1},{"title":"レナセールセレナーデ（off vocal ver.）","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-instrumental","position":3}],"label":"King Records","catalogNumber":"KIZM-809／810","edition":"ももクロ盤"},{"id":"renacer-momoclo-kicm-2157","title":"レナセールセレナーデ","type":"single","artistDisplayName":"ももいろクローバーZ","date":{"value":"2024-08-28","precision":"day"},"tracks":[{"title":"レナセールセレナーデ","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-original","position":1},{"title":"レナセールセレナーデ（off vocal ver.）","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-instrumental","position":2},{"title":"レナセールセレナーデ（TV size）","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-tv","position":3}],"label":"King Records","catalogNumber":"KICM-2157","edition":"転スラ盤"},{"id":"renacer-momoclo-20240628","title":"レナセールセレナーデ","type":"single","artistDisplayName":"ももいろクローバーZ","date":{"value":"2024-06-28","precision":"day"},"tracks":[{"title":"レナセールセレナーデ"}],"edition":"數位先行單曲"},{"id":"tensura-s3-ost-lzc-2955","title":"転生したら音楽だった件３ Disc2","type":"soundtrack","artistDisplayName":"藤間仁","date":{"value":"2024-09-27","precision":"day"},"tracks":[{"title":"レナセールセレナーデ（TV size）","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-op-2-song-tv","position":1}],"catalogNumber":"LZC-2955"}]},{"type":"ED","sequence":1,"titleJa":"Believer","artistDisplayName":"来栖りん","id":"tensei-shitara-slime-datta-ken-3rd-season-ed-1","songId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song","sources":[{"label":"isekai channel @バンダイナムコフィルムワークス and 2 more 官方影片","url":"https://www.youtube.com/watch?v=t7atfmQM8Uk","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://www.ten-sura.com/anime/tensura","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10584","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://kurusurin.jp/discography/lacm-34557/","label":"来栖りん官方單曲共通曲序及片尾用途","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/9945","label":"動畫官網先行配信及三版單曲品番","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/LZC-2876","label":"原聲帶 Disc 1 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.ten-sura.com/anime/tensura","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"原聲帶 Disc 1 官方配信","url":"https://lnk.to/LZC-2876","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"来栖りん Official Site","label":"Believer 官方唱片資訊及配信入口","url":"https://kurusurin.jp/discography/lacm-34557/","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"Junxix.","role":"lyrics"},{"name":"Junxix.","role":"composition"},{"name":"藤田卓也","role":"arrangement"},{"name":"来栖りん","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"anime_use","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1","fields":["usage"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://kurusurin.jp/discography/lacm-34557/","https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-tv"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://kurusurin.jp/discography/lacm-34557/","https://www.ten-sura.com/news/anime/tensura/news/post/9945"],"verifiedAt":"2026-11-07","targetId":"believer-kurusu-limited"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://kurusurin.jp/discography/lacm-34557/","https://www.ten-sura.com/news/anime/tensura/news/post/9945"],"verifiedAt":"2026-11-07","targetId":"believer-kurusu-a"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://kurusurin.jp/discography/lacm-34557/","https://www.ten-sura.com/news/anime/tensura/news/post/9945"],"verifiedAt":"2026-11-07","targetId":"believer-kurusu-b"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/9945"],"verifiedAt":"2026-11-07","targetId":"believer-kurusu-20240406"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensura-s3-ost-lzc-2876"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/LZC-2876"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/LZC-2876"},{"target":"link","fields":["url","type"],"sourceUrls":["https://kurusurin.jp/discography/lacm-34557/"],"verifiedAt":"2026-11-07","targetId":"https://kurusurin.jp/discography/lacm-34557/"}],"followUp":[{"fields":["platform_availability"],"note":"TV尺寸由官方原聲帶收錄，與三版單曲的主曲分列。","resumeWhen":"正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-original","title":"Believer","format":"full","kind":"vocal"},{"id":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-tv","title":"Believer（TV size）","format":"tv","kind":"vocal"}],"releases":[{"id":"believer-kurusu-limited","title":"Believer","type":"single","artistDisplayName":"来栖りん","date":{"value":"2024-05-22","precision":"day"},"tracks":[{"title":"Believer","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-original","position":1}],"label":"Lantis","catalogNumber":"LACM-34557","edition":"初回限定盤"},{"id":"believer-kurusu-a","title":"Believer","type":"single","artistDisplayName":"来栖りん","date":{"value":"2024-05-22","precision":"day"},"tracks":[{"title":"Believer","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-original","position":1}],"label":"Lantis","catalogNumber":"LACM-24557","edition":"通常盤 A"},{"id":"believer-kurusu-b","title":"Believer","type":"single","artistDisplayName":"来栖りん","date":{"value":"2024-05-22","precision":"day"},"tracks":[{"title":"Believer","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-original","position":1}],"label":"Lantis","catalogNumber":"LACM-24558","edition":"通常盤 B"},{"id":"believer-kurusu-20240406","title":"Believer","type":"single","artistDisplayName":"来栖りん","date":{"value":"2024-04-06","precision":"day"},"tracks":[{"title":"Believer"}],"edition":"數位先行單曲"},{"id":"tensura-s3-ost-lzc-2876","title":"転生したら音楽だった件３ Disc1","type":"soundtrack","artistDisplayName":"藤間仁","date":{"value":"2024-09-27","precision":"day"},"tracks":[{"title":"Believer（TV size）","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-ed-1-song-tv","position":24}],"catalogNumber":"LZC-2876"}]},{"type":"ED","sequence":2,"titleJa":"Miracle soup","artistDisplayName":"MindaRyn","id":"tensei-shitara-slime-datta-ken-3rd-season-ed-2","songId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song","sources":[{"label":"isekai channel @バンダイナムコフィルムワークス and Bandai Namco Filmworks Channel 官方影片","url":"https://www.youtube.com/watch?v=gXBZk6HNhSU","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://www.ten-sura.com/anime/tensura","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10584","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10211","label":"動畫官網第二部分主題曲公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.ten-sura.com/anime/tensura/story/no60","label":"動畫官網第60話資料","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/tenseisitaraslimedattaken-s3/ep/60","label":"6月21日首播、第60話片頭片尾署名","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/71764/","label":"Bandai Namco Music Live Across Miles 專輯曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://mindaryn.com/newscat/Release","label":"MindaRyn 官方發行紀錄及 Across Miles 兩版","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/LZC-2955","label":"原聲帶 Disc 2 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.ten-sura.com/anime/tensura","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"原聲帶 Disc 2 官方配信","url":"https://lnk.to/LZC-2955","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Bandai Namco Music Live","label":"Across Miles 正式發行資訊","url":"https://catalog.bandainamcomusiclive.co.jp/release/71764/","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring","2024-summer"],"credits":[{"name":"SACHIKO","role":"lyrics"},{"name":"SACHIKO","role":"composition"},{"name":"長澤孝志","role":"arrangement"},{"name":"MindaRyn","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"anime_use","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2","fields":["usage"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10211","https://www.ten-sura.com/anime/tensura/story/no60","https://www.mau2.com/anime/tenseisitaraslimedattaken-s3/ep/60"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71764/","https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song-tv"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71764/","https://mindaryn.com/newscat/Release"],"verifiedAt":"2026-11-07","targetId":"across-miles-mindaryn-limited"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71764/","https://mindaryn.com/newscat/Release"],"verifiedAt":"2026-11-07","targetId":"across-miles-mindaryn-regular"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-11-07","targetId":"tensura-s3-ost-lzc-2955"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/LZC-2955"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/LZC-2955"},{"target":"link","fields":["url","type"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/71764/"],"verifiedAt":"2026-11-07","targetId":"https://catalog.bandainamcomusiclive.co.jp/release/71764/"}],"followUp":[{"fields":["platform_availability"],"note":"第60話首播仍屬春季，夏季續用。原聲帶 TV size 與 Across Miles 專輯錄音分列。","resumeWhen":"正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","usageLabel":"第二部分片尾曲，自第60話（6月21日）換曲","recordings":[{"id":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song-original","title":"Miracle soup","format":"full","kind":"vocal"},{"id":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song-tv","title":"Miracle soup（TV size）","format":"tv","kind":"vocal"}],"releases":[{"id":"across-miles-mindaryn-limited","title":"Across Miles","type":"album","artistDisplayName":"MindaRyn","date":{"value":"2024-08-21","precision":"day"},"tracks":[{"title":"Miracle soup","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song-original","position":8}],"label":"Lantis","catalogNumber":"LACA-35102","edition":"初回限定盤"},{"id":"across-miles-mindaryn-regular","title":"Across Miles","type":"album","artistDisplayName":"MindaRyn","date":{"value":"2024-08-21","precision":"day"},"tracks":[{"title":"Miracle soup","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song-original","position":8}],"label":"Lantis","catalogNumber":"LACA-25102","edition":"通常盤"},{"id":"tensura-s3-ost-lzc-2955","title":"転生したら音楽だった件３ Disc2","type":"soundtrack","artistDisplayName":"藤間仁","date":{"value":"2024-09-27","precision":"day"},"tracks":[{"title":"Miracle soup（TV size）","recordingId":"tensei-shitara-slime-datta-ken-3rd-season-ed-2-song-tv","position":10}],"catalogNumber":"LZC-2955"}]},{"type":"ED","sequence":3,"titleJa":"PEACEKEEPER","artistDisplayName":"STEREO DIVE FOUNDATION","id":"tensei-shitara-slime-datta-ken-3rd-season-ed-3","songId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song","sources":[{"label":"動畫官方網站","url":"https://www.ten-sura.com/anime/tensura","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10584","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.ten-sura.com/anime/tensura","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":[],"credits":[{"name":"R・O・N","role":"lyrics"},{"name":"R・O・N","role":"composition"},{"name":"R・O・N","role":"arrangement"},{"name":"STEREO DIVE FOUNDATION","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/tensei_shitara_slime_datta_ken_3rd_season"],"verifiedAt":"2026-08-30","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-3"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B_%28%E5%8B%95%E7%95%AB%29"],"verifiedAt":"2026-10-20","targetId":"tensei-shitara-slime-datta-ken-3rd-season-ed-3"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.ten-sura.com/news/anime/tensura/news/post/10584"],"verifiedAt":"2026-10-20"}],"followUp":[{"fields":["basic_evidence","use_quarters","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈PEACEKEEPER〉：同曲的OP及詞曲編有第一方證據；原ED3的最終話片尾用途經兩輪定向查找仍未有清楚第一方，保留原用途ID、季度待核。","resumeWhen":"官方第72話片尾credit或本曲公告明列特殊ED及日期時再補用途季度；不以原聲帶收錄或一般OP身分推定特殊ED。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-10-20"}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://zh.wikipedia.org/wiki/%E9%97%9C%E6%96%BC%E6%88%91%E8%BD%89%E7%94%9F%E8%AE%8A%E6%88%90%E5%8F%B2%E8%90%8A%E5%A7%86%E9%80%99%E6%AA%94%E4%BA%8B%E5%8A%87%E9%9B%86%E5%88%97%E8%A1%A8","label":"原期逐話日期交叉核對；非歌曲原名或作者證據","role":"broadcast_cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://www.ten-sura.com/news/anime/tensura/news/post/10584","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}]},
-  {"anilistId":162889,"id":"curated-162889","slug":"the-idolm-ster-shiny-colors","seasonIds":["2024-spring"],"startDate":"2024-04-06","titleJa":"アイドルマスター シャイニーカラーズ","titleZhHant":"偶像大師 閃耀色彩","titleRomaji":"The iDOLM@STER: Shiny Colors","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx162889-I61pWq5qN8QC.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/162889-BnfG1JKNN1PE.jpg","editorialWeekday":6,"broadcastLabel":"第1期テレ東2024年4月5日週五25:28初回（曆日4月6日01:28），常規25:23；2023劇場先行及2024秋第2期另列","status":"finished","officialSiteUrl":"https://shinycolors-anime.idolmaster-official.jp/","anilistUrl":"https://anilist.co/anime/162889","imageSourceUrl":"https://anilist.co/anime/162889","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/10588","https://bgm.tv/subject/425222"],"animeThemesUrl":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","themes":[{"type":"OP","sequence":1,"titleJa":"ツバサグラビティ","artistDisplayName":"シャイニーカラーズ","id":"the-idolm-ster-shiny-colors-op-1","songId":"the-idolm-ster-shiny-colors-op-1-song","sources":[{"label":"アイドルマスターチャンネル 官方影片","url":"https://www.youtube.com/watch?v=1V0_81XYS8M","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://tower.jp/item/6209572","label":"TOWER RECORDS｜LACM-24508 正式日期、品番及曲序","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.qobuz.com/jp-ja/album/shiny-colors/z02yenmg51cpc","label":"Qobuz 日本｜2024 六曲配信、日期及Lantis版權","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sp-m.mu-mo.net/music/9081912/","label":"mu-mo 日本｜2023年10月27日單曲下載","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ngmkrayle.hatenablog.com/entry/20231023-1029","label":"プロデュース観測録｜10月27日先行音源與原配信入口","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/Tsubasa_Gravity","label":"Lantis｜ツバサグラビティ 先行配信入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"TOWER RECORDS","label":"ツバサグラビティ CD 單曲","url":"https://tower.jp/item/6209572","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-tsubasa-gravity-lacm-24508","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Qobuz","label":"ツバサグラビティ 六曲數碼發行","url":"https://www.qobuz.com/jp-ja/album/shiny-colors/z02yenmg51cpc","linkType":"direct_album","region":"JP","releaseId":"shiny-colors-tsubasa-gravity-digital-2024","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"mu-mo","label":"ツバサグラビティ 先行下載曲目","url":"https://sp-m.mu-mo.net/music/9081912/","linkType":"digital_purchase","region":"JP","releaseId":"shiny-colors-tsubasa-gravity-digital-2023","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"こだまさおり","role":"lyrics"},{"name":"山口朗彦","role":"composition"},{"name":"山口朗彦","role":"arrangement"},{"name":"櫻木真乃（CV：関根瞳）","role":"vocals"},{"name":"風野灯織（CV：近藤玲奈）","role":"vocals"},{"name":"八宮めぐる（CV：峯田茉優）","role":"vocals"},{"name":"月岡恋鐘（CV：礒部花凜）","role":"vocals"},{"name":"田中摩美々（CV：菅沼千紗）","role":"vocals"},{"name":"白瀬咲耶（CV：八巻アンナ）","role":"vocals"},{"name":"三峰結華（CV：希水しお）","role":"vocals"},{"name":"幽谷霧子（CV：結名美月）","role":"vocals"},{"name":"小宮果穂（CV：河野ひより）","role":"vocals"},{"name":"園田智代子（CV：白石晴香）","role":"vocals"},{"name":"西城樹里（CV：永井真里子）","role":"vocals"},{"name":"杜野凛世（CV：丸岡和佳奈）","role":"vocals"},{"name":"有栖川夏葉（CV：涼本あきほ）","role":"vocals"},{"name":"大崎甘奈（CV：黒木ほの香）","role":"vocals"},{"name":"大崎甜花（CV：前川涼子）","role":"vocals"},{"name":"桑山千雪（CV：芝崎典子）","role":"vocals"}],"titleRomaji":"Tsubasa Gravity","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-op-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/"],"verifiedAt":"2026-10-20"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-op-1","fields":["usage"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-ensemble","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-illumination-stars","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-lantica","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-hokago-climax-girls","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-alstroemeria","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-off-vocal","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-tsubasa-gravity-lacm-24508","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-tsubasa-gravity-digital-2024","fields":["title","date","edition","tracklist"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://www.qobuz.com/jp-ja/album/shiny-colors/z02yenmg51cpc"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-tsubasa-gravity-digital-2023","fields":["title","date","edition","tracklist"],"sourceUrls":["https://lnk.to/Tsubasa_Gravity","https://sp-m.mu-mo.net/music/9081912/","https://ngmkrayle.hatenablog.com/entry/20231023-1029"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈ツバサグラビティ〉：原OP單曲明列16個角色CV、こだまさおり詞及山口朗彦曲編；四個分組版本與Off Vocal已列曲表，未直接當另一項TV用途。","resumeWhen":"詳細階段重用LACM-24508第1–6曲建立原版、四組版及Off Vocal錄音／收錄；特殊ED／插曲使用需各自第一方。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-op-1-ensemble","title":"ツバサグラビティ","kind":"vocal","format":"unknown","credits":[{"name":"櫻木真乃（CV：関根瞳）","role":"vocals"},{"name":"風野灯織（CV：近藤玲奈）","role":"vocals"},{"name":"八宮めぐる（CV：峯田茉優）","role":"vocals"},{"name":"月岡恋鐘（CV：礒部花凜）","role":"vocals"},{"name":"田中摩美々（CV：菅沼千紗）","role":"vocals"},{"name":"白瀬咲耶（CV：八巻アンナ）","role":"vocals"},{"name":"三峰結華（CV：希水しお）","role":"vocals"},{"name":"幽谷霧子（CV：結名美月）","role":"vocals"},{"name":"小宮果穂（CV：河野ひより）","role":"vocals"},{"name":"園田智代子（CV：白石晴香）","role":"vocals"},{"name":"西城樹里（CV：永井真里子）","role":"vocals"},{"name":"杜野凛世（CV：丸岡和佳奈）","role":"vocals"},{"name":"有栖川夏葉（CV：涼本あきほ）","role":"vocals"},{"name":"大崎甘奈（CV：黒木ほの香）","role":"vocals"},{"name":"大崎甜花（CV：前川涼子）","role":"vocals"},{"name":"桑山千雪（CV：芝崎典子）","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-illumination-stars","title":"ツバサグラビティ（イルミネーションスターズVer.）","kind":"vocal","format":"unknown","credits":[{"name":"イルミネーションスターズ","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-lantica","title":"ツバサグラビティ（アンティーカVer.）","kind":"vocal","format":"unknown","credits":[{"name":"アンティーカ","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-hokago-climax-girls","title":"ツバサグラビティ（放課後クライマックスガールズVer.）","kind":"vocal","format":"unknown","credits":[{"name":"放課後クライマックスガールズ","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-alstroemeria","title":"ツバサグラビティ（アルストロメリアVer.）","kind":"vocal","format":"unknown","credits":[{"name":"アルストロメリア","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-off-vocal","title":"ツバサグラビティ（Off Vocal）","kind":"instrumental","format":"unknown"}],"releases":[{"id":"shiny-colors-tsubasa-gravity-lacm-24508","title":"アニメ『アイドルマスター シャイニーカラーズ』オープニング主題歌「ツバサグラビティ」","type":"single","artistDisplayName":"シャイニーカラーズ","date":{"value":"2024-04-10","precision":"day"},"edition":"CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"ツバサグラビティ","position":1,"recordingId":"the-idolm-ster-shiny-colors-op-1-ensemble"},{"title":"ツバサグラビティ（イルミネーションスターズVer.）","position":2,"recordingId":"the-idolm-ster-shiny-colors-op-1-illumination-stars"},{"title":"ツバサグラビティ（アンティーカVer.）","position":3,"recordingId":"the-idolm-ster-shiny-colors-op-1-lantica"},{"title":"ツバサグラビティ（放課後クライマックスガールズVer.）","position":4,"recordingId":"the-idolm-ster-shiny-colors-op-1-hokago-climax-girls"},{"title":"ツバサグラビティ（アルストロメリアVer.）","position":5,"recordingId":"the-idolm-ster-shiny-colors-op-1-alstroemeria"},{"title":"ツバサグラビティ（Off Vocal）","position":6,"recordingId":"the-idolm-ster-shiny-colors-op-1-off-vocal"}],"catalogNumber":"LACM-24508"},{"id":"shiny-colors-tsubasa-gravity-digital-2024","title":"ツバサグラビティ","type":"single","artistDisplayName":"シャイニーカラーズ","date":{"value":"2024-04-10","precision":"day"},"edition":"六曲數碼單曲","label":"Lantis","region":"JP","tracks":[{"title":"ツバサグラビティ","position":1},{"title":"ツバサグラビティ（イルミネーションスターズVer.）","position":2},{"title":"ツバサグラビティ（アンティーカVer.）","position":3},{"title":"ツバサグラビティ（放課後クライマックスガールズVer.）","position":4},{"title":"ツバサグラビティ（アルストロメリアVer.）","position":5},{"title":"ツバサグラビティ（Off Vocal）","position":6}]},{"id":"shiny-colors-tsubasa-gravity-digital-2023","title":"ツバサグラビティ","type":"single","artistDisplayName":"シャイニーカラーズ","date":{"value":"2023-10-27","precision":"day"},"edition":"先行數碼單曲","label":"Lantis","region":"JP","tracks":[{"title":"ツバサグラビティ","position":1}]}]},{"type":"IN","sequence":1,"titleJa":"バベルシティ・グレイス","artistDisplayName":"アンティーカ","id":"the-idolm-ster-shiny-colors-ed-1","songId":"the-idolm-ster-shiny-colors-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=Fhhmp_4ozGM","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14783/","label":"Lantis｜LACM-14783 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cdjapan.co.jp/product/LACM-14783","label":"CDJapan｜LACM-14783 初版 CD","role":"cross_check","language":"en","verifiedAt":"2026-11-07"},{"url":"https://shinycolors.lantis.jp/releaseinfo/laca-9946_7/","label":"Lantis｜WING COLLECTION -A side- 2023 版曲序與品番","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/5571892","label":"TOWER RECORDS｜WING COLLECTION -A side- 2023 版發行與曲序","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"CDJapan","label":"バベルシティ・グレイス 原版 CD","url":"https://www.cdjapan.co.jp/product/LACM-14783","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-brilliant-wing-03-lacm-14783","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"TOWER RECORDS","label":"WING COLLECTION -A side- 精選 CD","url":"https://tower.jp/item/5571892","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-wing-collection-a-laca-9946","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"アンティーカ","role":"vocals"},{"name":"真崎エリカ","role":"lyrics"},{"name":"南田健吾","role":"composition"},{"name":"南田健吾","role":"arrangement"}],"titleRomaji":"Babel City Grace","usageLabel":"第2話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=Fhhmp_4ozGM"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-1"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-1","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=Fhhmp_4ozGM"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14783/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-1-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14783/","https://www.cdjapan.co.jp/product/LACM-14783"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-03-lacm-14783","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14783/","https://www.cdjapan.co.jp/product/LACM-14783"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"Fhhmp_4ozGM","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=Fhhmp_4ozGM","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-1-2023-ver","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9946_7/","https://tower.jp/item/5571892"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-wing-collection-a-laca-9946","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9946_7/","https://tower.jp/item/5571892"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈バベルシティ・グレイス〉：官方原期Movie連接的逐話影片標題明列第2話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-1-original-cd-2018","title":"バベルシティ・グレイス","kind":"vocal","format":"unknown","credits":[{"name":"月岡恋鐘（CV：礒部花凜）","role":"vocals"},{"name":"田中摩美々（CV：菅沼千紗）","role":"vocals"},{"name":"白瀬咲耶（CV：八巻アンナ）","role":"vocals"},{"name":"三峰結華（CV：成海瑠奈）","role":"vocals"},{"name":"幽谷霧子（CV：結名美月）","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-ed-1-2023-ver","title":"バベルシティ・グレイス（2023 Ver.）","kind":"vocal","format":"unknown"}],"releases":[{"id":"shiny-colors-brilliant-wing-03-lacm-14783","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 03 バベルシティ・グレイス","type":"single","artistDisplayName":"アンティーカ","date":{"value":"2018-08-01","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"バベルシティ・グレイス","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-1-original-cd-2018"}],"catalogNumber":"LACM-14783"},{"id":"shiny-colors-wing-collection-a-laca-9946","title":"THE IDOLM@STER SHINY COLORS WING COLLECTION -A side-","type":"compilation","artistDisplayName":"シャイニーカラーズ","date":{"value":"2023-01-18","precision":"day"},"edition":"精選 2CD","label":"Lantis","region":"JP","tracks":[{"title":"バベルシティ・グレイス（2023 Ver.）","position":3,"recordingId":"the-idolm-ster-shiny-colors-ed-1-2023-ver","disc":1}],"catalogNumber":"LACA-9946～9947"}]},{"type":"IN","sequence":2,"titleJa":"アルストロメリア","artistDisplayName":"アルストロメリア","id":"the-idolm-ster-shiny-colors-ed-2","songId":"the-idolm-ster-shiny-colors-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=hN73tX95_mQ","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14785/","label":"Lantis｜LACM-14785 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cdjapan.co.jp/product/LACM-14785","label":"CDJapan｜LACM-14785 初版 CD","role":"cross_check","language":"en","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"CDJapan","label":"アルストロメリア 原版 CD","url":"https://www.cdjapan.co.jp/product/LACM-14785","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-brilliant-wing-05-lacm-14785","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"アルストロメリア","role":"vocals"},{"name":"鈴木静那","role":"lyrics"},{"name":"森本貴大","role":"composition"},{"name":"森本貴大","role":"arrangement"}],"titleRomaji":"Alstroemeria","usageLabel":"第3話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=hN73tX95_mQ"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-2"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-2","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=hN73tX95_mQ"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14785/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-2-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14785/","https://www.cdjapan.co.jp/product/LACM-14785"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-05-lacm-14785","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14785/","https://www.cdjapan.co.jp/product/LACM-14785"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"hN73tX95_mQ","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=hN73tX95_mQ","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈アルストロメリア〉：官方原期Movie連接的逐話影片標題明列第3話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-2-original-cd-2018","title":"アルストロメリア","kind":"vocal","format":"unknown","credits":[{"name":"大崎甘奈（CV：黒木ほの香）","role":"vocals"},{"name":"大崎甜花（CV：前川涼子）","role":"vocals"},{"name":"桑山千雪（CV：芝崎典子）","role":"vocals"}]}],"releases":[{"id":"shiny-colors-brilliant-wing-05-lacm-14785","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 05 アルストロメリア","type":"single","artistDisplayName":"アルストロメリア","date":{"value":"2018-10-03","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"アルストロメリア","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-2-original-cd-2018"}],"catalogNumber":"LACM-14785"}]},{"type":"IN","sequence":3,"titleJa":"夢咲きAfter school","artistDisplayName":"放課後クライマックスガールズ","id":"the-idolm-ster-shiny-colors-ed-3","songId":"the-idolm-ster-shiny-colors-ed-3-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=up6R1nnHqs0","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","label":"Lantis｜LACM-14784 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/artist/discography/2661736","label":"TOWER RECORDS｜LACM-14784 初版 CD","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"Lantis","label":"夢咲きAfter school 原唱片資料","url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","linkType":"official_landing_page","region":"JP","releaseId":"shiny-colors-brilliant-wing-04-lacm-14784","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"放課後クライマックスガールズ","role":"vocals"},{"name":"古屋真","role":"lyrics"},{"name":"南田健吾","role":"composition"},{"name":"南田健吾","role":"arrangement"}],"titleRomaji":"Yumesaki After school","usageLabel":"第4話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=up6R1nnHqs0"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-3-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-3-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-3"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-3","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=up6R1nnHqs0"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-3-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","https://tower.jp/artist/discography/2661736"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-04-lacm-14784","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","https://tower.jp/artist/discography/2661736"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"up6R1nnHqs0","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=up6R1nnHqs0","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"the-idolm-ster-shiny-colors-ed-3-song","fields":["title"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","https://www.youtube.com/watch?v=up6R1nnHqs0"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈夢咲きAfter School〉：官方原期Movie連接的逐話影片標題明列第4話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-3-original-cd-2018","title":"夢咲きAfter school","kind":"vocal","format":"unknown","credits":[{"name":"小宮果穂（CV：河野ひより）","role":"vocals"},{"name":"園田智代子（CV：白石晴香）","role":"vocals"},{"name":"西城樹里（CV：永井真里子）","role":"vocals"},{"name":"杜野凛世（CV：丸岡和佳奈）","role":"vocals"},{"name":"有栖川夏葉（CV：涼本あきほ）","role":"vocals"}]}],"releases":[{"id":"shiny-colors-brilliant-wing-04-lacm-14784","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 04 夢咲きAfter school","type":"single","artistDisplayName":"放課後クライマックスガールズ","date":{"value":"2018-09-05","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"夢咲きAfter school","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-3-original-cd-2018"}],"catalogNumber":"LACM-14784"}]},{"type":"IN","sequence":4,"titleJa":"ヒカリのdestination","artistDisplayName":"イルミネーションスターズ","id":"the-idolm-ster-shiny-colors-ed-4","songId":"the-idolm-ster-shiny-colors-ed-4-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=O4vq1sYybgY","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14782/","label":"Lantis｜LACM-14782 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cdjapan.co.jp/product/LACM-14782","label":"CDJapan｜LACM-14782 初版 CD","role":"cross_check","language":"en","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"CDJapan","label":"ヒカリのdestination 原版 CD","url":"https://www.cdjapan.co.jp/product/LACM-14782","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-brilliant-wing-02-lacm-14782","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"イルミネーションスターズ","role":"vocals"},{"name":"中村彼方","role":"lyrics"},{"name":"中野領太","role":"composition"},{"name":"中野領太","role":"arrangement"}],"titleRomaji":"Hikari no destination","usageLabel":"第5話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=O4vq1sYybgY"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-4-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-4-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-4-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-4"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-4","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=O4vq1sYybgY"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14782/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-4-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14782/","https://www.cdjapan.co.jp/product/LACM-14782"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-02-lacm-14782","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14782/","https://www.cdjapan.co.jp/product/LACM-14782"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"O4vq1sYybgY","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=O4vq1sYybgY","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈ヒカリのdestination〉：官方原期Movie連接的逐話影片標題明列第5話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-4-original-cd-2018","title":"ヒカリのdestination","kind":"vocal","format":"unknown","credits":[{"name":"櫻木真乃（CV：関根瞳）","role":"vocals"},{"name":"風野灯織（CV：近藤玲奈）","role":"vocals"},{"name":"八宮めぐる（CV：峯田茉優）","role":"vocals"}]}],"releases":[{"id":"shiny-colors-brilliant-wing-02-lacm-14782","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 02 ヒカリのdestination","type":"single","artistDisplayName":"イルミネーションスターズ","date":{"value":"2018-07-04","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"ヒカリのdestination","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-4-original-cd-2018"}],"catalogNumber":"LACM-14782"}]},{"type":"ED","sequence":5,"titleJa":"Spread the Wings!! (Off Vocal)","artistDisplayName":"Shiny Colors","id":"the-idolm-ster-shiny-colors-ed-5","songId":"the-idolm-ster-shiny-colors-ed-5-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":[],"credits":[],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-5-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-5"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-5-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-5"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈Spread the Wings!! (Off Vocal)〉：原ED用途與交叉曲表保留；原期官網Movie、Special及定向官方查找未明列本曲的逐話ED證據。Off Vocal不自動補歌唱者，其他遊戲／單曲收錄不推為動畫ED。","resumeWhen":"官方第9話片尾credit或動畫原聲帶／本曲公告明列ED與實際版本時再補第一方及季度；原ID及名義保留。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-10-20"},{"type":"ED","sequence":6,"titleJa":"Multicolored Sky","artistDisplayName":"Shiny Colors","id":"the-idolm-ster-shiny-colors-ed-6","songId":"the-idolm-ster-shiny-colors-ed-6-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":[],"credits":[],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-6-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-6"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-6-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-6"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈Multicolored Sky〉：原ED用途與交叉曲表保留；原期官網Movie、Special及定向官方查找未明列本曲的逐話ED證據。Off Vocal不自動補歌唱者，其他遊戲／單曲收錄不推為動畫ED。","resumeWhen":"官方第12話片尾credit或動畫原聲帶／本曲公告明列ED與實際版本時再補第一方及季度；原ID及名義保留。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-10-20"}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=Fhhmp_4ozGM","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=hN73tX95_mQ","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=up6R1nnHqs0","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=O4vq1sYybgY","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"broadcastTimeJst":"01:28"},
+  {"anilistId":162889,"id":"curated-162889","slug":"the-idolm-ster-shiny-colors","seasonIds":["2024-spring"],"startDate":"2024-04-06","titleJa":"アイドルマスター シャイニーカラーズ","titleZhHant":"偶像大師 閃耀色彩","titleRomaji":"The iDOLM@STER: Shiny Colors","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx162889-I61pWq5qN8QC.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/162889-BnfG1JKNN1PE.jpg","editorialWeekday":6,"broadcastLabel":"第1期テレ東2024年4月5日週五25:28初回（曆日4月6日01:28），常規25:23；2023劇場先行及2024秋第2期另列","status":"finished","officialSiteUrl":"https://shinycolors-anime.idolmaster-official.jp/","anilistUrl":"https://anilist.co/anime/162889","imageSourceUrl":"https://anilist.co/anime/162889","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/10588","https://bgm.tv/subject/425222"],"animeThemesUrl":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","themes":[{"type":"OP","sequence":1,"titleJa":"ツバサグラビティ","artistDisplayName":"シャイニーカラーズ","id":"the-idolm-ster-shiny-colors-op-1","songId":"the-idolm-ster-shiny-colors-op-1-song","sources":[{"label":"アイドルマスターチャンネル 官方影片","url":"https://www.youtube.com/watch?v=1V0_81XYS8M","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://tower.jp/item/6209572","label":"TOWER RECORDS｜LACM-24508 正式日期、品番及曲序","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.qobuz.com/jp-ja/album/shiny-colors/z02yenmg51cpc","label":"Qobuz 日本｜2024 六曲配信、日期及Lantis版權","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sp-m.mu-mo.net/music/9081912/","label":"mu-mo 日本｜2023年10月27日單曲下載","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ngmkrayle.hatenablog.com/entry/20231023-1029","label":"プロデュース観測録｜10月27日先行音源與原配信入口","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/Tsubasa_Gravity","label":"Lantis｜ツバサグラビティ 先行配信入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"TOWER RECORDS","label":"ツバサグラビティ CD 單曲","url":"https://tower.jp/item/6209572","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-tsubasa-gravity-lacm-24508","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Qobuz","label":"ツバサグラビティ 六曲數碼發行","url":"https://www.qobuz.com/jp-ja/album/shiny-colors/z02yenmg51cpc","linkType":"direct_album","region":"JP","releaseId":"shiny-colors-tsubasa-gravity-digital-2024","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"mu-mo","label":"ツバサグラビティ 先行下載曲目","url":"https://sp-m.mu-mo.net/music/9081912/","linkType":"digital_purchase","region":"JP","releaseId":"shiny-colors-tsubasa-gravity-digital-2023","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"こだまさおり","role":"lyrics"},{"name":"山口朗彦","role":"composition"},{"name":"山口朗彦","role":"arrangement"},{"name":"櫻木真乃（CV：関根瞳）","role":"vocals"},{"name":"風野灯織（CV：近藤玲奈）","role":"vocals"},{"name":"八宮めぐる（CV：峯田茉優）","role":"vocals"},{"name":"月岡恋鐘（CV：礒部花凜）","role":"vocals"},{"name":"田中摩美々（CV：菅沼千紗）","role":"vocals"},{"name":"白瀬咲耶（CV：八巻アンナ）","role":"vocals"},{"name":"三峰結華（CV：希水しお）","role":"vocals"},{"name":"幽谷霧子（CV：結名美月）","role":"vocals"},{"name":"小宮果穂（CV：河野ひより）","role":"vocals"},{"name":"園田智代子（CV：白石晴香）","role":"vocals"},{"name":"西城樹里（CV：永井真里子）","role":"vocals"},{"name":"杜野凛世（CV：丸岡和佳奈）","role":"vocals"},{"name":"有栖川夏葉（CV：涼本あきほ）","role":"vocals"},{"name":"大崎甘奈（CV：黒木ほの香）","role":"vocals"},{"name":"大崎甜花（CV：前川涼子）","role":"vocals"},{"name":"桑山千雪（CV：芝崎典子）","role":"vocals"}],"titleRomaji":"Tsubasa Gravity","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-op-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/"],"verifiedAt":"2026-10-20"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-op-1","fields":["usage"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-ensemble","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-illumination-stars","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-lantica","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-hokago-climax-girls","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-alstroemeria","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-op-1-off-vocal","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-tsubasa-gravity-lacm-24508","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://tower.jp/item/6209572"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-tsubasa-gravity-digital-2024","fields":["title","date","edition","tracklist"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","https://www.qobuz.com/jp-ja/album/shiny-colors/z02yenmg51cpc"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-tsubasa-gravity-digital-2023","fields":["title","date","edition","tracklist"],"sourceUrls":["https://lnk.to/Tsubasa_Gravity","https://sp-m.mu-mo.net/music/9081912/","https://ngmkrayle.hatenablog.com/entry/20231023-1029"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈ツバサグラビティ〉：原OP單曲明列16個角色CV、こだまさおり詞及山口朗彦曲編；四個分組版本與Off Vocal已列曲表，未直接當另一項TV用途。","resumeWhen":"詳細階段重用LACM-24508第1–6曲建立原版、四組版及Off Vocal錄音／收錄；特殊ED／插曲使用需各自第一方。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-op-1-ensemble","title":"ツバサグラビティ","kind":"vocal","format":"unknown","credits":[{"name":"櫻木真乃（CV：関根瞳）","role":"vocals"},{"name":"風野灯織（CV：近藤玲奈）","role":"vocals"},{"name":"八宮めぐる（CV：峯田茉優）","role":"vocals"},{"name":"月岡恋鐘（CV：礒部花凜）","role":"vocals"},{"name":"田中摩美々（CV：菅沼千紗）","role":"vocals"},{"name":"白瀬咲耶（CV：八巻アンナ）","role":"vocals"},{"name":"三峰結華（CV：希水しお）","role":"vocals"},{"name":"幽谷霧子（CV：結名美月）","role":"vocals"},{"name":"小宮果穂（CV：河野ひより）","role":"vocals"},{"name":"園田智代子（CV：白石晴香）","role":"vocals"},{"name":"西城樹里（CV：永井真里子）","role":"vocals"},{"name":"杜野凛世（CV：丸岡和佳奈）","role":"vocals"},{"name":"有栖川夏葉（CV：涼本あきほ）","role":"vocals"},{"name":"大崎甘奈（CV：黒木ほの香）","role":"vocals"},{"name":"大崎甜花（CV：前川涼子）","role":"vocals"},{"name":"桑山千雪（CV：芝崎典子）","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-illumination-stars","title":"ツバサグラビティ（イルミネーションスターズVer.）","kind":"vocal","format":"unknown","credits":[{"name":"イルミネーションスターズ","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-lantica","title":"ツバサグラビティ（アンティーカVer.）","kind":"vocal","format":"unknown","credits":[{"name":"アンティーカ","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-hokago-climax-girls","title":"ツバサグラビティ（放課後クライマックスガールズVer.）","kind":"vocal","format":"unknown","credits":[{"name":"放課後クライマックスガールズ","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-alstroemeria","title":"ツバサグラビティ（アルストロメリアVer.）","kind":"vocal","format":"unknown","credits":[{"name":"アルストロメリア","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-op-1-off-vocal","title":"ツバサグラビティ（Off Vocal）","kind":"instrumental","format":"unknown"}],"releases":[{"id":"shiny-colors-tsubasa-gravity-lacm-24508","title":"アニメ『アイドルマスター シャイニーカラーズ』オープニング主題歌「ツバサグラビティ」","type":"single","artistDisplayName":"シャイニーカラーズ","date":{"value":"2024-04-10","precision":"day"},"edition":"CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"ツバサグラビティ","position":1,"recordingId":"the-idolm-ster-shiny-colors-op-1-ensemble"},{"title":"ツバサグラビティ（イルミネーションスターズVer.）","position":2,"recordingId":"the-idolm-ster-shiny-colors-op-1-illumination-stars"},{"title":"ツバサグラビティ（アンティーカVer.）","position":3,"recordingId":"the-idolm-ster-shiny-colors-op-1-lantica"},{"title":"ツバサグラビティ（放課後クライマックスガールズVer.）","position":4,"recordingId":"the-idolm-ster-shiny-colors-op-1-hokago-climax-girls"},{"title":"ツバサグラビティ（アルストロメリアVer.）","position":5,"recordingId":"the-idolm-ster-shiny-colors-op-1-alstroemeria"},{"title":"ツバサグラビティ（Off Vocal）","position":6,"recordingId":"the-idolm-ster-shiny-colors-op-1-off-vocal"}],"catalogNumber":"LACM-24508"},{"id":"shiny-colors-tsubasa-gravity-digital-2024","title":"ツバサグラビティ","type":"single","artistDisplayName":"シャイニーカラーズ","date":{"value":"2024-04-10","precision":"day"},"edition":"六曲數碼單曲","label":"Lantis","region":"JP","tracks":[{"title":"ツバサグラビティ","position":1},{"title":"ツバサグラビティ（イルミネーションスターズVer.）","position":2},{"title":"ツバサグラビティ（アンティーカVer.）","position":3},{"title":"ツバサグラビティ（放課後クライマックスガールズVer.）","position":4},{"title":"ツバサグラビティ（アルストロメリアVer.）","position":5},{"title":"ツバサグラビティ（Off Vocal）","position":6}]},{"id":"shiny-colors-tsubasa-gravity-digital-2023","title":"ツバサグラビティ","type":"single","artistDisplayName":"シャイニーカラーズ","date":{"value":"2023-10-27","precision":"day"},"edition":"先行數碼單曲","label":"Lantis","region":"JP","tracks":[{"title":"ツバサグラビティ","position":1}]}]},{"type":"IN","sequence":1,"titleJa":"バベルシティ・グレイス","artistDisplayName":"アンティーカ","id":"the-idolm-ster-shiny-colors-ed-1","songId":"the-idolm-ster-shiny-colors-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=Fhhmp_4ozGM","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14783/","label":"Lantis｜LACM-14783 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cdjapan.co.jp/product/LACM-14783","label":"CDJapan｜LACM-14783 初版 CD","role":"cross_check","language":"en","verifiedAt":"2026-11-07"},{"url":"https://shinycolors.lantis.jp/releaseinfo/laca-9946_7/","label":"Lantis｜WING COLLECTION -A side- 2023 版曲序與品番","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/5571892","label":"TOWER RECORDS｜WING COLLECTION -A side- 2023 版發行與曲序","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"CDJapan","label":"バベルシティ・グレイス 原版 CD","url":"https://www.cdjapan.co.jp/product/LACM-14783","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-brilliant-wing-03-lacm-14783","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"TOWER RECORDS","label":"WING COLLECTION -A side- 精選 CD","url":"https://tower.jp/item/5571892","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-wing-collection-a-laca-9946","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"アンティーカ","role":"vocals"},{"name":"真崎エリカ","role":"lyrics"},{"name":"南田健吾","role":"composition"},{"name":"南田健吾","role":"arrangement"}],"titleRomaji":"Babel City Grace","usageLabel":"第2話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=Fhhmp_4ozGM"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-1"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-1","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=Fhhmp_4ozGM"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14783/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-1-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14783/","https://www.cdjapan.co.jp/product/LACM-14783"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-03-lacm-14783","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14783/","https://www.cdjapan.co.jp/product/LACM-14783"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"Fhhmp_4ozGM","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=Fhhmp_4ozGM","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-1-2023-ver","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9946_7/","https://tower.jp/item/5571892"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-wing-collection-a-laca-9946","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9946_7/","https://tower.jp/item/5571892"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈バベルシティ・グレイス〉：官方原期Movie連接的逐話影片標題明列第2話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-1-original-cd-2018","title":"バベルシティ・グレイス","kind":"vocal","format":"unknown","credits":[{"name":"月岡恋鐘（CV：礒部花凜）","role":"vocals"},{"name":"田中摩美々（CV：菅沼千紗）","role":"vocals"},{"name":"白瀬咲耶（CV：八巻アンナ）","role":"vocals"},{"name":"三峰結華（CV：成海瑠奈）","role":"vocals"},{"name":"幽谷霧子（CV：結名美月）","role":"vocals"}]},{"id":"the-idolm-ster-shiny-colors-ed-1-2023-ver","title":"バベルシティ・グレイス（2023 Ver.）","kind":"vocal","format":"unknown"}],"releases":[{"id":"shiny-colors-brilliant-wing-03-lacm-14783","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 03 バベルシティ・グレイス","type":"single","artistDisplayName":"アンティーカ","date":{"value":"2018-08-01","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"バベルシティ・グレイス","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-1-original-cd-2018"}],"catalogNumber":"LACM-14783"},{"id":"shiny-colors-wing-collection-a-laca-9946","title":"THE IDOLM@STER SHINY COLORS WING COLLECTION -A side-","type":"compilation","artistDisplayName":"シャイニーカラーズ","date":{"value":"2023-01-18","precision":"day"},"edition":"精選 2CD","label":"Lantis","region":"JP","tracks":[{"title":"バベルシティ・グレイス（2023 Ver.）","position":3,"recordingId":"the-idolm-ster-shiny-colors-ed-1-2023-ver","disc":1}],"catalogNumber":"LACA-9946～9947"}]},{"type":"IN","sequence":2,"titleJa":"アルストロメリア","artistDisplayName":"アルストロメリア","id":"the-idolm-ster-shiny-colors-ed-2","songId":"the-idolm-ster-shiny-colors-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=hN73tX95_mQ","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14785/","label":"Lantis｜LACM-14785 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cdjapan.co.jp/product/LACM-14785","label":"CDJapan｜LACM-14785 初版 CD","role":"cross_check","language":"en","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"CDJapan","label":"アルストロメリア 原版 CD","url":"https://www.cdjapan.co.jp/product/LACM-14785","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-brilliant-wing-05-lacm-14785","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"アルストロメリア","role":"vocals"},{"name":"鈴木静那","role":"lyrics"},{"name":"森本貴大","role":"composition"},{"name":"森本貴大","role":"arrangement"}],"titleRomaji":"Alstroemeria","usageLabel":"第3話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=hN73tX95_mQ"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-2"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-2","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=hN73tX95_mQ"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14785/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-2-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14785/","https://www.cdjapan.co.jp/product/LACM-14785"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-05-lacm-14785","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14785/","https://www.cdjapan.co.jp/product/LACM-14785"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"hN73tX95_mQ","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=hN73tX95_mQ","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈アルストロメリア〉：官方原期Movie連接的逐話影片標題明列第3話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-2-original-cd-2018","title":"アルストロメリア","kind":"vocal","format":"unknown","credits":[{"name":"大崎甘奈（CV：黒木ほの香）","role":"vocals"},{"name":"大崎甜花（CV：前川涼子）","role":"vocals"},{"name":"桑山千雪（CV：芝崎典子）","role":"vocals"}]}],"releases":[{"id":"shiny-colors-brilliant-wing-05-lacm-14785","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 05 アルストロメリア","type":"single","artistDisplayName":"アルストロメリア","date":{"value":"2018-10-03","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"アルストロメリア","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-2-original-cd-2018"}],"catalogNumber":"LACM-14785"}]},{"type":"IN","sequence":3,"titleJa":"夢咲きAfter school","artistDisplayName":"放課後クライマックスガールズ","id":"the-idolm-ster-shiny-colors-ed-3","songId":"the-idolm-ster-shiny-colors-ed-3-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=up6R1nnHqs0","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","label":"Lantis｜LACM-14784 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/artist/discography/2661736","label":"TOWER RECORDS｜LACM-14784 初版 CD","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"Lantis","label":"夢咲きAfter school 原唱片資料","url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","linkType":"official_landing_page","region":"JP","releaseId":"shiny-colors-brilliant-wing-04-lacm-14784","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"放課後クライマックスガールズ","role":"vocals"},{"name":"古屋真","role":"lyrics"},{"name":"南田健吾","role":"composition"},{"name":"南田健吾","role":"arrangement"}],"titleRomaji":"Yumesaki After school","usageLabel":"第4話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=up6R1nnHqs0"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-3-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-3-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-3"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-3","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=up6R1nnHqs0"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-3-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","https://tower.jp/artist/discography/2661736"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-04-lacm-14784","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","https://tower.jp/artist/discography/2661736"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"up6R1nnHqs0","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=up6R1nnHqs0","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"the-idolm-ster-shiny-colors-ed-3-song","fields":["title"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14784/","https://www.youtube.com/watch?v=up6R1nnHqs0"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈夢咲きAfter School〉：官方原期Movie連接的逐話影片標題明列第4話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-3-original-cd-2018","title":"夢咲きAfter school","kind":"vocal","format":"unknown","credits":[{"name":"小宮果穂（CV：河野ひより）","role":"vocals"},{"name":"園田智代子（CV：白石晴香）","role":"vocals"},{"name":"西城樹里（CV：永井真里子）","role":"vocals"},{"name":"杜野凛世（CV：丸岡和佳奈）","role":"vocals"},{"name":"有栖川夏葉（CV：涼本あきほ）","role":"vocals"}]}],"releases":[{"id":"shiny-colors-brilliant-wing-04-lacm-14784","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 04 夢咲きAfter school","type":"single","artistDisplayName":"放課後クライマックスガールズ","date":{"value":"2018-09-05","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"夢咲きAfter school","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-3-original-cd-2018"}],"catalogNumber":"LACM-14784"}]},{"type":"IN","sequence":4,"titleJa":"ヒカリのdestination","artistDisplayName":"イルミネーションスターズ","id":"the-idolm-ster-shiny-colors-ed-4","songId":"the-idolm-ster-shiny-colors-ed-4-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=O4vq1sYybgY","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14782/","label":"Lantis｜LACM-14782 原唱片曲序、詞曲編及角色名單","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cdjapan.co.jp/product/LACM-14782","label":"CDJapan｜LACM-14782 初版 CD","role":"cross_check","language":"en","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"},{"platform":"CDJapan","label":"ヒカリのdestination 原版 CD","url":"https://www.cdjapan.co.jp/product/LACM-14782","linkType":"physical_purchase","region":"JP","releaseId":"shiny-colors-brilliant-wing-02-lacm-14782","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"イルミネーションスターズ","role":"vocals"},{"name":"中村彼方","role":"lyrics"},{"name":"中野領太","role":"composition"},{"name":"中野領太","role":"arrangement"}],"titleRomaji":"Hikari no destination","usageLabel":"第5話插曲（官方本篇ライブシーン）","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=O4vq1sYybgY"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-4-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors"],"verifiedAt":"2026-08-30","targetId":"the-idolm-ster-shiny-colors-ed-4-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-4-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-10-20","targetId":"the-idolm-ster-shiny-colors-ed-4"},{"target":"anime_use","targetId":"the-idolm-ster-shiny-colors-ed-4","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/movie/","https://www.youtube.com/watch?v=O4vq1sYybgY"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14782/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"the-idolm-ster-shiny-colors-ed-4-original-cd-2018","fields":["title","kind","credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14782/","https://www.cdjapan.co.jp/product/LACM-14782"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"shiny-colors-brilliant-wing-02-lacm-14782","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14782/","https://www.cdjapan.co.jp/product/LACM-14782"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"O4vq1sYybgY","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=O4vq1sYybgY","https://shinycolors-anime.idolmaster-official.jp/movie/"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈ヒカリのdestination〉：官方原期Movie連接的逐話影片標題明列第5話本組合、本曲及ライブシーン；依本篇演唱場景更正為插曲，原ED用途ID及序號保留。","resumeWhen":"詳細階段重用本曲原single與動畫採用版本逐曲表補作者、實際角色CV與重錄關係；遊戲早期歌唱名單不直接套到2024錄音。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-4-original-cd-2018","title":"ヒカリのdestination","kind":"vocal","format":"unknown","credits":[{"name":"櫻木真乃（CV：関根瞳）","role":"vocals"},{"name":"風野灯織（CV：近藤玲奈）","role":"vocals"},{"name":"八宮めぐる（CV：峯田茉優）","role":"vocals"}]}],"releases":[{"id":"shiny-colors-brilliant-wing-02-lacm-14782","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 02 ヒカリのdestination","type":"single","artistDisplayName":"イルミネーションスターズ","date":{"value":"2018-07-04","precision":"day"},"edition":"遊戲團體原版 CD 單曲","label":"Lantis","region":"JP","tracks":[{"title":"ヒカリのdestination","position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-4-original-cd-2018"}],"catalogNumber":"LACM-14782"}]},{"type":"ED","sequence":5,"titleJa":"Spread the Wings!! (Off Vocal)","artistDisplayName":"シャイニーカラーズ（Off Vocal）","id":"the-idolm-ster-shiny-colors-ed-5","songId":"the-idolm-ster-shiny-colors-ed-5-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-12-27"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","label":"Lantis原遊戲單曲、歌唱成員及曲序","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/","label":"Lantis伴奏合輯DISC 1曲序","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://cal.syoboi.jp/tid/7012","label":"共用分話曲目資料（頁首列劇場先行）","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://shinycolors-anime.idolmaster-official.jp/story/","label":"官方第1期分話與歌曲在劇情中的定位","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://cal.syoboi.jp/tid/7012/time","label":"2024年春季原TV逐話放送時間","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://www.mau2.com/anime/idolmastershinycolors","label":"劇場先行版逐話主題曲及插曲對照","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"こだまさおり","role":"lyrics"},{"name":"山口朗彦","role":"composition"},{"name":"山口朗彦","role":"arrangement"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/","https://cal.syoboi.jp/tid/7012"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-5-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/onair/","https://shinycolors-anime.idolmaster-official.jp/story/","https://cal.syoboi.jp/tid/7012/time","https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","https://www.mau2.com/anime/idolmastershinycolors"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-5"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/","https://cal.syoboi.jp/tid/7012"],"verifiedAt":"2026-12-27"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-5-song-off-vocal"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-5-song-game-2018"},{"target":"release","fields":["title","edition","tracklist","date","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/"],"verifiedAt":"2026-12-27","targetId":"laca-9872-9874"},{"target":"release","fields":["title","edition","tracklist","date","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/"],"verifiedAt":"2026-12-27","targetId":"lacm-14781"}],"followUp":[{"fields":["basic_evidence","recording_format","official_video","platform_links"],"note":"第9話TV片尾用途有播出與逐話交叉紀錄，官方電視版片尾掛字待核。2018人聲版為同曲發行；未將遊戲版錄音或原演出人員當作2024片尾錄音。","checkedAt":"2026-12-27","resumeWhen":"取得原播完整片尾掛字、唱片方的版本標示或各地正版曲目頁時，按缺欄位再核。"}],"lastVerifiedAt":"2026-12-27","usageLabel":"第9話片尾（Off Vocal）","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-5-song-off-vocal","title":"Spread the Wings!!（Off Vocal）","kind":"instrumental","format":"unknown"},{"id":"the-idolm-ster-shiny-colors-ed-5-song-game-2018","title":"Spread the Wings!!","kind":"vocal","format":"unknown"}],"releases":[{"id":"laca-9872-9874","title":"THE IDOLM@STER SHINY COLORS OFF VOCAL COLLECTION 01","type":"compilation","artistDisplayName":"シャイニーカラーズ","region":"JP","edition":"3CD","catalogNumber":"LACA-9872～4","date":{"value":"2022-01-19","precision":"day"},"tracks":[{"title":"Spread the Wings!!（Off Vocal）","disc":1,"position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-5-song-off-vocal"}]},{"id":"lacm-14781","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 01 Spread the Wings!!","type":"single","artistDisplayName":"シャイニーカラーズ","region":"JP","edition":"CD","catalogNumber":"LACM-14781","date":{"value":"2018-06-06","precision":"day"},"tracks":[{"title":"Spread the Wings!!","disc":1,"position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-5-song-game-2018"}]}]},{"type":"ED","sequence":6,"titleJa":"Multicolored Sky","artistDisplayName":"シャイニーカラーズ","id":"the-idolm-ster-shiny-colors-ed-6","songId":"the-idolm-ster-shiny-colors-ed-6-song","sources":[{"label":"動畫官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_idolm_at_ster_shiny_colors","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-12-27"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","label":"Lantis原遊戲單曲、歌唱成員及曲序","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://cal.syoboi.jp/tid/7012","label":"共用分話曲目資料（頁首列劇場先行）","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://shinycolors-anime.idolmaster-official.jp/story/","label":"官方第1期分話與歌曲在劇情中的定位","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://cal.syoboi.jp/tid/7012/time","label":"2024年春季原TV逐話放送時間","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://www.mau2.com/anime/idolmastershinycolors","label":"劇場先行版逐話主題曲及插曲對照","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/","label":"Lantis伴奏合輯DISC 1曲序","role":"first_party","language":"ja","verifiedAt":"2026-12-27"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://shinycolors-anime.idolmaster-official.jp/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"シャイニーカラーズ","role":"vocals"},{"name":"松井洋平","role":"lyrics"},{"name":"高田暁","role":"composition"},{"name":"高田暁","role":"arrangement"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","https://cal.syoboi.jp/tid/7012","https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-6-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/onair/","https://shinycolors-anime.idolmaster-official.jp/story/","https://cal.syoboi.jp/tid/7012/time","https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","https://www.mau2.com/anime/idolmastershinycolors"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-6"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","https://cal.syoboi.jp/tid/7012","https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9"],"verifiedAt":"2026-12-27"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-6-song-game-2018"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-6-song-off-vocal"},{"target":"release","fields":["title","edition","tracklist","date","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/"],"verifiedAt":"2026-12-27","targetId":"lacm-14781"},{"target":"release","fields":["title","edition","tracklist","date","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/laca-9872_4/"],"verifiedAt":"2026-12-27","targetId":"laca-9872-9874"}],"followUp":[{"fields":["basic_evidence","recording_format","official_video","platform_links"],"note":"第12話TV片尾用途有播出與逐話交叉紀錄，官方電視版片尾掛字待核。2018單曲列初期陣容，勿把三峰結華在原遊戲CD的CV直接帶入2024動畫錄音。","checkedAt":"2026-12-27","resumeWhen":"取得原播完整片尾掛字、唱片方的版本標示或各地正版曲目頁時，按缺欄位再核。"}],"lastVerifiedAt":"2026-12-27","usageLabel":"第12話片尾","recordings":[{"id":"the-idolm-ster-shiny-colors-ed-6-song-game-2018","title":"Multicolored Sky","kind":"vocal","format":"unknown"},{"id":"the-idolm-ster-shiny-colors-ed-6-song-off-vocal","title":"Multicolored Sky（Off Vocal）","kind":"instrumental","format":"unknown"}],"releases":[{"id":"lacm-14781","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 01 Spread the Wings!!","type":"single","artistDisplayName":"シャイニーカラーズ","region":"JP","edition":"CD","catalogNumber":"LACM-14781","date":{"value":"2018-06-06","precision":"day"},"tracks":[{"title":"Multicolored Sky","disc":1,"position":2,"recordingId":"the-idolm-ster-shiny-colors-ed-6-song-game-2018"}]},{"id":"laca-9872-9874","title":"THE IDOLM@STER SHINY COLORS OFF VOCAL COLLECTION 01","type":"compilation","artistDisplayName":"シャイニーカラーズ","region":"JP","edition":"3CD","catalogNumber":"LACA-9872～4","date":{"value":"2022-01-19","precision":"day"},"tracks":[{"title":"Multicolored Sky（Off Vocal）","disc":1,"position":2,"recordingId":"the-idolm-ster-shiny-colors-ed-6-song-off-vocal"}]}]},{"id":"the-idolm-ster-shiny-colors-in-5","songId":"the-idolm-ster-shiny-colors-ed-5-song","titleJa":"Spread the Wings!!","type":"IN","sequence":5,"artistDisplayName":"シャイニーカラーズ","sources":[{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","label":"Lantis原遊戲單曲、歌唱成員及曲序","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://shinycolors-anime.idolmaster-official.jp/story/","label":"官方第1期分話與歌曲在劇情中的定位","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://cal.syoboi.jp/tid/7012","label":"共用分話曲目資料（頁首列劇場先行）","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"官方2024年春季日本TV播出資訊","role":"first_party","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://cal.syoboi.jp/tid/7012/time","label":"2024年春季原TV逐話放送時間","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"},{"url":"https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","label":"中文原TV第1季第9、12話用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-12-27"},{"url":"https://www.mau2.com/anime/idolmastershinycolors","label":"劇場先行版逐話主題曲及插曲對照","role":"cross_check","language":"ja","verifiedAt":"2026-12-27"}],"evidence":[{"target":"recording","fields":["title","kind"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-5-song-game-2018"},{"target":"release","fields":["title","edition","tracklist","date","catalog_number"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/"],"verifiedAt":"2026-12-27","targetId":"lacm-14781"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","https://shinycolors-anime.idolmaster-official.jp/story/","https://cal.syoboi.jp/tid/7012"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-ed-5-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://shinycolors-anime.idolmaster-official.jp/onair/","https://shinycolors-anime.idolmaster-official.jp/story/","https://cal.syoboi.jp/tid/7012/time","https://zh.wikipedia.org/wiki/%E5%81%B6%E5%83%8F%E5%A4%A7%E5%B8%AB_%E9%96%83%E8%80%80%E8%89%B2%E5%BD%A9","https://www.mau2.com/anime/idolmastershinycolors"],"verifiedAt":"2026-12-27","targetId":"the-idolm-ster-shiny-colors-in-5"},{"target":"credits","fields":["credits"],"sourceUrls":["https://shinycolors.lantis.jp/releaseinfo/lacm-14781/","https://cal.syoboi.jp/tid/7012"],"verifiedAt":"2026-12-27"}],"recordings":[{"id":"the-idolm-ster-shiny-colors-ed-5-song-game-2018","title":"Spread the Wings!!","kind":"vocal","format":"unknown"}],"releases":[{"id":"lacm-14781","title":"THE IDOLM@STER SHINY COLORS BRILLI@NT WING 01 Spread the Wings!!","type":"single","artistDisplayName":"シャイニーカラーズ","region":"JP","edition":"CD","catalogNumber":"LACM-14781","date":{"value":"2018-06-06","precision":"day"},"tracks":[{"title":"Spread the Wings!!","disc":1,"position":1,"recordingId":"the-idolm-ster-shiny-colors-ed-5-song-game-2018"}]}],"seasonIds":["2024-spring"],"usageLabel":"第10、12話插曲（人聲）","sourceMode":"explicit","lastVerifiedAt":"2026-12-27","credits":[{"name":"シャイニーカラーズ","role":"vocals"},{"name":"こだまさおり","role":"lyrics"},{"name":"山口朗彦","role":"composition"},{"name":"山口朗彦","role":"arrangement"}],"followUp":[{"fields":["basic_evidence","recording_format","official_video","platform_links"],"note":"第10話官方劇情具名此曲，原TV逐話資料列第10、12話插曲。共用第9話伴奏片尾的歌曲ID，原遊戲CD及動畫Blu-ray特典MV皆不直接等同正片錄音。","checkedAt":"2026-12-27","resumeWhen":"取得原播完整片尾掛字、唱片方的版本標示或各地正版曲目頁時，按缺欄位再核。"}]}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://shinycolors-anime.idolmaster-official.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://shinycolors.lantis.jp/releaseinfo/lacm-24508/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://shinycolors-anime.idolmaster-official.jp/movie/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=Fhhmp_4ozGM","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=hN73tX95_mQ","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=up6R1nnHqs0","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.youtube.com/watch?v=O4vq1sYybgY","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"broadcastTimeJst":"01:28"},
   {"anilistId":163270,"id":"curated-163270","slug":"wind-breaker","seasonIds":["2024-spring"],"startDate":"2024-04-05","titleJa":"WIND BREAKER","titleZhHant":"WIND BREAKER—防風少年—","titleRomaji":"WIND BREAKER","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163270-wboZJp0ybwVK.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/163270-fcjrqp3iKWdb.jpg","editorialWeekday":5,"broadcastLabel":"Season1：MBS／TBS系2024年4月4日週四24:26（曆日4月5日00:26）；現行Season2另列","status":"finished","officialSiteUrl":"https://wb-anime.net/","anilistUrl":"https://anilist.co/anime/163270","imageSourceUrl":"https://anilist.co/anime/163270","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/10656","https://bgm.tv/subject/426947"],"animeThemesUrl":"https://animethemes.moe/anime/wind_breaker","themes":[{"type":"OP","sequence":1,"titleJa":"絶対零度","artistDisplayName":"なとり","id":"wind-breaker-op-1","songId":"wind-breaker-op-1-song","sources":[{"label":"アニプレックス チャンネル 官方影片","url":"https://www.youtube.com/watch?v=IuSAC8ZDf1A","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://wb-anime.net/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/wind_breaker","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://wb-anime.net/music/op01.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://ssl.sme.co.jp/artist/natori/info/562206","label":"Sony Music 實體片頭單曲公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://jin-jin-suruyo.com/2024/04/18/2280/","label":"共同編曲者じん官方網站，完整創作與 MV","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.qobuz.com/jp-ja/album/absolute-zero-natori/skll98v1n91ga","label":"Qobuz 正版數位單曲發行日","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://wb-anime.net/music/ost01.html","label":"動畫官方第一季原聲帶與先行配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6318249","label":"Tower Records 原聲帶實體逐軌及署名","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://natori.lnk.to/Absolute_zero","label":"絶対零度 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://wb-anime.net/","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"絶対零度 官方配信","url":"https://natori.lnk.to/Absolute_zero","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"なとり","role":"vocals"},{"name":"なとり","role":"lyrics"},{"name":"なとり","role":"composition"},{"name":"なとり","role":"arrangement"},{"name":"じん","role":"arrangement"}],"titleRomaji":"Zettai Reido","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://wb-anime.net/music/op01.html"],"verifiedAt":"2026-10-20","targetId":"wind-breaker-op-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/wind_breaker"],"verifiedAt":"2026-08-30","targetId":"wind-breaker-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/wind_breaker"],"verifiedAt":"2026-08-30","targetId":"wind-breaker-op-1"},{"target":"anime_use","targetId":"wind-breaker-op-1","fields":["usage"],"sourceUrls":["https://wb-anime.net/music/op01.html"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://jin-jin-suruyo.com/2024/04/18/2280/"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://ssl.sme.co.jp/artist/natori/info/562206"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-op-1-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-op-1-song-ost-arranged"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://ssl.sme.co.jp/artist/natori/info/562206"],"verifiedAt":"2026-11-07","targetId":"absolute-zero-srdl-4723"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://ssl.sme.co.jp/artist/natori/info/562206","https://www.qobuz.com/jp-ja/album/absolute-zero-natori/skll98v1n91ga"],"verifiedAt":"2026-11-07","targetId":"absolute-zero-natori-20240405"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ost-svwc-70663-70664"},{"target":"link","fields":["url","type"],"sourceUrls":["https://natori.lnk.to/Absolute_zero"],"verifiedAt":"2026-11-07","targetId":"https://natori.lnk.to/Absolute_zero"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"wind-breaker-op-1-song-original","title":"絶対零度","format":"unknown","kind":"vocal"},{"id":"wind-breaker-op-1-song-ost-arranged","title":"絶対零度 (Arranged)","format":"unknown","kind":"rearrangement"}],"releases":[{"id":"absolute-zero-srdl-4723","title":"絶対零度","type":"single","artistDisplayName":"なとり","date":{"value":"2024-05-22","precision":"day"},"tracks":[{"title":"絶対零度","recordingId":"wind-breaker-op-1-song-original","position":1}],"label":"Sony Music Labels","catalogNumber":"SRDL-4723","edition":"期間生産限定盤"},{"id":"absolute-zero-natori-20240405","title":"絶対零度","type":"single","artistDisplayName":"なとり","date":{"value":"2024-04-05","precision":"day"},"tracks":[{"title":"絶対零度","recordingId":"wind-breaker-op-1-song-original","position":1}],"edition":"數位單曲"},{"id":"wind-breaker-ost-svwc-70663-70664","title":"WIND BREAKER Original Soundtrack","type":"soundtrack","artistDisplayName":"高橋諒","date":{"value":"2024-06-19","precision":"day"},"tracks":[{"title":"絶対零度 (Arranged)","recordingId":"wind-breaker-op-1-song-ost-arranged","position":25,"disc":1}],"label":"アニプレックス","catalogNumber":"SVWC-70663〜70664"}]},{"type":"ED","sequence":1,"titleJa":"無敵","artistDisplayName":"Young Kee","id":"wind-breaker-ed-1","songId":"wind-breaker-ed-1-song","sources":[{"label":"アニプレックス チャンネル 官方影片","url":"https://www.youtube.com/watch?v=Z8lRhKH6ClE","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://wb-anime.net/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/wind_breaker","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://wb-anime.net/music/ed01.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://wb-anime.net/music/op01.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.sonymusic.co.jp/artist/youngkee/info/562488","label":"Sony Music 三版曲目及 Anime Ver.","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/youngkee/info/563256","label":"Sony Music 正式品番校對","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://wb-anime.net/music/ost01.html","label":"動畫官方第一季原聲帶與先行配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6318249","label":"Tower Records 原聲帶實體逐軌及署名","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://wb-anime.net/","linkType":"official_landing_page","region":"JP"},{"platform":"Sony Music","label":"無敵 實體單曲版本與曲序","url":"https://www.sonymusic.co.jp/artist/youngkee/info/562488","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"Young Kee","role":"vocals"}],"titleRomaji":"Muteki","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://wb-anime.net/music/ed01.html"],"verifiedAt":"2026-10-20","targetId":"wind-breaker-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/wind_breaker"],"verifiedAt":"2026-08-30","targetId":"wind-breaker-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/wind_breaker"],"verifiedAt":"2026-08-30","targetId":"wind-breaker-ed-1"},{"target":"anime_use","targetId":"wind-breaker-ed-1","fields":["usage"],"sourceUrls":["https://wb-anime.net/music/ed01.html"],"verifiedAt":"2026-10-20"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/youngkee/info/562488"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ed-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/youngkee/info/562488"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ed-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/youngkee/info/562488"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ed-1-song-instrumental"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ed-1-song-ost-arranged"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/youngkee/info/562488","https://www.sonymusic.co.jp/artist/youngkee/info/563256"],"verifiedAt":"2026-11-07","targetId":"muteki-young-kee-anime"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/youngkee/info/562488","https://www.sonymusic.co.jp/artist/youngkee/info/563256"],"verifiedAt":"2026-11-07","targetId":"muteki-young-kee-first"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/youngkee/info/562488","https://www.sonymusic.co.jp/artist/youngkee/info/563256"],"verifiedAt":"2026-11-07","targetId":"muteki-young-kee-regular"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://wb-anime.net/music/ed01.html"],"verifiedAt":"2026-11-07","targetId":"muteki-young-kee-20240405"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ost-svwc-70663-70664"},{"target":"link","fields":["url","type"],"sourceUrls":["https://www.sonymusic.co.jp/artist/youngkee/info/562488"],"verifiedAt":"2026-11-07","targetId":"https://www.sonymusic.co.jp/artist/youngkee/info/562488"}],"followUp":[{"fields":["lyrics","composition","arrangement","platform_availability"],"note":"分列單曲 Anime Ver.、伴奏與原聲帶改編；原聲帶署名與原版單曲署名分開。","resumeWhen":"有廠牌逐版本創作署名或正版平台地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"wind-breaker-ed-1-song-original","title":"無敵","format":"full","kind":"vocal"},{"id":"wind-breaker-ed-1-song-tv","title":"無敵 Anime Ver.","format":"tv","kind":"vocal"},{"id":"wind-breaker-ed-1-song-instrumental","title":"無敵 Instrumental","format":"unknown","kind":"instrumental"},{"id":"wind-breaker-ed-1-song-ost-arranged","title":"無敵 (Arranged)","format":"unknown","kind":"rearrangement"}],"releases":[{"id":"muteki-young-kee-anime","title":"無敵","type":"single","artistDisplayName":"Young Kee","date":{"value":"2024-05-22","precision":"day"},"tracks":[{"title":"無敵","recordingId":"wind-breaker-ed-1-song-original","position":1},{"title":"無敵 Instrumental","recordingId":"wind-breaker-ed-1-song-instrumental","position":3},{"title":"無敵 Anime Ver.","recordingId":"wind-breaker-ed-1-song-tv","position":4}],"catalogNumber":"SRCL-12903〜12904","edition":"期間生産限定盤"},{"id":"muteki-young-kee-first","title":"無敵","type":"single","artistDisplayName":"Young Kee","date":{"value":"2024-05-22","precision":"day"},"tracks":[{"title":"無敵","recordingId":"wind-breaker-ed-1-song-original","position":1},{"title":"無敵 Instrumental","recordingId":"wind-breaker-ed-1-song-instrumental","position":3}],"catalogNumber":"SRCL-12900〜12901","edition":"初回生産限定盤"},{"id":"muteki-young-kee-regular","title":"無敵","type":"single","artistDisplayName":"Young Kee","date":{"value":"2024-05-22","precision":"day"},"tracks":[{"title":"無敵","recordingId":"wind-breaker-ed-1-song-original","position":1},{"title":"無敵 Instrumental","recordingId":"wind-breaker-ed-1-song-instrumental","position":3}],"catalogNumber":"SRCL-12902","edition":"通常盤"},{"id":"muteki-young-kee-20240405","title":"無敵","type":"single","artistDisplayName":"Young Kee","date":{"value":"2024-04-05","precision":"day"},"tracks":[{"title":"無敵","recordingId":"wind-breaker-ed-1-song-original","position":1}],"edition":"數位先行單曲"},{"id":"wind-breaker-ost-svwc-70663-70664","title":"WIND BREAKER Original Soundtrack","type":"soundtrack","artistDisplayName":"高橋諒","date":{"value":"2024-06-19","precision":"day"},"tracks":[{"title":"無敵 (Arranged)","recordingId":"wind-breaker-ed-1-song-ost-arranged","position":3,"disc":2}],"label":"アニプレックス","catalogNumber":"SVWC-70663〜70664"}]},
     {"id":"wind-breaker-in-1","songId":"wind-breaker-in-1-song","type":"IN","sequence":1,"titleJa":"Higher I'll Go","artistDisplayName":"Foggy-D","seasonIds":["2024-spring"],"sourceMode":"explicit","sources":[{"url":"https://wb-anime.net/music/ost01.html","label":"動畫官方第一季原聲帶與先行配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6318249","label":"Tower Records 原聲帶實體逐軌及署名","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://times.abema.tv/articles/-/10122620","label":"ABEMA 第一季劇中使用場景與話數","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://wb-anime.net/news/?id=65167","label":"動畫官方原聲帶與 Higher I’ll Go 先行配信公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249","https://times.abema.tv/articles/-/10122620"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-in-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://times.abema.tv/articles/-/10122620"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-in-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-in-1-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ost-svwc-70663-70664"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://wb-anime.net/news/?id=65167"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-in-1-advance"}],"usageLabel":"第1話插曲","credits":[{"name":"Foggy-D","role":"vocals"},{"name":"Konnie Aoki","role":"lyrics"},{"name":"高橋諒","role":"composition"},{"name":"高橋諒","role":"arrangement"}],"recordings":[{"id":"wind-breaker-in-1-song-original","title":"Higher I'll Go","format":"unknown","kind":"vocal"}],"releases":[{"id":"wind-breaker-ost-svwc-70663-70664","title":"WIND BREAKER Original Soundtrack","type":"soundtrack","artistDisplayName":"高橋諒","date":{"value":"2024-06-19","precision":"day"},"tracks":[{"title":"Higher I'll Go","recordingId":"wind-breaker-in-1-song-original","position":1,"disc":2}],"label":"アニプレックス","catalogNumber":"SVWC-70663〜70664"},{"id":"wind-breaker-in-1-advance","title":"Higher I'll Go","type":"single","artistDisplayName":"Foggy-D","date":{"value":"2024-04-05","precision":"day"},"tracks":[{"title":"Higher I'll Go"}],"edition":"數位先行單曲"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"已核對一個劇中播出話數及原聲帶版本。","resumeWhen":"有其他話數的正片署名、另發行的 TV 尺寸或地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07"},
     {"id":"wind-breaker-in-2","songId":"wind-breaker-in-2-song","type":"IN","sequence":2,"titleJa":"Call My Name","artistDisplayName":"Foggy-D feat. Zachary Fitzgerald","seasonIds":["2024-spring"],"sourceMode":"explicit","sources":[{"url":"https://wb-anime.net/music/ost01.html","label":"動畫官方第一季原聲帶與先行配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6318249","label":"Tower Records 原聲帶實體逐軌及署名","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://times.abema.tv/articles/-/10122620","label":"ABEMA 第一季劇中使用場景與話數","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249","https://times.abema.tv/articles/-/10122620"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-in-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://times.abema.tv/articles/-/10122620"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-in-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-in-2-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number"],"sourceUrls":["https://wb-anime.net/music/ost01.html","https://tower.jp/item/6318249"],"verifiedAt":"2026-11-07","targetId":"wind-breaker-ost-svwc-70663-70664"}],"usageLabel":"第5話插曲","credits":[{"name":"Foggy-D feat. Zachary Fitzgerald","role":"vocals"},{"name":"Konnie Aoki","role":"lyrics"},{"name":"高橋諒","role":"composition"},{"name":"高橋諒","role":"arrangement"}],"recordings":[{"id":"wind-breaker-in-2-song-original","title":"Call My Name","format":"unknown","kind":"vocal"}],"releases":[{"id":"wind-breaker-ost-svwc-70663-70664","title":"WIND BREAKER Original Soundtrack","type":"soundtrack","artistDisplayName":"高橋諒","date":{"value":"2024-06-19","precision":"day"},"tracks":[{"title":"Call My Name","recordingId":"wind-breaker-in-2-song-original","position":19,"disc":2}],"label":"アニプレックス","catalogNumber":"SVWC-70663〜70664"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"已核對一個劇中播出話數及原聲帶版本。","resumeWhen":"有其他話數的正片署名、另發行的 TV 尺寸或地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07"},
@@ -218,7 +218,7 @@ export const curated2024SpringSeeds: CuratedCatalogAnimeSeed[] = [
   "themeAvailability": "pending_verification",
   "broadcastTimeJst": "09:00"
 },
-  {"anilistId":109731,"id":"curated-109731","slug":"hibike-euphonium-3","seasonIds":["2024-spring"],"startDate":"2024-04-07","titleJa":"響け！ユーフォニアム３","titleZhHant":"吹響吧！上低音號3","titleRomaji":"Hibike! Euphonium 3","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109731-EwHzbtywdcyG.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/109731-O9wpjWphEhKn.jpg","editorialWeekday":7,"broadcastLabel":"原第3期NHK Eテレ2024年4月7日週日17:00起；再播及現行劇場版另列","status":"finished","officialSiteUrl":"https://anime-eupho.com/","anilistUrl":"https://anilist.co/anime/109731","imageSourceUrl":"https://anilist.co/anime/109731","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/6688","https://bgm.tv/subject/283643"],"animeThemesUrl":"https://animethemes.moe/anime/hibike_euphonium_3","themes":[{"type":"OP","sequence":1,"titleJa":"ディスコ・キッド","artistDisplayName":"北宇治高校吹奏楽部","id":"hibike-euphonium-3-op-1","songId":"hibike-euphonium-3-op-1-song","sources":[{"label":"京アニチャンネル 官方影片","url":"https://www.youtube.com/watch?v=2QnDkpiAfKs","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://anime-eupho.com/news/?id=589","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://anime-eupho.com/news/?id=556","label":"第一方本期歌曲與用途補充","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[],"titleRomaji":"Disco Kid","usageLabel":"第一回特別オープニング","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://anime-eupho.com/news/?id=589"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://anime-eupho.com/news/?id=556"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-1"},{"target":"recording","targetId":"hibike-euphonium-3-op-1-song-ost-op","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈ディスコ・キッド〉：原期第一回NCOP公告明列用途，原聲帶曲表另列OP Ver.與北宇治高校吹奏楽部；吹奏樂演奏不冒充歌手或新歌曲。","resumeWhen":"詳細階段以原期逐曲表補原作者、編曲及實際演奏團隊；OP／ED編輯版本須另有錄音證據。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"hibike-euphonium-3-op-1-song-ost-op","title":"ディスコ・キッド (OP Ver.)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"ディスコ・キッド (OP Ver.)","disc":2,"position":2,"recordingId":"hibike-euphonium-3-op-1-song-ost-op"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"ディスコ・キッド (OP Ver.)","disc":2,"position":2,"recordingId":"hibike-euphonium-3-op-1-song-ost-op"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"ディスコ・キッド (OP Ver.)","disc":2,"position":2,"recordingId":"hibike-euphonium-3-op-1-song-ost-op"}]}]},{"type":"OP","sequence":2,"titleJa":"ReCoda","artistDisplayName":"TRUE","id":"hibike-euphonium-3-op-2","songId":"hibike-euphonium-3-op-2-song","sources":[{"label":"京アニチャンネル 官方影片","url":"https://www.youtube.com/watch?v=1ns78jyf0fw","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://tv3rd.anime-eupho.com/music/op/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lantis.jp/title/anime_eupho3/news_2024021704.html","label":"Lantis 兩首主題曲發行與版本","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"唐沢美帆","role":"lyrics"},{"name":"トミタカズキ","role":"composition"},{"name":"hisakuni","role":"composition"},{"name":"鈴木雅也","role":"arrangement"},{"name":"曽木琢磨","role":"arrangement"},{"name":"山本拓夫","role":"arrangement"},{"name":"TRUE","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"hibike-euphonium-3-op-2-song-ost-tv","fields":["title","kind","format"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-34534","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-24534","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈ReCoda〉：原期官方歌曲頁明列本曲原名、演唱名義及OP用途；只補逐曲明列職位。","resumeWhen":"詳細階段重用本曲正式單曲或逐曲職位表，補音源、影片形式、收錄發行品與確切平台。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"hibike-euphonium-3-op-2-song-ost-tv","title":"ReCoda (TV Size)","format":"tv","kind":"vocal"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"ReCoda (TV Size)","disc":1,"position":1,"recordingId":"hibike-euphonium-3-op-2-song-ost-tv"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"ReCoda (TV Size)","disc":1,"position":1,"recordingId":"hibike-euphonium-3-op-2-song-ost-tv"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"ReCoda (TV Size)","disc":1,"position":1,"recordingId":"hibike-euphonium-3-op-2-song-ost-tv"}]},{"id":"hibike-euphonium-3-lacm-34534","title":"ReCoda / ブルーデイズ","type":"single","artistDisplayName":"TRUE","label":"Lantis","region":"JP","date":{"value":"2024-04-24","precision":"day"},"edition":"動畫盤","catalogNumber":"LACM-34534","tracks":[{"title":"ReCoda","position":1}]},{"id":"hibike-euphonium-3-lacm-24534","title":"ReCoda / ブルーデイズ","type":"single","artistDisplayName":"TRUE","label":"Lantis","region":"JP","date":{"value":"2024-04-24","precision":"day"},"edition":"藝人盤","catalogNumber":"LACM-24534","tracks":[{"title":"ReCoda","position":1}]}]},{"type":"ED","sequence":1,"titleJa":"音色の彼方","artistDisplayName":"北宇治カルテット","id":"hibike-euphonium-3-ed-1","songId":"hibike-euphonium-3-ed-1-song","sources":[{"label":"京アニチャンネル 官方影片","url":"https://www.youtube.com/watch?v=VBNklQKX_IU","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://tv3rd.anime-eupho.com/music/ed/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lantis.jp/title/anime_eupho3/news_2024021704.html","label":"Lantis 兩首主題曲發行與版本","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"ZAQ","role":"lyrics"},{"name":"ZAQ","role":"composition"},{"name":"白戸佑輔","role":"arrangement"},{"name":"黄前久美子（CV：黒沢ともよ）","role":"vocals"},{"name":"加藤葉月（CV：朝井彩加）","role":"vocals"},{"name":"川島緑輝（CV：豊田萌絵）","role":"vocals"},{"name":"高坂麗奈（CV：安済知佳）","role":"vocals"}],"titleRomaji":"Neiro no Kanata","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"hibike-euphonium-3-ed-1-song-ost-tv","fields":["title","kind","format"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"hibike-euphonium-3-ed-1-song-single-off-vocal","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-34539","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-24539","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈音色の彼方〉：原期官方歌曲頁明列本曲原名、演唱名義及ED用途；只補逐曲明列職位。","resumeWhen":"詳細階段重用本曲正式單曲或逐曲職位表，補音源、影片形式、收錄發行品與確切平台。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"hibike-euphonium-3-ed-1-song-ost-tv","title":"音色の彼方 (TV Size)","format":"tv","kind":"vocal"},{"id":"hibike-euphonium-3-ed-1-song-single-off-vocal","title":"音色の彼方 (OFF VOCAL)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"音色の彼方 (TV Size)","disc":1,"position":26,"recordingId":"hibike-euphonium-3-ed-1-song-ost-tv"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"音色の彼方 (TV Size)","disc":1,"position":26,"recordingId":"hibike-euphonium-3-ed-1-song-ost-tv"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"音色の彼方 (TV Size)","disc":1,"position":26,"recordingId":"hibike-euphonium-3-ed-1-song-ost-tv"}]},{"id":"hibike-euphonium-3-lacm-34539","title":"音色の彼方","type":"single","artistDisplayName":"北宇治カルテット","label":"Lantis","region":"JP","date":{"value":"2024-06-26","precision":"day"},"edition":"初回限定盤","catalogNumber":"LACM-34539","tracks":[{"title":"音色の彼方","position":1},{"title":"音色の彼方 (OFF VOCAL)","position":3,"recordingId":"hibike-euphonium-3-ed-1-song-single-off-vocal"}]},{"id":"hibike-euphonium-3-lacm-24539","title":"音色の彼方","type":"single","artistDisplayName":"北宇治カルテット","label":"Lantis","region":"JP","date":{"value":"2024-06-26","precision":"day"},"edition":"通常盤","catalogNumber":"LACM-24539","tracks":[{"title":"音色の彼方","position":1},{"title":"音色の彼方 (OFF VOCAL)","position":3,"recordingId":"hibike-euphonium-3-ed-1-song-single-off-vocal"}]}]},{"type":"ED","sequence":2,"titleJa":"愛の挨拶","artistDisplayName":"北宇治高校吹奏樂部","id":"hibike-euphonium-3-ed-2","songId":"hibike-euphonium-3-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://anime-eupho.com/news/?id=589","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sourceMode":"explicit","seasonIds":[],"credits":[],"titleRomaji":"Ai no Aisatsu","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-2"},{"target":"recording","targetId":"hibike-euphonium-3-ed-2-song-ost-cd","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"hibike-euphonium-3-ed-2-song-ost-duet","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈愛の挨拶〉：原聲帶列曲不能單獨證實原TV特別ED；兩輪查找未取得原話數片尾名單。2025活動演出不替代2024錄音或用途。《愛の挨拶》有CD音源及綠輝與求兩種名義；未指定舊用途對應哪一錄音。","resumeWhen":"原TV對應話數片尾、官方逐話公告或能指向原錄音的正式資料公開時，確認ED用途與季度；再補逐曲作者及演奏者。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"hibike-euphonium-3-ed-2-song-ost-cd","title":"愛の挨拶 (CD音源 Ver.)","format":"unknown","kind":"instrumental"},{"id":"hibike-euphonium-3-ed-2-song-ost-duet","title":"愛の挨拶 (緑輝と求 Ver.)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"愛の挨拶 (CD音源 Ver.)","disc":2,"position":8,"recordingId":"hibike-euphonium-3-ed-2-song-ost-cd"},{"title":"愛の挨拶 (緑輝と求 Ver.)","disc":2,"position":9,"recordingId":"hibike-euphonium-3-ed-2-song-ost-duet"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"愛の挨拶 (CD音源 Ver.)","disc":2,"position":8,"recordingId":"hibike-euphonium-3-ed-2-song-ost-cd"},{"title":"愛の挨拶 (緑輝と求 Ver.)","disc":2,"position":9,"recordingId":"hibike-euphonium-3-ed-2-song-ost-duet"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"愛の挨拶 (CD音源 Ver.)","disc":2,"position":8,"recordingId":"hibike-euphonium-3-ed-2-song-ost-cd"},{"title":"愛の挨拶 (緑輝と求 Ver.)","disc":2,"position":9,"recordingId":"hibike-euphonium-3-ed-2-song-ost-duet"}]}]},{"type":"ED","sequence":3,"titleJa":"響け！ユーフォニアム e D.C. al fine","artistDisplayName":"北宇治高校吹奏楽部","id":"hibike-euphonium-3-ed-3","songId":"hibike-euphonium-3-ed-3-song","sources":[{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://anime-eupho.com/news/?id=589","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sourceMode":"explicit","seasonIds":[],"credits":[],"titleRomaji":"Hibike! Euphonium e D.C. al fine","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://anime-eupho.com/news/?id=589"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-ed-3-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-3"},{"target":"recording","targetId":"hibike-euphonium-3-ed-3-song-ost-band","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈響け！ユーフォニアム e D.C. al fine〉：原聲帶列曲不能單獨證實原TV特別ED；兩輪查找未取得原話數片尾名單。2025活動演出不替代2024錄音或用途。","resumeWhen":"原TV對應話數片尾、官方逐話公告或能指向原錄音的正式資料公開時，確認ED用途與季度；再補逐曲作者及演奏者。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"hibike-euphonium-3-ed-3-song-ost-band","title":"響け！ユーフォニアム e D.C. al fine","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"響け！ユーフォニアム e D.C. al fine","disc":2,"position":19,"recordingId":"hibike-euphonium-3-ed-3-song-ost-band"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"響け！ユーフォニアム e D.C. al fine","disc":2,"position":19,"recordingId":"hibike-euphonium-3-ed-3-song-ost-band"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"響け！ユーフォニアム e D.C. al fine","disc":2,"position":19,"recordingId":"hibike-euphonium-3-ed-3-song-ost-band"}]}]},
+  {"anilistId":109731,"id":"curated-109731","slug":"hibike-euphonium-3","seasonIds":["2024-spring"],"startDate":"2024-04-07","titleJa":"響け！ユーフォニアム３","titleZhHant":"吹響吧！上低音號3","titleRomaji":"Hibike! Euphonium 3","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109731-EwHzbtywdcyG.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/109731-O9wpjWphEhKn.jpg","editorialWeekday":7,"broadcastLabel":"原第3期NHK Eテレ2024年4月7日週日17:00起；再播及現行劇場版另列","status":"finished","officialSiteUrl":"https://anime-eupho.com/","anilistUrl":"https://anilist.co/anime/109731","imageSourceUrl":"https://anilist.co/anime/109731","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/6688","https://bgm.tv/subject/283643"],"animeThemesUrl":"https://animethemes.moe/anime/hibike_euphonium_3","themes":[{"type":"OP","sequence":1,"titleJa":"ディスコ・キッド","artistDisplayName":"北宇治高校吹奏楽部","id":"hibike-euphonium-3-op-1","songId":"hibike-euphonium-3-op-1-song","sources":[{"label":"京アニチャンネル 官方影片","url":"https://www.youtube.com/watch?v=2QnDkpiAfKs","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://anime-eupho.com/news/?id=589","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://anime-eupho.com/news/?id=556","label":"第一方本期歌曲與用途補充","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/hk/song/1761803603","label":"Apple Music 香港｜ディスコ・キッド (OP Ver.)","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://www.kinokuniya.co.jp/f/dsg-10-4540774390502","label":"紀伊國屋書店｜限定盤第二碟逐曲演奏與創作名義","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/6979","label":"しょぼいカレンダー｜樂曲創作名義對照，曲種另核","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"},{"url":"https://music.apple.com/hk/song/1761803603","label":"ディスコ・キッド (OP Ver.)（香港）","platform":"Apple Music","region":"HK","linkType":"direct_track","availability":"unknown","recordingId":"hibike-euphonium-3-op-1-song-ost-op","releaseId":"hibike-euphonium-3-ost-digital","verifiedAt":"2026-12-26"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"東海林修","role":"composition"}],"titleRomaji":"Disco Kid","usageLabel":"第一回特別オープニング","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://anime-eupho.com/news/?id=589"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://anime-eupho.com/news/?id=556"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-1"},{"target":"recording","targetId":"hibike-euphonium-3-op-1-song-ost-op","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://music.apple.com/hk/song/1761803603","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/1761803603","https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-12-26"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.kinokuniya.co.jp/f/dsg-10-4540774390502","https://cal.syoboi.jp/tid/6979"],"verifiedAt":"2026-12-26"}],"followUp":[{"fields":["lyrics","arrangement","recordings","video_metadata","releases","platform_availability"],"note":"〈ディスコ・キッド〉：原期第一回NCOP公告明列用途，原聲帶曲表另列OP Ver.與北宇治高校吹奏楽部；吹奏樂演奏不冒充歌手或新歌曲。","resumeWhen":"待第一回原播演奏名單或完整樂譜署名確認編曲及演奏人員。香港原聲帶曲目頁未說明剪輯長度類別及播放權限。","checkedAt":"2026-12-26"}],"lastVerifiedAt":"2026-12-26","recordings":[{"id":"hibike-euphonium-3-op-1-song-ost-op","title":"ディスコ・キッド (OP Ver.)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"ディスコ・キッド (OP Ver.)","disc":2,"position":2,"recordingId":"hibike-euphonium-3-op-1-song-ost-op"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"ディスコ・キッド (OP Ver.)","disc":2,"position":2,"recordingId":"hibike-euphonium-3-op-1-song-ost-op"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"ディスコ・キッド (OP Ver.)","disc":2,"position":2,"recordingId":"hibike-euphonium-3-op-1-song-ost-op"}]}]},{"type":"OP","sequence":2,"titleJa":"ReCoda","artistDisplayName":"TRUE","id":"hibike-euphonium-3-op-2","songId":"hibike-euphonium-3-op-2-song","sources":[{"label":"京アニチャンネル 官方影片","url":"https://www.youtube.com/watch?v=1ns78jyf0fw","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://tv3rd.anime-eupho.com/music/op/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lantis.jp/title/anime_eupho3/news_2024021704.html","label":"Lantis 兩首主題曲發行與版本","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/hk/song/1761803320","label":"Apple Music 香港｜ReCoda (TV Size)","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"},{"url":"https://music.apple.com/hk/song/1761803320","label":"ReCoda (TV Size)（香港）","platform":"Apple Music","region":"HK","linkType":"direct_track","availability":"unknown","recordingId":"hibike-euphonium-3-op-2-song-ost-tv","releaseId":"hibike-euphonium-3-ost-digital","verifiedAt":"2026-12-26"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"唐沢美帆","role":"lyrics"},{"name":"トミタカズキ","role":"composition"},{"name":"hisakuni","role":"composition"},{"name":"鈴木雅也","role":"arrangement"},{"name":"曽木琢磨","role":"arrangement"},{"name":"山本拓夫","role":"arrangement"},{"name":"TRUE","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-op-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-op-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"hibike-euphonium-3-op-2-song-ost-tv","fields":["title","kind","format"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-34534","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-24534","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/op/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://music.apple.com/hk/song/1761803320","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/1761803320","https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-12-26"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_availability"],"note":"〈ReCoda〉：原期官方歌曲頁明列本曲原名、演唱名義及OP用途；只補逐曲明列職位。","resumeWhen":"已核對香港原聲帶 TV Size 的曲目頁。待單曲各錄音的確切曲目頁與地區播放資料，再分別核對單曲版及其他音源。","checkedAt":"2026-12-26"}],"lastVerifiedAt":"2026-12-26","recordings":[{"id":"hibike-euphonium-3-op-2-song-ost-tv","title":"ReCoda (TV Size)","format":"tv","kind":"vocal"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"ReCoda (TV Size)","disc":1,"position":1,"recordingId":"hibike-euphonium-3-op-2-song-ost-tv"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"ReCoda (TV Size)","disc":1,"position":1,"recordingId":"hibike-euphonium-3-op-2-song-ost-tv"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"ReCoda (TV Size)","disc":1,"position":1,"recordingId":"hibike-euphonium-3-op-2-song-ost-tv"}]},{"id":"hibike-euphonium-3-lacm-34534","title":"ReCoda / ブルーデイズ","type":"single","artistDisplayName":"TRUE","label":"Lantis","region":"JP","date":{"value":"2024-04-24","precision":"day"},"edition":"動畫盤","catalogNumber":"LACM-34534","tracks":[{"title":"ReCoda","position":1}]},{"id":"hibike-euphonium-3-lacm-24534","title":"ReCoda / ブルーデイズ","type":"single","artistDisplayName":"TRUE","label":"Lantis","region":"JP","date":{"value":"2024-04-24","precision":"day"},"edition":"藝人盤","catalogNumber":"LACM-24534","tracks":[{"title":"ReCoda","position":1}]}]},{"type":"ED","sequence":1,"titleJa":"音色の彼方","artistDisplayName":"北宇治カルテット","id":"hibike-euphonium-3-ed-1","songId":"hibike-euphonium-3-ed-1-song","sources":[{"label":"京アニチャンネル 官方影片","url":"https://www.youtube.com/watch?v=VBNklQKX_IU","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://tv3rd.anime-eupho.com/music/ed/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lantis.jp/title/anime_eupho3/news_2024021704.html","label":"Lantis 兩首主題曲發行與版本","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/hk/song/1761803588","label":"Apple Music 香港｜音色の彼方 (TV Size)","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"},{"url":"https://music.apple.com/hk/song/1761803588","label":"音色の彼方 (TV Size)（香港）","platform":"Apple Music","region":"HK","linkType":"direct_track","availability":"unknown","recordingId":"hibike-euphonium-3-ed-1-song-ost-tv","releaseId":"hibike-euphonium-3-ost-digital","verifiedAt":"2026-12-26"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"ZAQ","role":"lyrics"},{"name":"ZAQ","role":"composition"},{"name":"白戸佑輔","role":"arrangement"},{"name":"黄前久美子（CV：黒沢ともよ）","role":"vocals"},{"name":"加藤葉月（CV：朝井彩加）","role":"vocals"},{"name":"川島緑輝（CV：豊田萌絵）","role":"vocals"},{"name":"高坂麗奈（CV：安済知佳）","role":"vocals"}],"titleRomaji":"Neiro no Kanata","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"hibike-euphonium-3-ed-1-song-ost-tv","fields":["title","kind","format"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"hibike-euphonium-3-ed-1-song-single-off-vocal","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-34539","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-lacm-24539","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ed/","https://lantis.jp/title/anime_eupho3/news_2024021704.html"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://music.apple.com/hk/song/1761803588","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/1761803588","https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-12-26"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_availability"],"note":"〈音色の彼方〉：原期官方歌曲頁明列本曲原名、演唱名義及ED用途；只補逐曲明列職位。","resumeWhen":"已核對香港原聲帶 TV Size 的曲目頁。待單曲各錄音的確切曲目頁與地區播放資料，再分別核對單曲版及其他音源。","checkedAt":"2026-12-26"}],"lastVerifiedAt":"2026-12-26","recordings":[{"id":"hibike-euphonium-3-ed-1-song-ost-tv","title":"音色の彼方 (TV Size)","format":"tv","kind":"vocal"},{"id":"hibike-euphonium-3-ed-1-song-single-off-vocal","title":"音色の彼方 (OFF VOCAL)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"音色の彼方 (TV Size)","disc":1,"position":26,"recordingId":"hibike-euphonium-3-ed-1-song-ost-tv"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"音色の彼方 (TV Size)","disc":1,"position":26,"recordingId":"hibike-euphonium-3-ed-1-song-ost-tv"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"音色の彼方 (TV Size)","disc":1,"position":26,"recordingId":"hibike-euphonium-3-ed-1-song-ost-tv"}]},{"id":"hibike-euphonium-3-lacm-34539","title":"音色の彼方","type":"single","artistDisplayName":"北宇治カルテット","label":"Lantis","region":"JP","date":{"value":"2024-06-26","precision":"day"},"edition":"初回限定盤","catalogNumber":"LACM-34539","tracks":[{"title":"音色の彼方","position":1},{"title":"音色の彼方 (OFF VOCAL)","position":3,"recordingId":"hibike-euphonium-3-ed-1-song-single-off-vocal"}]},{"id":"hibike-euphonium-3-lacm-24539","title":"音色の彼方","type":"single","artistDisplayName":"北宇治カルテット","label":"Lantis","region":"JP","date":{"value":"2024-06-26","precision":"day"},"edition":"通常盤","catalogNumber":"LACM-24539","tracks":[{"title":"音色の彼方","position":1},{"title":"音色の彼方 (OFF VOCAL)","position":3,"recordingId":"hibike-euphonium-3-ed-1-song-single-off-vocal"}]}]},{"type":"ED","sequence":2,"titleJa":"愛の挨拶","artistDisplayName":"北宇治高校吹奏樂部","id":"hibike-euphonium-3-ed-2","songId":"hibike-euphonium-3-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://anime-eupho.com/news/?id=589","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/hk/song/1761803609","label":"Apple Music 香港｜愛の挨拶 (CD音源 Ver.)","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/1761803610","label":"Apple Music 香港｜愛の挨拶 (緑輝と求 Ver.)","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://www.kinokuniya.co.jp/f/dsg-10-4540774390502","label":"紀伊國屋書店｜限定盤第二碟逐曲演奏與創作名義","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/6979","label":"しょぼいカレンダー｜樂曲創作名義對照，曲種另核","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"},{"url":"https://music.apple.com/hk/song/1761803609","label":"愛の挨拶 (CD音源 Ver.)（香港）","platform":"Apple Music","region":"HK","linkType":"direct_track","availability":"unknown","recordingId":"hibike-euphonium-3-ed-2-song-ost-cd","releaseId":"hibike-euphonium-3-ost-digital","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/1761803610","label":"愛の挨拶 (緑輝と求 Ver.)（香港）","platform":"Apple Music","region":"HK","linkType":"direct_track","availability":"unknown","recordingId":"hibike-euphonium-3-ed-2-song-ost-duet","releaseId":"hibike-euphonium-3-ost-digital","verifiedAt":"2026-12-26"}],"sourceMode":"explicit","seasonIds":[],"credits":[{"name":"エドワード・エルガー","role":"composition"}],"titleRomaji":"Ai no Aisatsu","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-2"},{"target":"recording","targetId":"hibike-euphonium-3-ed-2-song-ost-cd","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"hibike-euphonium-3-ed-2-song-ost-duet","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://music.apple.com/hk/song/1761803609","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/1761803609","https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/1761803610","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/1761803610","https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-12-26"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.kinokuniya.co.jp/f/dsg-10-4540774390502","https://cal.syoboi.jp/tid/6979"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"hibike-euphonium-3-ed-2-song-ost-duet","fields":["credits"],"sourceUrls":["https://www.kinokuniya.co.jp/f/dsg-10-4540774390502","https://cal.syoboi.jp/tid/6979"],"verifiedAt":"2026-12-26"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","arrangement","recordings","official_video","releases","platform_availability"],"note":"原聲帶第二碟第 8、9 軌分列 CD 音源與緑輝、求的合奏。本橋和樹的編曲署名僅見於第 9 軌。逐話索引列第 4 話插曲，仍缺原播片尾用曲及對應錄音的第一方證據。","resumeWhen":"取得第 4 話原播片尾掛字或官方逐話紀錄時核實曲種、演奏名義與季度。香港曲目頁只確認兩個錄音的目錄資料，另核實際播放範圍。","checkedAt":"2026-12-26"}],"lastVerifiedAt":"2026-12-26","recordings":[{"id":"hibike-euphonium-3-ed-2-song-ost-cd","title":"愛の挨拶 (CD音源 Ver.)","format":"unknown","kind":"instrumental"},{"id":"hibike-euphonium-3-ed-2-song-ost-duet","title":"愛の挨拶 (緑輝と求 Ver.)","format":"unknown","kind":"instrumental","credits":[{"name":"本橋和樹","role":"arrangement"}]}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"愛の挨拶 (CD音源 Ver.)","disc":2,"position":8,"recordingId":"hibike-euphonium-3-ed-2-song-ost-cd"},{"title":"愛の挨拶 (緑輝と求 Ver.)","disc":2,"position":9,"recordingId":"hibike-euphonium-3-ed-2-song-ost-duet"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"愛の挨拶 (CD音源 Ver.)","disc":2,"position":8,"recordingId":"hibike-euphonium-3-ed-2-song-ost-cd"},{"title":"愛の挨拶 (緑輝と求 Ver.)","disc":2,"position":9,"recordingId":"hibike-euphonium-3-ed-2-song-ost-duet"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"愛の挨拶 (CD音源 Ver.)","disc":2,"position":8,"recordingId":"hibike-euphonium-3-ed-2-song-ost-cd"},{"title":"愛の挨拶 (緑輝と求 Ver.)","disc":2,"position":9,"recordingId":"hibike-euphonium-3-ed-2-song-ost-duet"}]}]},{"type":"ED","sequence":3,"titleJa":"響け！ユーフォニアム e D.C. al fine","artistDisplayName":"北宇治高校吹奏楽部","id":"hibike-euphonium-3-ed-3","songId":"hibike-euphonium-3-ed-3-song","sources":[{"label":"動畫官方網站","url":"https://anime-eupho.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hibike_euphonium_3","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://anime-eupho.com/news/?id=589","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://anime-eupho.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sourceMode":"explicit","seasonIds":[],"credits":[],"titleRomaji":"Hibike! Euphonium e D.C. al fine","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://anime-eupho.com/news/?id=589"],"verifiedAt":"2026-10-20","targetId":"hibike-euphonium-3-ed-3-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hibike_euphonium_3"],"verifiedAt":"2026-08-30","targetId":"hibike-euphonium-3-ed-3"},{"target":"recording","targetId":"hibike-euphonium-3-ed-3-song-ost-band","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈響け！ユーフォニアム e D.C. al fine〉：原聲帶列曲不能單獨證實原TV特別ED；兩輪查找未取得原話數片尾名單。2025活動演出不替代2024錄音或用途。","resumeWhen":"原TV對應話數片尾、官方逐話公告或能指向原錄音的正式資料公開時，確認ED用途與季度；再補逐曲作者及演奏者。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"hibike-euphonium-3-ed-3-song-ost-band","title":"響け！ユーフォニアム e D.C. al fine","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"響け！ユーフォニアム e D.C. al fine","disc":2,"position":19,"recordingId":"hibike-euphonium-3-ed-3-song-ost-band"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"響け！ユーフォニアム e D.C. al fine","disc":2,"position":19,"recordingId":"hibike-euphonium-3-ed-3-song-ost-band"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"響け！ユーフォニアム e D.C. al fine","disc":2,"position":19,"recordingId":"hibike-euphonium-3-ed-3-song-ost-band"}]}]},
     {"recordings":[{"id":"hibike-euphonium-3-op-1-song-ost-epilogue","title":"ディスコ・キッド (ED Ver.)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"ディスコ・キッド (ED Ver.)","disc":2,"position":20,"recordingId":"hibike-euphonium-3-op-1-song-ost-epilogue"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"ディスコ・キッド (ED Ver.)","disc":2,"position":20,"recordingId":"hibike-euphonium-3-op-1-song-ost-epilogue"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"ディスコ・キッド (ED Ver.)","disc":2,"position":20,"recordingId":"hibike-euphonium-3-op-1-song-ost-epilogue"}]}],"evidence":[{"target":"recording","targetId":"hibike-euphonium-3-op-1-song-ost-epilogue","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"hibike-euphonium-3-op-1-song","fields":["title","artist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","https://animestyle.jp/2024/08/20/27729/"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"hibike-euphonium-3-in-1","fields":["usage"],"sourceUrls":["https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","https://animestyle.jp/2024/08/20/27729/","https://tv3rd.anime-eupho.com/story/13/"],"verifiedAt":"2026-11-07"}],"links":[{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sources":[{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","label":"京都動畫石原立也監督，直接說明原TV末話具名曲目與使用場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://animestyle.jp/2024/08/20/27729/","label":"原期獨立樂評，區分末話ED、尾聲演奏及原聲帶","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/hibikeeuphonium3/ep/13","label":"原TV第13話片尾與劇中演奏的獨立逐話資料","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tv3rd.anime-eupho.com/story/13/","label":"原TV最終話正式資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"id":"hibike-euphonium-3-in-1","songId":"hibike-euphonium-3-op-1-song","titleJa":"ディスコ・キッド","artistDisplayName":"北宇治高校吹奏楽部","credits":[],"type":"IN","sequence":1,"seasonIds":["2024-spring"],"usageLabel":"第13話尾聲演奏","sourceMode":"explicit","lastVerifiedAt":"2026-11-07"},
     {"recordings":[{"id":"hibike-euphonium-3-hitotose-no-uta-song-ost-reference","title":"一年の詩 ～吹奏楽のための (参考音源 Ver.)","format":"unknown","kind":"instrumental"},{"id":"hibike-euphonium-3-hitotose-no-uta-song-ost-competition","title":"一年の詩 ～吹奏楽のための (全国大会金賞 Ver.)","format":"full","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"一年の詩 ～吹奏楽のための (参考音源 Ver.)","disc":2,"position":7,"recordingId":"hibike-euphonium-3-hitotose-no-uta-song-ost-reference"},{"title":"一年の詩 ～吹奏楽のための (全国大会金賞 Ver.)","disc":2,"position":18,"recordingId":"hibike-euphonium-3-hitotose-no-uta-song-ost-competition"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"一年の詩 ～吹奏楽のための (参考音源 Ver.)","disc":2,"position":7,"recordingId":"hibike-euphonium-3-hitotose-no-uta-song-ost-reference"},{"title":"一年の詩 ～吹奏楽のための (全国大会金賞 Ver.)","disc":2,"position":18,"recordingId":"hibike-euphonium-3-hitotose-no-uta-song-ost-competition"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"一年の詩 ～吹奏楽のための (参考音源 Ver.)","disc":2,"position":7,"recordingId":"hibike-euphonium-3-hitotose-no-uta-song-ost-reference"},{"title":"一年の詩 ～吹奏楽のための (全国大会金賞 Ver.)","disc":2,"position":18,"recordingId":"hibike-euphonium-3-hitotose-no-uta-song-ost-competition"}]}],"evidence":[{"target":"recording","targetId":"hibike-euphonium-3-hitotose-no-uta-song-ost-reference","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"hibike-euphonium-3-hitotose-no-uta-song-ost-competition","fields":["title","kind","format"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","https://animestyle.jp/2024/08/20/27729/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"hibike-euphonium-3-hitotose-no-uta-song","fields":["title","artist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","https://animestyle.jp/2024/08/20/27729/"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"hibike-euphonium-3-in-2","fields":["usage"],"sourceUrls":["https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","https://animestyle.jp/2024/08/20/27729/","https://tv3rd.anime-eupho.com/story/13/"],"verifiedAt":"2026-11-07"}],"links":[{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sources":[{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","label":"京都動畫石原立也監督，直接說明原TV末話具名曲目與使用場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://animestyle.jp/2024/08/20/27729/","label":"原期獨立樂評，區分末話ED、尾聲演奏及原聲帶","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/hibikeeuphonium3/ep/13","label":"原TV第13話片尾與劇中演奏的獨立逐話資料","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tv3rd.anime-eupho.com/story/13/","label":"原TV最終話正式資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"id":"hibike-euphonium-3-in-2","songId":"hibike-euphonium-3-hitotose-no-uta-song","titleJa":"一年の詩 ～吹奏楽のための","artistDisplayName":"北宇治高校吹奏楽部","credits":[],"type":"IN","sequence":2,"seasonIds":["2024-spring"],"usageLabel":"第13話全國大賽演奏","sourceMode":"explicit","lastVerifiedAt":"2026-11-07"},
     {"recordings":[{"id":"hibike-euphonium-3-ai-wo-mitsuketa-basho-song-ost-last","title":"愛を見つけた場所 (Last Ver.)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"hibike-euphonium-3-ost-laca-19050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"通常盤雙CD","tracks":[{"title":"愛を見つけた場所 (Last Ver.)","disc":2,"position":14,"recordingId":"hibike-euphonium-3-ai-wo-mitsuketa-basho-song-ost-last"}],"catalogNumber":"LACA-19050～1"},{"id":"hibike-euphonium-3-ost-laca-39050","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"初回限定盤雙CD及樂譜","tracks":[{"title":"愛を見つけた場所 (Last Ver.)","disc":2,"position":14,"recordingId":"hibike-euphonium-3-ai-wo-mitsuketa-basho-song-ost-last"}],"catalogNumber":"LACA-39050～1"},{"id":"hibike-euphonium-3-ost-digital","title":"TVアニメ『響け！ユーフォニアム３』オリジナルサウンドトラック「つながるメロディ」","type":"soundtrack","artistDisplayName":"松田彬人","label":"Lantis","region":"JP","date":{"value":"2024-07-31","precision":"day"},"edition":"數位原聲帶","tracks":[{"title":"愛を見つけた場所 (Last Ver.)","disc":2,"position":14,"recordingId":"hibike-euphonium-3-ai-wo-mitsuketa-basho-song-ost-last"}]}],"evidence":[{"target":"recording","targetId":"hibike-euphonium-3-ai-wo-mitsuketa-basho-song-ost-last","fields":["title","kind"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-19050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-laca-39050","fields":["title","date","type","artist","edition","tracklist","catalog_number"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://catalog.bandainamcomusiclive.co.jp/release/72016/"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"hibike-euphonium-3-ost-digital","fields":["title","date","type","artist","edition","tracklist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://tv3rd.anime-eupho.com/music/ost/","fields":["url","type"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/"],"verifiedAt":"2026-11-07"},{"target":"link","targetId":"https://ototoy.jp/_/default/p/2268462","fields":["url","type"],"sourceUrls":["https://ototoy.jp/_/default/p/2268462"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"hibike-euphonium-3-ai-wo-mitsuketa-basho-song","fields":["title","artist"],"sourceUrls":["https://tv3rd.anime-eupho.com/music/ost/","https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","https://www.mau2.com/anime/hibikeeuphonium3/ep/13"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"hibike-euphonium-3-in-3","fields":["usage"],"sourceUrls":["https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","https://www.mau2.com/anime/hibikeeuphonium3/ep/13","https://tv3rd.anime-eupho.com/story/13/"],"verifiedAt":"2026-11-07"}],"links":[{"url":"https://tv3rd.anime-eupho.com/music/ost/","platform":"作品官網","label":"第三期官方原聲帶","linkType":"official_landing_page","region":"JP","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","platform":"OTOTOY","label":"日本數位原聲帶","linkType":"digital_purchase","region":"JP","availability":"unknown","verifiedAt":"2026-11-07","releaseId":"hibike-euphonium-3-ost-digital"}],"sources":[{"url":"https://tv3rd.anime-eupho.com/music/ost/","label":"原TV第三期官方原聲帶，完整雙碟曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/72016/","label":"Lantis 限定盤目錄，版別、曲序及日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://ototoy.jp/_/default/p/2268462","label":"OTOTOY 日本數位版，曲序及演奏名義","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://febri.jp/topics/anime-eupho3_ishiharatatsuya_02/","label":"京都動畫石原立也監督，直接說明原TV末話具名曲目與使用場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/hibikeeuphonium3/ep/13","label":"原TV第13話片尾與劇中演奏的獨立逐話資料","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tv3rd.anime-eupho.com/story/13/","label":"原TV最終話正式資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"id":"hibike-euphonium-3-in-3","songId":"hibike-euphonium-3-ai-wo-mitsuketa-basho-song","titleJa":"愛を見つけた場所","artistDisplayName":"黄前久美子、高坂麗奈","credits":[],"type":"IN","sequence":3,"seasonIds":["2024-spring"],"usageLabel":"第13話大吉山二重奏","sourceMode":"explicit","lastVerifiedAt":"2026-11-07"}
@@ -236,7 +236,10 @@ export const curated2024SpringSeeds: CuratedCatalogAnimeSeed[] = [
   {"anilistId":164702,"id":"curated-164702","slug":"tensei-kizoku-kantei-skill-de-nariagaru","seasonIds":["2024-spring"],"startDate":"2024-04-07","titleJa":"転生貴族、鑑定スキルで成り上がる","titleZhHant":"轉生貴族憑鑑定技能扭轉人生","titleRomaji":"Tensei Kizoku, Kantei Skill de Nariagaru","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164702-FjpM96MPdzVm.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/164702-WbVDTm2MFHaL.jpg","editorialWeekday":7,"broadcastLabel":"第1期日本原播 CBC／TBS「アガルアニメ」｜2024-04-07 週日 23:30 JST","broadcastTimeJst":"23:30","status":"finished","officialSiteUrl":"https://kanteiskill.com/news/373","anilistUrl":"https://anilist.co/anime/164702","imageSourceUrl":"https://anilist.co/anime/164702","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/10791","https://bgm.tv/subject/434144"],"animeThemesUrl":"https://animethemes.moe/anime/tensei_kizoku_kantei_skill_de_nariagaru","themes":[{"type":"OP","sequence":1,"titleJa":"ブルーデイズ","artistDisplayName":"TRUE","id":"tensei-kizoku-kantei-skill-de-nariagaru-op-1","songId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-song","sources":[{"label":"isekai channel @バンダイナムコフィルムワークス 官方影片","url":"https://www.youtube.com/watch?v=7fDTqefZsJ0","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://kanteiskill.com/news/373","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/tensei_kizoku_kantei_skill_de_nariagaru","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://kanteiskill.com/product/op","label":"動畫官方｜第1期OP創作及4月8日配信","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://true.lantis.jp/discography/recoda-%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%90%E9%91%91%E5%AE%9A%E3%82%B9%E3%82%AD%E3%83%AB%E7%9B%A4%E3%80%91/","label":"Lantis｜鑑定スキル盤逐曲署名及 TV size","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://true.lantis.jp/news/news-release/2731/","label":"TRUE／Lantis｜三版曲序及品番","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cdjapan.co.jp/product/LACM-34535","label":"CDJapan｜鑑定スキル盤實體曲序與品番","role":"cross_check","language":"en","verifiedAt":"2026-11-07"},{"url":"https://www.sofmap.com/product_detail.aspx?sku=100804620","label":"Sofmap｜アーティスト盤發行日與品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://music.amazon.co.jp/tracks/B0CYNZ1LS5","label":"Amazon Music 日本｜ブルーデイズ 先行數碼曲目","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://true-singer.com/contents/740318","label":"TRUE 官方｜ブルーデイズ MV 公開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=TcQXtGYFFkM","label":"YouTube｜【TRUE】「ブルーデイズ」Music Video（TVアニメ『転生貴族、鑑定スキルで成り上がる』OP主題歌）","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanteiskill.com/news/373","linkType":"official_landing_page","region":"JP"},{"platform":"Amazon Music","label":"ブルーデイズ 日本數碼曲目","url":"https://music.amazon.co.jp/tracks/B0CYNZ1LS5","linkType":"direct_track","region":"JP","releaseId":"true-blue-days-lzc-2722","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"CDJapan","label":"ReCoda / ブルーデイズ 鑑定スキル盤","url":"https://www.cdjapan.co.jp/product/LACM-34535","linkType":"physical_purchase","region":"JP","releaseId":"true-re-coda-blue-days-lacm-34535","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Sofmap","label":"ReCoda / ブルーデイズ アーティスト盤","url":"https://www.sofmap.com/product_detail.aspx?sku=100804620","linkType":"physical_purchase","region":"JP","releaseId":"true-re-coda-blue-days-lacm-24534","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"TRUE","role":"vocals"},{"name":"唐沢美帆","role":"lyrics"},{"name":"堀江晶太","role":"composition"},{"name":"岡村大輔","role":"arrangement"},{"name":"堀江晶太","role":"arrangement"}],"titleRomaji":"Blue Days","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=7fDTqefZsJ0"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=7fDTqefZsJ0"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/tensei_kizoku_kantei_skill_de_nariagaru"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/tensei_kizoku_kantei_skill_de_nariagaru"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://kanteiskill.com/product/op","https://true.lantis.jp/discography/recoda-%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%90%E9%91%91%E5%AE%9A%E3%82%B9%E3%82%AD%E3%83%AB%E7%9B%A4%E3%80%91/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-cd-vocal","fields":["title","kind"],"sourceUrls":["https://true.lantis.jp/news/news-release/2731/","https://true.lantis.jp/discography/recoda-%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%90%E9%91%91%E5%AE%9A%E3%82%B9%E3%82%AD%E3%83%AB%E7%9B%A4%E3%80%91/","https://www.cdjapan.co.jp/product/LACM-34535"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-tv-size","fields":["title","kind","format"],"sourceUrls":["https://true.lantis.jp/discography/recoda-%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%90%E9%91%91%E5%AE%9A%E3%82%B9%E3%82%AD%E3%83%AB%E7%9B%A4%E3%80%91/","https://www.cdjapan.co.jp/product/LACM-34535"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"true-blue-days-lzc-2722","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://kanteiskill.com/product/op","https://music.amazon.co.jp/tracks/B0CYNZ1LS5"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"true-re-coda-blue-days-lacm-34535","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://true.lantis.jp/discography/recoda-%E3%83%96%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A4%E3%82%BA%E3%80%90%E9%91%91%E5%AE%9A%E3%82%B9%E3%82%AD%E3%83%AB%E7%9B%A4%E3%80%91/","https://www.cdjapan.co.jp/product/LACM-34535"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"true-re-coda-blue-days-lacm-24534","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://true.lantis.jp/news/news-release/2731/","https://www.sofmap.com/product_detail.aspx?sku=100804620"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"TcQXtGYFFkM","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=TcQXtGYFFkM","https://true-singer.com/contents/740318"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-instrumental","fields":["title","kind"],"sourceUrls":["https://true.lantis.jp/news/news-release/2731/","https://www.sofmap.com/product_detail.aspx?sku=100804620"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈ブルーデイズ〉：沿用已核對官方NC影片標題所明列的原曲名、演唱名義及用途，核對日維持2026-08-30；同張CD其他歌曲職位不套本曲。","resumeWhen":"詳細階段以本曲原發行逐曲表補詞曲編及角色錄音；原期精確TV時段待正式公告可讀。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-cd-vocal","title":"ブルーデイズ","kind":"vocal","format":"unknown"},{"id":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-tv-size","title":"ブルーデイズ(TV size)","kind":"vocal","format":"tv"},{"id":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-instrumental","title":"ブルーデイズ(Instrumental)","kind":"instrumental","format":"unknown"}],"releases":[{"id":"true-blue-days-lzc-2722","title":"ブルーデイズ","type":"single","artistDisplayName":"TRUE","date":{"value":"2024-04-08","precision":"day"},"edition":"先行數碼單曲","label":"Lantis","region":"JP","tracks":[{"title":"ブルーデイズ","position":1}],"catalogNumber":"LZC-2722"},{"id":"true-re-coda-blue-days-lacm-34535","title":"ReCoda / ブルーデイズ","type":"single","artistDisplayName":"TRUE","date":{"value":"2024-04-24","precision":"day"},"edition":"鑑定スキル盤 CD","label":"Lantis","region":"JP","tracks":[{"title":"ブルーデイズ","position":1,"recordingId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-cd-vocal"},{"title":"ブルーデイズ(TV size)","position":3,"recordingId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-tv-size"}],"catalogNumber":"LACM-34535"},{"id":"true-re-coda-blue-days-lacm-24534","title":"ReCoda / ブルーデイズ","type":"single","artistDisplayName":"TRUE","date":{"value":"2024-04-24","precision":"day"},"edition":"アーティスト盤 CD","label":"Lantis","region":"JP","tracks":[{"title":"ブルーデイズ","position":2,"recordingId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-cd-vocal"},{"title":"ブルーデイズ(Instrumental)","position":5,"recordingId":"tensei-kizoku-kantei-skill-de-nariagaru-op-1-instrumental"}],"catalogNumber":"LACM-24534"}]},{"type":"ED","sequence":1,"titleJa":"Finally","artistDisplayName":"リシア・プレイド（CV：花澤香菜）","id":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1","songId":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1-song","sources":[{"label":"isekai channel @バンダイナムコフィルムワークス 官方影片","url":"https://www.youtube.com/watch?v=nzM2qhUdThw","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://kanteiskill.com/news/373","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/tensei_kizoku_kantei_skill_de_nariagaru","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://kanteiskill.com/product/ed","label":"動畫官方｜第1期ED創作、角色演唱及原配信","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://prtimes.jp/main/html/rd/p/000007641.000014827.html","label":"Bushiroad｜原期ED演唱與4月15日正式配信","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254428/","label":"リスアニ！｜Finally 角色版配信日期交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/track/22c27a11473439be6097","label":"AWA｜Finally 花澤香菜版單曲曲目及日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanteiskill.com/news/373","linkType":"official_landing_page","region":"JP"},{"platform":"AWA","label":"Finally 原角色版數碼曲目","url":"https://s.awa.fm/track/22c27a11473439be6097","linkType":"direct_track","region":"JP","releaseId":"licia-pleide-finally-lzc-2769","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"リシア・プレイド（CV：花澤香菜）","role":"vocals"},{"name":"唐沢美帆","role":"lyrics"},{"name":"夢見クジラ","role":"composition"},{"name":"夢見クジラ","role":"arrangement"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=nzM2qhUdThw"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=nzM2qhUdThw"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/tensei_kizoku_kantei_skill_de_nariagaru"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/tensei_kizoku_kantei_skill_de_nariagaru"],"verifiedAt":"2026-08-30","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.youtube.com/watch?v=nzM2qhUdThw"],"verifiedAt":"2026-08-30"},{"target":"credits","fields":["credits"],"sourceUrls":["https://kanteiskill.com/product/ed","https://prtimes.jp/main/html/rd/p/000007641.000014827.html","https://www.lisani.jp/0000254428/"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1-digital-character","fields":["title","kind"],"sourceUrls":["https://kanteiskill.com/product/ed","https://s.awa.fm/track/22c27a11473439be6097"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"licia-pleide-finally-lzc-2769","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://kanteiskill.com/product/ed","https://prtimes.jp/main/html/rd/p/000007641.000014827.html","https://www.lisani.jp/0000254428/","https://s.awa.fm/track/22c27a11473439be6097"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈Finally〉：沿用已核對官方NC影片標題所明列的原曲名、演唱名義及用途，核對日維持2026-08-30；同張CD其他歌曲職位不套本曲。","resumeWhen":"詳細階段以本曲原發行逐曲表補詞曲編及角色錄音；原期精確TV時段待正式公告可讀。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1-digital-character","title":"Finally","kind":"character","format":"unknown"}],"releases":[{"id":"licia-pleide-finally-lzc-2769","title":"Finally","type":"single","artistDisplayName":"リシア・プレイド（CV：花澤香菜）","date":{"value":"2024-04-15","precision":"day"},"edition":"數碼單曲","label":"Lantis","region":"JP","tracks":[{"title":"Finally","position":1,"recordingId":"tensei-kizoku-kantei-skill-de-nariagaru-ed-1-digital-character"}],"catalogNumber":"LZC-2769"}]}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://shonenmagazine.com/special_page/tenseikizoku/","label":"講談社｜第1期4月7日23:30及CBC／TBS","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=5OSSyyev4d4","label":"動畫原番宣｜首播日與時間","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://acgsecrets.hk/anime/1549/","label":"ACG Secrets.HK｜日本各台原播日期及23:30","role":"broadcast_cross_check","language":"zh-Hant","verifiedAt":"2026-11-07"},{"url":"https://www.cy.netgamebm.com/animation/view/7773/","label":"コノミー｜第1期CBC／TBS原期23:30","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-11-07"}]},
   {"anilistId":166910,"id":"curated-166910","slug":"the-fable","seasonIds":["2024-spring","2024-summer"],"startDate":"2024-04-07","titleJa":"ザ・ファブル","titleZhHant":"殺手寓言","titleRomaji":"The Fable","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx166910-wI4LacRXICtI.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/166910-hmc3ZVLcnv9x.jpg","editorialWeekday":7,"broadcastLabel":"第1期：日本テレビ2024年4月6日週六24:55（曆日4月7日00:55）；7月6日第14話至8月3日第18話另調25:05，非初回時段","status":"finished","officialSiteUrl":"https://www.vap.co.jp/the-fable-anime/","anilistUrl":"https://anilist.co/anime/166910","imageSourceUrl":"https://anilist.co/anime/166910","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/11008","https://bgm.tv/subject/444339"],"animeThemesUrl":"https://animethemes.moe/anime/the_fable","themes":[{"type":"OP","sequence":1,"titleJa":"Professionalism feat. 般若","artistDisplayName":"ALI","id":"the-fable-op-1","songId":"the-fable-op-1-song","sources":[{"label":"VAP Official 官方影片","url":"https://www.youtube.com/watch?v=Udeb6n36nyg","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://www.vap.co.jp/the-fable-anime/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_fable","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/music/?s1","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://prtimes.jp/main/html/rd/p/000004189.000013546.html","label":"Sony Music Labels 原期 OP／ED 與雙藝人單曲曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://cal.syoboi.jp/tid/7030/goods","label":"しょぼいカレンダー逐曲使用話數","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6339422","label":"Tower Records 逐軌詞曲編及演出","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://alifeathannya.lnk.to/ProfessionalismWN","label":"Professionalism feat. 般若 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.vap.co.jp/the-fable-anime/","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"Professionalism feat. 般若 官方配信","url":"https://alifeathannya.lnk.to/ProfessionalismWN","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"ALI","role":"vocals"},{"name":"LEO","role":"lyrics"},{"name":"般若","role":"lyrics"},{"name":"LEO","role":"composition"},{"name":"ALI","role":"arrangement"},{"name":"般若","role":"vocals"}],"titleRomaji":"Professionalism feat. Hannya","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s1"],"verifiedAt":"2026-10-20","targetId":"the-fable-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s1"],"verifiedAt":"2026-10-20","targetId":"the-fable-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-op-1"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html","https://www.vap.co.jp/the-fable-anime/2024/onair/","https://cal.syoboi.jp/tid/7030/goods"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html","https://tower.jp/item/6339422"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-split-1"},{"target":"link","fields":["url","type"],"sourceUrls":["https://alifeathannya.lnk.to/ProfessionalismWN"],"verifiedAt":"2026-11-07","targetId":"https://alifeathannya.lnk.to/ProfessionalismWN"}],"followUp":[{"fields":["platform_availability"],"note":"原播前後段、單曲原曲、伴奏與 Anime Size 分開記錄。","resumeWhen":"唱片公司提供未具名署名或正版平台有已核對地區與單曲關係時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","usageLabel":"第1至13話／前半片頭曲","recordings":[{"id":"the-fable-op-1-song-original","title":"Professionalism feat. 般若","format":"full","kind":"vocal"},{"id":"the-fable-op-1-song-tv","title":"Professionalism feat. 般若 -Anime Size-","format":"tv","kind":"vocal"},{"id":"the-fable-op-1-song-instrumental","title":"Professionalism feat. 般若 -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"the-fable-split-1","title":"Professionalism feat. 般若 / Odd Numbers","type":"single","artistDisplayName":"ALI／梅田サイファー","date":{"value":"2024-06-26","precision":"day"},"tracks":[{"title":"Professionalism feat. 般若","recordingId":"the-fable-op-1-song-original","position":1},{"title":"Professionalism feat. 般若 -Instrumental-","recordingId":"the-fable-op-1-song-instrumental","position":3},{"title":"Professionalism feat. 般若 -Anime Size-","recordingId":"the-fable-op-1-song-tv","position":5}],"label":"Sony Music Labels","catalogNumber":"SRCL-12915～12916","edition":"完全生産限定盤（CD＋Tシャツ）"}]},{"type":"OP","sequence":2,"titleJa":"スイッチ","artistDisplayName":"梅田サイファー","id":"the-fable-op-2","songId":"the-fable-op-2-song","sources":[{"label":"動畫官方網站","url":"https://www.vap.co.jp/the-fable-anime/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_fable","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/music/?s2","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://game.watch.impress.co.jp/docs/news/1606072.html","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://prtimes.jp/main/html/rd/p/000004259.000013546.html","label":"Sony Music Labels 原期 OP／ED 與雙藝人單曲曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://cal.syoboi.jp/tid/7030/goods","label":"しょぼいカレンダー逐曲使用話數","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/UMEDACYPHER/info/566336","label":"Sony Music Labels 專輯 Unfold Collective 曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.uta-net.com/song/356879/","label":"歌ネット本曲作詞及作曲資料","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://umedacypher.lnk.to/iYvwzz","label":"後半兩首主題曲的官方單曲入口","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.vap.co.jp/the-fable-anime/","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"後半兩首主題曲的官方單曲入口","url":"https://umedacypher.lnk.to/iYvwzz","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-summer"],"credits":[{"name":"梅田サイファー","role":"vocals"},{"name":"KZ","role":"lyrics"},{"name":"KennyDoes","role":"lyrics"},{"name":"テークエム","role":"lyrics"},{"name":"peko","role":"lyrics"},{"name":"コーラ","role":"lyrics"},{"name":"teppei","role":"lyrics"},{"name":"R-指定","role":"lyrics"},{"name":"KOPERU","role":"lyrics"},{"name":"ILL SWAG GAGA","role":"lyrics"},{"name":"KBD","role":"lyrics"},{"name":"Cosaqu","role":"lyrics"},{"name":"Cosaqu","role":"composition"}],"titleRomaji":"Switch","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s2"],"verifiedAt":"2026-10-20","targetId":"the-fable-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s2"],"verifiedAt":"2026-10-20","targetId":"the-fable-op-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-op-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://game.watch.impress.co.jp/docs/news/1606072.html"],"verifiedAt":"2026-10-20","targetId":"the-fable-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://game.watch.impress.co.jp/docs/news/1606072.html"],"verifiedAt":"2026-10-20","targetId":"the-fable-op-2"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html","https://www.vap.co.jp/the-fable-anime/2024/onair/","https://cal.syoboi.jp/tid/7030/goods"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.uta-net.com/song/356879/"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-2-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-2-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-op-2-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-split-2"},{"target":"release","fields":["title","type","artist","date","tracklist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/UMEDACYPHER/info/566336"],"verifiedAt":"2026-11-07","targetId":"umeda-cypher-unfold-collective"},{"target":"link","fields":["url","type"],"sourceUrls":["https://umedacypher.lnk.to/iYvwzz"],"verifiedAt":"2026-11-07","targetId":"https://umedacypher.lnk.to/iYvwzz"}],"followUp":[{"fields":["platform_availability","arrangement"],"note":"原播前後段、單曲原曲、伴奏與 Anime Size 分開記錄。","resumeWhen":"唱片公司提供未具名署名或正版平台有已核對地區與單曲關係時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","usageLabel":"第14至25話／後半片頭曲","recordings":[{"id":"the-fable-op-2-song-original","title":"スイッチ","format":"full","kind":"vocal"},{"id":"the-fable-op-2-song-tv","title":"スイッチ -Anime Size-","format":"tv","kind":"vocal"},{"id":"the-fable-op-2-song-instrumental","title":"スイッチ -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"the-fable-split-2","title":"スイッチ / BEYOND feat. MaRI","type":"single","artistDisplayName":"梅田サイファー／ALI","date":{"value":"2024-07-31","precision":"day"},"tracks":[{"title":"スイッチ","recordingId":"the-fable-op-2-song-original","position":1},{"title":"スイッチ -Instrumental-","recordingId":"the-fable-op-2-song-instrumental","position":3},{"title":"スイッチ -Anime Size-","recordingId":"the-fable-op-2-song-tv","position":5}],"label":"Sony Music Labels","catalogNumber":"SECL-2985～2986","edition":"完全生産限定盤（CD＋Tシャツ）"},{"id":"umeda-cypher-unfold-collective","title":"Unfold Collective","type":"album","artistDisplayName":"梅田サイファー","date":{"value":"2024-08-28","precision":"day"},"tracks":[{"title":"スイッチ","position":2}]}]},{"type":"ED","sequence":1,"titleJa":"Odd Numbers","artistDisplayName":"梅田サイファー","id":"the-fable-ed-1","songId":"the-fable-ed-1-song","sources":[{"label":"VAP Official 官方影片","url":"https://www.youtube.com/watch?v=ZvxHm_fAq-g","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://www.vap.co.jp/the-fable-anime/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_fable","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/music/?s1","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://prtimes.jp/main/html/rd/p/000004189.000013546.html","label":"Sony Music Labels 原期 OP／ED 與雙藝人單曲曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://cal.syoboi.jp/tid/7030/goods","label":"しょぼいカレンダー逐曲使用話數","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/UMEDACYPHER/info/566336","label":"Sony Music Labels 專輯 Unfold Collective 曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.uta-net.com/song/352663/","label":"歌ネット本曲作詞及作曲資料","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://ali-umedacypher.lnk.to/oped","label":"前半兩首主題曲的官方單曲入口","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.vap.co.jp/the-fable-anime/","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"前半兩首主題曲的官方單曲入口","url":"https://ali-umedacypher.lnk.to/oped","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"梅田サイファー","role":"vocals"},{"name":"KennyDoes","role":"lyrics"},{"name":"テークエム","role":"lyrics"},{"name":"teppei","role":"lyrics"},{"name":"コーラ","role":"lyrics"},{"name":"Cosaqu","role":"lyrics"},{"name":"KZ","role":"lyrics"},{"name":"KOPERU","role":"lyrics"},{"name":"KBD","role":"lyrics"},{"name":"BACHLOGIC","role":"composition"},{"name":"梅田サイファー","role":"composition"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s1"],"verifiedAt":"2026-10-20","targetId":"the-fable-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s1"],"verifiedAt":"2026-10-20","targetId":"the-fable-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-ed-1"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html","https://www.vap.co.jp/the-fable-anime/2024/onair/","https://cal.syoboi.jp/tid/7030/goods"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.uta-net.com/song/352663/"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004189.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-split-1"},{"target":"release","fields":["title","type","artist","date","tracklist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/UMEDACYPHER/info/566336"],"verifiedAt":"2026-11-07","targetId":"umeda-cypher-unfold-collective"},{"target":"link","fields":["url","type"],"sourceUrls":["https://ali-umedacypher.lnk.to/oped"],"verifiedAt":"2026-11-07","targetId":"https://ali-umedacypher.lnk.to/oped"}],"followUp":[{"fields":["platform_availability","arrangement"],"note":"原播前後段、單曲原曲、伴奏與 Anime Size 分開記錄。","resumeWhen":"唱片公司提供未具名署名或正版平台有已核對地區與單曲關係時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","usageLabel":"第1至13話／前半片尾曲","recordings":[{"id":"the-fable-ed-1-song-original","title":"Odd Numbers","format":"full","kind":"vocal"},{"id":"the-fable-ed-1-song-tv","title":"Odd Numbers -Anime Size-","format":"tv","kind":"vocal"},{"id":"the-fable-ed-1-song-instrumental","title":"Odd Numbers -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"the-fable-split-1","title":"Professionalism feat. 般若 / Odd Numbers","type":"single","artistDisplayName":"ALI／梅田サイファー","date":{"value":"2024-06-26","precision":"day"},"tracks":[{"title":"Odd Numbers","recordingId":"the-fable-ed-1-song-original","position":2},{"title":"Odd Numbers -Instrumental-","recordingId":"the-fable-ed-1-song-instrumental","position":4},{"title":"Odd Numbers -Anime Size-","recordingId":"the-fable-ed-1-song-tv","position":6}],"label":"Sony Music Labels","catalogNumber":"SRCL-12915～12916","edition":"完全生産限定盤（CD＋Tシャツ）"},{"id":"umeda-cypher-unfold-collective","title":"Unfold Collective","type":"album","artistDisplayName":"梅田サイファー","date":{"value":"2024-08-28","precision":"day"},"tracks":[{"title":"Odd Numbers","position":10}]}]},{"type":"ED","sequence":2,"titleJa":"BEYOND feat. MaRI","artistDisplayName":"ALI","id":"the-fable-ed-2","songId":"the-fable-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://www.vap.co.jp/the-fable-anime/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_fable","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/music/?s2","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://prtimes.jp/main/html/rd/p/000004259.000013546.html","label":"Sony Music Labels 原期 OP／ED 與雙藝人單曲曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://cal.syoboi.jp/tid/7030/goods","label":"しょぼいカレンダー逐曲使用話數","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://prtimes.jp/main/html/rd/p/000004278.000013546.html","label":"Sony Music Labels 正式MV公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/_BEYOND","label":"BEYOND feat. MaRI 官方數位單曲","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.vap.co.jp/the-fable-anime/","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"BEYOND feat. MaRI 官方數位單曲","url":"https://lnk.to/_BEYOND","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-summer"],"credits":[{"name":"ALI","role":"vocals"},{"name":"MaRI","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s2"],"verifiedAt":"2026-10-20","targetId":"the-fable-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.vap.co.jp/the-fable-anime/2024/music/?s2"],"verifiedAt":"2026-10-20","targetId":"the-fable-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_fable"],"verifiedAt":"2026-08-30","targetId":"the-fable-ed-2"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html","https://www.vap.co.jp/the-fable-anime/2024/onair/","https://cal.syoboi.jp/tid/7030/goods"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html","https://prtimes.jp/main/html/rd/p/000004278.000013546.html"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-2-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-2-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-ed-2-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"the-fable-split-2"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004259.000013546.html"],"verifiedAt":"2026-11-07","targetId":"beyond-mari-20240706"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/_BEYOND"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/_BEYOND"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000004278.000013546.html"],"verifiedAt":"2026-11-07","targetId":"SSShzbSGnkY"}],"followUp":[{"fields":["platform_availability","arrangement"],"note":"原播前後段、單曲原曲、伴奏與 Anime Size 分開記錄。","resumeWhen":"唱片公司提供未具名署名或正版平台有已核對地區與單曲關係時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","usageLabel":"第14至25話／後半片尾曲","recordings":[{"id":"the-fable-ed-2-song-original","title":"BEYOND feat. MaRI","format":"full","kind":"vocal"},{"id":"the-fable-ed-2-song-tv","title":"BEYOND feat. MaRI -Anime Size-","format":"tv","kind":"vocal"},{"id":"the-fable-ed-2-song-instrumental","title":"BEYOND feat. MaRI -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"the-fable-split-2","title":"スイッチ / BEYOND feat. MaRI","type":"single","artistDisplayName":"梅田サイファー／ALI","date":{"value":"2024-07-31","precision":"day"},"tracks":[{"title":"BEYOND feat. MaRI","recordingId":"the-fable-ed-2-song-original","position":2},{"title":"BEYOND feat. MaRI -Instrumental-","recordingId":"the-fable-ed-2-song-instrumental","position":4},{"title":"BEYOND feat. MaRI -Anime Size-","recordingId":"the-fable-ed-2-song-tv","position":6}],"label":"Sony Music Labels","catalogNumber":"SECL-2985～2986","edition":"完全生産限定盤（CD＋Tシャツ）"},{"id":"beyond-mari-20240706","title":"BEYOND feat. MaRI","type":"single","artistDisplayName":"ALI","date":{"value":"2024-07-06","precision":"day"},"tracks":[{"title":"BEYOND feat. MaRI"}],"edition":"數位先行單曲"}]}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://www.vap.co.jp/the-fable-anime/2024/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/music/?s1","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.vap.co.jp/the-fable-anime/2024/music/?s2","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"broadcastTimeJst":"00:55"},
   {"anilistId":168138,"id":"curated-168138","slug":"jii-san-baa-san-wakagaeru","seasonIds":["2024-spring"],"startDate":"2024-04-07","titleJa":"じいさんばあさん若返る","titleZhHant":"老夫老妻重返青春","titleRomaji":"Jii-san Baa-san Wakagaeru","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168138-jgMSP1rDkJhs.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/168138-eOsNTWgeiHH7.jpg","editorialWeekday":7,"broadcastLabel":"AT-X原2024年4月7日週日23:30；TOKYO MX24:30，ABEMA／Netflix24:00串流另列","status":"finished","officialSiteUrl":"https://jisanbasan.com/","anilistUrl":"https://anilist.co/anime/168138","imageSourceUrl":"https://anilist.co/anime/168138","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/11080","https://bgm.tv/subject/449562"],"animeThemesUrl":"https://animethemes.moe/anime/jiisan_baasan_wakagaeru","themes":[{"type":"OP","sequence":1,"titleJa":"君がおじいちゃんあたしがおばあちゃん","artistDisplayName":"コレサワ","id":"jii-san-baa-san-wakagaeru-op-1","songId":"jii-san-baa-san-wakagaeru-op-1-song","sources":[{"label":"KADOKAWAanime 官方影片","url":"https://www.youtube.com/watch?v=SNRH8aIo0Jo","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"url":"https://jisanbasan.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/jiisan_baasan_wakagaeru","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://prtimes.jp/main/html/rd/p/000003607.000019470.html","label":"日本コロムビア主題曲與逐曲署名公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://columbia.jp/artist-info/koresawa/discography/COKM-44507.html","label":"日本コロムビア 日々愛々 數位曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://columbia.jp/artist-info/koresawa/discography/COZP-2166-7.html","label":"日本コロムビア專輯初回盤 CD 與演唱會 Blu-ray 曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://columbia.jp/artist-info/koresawa/discography/COCP-42459.html","label":"日本コロムビア專輯通常盤曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://columbia.jp/artist-info/koresawa/info/86712.html","label":"日本コロムビア正式MV公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/hibiaiai","label":"日々愛々 官方配信","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://jisanbasan.com/","linkType":"official_landing_page","region":"JP"},{"platform":"Linkfire","label":"日々愛々 官方配信","url":"https://lnk.to/hibiaiai","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"コレサワ","role":"vocals"},{"name":"コレサワ","role":"lyrics"},{"name":"コレサワ","role":"composition"},{"name":"ひぐちけい","role":"arrangement"}],"titleRomaji":"Kimi ga Ojii-chan Atashi ga Obaa-chan","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://jisanbasan.com/"],"verifiedAt":"2026-10-20","targetId":"jii-san-baa-san-wakagaeru-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://jisanbasan.com/"],"verifiedAt":"2026-10-20","targetId":"jii-san-baa-san-wakagaeru-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/jiisan_baasan_wakagaeru"],"verifiedAt":"2026-08-30","targetId":"jii-san-baa-san-wakagaeru-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/jiisan_baasan_wakagaeru"],"verifiedAt":"2026-08-30","targetId":"jii-san-baa-san-wakagaeru-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000003607.000019470.html"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://columbia.jp/artist-info/koresawa/discography/COKM-44507.html"],"verifiedAt":"2026-11-07","targetId":"jii-san-baa-san-wakagaeru-op-1-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://columbia.jp/artist-info/koresawa/discography/COKM-44507.html"],"verifiedAt":"2026-11-07","targetId":"hibiaiai-cokm-44507"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://columbia.jp/artist-info/koresawa/discography/COZP-2166-7.html"],"verifiedAt":"2026-11-07","targetId":"koresawa-atashi-20250319-limited"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://columbia.jp/artist-info/koresawa/discography/COCP-42459.html"],"verifiedAt":"2026-11-07","targetId":"koresawa-atashi-20250319-regular"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/hibiaiai"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/hibiaiai"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://columbia.jp/artist-info/koresawa/info/86712.html"],"verifiedAt":"2026-11-07","targetId":"sZvcG_97mmE"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"jii-san-baa-san-wakagaeru-op-1-song-original","title":"君がおじいちゃんあたしがおばあちゃん","format":"unknown","kind":"vocal"}],"releases":[{"id":"hibiaiai-cokm-44507","title":"日々愛々","type":"album","artistDisplayName":"コレサワ","date":{"value":"2024-03-06","precision":"day"},"tracks":[{"title":"君がおじいちゃんあたしがおばあちゃん","recordingId":"jii-san-baa-san-wakagaeru-op-1-song-original","position":1}],"label":"日本コロムビア","catalogNumber":"COKM-44507","edition":"數位迷你專輯"},{"id":"koresawa-atashi-20250319-limited","title":"あたしを選んだ君とあたしを選ばなかった君へ","type":"album","artistDisplayName":"コレサワ","date":{"value":"2025-03-19","precision":"day"},"tracks":[{"title":"君がおじいちゃんあたしがおばあちゃん","position":9}],"label":"日本コロムビア","catalogNumber":"COZP-2166-7","edition":"初回盤"},{"id":"koresawa-atashi-20250319-regular","title":"あたしを選んだ君とあたしを選ばなかった君へ","type":"album","artistDisplayName":"コレサワ","date":{"value":"2025-03-19","precision":"day"},"tracks":[{"title":"君がおじいちゃんあたしがおばあちゃん","position":9}],"label":"日本コロムビア","catalogNumber":"COCP-42459","edition":"通常盤"}]},{"type":"ED","sequence":1,"titleJa":"添い遂げYO-YO!!","artistDisplayName":"正蔵（CV：三木眞一郎）＆イネ（CV：能登麻美子）","id":"jii-san-baa-san-wakagaeru-ed-1","songId":"jii-san-baa-san-wakagaeru-ed-1-song","sources":[{"label":"KADOKAWAanime 官方影片","url":"https://www.youtube.com/watch?v=hu-kmHK1tAA","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"url":"https://jisanbasan.com/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/jiisan_baasan_wakagaeru","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://prtimes.jp/main/html/rd/p/000003607.000019470.html","label":"日本コロムビア主題曲與逐曲署名公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://columbia.jp/prod-info/COKM-44839/","label":"日本コロムビア片尾單曲配信資料","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://jisanbasan.com/","linkType":"official_landing_page","region":"JP"},{"platform":"日本コロムビア","label":"添い遂げYO-YO!! 官方配信入口","url":"https://columbia.jp/prod-info/COKM-44839/","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"正蔵（CV：三木眞一郎）","role":"vocals"},{"name":"イネ（CV：能登麻美子）","role":"vocals"},{"name":"黒木人生","role":"lyrics"},{"name":"俊龍","role":"composition"},{"name":"よる。","role":"arrangement"}],"titleRomaji":"Soitoge YO-YO!!","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://jisanbasan.com/"],"verifiedAt":"2026-10-20","targetId":"jii-san-baa-san-wakagaeru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://jisanbasan.com/"],"verifiedAt":"2026-10-20","targetId":"jii-san-baa-san-wakagaeru-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/jiisan_baasan_wakagaeru"],"verifiedAt":"2026-08-30","targetId":"jii-san-baa-san-wakagaeru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/jiisan_baasan_wakagaeru"],"verifiedAt":"2026-08-30","targetId":"jii-san-baa-san-wakagaeru-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://jisanbasan.com/"],"verifiedAt":"2026-10-20"},{"target":"credits","fields":["credits"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000003607.000019470.html"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000003607.000019470.html","https://columbia.jp/prod-info/COKM-44839/"],"verifiedAt":"2026-11-07","targetId":"jii-san-baa-san-wakagaeru-ed-1-song-character-duet"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://columbia.jp/prod-info/COKM-44839/"],"verifiedAt":"2026-11-07","targetId":"soitoge-yo-yo-cokm-44839"},{"target":"link","fields":["url","type"],"sourceUrls":["https://columbia.jp/prod-info/COKM-44839/"],"verifiedAt":"2026-11-07","targetId":"https://columbia.jp/prod-info/COKM-44839/"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"jii-san-baa-san-wakagaeru-ed-1-song-character-duet","title":"添い遂げYO-YO!!","format":"unknown","kind":"character"}],"releases":[{"id":"soitoge-yo-yo-cokm-44839","title":"添い遂げYO-YO!!","type":"single","artistDisplayName":"正蔵（CV：三木眞一郎）＆イネ（CV：能登麻美子）","date":{"value":"2024-04-08","precision":"day"},"tracks":[{"title":"添い遂げYO-YO!!","recordingId":"jii-san-baa-san-wakagaeru-ed-1-song-character-duet","position":1}],"label":"日本コロムビア","catalogNumber":"COKM-44839","edition":"數位單曲"}]}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://jisanbasan.com/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"broadcastTimeJst":"23:30"},
-  {"anilistId":169584,"id":"curated-169584","slug":"shinigami-bocchan-to-kuro-maid-3rd-season","seasonIds":["2024-spring"],"startDate":"2024-04-07","titleJa":"死神坊ちゃんと黒メイド 第3期","titleZhHant":"死神少爺與黑女僕 第3季","titleRomaji":"Shinigami Bocchan to Kuro Maid 3rd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169584-e9X229cmrh8j.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/169584-1ZYaVuWtcBzU.jpg","editorialWeekday":7,"broadcastLabel":"第3期TOKYO MX原2024年4月7日週日22:00；前兩期及再播另列","status":"finished","officialSiteUrl":"https://bocchan-anime.com/","anilistUrl":"https://anilist.co/anime/169584","imageSourceUrl":"https://anilist.co/anime/169584","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/11190","https://bgm.tv/subject/455835"],"animeThemesUrl":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","themes":[{"type":"OP","sequence":1,"titleJa":"シネマティックパレード","artistDisplayName":"なすお☆","id":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1","songId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song","sources":[{"label":"NBCUniversal Anime/Music 官方影片","url":"https://www.youtube.com/watch?v=_Gag4q8VRpk","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/news/index02210000.html","label":"原TV官方首度列第3期兩首主題歌和詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/music/index3.html","label":"第3期官方音樂頁核主題用途與正版入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.animatetimes.com/news/details.php?id=1712468347","label":"原期獨立媒體核兩首名稱、歌唱、用途及4月7日數位","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254875/","label":"原期獨立音樂媒體核主題歌","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"原期逐話與首播至末播日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/nasuo_cinematicparade","label":"唱片方正式數位發行入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","label":"Spotify獲授權單曲頁核品項日期及曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/track/fc4958dfc6730d9ec994","label":"AWA獲授權音源明列インストゥルメンタル，標點與Spotify不同","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=56882&CNo=4","label":"NBC初回限定盤品番、日期、CD曲序及BD另收MV","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProDispList=2&AgentProGenre=0&AgentProList=1&AgentProPage=1&AgentProSort=4&CNo=4","label":"NBC通常盤品番與日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510103037.html","label":"日本零售通常盤曲序及品番交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=18PSTTuJTEM","label":"藝人官方MV之公開oEmbed核片名、頻道與ID","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://anime-song-info.com/bocchan-op-ed-21sm/","label":"獨立歌曲資料連至該官方MV","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://lnk.to/nasuo_cinematicparade","platform":"官方配信","linkType":"official_landing_page","label":"正式數位單曲入口","releaseId":"bocchan-3-cinematic-parade-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","platform":"Spotify","linkType":"direct_album","label":"授權數位單曲","releaseId":"bocchan-3-cinematic-parade-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"なすお☆","role":"vocals"},{"role":"lyrics","name":"なすお☆"},{"role":"composition","name":"まどくん"},{"role":"arrangement","name":"フクイチモトキ"}],"titleRomaji":"Cinematic Parade","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=_Gag4q8VRpk"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=_Gag4q8VRpk"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index3.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://www.lisani.jp/0000254875/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index3.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://bocchan-anime.com/onair/index3.html","https://thetv.jp/program/0001042505/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-digital-vocal"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://lnk.to/nasuo_cinematicparade","https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","https://www.animatetimes.com/news/details.php?id=1712468347"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-cinematic-parade-digital-2024-04-07"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/nasuo_cinematicparade"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/nasuo_cinematicparade"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","https://s.awa.fm/track/fc4958dfc6730d9ec994"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-instrumental"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=56882&CNo=4"],"verifiedAt":"2026-11-07","targetId":"nasuo-nasuplanet-gnca-1671"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProDispList=2&AgentProGenre=0&AgentProList=1&AgentProPage=1&AgentProSort=4&CNo=4","https://joshinweb.jp/dp/4550510103037.html"],"verifiedAt":"2026-11-07","targetId":"nasuo-nasuplanet-gnca-1672"},{"target":"video","fields":["title","artist","url","type"],"sourceUrls":["https://www.youtube.com/watch?v=18PSTTuJTEM","https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=56882&CNo=4","https://anime-song-info.com/bocchan-op-ed-21sm/"],"verifiedAt":"2026-11-07","targetId":"18PSTTuJTEM"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈シネマティックパレード〉：已核對的原期官方NC影片標題明列本曲原名、演唱名義及OP，沿用2026-08-30核對日，沒有重抓影片或將MV推定full。","resumeWhen":"詳細階段重用本曲原發行逐曲名單，補詞曲編、角色／團隊、音源、收錄及確切平台；未列職位不以一般簡介代填。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-digital-vocal","title":"シネマティックパレード","kind":"vocal","format":"unknown","credits":[{"name":"なすお☆","role":"vocals"},{"role":"lyrics","name":"なすお☆"},{"role":"composition","name":"まどくん"},{"role":"arrangement","name":"フクイチモトキ"}]},{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-instrumental","title":"シネマティックパレード - インストゥルメンタル","kind":"instrumental","format":"unknown"}],"releases":[{"id":"bocchan-3-cinematic-parade-digital-2024-04-07","title":"シネマティックパレード","artistDisplayName":"なすお☆","date":{"value":"2024-04-07","precision":"day"},"type":"single","edition":"數位單曲","tracks":[{"position":1,"title":"シネマティックパレード","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-digital-vocal"},{"position":2,"title":"シネマティックパレード - インストゥルメンタル","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-instrumental"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"},{"id":"nasuo-nasuplanet-gnca-1671","title":"なすプラネット","artistDisplayName":"なすお☆","date":{"value":"2024-09-25","precision":"day"},"type":"album","edition":"初回限定盤（CD＋Blu-ray）","tracks":[{"position":5,"title":"シネマティックパレード"}],"region":"JP","label":"NBCUniversal Entertainment Japan","catalogNumber":"GNCA-1671"},{"id":"nasuo-nasuplanet-gnca-1672","title":"なすプラネット","artistDisplayName":"なすお☆","date":{"value":"2024-09-25","precision":"day"},"type":"album","edition":"通常盤（CD）","tracks":[{"position":5,"title":"シネマティックパレード"}],"region":"JP","label":"NBCUniversal Entertainment Japan","catalogNumber":"GNCA-1672"}]},{"type":"ED","sequence":1,"titleJa":"エトワールメモワール","artistDisplayName":"アリス（CV：真野あゆみ）","id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1","songId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song","sources":[{"label":"NBCUniversal Anime/Music 官方影片","url":"https://www.youtube.com/watch?v=kuCdP8CVhz4","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/news/index02210000.html","label":"原TV官方首度列第3期兩首主題歌和詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/music/index4.html","label":"第3期官方音樂頁核主題用途與正版入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.animatetimes.com/news/details.php?id=1712468347","label":"原期獨立媒體核兩首名稱、歌唱、用途及4月7日數位","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254875/","label":"原期獨立音樂媒體核主題歌","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"原期逐話與首播至末播日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/m5Ayt8ki","label":"唱片方正式數位發行入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX","label":"Spotify獲授權單曲頁核品項日期及曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://lnk.to/m5Ayt8ki","platform":"官方配信","linkType":"official_landing_page","label":"正式數位單曲入口","releaseId":"bocchan-3-etoile-memoire-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX","platform":"Spotify","linkType":"direct_album","label":"授權數位單曲","releaseId":"bocchan-3-etoile-memoire-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"藤林聖子"},{"role":"composition","name":"溝口雅大"},{"role":"arrangement","name":"溝口雅大"}],"titleRomaji":"Etoile Mémoire","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=kuCdP8CVhz4"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=kuCdP8CVhz4"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index4.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://www.lisani.jp/0000254875/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index4.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://bocchan-anime.com/onair/index3.html","https://thetv.jp/program/0001042505/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song-digital-vocal"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://lnk.to/m5Ayt8ki","https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX","https://www.animatetimes.com/news/details.php?id=1712468347"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-etoile-memoire-digital-2024-04-07"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/m5Ayt8ki"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/m5Ayt8ki"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈エトワールメモワール〉：已核對的原期官方NC影片標題明列本曲原名、演唱名義及ED，沿用2026-08-30核對日，沒有重抓影片或將MV推定full。","resumeWhen":"詳細階段重用本曲原發行逐曲名單，補詞曲編、角色／團隊、音源、收錄及確切平台；未列職位不以一般簡介代填。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song-digital-vocal","title":"エトワールメモワール","kind":"vocal","format":"unknown","credits":[{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"藤林聖子"},{"role":"composition","name":"溝口雅大"},{"role":"arrangement","name":"溝口雅大"}]}],"releases":[{"id":"bocchan-3-etoile-memoire-digital-2024-04-07","title":"エトワールメモワール","artistDisplayName":"アリス（CV：真野あゆみ）","date":{"value":"2024-04-07","precision":"day"},"type":"single","edition":"數位單曲","tracks":[{"position":1,"title":"エトワールメモワール","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song-digital-vocal"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"}]},{"type":"ED","sequence":2,"titleJa":"夜想曲","artistDisplayName":"アリス（CV：真野あゆみ）","id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-2","songId":"shinigami-bocchan-to-kuro-maid-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://bocchan-anime.com/music/index1.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":[],"credits":[{"name":"アリス（CV：真野あゆみ）","role":"vocals"}],"titleRomaji":"Nocturne","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/music/index1.html"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://bocchan-anime.com/music/index1.html"],"verifiedAt":"2026-10-20"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈夜想曲〉：第1期正式Music確認夜想曲（ノクターン）與アリス名義，未單憑第1期曲表認定第3期特殊ED；兩輪定向查找未取得第35話第一方片尾用途。","resumeWhen":"第3期第35話片尾credit或官方明示重用公告可讀時，補用途、錄音及季度；原第1期歌曲身分共用，沒有新造一首歌。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-10-20"},{"type":"IN","sequence":3,"titleJa":"満月とシルエットの夜","artistDisplayName":"坊ちゃん（CV：花江夏樹）＆アリス（CV：真野あゆみ）","id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3","songId":"shinigami-bocchan-to-kuro-maid-op-1-song","sources":[{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://lnk.to/74T9Mn6A","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://bocchan-anime.com/news/index02850000.html","label":"第一方本期歌曲與用途補充","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bangumi.tv/subject/455835","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hans","verifiedAt":"2026-10-20"},{"url":"https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","label":"原插曲錄音製作方核婚禮演唱與詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://renote.net/articles/329774/page/8","label":"獨立原話逐曲核第36話婚禮使用及同第1期OP","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.uta-net.com/song/356821/","label":"原詞曲編與2024-06-24發行交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK","label":"Spotify獲授權婚禮數位單曲核日期及曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=ADr_4Nhaj14","label":"官方PV公開oEmbed核片名與頻道","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.mxtv.jp/jyushin/timetable/2406.pdf","label":"TOKYO MX原期6月節目表","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"第36話原期6月23日","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://lnk.to/74T9Mn6A","platform":"官方配信","linkType":"official_landing_page","label":"婚禮版正版配信入口","releaseId":"bocchan-3-wedding-ver-digital-2024-06-24","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK","platform":"Spotify","linkType":"direct_album","label":"婚禮版數位單曲","releaseId":"bocchan-3-wedding-ver-digital-2024-06-24","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"坊ちゃん（CV：花江夏樹）","role":"vocals"},{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"高瀬愛虹"},{"role":"composition","name":"やしきん"},{"role":"arrangement","name":"やしきん"},{"role":"arrangement","name":"大畑拓也"}],"titleRomaji":"Mangetsu to Silhouette no Yoru ~Wedding Ver.~","usageLabel":"第36話結婚式シーン挿入歌","versionLabel":"ウェディングVer.","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://lnk.to/74T9Mn6A"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bangumi.tv/subject/455835"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bangumi.tv/subject/455835"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3"},{"target":"credits","fields":["credits"],"sourceUrls":["https://lnk.to/74T9Mn6A"],"verifiedAt":"2026-10-20"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8","https://s.mxtv.jp/jyushin/timetable/2406.pdf","https://thetv.jp/program/0001042505/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3"},{"target":"credits","fields":["credits"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://www.uta-net.com/song/356821/"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3-wedding-arrangement"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://lnk.to/74T9Mn6A","https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK","https://www.uta-net.com/song/356821/"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-wedding-ver-digital-2024-06-24"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/74T9Mn6A"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/74T9Mn6A"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK"},{"target":"video","fields":["title","artist","url","type"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://www.youtube.com/watch?v=ADr_4Nhaj14"],"verifiedAt":"2026-11-07","targetId":"ADr_4Nhaj14"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈満月とシルエットの夜〉：官方明第36話結婚式劇中使用及第1期OP的改編版，正式配信頁明兩角色CV；原ED3用途改IN，原ID保留，歌曲與ウェディング錄音版本分開。","resumeWhen":"詳細階段補ウェディングVer.逐曲編曲、錄音及發行關係；不以原期OP編曲自動套改編版，不因版本另造歌曲。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3-wedding-arrangement","title":"満月とシルエットの夜 ～ウェディングVer.～","kind":"rearrangement","format":"unknown","credits":[{"name":"坊ちゃん（CV：花江夏樹）","role":"vocals"},{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"高瀬愛虹"},{"role":"composition","name":"やしきん"},{"role":"arrangement","name":"やしきん"},{"role":"arrangement","name":"大畑拓也"}]}],"releases":[{"id":"bocchan-3-wedding-ver-digital-2024-06-24","title":"満月とシルエットの夜～Wedding Ver.～","artistDisplayName":"坊ちゃん（CV：花江夏樹）＆アリス（CV：真野あゆみ）","date":{"value":"2024-06-24","precision":"day"},"type":"single","edition":"數位單曲","tracks":[{"position":1,"title":"満月とシルエットの夜 (Wedding Ver.)","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3-wedding-arrangement"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"}]},
+  {"anilistId":169584,"id":"curated-169584","slug":"shinigami-bocchan-to-kuro-maid-3rd-season","seasonIds":["2024-spring"],"startDate":"2024-04-07","titleJa":"死神坊ちゃんと黒メイド 第3期","titleZhHant":"死神少爺與黑女僕 第3季","titleRomaji":"Shinigami Bocchan to Kuro Maid 3rd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169584-e9X229cmrh8j.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/169584-1ZYaVuWtcBzU.jpg","editorialWeekday":7,"broadcastLabel":"第3期TOKYO MX原2024年4月7日週日22:00；前兩期及再播另列","status":"finished","officialSiteUrl":"https://bocchan-anime.com/","anilistUrl":"https://anilist.co/anime/169584","imageSourceUrl":"https://anilist.co/anime/169584","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/11190","https://bgm.tv/subject/455835"],"animeThemesUrl":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","themes":[{"type":"OP","sequence":1,"titleJa":"シネマティックパレード","artistDisplayName":"なすお☆","id":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1","songId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song","sources":[{"label":"NBCUniversal Anime/Music 官方影片","url":"https://www.youtube.com/watch?v=_Gag4q8VRpk","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/news/index02210000.html","label":"原TV官方首度列第3期兩首主題歌和詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/music/index3.html","label":"第3期官方音樂頁核主題用途與正版入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.animatetimes.com/news/details.php?id=1712468347","label":"原期獨立媒體核兩首名稱、歌唱、用途及4月7日數位","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254875/","label":"原期獨立音樂媒體核主題歌","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"原期逐話與首播至末播日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/nasuo_cinematicparade","label":"唱片方正式數位發行入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","label":"Spotify獲授權單曲頁核品項日期及曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/track/fc4958dfc6730d9ec994","label":"AWA獲授權音源明列インストゥルメンタル，標點與Spotify不同","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=56882&CNo=4","label":"NBC初回限定盤品番、日期、CD曲序及BD另收MV","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProDispList=2&AgentProGenre=0&AgentProList=1&AgentProPage=1&AgentProSort=4&CNo=4","label":"NBC通常盤品番與日期","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510103037.html","label":"日本零售通常盤曲序及品番交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=18PSTTuJTEM","label":"藝人官方MV之公開oEmbed核片名、頻道與ID","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://anime-song-info.com/bocchan-op-ed-21sm/","label":"獨立歌曲資料連至該官方MV","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://lnk.to/nasuo_cinematicparade","platform":"官方配信","linkType":"official_landing_page","label":"正式數位單曲入口","releaseId":"bocchan-3-cinematic-parade-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","platform":"Spotify","linkType":"direct_album","label":"授權數位單曲","releaseId":"bocchan-3-cinematic-parade-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"なすお☆","role":"vocals"},{"role":"lyrics","name":"なすお☆"},{"role":"composition","name":"まどくん"},{"role":"arrangement","name":"フクイチモトキ"}],"titleRomaji":"Cinematic Parade","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=_Gag4q8VRpk"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=_Gag4q8VRpk"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index3.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://www.lisani.jp/0000254875/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index3.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://bocchan-anime.com/onair/index3.html","https://thetv.jp/program/0001042505/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-digital-vocal"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://lnk.to/nasuo_cinematicparade","https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","https://www.animatetimes.com/news/details.php?id=1712468347"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-cinematic-parade-digital-2024-04-07"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/nasuo_cinematicparade"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/nasuo_cinematicparade"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://open.spotify.com/album/3b5oAkShMuT1EeAOdqYql9","https://s.awa.fm/track/fc4958dfc6730d9ec994"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-instrumental"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=56882&CNo=4"],"verifiedAt":"2026-11-07","targetId":"nasuo-nasuplanet-gnca-1671"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProDispList=2&AgentProGenre=0&AgentProList=1&AgentProPage=1&AgentProSort=4&CNo=4","https://joshinweb.jp/dp/4550510103037.html"],"verifiedAt":"2026-11-07","targetId":"nasuo-nasuplanet-gnca-1672"},{"target":"video","fields":["title","artist","url","type"],"sourceUrls":["https://www.youtube.com/watch?v=18PSTTuJTEM","https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=56882&CNo=4","https://anime-song-info.com/bocchan-op-ed-21sm/"],"verifiedAt":"2026-11-07","targetId":"18PSTTuJTEM"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈シネマティックパレード〉：已核對的原期官方NC影片標題明列本曲原名、演唱名義及OP，沿用2026-08-30核對日，沒有重抓影片或將MV推定full。","resumeWhen":"詳細階段重用本曲原發行逐曲名單，補詞曲編、角色／團隊、音源、收錄及確切平台；未列職位不以一般簡介代填。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-digital-vocal","title":"シネマティックパレード","kind":"vocal","format":"unknown","credits":[{"name":"なすお☆","role":"vocals"},{"role":"lyrics","name":"なすお☆"},{"role":"composition","name":"まどくん"},{"role":"arrangement","name":"フクイチモトキ"}]},{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-instrumental","title":"シネマティックパレード - インストゥルメンタル","kind":"instrumental","format":"unknown"}],"releases":[{"id":"bocchan-3-cinematic-parade-digital-2024-04-07","title":"シネマティックパレード","artistDisplayName":"なすお☆","date":{"value":"2024-04-07","precision":"day"},"type":"single","edition":"數位單曲","tracks":[{"position":1,"title":"シネマティックパレード","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-digital-vocal"},{"position":2,"title":"シネマティックパレード - インストゥルメンタル","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-op-1-song-instrumental"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"},{"id":"nasuo-nasuplanet-gnca-1671","title":"なすプラネット","artistDisplayName":"なすお☆","date":{"value":"2024-09-25","precision":"day"},"type":"album","edition":"初回限定盤（CD＋Blu-ray）","tracks":[{"position":5,"title":"シネマティックパレード"}],"region":"JP","label":"NBCUniversal Entertainment Japan","catalogNumber":"GNCA-1671"},{"id":"nasuo-nasuplanet-gnca-1672","title":"なすプラネット","artistDisplayName":"なすお☆","date":{"value":"2024-09-25","precision":"day"},"type":"album","edition":"通常盤（CD）","tracks":[{"position":5,"title":"シネマティックパレード"}],"region":"JP","label":"NBCUniversal Entertainment Japan","catalogNumber":"GNCA-1672"}]},
+    {"type":"ED","sequence":1,"titleJa":"エトワールメモワール","artistDisplayName":"アリス（CV：真野あゆみ）","id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1","songId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song","sources":[{"label":"NBCUniversal Anime/Music 官方影片","url":"https://www.youtube.com/watch?v=kuCdP8CVhz4","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/news/index02210000.html","label":"原TV官方首度列第3期兩首主題歌和詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/music/index4.html","label":"第3期官方音樂頁核主題用途與正版入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.animatetimes.com/news/details.php?id=1712468347","label":"原期獨立媒體核兩首名稱、歌唱、用途及4月7日數位","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.lisani.jp/0000254875/","label":"原期獨立音樂媒體核主題歌","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"原期逐話與首播至末播日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/m5Ayt8ki","label":"唱片方正式數位發行入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX","label":"Spotify獲授權單曲頁核品項日期及曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://lnk.to/m5Ayt8ki","platform":"官方配信","linkType":"official_landing_page","label":"正式數位單曲入口","releaseId":"bocchan-3-etoile-memoire-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX","platform":"Spotify","linkType":"direct_album","label":"授權數位單曲","releaseId":"bocchan-3-etoile-memoire-digital-2024-04-07","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"藤林聖子"},{"role":"composition","name":"溝口雅大"},{"role":"arrangement","name":"溝口雅大"}],"titleRomaji":"Etoile Mémoire","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=kuCdP8CVhz4"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=kuCdP8CVhz4"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index4.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://www.lisani.jp/0000254875/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://bocchan-anime.com/music/index4.html","https://www.animatetimes.com/news/details.php?id=1712468347","https://bocchan-anime.com/onair/index3.html","https://thetv.jp/program/0001042505/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/news/index02210000.html","https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song-digital-vocal"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://lnk.to/m5Ayt8ki","https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX","https://www.animatetimes.com/news/details.php?id=1712468347"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-etoile-memoire-digital-2024-04-07"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/m5Ayt8ki"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/m5Ayt8ki"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/1Djv8e24lovRDLiYqEltzX"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈エトワールメモワール〉：已核對的原期官方NC影片標題明列本曲原名、演唱名義及ED，沿用2026-08-30核對日，沒有重抓影片或將MV推定full。","resumeWhen":"詳細階段重用本曲原發行逐曲名單，補詞曲編、角色／團隊、音源、收錄及確切平台；未列職位不以一般簡介代填。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song-digital-vocal","title":"エトワールメモワール","kind":"vocal","format":"unknown","credits":[{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"藤林聖子"},{"role":"composition","name":"溝口雅大"},{"role":"arrangement","name":"溝口雅大"}]}],"releases":[{"id":"bocchan-3-etoile-memoire-digital-2024-04-07","title":"エトワールメモワール","artistDisplayName":"アリス（CV：真野あゆみ）","date":{"value":"2024-04-07","precision":"day"},"type":"single","edition":"數位單曲","tracks":[{"position":1,"title":"エトワールメモワール","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-1-song-digital-vocal"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"}]},
+    {"type":"ED","sequence":2,"titleJa":"夜想曲","artistDisplayName":"アリス（CV：真野あゆみ）","id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-2","songId":"shinigami-bocchan-to-kuro-maid-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://bocchan-anime.com/music/index1.html","label":"動畫官網 MUSIC｜第一期 GNCA-0640 第 2、5 軌、名義及發行日","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"動畫官網｜第三期 TOKYO MX 4 月 7 日 22:00 起","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://bocchan-anime.com/story/35.html","label":"動畫官網｜第 35 話正篇","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/7034/time","label":"しょぼいカレンダー｜第三期分集日期及時段","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://k-ani.com/anime/328/episode/35","label":"同期觀映記錄｜第 35 話末段進入第一期片尾","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://www.anisil.com/animes/5953-%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%89%28%E7%AC%AC3%E6%9C%9F%29","label":"Anisil｜第三期第 35、36 話特殊片尾表","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://www.uta-net.com/song/305574/","label":"歌ネット｜藤林聖子詞及 Yoma 曲編","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://bocchan-anime.com/news/index02850000.html","label":"動畫官網｜第 36 話結婚場景正式確認第一期片頭的婚禮編曲","role":"first_party","language":"ja","verifiedAt":"2026-12-26"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"真野あゆみ（アリス）","role":"vocals"},{"name":"藤林聖子","role":"lyrics"},{"name":"Yoma","role":"composition"},{"name":"Yoma","role":"arrangement"}],"titleRomaji":"Nocturne","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/onair/index3.html","https://bocchan-anime.com/story/35.html","https://cal.syoboi.jp/tid/7034/time","https://k-ani.com/anime/328/episode/35","https://www.anisil.com/animes/5953-%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%89%28%E7%AC%AC3%E6%9C%9F%29","https://bocchan-anime.com/music/index1.html","https://www.uta-net.com/song/305574/","https://bocchan-anime.com/news/index02850000.html"],"verifiedAt":"2026-12-26","targetId":"shinigami-bocchan-to-kuro-maid-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/onair/index3.html","https://bocchan-anime.com/story/35.html","https://cal.syoboi.jp/tid/7034/time","https://k-ani.com/anime/328/episode/35","https://www.anisil.com/animes/5953-%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%89%28%E7%AC%AC3%E6%9C%9F%29","https://bocchan-anime.com/music/index1.html","https://www.uta-net.com/song/305574/","https://bocchan-anime.com/news/index02850000.html"],"verifiedAt":"2026-12-26","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://bocchan-anime.com/onair/index3.html","https://bocchan-anime.com/story/35.html","https://cal.syoboi.jp/tid/7034/time","https://k-ani.com/anime/328/episode/35","https://www.anisil.com/animes/5953-%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%89%28%E7%AC%AC3%E6%9C%9F%29","https://bocchan-anime.com/music/index1.html","https://www.uta-net.com/song/305574/","https://bocchan-anime.com/news/index02850000.html"],"verifiedAt":"2026-12-26"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/music/index1.html","https://www.uta-net.com/song/305574/"],"verifiedAt":"2026-12-26","targetId":"shinigami-bocchan-to-kuro-maid-ed-1-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/music/index1.html","https://www.uta-net.com/song/305574/"],"verifiedAt":"2026-12-26","targetId":"shinigami-bocchan-to-kuro-maid-ed-1-song-instrumental"},{"target":"release","fields":["title","tracklist","date","catalog_number","edition"],"sourceUrls":["https://bocchan-anime.com/music/index1.html","https://www.uta-net.com/song/305574/"],"verifiedAt":"2026-12-26","targetId":"nbcu-gnca-0640"}],"followUp":[{"fields":["recording_format","platform_links","official_video"],"note":"同期觀映記錄和分集索引辨認本話使用。GNCA-0640 第 2 軌為アリス歌唱、第 5 軌為伴奏；待第三期原播掛字及剪輯確認是否沿用原期發行音源。第一期無字幕片尾及完整宣傳 MV 屬第一期，不能當作第 35 話影片。","checkedAt":"2026-12-26","resumeWhen":"取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"}],"lastVerifiedAt":"2026-12-26","usageLabel":"第三期第 11 話（通算第 35 話，2024-06-16）末段重用第一期片尾曲《夜想曲（ノクターン）》作特別片尾。","recordings":[{"id":"shinigami-bocchan-to-kuro-maid-ed-1-song-original","title":"夜想曲（ノクターン）","kind":"character","format":"unknown"},{"id":"shinigami-bocchan-to-kuro-maid-ed-1-song-instrumental","title":"夜想曲（ノクターン） (Instrumental)","kind":"instrumental","format":"unknown"}],"releases":[{"id":"nbcu-gnca-0640","title":"満月とシルエットの夜／夜想曲","type":"single","artistDisplayName":"坊ちゃん（花江夏樹）＆アリス（真野あゆみ）","date":{"value":"2021-07-28","precision":"day"},"catalogNumber":"GNCA-0640","label":"NBCUniversal","edition":"CD","tracks":[{"title":"夜想曲（ノクターン）","recordingId":"shinigami-bocchan-to-kuro-maid-ed-1-song-original","position":2,"disc":1},{"title":"夜想曲（ノクターン） (Instrumental)","recordingId":"shinigami-bocchan-to-kuro-maid-ed-1-song-instrumental","position":5,"disc":1}]}]},
+    {"type":"IN","sequence":3,"titleJa":"満月とシルエットの夜","artistDisplayName":"坊ちゃん（CV：花江夏樹）＆アリス（CV：真野あゆみ）","id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3","songId":"shinigami-bocchan-to-kuro-maid-op-1-song","sources":[{"label":"動畫官方網站","url":"https://bocchan-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://lnk.to/74T9Mn6A","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://bocchan-anime.com/news/index02850000.html","label":"第一方本期歌曲與用途補充","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bangumi.tv/subject/455835","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hans","verifiedAt":"2026-10-20"},{"url":"https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","label":"原插曲錄音製作方核婚禮演唱與詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://renote.net/articles/329774/page/8","label":"獨立原話逐曲核第36話婚禮使用及同第1期OP","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.uta-net.com/song/356821/","label":"原詞曲編與2024-06-24發行交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK","label":"Spotify獲授權婚禮數位單曲核日期及曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=ADr_4Nhaj14","label":"官方PV公開oEmbed核片名與頻道","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.mxtv.jp/jyushin/timetable/2406.pdf","label":"TOKYO MX原期6月節目表","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"第36話原期6月23日","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bocchan-anime.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://lnk.to/74T9Mn6A","platform":"官方配信","linkType":"official_landing_page","label":"婚禮版正版配信入口","releaseId":"bocchan-3-wedding-ver-digital-2024-06-24","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK","platform":"Spotify","linkType":"direct_album","label":"婚禮版數位單曲","releaseId":"bocchan-3-wedding-ver-digital-2024-06-24","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"坊ちゃん（CV：花江夏樹）","role":"vocals"},{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"高瀬愛虹"},{"role":"composition","name":"やしきん"},{"role":"arrangement","name":"やしきん"},{"role":"arrangement","name":"大畑拓也"}],"titleRomaji":"Mangetsu to Silhouette no Yoru ~Wedding Ver.~","usageLabel":"第36話結婚式シーン挿入歌","versionLabel":"ウェディングVer.","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://lnk.to/74T9Mn6A"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/shinigami_bocchan_to_kuro_maid_3rd_season"],"verifiedAt":"2026-08-30","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bangumi.tv/subject/455835"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bangumi.tv/subject/455835"],"verifiedAt":"2026-10-20","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3"},{"target":"credits","fields":["credits"],"sourceUrls":["https://lnk.to/74T9Mn6A"],"verifiedAt":"2026-10-20"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8","https://s.mxtv.jp/jyushin/timetable/2406.pdf","https://thetv.jp/program/0001042505/"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3"},{"target":"credits","fields":["credits"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://www.uta-net.com/song/356821/"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3-wedding-arrangement"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://lnk.to/74T9Mn6A","https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK","https://www.uta-net.com/song/356821/"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-wedding-ver-digital-2024-06-24"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/74T9Mn6A"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/74T9Mn6A"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/2lvkUFxg9UkveuCK8lXyvK"},{"target":"video","fields":["title","artist","url","type"],"sourceUrls":["https://bocchan-anime.com/news/index02850000.html","https://www.youtube.com/watch?v=ADr_4Nhaj14"],"verifiedAt":"2026-11-07","targetId":"ADr_4Nhaj14"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈満月とシルエットの夜〉：官方明第36話結婚式劇中使用及第1期OP的改編版，正式配信頁明兩角色CV；原ED3用途改IN，原ID保留，歌曲與ウェディング錄音版本分開。","resumeWhen":"詳細階段補ウェディングVer.逐曲編曲、錄音及發行關係；不以原期OP編曲自動套改編版，不因版本另造歌曲。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3-wedding-arrangement","title":"満月とシルエットの夜 ～ウェディングVer.～","kind":"rearrangement","format":"unknown","credits":[{"name":"坊ちゃん（CV：花江夏樹）","role":"vocals"},{"name":"アリス（CV：真野あゆみ）","role":"vocals"},{"role":"lyrics","name":"高瀬愛虹"},{"role":"composition","name":"やしきん"},{"role":"arrangement","name":"やしきん"},{"role":"arrangement","name":"大畑拓也"}]}],"releases":[{"id":"bocchan-3-wedding-ver-digital-2024-06-24","title":"満月とシルエットの夜～Wedding Ver.～","artistDisplayName":"坊ちゃん（CV：花江夏樹）＆アリス（CV：真野あゆみ）","date":{"value":"2024-06-24","precision":"day"},"type":"single","edition":"數位單曲","tracks":[{"position":1,"title":"満月とシルエットの夜 (Wedding Ver.)","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-ed-3-wedding-arrangement"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"}]},
     {"id":"shinigami-bocchan-to-kuro-maid-3rd-season-in-1","songId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-1-song","type":"IN","sequence":1,"titleJa":"魔術学校・校歌","artistDisplayName":"すずかけ児童合唱団","usageLabel":"第25話魔術学校場景插曲","seasonIds":["2024-spring"],"sourceMode":"explicit","credits":[{"role":"vocals","name":"すずかけ児童合唱団"},{"role":"lyrics","name":"白根秀樹"},{"role":"composition","name":"奥田弦"},{"role":"arrangement","name":"渡辺剛"}],"sources":[{"url":"https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","label":"原錄音製作方具名第3期插曲、演唱與詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/story/25.html","label":"原製作方逐話故事核場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"原第3期TOKYO MX週日22時","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"日本原期首播逐話日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://renote.net/articles/329774/page/8","label":"獨立逐話正文核歌名、演唱、插曲場景與話數","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://anitubu.com/archives/post-79722.html","label":"獨立逐話核播日、場景或歌唱","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/music/ost3.html","label":"原作品官方原聲帶入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/bhYcx8qa","label":"唱片方第3期原聲帶授權配信入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","label":"Spotify獲授權原聲帶發行日期、曲序及曲名","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/album/9f9da6de093f8b6d0927","label":"AWA獲授權原聲帶正式曲名、日期與曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8","https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://bocchan-anime.com/story/25.html","https://bocchan-anime.com/onair/index3.html","https://thetv.jp/program/0001042505/","https://renote.net/articles/329774/page/8","https://anitubu.com/archives/post-79722.html"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-1-song-ost-vocal"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://bocchan-anime.com/music/ost3.html","https://lnk.to/bhYcx8qa","https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-ost-character-2024-12-25"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/bhYcx8qa"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/bhYcx8qa"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT"},{"target":"link","fields":["url","type"],"sourceUrls":["https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"https://s.awa.fm/album/9f9da6de093f8b6d0927"}],"recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-in-1-song-ost-vocal","title":"魔術学校・校歌","kind":"vocal","format":"unknown","credits":[{"role":"vocals","name":"すずかけ児童合唱団"},{"role":"lyrics","name":"白根秀樹"},{"role":"composition","name":"奥田弦"},{"role":"arrangement","name":"渡辺剛"}]}],"releases":[{"id":"bocchan-3-ost-character-2024-12-25","title":"TVアニメ「死神坊ちゃんと黒メイド（第3期）」サウンドトラック＆キャラクターソングアルバム","artistDisplayName":"奥田弦、渡辺剛","date":{"value":"2024-12-25","precision":"day"},"type":"soundtrack","edition":"數位原聲帶與角色歌專輯","tracks":[{"position":1,"title":"魔術学校・校歌","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-1-song-ost-vocal"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"}],"links":[{"url":"https://lnk.to/bhYcx8qa","platform":"官方配信","linkType":"official_landing_page","label":"第3期原聲帶官方配信入口","releaseId":"bocchan-3-ost-character-2024-12-25","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","platform":"Spotify","linkType":"direct_album","label":"第3期授權原聲帶","releaseId":"bocchan-3-ost-character-2024-12-25","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/album/9f9da6de093f8b6d0927","platform":"AWA","linkType":"direct_album","label":"第3期授權原聲帶","releaseId":"bocchan-3-ost-character-2024-12-25","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07"},
     {"id":"shinigami-bocchan-to-kuro-maid-3rd-season-in-2","songId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-2-song","type":"IN","sequence":2,"titleJa":"DとWの約束のWeDDingラブソング","artistDisplayName":"ウォルター（CV：内田雄馬）＆ダレス（CV：日笠陽子）","usageLabel":"第30話ウォルターとダレスの屋根上のダンス場景插曲","seasonIds":["2024-spring"],"sourceMode":"explicit","credits":[{"role":"vocals","name":"内田雄馬"},{"role":"vocals","name":"日笠陽子"},{"role":"lyrics","name":"高瀬愛虹"},{"role":"composition","name":"渡辺剛"},{"role":"arrangement","name":"渡辺剛"}],"sources":[{"url":"https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","label":"原錄音製作方具名第3期插曲、演唱與詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/story/30.html","label":"原製作方逐話故事核場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/onair/index3.html","label":"原第3期TOKYO MX週日22時","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001042505/","label":"日本原期首播逐話日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://renote.net/articles/329774/page/8","label":"獨立逐話正文核歌名、演唱、插曲場景與話數","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/sinigamibocchantokuromaid-3/ep/30","label":"獨立逐話核播日、場景或歌唱","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://bocchan-anime.com/music/ost3.html","label":"原作品官方原聲帶入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/bhYcx8qa","label":"唱片方第3期原聲帶授權配信入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","label":"Spotify獲授權原聲帶發行日期、曲序及曲名","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/album/9f9da6de093f8b6d0927","label":"AWA獲授權原聲帶正式曲名、日期與曲序","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/track/14c57f58587e21fb0620","label":"AWA官方授權單曲目頁核曲名、詞曲和收錄","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8","https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://bocchan-anime.com/story/30.html","https://bocchan-anime.com/onair/index3.html","https://thetv.jp/program/0001042505/","https://renote.net/articles/329774/page/8","https://www.mau2.com/anime/sinigamibocchantokuromaid-3/ep/30"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://renote.net/articles/329774/page/8"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://music-brains.co.jp/news/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E6%AD%BB%E7%A5%9E%E5%9D%8A%E3%81%A1%E3%82%83%E3%82%93%E3%81%A8%E9%BB%92%E3%83%A1%E3%82%A4%E3%83%893%E6%9C%9F%E3%80%8D%E6%8C%BF%E5%85%A5%E6%AD%8C/","https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-2-song-ost-vocal"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://bocchan-anime.com/music/ost3.html","https://lnk.to/bhYcx8qa","https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"bocchan-3-ost-character-2024-12-25"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/bhYcx8qa"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/bhYcx8qa"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT"},{"target":"link","fields":["url","type"],"sourceUrls":["https://s.awa.fm/album/9f9da6de093f8b6d0927"],"verifiedAt":"2026-11-07","targetId":"https://s.awa.fm/album/9f9da6de093f8b6d0927"},{"target":"link","fields":["url","type"],"sourceUrls":["https://s.awa.fm/track/14c57f58587e21fb0620"],"verifiedAt":"2026-11-07","targetId":"https://s.awa.fm/track/14c57f58587e21fb0620"}],"recordings":[{"id":"shinigami-bocchan-to-kuro-maid-3rd-season-in-2-song-ost-vocal","title":"DとWの約束のWeDDingラブソング","kind":"vocal","format":"unknown","credits":[{"role":"vocals","name":"内田雄馬"},{"role":"vocals","name":"日笠陽子"},{"role":"lyrics","name":"高瀬愛虹"},{"role":"composition","name":"渡辺剛"},{"role":"arrangement","name":"渡辺剛"}]}],"releases":[{"id":"bocchan-3-ost-character-2024-12-25","title":"TVアニメ「死神坊ちゃんと黒メイド（第3期）」サウンドトラック＆キャラクターソングアルバム","artistDisplayName":"奥田弦、渡辺剛","date":{"value":"2024-12-25","precision":"day"},"type":"soundtrack","edition":"數位原聲帶與角色歌專輯","tracks":[{"position":17,"title":"DとWの約束のWeDDingラブソング","recordingId":"shinigami-bocchan-to-kuro-maid-3rd-season-in-2-song-ost-vocal"}],"region":"UNKNOWN","label":"NBCUniversal Entertainment Japan"}],"links":[{"url":"https://lnk.to/bhYcx8qa","platform":"官方配信","linkType":"official_landing_page","label":"第3期原聲帶官方配信入口","releaseId":"bocchan-3-ost-character-2024-12-25","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/7adtecY1kT4joJWGUuSexT","platform":"Spotify","linkType":"direct_album","label":"第3期授權原聲帶","releaseId":"bocchan-3-ost-character-2024-12-25","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/album/9f9da6de093f8b6d0927","platform":"AWA","linkType":"direct_album","label":"第3期授權原聲帶","releaseId":"bocchan-3-ost-character-2024-12-25","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://s.awa.fm/track/14c57f58587e21fb0620","platform":"AWA","linkType":"direct_track","label":"授權原聲帶第17曲","releaseId":"bocchan-3-ost-character-2024-12-25","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07"}
   ],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://bocchan-anime.com/onair/index3.html","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://bocchan-anime.com/music/index1.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://lnk.to/74T9Mn6A","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}],"broadcastTimeJst":"22:00"},
@@ -292,11 +295,3242 @@ export const curated2024SpringSeeds: CuratedCatalogAnimeSeed[] = [
     {"id":"shadowverse-flame-arc-hen-in-1","songId":"shadowverse-flame-arc-hen-op-1-song","type":"IN","sequence":1,"titleJa":"Do Or Die","artistDisplayName":"ナノ","seasonIds":["2024-spring","2024-summer"],"sourceMode":"explicit","sources":[{"url":"https://anime.shadowverse.jp/music/","label":"動畫官網歌曲及原主題曲名義","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/shadowverseflame-3","label":"逐話插曲欄與原主題曲欄對照","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.tv-tokyo.co.jp/anime/shadowverse-f/episodes/index_2.html","label":"テレ東原播話數及日期","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://anime.shadowverse.jp/music/","https://www.mau2.com/anime/shadowverseflame-3"],"verifiedAt":"2026-11-07","targetId":"shadowverse-flame-arc-hen-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.mau2.com/anime/shadowverseflame-3","https://www.tv-tokyo.co.jp/anime/shadowverse-f/episodes/index_2.html"],"verifiedAt":"2026-11-07","targetId":"shadowverse-flame-arc-hen-in-1"}],"usageLabel":"第80、85、87話插曲","followUp":[{"fields":["recording_format","releases"],"note":"沿用主題曲的歌曲ID；春季第80、85話及夏季第87話有插曲紀錄。","resumeWhen":"有其他話數的具名原播紀錄，或正式發行對照該段音源時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07"},
     {"id":"shadowverse-flame-arc-hen-in-2","songId":"shadowverse-flame-arc-hen-ed-1-song","type":"IN","sequence":2,"titleJa":"HEAVY GAMER","artistDisplayName":"LIL LEAGUE","seasonIds":["2024-spring","2024-summer"],"sourceMode":"explicit","sources":[{"url":"https://anime.shadowverse.jp/music/","label":"動畫官網歌曲及原主題曲名義","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/shadowverseflame-3","label":"逐話插曲欄與原主題曲欄對照","language":"ja","role":"cross_check","verifiedAt":"2026-11-07"},{"url":"https://www.tv-tokyo.co.jp/anime/shadowverse-f/episodes/index_2.html","label":"テレ東原播話數及日期","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://anime.shadowverse.jp/music/","https://www.mau2.com/anime/shadowverseflame-3"],"verifiedAt":"2026-11-07","targetId":"shadowverse-flame-arc-hen-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.mau2.com/anime/shadowverseflame-3","https://www.tv-tokyo.co.jp/anime/shadowverse-f/episodes/index_2.html"],"verifiedAt":"2026-11-07","targetId":"shadowverse-flame-arc-hen-in-2"}],"usageLabel":"第80、85、87話插曲","followUp":[{"fields":["recording_format","releases"],"note":"沿用主題曲的歌曲ID；春季第80、85話及夏季第87話有插曲紀錄。","resumeWhen":"有其他話數的具名原播紀錄，或正式發行對照該段音源時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07"}
   ],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://anime.shadowverse.jp/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://prtimes.jp/main/html/rd/p/000000993.000005593.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}]},
-  {"anilistId":160181,"id":"curated-160181","slug":"sasayaku-you-ni-koi-wo-utau","seasonIds":["2024-spring","2024-fall"],"startDate":"2024-04-14","titleJa":"ささやくように恋を唄う","titleZhHant":"恰如細語般的戀歌","titleRomaji":"Sasayaku You ni Koi wo Utau","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160181-EGC0Scngy5In.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/160181-dGYigyjYZhBn.jpg","editorialWeekday":7,"broadcastLabel":"原期TV2024-04-14；沿用已核季度曆日，精確初回時段待原期正式公告","status":"finished","officialSiteUrl":"https://sasakoi-anime.com/","anilistUrl":"https://anilist.co/anime/160181","imageSourceUrl":"https://anilist.co/anime/160181","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/10403","https://bgm.tv/subject/415166"],"animeThemesUrl":"https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau","themes":[{"type":"OP","sequence":1,"titleJa":"Follow your arrows","artistDisplayName":"SSGIRLS（歌：笹倉かな）","id":"sasayaku-you-ni-koi-wo-utau-op-1","songId":"sasayaku-you-ni-koi-wo-utau-op-1-song","sources":[{"label":"動畫官方網站","url":"https://sasakoi-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://sasakoi-anime.com/music/oped.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/news/index01370000.html","label":"第一方本期歌曲與用途補充","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://www.mau2.com/anime/sasayakuyounikoiwoutau","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://joshinweb.jp/dp/4550510105338.html","label":"Joshin｜GNCA-0710 曲序與雙主打實體單曲","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6335629","label":"TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510111094.html","label":"Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1","label":"Neowing｜Sing a SonG 通常盤曲序逐項核對","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/news/index00810000.html","label":"動畫官方｜Follow your arrows 藝人 MV","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=T2J1Fr_KPSA","label":"笹倉かな官方頻道｜Follow your arrows MV","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://sasakoi-anime.com/","linkType":"official_landing_page","region":"JP"},{"platform":"Joshin","label":"Follow your arrows／ギフティ CD","url":"https://joshinweb.jp/dp/4550510105338.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-oped-gnca-0710","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"TOWER RECORDS","label":"Sing a SonG 通常盤","url":"https://tower.jp/item/6335629","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1681","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Joshin","label":"Sing a SonG 初回限定盤","url":"https://joshinweb.jp/dp/4550510111094.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1680","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring","2024-fall"],"credits":[{"name":"笹倉かな","role":"vocals"},{"name":"藤林聖子","role":"lyrics"},{"name":"黒須克彦","role":"composition"},{"name":"黒須克彦","role":"arrangement"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-op-1-cd-vocal","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html","https://joshinweb.jp/dp/4550510105338.html"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-op-1-cd-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html","https://joshinweb.jp/dp/4550510105338.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-oped-gnca-0710","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html","https://joshinweb.jp/dp/4550510105338.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1681","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://tower.jp/item/6335629","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1680","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://joshinweb.jp/dp/4550510111094.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"video","targetId":"T2J1Fr_KPSA","fields":["title","type","url"],"sourceUrls":["https://sasakoi-anime.com/news/index00810000.html","https://www.youtube.com/watch?v=T2J1Fr_KPSA"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","official_video","releases","platform_links","platform_availability"],"note":"〈Follow your arrows〉：原OP頁明SSGIRLS實際歌唱笹倉かな及本曲詞曲編；官方延後公告第11／12話12月28日25:45起（曆日12月29日），交叉第11話明同曲OP，保留春並補秋。交叉第1話另列同曲作片尾，尚未新增該未明第一方用途。","resumeWhen":"第一方第1話片尾或特殊用途公告可讀時再核是否新增同曲ED用途；詳細階段補角色對話CV與歌唱者、錄音及收錄，不以專輯發行日分季。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-op-1-cd-vocal","title":"Follow your arrows","kind":"vocal","format":"unknown"},{"id":"sasayaku-you-ni-koi-wo-utau-op-1-cd-inst","title":"Follow your arrows ＜instrumental＞","kind":"instrumental","format":"unknown"}],"releases":[{"id":"sasakoi-oped-gnca-0710","title":"Follow your arrows／ギフティ","type":"single","artistDisplayName":"SSGIRLS（歌：笹倉かな）／木野ひまり（CV：嶋野花）","date":{"value":"2024-04-24","precision":"day"},"edition":"雙主打 CD 單曲","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"Follow your arrows","position":1,"recordingId":"sasayaku-you-ni-koi-wo-utau-op-1-cd-vocal"},{"title":"Follow your arrows ＜instrumental＞","position":3,"recordingId":"sasayaku-you-ni-koi-wo-utau-op-1-cd-inst"}],"catalogNumber":"GNCA-0710"},{"id":"sasakoi-sing-a-song-gnca-1681","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"Follow your arrows","position":2},{"title":"Follow your arrows (Instrumental)","position":11}],"catalogNumber":"GNCA-1681"},{"id":"sasakoi-sing-a-song-gnca-1680","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"Follow your arrows","position":2},{"title":"Follow your arrows (Instrumental)","position":11}],"catalogNumber":"GNCA-1680"}]},{"type":"ED","sequence":1,"titleJa":"ギフティ","artistDisplayName":"木野ひまり（CV：嶋野花）","id":"sasayaku-you-ni-koi-wo-utau-ed-1","songId":"sasayaku-you-ni-koi-wo-utau-ed-1-song","sources":[{"label":"NBCUniversal Anime/Music 官方影片","url":"https://www.youtube.com/watch?v=1fpyQj93vtk","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://sasakoi-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://sasakoi-anime.com/music/oped.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510105338.html","label":"Joshin｜GNCA-0710 曲序與雙主打實體單曲","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6335629","label":"TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510111094.html","label":"Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1","label":"Neowing｜Sing a SonG 通常盤曲序逐項核對","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://sasakoi-anime.com/","linkType":"official_landing_page","region":"JP"},{"platform":"Joshin","label":"Follow your arrows／ギフティ CD","url":"https://joshinweb.jp/dp/4550510105338.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-oped-gnca-0710","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"TOWER RECORDS","label":"Sing a SonG 通常盤","url":"https://tower.jp/item/6335629","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1681","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Joshin","label":"Sing a SonG 初回限定盤","url":"https://joshinweb.jp/dp/4550510111094.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1680","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"木野ひまり（CV：嶋野花）","role":"vocals"},{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"},{"name":"渡辺拓也","role":"arrangement"}],"titleRomaji":"Gifty","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1-cd-vocal","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html","https://joshinweb.jp/dp/4550510105338.html"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1-cd-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html","https://joshinweb.jp/dp/4550510105338.html"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-oped-gnca-0710","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/oped.html","https://joshinweb.jp/dp/4550510105338.html"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1681","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://tower.jp/item/6335629","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1680","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://joshinweb.jp/dp/4550510111094.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈ギフティ〉：原OP／ED頁明木野ひまりCV及渡辺翔詞曲、渡辺拓也編；SSGIRLS版另有名義，未合併音源。","resumeWhen":"詳細階段區分原ED與SSGIRLS演唱版，重用正式曲表補音源、收錄與平台。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-ed-1-cd-vocal","title":"ギフティ","kind":"vocal","format":"unknown"},{"id":"sasayaku-you-ni-koi-wo-utau-ed-1-cd-inst","title":"ギフティ ＜instrumental＞","kind":"instrumental","format":"unknown"},{"id":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls","title":"ギフティ ～SSGIRLS Ver.～","kind":"vocal","format":"unknown","credits":[{"name":"笹倉かな","role":"vocals"},{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"},{"name":"渡辺拓也","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst","title":"ギフティ ～SSGIRLS Ver.～ (Instrumental)","kind":"instrumental","format":"unknown"}],"releases":[{"id":"sasakoi-oped-gnca-0710","title":"Follow your arrows／ギフティ","type":"single","artistDisplayName":"SSGIRLS（歌：笹倉かな）／木野ひまり（CV：嶋野花）","date":{"value":"2024-04-24","precision":"day"},"edition":"雙主打 CD 單曲","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"ギフティ","position":2,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-1-cd-vocal"},{"title":"ギフティ ＜instrumental＞","position":4,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-1-cd-inst"}],"catalogNumber":"GNCA-0710"},{"id":"sasakoi-sing-a-song-gnca-1681","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"ギフティ ～SSGIRLS Ver.～","position":3,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls"},{"title":"ギフティ ～SSGIRLS Ver.～ (Instrumental)","position":12,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst"}],"catalogNumber":"GNCA-1681"},{"id":"sasakoi-sing-a-song-gnca-1680","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"ギフティ ～SSGIRLS Ver.～","position":3,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls"},{"title":"ギフティ ～SSGIRLS Ver.～ (Instrumental)","position":12,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst"}],"catalogNumber":"GNCA-1680"}]},{"type":"ED","sequence":2,"titleJa":"メリトクラシー","artistDisplayName":"ローレライ（歌：水上スイ）","id":"sasayaku-you-ni-koi-wo-utau-ed-2","songId":"sasayaku-you-ni-koi-wo-utau-ed-2-song","sources":[{"label":"NBCUniversal Anime/Music 官方影片","url":"https://www.youtube.com/watch?v=NPs3HByxigA","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://sasakoi-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://sasakoi-anime.com/music/album_lorelei.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/sasayakuyounikoiwoutau","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tower.jp/item/6335633","label":"TOWER RECORDS｜メリトクラシー 正式日期與通常盤品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427","label":"駿河屋｜メリトクラシー 通常盤十四軌曲序","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://sasakoi-anime.com/","linkType":"official_landing_page","region":"JP"},{"platform":"TOWER RECORDS","label":"メリトクラシー 通常盤","url":"https://tower.jp/item/6335633","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-meritocracy-gnca-1683","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"動畫官方","label":"メリトクラシー 初回限定盤資料","url":"https://sasakoi-anime.com/music/album_lorelei.html","linkType":"official_landing_page","region":"JP","releaseId":"sasakoi-meritocracy-gnca-1682","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"水上スイ","role":"vocals"},{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"},{"name":"渡辺拓也","role":"arrangement"}],"titleRomaji":"Meritocracy","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=NPs3HByxigA"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-meritocracy-gnca-1683","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://tower.jp/item/6335633","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-meritocracy-gnca-1682","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈メリトクラシー〉：原正式album明ローレライ／水上スイ、本曲詞曲編；ED用途沿用已核官方NC標題及原2026-08-30日期，交叉第8／9話明本曲片尾。","resumeWhen":"詳細階段以本曲原逐曲表補錄音與發行品，角色對話CV不冒充實際歌唱。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei","title":"メリトクラシー","kind":"vocal","format":"unknown","credits":[{"name":"水上スイ","role":"vocals"},{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"},{"name":"渡辺拓也","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst","title":"メリトクラシー (Instrumental)","kind":"instrumental","format":"unknown"}],"releases":[{"id":"sasakoi-meritocracy-gnca-1683","title":"メリトクラシー","type":"album","artistDisplayName":"ローレライ（歌：水上スイ）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"メリトクラシー","position":1,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei"},{"title":"メリトクラシー (Instrumental)","position":8,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst"}],"catalogNumber":"GNCA-1683"},{"id":"sasakoi-meritocracy-gnca-1682","title":"メリトクラシー","type":"album","artistDisplayName":"ローレライ（歌：水上スイ）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"メリトクラシー","position":1,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei"},{"title":"メリトクラシー (Instrumental)","position":8,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst"}],"catalogNumber":"GNCA-1682"}]},{"type":"ED","sequence":3,"titleJa":"イタラズ","artistDisplayName":"ローレライ（歌：水上スイ）","id":"sasayaku-you-ni-koi-wo-utau-ed-3","songId":"sasayaku-you-ni-koi-wo-utau-ed-3-song","sources":[{"label":"動畫官方網站","url":"https://sasakoi-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://sasakoi-anime.com/music/album_lorelei.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/sasayakuyounikoiwoutau","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://tower.jp/item/6335633","label":"TOWER RECORDS｜メリトクラシー 正式日期與通常盤品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427","label":"駿河屋｜メリトクラシー 通常盤十四軌曲序","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://sasakoi-anime.com/","linkType":"official_landing_page","region":"JP"},{"platform":"TOWER RECORDS","label":"メリトクラシー 通常盤","url":"https://tower.jp/item/6335633","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-meritocracy-gnca-1683","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"動畫官方","label":"メリトクラシー 初回限定盤資料","url":"https://sasakoi-anime.com/music/album_lorelei.html","linkType":"official_landing_page","region":"JP","releaseId":"sasakoi-meritocracy-gnca-1682","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":[],"credits":[{"name":"水上スイ","role":"vocals"},{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"}],"titleRomaji":"Itarazu","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"],"verifiedAt":"2026-08-30","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-10-20","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3"},{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-meritocracy-gnca-1683","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://tower.jp/item/6335633","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-meritocracy-gnca-1682","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_lorelei.html","https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["basic_evidence","use_quarters","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈イタラズ〉：官方劇中歌album確認本曲與演唱名義，但未單憑整張收錄推出本曲TV用途。交叉逐話表列插曲，原ED類型需第一方逐曲證據；保留原ID與已知歌曲，季度暫空。正式曲表另有Acoustic Ver.不同編曲，原用途錄音未明，不套用標準album編曲。","resumeWhen":"原逐話片尾或官方明示本曲劇中演奏片段可讀時確認類型、話數與季度；再依實際錄音補編曲。第11／12話是延後至12月29日，非原春季全數用途。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei","title":"イタラズ","kind":"vocal","format":"unknown","credits":[{"name":"水上スイ","role":"vocals"},{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"},{"name":"渡辺拓也","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst","title":"イタラズ (Instrumental)","kind":"instrumental","format":"unknown"},{"id":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic","title":"イタラズ ～Acoustic Ver.～","kind":"vocal","format":"unknown","credits":[{"name":"水上スイ","role":"vocals"},{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"},{"name":"住谷翔平","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst","title":"イタラズ ～Acoustic Ver.～ (Instrumental)","kind":"instrumental","format":"unknown"}],"releases":[{"id":"sasakoi-meritocracy-gnca-1683","title":"メリトクラシー","type":"album","artistDisplayName":"ローレライ（歌：水上スイ）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"イタラズ","position":2,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei"},{"title":"イタラズ ～Acoustic Ver.～","position":6,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic"},{"title":"イタラズ (Instrumental)","position":9,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst"},{"title":"イタラズ ～Acoustic Ver.～ (Instrumental)","position":13,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst"}],"catalogNumber":"GNCA-1683"},{"id":"sasakoi-meritocracy-gnca-1682","title":"メリトクラシー","type":"album","artistDisplayName":"ローレライ（歌：水上スイ）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"イタラズ","position":2,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei"},{"title":"イタラズ ～Acoustic Ver.～","position":6,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic"},{"title":"イタラズ (Instrumental)","position":9,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst"},{"title":"イタラズ ～Acoustic Ver.～ (Instrumental)","position":13,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst"}],"catalogNumber":"GNCA-1682"}]},{"type":"IN","sequence":4,"titleJa":"屋上のメロディー","artistDisplayName":"朝凪依（歌：笹倉かな）","id":"sasayaku-you-ni-koi-wo-utau-ed-4","songId":"sasayaku-you-ni-koi-wo-utau-ed-4-song","sources":[{"label":"動畫官方網站","url":"https://sasakoi-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/sasayakuyounikoiwoutau","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6335629","label":"TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510111094.html","label":"Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1","label":"Neowing｜Sing a SonG 通常盤曲序逐項核對","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/news/index01030000.html","label":"動畫官方｜笹倉かな訪談具名本篇曲與演唱場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/story/01.html","label":"動畫官方｜第1話演出場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/onair/","label":"動畫官方｜原春季電視時段","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/%E6%81%B0%E5%A6%82%E7%B4%B0%E8%AA%9E%E8%88%AC%E7%9A%84%E6%88%80%E6%AD%8C","label":"中文逐話曲表｜第1話及第12話候選交叉","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://sasakoi-anime.com/","linkType":"official_landing_page","region":"JP"},{"platform":"TOWER RECORDS","label":"Sing a SonG 通常盤","url":"https://tower.jp/item/6335629","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1681","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Joshin","label":"Sing a SonG 初回限定盤","url":"https://joshinweb.jp/dp/4550510111094.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1680","verifiedAt":"2026-11-07","availability":"unknown"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"笹倉かな","role":"vocals"},{"name":"笹倉かな","role":"lyrics"},{"name":"笹倉かな","role":"composition"}],"titleRomaji":"Okujou no Melody","evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html"],"verifiedAt":"2026-10-20"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1681","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://tower.jp/item/6335629","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1680","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://joshinweb.jp/dp/4550510111094.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"sasayaku-you-ni-koi-wo-utau-ed-4","fields":["usage"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://sasakoi-anime.com/story/01.html","https://sasakoi-anime.com/onair/","https://www.mau2.com/anime/sasayakuyounikoiwoutau","https://zh.wikipedia.org/wiki/%E6%81%B0%E5%A6%82%E7%B4%B0%E8%AA%9E%E8%88%AC%E7%9A%84%E6%88%80%E6%AD%8C"],"verifiedAt":"2026-11-07"},{"target":"song","targetId":"sasayaku-you-ni-koi-wo-utau-ed-4-song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://www.mau2.com/anime/sasayakuyounikoiwoutau","https://zh.wikipedia.org/wiki/%E6%81%B0%E5%A6%82%E7%B4%B0%E8%AA%9E%E8%88%AC%E7%9A%84%E6%88%80%E6%AD%8C"],"verifiedAt":"2026-11-07"}],"followUp":[{"fields":["recording_format","use_quarters","platform_availability"],"note":"第1話屋頂演唱確定。第12話重用與當話錄音剪輯仍待直接確認。","resumeWhen":"可直接核讀第12話第一方逐曲署名，或發行方明列TV剪輯時再補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","usageLabel":"第1話朝凪依屋頂劇中演唱","recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album","title":"屋上のメロディー","kind":"vocal","format":"unknown","credits":[{"name":"笹倉かな","role":"vocals"},{"name":"笹倉かな","role":"lyrics"},{"name":"笹倉かな","role":"composition"},{"name":"住谷翔平","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst","title":"屋上のメロディー (Instrumental)","kind":"instrumental","format":"unknown"}],"releases":[{"id":"sasakoi-sing-a-song-gnca-1681","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"屋上のメロディー","position":4,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album"},{"title":"屋上のメロディー (Instrumental)","position":13,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst"}],"catalogNumber":"GNCA-1681"},{"id":"sasakoi-sing-a-song-gnca-1680","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"屋上のメロディー","position":4,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album"},{"title":"屋上のメロディー (Instrumental)","position":13,"recordingId":"sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst"}],"catalogNumber":"GNCA-1680"}]},
-    {"sources":[{"url":"https://sasakoi-anime.com/news/index01030000.html","label":"動畫官方｜笹倉かな訪談具名本篇曲與演唱場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/story/01.html","label":"動畫官方｜第1話演出場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/onair/","label":"動畫官方｜原春季電視時段","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/sasayakuyounikoiwoutau","label":"まうまう☆｜原版逐話曲名與用途交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6335629","label":"TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510111094.html","label":"Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1","label":"Neowing｜Sing a SonG 通常盤曲序逐項核對","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","targetId":"sasayaku-you-ni-koi-wo-utau-in-5-song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://www.mau2.com/anime/sasayakuyounikoiwoutau","https://sasakoi-anime.com/music/album_ssgirls.html"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"sasayaku-you-ni-koi-wo-utau-in-5","fields":["usage"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://sasakoi-anime.com/story/01.html","https://sasakoi-anime.com/onair/","https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-11-07"},{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1681","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://tower.jp/item/6335629","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1680","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://joshinweb.jp/dp/4550510111094.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"}],"releases":[{"id":"sasakoi-sing-a-song-gnca-1681","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"Humming Love","position":1,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album"},{"title":"Humming Love (Instrumental)","position":10,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst"}],"catalogNumber":"GNCA-1681"},{"id":"sasakoi-sing-a-song-gnca-1680","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"Humming Love","position":1,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album"},{"title":"Humming Love (Instrumental)","position":10,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst"}],"catalogNumber":"GNCA-1680"}],"recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album","title":"Humming Love","kind":"vocal","format":"unknown","credits":[{"name":"笹倉かな","role":"vocals"},{"name":"藤林聖子","role":"lyrics"},{"name":"山口たこ","role":"composition"},{"name":"黒須克彦","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst","title":"Humming Love (Instrumental)","kind":"instrumental","format":"unknown"}],"links":[{"platform":"TOWER RECORDS","label":"Sing a SonG 通常盤","url":"https://tower.jp/item/6335629","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1681","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Joshin","label":"Sing a SonG 初回限定盤","url":"https://joshinweb.jp/dp/4550510111094.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1680","verifiedAt":"2026-11-07","availability":"unknown"}],"id":"sasayaku-you-ni-koi-wo-utau-in-5","songId":"sasayaku-you-ni-koi-wo-utau-in-5-song","type":"IN","sourceMode":"explicit","sequence":5,"titleJa":"Humming Love","artistDisplayName":"SSGIRLS（歌：笹倉かな）","usageLabel":"第1話劇中歌","seasonIds":["2024-spring"],"credits":[{"name":"笹倉かな","role":"vocals"},{"name":"藤林聖子","role":"lyrics"},{"name":"山口たこ","role":"composition"},{"name":"黒須克彦","role":"arrangement"}],"lastVerifiedAt":"2026-11-07"},
-    {"sources":[{"url":"https://sasakoi-anime.com/news/index01030000.html","label":"動畫官方｜笹倉かな訪談具名本篇曲與演唱場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/story/01.html","label":"動畫官方｜第1話演出場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/onair/","label":"動畫官方｜原春季電視時段","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/sasayakuyounikoiwoutau","label":"まうまう☆｜原版逐話曲名與用途交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6335629","label":"TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510111094.html","label":"Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1","label":"Neowing｜Sing a SonG 通常盤曲序逐項核對","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","targetId":"sasayaku-you-ni-koi-wo-utau-in-6-song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://www.mau2.com/anime/sasayakuyounikoiwoutau","https://sasakoi-anime.com/music/album_ssgirls.html"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"sasayaku-you-ni-koi-wo-utau-in-6","fields":["usage"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://sasakoi-anime.com/story/01.html","https://sasakoi-anime.com/onair/","https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-11-07"},{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1681","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://tower.jp/item/6335629","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1680","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://joshinweb.jp/dp/4550510111094.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"}],"releases":[{"id":"sasakoi-sing-a-song-gnca-1681","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"オレンジに染まった大空","position":5,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album"},{"title":"オレンジに染まった大空 (Instrumental)","position":14,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst"}],"catalogNumber":"GNCA-1681"},{"id":"sasakoi-sing-a-song-gnca-1680","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"オレンジに染まった大空","position":5,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album"},{"title":"オレンジに染まった大空 (Instrumental)","position":14,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst"}],"catalogNumber":"GNCA-1680"}],"recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album","title":"オレンジに染まった大空","kind":"vocal","format":"unknown","credits":[{"name":"笹倉かな","role":"vocals"},{"name":"笹倉かな","role":"lyrics"},{"name":"黒須克彦","role":"composition"},{"name":"住谷翔平","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst","title":"オレンジに染まった大空 (Instrumental)","kind":"instrumental","format":"unknown"}],"links":[{"platform":"TOWER RECORDS","label":"Sing a SonG 通常盤","url":"https://tower.jp/item/6335629","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1681","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Joshin","label":"Sing a SonG 初回限定盤","url":"https://joshinweb.jp/dp/4550510111094.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1680","verifiedAt":"2026-11-07","availability":"unknown"}],"id":"sasayaku-you-ni-koi-wo-utau-in-6","songId":"sasayaku-you-ni-koi-wo-utau-in-6-song","type":"IN","sourceMode":"explicit","sequence":6,"titleJa":"オレンジに染まった大空","artistDisplayName":"朝凪依（歌：笹倉かな）","usageLabel":"第1話劇中歌","seasonIds":["2024-spring"],"credits":[{"name":"笹倉かな","role":"vocals"},{"name":"笹倉かな","role":"lyrics"},{"name":"黒須克彦","role":"composition"},{"name":"住谷翔平","role":"arrangement"}],"lastVerifiedAt":"2026-11-07"},
-    {"sources":[{"url":"https://sasakoi-anime.com/news/index01030000.html","label":"動畫官方｜笹倉かな訪談具名本篇曲與演唱場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/story/06.html","label":"動畫官方｜第6話演出場景","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/onair/","label":"動畫官方｜原春季電視時段","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/sasayakuyounikoiwoutau","label":"まうまう☆｜原版逐話曲名與用途交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://tower.jp/item/6335629","label":"TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://joshinweb.jp/dp/4550510111094.html","label":"Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1","label":"Neowing｜Sing a SonG 通常盤曲序逐項核對","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"}],"evidence":[{"target":"song","targetId":"sasayaku-you-ni-koi-wo-utau-in-7-song","fields":["title","artist"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://www.mau2.com/anime/sasayakuyounikoiwoutau","https://sasakoi-anime.com/music/album_ssgirls.html"],"verifiedAt":"2026-11-07"},{"target":"anime_use","targetId":"sasayaku-you-ni-koi-wo-utau-in-7","fields":["usage"],"sourceUrls":["https://sasakoi-anime.com/news/index01030000.html","https://sasakoi-anime.com/story/06.html","https://sasakoi-anime.com/onair/","https://www.mau2.com/anime/sasayakuyounikoiwoutau"],"verifiedAt":"2026-11-07"},{"target":"credits","fields":["credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album","fields":["title","kind","credits"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"recording","targetId":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst","fields":["title","kind"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1681","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://tower.jp/item/6335629","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"},{"target":"release","targetId":"sasakoi-sing-a-song-gnca-1680","fields":["title","date","edition","tracklist","catalog_number"],"sourceUrls":["https://sasakoi-anime.com/music/album_ssgirls.html","https://joshinweb.jp/dp/4550510111094.html","https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"],"verifiedAt":"2026-11-07"}],"releases":[{"id":"sasakoi-sing-a-song-gnca-1681","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"通常盤 CD","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"Sunny Spot","position":7,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album"},{"title":"Sunny Spot (Instrumental)","position":16,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst"}],"catalogNumber":"GNCA-1681"},{"id":"sasakoi-sing-a-song-gnca-1680","title":"Sing a SonG","type":"album","artistDisplayName":"SSGIRLS（歌：笹倉かな）","date":{"value":"2024-07-10","precision":"day"},"edition":"初回限定盤 CD＋Blu-ray","label":"NBCユニバーサル・エンターテイメントジャパン","region":"JP","tracks":[{"title":"Sunny Spot","position":7,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album"},{"title":"Sunny Spot (Instrumental)","position":16,"recordingId":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst"}],"catalogNumber":"GNCA-1680"}],"recordings":[{"id":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album","title":"Sunny Spot","kind":"vocal","format":"unknown","credits":[{"name":"笹倉かな","role":"vocals"},{"name":"喜介","role":"lyrics"},{"name":"黒須克彦","role":"composition"},{"name":"黒須克彦","role":"arrangement"}]},{"id":"sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst","title":"Sunny Spot (Instrumental)","kind":"instrumental","format":"unknown"}],"links":[{"platform":"TOWER RECORDS","label":"Sing a SonG 通常盤","url":"https://tower.jp/item/6335629","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1681","verifiedAt":"2026-11-07","availability":"unknown"},{"platform":"Joshin","label":"Sing a SonG 初回限定盤","url":"https://joshinweb.jp/dp/4550510111094.html","linkType":"physical_purchase","region":"JP","releaseId":"sasakoi-sing-a-song-gnca-1680","verifiedAt":"2026-11-07","availability":"unknown"}],"id":"sasayaku-you-ni-koi-wo-utau-in-7","songId":"sasayaku-you-ni-koi-wo-utau-in-7-song","type":"IN","sourceMode":"explicit","sequence":7,"titleJa":"Sunny Spot","artistDisplayName":"SSGIRLS（歌：笹倉かな）","usageLabel":"第6話劇中歌","seasonIds":["2024-spring"],"credits":[{"name":"笹倉かな","role":"vocals"},{"name":"喜介","role":"lyrics"},{"name":"黒須克彦","role":"composition"},{"name":"黒須克彦","role":"arrangement"}],"lastVerifiedAt":"2026-11-07"}
-  ],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://sasakoi-anime.com/music/oped.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://sasakoi-anime.com/music/album_lorelei.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}]},
+  {"anilistId":160181,"id":"curated-160181","slug":"sasayaku-you-ni-koi-wo-utau","seasonIds":["2024-spring","2024-fall"],"startDate":"2024-04-14","titleJa":"ささやくように恋を唄う","titleZhHant":"恰如細語般的戀歌","titleRomaji":"Sasayaku You ni Koi wo Utau","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx160181-EGC0Scngy5In.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/160181-dGYigyjYZhBn.jpg","editorialWeekday":7,"broadcastLabel":"原期TV2024-04-14；沿用已核季度曆日，精確初回時段待原期正式公告","status":"finished","officialSiteUrl":"https://sasakoi-anime.com/","anilistUrl":"https://anilist.co/anime/160181","imageSourceUrl":"https://anilist.co/anime/160181","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/10403","https://bgm.tv/subject/415166"],"animeThemesUrl":"https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau","themes":[
+  {
+    "type": "OP",
+    "sequence": 1,
+    "titleJa": "Follow your arrows",
+    "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+    "id": "sasayaku-you-ni-koi-wo-utau-op-1",
+    "songId": "sasayaku-you-ni-koi-wo-utau-op-1-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/oped.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/news/index01370000.html",
+        "label": "第一方本期歌曲與用途補充",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510105338.html",
+        "label": "Joshin｜GNCA-0710 曲序與雙主打實體單曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_ssgirls.html",
+        "label": "動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://tower.jp/item/6335629",
+        "label": "TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "label": "Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1",
+        "label": "Neowing｜Sing a SonG 通常盤曲序逐項核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/news/index00810000.html",
+        "label": "動畫官方｜Follow your arrows 藝人 MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=T2J1Fr_KPSA",
+        "label": "笹倉かな官方頻道｜Follow your arrows MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Follow your arrows／ギフティ CD",
+        "url": "https://joshinweb.jp/dp/4550510105338.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-oped-gnca-0710",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "TOWER RECORDS",
+        "label": "Sing a SonG 通常盤",
+        "url": "https://tower.jp/item/6335629",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1681",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Sing a SonG 初回限定盤",
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1680",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2024-spring",
+      "2024-fall"
+    ],
+    "credits": [
+      {
+        "name": "笹倉かな",
+        "role": "vocals"
+      },
+      {
+        "name": "藤林聖子",
+        "role": "lyrics"
+      },
+      {
+        "name": "黒須克彦",
+        "role": "composition"
+      },
+      {
+        "name": "黒須克彦",
+        "role": "arrangement"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"
+        ],
+        "verifiedAt": "2026-08-30",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"
+        ],
+        "verifiedAt": "2026-08-30",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html"
+        ],
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1-cd-vocal",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html",
+          "https://joshinweb.jp/dp/4550510105338.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-op-1-cd-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html",
+          "https://joshinweb.jp/dp/4550510105338.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-oped-gnca-0710",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html",
+          "https://joshinweb.jp/dp/4550510105338.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1681",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://tower.jp/item/6335629",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1680",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://joshinweb.jp/dp/4550510111094.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "video",
+        "targetId": "T2J1Fr_KPSA",
+        "fields": [
+          "title",
+          "type",
+          "url"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index00810000.html",
+          "https://www.youtube.com/watch?v=T2J1Fr_KPSA"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "official_video",
+          "releases",
+          "platform_links",
+          "platform_availability"
+        ],
+        "note": "〈Follow your arrows〉：原OP頁明SSGIRLS實際歌唱笹倉かな及本曲詞曲編；官方延後公告第11／12話12月28日25:45起（曆日12月29日），交叉第11話明同曲OP，保留春並補秋。交叉第1話另列同曲作片尾，尚未新增該未明第一方用途。",
+        "resumeWhen": "第一方第1話片尾或特殊用途公告可讀時再核是否新增同曲ED用途；詳細階段補角色對話CV與歌唱者、錄音及收錄，不以專輯發行日分季。",
+        "checkedAt": "2026-10-20"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07",
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-op-1-cd-vocal",
+        "title": "Follow your arrows",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-op-1-cd-inst",
+        "title": "Follow your arrows ＜instrumental＞",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-oped-gnca-0710",
+        "title": "Follow your arrows／ギフティ",
+        "type": "single",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）／木野ひまり（CV：嶋野花）",
+        "date": {
+          "value": "2024-04-24",
+          "precision": "day"
+        },
+        "edition": "雙主打 CD 單曲",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Follow your arrows",
+            "position": 1,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-op-1-cd-vocal"
+          },
+          {
+            "title": "Follow your arrows ＜instrumental＞",
+            "position": 3,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-op-1-cd-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-0710"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1681",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Follow your arrows",
+            "position": 2
+          },
+          {
+            "title": "Follow your arrows (Instrumental)",
+            "position": 11
+          }
+        ],
+        "catalogNumber": "GNCA-1681"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1680",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Follow your arrows",
+            "position": 2
+          },
+          {
+            "title": "Follow your arrows (Instrumental)",
+            "position": 11
+          }
+        ],
+        "catalogNumber": "GNCA-1680"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 1,
+    "titleJa": "ギフティ",
+    "artistDisplayName": "木野ひまり（CV：嶋野花）",
+    "id": "sasayaku-you-ni-koi-wo-utau-ed-1",
+    "songId": "sasayaku-you-ni-koi-wo-utau-ed-1-song",
+    "sources": [
+      {
+        "label": "NBCUniversal Anime/Music 官方影片",
+        "url": "https://www.youtube.com/watch?v=1fpyQj93vtk",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "label": "動畫官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/oped.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510105338.html",
+        "label": "Joshin｜GNCA-0710 曲序與雙主打實體單曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_ssgirls.html",
+        "label": "動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://tower.jp/item/6335629",
+        "label": "TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "label": "Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1",
+        "label": "Neowing｜Sing a SonG 通常盤曲序逐項核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Follow your arrows／ギフティ CD",
+        "url": "https://joshinweb.jp/dp/4550510105338.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-oped-gnca-0710",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "TOWER RECORDS",
+        "label": "Sing a SonG 通常盤",
+        "url": "https://tower.jp/item/6335629",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1681",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Sing a SonG 初回限定盤",
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1680",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2024-spring"
+    ],
+    "credits": [
+      {
+        "name": "木野ひまり（CV：嶋野花）",
+        "role": "vocals"
+      },
+      {
+        "name": "渡辺翔",
+        "role": "lyrics"
+      },
+      {
+        "name": "渡辺翔",
+        "role": "composition"
+      },
+      {
+        "name": "渡辺拓也",
+        "role": "arrangement"
+      }
+    ],
+    "titleRomaji": "Gifty",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"
+        ],
+        "verifiedAt": "2026-08-30",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"
+        ],
+        "verifiedAt": "2026-08-30",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html"
+        ],
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1-cd-vocal",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html",
+          "https://joshinweb.jp/dp/4550510105338.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1-cd-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html",
+          "https://joshinweb.jp/dp/4550510105338.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-oped-gnca-0710",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/oped.html",
+          "https://joshinweb.jp/dp/4550510105338.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1681",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://tower.jp/item/6335629",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1680",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://joshinweb.jp/dp/4550510111094.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "video_metadata",
+          "releases",
+          "platform_links",
+          "platform_availability"
+        ],
+        "note": "〈ギフティ〉：原OP／ED頁明木野ひまりCV及渡辺翔詞曲、渡辺拓也編；SSGIRLS版另有名義，未合併音源。",
+        "resumeWhen": "詳細階段區分原ED與SSGIRLS演唱版，重用正式曲表補音源、收錄與平台。",
+        "checkedAt": "2026-10-20"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07",
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-1-cd-vocal",
+        "title": "ギフティ",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-1-cd-inst",
+        "title": "ギフティ ＜instrumental＞",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls",
+        "title": "ギフティ ～SSGIRLS Ver.～",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "笹倉かな",
+            "role": "vocals"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "lyrics"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "composition"
+          },
+          {
+            "name": "渡辺拓也",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst",
+        "title": "ギフティ ～SSGIRLS Ver.～ (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-oped-gnca-0710",
+        "title": "Follow your arrows／ギフティ",
+        "type": "single",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）／木野ひまり（CV：嶋野花）",
+        "date": {
+          "value": "2024-04-24",
+          "precision": "day"
+        },
+        "edition": "雙主打 CD 單曲",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギフティ",
+            "position": 2,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-1-cd-vocal"
+          },
+          {
+            "title": "ギフティ ＜instrumental＞",
+            "position": 4,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-1-cd-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-0710"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1681",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギフティ ～SSGIRLS Ver.～",
+            "position": 3,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls"
+          },
+          {
+            "title": "ギフティ ～SSGIRLS Ver.～ (Instrumental)",
+            "position": 12,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1681"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1680",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギフティ ～SSGIRLS Ver.～",
+            "position": 3,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls"
+          },
+          {
+            "title": "ギフティ ～SSGIRLS Ver.～ (Instrumental)",
+            "position": 12,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-1-ssgirls-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1680"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 2,
+    "titleJa": "メリトクラシー",
+    "artistDisplayName": "ローレライ（歌：水上スイ）",
+    "id": "sasayaku-you-ni-koi-wo-utau-ed-2",
+    "songId": "sasayaku-you-ni-koi-wo-utau-ed-2-song",
+    "sources": [
+      {
+        "label": "NBCUniversal Anime/Music 官方影片",
+        "url": "https://www.youtube.com/watch?v=NPs3HByxigA",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "label": "動畫官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_lorelei.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "url": "https://tower.jp/item/6335633",
+        "label": "TOWER RECORDS｜メリトクラシー 正式日期與通常盤品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427",
+        "label": "駿河屋｜メリトクラシー 通常盤十四軌曲序",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "TOWER RECORDS",
+        "label": "メリトクラシー 通常盤",
+        "url": "https://tower.jp/item/6335633",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-meritocracy-gnca-1683",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "動畫官方",
+        "label": "メリトクラシー 初回限定盤資料",
+        "url": "https://sasakoi-anime.com/music/album_lorelei.html",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "releaseId": "sasakoi-meritocracy-gnca-1682",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2024-spring"
+    ],
+    "credits": [
+      {
+        "name": "水上スイ",
+        "role": "vocals"
+      },
+      {
+        "name": "渡辺翔",
+        "role": "lyrics"
+      },
+      {
+        "name": "渡辺翔",
+        "role": "composition"
+      },
+      {
+        "name": "渡辺拓也",
+        "role": "arrangement"
+      }
+    ],
+    "titleRomaji": "Meritocracy",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=NPs3HByxigA"
+        ],
+        "verifiedAt": "2026-08-30",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"
+        ],
+        "verifiedAt": "2026-08-30",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau"
+        ],
+        "verifiedAt": "2026-08-30",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau"
+        ],
+        "verifiedAt": "2026-10-20",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-meritocracy-gnca-1683",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://tower.jp/item/6335633",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-meritocracy-gnca-1682",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "video_metadata",
+          "releases",
+          "platform_links",
+          "platform_availability"
+        ],
+        "note": "〈メリトクラシー〉：原正式album明ローレライ／水上スイ、本曲詞曲編；ED用途沿用已核官方NC標題及原2026-08-30日期，交叉第8／9話明本曲片尾。",
+        "resumeWhen": "詳細階段以本曲原逐曲表補錄音與發行品，角色對話CV不冒充實際歌唱。",
+        "checkedAt": "2026-10-20"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07",
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei",
+        "title": "メリトクラシー",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "水上スイ",
+            "role": "vocals"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "lyrics"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "composition"
+          },
+          {
+            "name": "渡辺拓也",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst",
+        "title": "メリトクラシー (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-meritocracy-gnca-1683",
+        "title": "メリトクラシー",
+        "type": "album",
+        "artistDisplayName": "ローレライ（歌：水上スイ）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "メリトクラシー",
+            "position": 1,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei"
+          },
+          {
+            "title": "メリトクラシー (Instrumental)",
+            "position": 8,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1683"
+      },
+      {
+        "id": "sasakoi-meritocracy-gnca-1682",
+        "title": "メリトクラシー",
+        "type": "album",
+        "artistDisplayName": "ローレライ（歌：水上スイ）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "メリトクラシー",
+            "position": 1,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei"
+          },
+          {
+            "title": "メリトクラシー (Instrumental)",
+            "position": 8,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-2-lorelei-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1682"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 3,
+    "titleJa": "イタラズ",
+    "artistDisplayName": "ローレライ（歌：水上スイ）",
+    "id": "sasayaku-you-ni-koi-wo-utau-ed-3",
+    "songId": "sasayaku-you-ni-koi-wo-utau-ed-3-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_lorelei.html",
+        "label": "動畫官網｜GNCA-1682／1683，2024-07-10，曲 2 正曲及曲 6 Acoustic 的分別和伴奏範圍",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "url": "https://tower.jp/item/6335633",
+        "label": "TOWER RECORDS｜メリトクラシー 正式日期與通常盤品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427",
+        "label": "駿河屋｜メリトクラシー 通常盤十四軌曲序",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/news/index00210000.html",
+        "label": "動畫官網｜日本製作、橫濱動畫實驗室與 Cloud Hearts",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.sasakoi-anime.com/news/index01370000.html",
+        "label": "製作委員會｜第 11、12 話延期及 2024-12-28 25:45 テレビ朝日系首播",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.bs-asahi.co.jp/sasakoi-anime/lineup/",
+        "label": "BS 朝日｜第 11、12 話播出節目表",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sasakoi-anime.com/news/index01450000.html",
+        "label": "動畫官網第 11 話訪談｜文化祭中ローレライ演奏，里宮百々花為貝斯",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sasakoi-anime.com/?lang=ja",
+        "label": "動畫官網角色介紹｜泉志帆吉他／主唱、里宮百々花貝斯、天沢始鼓手",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sasakoi-anime.com/news/index00740000.html",
+        "label": "動畫官網 AR 第 22 行｜將イタラズ配對ローレライ三人志帆、百々花、始",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sasakoi-anime.com/news/index00150000.html",
+        "label": "動畫官網｜水上スイ為泉志帆歌唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/7020/time",
+        "label": "しょぼいカレンダー｜テレビ朝日逐話及總集篇安排，將第 11 話イタラズ列 ED3",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau?cast=cv",
+        "label": "Mau2 テーマ曲｜第 11 話イタラズ列插曲、片尾欄記無曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/7020",
+        "label": "しょぼいカレンダー｜第 11 話歌名及片尾分類",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506548",
+        "label": "Apple Music｜香港｜イタラズ",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506548",
+        "label": "Apple Music｜日本｜イタラズ",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506652",
+        "label": "Apple Music｜香港｜イタラズ (Instrumental)",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506652",
+        "label": "Apple Music｜日本｜イタラズ (Instrumental)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506644",
+        "label": "Apple Music｜香港｜イタラズ ～Acoustic Ver.～",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506644",
+        "label": "Apple Music｜日本｜イタラズ ～Acoustic Ver.～",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506656",
+        "label": "Apple Music｜香港｜イタラズ ～Acoustic Ver.～ (Instrumental)",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506656",
+        "label": "Apple Music｜日本｜イタラズ ～Acoustic Ver.～ (Instrumental)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "TOWER RECORDS",
+        "label": "メリトクラシー 通常盤",
+        "url": "https://tower.jp/item/6335633",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-meritocracy-gnca-1683",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "動畫官方",
+        "label": "メリトクラシー 初回限定盤資料",
+        "url": "https://sasakoi-anime.com/music/album_lorelei.html",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "releaseId": "sasakoi-meritocracy-gnca-1682",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506548",
+        "platform": "Apple Music",
+        "label": "香港｜イタラズ",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506548",
+        "platform": "Apple Music",
+        "label": "日本｜イタラズ",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506652",
+        "platform": "Apple Music",
+        "label": "香港｜イタラズ (Instrumental)",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506652",
+        "platform": "Apple Music",
+        "label": "日本｜イタラズ (Instrumental)",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506644",
+        "platform": "Apple Music",
+        "label": "香港｜イタラズ ～Acoustic Ver.～",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506644",
+        "platform": "Apple Music",
+        "label": "日本｜イタラズ ～Acoustic Ver.～",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1811506656",
+        "platform": "Apple Music",
+        "label": "香港｜イタラズ ～Acoustic Ver.～ (Instrumental)",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1811506656",
+        "platform": "Apple Music",
+        "label": "日本｜イタラズ ～Acoustic Ver.～ (Instrumental)",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2024-fall"
+    ],
+    "credits": [
+      {
+        "name": "水上スイ",
+        "role": "vocals"
+      },
+      {
+        "name": "渡辺翔",
+        "role": "lyrics"
+      },
+      {
+        "name": "渡辺翔",
+        "role": "composition"
+      }
+    ],
+    "titleRomaji": "Itarazu",
+    "evidence": [
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-meritocracy-gnca-1683",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://tower.jp/item/6335633",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-meritocracy-gnca-1682",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://www.suruga-ya.jp/product/detail/120158473?tenpo_cd=400427"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index00210000.html",
+          "https://www.sasakoi-anime.com/news/index01370000.html",
+          "https://www.bs-asahi.co.jp/sasakoi-anime/lineup/",
+          "https://sasakoi-anime.com/news/index01450000.html",
+          "https://sasakoi-anime.com/?lang=ja",
+          "https://sasakoi-anime.com/news/index00740000.html",
+          "https://sasakoi-anime.com/news/index00150000.html",
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://cal.syoboi.jp/tid/7020/time",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau?cast=cv",
+          "https://cal.syoboi.jp/tid/7020"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index00210000.html",
+          "https://www.sasakoi-anime.com/news/index01370000.html",
+          "https://www.bs-asahi.co.jp/sasakoi-anime/lineup/",
+          "https://sasakoi-anime.com/news/index01450000.html",
+          "https://sasakoi-anime.com/?lang=ja",
+          "https://sasakoi-anime.com/news/index00740000.html",
+          "https://sasakoi-anime.com/news/index00150000.html",
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://cal.syoboi.jp/tid/7020/time",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau?cast=cv",
+          "https://cal.syoboi.jp/tid/7020"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index00210000.html",
+          "https://www.sasakoi-anime.com/news/index01370000.html",
+          "https://www.bs-asahi.co.jp/sasakoi-anime/lineup/",
+          "https://sasakoi-anime.com/news/index01450000.html",
+          "https://sasakoi-anime.com/?lang=ja",
+          "https://sasakoi-anime.com/news/index00740000.html",
+          "https://sasakoi-anime.com/news/index00150000.html",
+          "https://sasakoi-anime.com/music/album_lorelei.html",
+          "https://cal.syoboi.jp/tid/7020/time",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau?cast=cv",
+          "https://cal.syoboi.jp/tid/7020"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasakoi-meritocracy-gnca-1683"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_lorelei.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sasakoi-meritocracy-gnca-1682"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1811506548"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1811506548"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1811506548"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1811506548"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1811506652"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1811506652"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1811506652"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1811506652"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1811506644"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1811506644"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1811506644"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1811506644"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1811506656"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1811506656"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1811506656"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1811506656"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability",
+          "official_video",
+          "arrangement"
+        ],
+        "note": "第 11 話官方訪談確認劇中演奏，分話表對片尾或插曲的分類不一致，待原播掛字確認。專輯第 2、6 軌分別由渡辺拓也及住谷翔平編曲，第 9、13 軌為各自伴奏。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei",
+        "title": "イタラズ",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "水上スイ",
+            "role": "vocals"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "lyrics"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "composition"
+          },
+          {
+            "name": "渡辺拓也",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst",
+        "title": "イタラズ (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic",
+        "title": "イタラズ ～Acoustic Ver.～",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "水上スイ",
+            "role": "vocals"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "lyrics"
+          },
+          {
+            "name": "渡辺翔",
+            "role": "composition"
+          },
+          {
+            "name": "住谷翔平",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst",
+        "title": "イタラズ ～Acoustic Ver.～ (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-meritocracy-gnca-1683",
+        "title": "メリトクラシー",
+        "type": "album",
+        "artistDisplayName": "ローレライ（歌：水上スイ）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "イタラズ",
+            "position": 2,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei"
+          },
+          {
+            "title": "イタラズ ～Acoustic Ver.～",
+            "position": 6,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic"
+          },
+          {
+            "title": "イタラズ (Instrumental)",
+            "position": 9,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst"
+          },
+          {
+            "title": "イタラズ ～Acoustic Ver.～ (Instrumental)",
+            "position": 13,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1683"
+      },
+      {
+        "id": "sasakoi-meritocracy-gnca-1682",
+        "title": "メリトクラシー",
+        "type": "album",
+        "artistDisplayName": "ローレライ（歌：水上スイ）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "イタラズ",
+            "position": 2,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei"
+          },
+          {
+            "title": "イタラズ ～Acoustic Ver.～",
+            "position": 6,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic"
+          },
+          {
+            "title": "イタラズ (Instrumental)",
+            "position": 9,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-lorelei-inst"
+          },
+          {
+            "title": "イタラズ ～Acoustic Ver.～ (Instrumental)",
+            "position": 13,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-3-acoustic-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1682"
+      }
+    ],
+    "usageLabel": "第 11 話「対峙と、かけ違い。」使用ローレライ（水上スイ為泉志帆歌唱）的イタラズ。テレビ朝日系 2024-12-28 25:45 與第 12 話連播，實際曆日為 12 月 29 日。"
+  },
+  {
+    "type": "IN",
+    "sequence": 4,
+    "titleJa": "屋上のメロディー",
+    "artistDisplayName": "朝凪依（歌：笹倉かな）",
+    "id": "sasayaku-you-ni-koi-wo-utau-ed-4",
+    "songId": "sasayaku-you-ni-koi-wo-utau-ed-4-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/sasayaku_you_ni_koi_wo_utau",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-08-30"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_ssgirls.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://tower.jp/item/6335629",
+        "label": "TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "label": "Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1",
+        "label": "Neowing｜Sing a SonG 通常盤曲序逐項核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/news/index01030000.html",
+        "label": "動畫官方｜笹倉かな訪談具名本篇曲與演唱場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/story/01.html",
+        "label": "動畫官方｜第1話演出場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/onair/",
+        "label": "動畫官方｜原春季電視時段",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E6%81%B0%E5%A6%82%E7%B4%B0%E8%AA%9E%E8%88%AC%E7%9A%84%E6%88%80%E6%AD%8C",
+        "label": "中文逐話曲表｜第1話及第12話候選交叉",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://sasakoi-anime.com/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "TOWER RECORDS",
+        "label": "Sing a SonG 通常盤",
+        "url": "https://tower.jp/item/6335629",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1681",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Sing a SonG 初回限定盤",
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1680",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2024-spring"
+    ],
+    "credits": [
+      {
+        "name": "笹倉かな",
+        "role": "vocals"
+      },
+      {
+        "name": "笹倉かな",
+        "role": "lyrics"
+      },
+      {
+        "name": "笹倉かな",
+        "role": "composition"
+      }
+    ],
+    "titleRomaji": "Okujou no Melody",
+    "evidence": [
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html"
+        ],
+        "verifiedAt": "2026-10-20"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1681",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://tower.jp/item/6335629",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1680",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://joshinweb.jp/dp/4550510111094.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "anime_use",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-4",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://sasakoi-anime.com/story/01.html",
+          "https://sasakoi-anime.com/onair/",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+          "https://zh.wikipedia.org/wiki/%E6%81%B0%E5%A6%82%E7%B4%B0%E8%AA%9E%E8%88%AC%E7%9A%84%E6%88%80%E6%AD%8C"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "song",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-ed-4-song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+          "https://zh.wikipedia.org/wiki/%E6%81%B0%E5%A6%82%E7%B4%B0%E8%AA%9E%E8%88%AC%E7%9A%84%E6%88%80%E6%AD%8C"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "use_quarters",
+          "platform_availability"
+        ],
+        "note": "第1話屋頂演唱確定。第12話重用與當話錄音剪輯仍待直接確認。",
+        "resumeWhen": "可直接核讀第12話第一方逐曲署名，或發行方明列TV剪輯時再補。",
+        "checkedAt": "2026-11-07"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07",
+    "usageLabel": "第1話朝凪依屋頂劇中演唱",
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album",
+        "title": "屋上のメロディー",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "笹倉かな",
+            "role": "vocals"
+          },
+          {
+            "name": "笹倉かな",
+            "role": "lyrics"
+          },
+          {
+            "name": "笹倉かな",
+            "role": "composition"
+          },
+          {
+            "name": "住谷翔平",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst",
+        "title": "屋上のメロディー (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-sing-a-song-gnca-1681",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "屋上のメロディー",
+            "position": 4,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album"
+          },
+          {
+            "title": "屋上のメロディー (Instrumental)",
+            "position": 13,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1681"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1680",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "屋上のメロディー",
+            "position": 4,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album"
+          },
+          {
+            "title": "屋上のメロディー (Instrumental)",
+            "position": 13,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-ed-4-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1680"
+      }
+    ]
+  },
+  {
+    "sources": [
+      {
+        "url": "https://sasakoi-anime.com/news/index01030000.html",
+        "label": "動畫官方｜笹倉かな訪談具名本篇曲與演唱場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/story/01.html",
+        "label": "動畫官方｜第1話演出場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/onair/",
+        "label": "動畫官方｜原春季電視時段",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+        "label": "まうまう☆｜原版逐話曲名與用途交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_ssgirls.html",
+        "label": "動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://tower.jp/item/6335629",
+        "label": "TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "label": "Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1",
+        "label": "Neowing｜Sing a SonG 通常盤曲序逐項核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-5-song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+          "https://sasakoi-anime.com/music/album_ssgirls.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "anime_use",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-5",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://sasakoi-anime.com/story/01.html",
+          "https://sasakoi-anime.com/onair/",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1681",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://tower.jp/item/6335629",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1680",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://joshinweb.jp/dp/4550510111094.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-sing-a-song-gnca-1681",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Humming Love",
+            "position": 1,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album"
+          },
+          {
+            "title": "Humming Love (Instrumental)",
+            "position": 10,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1681"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1680",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Humming Love",
+            "position": 1,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album"
+          },
+          {
+            "title": "Humming Love (Instrumental)",
+            "position": 10,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1680"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album",
+        "title": "Humming Love",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "笹倉かな",
+            "role": "vocals"
+          },
+          {
+            "name": "藤林聖子",
+            "role": "lyrics"
+          },
+          {
+            "name": "山口たこ",
+            "role": "composition"
+          },
+          {
+            "name": "黒須克彦",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-in-5-ssgirls-album-inst",
+        "title": "Humming Love (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "platform": "TOWER RECORDS",
+        "label": "Sing a SonG 通常盤",
+        "url": "https://tower.jp/item/6335629",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1681",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Sing a SonG 初回限定盤",
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1680",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      }
+    ],
+    "id": "sasayaku-you-ni-koi-wo-utau-in-5",
+    "songId": "sasayaku-you-ni-koi-wo-utau-in-5-song",
+    "type": "IN",
+    "sourceMode": "explicit",
+    "sequence": 5,
+    "titleJa": "Humming Love",
+    "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+    "usageLabel": "第1話劇中歌",
+    "seasonIds": [
+      "2024-spring"
+    ],
+    "credits": [
+      {
+        "name": "笹倉かな",
+        "role": "vocals"
+      },
+      {
+        "name": "藤林聖子",
+        "role": "lyrics"
+      },
+      {
+        "name": "山口たこ",
+        "role": "composition"
+      },
+      {
+        "name": "黒須克彦",
+        "role": "arrangement"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07"
+  },
+  {
+    "sources": [
+      {
+        "url": "https://sasakoi-anime.com/news/index01030000.html",
+        "label": "動畫官方｜笹倉かな訪談具名本篇曲與演唱場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/story/01.html",
+        "label": "動畫官方｜第1話演出場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/onair/",
+        "label": "動畫官方｜原春季電視時段",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+        "label": "まうまう☆｜原版逐話曲名與用途交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_ssgirls.html",
+        "label": "動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://tower.jp/item/6335629",
+        "label": "TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "label": "Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1",
+        "label": "Neowing｜Sing a SonG 通常盤曲序逐項核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-6-song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+          "https://sasakoi-anime.com/music/album_ssgirls.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "anime_use",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-6",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://sasakoi-anime.com/story/01.html",
+          "https://sasakoi-anime.com/onair/",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1681",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://tower.jp/item/6335629",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1680",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://joshinweb.jp/dp/4550510111094.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-sing-a-song-gnca-1681",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "オレンジに染まった大空",
+            "position": 5,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album"
+          },
+          {
+            "title": "オレンジに染まった大空 (Instrumental)",
+            "position": 14,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1681"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1680",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "オレンジに染まった大空",
+            "position": 5,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album"
+          },
+          {
+            "title": "オレンジに染まった大空 (Instrumental)",
+            "position": 14,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1680"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album",
+        "title": "オレンジに染まった大空",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "笹倉かな",
+            "role": "vocals"
+          },
+          {
+            "name": "笹倉かな",
+            "role": "lyrics"
+          },
+          {
+            "name": "黒須克彦",
+            "role": "composition"
+          },
+          {
+            "name": "住谷翔平",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-in-6-ssgirls-album-inst",
+        "title": "オレンジに染まった大空 (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "platform": "TOWER RECORDS",
+        "label": "Sing a SonG 通常盤",
+        "url": "https://tower.jp/item/6335629",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1681",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Sing a SonG 初回限定盤",
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1680",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      }
+    ],
+    "id": "sasayaku-you-ni-koi-wo-utau-in-6",
+    "songId": "sasayaku-you-ni-koi-wo-utau-in-6-song",
+    "type": "IN",
+    "sourceMode": "explicit",
+    "sequence": 6,
+    "titleJa": "オレンジに染まった大空",
+    "artistDisplayName": "朝凪依（歌：笹倉かな）",
+    "usageLabel": "第1話劇中歌",
+    "seasonIds": [
+      "2024-spring"
+    ],
+    "credits": [
+      {
+        "name": "笹倉かな",
+        "role": "vocals"
+      },
+      {
+        "name": "笹倉かな",
+        "role": "lyrics"
+      },
+      {
+        "name": "黒須克彦",
+        "role": "composition"
+      },
+      {
+        "name": "住谷翔平",
+        "role": "arrangement"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07"
+  },
+  {
+    "sources": [
+      {
+        "url": "https://sasakoi-anime.com/news/index01030000.html",
+        "label": "動畫官方｜笹倉かな訪談具名本篇曲與演唱場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/story/06.html",
+        "label": "動畫官方｜第6話演出場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/onair/",
+        "label": "動畫官方｜原春季電視時段",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+        "label": "まうまう☆｜原版逐話曲名與用途交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://sasakoi-anime.com/music/album_ssgirls.html",
+        "label": "動畫官方｜Sing a SonG 雙版及逐曲詞曲編歌唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://tower.jp/item/6335629",
+        "label": "TOWER RECORDS｜Sing a SonG 通常盤、曲序與品番",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "label": "Joshin｜Sing a SonG 初回盤 CD＋Blu-ray 及正式日期",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1",
+        "label": "Neowing｜Sing a SonG 通常盤曲序逐項核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-7-song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau",
+          "https://sasakoi-anime.com/music/album_ssgirls.html"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "anime_use",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-7",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/news/index01030000.html",
+          "https://sasakoi-anime.com/story/06.html",
+          "https://sasakoi-anime.com/onair/",
+          "https://www.mau2.com/anime/sasayakuyounikoiwoutau"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album",
+        "fields": [
+          "title",
+          "kind",
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "recording",
+        "targetId": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1681",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://tower.jp/item/6335629",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "release",
+        "targetId": "sasakoi-sing-a-song-gnca-1680",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "tracklist",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sasakoi-anime.com/music/album_ssgirls.html",
+          "https://joshinweb.jp/dp/4550510111094.html",
+          "https://www.neowing.co.jp/product/GNCA-1681/track?from_cdj=1"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "releases": [
+      {
+        "id": "sasakoi-sing-a-song-gnca-1681",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "通常盤 CD",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Sunny Spot",
+            "position": 7,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album"
+          },
+          {
+            "title": "Sunny Spot (Instrumental)",
+            "position": 16,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1681"
+      },
+      {
+        "id": "sasakoi-sing-a-song-gnca-1680",
+        "title": "Sing a SonG",
+        "type": "album",
+        "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+        "date": {
+          "value": "2024-07-10",
+          "precision": "day"
+        },
+        "edition": "初回限定盤 CD＋Blu-ray",
+        "label": "NBCユニバーサル・エンターテイメントジャパン",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Sunny Spot",
+            "position": 7,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album"
+          },
+          {
+            "title": "Sunny Spot (Instrumental)",
+            "position": 16,
+            "recordingId": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst"
+          }
+        ],
+        "catalogNumber": "GNCA-1680"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album",
+        "title": "Sunny Spot",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "笹倉かな",
+            "role": "vocals"
+          },
+          {
+            "name": "喜介",
+            "role": "lyrics"
+          },
+          {
+            "name": "黒須克彦",
+            "role": "composition"
+          },
+          {
+            "name": "黒須克彦",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "sasayaku-you-ni-koi-wo-utau-in-7-ssgirls-album-inst",
+        "title": "Sunny Spot (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "platform": "TOWER RECORDS",
+        "label": "Sing a SonG 通常盤",
+        "url": "https://tower.jp/item/6335629",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1681",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      },
+      {
+        "platform": "Joshin",
+        "label": "Sing a SonG 初回限定盤",
+        "url": "https://joshinweb.jp/dp/4550510111094.html",
+        "linkType": "physical_purchase",
+        "region": "JP",
+        "releaseId": "sasakoi-sing-a-song-gnca-1680",
+        "verifiedAt": "2026-11-07",
+        "availability": "unknown"
+      }
+    ],
+    "id": "sasayaku-you-ni-koi-wo-utau-in-7",
+    "songId": "sasayaku-you-ni-koi-wo-utau-in-7-song",
+    "type": "IN",
+    "sourceMode": "explicit",
+    "sequence": 7,
+    "titleJa": "Sunny Spot",
+    "artistDisplayName": "SSGIRLS（歌：笹倉かな）",
+    "usageLabel": "第6話劇中歌",
+    "seasonIds": [
+      "2024-spring"
+    ],
+    "credits": [
+      {
+        "name": "笹倉かな",
+        "role": "vocals"
+      },
+      {
+        "name": "喜介",
+        "role": "lyrics"
+      },
+      {
+        "name": "黒須克彦",
+        "role": "composition"
+      },
+      {
+        "name": "黒須克彦",
+        "role": "arrangement"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07"
+  }
+],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://sasakoi-anime.com/music/oped.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://sasakoi-anime.com/music/album_lorelei.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"},{"url":"https://sasakoi-anime.com/music/album_ssgirls.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-20"}]},
   {"anilistId":170890,"id":"curated-170890","slug":"the-new-gate","seasonIds":["2024-spring"],"startDate":"2024-04-14","titleJa":"THE NEW GATE","titleZhHant":"THE NEW GATE","titleRomaji":"THE NEW GATE","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170890-XrggQYjAJAGa.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/170890-fQBemeo8Z4CH.jpg","editorialWeekday":7,"broadcastLabel":"日本原播 TOKYO MX／BS11 2024年4月13日週六25:30（曆日4月14日週日01:30）；MBS首話及配信另列","broadcastTimeJst":"01:30","status":"finished","officialSiteUrl":"https://the-new-gate-pr.com/","anilistUrl":"https://anilist.co/anime/170890","imageSourceUrl":"https://anilist.co/anime/170890","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/11526","https://bgm.tv/subject/464563"],"animeThemesUrl":"https://animethemes.moe/anime/the_new_gate","themes":[{"type":"OP","sequence":1,"titleJa":"世界を射抜いて","artistDisplayName":"Sou","id":"the-new-gate-op-1","songId":"the-new-gate-op-1-song","sources":[{"label":"MBS animation 公式チャンネル 官方影片","url":"https://www.youtube.com/watch?v=bQjgt4NN-S4","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://the-new-gate-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_new_gate","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://the-new-gate-pr.com/81/","label":"原期藝人方或製作方具名歌曲與用途","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://king-cr.jp/sou_senseofwonder/","label":"唱片方原CD版別、曲序及詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://news.kingrecords.co.jp/2024/04/27620/","label":"唱片方原期配信與官方影片","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/sou-senseofwonder","label":"唱片方數位專輯入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2Z7eLEysCGjiylp4Osf4UK","label":"Spotify授權數位專輯","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=6Rdw3zrjwzo","label":"藝人官方影片公開oEmbed","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cy.netgamebm.com/animation/view/7927/","label":"獨立原期歌曲與時段","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://anime-song-info.com/new-gate-op-ed-24sp/","label":"獨立音樂資料兩曲、用途與發行交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/thenewgate","label":"獨立逐話音樂用途","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/THE_NEW_GATE","label":"繁中曲目及詞曲編交叉","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/sou-sekaiwoinuite","label":"King原單曲配信入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/7wAz3uZOdusfHucBgWNASD","label":"Spotify授權2024-04-14單軌","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://the-new-gate-pr.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://lnk.to/sou-senseofwonder","platform":"官方配信","linkType":"official_landing_page","label":"唱片方正式數位專輯入口","releaseId":"the-new-gate-sekaiwoinuite-album-digital","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2Z7eLEysCGjiylp4Osf4UK","platform":"Spotify","linkType":"direct_album","label":"授權數位專輯","releaseId":"the-new-gate-sekaiwoinuite-album-digital","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://lnk.to/sou-sekaiwoinuite","platform":"官方配信","linkType":"official_landing_page","label":"唱片方正式數位單曲入口","releaseId":"the-new-gate-sekaiwoinuite-digital-2024-04-14","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/7wAz3uZOdusfHucBgWNASD","platform":"Spotify","linkType":"direct_album","label":"授權數位單曲","releaseId":"the-new-gate-sekaiwoinuite-digital-2024-04-14","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"Sou","role":"vocals"},{"role":"lyrics","name":"Neru"},{"role":"composition","name":"Neru"},{"role":"arrangement","name":"Neru"}],"titleRomaji":"Sekai wo Inuite","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=bQjgt4NN-S4"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=bQjgt4NN-S4"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_new_gate"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_new_gate"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://the-new-gate-pr.com/","https://the-new-gate-pr.com/81/","https://www.cy.netgamebm.com/animation/view/7927/","https://anime-song-info.com/new-gate-op-ed-24sp/"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://the-new-gate-pr.com/","https://the-new-gate-pr.com/81/","https://www.cy.netgamebm.com/animation/view/7927/","https://www.mau2.com/anime/thenewgate"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://king-cr.jp/sou_senseofwonder/","https://the-new-gate-pr.com/81/","https://zh.wikipedia.org/wiki/THE_NEW_GATE"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","artist","kind"],"sourceUrls":["https://king-cr.jp/sou_senseofwonder/","https://news.kingrecords.co.jp/2024/04/27620/","https://open.spotify.com/album/2Z7eLEysCGjiylp4Osf4UK"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-sekaiwoinuite-vocal"},{"target":"video","fields":["title","artist","type","url"],"sourceUrls":["https://news.kingrecords.co.jp/2024/04/27620/","https://www.youtube.com/watch?v=6Rdw3zrjwzo"],"verifiedAt":"2026-11-07","targetId":"6Rdw3zrjwzo"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://king-cr.jp/sou_senseofwonder/"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-sekaiwoinuite-kics-94154"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://king-cr.jp/sou_senseofwonder/"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-sekaiwoinuite-kics-94155"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://king-cr.jp/sou_senseofwonder/"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-sekaiwoinuite-kics-4156"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://king-cr.jp/sou_senseofwonder/","https://lnk.to/sou-senseofwonder","https://open.spotify.com/album/2Z7eLEysCGjiylp4Osf4UK"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-sekaiwoinuite-album-digital"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/sou-senseofwonder"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/sou-senseofwonder"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/2Z7eLEysCGjiylp4Osf4UK"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/2Z7eLEysCGjiylp4Osf4UK"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://news.kingrecords.co.jp/2024/04/27620/","https://open.spotify.com/album/7wAz3uZOdusfHucBgWNASD"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-sekaiwoinuite-digital-2024-04-14"},{"target":"link","fields":["url","type"],"sourceUrls":["https://lnk.to/sou-sekaiwoinuite"],"verifiedAt":"2026-11-07","targetId":"https://lnk.to/sou-sekaiwoinuite"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/7wAz3uZOdusfHucBgWNASD"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/7wAz3uZOdusfHucBgWNASD"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈世界を射抜いて〉：原期已核官方NC標題明列本曲原名、演唱名義及OP；重用既有資料，核對日仍2026-08-30。影片所寫完全版不自動證明full錄音。","resumeWhen":"詳細階段重用本曲正式逐曲表，補詞曲編、個別演唱者、音源版本、發行品及確切平台；原期精確初回TV時段待原公告可讀。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-new-gate-sekaiwoinuite-vocal","title":"世界を射抜いて","kind":"vocal","format":"unknown","credits":[{"name":"Sou","role":"vocals"},{"role":"lyrics","name":"Neru"},{"role":"composition","name":"Neru"},{"role":"arrangement","name":"Neru"}]}],"releases":[{"id":"the-new-gate-sekaiwoinuite-kics-94154","title":"センス・オブ・ワンダー","artistDisplayName":"Sou","date":{"value":"2024-07-17","precision":"day"},"type":"album","edition":"初回限定盤A（CD＋Blu-ray＋アクリルスタンドA）","label":"King Records","region":"JP","tracks":[{"title":"世界を射抜いて","position":3}],"catalogNumber":"KICS-94154"},{"id":"the-new-gate-sekaiwoinuite-kics-94155","title":"センス・オブ・ワンダー","artistDisplayName":"Sou","date":{"value":"2024-07-17","precision":"day"},"type":"album","edition":"初回限定盤B（CD＋LIVE CD＋アクリルスタンドB）","label":"King Records","region":"JP","tracks":[{"title":"世界を射抜いて","position":3}],"catalogNumber":"KICS-94155"},{"id":"the-new-gate-sekaiwoinuite-kics-4156","title":"センス・オブ・ワンダー","artistDisplayName":"Sou","date":{"value":"2024-07-17","precision":"day"},"type":"album","edition":"通常盤（CD）","label":"King Records","region":"JP","tracks":[{"title":"世界を射抜いて","position":3}],"catalogNumber":"KICS-4156"},{"id":"the-new-gate-sekaiwoinuite-album-digital","title":"センス・オブ・ワンダー","artistDisplayName":"Sou","date":{"value":"2024-07-17","precision":"day"},"type":"album","edition":"數位專輯","label":"King Records","region":"UNKNOWN","tracks":[{"title":"世界を射抜いて","position":3}]},{"id":"the-new-gate-sekaiwoinuite-digital-2024-04-14","title":"世界を射抜いて","artistDisplayName":"Sou","date":{"value":"2024-04-14","precision":"day"},"type":"single","edition":"數位單曲","label":"King Records","region":"UNKNOWN","tracks":[{"title":"世界を射抜いて","position":1,"recordingId":"the-new-gate-sekaiwoinuite-vocal"}]}]},{"type":"ED","sequence":1,"titleJa":"カナタボシ","artistDisplayName":"岡咲美保","id":"the-new-gate-ed-1","songId":"the-new-gate-ed-1-song","sources":[{"label":"MBS animation 公式チャンネル 官方影片","url":"https://www.youtube.com/watch?v=gAf_5mJt01A","language":"ja","role":"first_party","verifiedAt":"2026-08-30"},{"label":"動畫官方網站","url":"https://the-new-gate-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/the_new_gate","language":"en","role":"cross_check","verifiedAt":"2026-08-30"},{"url":"https://okasakimiho.com/news/20240127_03.html","label":"原期藝人方或製作方具名歌曲與用途","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.kingrecords.co.jp/cs/g/gKIZC-750/","label":"唱片方原CD版別、曲序及詞曲編","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://news.kingrecords.co.jp/2024/04/27919/","label":"唱片方原期配信與官方影片","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://okasakimiho.lnk.to/DREAMING","label":"唱片方數位專輯入口","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2A46ArrmNu2ndSqYRrZXR4","label":"Spotify授權數位專輯","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=u9WiU9bnPMA","label":"藝人官方影片公開oEmbed","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.cy.netgamebm.com/animation/view/7927/","label":"獨立原期歌曲與時段","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://anime-song-info.com/new-gate-op-ed-24sp/","label":"獨立音樂資料兩曲、用途與發行交叉","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.mau2.com/anime/thenewgate","label":"獨立逐話音樂用途","role":"cross_check","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://zh.wikipedia.org/wiki/THE_NEW_GATE","label":"繁中曲目及詞曲編交叉","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-11-07"},{"url":"https://okasakimiho.com/news/20240419_02.html","label":"藝人4月19日先行活動，正式入口現指4月24日專輯","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://www.qobuz.com/jp-ja/album/dreaming-miho-okasaki/nbbn0959et6yb","label":"Qobuz授權4月24日專輯和第11曲","role":"first_party","language":"ja","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://the-new-gate-pr.com/","linkType":"official_landing_page","region":"JP"},{"url":"https://okasakimiho.lnk.to/DREAMING","platform":"官方配信","linkType":"official_landing_page","label":"唱片方正式數位專輯入口","releaseId":"the-new-gate-kanataboshi-album-digital","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"},{"url":"https://open.spotify.com/album/2A46ArrmNu2ndSqYRrZXR4","platform":"Spotify","linkType":"direct_album","label":"授權數位專輯","releaseId":"the-new-gate-kanataboshi-album-digital","region":"UNKNOWN","availability":"unknown","verifiedAt":"2026-11-07"}],"sourceMode":"explicit","seasonIds":["2024-spring"],"credits":[{"name":"岡咲美保","role":"vocals"},{"role":"lyrics","name":"鈴木航海"},{"role":"composition","name":"鈴木航海"},{"role":"arrangement","name":"遠藤直弥"}],"titleRomaji":"Kanataboshi","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.youtube.com/watch?v=gAf_5mJt01A"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.youtube.com/watch?v=gAf_5mJt01A"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/the_new_gate"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/the_new_gate"],"verifiedAt":"2026-08-30","targetId":"the-new-gate-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://the-new-gate-pr.com/","https://okasakimiho.com/news/20240127_03.html","https://www.cy.netgamebm.com/animation/view/7927/","https://anime-song-info.com/new-gate-op-ed-24sp/"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://the-new-gate-pr.com/","https://okasakimiho.com/news/20240127_03.html","https://www.cy.netgamebm.com/animation/view/7927/","https://www.mau2.com/anime/thenewgate"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKIZC-750/","https://okasakimiho.com/news/20240127_03.html","https://zh.wikipedia.org/wiki/THE_NEW_GATE"],"verifiedAt":"2026-11-07"},{"target":"recording","fields":["title","artist","kind"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKIZC-750/","https://news.kingrecords.co.jp/2024/04/27919/","https://open.spotify.com/album/2A46ArrmNu2ndSqYRrZXR4"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-kanataboshi-vocal"},{"target":"video","fields":["title","artist","type","url"],"sourceUrls":["https://news.kingrecords.co.jp/2024/04/27919/","https://www.youtube.com/watch?v=u9WiU9bnPMA"],"verifiedAt":"2026-11-07","targetId":"u9WiU9bnPMA"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKIZC-750/"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-kanataboshi-kizc-750-1"},{"target":"release","fields":["title","artist","date","edition","catalog_number","tracklist"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKIZC-750/"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-kanataboshi-kics-4145"},{"target":"release","fields":["title","artist","date","tracklist"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKIZC-750/","https://okasakimiho.lnk.to/DREAMING","https://open.spotify.com/album/2A46ArrmNu2ndSqYRrZXR4"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-kanataboshi-album-digital"},{"target":"link","fields":["url","type"],"sourceUrls":["https://okasakimiho.lnk.to/DREAMING"],"verifiedAt":"2026-11-07","targetId":"https://okasakimiho.lnk.to/DREAMING"},{"target":"link","fields":["url","type"],"sourceUrls":["https://open.spotify.com/album/2A46ArrmNu2ndSqYRrZXR4"],"verifiedAt":"2026-11-07","targetId":"https://open.spotify.com/album/2A46ArrmNu2ndSqYRrZXR4"},{"target":"release","fields":["date","tracklist"],"sourceUrls":["https://www.qobuz.com/jp-ja/album/dreaming-miho-okasaki/nbbn0959et6yb"],"verifiedAt":"2026-11-07","targetId":"the-new-gate-kanataboshi-album-digital"}],"followUp":[{"fields":["lyrics","composition","arrangement","recordings","video_metadata","releases","platform_links","platform_availability"],"note":"〈カナタボシ〉：原期已核官方NC標題明列本曲原名、演唱名義及ED；重用既有資料，核對日仍2026-08-30。影片所寫完全版不自動證明full錄音。","resumeWhen":"詳細階段重用本曲正式逐曲表，補詞曲編、個別演唱者、音源版本、發行品及確切平台；原期精確初回TV時段待原公告可讀。","checkedAt":"2026-10-20"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"the-new-gate-kanataboshi-vocal","title":"カナタボシ","kind":"vocal","format":"unknown","credits":[{"name":"岡咲美保","role":"vocals"},{"role":"lyrics","name":"鈴木航海"},{"role":"composition","name":"鈴木航海"},{"role":"arrangement","name":"遠藤直弥"}]}],"releases":[{"id":"the-new-gate-kanataboshi-kizc-750-1","title":"DREAMING","artistDisplayName":"岡咲美保","date":{"value":"2024-04-24","precision":"day"},"type":"album","edition":"CD＋Blu-ray盤","label":"King Records","region":"JP","tracks":[{"title":"カナタボシ","position":11}],"catalogNumber":"KIZC-750～1"},{"id":"the-new-gate-kanataboshi-kics-4145","title":"DREAMING","artistDisplayName":"岡咲美保","date":{"value":"2024-04-24","precision":"day"},"type":"album","edition":"通常盤（CD）","label":"King Records","region":"JP","tracks":[{"title":"カナタボシ","position":11}],"catalogNumber":"KICS-4145"},{"id":"the-new-gate-kanataboshi-album-digital","title":"DREAMING","artistDisplayName":"岡咲美保","date":{"value":"2024-04-24","precision":"day"},"type":"album","edition":"數位專輯","label":"King Records","region":"UNKNOWN","tracks":[{"title":"カナタボシ","position":11,"recordingId":"the-new-gate-kanataboshi-vocal"}]}]}],"verifiedAt":"2026-08-30","metadataVerifiedAt":"2026-08-30","metadataSources":[{"url":"https://the-new-gate-pr.com/","label":"原製作方首播與每週TOKYO MX／BS11週六25:30","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://the-new-gate-pr.com/210/","label":"原公告MBS首話提前至25:50，TOKYO MX／BS11不變","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://s-mxtv.ss.tbsglowdia.co.jp/jyushin/timetable/2404.pdf","label":"TOKYO MX 2024年4月原表","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://thetv.jp/program/0001039970/","label":"獨立節目資料同時段","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-11-07"}]},
   {"anilistId":135643,"id":"curated-135643","slug":"grimm-kumikyoku","seasonIds":["2024-spring"],"startDate":"2024-04-17","titleJa":"グリム組曲","titleZhHant":"格林童話變奏曲","titleRomaji":"Grimm Kumikyoku","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx135643-wcXWT26p84R3.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/135643-cmQZCR3z9dB5.jpg","editorialWeekday":3,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://www.netflix.com/tw/title/81050090","anilistUrl":"https://anilist.co/anime/135643","imageSourceUrl":"https://anilist.co/anime/135643","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/12837","https://bgm.tv/subject/442559"],"themes":[],"verifiedAt":"2026-08-30"},
   {"anilistId":177405,"id":"curated-177405","slug":"wan-wan-train-doko-e-iku","seasonIds":["2024-spring"],"startDate":"2024-04-24","titleJa":"わんわんトレインどこへいく？","titleZhHant":"汪汪末日列車去哪裡？","titleRomaji":"Wan Wan Train Doko e Iku?","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b177405-cARBRDcWDh5e.png","editorialWeekday":3,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://shumatsu-train.com/movie/#wanwan","anilistUrl":"https://anilist.co/anime/177405","imageSourceUrl":"https://anilist.co/anime/177405","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2024%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2024-spring?display=list_detailed","https://annict.com/works/12906","https://bgm.tv/subject/493189"],"themes":[],"verifiedAt":"2026-08-30"},

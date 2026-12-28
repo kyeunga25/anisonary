@@ -6,11 +6,13 @@ import { loadCatalogSearchData } from "@/data/page-data";
 import { buildCatalogSearchAssets } from "@/data/catalog-search-assets";
 import { MAX_SEARCH_CHUNK_BYTES, MAX_SEARCH_INDEX_BYTES, MAX_SEARCH_MANIFEST_BYTES } from "@/data/catalog-limits";
 import { createCatalogIndexLoader } from "@/scripts/catalog-index-loader";
-import { allThemeSearchText, buildCatalogSearchIndex, creatorSearchText, serializeCatalogSearchIndex } from "@/utils/catalog-search-index";
+import { allThemeSearchText, animeSearchText, buildCatalogSearchIndex, creatorSearchText, serializeCatalogSearchIndex, serializeCompactSearchIndex } from "@/utils/catalog-search-index";
 import { buildThemeSearchText, normalizeCatalogSearchText } from "@/utils/catalog-search";
 import { parseSearchIndexManifest, selectSearchChunks } from "@/utils/catalog-search-manifest";
-import { decodeCatalogSearchChunk, encodeCatalogSearchChunk } from "@/utils/catalog-search-codec";
-import { SEARCH_ROUTING_BUCKETS, catalogSearchFeatureHash, catalogSearchQueryFeatures, decodeSearchRoutingBucket, searchRoutingMembership } from "@/utils/catalog-search-routing";
+import { compactSearchAnime, expandCompactAnime, type SearchableCatalog } from "@/utils/catalog-search-compact";
+import { decodeCatalogSearchChunk, decodeCompactSearchChunk, encodeCatalogSearchChunk } from "@/utils/catalog-search-codec";
+import { routingFeature, SEARCH_ROUTING_BUCKETS, catalogSearchFeatureHash, catalogSearchQueryFeatures, decodeSearchRoutingBucket, searchRoutingMembership } from "@/utils/catalog-search-routing";
+import { creditRoleLabel } from "@/utils/theme";
 import { getPlaylistRows, playlistRowHref, type PlaylistOptions } from "@/utils/song-playlist";
 
 const fixture = loadCatalogSearchData(new CuratedProvider(), true).then((data) => {
@@ -21,7 +23,11 @@ const fixture = loadCatalogSearchData(new CuratedProvider(), true).then((data) =
       const row = index[position]!.themes[i]!;
       const all = allThemeSearchText(row);
       const creators = creatorSearchText(row);
-      const names = normalizeCatalogSearchText(theme.credits.map((credit) => credit.name).join(" "));
+      const names = normalizeCatalogSearchText([
+        theme.artistDisplayName,
+        ...theme.credits.flatMap((credit) => [credit.name, credit.groupName, creditRoleLabel(credit.role)]),
+        ...(theme.recordings ?? []).flatMap((recording) => (recording.credits ?? []).map((credit) => credit.name))
+      ].join(" "));
       if (buildThemeSearchText(theme).split(" ").some((word) => !all.includes(word))
         || names.split(" ").some((word) => !creators.includes(word))) missing.push(theme.id);
     }
@@ -37,8 +43,12 @@ it("preserves all use terms and credit names in the matching search scopes", asy
 it("partitions every reviewed record within the compressed search budgets", async () => {
   const { index, chunks, manifest, routes } = await fixture;
   const sources = new Map(chunks.map((chunk) => [`/search-index/${chunk.digest}.json`, chunk.content]));
-  const joined = (selected: typeof manifest.chunks) => selected.flatMap((chunk) => decodeCatalogSearchChunk(sources.get(chunk.url)!, chunk.entries, chunk.decodedBytes));
-  expect(serializeCatalogSearchIndex(joined(manifest.chunks))).toBe(serializeCatalogSearchIndex(index));
+  const loader = createCatalogIndexLoader(JSON.stringify(manifest), async (input) =>
+    new Response(sources.get(String(input))!, { headers: { "Content-Type": "application/json" } }));
+  const joined = await loader.load("", "");
+  expect(manifest.version).toBe(4);
+  expect(manifest.routing.version).toBe(2);
+  expect(joined).toEqual(index.map(compactSearchAnime));
   expect(manifest.bytes).toBeLessThanOrEqual(MAX_SEARCH_INDEX_BYTES);
   expect(manifest.bytes + manifest.routing.bytes).toBeLessThanOrEqual(MAX_SEARCH_INDEX_BYTES);
   expect(manifest.decodedBytes).toBeLessThanOrEqual(MAX_SEARCH_INDEX_BYTES);
@@ -49,6 +59,8 @@ it("partitions every reviewed record within the compressed search budgets", asyn
     expect(route.url).toContain(createHash("sha256").update(route.content).digest("hex"));
   }
   let legacyBytes = 0;
+  let decodedBytes = 0;
+  let offset = 0;
   let legacyGzip = 0;
   let packedGzip = 0;
   for (const chunk of manifest.chunks) {
@@ -57,12 +69,17 @@ it("partitions every reviewed record within the compressed search budgets", asyn
     expect(chunk.bytes).toBeLessThanOrEqual(MAX_SEARCH_CHUNK_BYTES);
     expect(chunk.decodedBytes).toBeLessThanOrEqual(MAX_SEARCH_CHUNK_BYTES);
     expect(chunk.url).toContain(createHash("sha256").update(source).digest("hex"));
-    const legacy = serializeCatalogSearchIndex(decodeCatalogSearchChunk(source, chunk.entries, chunk.decodedBytes));
+    const decoded = decodeCompactSearchChunk(source, chunk.entries, chunk.decodedBytes);
+    const legacy = serializeCatalogSearchIndex(decoded.map(expandCompactAnime));
+    expect(legacy).toBe(serializeCatalogSearchIndex(index.slice(offset, offset + chunk.entries)));
+    offset += chunk.entries;
+    decodedBytes += Buffer.byteLength(serializeCompactSearchIndex(decoded));
     legacyBytes += Buffer.byteLength(legacy);
     legacyGzip += gzipSync(legacy).byteLength;
     packedGzip += gzipSync(source).byteLength;
   }
-  expect(manifest.decodedBytes).toBe(legacyBytes);
+  expect(manifest.decodedBytes).toBe(decodedBytes);
+  expect(decodedBytes).toBeLessThan(legacyBytes);
   expect(manifest.bytes).toBeLessThan(legacyBytes);
   expect(packedGzip).toBeLessThan(legacyGzip);
 }, 20_000);
@@ -71,10 +88,10 @@ it("preserves global sorting, quarterly uses and song anchors with partitioned s
   const { index, chunks, manifest } = await fixture;
   const decodedByUrl = new Map(chunks.map((chunk) => [
     `/search-index/${chunk.digest}.json`,
-    decodeCatalogSearchChunk(chunk.content, chunk.entries, chunk.decodedBytes),
+    decodeCompactSearchChunk(chunk.content, chunk.entries, chunk.decodedBytes),
   ]));
   const allRecords = manifest.chunks.flatMap((chunk) => decodedByUrl.get(chunk.url)!);
-  const links = (data: typeof index, options: PlaylistOptions) => getPlaylistRows(data, options).map((row) => playlistRowHref(row, true));
+  const links = (data: SearchableCatalog, options: PlaylistOptions) => getPlaylistRows(data, options).map(playlistRowHref);
   for (const sort of ["newest", "oldest", "song", "anime", "artist"] as const) {
     expect(links(allRecords, { ...defaults, sort })).toEqual(links(index, { ...defaults, sort }));
   }
@@ -94,13 +111,13 @@ it("changes content-addressed search chunks only where metadata changes", async 
   const updated = buildCatalogSearchAssets(edited);
   expect(updated.manifest.chunks.some((chunk) => originalUrls.has(chunk.url))).toBe(true);
   expect(updated.manifest.chunks[0]!.url).not.toBe(manifest.chunks[0]!.url);
-  const editedDecoded = updated.chunks.flatMap((chunk) => decodeCatalogSearchChunk(chunk.content, chunk.entries, chunk.decodedBytes));
-  expect(serializeCatalogSearchIndex(editedDecoded)).toBe(serializeCatalogSearchIndex(edited));
+  const editedDecoded = updated.chunks.flatMap((chunk) => decodeCompactSearchChunk(chunk.content, chunk.entries, chunk.decodedBytes));
+  expect(serializeCompactSearchIndex(editedDecoded)).toBe(serializeCompactSearchIndex(edited.map(compactSearchAnime)));
 }, 20_000);
 
 it("conservatively routes every indexed substring", async () => {
   const { index, manifest, chunks, routes } = await fixture;
-  const tables = new Map(routes.map((route) => [route.bucket, decodeSearchRoutingBucket(route.content, route, chunks.length)]));
+  const tables = new Map(routes.map((route) => [route.bucket, decodeSearchRoutingBucket(route.content, route, chunks.length, manifest.routing.version)]));
   // Exhaust all 1–4 UTF-16-unit features in every searchable field. Longer
   // queries use a subset of these features, so collisions can only overfetch.
   let offset = 0;
@@ -108,13 +125,13 @@ it("conservatively routes every indexed substring", async () => {
   manifest.chunks.forEach((chunk, position) => {
     const features = new Set<number>();
     for (const anime of index.slice(offset, offset + chunk.entries)) {
-      for (const text of [anime.searchText, ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), creatorSearchText(theme)])]) {
+      for (const text of [animeSearchText(anime), ...anime.themes.flatMap((theme) => [allThemeSearchText(theme), creatorSearchText(theme)])]) {
         // Enumerate independently of the builder's feature iterator, so an
         // omitted character length or position cannot make both sides pass.
         for (let start = 0; start < text.length; start += 1) {
           for (let end = start + 1; end <= Math.min(text.length, start + 4); end += 1) {
             const part = text.slice(start, end);
-            if (!part.includes(" ")) features.add(catalogSearchFeatureHash(part));
+            if (!part.includes(" ")) features.add(routingFeature(catalogSearchFeatureHash(part), manifest.routing.version));
           }
         }
       }
@@ -133,7 +150,7 @@ const queries = ["KICK BACK", "ＫＩＣＫ　ＢＡＣＫ", "幼女 myth", "米
 it.each(queries)("preserves complete multilingual search for %j", async (query) => {
   const { index, manifest, chunks, routes } = await fixture;
   const sources = new Map([...chunks, ...routes].map((asset) => [`/search-index/${asset.digest}.json`, asset.content]));
-  const links = (data: typeof index, options: PlaylistOptions) => getPlaylistRows(data, options).map((row) => playlistRowHref(row, true));
+  const links = (data: SearchableCatalog, options: PlaylistOptions) => getPlaylistRows(data, options).map(playlistRowHref);
   const requested: string[] = [];
   const loader = createCatalogIndexLoader(JSON.stringify(manifest), async (input) => {
     requested.push(String(input));
@@ -156,16 +173,25 @@ it.each(queries)("preserves complete multilingual search for %j", async (query) 
     const requests = requested.length;
     await loader.load("", "", query);
     expect(requested).toHaveLength(requests);
-    expect(await loader.load("", "")).toEqual(index);
+    expect(await loader.load("", "")).toEqual(index.map(compactSearchAnime));
     expect(new Set(requested).size).toBe(requested.length);
   }
   if (query === "doesnotexistxyz") expect(requested.every((path) => routes.some((route) => route.url === path))).toBe(true);
 }, 20_000);
 
+it("preserves capped query features when routing keys collide", () => {
+  const query = "x4sq x01u test song skip";
+  const legacy = catalogSearchQueryFeatures(query, 1);
+  expect(legacy).toHaveLength(4);
+  const expected = [...new Set(legacy.map((feature) => routingFeature(feature, 2)))];
+  expect(expected).toHaveLength(3);
+  expect(catalogSearchQueryFeatures(query, 2)).toEqual(expected);
+});
+
 it("preserves routed results with combined playlist filters", async () => {
   const { index, manifest, chunks, routes } = await fixture;
   const sources = new Map([...chunks, ...routes].map((asset) => [`/search-index/${asset.digest}.json`, asset.content]));
-  const links = (data: typeof index, options: PlaylistOptions) => getPlaylistRows(data, options).map((row) => playlistRowHref(row, true));
+  const links = (data: SearchableCatalog, options: PlaylistOptions) => getPlaylistRows(data, options).map(playlistRowHref);
   for (const options of [
     { ...defaults, query: "幼女 myth", year: "2017", quarter: "winter", type: "OP" as const },
     { ...defaults, query: "米津", videoOnly: true, scope: "creators" as const, sort: "artist" as const },
@@ -200,7 +226,10 @@ it("routes literal overrides, empty works and UTF-16 substrings without losing c
     const selected = await loader.load("", "", query);
     for (const scope of ["all", "anime", "songs", "creators"] as const) {
       const options = { ...defaults, query, scope };
-      expect(getPlaylistRows(selected, options)).toEqual(getPlaylistRows(original, options));
+      const viewRows = (data: SearchableCatalog) => getPlaylistRows(data, options).map((row) => ({
+        slug: row.animeSlug, title: row.animeTitle, season: row.season, theme: row.theme
+      }));
+      expect(viewRows(selected)).toEqual(viewRows(original));
     }
   }
 });
@@ -210,7 +239,7 @@ it("rejects invalid routing metadata and corrupt routing files, then retries wit
   const first = routes[0]!;
   expect(() => parseSearchIndexManifest(JSON.stringify({ ...manifest, routing: { ...manifest.routing, buckets: [{ ...first, url: "https://unapproved.example/route.json" }] } }))).toThrow("Invalid search routing bucket");
   expect(() => parseSearchIndexManifest(JSON.stringify({ ...manifest, routing: { ...manifest.routing, bytes: MAX_SEARCH_INDEX_BYTES } }))).toThrow("Invalid search routing manifest");
-  expect(() => decodeSearchRoutingBucket(first.content, first, chunks.length + 1)).toThrow("Invalid search routing bucket");
+  expect(() => decodeSearchRoutingBucket(first.content, first, chunks.length + 1, manifest.routing.version)).toThrow("Invalid search routing bucket");
   const zeroed = JSON.parse(first.content);
   expect(zeroed.version).toBe(2);
   const binary = Buffer.from(zeroed.data, "base64");
@@ -218,9 +247,9 @@ it("rejects invalid routing metadata and corrupt routing files, then retries wit
   while (binary[firstBitmap++]! & 0x80) { /* Skip the dictionary size. */ }
   binary.fill(0, firstBitmap, firstBitmap + Math.ceil(chunks.length / 8));
   zeroed.data = binary.toString("base64");
-  expect(() => decodeSearchRoutingBucket(JSON.stringify(zeroed), first, chunks.length)).toThrow("Invalid search routing bucket");
+  expect(() => decodeSearchRoutingBucket(JSON.stringify(zeroed), first, chunks.length, manifest.routing.version)).toThrow("Invalid search routing bucket");
   const sources = new Map([...chunks, ...routes].map((asset) => [`/search-index/${asset.digest}.json`, asset.content]));
-  const failed = routes.find((route) => route.bucket === catalogSearchQueryFeatures("KICK BACK")[0]! % SEARCH_ROUTING_BUCKETS)!;
+  const failed = routes.find((route) => route.bucket === catalogSearchQueryFeatures("KICK BACK", manifest.routing.version)[0]! % SEARCH_ROUTING_BUCKETS)!;
   let corrupt = true;
   const requests: Array<{ url: string; cache: RequestCache | undefined }> = [];
   const loader = createCatalogIndexLoader(JSON.stringify(manifest), async (input, init) => {
@@ -234,7 +263,10 @@ it("rejects invalid routing metadata and corrupt routing files, then retries wit
   corrupt = false;
   const selected = await loader.load("", "", "KICK BACK");
   const { index } = await fixture;
-  expect(getPlaylistRows(selected, { ...defaults, query: "KICK BACK" })).toEqual(getPlaylistRows(index, { ...defaults, query: "KICK BACK" }));
+  const options = { ...defaults, query: "KICK BACK" };
+  expect(getPlaylistRows(selected, options).map(playlistRowHref)).toEqual(
+    getPlaylistRows(index, options).map(playlistRowHref)
+  );
   expect(requests.filter(({ url }) => url === failed.url).map(({ cache }) => cache)).toEqual(["default", "reload"]);
 });
 
@@ -284,8 +316,13 @@ it("rejects unsafe manifests and oversized or mismatched content, then allows a 
   const loader = createCatalogIndexLoader(JSON.stringify(single), fetcher);
   await expect(loader.load("", "")).rejects.toThrow("checksum mismatch");
   corrupt = false;
-  expect(await loader.load("", "")).toEqual(decodeCatalogSearchChunk(original, first.entries, first.decodedBytes));
-  expect(caches).toEqual(["default", "reload"]);
+  expect(await loader.load("", "")).toEqual(decodeCompactSearchChunk(original, first.entries, first.decodedBytes));
+  const expanded = decodeCompactSearchChunk(original, first.entries, first.decodedBytes).map(expandCompactAnime);
+  const legacyChunk = { ...first, decodedBytes: Buffer.byteLength(serializeCatalogSearchIndex(expanded)) };
+  const legacy = { ...single, version: 3, decodedBytes: legacyChunk.decodedBytes, chunks: [legacyChunk] };
+  const oldLoader = createCatalogIndexLoader(JSON.stringify(legacy), fetcher);
+  expect(await oldLoader.load("", "")).toEqual(expanded);
+  expect(caches).toEqual(["default", "reload", "default"]);
   const oversized = createCatalogIndexLoader(JSON.stringify(single), async () => new Response(`${original} `, { headers: { "Content-Type": "application/json" } }));
   await expect(oversized.load("", "")).rejects.toThrow("byte limit exceeded");
 });
@@ -303,17 +340,31 @@ it("preserves literal overrides and bounds decoded expansion before accepting a 
   const source = encodeCatalogSearchChunk([sample]);
   expect(serializeCatalogSearchIndex(decodeCatalogSearchChunk(source, 1, Buffer.byteLength(legacy)))).toBe(legacy);
   const first = chunks[0]!;
-  const expected = serializeCatalogSearchIndex(decodeCatalogSearchChunk(first.content, first.entries, first.decodedBytes));
-  const localeLower = String.prototype.toLocaleLowerCase;
-  const locale = vi.spyOn(String.prototype, "toLocaleLowerCase").mockImplementation(function (this: string) { return localeLower.call(this, "tr"); });
-  try {
-    expect(serializeCatalogSearchIndex(decodeCatalogSearchChunk(first.content, first.entries, first.decodedBytes))).toBe(expected);
-  } finally { locale.mockRestore(); }
-  expect(() => decodeCatalogSearchChunk(first.content, first.entries, MAX_SEARCH_CHUNK_BYTES + 1)).toThrow("decoding budget");
-  expect(() => decodeCatalogSearchChunk(first.content, first.entries, first.decodedBytes - 1)).toThrow();
-  const expanded = JSON.parse(first.content);
-  expanded.anime[0][7] = Array(2_000).fill(0);
-  expect(() => decodeCatalogSearchChunk(JSON.stringify(expanded), first.entries, first.decodedBytes)).toThrow("decoding budget");
-  expanded.anime[0][7] = [-1];
-  expect(() => decodeCatalogSearchChunk(JSON.stringify(expanded), first.entries, first.decodedBytes)).toThrow("Invalid packed search chunk");
+  const firstExpanded = decodeCompactSearchChunk(first.content, first.entries, first.decodedBytes).map(expandCompactAnime);
+  const firstLegacyBytes = Buffer.byteLength(serializeCatalogSearchIndex(firstExpanded));
+  for (const [decode, bytes, serialize] of [
+    [decodeCatalogSearchChunk, firstLegacyBytes, (source: string) =>
+      serializeCatalogSearchIndex(decodeCatalogSearchChunk(source, first.entries, firstLegacyBytes))],
+    [decodeCompactSearchChunk, first.decodedBytes, (source: string) =>
+      serializeCompactSearchIndex(decodeCompactSearchChunk(source, first.entries, first.decodedBytes))]
+  ] as const) {
+    const expected = serialize(first.content);
+    const localeLower = String.prototype.toLocaleLowerCase;
+    const locale = vi.spyOn(String.prototype, "toLocaleLowerCase").mockImplementation(function (this: string) { return localeLower.call(this, "tr"); });
+    try {
+      expect(serialize(first.content)).toBe(expected);
+    } finally { locale.mockRestore(); }
+    expect(() => decode(first.content, first.entries, MAX_SEARCH_CHUNK_BYTES + 1)).toThrow("decoding budget");
+    expect(() => decode(first.content, first.entries, bytes - 1)).toThrow();
+    const expanded = JSON.parse(first.content);
+    expanded.anime[0][7] = Array(2_000).fill(0);
+    expect(() => decode(JSON.stringify(expanded), first.entries, bytes)).toThrow("decoding budget");
+    expanded.anime[0][7] = [-1];
+    expect(() => decode(JSON.stringify(expanded), first.entries, bytes)).toThrow("Invalid packed search chunk");
+  }
+  const missing = JSON.parse(source);
+  missing.anime[0][8][0].length = 8;
+  const incomplete = JSON.stringify(missing);
+  expect(() => decodeCatalogSearchChunk(incomplete, 1, Buffer.byteLength(legacy))).toThrow("Invalid packed search chunk");
+  expect(() => decodeCompactSearchChunk(incomplete, 1, Buffer.byteLength(serializeCompactSearchIndex([compactSearchAnime(sample)])))).toThrow("Invalid packed search chunk");
 });

@@ -3139,14 +3139,14 @@ export const senkiZesshouSymphogearAxz: CuratedAnimeSeed = {
           "label": "King Records｜G 第六卷的〈虹色のフリューゲル〉",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.symphogear-axz.com/special/sp14_live2018report.php",
           "label": "製作方｜長前奏版、同系列 reprise 及現場用曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/senkizesshousymphogear-4",
@@ -3196,6 +3196,62 @@ export const senkiZesshouSymphogearAxz: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.symphogear-g.com/product/",
+          "label": "《シンフォギアＧ》官網｜第 6 卷影碟版別及特典",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1645274242",
+          "label": "Apple Music 香港｜戦姫絶唱シンフォギアG キャラクターソングアルバム",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1645274388",
+          "label": "Apple Music 香港｜虹色のフリューゲル（系列原唱）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1645274242",
+          "label": "Apple Music 日本｜戦姫絶唱シンフォギアG キャラクターソングアルバム",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1645274388",
+          "label": "Apple Music 日本｜虹色のフリューゲル（系列原唱）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1645274242",
+          "label": "Apple Music 台灣｜戦姫絶唱シンフォギアG キャラクターソングアルバム",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1645274388",
+          "label": "Apple Music 台灣｜虹色のフリューゲル（系列原唱）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://ameblo.jp/noheart1/entry-12290891698.html",
+          "label": "同期觀察｜AXZ 第 13 話片尾及演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3377,6 +3433,133 @@ export const senkiZesshouSymphogearAxz: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1608157235"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.kingrecords.co.jp/cs/g/gKIXA-90355/",
+            "https://www.symphogear-g.com/product/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kixa-90355"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.symphogear-g.com/product/",
+            "https://www.kingrecords.co.jp/cs/g/gKIXA-90355/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kiba-92045"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1645274242"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1645274242"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1645274388"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1645274388"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1645274242"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1645274242"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1645274388"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1645274388"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1645274242"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-tw-1645274242"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1645274388"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1645274388"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.symphogear-axz.com/special/sp14_live2018report.php",
+            "https://ameblo.jp/noheart1/entry-12290891698.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "senki-zesshou-symphogear-axz-ed-5"
         }
       ],
       "links": [
@@ -3412,6 +3595,39 @@ export const senkiZesshouSymphogearAxz: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-04",
           "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-tribute-cover",
           "releaseId": "apple-jp-1608157207"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1645274388",
+          "platform": "Apple Music",
+          "label": "香港｜虹色のフリューゲル（系列原唱）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original",
+          "availability": "unknown",
+          "releaseId": "apple-hk-1645274242",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1645274388",
+          "platform": "Apple Music",
+          "label": "日本｜虹色のフリューゲル（系列原唱）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original",
+          "availability": "unknown",
+          "releaseId": "apple-jp-1645274242",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1645274388",
+          "platform": "Apple Music",
+          "label": "台灣｜虹色のフリューゲル（系列原唱）",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1645274242",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -3539,6 +3755,119 @@ export const senkiZesshouSymphogearAxz: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        },
+        {
+          "id": "kixa-90355",
+          "title": "戦姫絶唱シンフォギアＧ 6｜特典 CD",
+          "type": "single",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "期間限定版 Blu-ray 特典 CD",
+          "tracks": [
+            {
+              "title": "虹色のフリューゲル",
+              "disc": 1,
+              "position": 8,
+              "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original"
+            }
+          ],
+          "catalogNumber": "KIXA-90355",
+          "date": {
+            "value": "2014-03-05",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "kiba-92045",
+          "title": "戦姫絶唱シンフォギアＧ 6｜特典 CD",
+          "type": "single",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "初回生産限定版 DVD 特典 CD",
+          "tracks": [
+            {
+              "title": "虹色のフリューゲル",
+              "disc": 1,
+              "position": 8,
+              "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original"
+            }
+          ],
+          "catalogNumber": "KIBA-92045",
+          "date": {
+            "value": "2014-03-05",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "apple-hk-1645274242",
+          "title": "戦姫絶唱シンフォギアG キャラクターソングアルバム",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "HK",
+          "edition": "Apple Music 香港數位版",
+          "date": {
+            "value": "2022-03-23",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "虹色のフリューゲル",
+              "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original",
+              "disc": 2,
+              "position": 7
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1645274242",
+          "title": "戦姫絶唱シンフォギアG キャラクターソングアルバム",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "Apple Music 日本數位版",
+          "date": {
+            "value": "2022-03-23",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "虹色のフリューゲル",
+              "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original",
+              "disc": 2,
+              "position": 7
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1645274242",
+          "title": "戦姫絶唱シンフォギアG キャラクターソングアルバム",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "TW",
+          "edition": "Apple Music 台灣數位版",
+          "date": {
+            "value": "2022-03-23",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "虹色のフリューゲル",
+              "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original",
+              "disc": 2,
+              "position": 7
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recordings",
+            "platform_availability"
+          ],
+          "note": "系列原唱的錄音及商品曲序與後來致敬翻唱分列。AXZ 第 13 話片尾實際剪輯與發行母帶仍待核。",
+          "resumeWhen": "取得授權原播掛字或製作方錄音說明後核對。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },

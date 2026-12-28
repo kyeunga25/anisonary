@@ -1,3 +1,4 @@
+import { anime19877 } from "@/data/curated-seeds/2013/battle-spirits-sword-eyes-gekitouden";
 import { anime17873 } from "@/data/curated-seeds/2013/pocket-monsters-best-wishes-season-2-decolora-adventure";
 import { gundamSeedDestinyHDRemasterSeed } from "@/data/curated-seeds/2013/gundam-seed-destiny-hd-remaster";
 import { anime17705 } from "@/data/curated-seeds/2013/dd-hokuto-no-ken";
@@ -73,4 +74,5 @@ export const curated2013SpringSeeds: readonly CuratedCatalogAnimeSeed[] = [
   anime17705,
   gundamSeedDestinyHDRemasterSeed,
   anime17873,
+  anime19877,
 ];

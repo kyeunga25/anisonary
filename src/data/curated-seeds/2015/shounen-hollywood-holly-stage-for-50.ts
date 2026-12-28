@@ -118,7 +118,7 @@ export const anime20868: CuratedAnimeSeed = {
           "groupName": "少年ハリウッド"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -204,6 +204,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302610",
+          "label": "Apple Music｜香港｜HOLLY TRIP",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302612",
+          "label": "Apple Music｜香港｜HOLLY TRIP off vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209901",
+          "label": "Apple Music｜香港｜HOLLY TRIP",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -455,6 +476,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302610"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302610"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302612"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302612"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209901"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209901"
         }
       ],
       "links": [
@@ -496,6 +553,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302610",
+          "label": "香港｜HOLLY TRIP",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302612",
+          "label": "香港｜HOLLY TRIP off vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209901",
+          "label": "香港｜HOLLY TRIP",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-best"
         }
       ],
@@ -649,14 +736,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "動畫官網｜ZEXCS 製作與角色聲優",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/information/",
           "label": "KING RECORDS｜改期公告、版別、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3616",
@@ -670,14 +757,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "アニメ関連音楽情報｜分話用途及署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://w.atwiki.jp/sho_holly/pages/5.html",
           "label": "少年ハリウッドまとめ｜逐話用途及演唱",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/special/",
@@ -699,6 +786,34 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209903",
+          "label": "Apple Music 香港｜永遠 never ever（BEST ALBUM 碟 1 曲 5）",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1037209801",
+          "label": "Apple Music 香港｜少年ハリウッド BEST ALBUM",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://king-cr.jp/special/shonen-hollywood-anime/story/014.html",
+          "label": "King Records｜第 14 話節目資料",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://w.atwiki.jp/sho_holly/pages/7.html",
+          "label": "逐曲索引｜〈永遠 never ever〉初代與新生版用途",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
         }
       ],
       "evidence": [
@@ -846,6 +961,47 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209903",
+            "https://music.apple.com/hk/album/1037209801"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209903"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/information/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kica-3249-50"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/staff_cast/",
+            "https://w.atwiki.jp/3kshiki/pages/195.html",
+            "https://w.atwiki.jp/sho_holly/pages/5.html",
+            "https://king-cr.jp/special/shonen-hollywood-anime/story/014.html",
+            "https://w.atwiki.jp/sho_holly/pages/7.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "shounen-hollywood-holly-stage-for-50-ed-1"
         }
       ],
       "links": [
@@ -857,6 +1013,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-1-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209903",
+          "label": "香港｜永遠 never ever（BEST ALBUM 碟 1 曲 5）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-1-song-best"
         }
       ],
@@ -939,6 +1105,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "note": "另話片頭或片尾的影片不能直接證明本次使用的錄音與剪輯。",
+          "resumeWhen": "發行方或節目官方頻道提供符合本次演出名義的影片、話次或錄音標示時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -1126,7 +1300,7 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1191,6 +1365,13 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302885",
+          "label": "Apple Music｜香港｜Kiseki no YES",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1310,6 +1491,18 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kicm-1573"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302885"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302885"
         }
       ],
       "links": [
@@ -1321,6 +1514,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-3-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302885",
+          "label": "香港｜Kiseki no YES",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-3-song-single"
         }
       ],
@@ -1396,7 +1599,7 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1482,6 +1685,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302460",
+          "label": "Apple Music｜香港｜Bokutachi no Revolution",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302462",
+          "label": "Apple Music｜香港｜Bokutachi no Revolution off vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209914",
+          "label": "Apple Music｜香港｜僕たちのRevolution",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1733,6 +1957,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302460"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302460"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302462"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302462"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209914"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209914"
         }
       ],
       "links": [
@@ -1774,6 +2034,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-4-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302460",
+          "label": "香港｜Bokutachi no Revolution",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-4-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302462",
+          "label": "香港｜Bokutachi no Revolution off vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-4-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209914",
+          "label": "香港｜僕たちのRevolution",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-4-song-best"
         }
       ],
@@ -1894,7 +2184,7 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1980,6 +2270,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302518",
+          "label": "Apple Music｜香港｜Pinkish Heart Ai",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302520",
+          "label": "Apple Music｜香港｜Pinkish Heart Ai off vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209910",
+          "label": "Apple Music｜香港｜Pinkish Heart 愛",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2231,6 +2542,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302518"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302518"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302520"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302520"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209910"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209910"
         }
       ],
       "links": [
@@ -2272,6 +2619,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-5-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302518",
+          "label": "香港｜Pinkish Heart Ai",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-5-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302520",
+          "label": "香港｜Pinkish Heart Ai off vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-5-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209910",
+          "label": "香港｜Pinkish Heart 愛",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-5-song-best"
         }
       ],
@@ -2543,7 +2920,7 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2622,6 +2999,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302745",
+          "label": "Apple Music｜香港｜Jingi Green",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302747",
+          "label": "Apple Music｜香港｜Jingi Green Off Vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209912",
+          "label": "Apple Music｜香港｜仁義GREEN",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2835,6 +3233,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302745"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302745"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302747"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302747"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209912"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209912"
         }
       ],
       "links": [
@@ -2866,6 +3300,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-7-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302745",
+          "label": "香港｜Jingi Green",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-7-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302747",
+          "label": "香港｜Jingi Green Off Vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-7-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209912",
+          "label": "香港｜仁義GREEN",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-7-song-best"
         }
       ],
@@ -2980,7 +3444,7 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3066,6 +3530,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302652",
+          "label": "Apple Music｜香港｜Makka na Pride",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302657",
+          "label": "Apple Music｜香港｜Makka na Pride off vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209907",
+          "label": "Apple Music｜香港｜真っ赤なプライド",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3317,6 +3802,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302652"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302652"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302657"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302657"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209907"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209907"
         }
       ],
       "links": [
@@ -3358,6 +3879,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-8-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302652",
+          "label": "香港｜Makka na Pride",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-8-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302657",
+          "label": "香港｜Makka na Pride off vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-8-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209907",
+          "label": "香港｜真っ赤なプライド",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-8-song-best"
         }
       ],
@@ -3478,7 +4029,7 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3564,6 +4115,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302538",
+          "label": "Apple Music｜香港｜Aoi Kyun Kyun Muffler",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302540",
+          "label": "Apple Music｜香港｜Aoi Kyun kyun Muffler off vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209909",
+          "label": "Apple Music｜香港｜青いきゅんきゅんマフラー",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3815,6 +4387,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302538"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302538"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302540"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302540"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209909"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209909"
         }
       ],
       "links": [
@@ -3856,6 +4464,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-9-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302538",
+          "label": "香港｜Aoi Kyun Kyun Muffler",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-9-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302540",
+          "label": "香港｜Aoi Kyun kyun Muffler off vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-9-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209909",
+          "label": "香港｜青いきゅんきゅんマフラー",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-9-song-best"
         }
       ],
@@ -3976,7 +4614,7 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4041,6 +4679,13 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783303028",
+          "label": "Apple Music｜香港｜Seishun HAS COME",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -4160,6 +4805,18 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kicm-1574"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783303028"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783303028"
         }
       ],
       "links": [
@@ -4171,6 +4828,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-10-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783303028",
+          "label": "香港｜Seishun HAS COME",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-10-song-single"
         }
       ],
@@ -4611,7 +5278,7 @@ export const anime20868: CuratedAnimeSeed = {
           "groupName": "少年ハリウッド"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4697,6 +5364,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302610",
+          "label": "Apple Music｜香港｜HOLLY TRIP",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302612",
+          "label": "Apple Music｜香港｜HOLLY TRIP off vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209901",
+          "label": "Apple Music｜香港｜HOLLY TRIP",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -4935,6 +5623,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "shounen-hollywood-holly-stage-for-50-ed-12"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302610"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302610"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302612"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302612"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209901"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209901"
         }
       ],
       "links": [
@@ -4976,6 +5700,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302610",
+          "label": "香港｜HOLLY TRIP",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302612",
+          "label": "香港｜HOLLY TRIP off vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209901",
+          "label": "香港｜HOLLY TRIP",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-op-1-song-best"
         }
       ],
@@ -5064,6 +5818,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "同名曲目的另一話次或不同演出名義不能直接代入本次使用。",
+          "resumeWhen": "節目或唱片官方提供同一演出名義及版本的影片時核對。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -5130,14 +5892,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "動畫官網｜ZEXCS 製作與角色聲優",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/information/",
           "label": "KING RECORDS｜改期公告、版別、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3616",
@@ -5151,14 +5913,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "アニメ関連音楽情報｜分話用途及署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://w.atwiki.jp/sho_holly/pages/5.html",
           "label": "少年ハリウッドまとめ｜逐話用途及演唱",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/special/",
@@ -5187,6 +5949,20 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209899",
+          "label": "Apple Music 香港｜ハロー世界（BEST ALBUM 碟 1 曲 1）",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1037209801",
+          "label": "Apple Music 香港｜少年ハリウッド BEST ALBUM",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
         }
       ],
       "evidence": [
@@ -5372,6 +6148,45 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209899",
+            "https://music.apple.com/hk/album/1037209801"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209899"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/information/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kica-3249-50"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/staff_cast/",
+            "https://w.atwiki.jp/3kshiki/pages/195.html",
+            "https://w.atwiki.jp/sho_holly/pages/5.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "shounen-hollywood-holly-stage-for-50-in-1"
         }
       ],
       "links": [
@@ -5393,6 +6208,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-in-1-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209899",
+          "label": "香港｜ハロー世界（BEST ALBUM 碟 1 曲 1）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-in-1-song-best"
         }
       ],
@@ -5481,6 +6306,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "note": "另話片頭或片尾的影片不能直接證明本次使用的錄音與剪輯。",
+          "resumeWhen": "發行方或節目官方頻道提供符合本次演出名義的影片、話次或錄音標示時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -5538,7 +6371,7 @@ export const anime20868: CuratedAnimeSeed = {
           "groupName": "少年ハリウッド"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5610,6 +6443,27 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302611",
+          "label": "Apple Music｜香港｜Lonely PASSION",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1783302613",
+          "label": "Apple Music｜香港｜Lonely PASSION off vocal",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209902",
+          "label": "Apple Music｜香港｜ロンリーPASSION",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5808,6 +6662,42 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302611"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302611"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1783302613"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1783302613"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209902"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209902"
         }
       ],
       "links": [
@@ -5839,6 +6729,36 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-in-3-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302611",
+          "label": "香港｜Lonely PASSION",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-in-3-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1783302613",
+          "label": "香港｜Lonely PASSION off vocal",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-in-3-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209902",
+          "label": "香港｜ロンリーPASSION",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-in-3-song-best"
         }
       ],
@@ -5921,6 +6841,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "同名曲目的另一話次或不同演出名義不能直接代入本次使用。",
+          "resumeWhen": "節目或唱片官方提供同一演出名義及版本的影片時核對。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -5986,14 +6914,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "動畫官網｜ZEXCS 製作與角色聲優",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/information/",
           "label": "KING RECORDS｜改期公告、版別、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3616",
@@ -6007,14 +6935,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "アニメ関連音楽情報｜分話用途及署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://w.atwiki.jp/sho_holly/pages/5.html",
           "label": "少年ハリウッドまとめ｜逐話用途及演唱",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/special/",
@@ -6036,6 +6964,34 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209903",
+          "label": "Apple Music 香港｜永遠 never ever（BEST ALBUM 碟 1 曲 5）",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1037209801",
+          "label": "Apple Music 香港｜少年ハリウッド BEST ALBUM",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=2V55RufVxE0",
+          "label": "動畫官方頻道｜第 24 話片尾署初代少年ハリウッド",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://w.atwiki.jp/sho_holly/pages/7.html",
+          "label": "逐曲索引｜〈永遠 never ever〉初代與新生版用途",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
         }
       ],
       "evidence": [
@@ -6183,6 +7139,46 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "shounen-hollywood-holly-stage-for-50-in-4"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209903",
+            "https://music.apple.com/hk/album/1037209801"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209903"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/information/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kica-3249-50"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/staff_cast/",
+            "https://w.atwiki.jp/3kshiki/pages/195.html",
+            "https://w.atwiki.jp/sho_holly/pages/5.html",
+            "https://w.atwiki.jp/sho_holly/pages/7.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "shounen-hollywood-holly-stage-for-50-in-4"
         }
       ],
       "links": [
@@ -6194,6 +7190,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-ed-1-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209903",
+          "label": "香港｜永遠 never ever（BEST ALBUM 碟 1 曲 5）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-ed-1-song-best"
         }
       ],
@@ -6276,6 +7282,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "note": "另話片頭或片尾的影片不能直接證明本次使用的錄音與剪輯。",
+          "resumeWhen": "發行方或節目官方頻道提供符合本次演出名義的影片、話次或錄音標示時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -6325,14 +7339,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "動畫官網｜ZEXCS 製作與角色聲優",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/information/",
           "label": "KING RECORDS｜改期公告、版別、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3616",
@@ -6346,14 +7360,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "アニメ関連音楽情報｜分話用途及署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://w.atwiki.jp/sho_holly/pages/5.html",
           "label": "少年ハリウッドまとめ｜逐話用途及演唱",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/special/",
@@ -6375,6 +7389,20 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209906",
+          "label": "Apple Music 香港｜赤い箱のクラッカー ～Let's Party～（BEST ALBUM 碟 2 曲 1）",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1037209801",
+          "label": "Apple Music 香港｜少年ハリウッド BEST ALBUM",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
         }
       ],
       "evidence": [
@@ -6480,6 +7508,45 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209906",
+            "https://music.apple.com/hk/album/1037209801"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209906"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/information/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kica-3249-50"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/staff_cast/",
+            "https://w.atwiki.jp/3kshiki/pages/195.html",
+            "https://w.atwiki.jp/sho_holly/pages/5.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "shounen-hollywood-holly-stage-for-50-in-5"
         }
       ],
       "links": [
@@ -6491,6 +7558,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-in-5-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209906",
+          "label": "香港｜赤い箱のクラッカー ～Let's Party～（BEST ALBUM 碟 2 曲 1）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-in-5-song-best"
         }
       ],
@@ -6534,6 +7611,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "note": "另話片頭或片尾的影片不能直接證明本次使用的錄音與剪輯。",
+          "resumeWhen": "發行方或節目官方頻道提供符合本次演出名義的影片、話次或錄音標示時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -6599,14 +7684,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "動畫官網｜ZEXCS 製作與角色聲優",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/information/",
           "label": "KING RECORDS｜改期公告、版別、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3616",
@@ -6620,14 +7705,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "アニメ関連音楽情報｜分話用途及署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://w.atwiki.jp/sho_holly/pages/5.html",
           "label": "少年ハリウッドまとめ｜逐話用途及演唱",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/special/",
@@ -6649,6 +7734,20 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209905",
+          "label": "Apple Music 香港｜エアボーイズ（BEST ALBUM 碟 1 曲 7）",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1037209801",
+          "label": "Apple Music 香港｜少年ハリウッド BEST ALBUM",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
         }
       ],
       "evidence": [
@@ -6754,6 +7853,45 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209905",
+            "https://music.apple.com/hk/album/1037209801"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209905"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/information/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kica-3249-50"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/staff_cast/",
+            "https://w.atwiki.jp/3kshiki/pages/195.html",
+            "https://w.atwiki.jp/sho_holly/pages/5.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "shounen-hollywood-holly-stage-for-50-in-6"
         }
       ],
       "links": [
@@ -6765,6 +7903,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-in-6-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209905",
+          "label": "香港｜エアボーイズ（BEST ALBUM 碟 1 曲 7）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-in-6-song-best"
         }
       ],
@@ -6808,6 +7956,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "note": "另話片頭或片尾的影片不能直接證明本次使用的錄音與剪輯。",
+          "resumeWhen": "發行方或節目官方頻道提供符合本次演出名義的影片、話次或錄音標示時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -6852,14 +8008,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "動畫官網｜ZEXCS 製作與角色聲優",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/information/",
           "label": "KING RECORDS｜改期公告、版別、演唱及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3616",
@@ -6873,14 +8029,14 @@ export const anime20868: CuratedAnimeSeed = {
           "label": "アニメ関連音楽情報｜分話用途及署名",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://w.atwiki.jp/sho_holly/pages/5.html",
           "label": "少年ハリウッドまとめ｜逐話用途及演唱",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://king-cr.jp/special/shonen-hollywood-anime/special/",
@@ -6902,6 +8058,20 @@ export const anime20868: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1037209908",
+          "label": "Apple Music 香港｜マジでJIN JIN（BEST ALBUM 碟 2 曲 3）",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1037209801",
+          "label": "Apple Music 香港｜少年ハリウッド BEST ALBUM",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "zh-Hant"
         }
       ],
       "evidence": [
@@ -7007,6 +8177,45 @@ export const anime20868: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "kica-3249-50"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1037209908",
+            "https://music.apple.com/hk/album/1037209801"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1037209908"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/information/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kica-3249-50"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://king-cr.jp/special/shonen-hollywood-anime/staff_cast/",
+            "https://w.atwiki.jp/3kshiki/pages/195.html",
+            "https://w.atwiki.jp/sho_holly/pages/5.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "shounen-hollywood-holly-stage-for-50-in-7"
         }
       ],
       "links": [
@@ -7018,6 +8227,16 @@ export const anime20868: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "shounen-hollywood-holly-stage-for-50-in-7-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1037209908",
+          "label": "香港｜マジでJIN JIN（BEST ALBUM 碟 2 曲 3）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
           "recordingId": "shounen-hollywood-holly-stage-for-50-in-7-song-best"
         }
       ],
@@ -7061,6 +8280,14 @@ export const anime20868: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-21"
+        },
+        {
+          "note": "另話片頭或片尾的影片不能直接證明本次使用的錄音與剪輯。",
+          "resumeWhen": "發行方或節目官方頻道提供符合本次演出名義的影片、話次或錄音標示時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-27"
         }
       ]
     }

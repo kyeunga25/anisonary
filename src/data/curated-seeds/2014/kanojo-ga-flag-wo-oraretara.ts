@@ -640,7 +640,7 @@ export const anime19685: CuratedAnimeSeed = {
           "groupName": "YELL"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -672,11 +672,11 @@ export const anime19685: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-51.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-51.html",
           "label": "FlyingDog｜VTZF-51 曲目與署名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.cdjapan.co.jp/product/VTZF-51",
@@ -700,11 +700,11 @@ export const anime19685: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-53.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-53.html",
           "label": "FlyingDog｜VTZF-53 曲目與署名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.cdjapan.co.jp/product/VTZF-53",
@@ -714,11 +714,11 @@ export const anime19685: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-54.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-54.html",
           "label": "FlyingDog｜VTZF-54 曲目與署名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.cdjapan.co.jp/product/VTZF-54",
@@ -728,11 +728,11 @@ export const anime19685: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-55.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-55.html",
           "label": "FlyingDog｜VTZF-55 曲目與署名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.cdjapan.co.jp/product/VTZF-55",
@@ -742,11 +742,11 @@ export const anime19685: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-56.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-56.html",
           "label": "FlyingDog｜VTZF-56 曲目與署名",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.cdjapan.co.jp/product/VTZF-56",
@@ -782,17 +782,17 @@ export const anime19685: CuratedAnimeSeed = {
             "https://www.cdjapan.co.jp/product/VTCL-35181",
             "https://music.apple.com/jp/song/860422694",
             "https://www.mau2.com/anime/kanojogaflagwooraretara",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-51.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-51.html",
             "https://www.cdjapan.co.jp/product/VTZF-51",
             "https://books.rakuten.co.jp/rb/12709970/",
             "https://www.cdjapan.co.jp/product/VTZF-52",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-53.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-53.html",
             "https://www.cdjapan.co.jp/product/VTZF-53",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-54.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-54.html",
             "https://www.cdjapan.co.jp/product/VTZF-54",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-55.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-55.html",
             "https://www.cdjapan.co.jp/product/VTZF-55",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-56.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-56.html",
             "https://www.cdjapan.co.jp/product/VTZF-56",
             "https://cal.syoboi.jp/tid/3316"
           ],
@@ -809,17 +809,17 @@ export const anime19685: CuratedAnimeSeed = {
             "https://www.cdjapan.co.jp/product/VTCL-35181",
             "https://music.apple.com/jp/song/860422694",
             "https://www.mau2.com/anime/kanojogaflagwooraretara",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-51.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-51.html",
             "https://www.cdjapan.co.jp/product/VTZF-51",
             "https://books.rakuten.co.jp/rb/12709970/",
             "https://www.cdjapan.co.jp/product/VTZF-52",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-53.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-53.html",
             "https://www.cdjapan.co.jp/product/VTZF-53",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-54.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-54.html",
             "https://www.cdjapan.co.jp/product/VTZF-54",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-55.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-55.html",
             "https://www.cdjapan.co.jp/product/VTZF-55",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-56.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-56.html",
             "https://www.cdjapan.co.jp/product/VTZF-56",
             "https://cal.syoboi.jp/tid/3316"
           ],
@@ -836,17 +836,17 @@ export const anime19685: CuratedAnimeSeed = {
             "https://www.cdjapan.co.jp/product/VTCL-35181",
             "https://music.apple.com/jp/song/860422694",
             "https://www.mau2.com/anime/kanojogaflagwooraretara",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-51.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-51.html",
             "https://www.cdjapan.co.jp/product/VTZF-51",
             "https://books.rakuten.co.jp/rb/12709970/",
             "https://www.cdjapan.co.jp/product/VTZF-52",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-53.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-53.html",
             "https://www.cdjapan.co.jp/product/VTZF-53",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-54.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-54.html",
             "https://www.cdjapan.co.jp/product/VTZF-54",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-55.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-55.html",
             "https://www.cdjapan.co.jp/product/VTZF-55",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-56.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-56.html",
             "https://www.cdjapan.co.jp/product/VTZF-56",
             "https://cal.syoboi.jp/tid/3316"
           ],
@@ -911,7 +911,7 @@ export const anime19685: CuratedAnimeSeed = {
             "format"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-51.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-51.html",
             "https://www.cdjapan.co.jp/product/VTZF-51",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -941,7 +941,7 @@ export const anime19685: CuratedAnimeSeed = {
             "format"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-53.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-53.html",
             "https://www.cdjapan.co.jp/product/VTZF-53",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -956,7 +956,7 @@ export const anime19685: CuratedAnimeSeed = {
             "format"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-54.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-54.html",
             "https://www.cdjapan.co.jp/product/VTZF-54",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -971,7 +971,7 @@ export const anime19685: CuratedAnimeSeed = {
             "format"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-55.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-55.html",
             "https://www.cdjapan.co.jp/product/VTZF-55",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -986,7 +986,7 @@ export const anime19685: CuratedAnimeSeed = {
             "format"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-56.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-56.html",
             "https://www.cdjapan.co.jp/product/VTZF-56",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -1019,7 +1019,7 @@ export const anime19685: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-51.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-51.html",
             "https://www.cdjapan.co.jp/product/VTZF-51",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -1053,7 +1053,7 @@ export const anime19685: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-53.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-53.html",
             "https://www.cdjapan.co.jp/product/VTZF-53",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -1070,7 +1070,7 @@ export const anime19685: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-54.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-54.html",
             "https://www.cdjapan.co.jp/product/VTZF-54",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -1087,7 +1087,7 @@ export const anime19685: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-55.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-55.html",
             "https://www.cdjapan.co.jp/product/VTZF-55",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],
@@ -1104,7 +1104,7 @@ export const anime19685: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTZF-56.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTZF-56.html",
             "https://www.cdjapan.co.jp/product/VTZF-56",
             "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A024755/VTCL-35181.html"
           ],

@@ -3126,7 +3126,7 @@ export const idolTimePripara: CuratedAnimeSeed = {
           "groupName": "プリパラ ドリーム☆オールスターズ"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3226,6 +3226,27 @@ export const idolTimePripara: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1012518",
+          "label": "Avex｜season.2 合集兩版、品番及光碟配置",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/EYCA-10983",
+          "label": "CDJapan｜DX 版 CD 第 2 碟第 6 軌 TV size",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/EYCA-10986",
+          "label": "CDJapan｜通常盤 CD 第 2 碟第 6 軌 TV size",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3580,6 +3601,38 @@ export const idolTimePripara: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1056591817"
+        },
+        {
+          "target": "release",
+          "targetId": "eyca-10983-4-b",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "catalog_number",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1012518",
+            "https://www.cdjapan.co.jp/product/EYCA-10983"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "eyca-10986-7",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "catalog_number",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1012518",
+            "https://www.cdjapan.co.jp/product/EYCA-10986"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -3865,6 +3918,48 @@ export const idolTimePripara: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        },
+        {
+          "id": "eyca-10983-4-b",
+          "title": "プリパラ☆ミュージックコレクション season.2",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "DX 2CD＋DVD",
+          "tracks": [
+            {
+              "title": "レインボウ・メロディー♪ -TV size-",
+              "disc": 2,
+              "position": 6,
+              "recordingId": "pripara-rainbow-melody-song-tv"
+            }
+          ],
+          "catalogNumber": "EYCA-10983～4/B",
+          "date": {
+            "value": "2016-06-22",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "eyca-10986-7",
+          "title": "プリパラ☆ミュージックコレクション season.2",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "通常盤 2CD",
+          "tracks": [
+            {
+              "title": "レインボウ・メロディー♪ -TV size-",
+              "disc": 2,
+              "position": 6,
+              "recordingId": "pripara-rainbow-melody-song-tv"
+            }
+          ],
+          "catalogNumber": "EYCA-10986～7",
+          "date": {
+            "value": "2016-06-22",
+            "precision": "day"
+          }
         }
       ],
       "followUp": [
@@ -3875,6 +3970,14 @@ export const idolTimePripara: CuratedAnimeSeed = {
           "note": "節目表確認第 50 話片尾，尚待比對 2015 商售 TVsize 與 2018 原播片尾。",
           "resumeWhen": "取得第 50 話日本原播掛字及末段聲軌。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "note": "同曲的其他演出名義或版本未能確定本段電視用曲的對應影片。",
+          "resumeWhen": "發行方或節目官方頻道提供符合本次演出名義的影片、話次或錄音標示時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-27"
         }
       ]
     },

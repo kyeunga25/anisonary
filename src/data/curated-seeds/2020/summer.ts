@@ -23359,7 +23359,7 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "label": "作品方、放送方或唱片公司正式資料",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://yanaginagi.net/discography/%E3%83%A6%E3%82%AD%E3%83%88%E3%82%AD/",
@@ -23387,14 +23387,14 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "label": "原期歌曲、名義與逐話用途交叉核對",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://anitubu.com/archives/post-41019.html",
           "label": "原期歌曲、名義與逐話用途交叉核對",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://yanaginagi.net/discography/yukiharuame/",
@@ -23415,14 +23415,14 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "label": "Apple Music HK 區曲目",
           "role": "cross_check",
           "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1804639886",
           "label": "Apple Music HK 區曲目",
           "role": "cross_check",
           "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/album/1804590236",
@@ -23444,6 +23444,27 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1804639603",
+          "label": "Apple Music 日本目錄｜ユキトキ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1804639886",
+          "label": "Apple Music 日本目錄｜ユキトキ（Instrumental）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html",
+          "label": "TBS 第一期音樂｜〈ユキトキ〉片頭、GNCA-0269 及 GNCA-1375",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
@@ -23484,13 +23505,11 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           ],
           "sourceUrls": [
             "https://www.tbs.co.jp/anime/oregairu/story/index.html",
-            "https://yanaginagi.net/discography/%E3%83%A6%E3%82%AD%E3%83%88%E3%82%AD/",
-            "https://cal.syoboi.jp/tid/5595",
-            "https://www.mau2.com/anime/yahariorenoseishunlovekomehamatigatteiru-3",
             "https://tricast.org/oregairu-fin-12/",
-            "https://anitubu.com/archives/post-41019.html"
+            "https://anitubu.com/archives/post-41019.html",
+            "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html"
           ],
-          "verifiedAt": "2026-11-15",
+          "verifiedAt": "2026-12-27",
           "targetId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4"
         },
         {
@@ -23589,23 +23608,25 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
         {
           "target": "link",
           "fields": [
-            "url"
+            "url",
+            "type"
           ],
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804639603"
           ],
-          "verifiedAt": "2026-11-15",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1804639603"
         },
         {
           "target": "link",
           "fields": [
-            "url"
+            "url",
+            "type"
           ],
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804639886"
           ],
-          "verifiedAt": "2026-11-15",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1804639886"
         },
         {
@@ -23660,6 +23681,30 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-15",
           "targetId": "-jDE0biy_Gg"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1804639603"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1804639603"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1804639886"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1804639886"
         }
       ],
       "followUp": [
@@ -23668,13 +23713,13 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
             "recordings",
             "platform_availability"
           ],
-          "note": "原曲及第12話播放位置已核；片尾的原播掛字、使用剪輯及母帶待查。",
+          "note": "同期觀察確認歌曲由正篇延續到片尾。原播掛字的用曲分類、實際剪輯及母帶仍待核。",
           "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
+          "checkedAt": "2026-12-27"
         }
       ],
       "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第12話特別片尾（2020/9/25）；第一期片頭歌曲在正篇收尾開始並延續至片尾",
+      "usageLabel": "第 12 話特別片尾（2020 年 9 月 25 日）。〈ユキトキ〉由正篇收尾開始，延續至片尾。",
       "releaseDate": "2013-04-17",
       "recordings": [
         {
@@ -23783,7 +23828,7 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "region": "HK",
           "releaseId": "apple-hk-1804639583",
           "availability": "unknown",
-          "verifiedAt": "2026-11-15",
+          "verifiedAt": "2026-12-27",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single"
         },
         {
@@ -23794,7 +23839,7 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "region": "HK",
           "releaseId": "apple-hk-1804639583",
           "availability": "unknown",
-          "verifiedAt": "2026-11-15",
+          "verifiedAt": "2026-12-27",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
         },
         {
@@ -23807,6 +23852,26 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "availability": "unknown",
           "verifiedAt": "2026-11-15",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-yukiharuame-tvsize"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1804639603",
+          "platform": "Apple Music",
+          "label": "日本｜ユキトキ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1804639886",
+          "platform": "Apple Music",
+          "label": "日本｜ユキトキ（Instrumental）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental",
+          "verifiedAt": "2026-12-27"
         }
       ]
     },
@@ -23823,14 +23888,14 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "label": "作品方、放送方或唱片公司正式資料",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html",
           "label": "作品方、放送方或唱片公司正式資料",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.tbs.co.jp/anime/oregairu/cd/cd04.html",
@@ -23844,7 +23909,7 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "label": "原期歌曲、名義與逐話用途交叉核對",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-15"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/5595",
@@ -23852,9 +23917,52 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1804650066",
+          "label": "Apple Music 香港目錄｜やはりこのキャラソンはまちがっている。",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1804650067",
+          "label": "Apple Music 香港目錄｜Bitter Bitter Sweet",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1804650067",
+          "label": "Apple Music 日本目錄｜Bitter Bitter Sweet",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "url": "https://music.apple.com/hk/song/1804650067",
+          "platform": "Apple Music",
+          "label": "香港｜Bitter Bitter Sweet",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-bitter-bitter-sweet-song-2013-character-album",
+          "releaseId": "apple-hk-1804650066",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1804650067",
+          "platform": "Apple Music",
+          "label": "日本｜Bitter Bitter Sweet",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-bitter-bitter-sweet-song-2013-character-album",
+          "verifiedAt": "2026-12-27"
+        }
+      ],
       "evidence": [
         {
           "target": "anime_use",
@@ -23863,12 +23971,10 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           ],
           "sourceUrls": [
             "https://www.tbs.co.jp/anime/oregairu/story/story01.html",
-            "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html",
-            "https://www.tbs.co.jp/anime/oregairu/cd/cd04.html",
             "https://www.mau2.com/anime/yahariorenoseishunlovekomehamatigatteiru-3/ep/1",
-            "https://cal.syoboi.jp/tid/5595"
+            "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html"
           ],
-          "verifiedAt": "2026-11-15",
+          "verifiedAt": "2026-12-27",
           "targetId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-in-1"
         },
         {
@@ -23940,6 +24046,44 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-15",
           "targetId": "gnca-1572"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1804650066"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1804650066"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1804650067"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1804650067"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1804650067"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1804650067"
         }
       ],
       "sourceMode": "explicit",
@@ -24000,6 +24144,26 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           ],
           "label": "NBCUniversal Entertainment Japan",
           "catalogNumber": "GNCA-1572"
+        },
+        {
+          "id": "apple-hk-1804650066",
+          "title": "TVアニメ「やはり俺の青春ラブコメはまちがっている。」キャラクターソング集 やはりこのキャラソンはまちがっている。",
+          "type": "album",
+          "date": {
+            "value": "2013-07-10",
+            "precision": "day"
+          },
+          "artistDisplayName": "群星",
+          "edition": "香港區數位版",
+          "region": "HK",
+          "tracks": [
+            {
+              "title": "Bitter Bitter Sweet",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-bitter-bitter-sweet-song-2013-character-album"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -24008,9 +24172,9 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
             "recordings",
             "platform_availability"
           ],
-          "note": "原錄音由歌曲商品確認；此季第1話的片段和唱片母帶關係仍待核。",
+          "note": "港日曲目頁列 2013 年角色歌原錄音。第三期第 1 話的實際剪輯及母帶對應仍待核。",
           "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
+          "checkedAt": "2026-12-27"
         }
       ]
     }
@@ -38274,29 +38438,29 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
         "2020-summer",
         "2020-fall"
       ],
-      "usageLabel": "日本TVPartⅠ常規片頭。第1話原版已列此曲。日本TV第14、15話合併於一個時段播出。個別片頭、片尾有否省略仍待當日電視音軌。",
+      "usageLabel": "PartⅠ常規片頭。TOKYO MX 第 1 話片末掛字列為片頭曲。第 14、15 話於 10 月 5 日連播，片頭剪輯仍待逐話核對。",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://pierrot.jp/archive/2015/tv10_37.html",
-          "label": "studioぴえろ：日本製作、Netflix先行日期與兩部各自話數",
+          "label": "studioぴえろ｜PartⅠ、Ⅱ原配信日期、話數、製作與音樂",
           "language": "ja",
           "role": "first_party",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://news.pierrot.jp/onair-heromask/",
-          "label": "studioぴえろ：2020年TOKYO MX首播時段",
+          "label": "studioぴえろ｜TOKYO MX 2020 年 7 月 2 日首播",
           "language": "ja",
           "role": "first_party",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.animatetimes.com/tag/details.php?id=7536",
-          "label": "animate Times：兩部日本電視播期與兩首主題曲",
+          "label": "animate Times｜兩段日本電視播期及兩首器樂主題曲",
           "language": "ja",
           "role": "cross_check",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/heromask",
@@ -38360,6 +38524,20 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "language": "ja",
           "role": "first_party",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://anitubu.com/archives/post-38431.html",
+          "label": "TOKYO MX 第 1 話同期實況｜片末掛字同列兩首主題",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/420566",
+          "label": "OTOTOY｜Sotsu Music 高解析原聲帶 Vol.2 第 26、27 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -38372,10 +38550,9 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
             "https://pierrot.jp/archive/2015/tv10_37.html",
             "https://news.pierrot.jp/onair-heromask/",
             "https://www.animatetimes.com/tag/details.php?id=7536",
-            "https://www.mau2.com/anime/heromask",
-            "https://aniphoria.com/anime/hero-mask"
+            "https://anitubu.com/archives/post-38431.html"
           ],
-          "verifiedAt": "2026-11-20",
+          "verifiedAt": "2026-12-27",
           "targetId": "hero-mask-tv-2020-op-1"
         },
         {
@@ -38512,6 +38689,32 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "31Y0N0hbTcw"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/420566"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "ototoy-jp-420566"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/420566"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://ototoy.jp/_/default/p/420566"
         }
       ],
       "recordings": [
@@ -38565,6 +38768,17 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "releaseId": "awa-jp-18827d3e643bf15b5364",
           "availability": "available",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "OTOTOY",
+          "label": "日本｜原聲帶 Vol.2（高解析下載）",
+          "linkType": "digital_purchase",
+          "region": "JP",
+          "releaseId": "ototoy-jp-420566",
+          "recordingId": "hero-mask-tv-2020-op-1-song-ost",
+          "url": "https://ototoy.jp/_/default/p/420566",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "releases": [
@@ -38627,18 +38841,39 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
               "recordingId": "hero-mask-tv-2020-op-1-song-ost"
             }
           ]
+        },
+        {
+          "id": "ototoy-jp-420566",
+          "title": "オリジナルアニメーション「HERO MASK」オリジナルサウンドトラック Vol.2",
+          "artistDisplayName": "加藤久貴",
+          "type": "soundtrack",
+          "region": "JP",
+          "edition": "OTOTOY 日本數位版（24 bit／48 kHz）",
+          "date": {
+            "value": "2019-08-24",
+            "precision": "day"
+          },
+          "label": "Sotsu Music",
+          "tracks": [
+            {
+              "title": "Hero Mask",
+              "disc": 1,
+              "position": 26,
+              "recordingId": "hero-mask-tv-2020-op-1-song-ost"
+            }
+          ]
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-27",
       "followUp": [
         {
           "fields": [
             "use_quarters",
-            "recordings"
+            "recording_format"
           ],
-          "note": "日本TV第14、15話合併於一個時段播出。個別片頭、片尾有否省略仍待當日電視音軌。",
-          "resumeWhen": "可公開核對TOKYO MX原播各話掛字或完整時段音軌時，核對連播與原版剪輯。",
-          "checkedAt": "2026-11-20"
+          "note": "第 1 話有電視版片頭掛字轉錄。第 14、15 話連播及其他各話的片頭剪輯待核。原聲帶第 26 軌長約 1:34，電視剪輯及母帶對應待核。",
+          "resumeWhen": "取得實際 TOKYO MX 原播各話掛字或完整時段音軌後，逐話核對連播段落及錄音。",
+          "checkedAt": "2026-12-27"
         }
       ],
       "youtubeUrl": "https://www.youtube.com/watch?v=31Y0N0hbTcw"
@@ -38654,29 +38889,29 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
         "2020-summer",
         "2020-fall"
       ],
-      "usageLabel": "日本TVPartⅠ原版第2–15話片尾，第1話沒有片尾曲。TOKYO MX第12話片末亦有同期記錄。日本TV第14、15話合併於一個時段播出。個別片頭、片尾有否省略仍待當日電視音軌。",
+      "usageLabel": "PartⅠ常規片尾。TOKYO MX 第 1 話的片末掛字列為片尾曲，第 12 話有同期觀眾確認聽見。第 14、15 話於 10 月 5 日連播。",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://pierrot.jp/archive/2015/tv10_37.html",
-          "label": "studioぴえろ：日本製作、Netflix先行日期與兩部各自話數",
+          "label": "studioぴえろ｜PartⅠ、Ⅱ原配信日期、話數、製作與音樂",
           "language": "ja",
           "role": "first_party",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://news.pierrot.jp/onair-heromask/",
-          "label": "studioぴえろ：2020年TOKYO MX首播時段",
+          "label": "studioぴえろ｜TOKYO MX 2020 年 7 月 2 日首播",
           "language": "ja",
           "role": "first_party",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.animatetimes.com/tag/details.php?id=7536",
-          "label": "animate Times：兩部日本電視播期與兩首主題曲",
+          "label": "animate Times｜兩段日本電視播期及兩首器樂主題曲",
           "language": "ja",
           "role": "cross_check",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/heromask",
@@ -38694,10 +38929,10 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
         },
         {
           "url": "https://anitubu.com/archives/post-40852.html",
-          "label": "2020年9月17日TOKYO MX第12話片末播出記錄",
+          "label": "TOKYO MX 第 12 話同期實況｜片尾聽見 End Credits",
           "language": "ja",
           "role": "cross_check",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://s.awa.fm/album/18827d3e643bf15b5364",
@@ -38740,6 +38975,20 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "language": "ja",
           "role": "first_party",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://anitubu.com/archives/post-38431.html",
+          "label": "TOKYO MX 第 1 話同期實況｜片末掛字同列兩首主題",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/420566",
+          "label": "OTOTOY｜Sotsu Music 高解析原聲帶 Vol.2 第 26、27 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -38752,11 +39001,10 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
             "https://pierrot.jp/archive/2015/tv10_37.html",
             "https://news.pierrot.jp/onair-heromask/",
             "https://www.animatetimes.com/tag/details.php?id=7536",
-            "https://www.mau2.com/anime/heromask",
-            "https://aniphoria.com/anime/hero-mask",
+            "https://anitubu.com/archives/post-38431.html",
             "https://anitubu.com/archives/post-40852.html"
           ],
-          "verifiedAt": "2026-11-20",
+          "verifiedAt": "2026-12-27",
           "targetId": "hero-mask-tv-2020-ed-1"
         },
         {
@@ -38881,6 +39129,32 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "https://s.awa.fm/track/79aac2b552bf0fe0a992"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/420566"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "ototoy-jp-420566"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/420566"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://ototoy.jp/_/default/p/420566"
         }
       ],
       "recordings": [
@@ -38934,6 +39208,17 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "releaseId": "awa-jp-18827d3e643bf15b5364",
           "availability": "available",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "OTOTOY",
+          "label": "日本｜原聲帶 Vol.2（高解析下載）",
+          "linkType": "digital_purchase",
+          "region": "JP",
+          "releaseId": "ototoy-jp-420566",
+          "recordingId": "hero-mask-tv-2020-ed-1-song-ost",
+          "url": "https://ototoy.jp/_/default/p/420566",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "releases": [
@@ -38996,18 +39281,39 @@ export const curated2020SummerSeeds: CuratedCatalogAnimeSeed[] = [
               "recordingId": "hero-mask-tv-2020-ed-1-song-ost"
             }
           ]
+        },
+        {
+          "id": "ototoy-jp-420566",
+          "title": "オリジナルアニメーション「HERO MASK」オリジナルサウンドトラック Vol.2",
+          "artistDisplayName": "加藤久貴",
+          "type": "soundtrack",
+          "region": "JP",
+          "edition": "OTOTOY 日本數位版（24 bit／48 kHz）",
+          "date": {
+            "value": "2019-08-24",
+            "precision": "day"
+          },
+          "label": "Sotsu Music",
+          "tracks": [
+            {
+              "title": "End Credits",
+              "disc": 1,
+              "position": 27,
+              "recordingId": "hero-mask-tv-2020-ed-1-song-ost"
+            }
+          ]
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-27",
       "followUp": [
         {
           "fields": [
             "use_quarters",
-            "recordings"
+            "recording_format"
           ],
-          "note": "日本TV第14、15話合併於一個時段播出。個別片頭、片尾有否省略仍待當日電視音軌。",
-          "resumeWhen": "可公開核對TOKYO MX原播各話掛字或完整時段音軌時，核對連播與原版剪輯。",
-          "checkedAt": "2026-11-20"
+          "note": "第 1 話同期電視掛字列出片尾曲，第 12 話同期實況指認片尾曲。第 1、14、15 話的實際樂段及與原聲帶約 1:35 的錄音對應待核。",
+          "resumeWhen": "取得實際 TOKYO MX 原播各話掛字或完整時段音軌後，逐話核對連播段落及錄音。",
+          "checkedAt": "2026-12-27"
         }
       ]
     }

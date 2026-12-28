@@ -918,7 +918,7 @@ export const anime21603: CuratedAnimeSeed = {
           "label": "ANCAFE official｜JIBUN 短版 MV",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.neowing.co.jp/product/JBCW-6009",
@@ -1003,6 +1003,27 @@ export const anime21603: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://artist.cdjournal.com/d/jibun/4115121765",
+          "label": "CDJournal｜JBCW-6008 初回限定盤碟1曲1",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://joshinweb.jp/dps/art/332507.html",
+          "label": "Joshin｜JIBUN 三個實體版別",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://www.kinokuniya.co.jp/f/dsg-10-4560109082469",
+          "label": "紀伊國屋書店｜JBCW-6010 通常盤首曲",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
         }
       ],
       "evidence": [
@@ -1181,6 +1202,40 @@ export const anime21603: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "Q8l4nvsgpnE"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=NV_N0Jk64vc",
+            "https://artist.cdjournal.com/d/jibun/4115121765",
+            "https://joshinweb.jp/dps/art/332507.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "jbcw-6008"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=NV_N0Jk64vc",
+            "https://www.kinokuniya.co.jp/f/dsg-10-4560109082469",
+            "https://joshinweb.jp/dps/art/332507.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "jbcw-6010"
         }
       ],
       "links": [
@@ -1272,6 +1327,48 @@ export const anime21603: CuratedAnimeSeed = {
             }
           ],
           "catalogNumber": "JBCW-6009",
+          "date": {
+            "value": "2016-03-16",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcw-6008",
+          "title": "JIBUN",
+          "type": "single",
+          "artistDisplayName": "アンティック-珈琲店-",
+          "region": "JP",
+          "edition": "初回限定盤",
+          "tracks": [
+            {
+              "title": "JIBUN",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "duel-masters-vsrf-ed-1-song-single"
+            }
+          ],
+          "catalogNumber": "JBCW-6008",
+          "date": {
+            "value": "2016-03-16",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "jbcw-6010",
+          "title": "JIBUN",
+          "type": "single",
+          "artistDisplayName": "アンティック-珈琲店-",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "JIBUN",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "duel-masters-vsrf-ed-1-song-single"
+            }
+          ],
+          "catalogNumber": "JBCW-6010",
           "date": {
             "value": "2016-03-16",
             "precision": "day"

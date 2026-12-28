@@ -30,6 +30,47 @@ test.afterEach(async ({ page }) => {
   }
 });
 
+test("cross-season search links to an exact work title outside the current page", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/search/");
+  const input = page.getByRole("searchbox");
+  const shortcuts = page.locator("[data-search-exact-titles]");
+  const rows = page.locator("#catalog-search-results [data-catalog-result]");
+  const cPath = "/anime/c-the-money-of-soul-and-possibility-control/";
+
+  await input.fill("Ｃ");
+  const exactC = shortcuts.getByRole("link", { name: "C", exact: true });
+  await expect(exactC).toHaveAttribute("href", cPath);
+  await expect(rows.locator(`a[href^="${cPath}"]`)).toHaveCount(0);
+  await expect(rows).toHaveCount(24);
+  await expect(page.locator("[data-search-page]")).toContainText("第 1／");
+
+  await page.locator(".playlist-filters summary").click();
+  await page.getByRole("combobox", { name: "年份", exact: true }).selectOption("2011");
+  await expect(exactC).toBeVisible();
+  await expect(rows.first().locator(".song-row__season")).toContainText("2011");
+  await page.getByRole("combobox", { name: "年份", exact: true }).selectOption("2012");
+  await expect(rows.first().locator(".song-row__season")).toContainText("2012");
+  await expect(shortcuts).toBeHidden();
+
+  await page.getByRole("button", { name: "重設" }).click();
+  await input.fill("K");
+  await expect(shortcuts.getByRole("link", { name: "K", exact: true })).toHaveAttribute("href", "/anime/k/");
+  await page.getByRole("combobox", { name: "搜尋範圍", exact: true }).selectOption("songs");
+  await expect(shortcuts).toBeHidden();
+  await page.getByRole("combobox", { name: "搜尋範圍", exact: true }).selectOption("anime");
+  await input.fill("[C] THE MONEY OF SOUL AND POSSIBILITY CONTROL");
+  await expect(rows.locator(`a[href^="${cPath}"]`).first()).toBeVisible();
+  await expect(shortcuts).toBeHidden();
+
+  await input.fill("不可能找到的動畫名稱");
+  await expect(page.locator("[data-catalog-search-empty]")).toBeVisible();
+  await expect(shortcuts).toBeHidden();
+  await input.press("Escape");
+  await expect(shortcuts).toBeHidden();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
 test("the built static API serves the whole catalogue with consistent details and real 404s", async ({ request }) => {
   test.setTimeout(60_000);
   await expect(smokePublicApi(new ApiProvider(`${origin}/api/v1`))).resolves.toEqual({
@@ -90,10 +131,15 @@ test("playlist browsing opens all anime songs and preserves sources, media conse
   const reviewedWeekday = curatedAnimeDetails.find((anime) => anime.slug === "youjo-senki-2")!.editorialWeekday;
   await page.getByLabel("播出星期").selectOption(String(reviewedWeekday));
   await page.getByRole("searchbox").fill("幼女");
-  await expect(page.locator("[data-theme-result]")).toHaveCount(2);
+  await expect(page.locator("[data-theme-result]")).toHaveCount(3);
+  const opening = page.locator('a[href="/anime/youjo-senki-2/#theme-youjo-senki-2-op-1"]');
+  const finale = page.locator('a[href="/anime/youjo-senki-2/#theme-youjo-senki-2-ed-2"]');
+  await expect(opening).toContainText("Why? RED induction");
+  await expect(finale).toContainText("Why? RED induction");
   await page.route("https://s4.anilist.co/**", (route) => route.abort());
-  await page.locator(".song-row").filter({ hasText: "Why? RED induction" }).click();
-  await expect(page).toHaveURL(/\/anime\/youjo-senki-2\/$/);
+  await opening.click();
+  await expect(page).toHaveURL(/\/anime\/youjo-senki-2\/#theme-youjo-senki-2-op-1$/);
+  await expect(page.locator("#theme-youjo-senki-2-op-1")).toBeInViewport();
   await expect(page.getByRole("heading", { name: /全部主題曲/ })).toBeVisible();
   await expect(page.locator(".theme-card__details")).toHaveCount(0);
   await expect(page.getByRole("list", { name: "歌曲核對來源" }).first()).toBeVisible();
@@ -103,7 +149,8 @@ test("playlist browsing opens all anime songs and preserves sources, media conse
   await expect(page.getByRole("link", { name: /回報資料問題/ })).toHaveAttribute("href", /catalog-correction\.yml/);
   await expect(page.locator('[data-poster]').first()).toHaveAttribute("data-poster-state", "unavailable");
   await expect(page.getByRole("img", { name: /圖片暫時無法載入/ })).toBeVisible();
-  await expect(page.locator(".theme-card")).toHaveCount(2);
+  await expect(page.locator(".theme-card")).toHaveCount(3);
+  await expect(page.locator("#theme-youjo-senki-2-ed-2")).toContainText("第12話片尾曲");
   await expect(page.getByRole("heading", { name: "Weiter! Weiter!", exact: true })).toBeVisible();
   await page.screenshot({ path: testInfo.outputPath("anime-detail-desktop.png") });
   const jsonLd = JSON.parse(await page.locator('script[type="application/ld+json"]').textContent() ?? "{}");
@@ -120,7 +167,7 @@ test("playlist browsing opens all anime songs and preserves sources, media conse
   expect(youtubeRequests.some((url) => url.includes("youtube-nocookie.com"))).toBe(true);
   expect(youtubeRequests.some((url) => url.includes("ytimg"))).toBe(false);
 
-  const link = page.getByRole("list", { name: "音樂平台與購買連結" }).locator('a[href="https://nex-tone.link/GPsD8PYbf"]');
+  const link = page.locator("#theme-youjo-senki-2-op-1").getByRole("list", { name: "音樂平台與購買連結" }).locator('a[href="https://nex-tone.link/GPsD8PYbf"]');
   await expect(link).toHaveAttribute("rel", /noopener.*noreferrer/);
   const popupPromise = page.waitForEvent("popup");
   await link.click();
@@ -163,6 +210,7 @@ test("playlist browsing opens all anime songs and preserves sources, media conse
 
 const tanyaSearchResultUrls = [
   "/anime/youjo-senki-2/#theme-youjo-senki-2-op-1",
+  "/anime/youjo-senki-2/#theme-youjo-senki-2-ed-2",
   "/anime/youjo-senki/#theme-youjo-senki-op-1",
   "/anime/youjo-senki/#theme-youjo-senki-ed-3"
 ];
@@ -242,11 +290,24 @@ test("song library and local search combine quarters, sorting, multilingual inpu
   await expect(target.getByRole("heading", { name: "KICK BACK", exact: true })).toBeVisible();
   await expect(target.locator("iframe")).toHaveCount(0);
 
-  const hasAlbumExample = (theme: typeof curatedAnimeDetails[number]["themes"][number]) => theme.releases?.some((release) => release.type === "album") && theme.credits.some((credit) => credit.role === "group_member") && theme.links.some((link) => link.platform === "Apple Music");
+  // An album title can also match the romanized title of another song.
+  await page.goto("/search/");
+  await input.fill("PYRAMID");
+  for (const slug of ["koori-no-jouheki", "ore-dake-haireru-kakushi-dungeon"]) {
+    await expect(results.locator(`a[href="/anime/${slug}/#theme-${slug}-op-1"]`)).toHaveCount(1);
+  }
+
+  const hasAlbumExample = (theme: typeof curatedAnimeDetails[number]["themes"][number]) =>
+    Boolean(theme.recordings?.length) &&
+    theme.releases?.some((release) => release.type === "album" && release.tracks.some((track) => !track.recordingId)) &&
+    theme.credits.some((credit) => credit.role === "group_member") &&
+    theme.links.some((link) => link.platform === "Apple Music");
   const enrichedAnime = curatedAnimeDetails.find((anime) => anime.themes.some(hasAlbumExample))!;
   const enrichedTheme = enrichedAnime.themes.find(hasAlbumExample)!;
-  await page.goto("/search/");
-  await input.fill(enrichedTheme.releases![0]!.title);
+  const album = enrichedTheme.releases!.find((release) =>
+    release.type === "album" && release.tracks.some((track) => !track.recordingId)
+  )!;
+  await input.fill(album.title);
   await expect(results).toHaveCount(1);
   await results.locator("a").click();
   await expect(page).toHaveURL(`${origin}/anime/${enrichedAnime.slug}/#theme-${enrichedTheme.id}`);
@@ -259,7 +320,15 @@ test("song library and local search combine quarters, sorting, multilingual inpu
   await expect(enrichedCard.locator(".field-evidence")).toHaveAttribute("open", "");
   await expect(enrichedCard.locator(".field-evidence")).toContainText(enrichedTheme.evidence![0]!.verifiedAt);
   const albumLink = enrichedTheme.links.find((link) => link.platform === "Apple Music")!;
-  await expect(enrichedCard.getByRole("link", { name: albumLink.label, exact: true })).toHaveAttribute("href", albumLink.url);
+  const platformLink = enrichedCard.locator(".external-links a").filter({
+    has: page.getByText(albumLink.label, { exact: true })
+  });
+  await expect(platformLink).toHaveAttribute("href", albumLink.url);
+  for (const [kind, id] of [["recording", albumLink.recordingId], ["release", albumLink.releaseId]] as const) {
+    if (!id) continue;
+    const relation = enrichedCard.locator(`li[id$="-${kind}-${id}"] .relation-links`);
+    await expect(relation.getByRole("link", { name: albumLink.label, exact: true })).toHaveAttribute("href", albumLink.url);
+  }
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: testInfo.outputPath("recording-release-mobile.png") });
   await page.setViewportSize({ width: 1536, height: 1024 });
@@ -364,7 +433,13 @@ test("year and quarter browsing works with a mobile keyboard, without JavaScript
     await nativePage.getByRole("link", { name: /2019.*個季度/ }).click();
     await nativePage.locator('a[href="/seasons/2019-summer/"]').click();
     await expect(nativePage.getByRole("heading", { name: "2019 夏季動畫" })).toBeVisible();
-    await nativePage.locator('.song-row[href^="/anime/"]').first().click();
+    const song = nativePage.locator('.song-row[href^="/anime/"]').first();
+    const target = await song.getAttribute("href");
+    expect(target).toMatch(/#theme-.+$/);
+    await song.focus();
+    await nativePage.keyboard.press("Enter");
+    await expect(nativePage).toHaveURL(new URL(target!, origin).href);
+    await expect(nativePage.locator(".theme-card:target")).toBeInViewport();
     await expect(nativePage.getByRole("heading", { level: 1 })).toBeVisible();
   } finally {
     await nativeContext.close();

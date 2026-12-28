@@ -80,7 +80,7 @@ export const anime14813: CuratedAnimeSeed = {
       "seasonIds": [
         "2013-spring"
       ],
-      "usageLabel": "第 1–13 話片頭。",
+      "usageLabel": "第 1–12 話及電視番外篇（分話索引第 13 話）片頭。",
       "credits": [
         {
           "name": "やなぎなぎ",
@@ -107,7 +107,7 @@ export const anime14813: CuratedAnimeSeed = {
           "label": "TBS｜主題曲、角色專輯與各版編曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/album/1804639583",
@@ -142,42 +142,42 @@ export const anime14813: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜ユキトキ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1804639603",
           "label": "Apple Music｜日本｜ユキトキ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1804639886",
           "label": "Apple Music｜香港｜ユキトキ（Instrumental）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1804639886",
           "label": "Apple Music｜日本｜ユキトキ（Instrumental）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1804590238",
           "label": "Apple Music｜香港｜ユキトキ（TV Size）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1804590238",
           "label": "Apple Music｜日本｜ユキトキ（TV Size）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.youtube.com/watch?v=T6z_Ab3OAxk",
@@ -192,6 +192,41 @@ export const anime14813: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1804639583",
+          "label": "Apple Music 香港目錄｜ユキトキ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1804590236",
+          "label": "Apple Music 香港目錄｜ユキハルアメ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.tbs.co.jp/anime/oregairu/cd/cd05.html",
+          "label": "TBS 十週年紀念發行｜〈ユキハルアメ〉曲目 2 為〈ユキトキ〉TV Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.tbs.co.jp/anime/oregairu/1st/story/index-j.html",
+          "label": "TBS 第一期逐話｜第 1–12 話及電視番外編",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.mau2.com/anime/yahariorenoseishunlovekomehamatigatteiru/ep/13",
+          "label": "まうまう｜第一期番外編（索引第 13 話）片頭",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -217,13 +252,11 @@ export const anime14813: CuratedAnimeSeed = {
             "usage"
           ],
           "sourceUrls": [
+            "https://www.tbs.co.jp/anime/oregairu/1st/story/index-j.html",
             "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html",
-            "https://music.apple.com/jp/album/1804639583",
-            "https://ja.wikipedia.org/wiki/%E3%82%84%E3%81%AF%E3%82%8A%E4%BF%BA%E3%81%AE%E9%9D%92%E6%98%A5%E3%83%A9%E3%83%96%E3%82%B3%E3%83%A1%E3%81%AF%E3%81%BE%E3%81%A1%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82_%28%E3%82%A2%E3%83%8B%E3%83%A1%29",
-            "https://music.apple.com/jp/album/1804590236",
-            "https://cal.syoboi.jp/tid/2911"
+            "https://www.mau2.com/anime/yahariorenoseishunlovekomehamatigatteiru/ep/13"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-op-1"
         },
         {
@@ -264,7 +297,7 @@ export const anime14813: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804639603"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1804639603"
         },
         {
@@ -276,7 +309,7 @@ export const anime14813: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1804639603"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1804639603"
         },
         {
@@ -303,7 +336,7 @@ export const anime14813: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804639886"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1804639886"
         },
         {
@@ -315,7 +348,7 @@ export const anime14813: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1804639886"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1804639886"
         },
         {
@@ -341,7 +374,7 @@ export const anime14813: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804590238"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1804590238"
         },
         {
@@ -353,7 +386,7 @@ export const anime14813: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1804590238"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1804590238"
         },
         {
@@ -396,6 +429,36 @@ export const anime14813: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "rbgLbOssILo"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1804639583",
+            "https://www.tbs.co.jp/anime/oregairu/1st/disc/cd.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1804639583"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1804590236",
+            "https://www.tbs.co.jp/anime/oregairu/cd/cd05.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1804590236"
         }
       ],
       "links": [
@@ -406,8 +469,9 @@ export const anime14813: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
-          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single",
+          "releaseId": "apple-hk-1804639583"
         },
         {
           "url": "https://music.apple.com/jp/song/1804639603",
@@ -416,7 +480,7 @@ export const anime14813: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single"
         },
         {
@@ -426,8 +490,9 @@ export const anime14813: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
-          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental",
+          "releaseId": "apple-hk-1804639583"
         },
         {
           "url": "https://music.apple.com/jp/song/1804639886",
@@ -436,7 +501,7 @@ export const anime14813: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
         },
         {
@@ -446,8 +511,9 @@ export const anime14813: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
-          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-yukiharuame-tvsize"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-yukiharuame-tvsize",
+          "releaseId": "apple-hk-1804590236"
         },
         {
           "url": "https://music.apple.com/jp/song/1804590238",
@@ -456,7 +522,7 @@ export const anime14813: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-yukiharuame-tvsize"
         }
       ],
@@ -508,16 +574,65 @@ export const anime14813: CuratedAnimeSeed = {
             }
           ],
           "label": "NBCUniversal Entertainment Japan"
+        },
+        {
+          "id": "apple-hk-1804639583",
+          "title": "ユキトキ",
+          "type": "single",
+          "date": {
+            "value": "2013-04-17",
+            "precision": "day"
+          },
+          "artistDisplayName": "やなぎなぎ",
+          "edition": "香港區數位版",
+          "region": "HK",
+          "tracks": [
+            {
+              "title": "ユキトキ",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-commercial-single"
+            },
+            {
+              "title": "ユキトキ（Instrumental）",
+              "position": 4,
+              "disc": 1,
+              "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-single-instrumental"
+            }
+          ],
+          "label": "NBCUniversal Entertainment Japan"
+        },
+        {
+          "id": "apple-hk-1804590236",
+          "title": "ユキハルアメ",
+          "type": "ep",
+          "date": {
+            "value": "2023-06-28",
+            "precision": "day"
+          },
+          "artistDisplayName": "やなぎなぎ",
+          "edition": "香港區數位版",
+          "region": "HK",
+          "tracks": [
+            {
+              "title": "ユキトキ（TV Size）",
+              "position": 2,
+              "disc": 1,
+              "recordingId": "yahari-ore-no-seishun-love-come-wa-machigatteiru-kan-ed-4-song-yukiharuame-tvsize"
+            }
+          ],
+          "label": "NBCUniversal Entertainment Japan"
         }
       ],
       "followUp": [
         {
-          "note": "與後續季度再用的同首歌共用錄音，〈ユキハルアメ〉數位版另收 TV Size。",
+          "note": "〈ユキハルアメ〉數位版另收 TV Size。該商品錄音與 2013 年片頭使用的剪輯是否相同，仍待權利方資料或原播音軌覆核。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
+            "recordings",
             "platform_availability"
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-27"
         }
       ]
     },

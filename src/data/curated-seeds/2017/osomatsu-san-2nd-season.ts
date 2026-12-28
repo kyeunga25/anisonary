@@ -5818,7 +5818,7 @@ export const osomatsuSan2ndSeason: CuratedAnimeSeed = {
           "name": "96"
         }
       ],
-      "lastVerifiedAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-12",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5848,6 +5848,34 @@ export const osomatsuSan2ndSeason: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1039733209",
+          "label": "Apple Music HK｜香港｜TV Version 單曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1039733209",
+          "label": "Apple Music JP｜日本｜TV Version 單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1054841383",
+          "label": "Apple Music HK｜香港｜數位單曲第 2 曲伴奏",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1054841383",
+          "label": "Apple Music JP｜日本｜數位單曲第 2 曲伴奏",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "evidence": [
@@ -5971,9 +5999,98 @@ export const osomatsuSan2ndSeason: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "a72ydusKRSg"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1039733209"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1039733209"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1039733209"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1039733209"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1054841383"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/1054841383"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1054841383"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1054841383"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1039733209",
+          "label": "香港｜TV Version 單曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "osomatsu-san-2nd-season-in-5-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1039733209",
+          "label": "日本｜TV Version 單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "osomatsu-san-2nd-season-in-5-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1054841383",
+          "label": "香港｜數位單曲第 2 曲伴奏",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "osomatsu-san-2nd-season-in-5-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1054841383",
+          "label": "日本｜數位單曲第 2 曲伴奏",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "osomatsu-san-2nd-season-in-5-song-instrumental"
+        }
+      ],
       "recordings": [
         {
           "id": "osomatsu-san-2nd-season-in-5-song-studio",

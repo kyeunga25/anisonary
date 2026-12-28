@@ -58918,7 +58918,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "name": "前田佑"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-28",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -58926,7 +58926,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "avex｜首年原聲與角色錄音、TV Size曲序及主題影像",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://www.mau2.com/anime/kirattopurichan",
@@ -58954,14 +58954,35 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "東京電視台｜動畫製作及角色演唱人員",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200",
             "label": "Apple Music 日本｜發行品、曲序及曲目地區",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.joysound.com/web/search/song/775265",
+            "label": "JOYSOUND｜乙女アテンションプリーズ 演唱、作詞及作曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/album/486901/",
+            "label": "mu-mo 日本區數位發行與曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/music/5037927/",
+            "label": "mu-mo 日本區正版下載曲目",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -58998,7 +59019,8 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "sourceUrls": [
               "https://www.uta-net.com/song/274770/",
-              "https://www.tv-tokyo.co.jp/anime/prichan/staff/"
+              "https://www.tv-tokyo.co.jp/anime/prichan/staff/",
+              "https://www.joysound.com/web/search/song/775265"
             ],
             "verifiedAt": "2026-11-20"
           },
@@ -59006,12 +59028,14 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "target": "recording",
             "fields": [
               "title",
-              "kind"
+              "kind",
+              "credits"
             ],
             "sourceUrls": [
-              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+              "https://avex.jp/prichan/discography/detail.php?id=1016869",
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
           },
           {
@@ -59026,7 +59050,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "eyca-12635-6"
           },
           {
@@ -59041,7 +59065,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "eyca-12637-8"
           },
           {
@@ -59055,7 +59079,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "apple-jp-1477949128"
           },
           {
@@ -59068,8 +59092,33 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "https://music.apple.com/jp/song/1477949138"
+          },
+          {
+            "target": "release",
+            "targetId": "mu-mo-486901",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869",
+              "https://sp-m.mu-mo.net/album/486901/"
+            ],
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "link",
+            "targetId": "https://sp-m.mu-mo.net/music/5037927/",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://sp-m.mu-mo.net/music/5037927/"
+            ],
+            "verifiedAt": "2026-12-28"
           }
         ],
         "recordings": [
@@ -59077,7 +59126,21 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "id": "kiratto-prichan-season-2-in-8-song-music-collection-vocal",
             "title": "乙女アテンションプリーズ",
             "kind": "character",
-            "format": "unknown"
+            "format": "unknown",
+            "credits": [
+              {
+                "role": "vocals",
+                "name": "林鼓子"
+              },
+              {
+                "role": "vocals",
+                "name": "久保田未夢"
+              },
+              {
+                "role": "vocals",
+                "name": "厚木那奈美"
+              }
+            ]
           }
         ],
         "releases": [
@@ -59142,6 +59205,21 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
                 "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
               }
             ]
+          },
+          {
+            "id": "mu-mo-486901",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "type": "compilation",
+            "artistDisplayName": "Various Artists",
+            "edition": "mu-mo 日本區數位版",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "乙女アテンションプリーズ",
+                "position": 6,
+                "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
+              }
+            ]
           }
         ],
         "links": [
@@ -59153,8 +59231,31 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "linkType": "direct_track",
             "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal",
             "releaseId": "apple-jp-1477949128",
-            "availability": "available",
-            "verifiedAt": "2026-11-20"
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "mu-mo",
+            "url": "https://sp-m.mu-mo.net/music/5037927/",
+            "label": "乙女アテンションプリーズ｜mu-mo 日本（下載）",
+            "region": "JP",
+            "linkType": "digital_purchase",
+            "availability": "unknown",
+            "releaseId": "mu-mo-486901",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "official_video",
+              "platform_availability"
+            ],
+            "note": "曲目及角色名義可對照兩季。各話舞台、回想或短摘的剪輯、完整播放地區及相符官方影片仍待查。",
+            "resumeWhen": "取得原播掛字及音軌對照、正式錄音長度、官方影片或平台地區授權資料後再核。",
+            "checkedAt": "2026-12-28"
           }
         ]
       },
@@ -59883,7 +59984,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "name": "石塚玲依"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-28",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -59891,7 +59992,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "avex｜首年原聲與角色錄音、TV Size曲序及主題影像",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://www.mau2.com/anime/kirattopurichan",
@@ -59919,14 +60020,28 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "東京電視台｜動畫製作及角色演唱人員",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200",
             "label": "Apple Music 日本｜發行品、曲序及曲目地區",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/album/486901/",
+            "label": "mu-mo 日本區數位發行與曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/music/5037928/",
+            "label": "mu-mo 日本區正版下載曲目",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -59971,12 +60086,14 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "target": "recording",
             "fields": [
               "title",
-              "kind"
+              "kind",
+              "credits"
             ],
             "sourceUrls": [
-              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+              "https://avex.jp/prichan/discography/detail.php?id=1016869",
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
           },
           {
@@ -59991,7 +60108,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "eyca-12635-6"
           },
           {
@@ -60006,7 +60123,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "eyca-12637-8"
           },
           {
@@ -60020,7 +60137,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "apple-jp-1477949128"
           },
           {
@@ -60033,8 +60150,33 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "https://music.apple.com/jp/song/1477949143"
+          },
+          {
+            "target": "release",
+            "targetId": "mu-mo-486901",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869",
+              "https://sp-m.mu-mo.net/album/486901/"
+            ],
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "link",
+            "targetId": "https://sp-m.mu-mo.net/music/5037928/",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://sp-m.mu-mo.net/music/5037928/"
+            ],
+            "verifiedAt": "2026-12-28"
           }
         ],
         "recordings": [
@@ -60042,7 +60184,21 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "id": "kiratto-prichan-season-2-in-5-song-music-collection-vocal",
             "title": "寝ても覚めてもDREAMIN' GIRL",
             "kind": "character",
-            "format": "unknown"
+            "format": "unknown",
+            "credits": [
+              {
+                "role": "vocals",
+                "name": "芹澤優"
+              },
+              {
+                "role": "vocals",
+                "name": "若井友希"
+              },
+              {
+                "role": "vocals",
+                "name": "森嶋優花"
+              }
+            ]
           }
         ],
         "releases": [
@@ -60107,6 +60263,21 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
                 "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
               }
             ]
+          },
+          {
+            "id": "mu-mo-486901",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "type": "compilation",
+            "artistDisplayName": "Various Artists",
+            "edition": "mu-mo 日本區數位版",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "寝ても覚めてもDREAMIN' GIRL",
+                "position": 9,
+                "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
+              }
+            ]
           }
         ],
         "links": [
@@ -60118,8 +60289,31 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "linkType": "direct_track",
             "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal",
             "releaseId": "apple-jp-1477949128",
-            "availability": "available",
-            "verifiedAt": "2026-11-20"
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "mu-mo",
+            "url": "https://sp-m.mu-mo.net/music/5037928/",
+            "label": "寝ても覚めてもDREAMIN' GIRL｜mu-mo 日本（下載）",
+            "region": "JP",
+            "linkType": "digital_purchase",
+            "availability": "unknown",
+            "releaseId": "mu-mo-486901",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "official_video",
+              "platform_availability"
+            ],
+            "note": "曲目及角色名義可對照兩季。各話舞台、回想或短摘的剪輯、完整播放地區及相符官方影片仍待查。",
+            "resumeWhen": "取得原播掛字及音軌對照、正式錄音長度、官方影片或平台地區授權資料後再核。",
+            "checkedAt": "2026-12-28"
           }
         ]
       },
@@ -60153,7 +60347,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "name": "酒井拓也"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-28",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -60161,7 +60355,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "avex｜首年原聲與角色錄音、TV Size曲序及主題影像",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://www.mau2.com/anime/kirattopurichan",
@@ -60189,14 +60383,63 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "東京電視台｜動畫製作及角色演唱人員",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200",
             "label": "Apple Music 日本｜發行品、曲序及曲目地區",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.joysound.com/web/search/song/727471",
+            "label": "JOYSOUND｜フォーチュン・カラット 演唱、作詞及作曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://avex.jp/prichan/discography/detail.php?id=1016091",
+            "label": "avex 角色單曲與伴奏曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/album/424382/",
+            "label": "mu-mo 日本區數位發行與曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/album/486901/",
+            "label": "mu-mo 日本區數位發行與曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/music/4555081/",
+            "label": "mu-mo 日本區正版下載曲目",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/music/4555085/",
+            "label": "mu-mo 日本區正版下載曲目",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://sp-m.mu-mo.net/music/5037926/",
+            "label": "mu-mo 日本區正版下載曲目",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -60233,7 +60476,8 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "sourceUrls": [
               "https://www.uta-net.com/song/274767/",
-              "https://www.tv-tokyo.co.jp/anime/prichan/staff/"
+              "https://www.tv-tokyo.co.jp/anime/prichan/staff/",
+              "https://www.joysound.com/web/search/song/727471"
             ],
             "verifiedAt": "2026-11-20"
           },
@@ -60241,12 +60485,14 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "target": "recording",
             "fields": [
               "title",
-              "kind"
+              "kind",
+              "credits"
             ],
             "sourceUrls": [
-              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+              "https://avex.jp/prichan/discography/detail.php?id=1016869",
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
           },
           {
@@ -60261,7 +60507,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "eyca-12635-6"
           },
           {
@@ -60276,7 +60522,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "eyca-12637-8"
           },
           {
@@ -60290,7 +60536,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "apple-jp-1477949128"
           },
           {
@@ -60303,8 +60549,82 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "sourceUrls": [
               "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-20",
+            "verifiedAt": "2026-12-28",
             "targetId": "https://music.apple.com/jp/song/1477949145"
+          },
+          {
+            "target": "release",
+            "targetId": "mu-mo-424382",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016091",
+              "https://sp-m.mu-mo.net/album/424382/"
+            ],
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "release",
+            "targetId": "mu-mo-486901",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869",
+              "https://sp-m.mu-mo.net/album/486901/"
+            ],
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "link",
+            "targetId": "https://sp-m.mu-mo.net/music/4555081/",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://sp-m.mu-mo.net/music/4555081/"
+            ],
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "link",
+            "targetId": "https://sp-m.mu-mo.net/music/4555085/",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://sp-m.mu-mo.net/music/4555085/"
+            ],
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "link",
+            "targetId": "https://sp-m.mu-mo.net/music/5037926/",
+            "fields": [
+              "url"
+            ],
+            "sourceUrls": [
+              "https://sp-m.mu-mo.net/music/5037926/"
+            ],
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "recording",
+            "targetId": "kiratto-prichan-fortune-carat-song-2nd-channel-inst",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016091",
+              "https://sp-m.mu-mo.net/music/4555085/"
+            ],
+            "verifiedAt": "2026-12-28"
           }
         ],
         "recordings": [
@@ -60312,7 +60632,19 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "id": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal",
             "title": "フォーチュン・カラット",
             "kind": "character",
-            "format": "unknown"
+            "format": "unknown",
+            "credits": [
+              {
+                "role": "vocals",
+                "name": "三森すずこ"
+              }
+            ]
+          },
+          {
+            "id": "kiratto-prichan-fortune-carat-song-2nd-channel-inst",
+            "title": "フォーチュン・カラット (inst.)",
+            "format": "unknown",
+            "kind": "instrumental"
           }
         ],
         "releases": [
@@ -60377,6 +60709,40 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
                 "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
               }
             ]
+          },
+          {
+            "id": "mu-mo-424382",
+            "title": "キラッとプリ☆チャン♪ソングコレクション～2ndチャンネル～",
+            "type": "compilation",
+            "artistDisplayName": "Various Artists",
+            "edition": "mu-mo 日本區數位版",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "フォーチュン・カラット",
+                "position": 4,
+                "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
+              },
+              {
+                "title": "フォーチュン・カラット (inst.)",
+                "position": 8,
+                "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-inst"
+              }
+            ]
+          },
+          {
+            "id": "mu-mo-486901",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "type": "compilation",
+            "artistDisplayName": "Various Artists",
+            "edition": "mu-mo 日本區數位版",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "フォーチュン・カラット",
+                "position": 11
+              }
+            ]
           }
         ],
         "links": [
@@ -60388,8 +60754,52 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "linkType": "direct_track",
             "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal",
             "releaseId": "apple-jp-1477949128",
-            "availability": "available",
-            "verifiedAt": "2026-11-20"
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "mu-mo",
+            "url": "https://sp-m.mu-mo.net/music/4555081/",
+            "label": "フォーチュン・カラット｜mu-mo 日本（下載）",
+            "region": "JP",
+            "linkType": "digital_purchase",
+            "availability": "unknown",
+            "releaseId": "mu-mo-424382",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
+          },
+          {
+            "platform": "mu-mo",
+            "url": "https://sp-m.mu-mo.net/music/4555085/",
+            "label": "フォーチュン・カラット (inst.)｜mu-mo 日本（下載）",
+            "region": "JP",
+            "linkType": "digital_purchase",
+            "availability": "unknown",
+            "releaseId": "mu-mo-424382",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-inst"
+          },
+          {
+            "platform": "mu-mo",
+            "url": "https://sp-m.mu-mo.net/music/5037926/",
+            "label": "フォーチュン・カラット｜mu-mo 日本（下載）",
+            "region": "JP",
+            "linkType": "digital_purchase",
+            "availability": "unknown",
+            "releaseId": "mu-mo-486901",
+            "verifiedAt": "2026-12-28"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "official_video",
+              "platform_availability"
+            ],
+            "note": "曲目及角色名義可對照兩季。各話舞台、回想或短摘的剪輯、完整播放地區及相符官方影片仍待查。",
+            "resumeWhen": "取得原播掛字及音軌對照、正式錄音長度、官方影片或平台地區授權資料後再核。",
+            "checkedAt": "2026-12-28"
           }
         ]
       },

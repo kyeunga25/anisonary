@@ -98,7 +98,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-summer"
       ],
-      "usageLabel": "第 1–13 話常規片頭。第 26 話終回另用於片尾。",
+      "usageLabel": "第 1–13 話片頭。第 26 話另有使用，片位待核。",
       "credits": [
         {
           "role": "vocals",
@@ -117,7 +117,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "name": "渡辺拓也"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -210,6 +210,13 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4625/time",
+          "label": "しょぼいカレンダー｜主題曲期間及第 26 話用曲分類",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -467,6 +474,17 @@ export const youkaiApartment: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1538284211"
+        },
+        {
+          "target": "anime_use",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-op-1",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/4625/time"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -673,7 +691,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "id": "apple-hk-1538284210",
           "title": "INNER UNIVERSE",
           "artistDisplayName": "Lozareena",
-          "type": "single",
+          "type": "album",
           "region": "HK",
           "date": {
             "value": "2020-01-29",
@@ -693,7 +711,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "id": "apple-tw-1538284210",
           "title": "INNER UNIVERSE",
           "artistDisplayName": "Lozareena",
-          "type": "single",
+          "type": "album",
           "region": "TW",
           "date": {
             "value": "2020-01-29",
@@ -713,7 +731,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "id": "apple-jp-1538284210",
           "title": "INNER UNIVERSE",
           "artistDisplayName": "ロザリーナ",
-          "type": "single",
+          "type": "album",
           "region": "JP",
           "date": {
             "value": "2020-01-29",
@@ -741,7 +759,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 第 14–25 話常規片頭；第 26 話換回前半的片尾曲。",
+      "usageLabel": "第 14–25 話片頭。しょぼいカレンダー列至第 26 話，與另有換曲記錄的逐話表不同。",
       "credits": [
         {
           "role": "vocals",
@@ -776,7 +794,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "name": "有木竜郎"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -897,6 +915,13 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4625/time",
+          "label": "しょぼいカレンダー｜主題曲期間及第 26 話用曲分類",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1210,6 +1235,17 @@ export const youkaiApartment: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1296688183"
+        },
+        {
+          "target": "anime_use",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-op-2",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/4625/time"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -1466,6 +1502,16 @@ export const youkaiApartment: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "basic_evidence"
+          ],
+          "note": "第 26 話常規片頭是否保留，分話資料的記載不一。",
+          "resumeWhen": "取得第 26 話授權原播影像，核對片頭、片尾及劇中歌曲掛字與切點。",
+          "checkedAt": "2026-12-27"
+        }
       ]
     },
     {
@@ -1478,7 +1524,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 第 26 話終回片頭，歌曲原先為第 1–13 話片尾。",
+      "usageLabel": "第 26 話終回用曲。逐話資料對片頭、片尾的分類有分歧，實播位置待核。前半季為片尾曲。",
       "credits": [
         {
           "role": "vocals",
@@ -1507,7 +1553,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "name": "eba"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1544,6 +1590,13 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4625/time",
+          "label": "しょぼいカレンダー｜主題曲期間及第 26 話用曲分類",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1586,6 +1639,17 @@ export const youkaiApartment: CuratedAnimeSeed = {
             "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou"
           ],
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "target": "anime_use",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-op-3",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/4625/time"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [],
@@ -1596,9 +1660,9 @@ export const youkaiApartment: CuratedAnimeSeed = {
             "releases",
             "platform_links"
           ],
-          "note": "製作方確認前半片尾歌與秋季終回片頭逐話資料；第 25 話實體特典另列劇中歌全長但未指名。",
-          "resumeWhen": "取得第 25 話及第 26 話合法正片和掛字，或可確認第 25 話曲名的特典內頁。",
-          "checkedAt": "2026-12-04"
+          "note": "しょぼいカレンダー將本曲列作第 26 話片尾，與終回片頭的另一記錄相衝突。第 25 話實體特典另列劇中歌全長但未指名。",
+          "resumeWhen": "取得第 26 話授權原播影像，核對片頭、片尾及劇中歌曲掛字與切點。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -1612,7 +1676,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 第 26 話終回作片尾，歌曲原先為第 1–13 話片頭。",
+      "usageLabel": "第 26 話終回亦使用此曲，分話來源對片位的分類有異。此曲也是第 1–13 話片頭。",
       "credits": [
         {
           "role": "vocals",
@@ -1631,7 +1695,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "name": "渡辺拓也"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1646,7 +1710,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "label": "ロザリーナ｜唱片 UXCL-136、兩曲曲序及 Spotify",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.mau2.com/anime/youkaiapaatonoyuugananitijou",
@@ -1667,7 +1731,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "label": "製作委員會｜後半主題的無字幕映像及第 25 話插曲特典",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://zh.wikipedia.org/wiki/%E5%A6%96%E6%80%AA%E5%85%AC%E5%AF%93%E7%9A%84%E5%84%AA%E9%9B%85%E6%97%A5%E5%B8%B8",
@@ -1703,6 +1767,90 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1538284210",
+          "label": "Apple Music 香港｜INNER UNIVERSE",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://lozareena.com/musics/14405",
+          "label": "ロザリーナ官網｜專輯 INNER UNIVERSE 曲1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1538284211",
+          "label": "Apple Music 香港｜Good Night Mare｜INNER UNIVERSE",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1293012145",
+          "label": "Apple Music 香港｜Good Night Mare｜音色",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1538284210",
+          "label": "Apple Music 日本｜INNER UNIVERSE",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1538284211",
+          "label": "Apple Music 日本｜Good Night Mare｜INNER UNIVERSE",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1293012145",
+          "label": "Apple Music 日本｜Good Night Mare｜音色",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1538284210",
+          "label": "Apple Music 台灣｜INNER UNIVERSE",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1538284211",
+          "label": "Apple Music 台灣｜Good Night Mare｜INNER UNIVERSE",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1293012145",
+          "label": "Apple Music 台灣｜Good Night Mare｜音色",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4625/time",
+          "label": "しょぼいカレンダー｜第 26 話列作插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.openingpedia.com/ja/songs/nichijoushiki-broken-down-broken-down",
+          "label": "Openingpedia｜第 26 話片尾曲索引列〈日常識 Broken down〉",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1796,9 +1944,9 @@ export const youkaiApartment: CuratedAnimeSeed = {
             "availability"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1293012145&country=hk"
+            "https://music.apple.com/hk/song/1293012145"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1293012145"
         },
         {
@@ -1823,9 +1971,9 @@ export const youkaiApartment: CuratedAnimeSeed = {
             "availability"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1293012145&country=tw"
+            "https://music.apple.com/tw/song/1293012145"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/tw/song/1293012145"
         },
         {
@@ -1850,9 +1998,9 @@ export const youkaiApartment: CuratedAnimeSeed = {
             "availability"
           ],
           "sourceUrls": [
-            "https://itunes.apple.com/lookup?id=1293012145&country=jp"
+            "https://music.apple.com/jp/song/1293012145"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1293012145"
         },
         {
@@ -1867,6 +2015,90 @@ export const youkaiApartment: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://open.spotify.com/album/2JUDuMQzmxjYGjTxRmeg8a"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1538284210",
+            "https://lozareena.com/musics/14405"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1538284210"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1538284211"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1538284211"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1538284210",
+            "https://lozareena.com/musics/14405"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1538284210"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1538284211"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1538284211"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1538284210",
+            "https://lozareena.com/musics/14405"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-tw-1538284210"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1538284211"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1538284211"
         }
       ],
       "links": [
@@ -1877,7 +2109,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "available",
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-27",
           "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
           "releaseId": "apple-hk-1293012143"
         },
@@ -1888,7 +2120,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "region": "TW",
           "linkType": "direct_track",
           "availability": "available",
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-27",
           "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
           "releaseId": "apple-tw-1293012143"
         },
@@ -1899,7 +2131,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "available",
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-27",
           "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
           "releaseId": "apple-jp-1293012143"
         },
@@ -1911,6 +2143,39 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "linkType": "direct_album",
           "availability": "unknown",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1538284211",
+          "platform": "Apple Music",
+          "label": "香港｜Good Night Mare｜INNER UNIVERSE",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "availability": "unknown",
+          "releaseId": "apple-hk-1538284210",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1538284211",
+          "platform": "Apple Music",
+          "label": "日本｜Good Night Mare｜INNER UNIVERSE",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "availability": "unknown",
+          "releaseId": "apple-jp-1538284210",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1538284211",
+          "platform": "Apple Music",
+          "label": "台灣｜Good Night Mare｜INNER UNIVERSE",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1538284210",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -2002,6 +2267,78 @@ export const youkaiApartment: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        },
+        {
+          "id": "apple-hk-1538284210",
+          "title": "INNER UNIVERSE",
+          "artistDisplayName": "Lozareena",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2020-01-29",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1538284210",
+          "title": "INNER UNIVERSE",
+          "artistDisplayName": "ロザリーナ",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2020-01-29",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1538284210",
+          "title": "INNER UNIVERSE",
+          "artistDisplayName": "Lozareena",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2020-01-29",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Good Night Mare",
+              "recordingId": "youkai-apartment-no-yuuga-na-nichijou-op-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "basic_evidence",
+            "recordings",
+            "platform_availability"
+          ],
+          "note": "既有紀錄列作終回片尾。しょぼいカレンダー列為第 26 話插曲，並與 Openingpedia 同列〈日常識 Broken down〉為該話片尾。官方商業資料只明載〈Good Night Mare〉的前半片頭用途。",
+          "resumeWhen": "取得第 26 話原播授權片源及片尾掛字，核對歌曲播放位置與是否跨越片尾字幕。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -2015,7 +2352,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-fall"
       ],
-      "usageLabel": "日本 TV 第 14–25 話片尾。第 26 話有逐話記錄同時列本曲與〈Good Night Mare〉，實際過渡位置待原片。",
+      "usageLabel": "第 14–25 話片尾。しょぼいカレンダー另列第 26 話插曲，該話是否延續至片尾仍待確認。",
       "credits": [
         {
           "role": "vocals",
@@ -2034,7 +2371,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "name": "渡辺拓也"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2106,6 +2443,13 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4625/time",
+          "label": "しょぼいカレンダー｜主題曲期間及第 26 話用曲分類",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2270,6 +2614,17 @@ export const youkaiApartment: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://open.spotify.com/album/2JUDuMQzmxjYGjTxRmeg8a"
+        },
+        {
+          "target": "anime_use",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-ed-2",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/4625/time"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -2412,9 +2767,9 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "fields": [
             "basic_evidence"
           ],
-          "note": "第 26 話逐話表把本曲與前半片頭列於片尾欄，現有來源未釐清各段起點。",
-          "resumeWhen": "取得第 26 話可播放日語正片與掛字。",
-          "checkedAt": "2026-12-04"
+          "note": "第 26 話有逐話表將本曲列於片尾欄，另一索引列為插曲。",
+          "resumeWhen": "取得第 26 話授權原播影像，核對片頭、片尾及劇中歌曲掛字與切點。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -2428,7 +2783,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
       "seasonIds": [
         "2017-summer"
       ],
-      "usageLabel": "第 1–13 話常規片尾。第 26 話另使用同曲作片頭。",
+      "usageLabel": "第 1–13 話片尾。第 26 話另有使用，片位待核。",
       "credits": [
         {
           "role": "vocals",
@@ -2457,7 +2812,7 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "name": "eba"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2543,6 +2898,13 @@ export const youkaiApartment: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4625/time",
+          "label": "しょぼいカレンダー｜主題曲期間及第 26 話用曲分類",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2771,6 +3133,17 @@ export const youkaiApartment: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1265714692"
+        },
+        {
+          "target": "anime_use",
+          "targetId": "youkai-apartment-no-yuuga-na-nichijou-ed-3",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://cal.syoboi.jp/tid/4625/time"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [

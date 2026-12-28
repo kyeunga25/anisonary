@@ -77,7 +77,6 @@ export const curated2024SummerThemeVideos = {
   "167419:ED:3": [{"youtubeVideoId":"nDI5jYkXmLE","title":"「なぜ僕の世界を誰も覚えていないのか？」ノンクレジットED③| ELFENSJóN「UMBRA」","type":"creditless_ed","channelName":"ハピネット【アニメ公式】","officialStatus":"official","embeddable":true}],
   "167419:OP:1": [{"youtubeVideoId":"FmCRJKZGDvM","title":"[Official MV] Unlucky Morpheus「世界輪廻 (Sekai-Rinne) 」","type":"other","channelName":"Unlucky Morpheus official","officialStatus":"official","embeddable":true}],
   "167420:ED:1": [{"youtubeVideoId":"NL4Cg9Evark","title":"アニメ『NieR:Automata Ver1.1a』エンディングムービー（Lyric Ver.）","type":"tv_size","channelName":"アニプレックス チャンネル","officialStatus":"official","embeddable":true}],
-  "167420:ED:2": [{"youtubeVideoId":"sb0oFhm1H1U","title":"アニメ『NieR:Automata Ver1.1a』ノンクレジットエンディングムービー","type":"creditless_ed","channelName":"アニプレックス チャンネル","officialStatus":"official","embeddable":true}],
   "167420:OP:1": [{"youtubeVideoId":"mAo9SVHRebA","title":"アニメ『NieR:Automata Ver1.1a』第2クールノンクレジットオープニングムービー：LiSA「ブラックボックス」","type":"creditless_op","channelName":"アニプレックス チャンネル","officialStatus":"official","embeddable":true}],
   "167991:ED:1": [{"youtubeVideoId":"UncfURXxLN8","title":"TRUMPシリーズTVアニメ『デリコズ・ナーサリー』ノンクレジットエンディング映像「Prayer」Anonymouz","type":"creditless_ed","channelName":"アニプレックス チャンネル","officialStatus":"official","embeddable":true}],
   "167991:OP:1": [{"youtubeVideoId":"nttWfdjJhuM","title":"TRUMPシリーズTVアニメ『デリコズ・ナーサリー』ノンクレジットオープニング映像「UNFAIR」中島美嘉","type":"creditless_op","channelName":"アニプレックス チャンネル","officialStatus":"official","embeddable":true}],

@@ -9523,7 +9523,7 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
           "name": "感覚ピエロ"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-03",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -9538,7 +9538,7 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
           "label": "TuneCore Japan｜#HAL動畫盤的全長、TV與伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-20"
+          "verifiedAt": "2026-12-03"
         },
         {
           "url": "https://www.mau2.com/anime/blackclover/ep/49",
@@ -9630,6 +9630,20 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/572910",
+          "label": "日本 JICD-2｜初版正規、TV、伴奏曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://bclover.jp/season1/discography/detail.php?id=1015588",
+          "label": "動畫官網｜四首片頭片尾TV-SIZE與原聲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-03"
         }
       ],
       "evidence": [
@@ -10128,6 +10142,37 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "https://open.spotify.com/track/6C9ZBJEPREKFvY7rY1u5ZW"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://linkco.re/y5bER3ex?lang=ja",
+            "https://www.billboard-japan.com/goods/detail/572910"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "jicd-2"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://bclover.jp/season1/discography/detail.php?id=1015588"
+          ],
+          "verifiedAt": "2026-12-03",
+          "targetId": "eyca-11786"
         }
       ],
       "recordings": [
@@ -10327,6 +10372,60 @@ export const blackClover2017Seed: CuratedCatalogAnimeSeed = {
             }
           ],
           "catalogNumber": "EYCA-12496"
+        },
+        {
+          "id": "jicd-2",
+          "title": "#HAL",
+          "artistDisplayName": "感覚ピエロ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2017-11-22",
+            "precision": "day"
+          },
+          "edition": "日本動畫盤CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ",
+              "recordingId": "black-clover-2017-op-1-song-vocal",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "ハルカミライ (TVアニメVer.)",
+              "recordingId": "black-clover-2017-op-1-song-tv-size",
+              "position": 4,
+              "disc": 1
+            },
+            {
+              "title": "ハルカミライ (Instrumental)",
+              "recordingId": "black-clover-2017-op-1-song-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "JICD-2"
+        },
+        {
+          "id": "eyca-11786",
+          "title": "ブラッククローバー Music Collection Vol.1",
+          "artistDisplayName": "関美奈子ほか",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2018-03-28",
+            "precision": "day"
+          },
+          "edition": "日本CD",
+          "tracks": [
+            {
+              "title": "ハルカミライ（TV-SIZE）",
+              "recordingId": "black-clover-2017-op-1-song-tv-size",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "EYCA-11786"
         }
       ],
       "links": [

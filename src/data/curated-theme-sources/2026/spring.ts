@@ -1,42 +1,6 @@
 import type { CuratedThemeSourceOverrideMap } from "@/data/curated-theme-sources/types";
 
 export const curated2026SpringThemeSources = {
-  "205772:ED:1": [{
-    label: "動畫官方公告：主題歌曲名與演唱者",
-    url: "https://www.candycaries.com/news/detail.php?id=23177",
-    language: "ja",
-    role: "first_party"
-  }, {
-    label: "動畫官方公告：主題歌版主宣傳片",
-    url: "https://www.candycaries.com/news/detail.php?id=23255",
-    language: "ja",
-    role: "first_party"
-  }, {
-    label: "歌手官方公告：主題歌曲名與專輯收錄",
-    url: "https://is-sue.jp/news/detail/655",
-    language: "ja",
-    role: "first_party"
-  }, {
-    label: "動畫官方公告：主題歌動畫 MV",
-    url: "https://www.candycaries.com/news/detail.php?id=23851",
-    language: "ja",
-    role: "first_party"
-  }, {
-    label: "Apple Music 台灣：繁體中文地區曲目與數位上架日",
-    url: "https://music.apple.com/tw/album/telepathy/1891308308?i=1891308582",
-    language: "zh-Hant",
-    role: "first_party"
-  }, {
-    label: "歌ネット：完整作詞、作曲及編曲 credit 交叉核對",
-    url: "https://www.uta-net.com/song/393103/",
-    language: "ja",
-    role: "cross_check"
-  }, {
-    label: "你的動畫：繁體中文作品名稱與主題歌曲目交叉核對",
-    url: "https://youranimes.tw/animes/6365",
-    language: "zh-Hant",
-    role: "cross_check"
-  }],
   "206950:OP:1": [{
     label: "動畫官方網站：Season 3 沿用主題曲及作品資料",
     url: "https://kumarba.com/pages/tv-anime",

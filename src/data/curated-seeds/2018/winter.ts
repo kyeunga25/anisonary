@@ -10555,7 +10555,7 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
           "2018-summer",
           "2018-fall"
         ],
-        "usageLabel": "第22、36–37話日本原播特別片尾。電影主題曲重新編曲及改寫部分歌詞，先於第22話片末播出。",
+        "usageLabel": "第 22、36、37 話日本原播特別片尾（2018-07-01、10-14、10-21）。第 22 話首次播出電影片尾舞蹈；同曲出自《映画HUGっと！プリキュア♡ふたりはプリキュア オールスターズメモリーズ》。",
         "credits": [
           {
             "role": "vocals",
@@ -10572,9 +10572,17 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
           {
             "role": "arrangement",
             "name": "高木洋"
+          },
+          {
+            "name": "うちやえゆか（コーラス）",
+            "role": "other"
+          },
+          {
+            "name": "宮本佳那子（コーラス）",
+            "role": "other"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-26",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -10593,10 +10601,10 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://www.precure-anniv.com/1370.html",
-            "label": "光之美少女15周年官方｜第22話片尾、劇場版新編與歌詞",
+            "label": "東映動畫等 15 週年官網｜第 22 話首播電影片尾舞蹈",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.toei-anim.co.jp/tv/hugtto_precure/episode/summary/22/",
@@ -10660,6 +10668,55 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://mantan-web.jp/article/20180629dog00m200056000c.html",
+            "label": "MANTANWEB｜第 22 話電視首播及電影片尾",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4834/time",
+            "label": "しょぼいカレンダー｜原播日期及特別用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.mau2.com/anime/hugttoprecure",
+            "label": "Mau2｜第 22、36、37 話片尾，第 49 話原播插曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.marv.jp/titles/mc/9511/",
+            "label": "Marvelous｜電影單曲通常盤曲 1、3 與演唱",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.marv.jp/titles/mc/9509/",
+            "label": "Marvelous｜電影單曲 CD＋DVD 曲 1、3，另有和聲名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.marv.jp/titles/mc/9513/",
+            "label": "Marvelous｜電影原聲帶曲 31 電影尺寸",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://tower.jp/item/4822057",
+            "label": "Tower Records｜電視動畫歌唱精選逐曲與曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "evidence": [
@@ -10675,31 +10732,6 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "hugtto-precure-ed-3-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://www.precure-anniv.com/1370.html",
-              "https://www.toei-anim.co.jp/tv/hugtto_precure/episode/summary/22/",
-              "https://cal.syoboi.jp/tid/4834",
-              "https://www.mau2.com/anime/hugttoprecure/ep/37"
-            ],
-            "verifiedAt": "2026-11-20",
-            "targetId": "hugtto-precure-ed-3"
-          },
-          {
-            "target": "credits",
-            "fields": [
-              "credits"
-            ],
-            "sourceUrls": [
-              "https://www.toei-anim.co.jp/tv/hugtto_precure/music/cd08.php",
-              "https://cal.syoboi.jp/tid/4834"
-            ],
-            "verifiedAt": "2026-11-20"
           },
           {
             "target": "recording",
@@ -10938,6 +10970,120 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "q2rK8m5s4O8"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.precure-anniv.com/1370.html",
+              "https://mantan-web.jp/article/20180629dog00m200056000c.html",
+              "https://cal.syoboi.jp/tid/4834/time",
+              "https://www.mau2.com/anime/hugttoprecure"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-ed-3"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.marv.jp/titles/mc/9511/",
+              "https://www.marv.jp/titles/mc/9509/",
+              "https://www.marv.jp/titles/mc/9513/",
+              "https://tower.jp/item/4822057"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-ed-3-song"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.marv.jp/titles/mc/9511/",
+              "https://www.marv.jp/titles/mc/9509/",
+              "https://www.marv.jp/titles/mc/9513/",
+              "https://tower.jp/item/4822057"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.marv.jp/titles/mc/9509/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-ed-3-melody-karaoke"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.marv.jp/titles/mc/9513/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-ed-3-movie-size"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "type",
+              "tracklist",
+              "edition",
+              "catalog_number",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://www.marv.jp/titles/mc/9511/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-jp-mjss-09220"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "type",
+              "tracklist",
+              "edition",
+              "catalog_number",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://www.marv.jp/titles/mc/9509/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-jp-mjss-09218-09219"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "type",
+              "tracklist",
+              "edition",
+              "catalog_number",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://www.marv.jp/titles/mc/9513/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-jp-mjsa-01256"
           }
         ],
         "recordings": [
@@ -10951,6 +11097,18 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "id": "hugtto-precure-ed-3-song-karaoke",
             "title": "DANZEN!ふたりはプリキュア ~唯一無二の光たち~(オリジナル・カラオケ)",
             "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "hugtto-precure-ed-3-melody-karaoke",
+            "title": "DANZEN！ふたりはプリキュア～唯一無二の光たち～（オリジナル・メロディ・カラオケ）",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "hugtto-precure-ed-3-movie-size",
+            "title": "DANZEN！ふたりはプリキュア～唯一無二の光たち～（映画サイズ）",
+            "kind": "vocal",
             "format": "unknown"
           }
         ],
@@ -11092,6 +11250,84 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
                 "recordingId": "hugtto-precure-ed-3-song-vocal"
               }
             ]
+          },
+          {
+            "id": "hugtto-precure-jp-mjss-09220",
+            "title": "映画HUGっと！プリキュア♡ふたりはプリキュア～オールスターズメモリーズ～ エンディング主題歌シングル",
+            "type": "single",
+            "artistDisplayName": "五條真由美／宮本佳那子",
+            "date": {
+              "value": "2018-10-24",
+              "precision": "day"
+            },
+            "catalogNumber": "MJSS-09220",
+            "edition": "通常盤",
+            "label": "マーベラス",
+            "region": "JP",
+            "tracks": [
+              {
+                "disc": 1,
+                "position": 1,
+                "title": "DANZEN！ふたりはプリキュア～唯一無二の光たち～",
+                "recordingId": "hugtto-precure-ed-3-song-vocal"
+              },
+              {
+                "disc": 1,
+                "position": 3,
+                "title": "DANZEN!ふたりはプリキュア ~唯一無二の光たち~(オリジナル・カラオケ)",
+                "recordingId": "hugtto-precure-ed-3-song-karaoke"
+              }
+            ]
+          },
+          {
+            "id": "hugtto-precure-jp-mjss-09218-09219",
+            "title": "映画HUGっと！プリキュア♡ふたりはプリキュア～オールスターズメモリーズ～ エンディング主題歌シングル",
+            "type": "single",
+            "artistDisplayName": "五條真由美／宮本佳那子",
+            "date": {
+              "value": "2018-10-24",
+              "precision": "day"
+            },
+            "catalogNumber": "MJSS-09218～09219",
+            "edition": "CD＋DVD盤",
+            "label": "マーベラス",
+            "region": "JP",
+            "tracks": [
+              {
+                "disc": 1,
+                "position": 1,
+                "title": "DANZEN！ふたりはプリキュア～唯一無二の光たち～",
+                "recordingId": "hugtto-precure-ed-3-song-vocal"
+              },
+              {
+                "disc": 1,
+                "position": 3,
+                "title": "DANZEN！ふたりはプリキュア～唯一無二の光たち～（オリジナル・メロディ・カラオケ）",
+                "recordingId": "hugtto-precure-ed-3-melody-karaoke"
+              }
+            ]
+          },
+          {
+            "id": "hugtto-precure-jp-mjsa-01256",
+            "title": "映画HUGっと！プリキュア♡ふたりはプリキュア～オールスターズメモリーズ～ オリジナル♡サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "林ゆうき",
+            "date": {
+              "value": "2018-10-24",
+              "precision": "day"
+            },
+            "catalogNumber": "MJSA-01256",
+            "edition": "電影原聲帶日本 CD",
+            "label": "マーベラス",
+            "region": "JP",
+            "tracks": [
+              {
+                "disc": 1,
+                "position": 31,
+                "title": "DANZEN！ふたりはプリキュア～唯一無二の光たち～（映画サイズ）",
+                "recordingId": "hugtto-precure-ed-3-movie-size"
+              }
+            ]
           }
         ],
         "links": [
@@ -11198,11 +11434,11 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
         "followUp": [
           {
             "fields": [
-              "basic_evidence"
+              "recording_format"
             ],
-            "note": "電視原播與影碟、串流版片末的差異仍待逐版核實。",
-            "resumeWhen": "取得有版別標記的第22、36、37話授權片末或發行商曲表。",
-            "checkedAt": "2026-11-20"
+            "note": "第 37 話另有初代版本作插曲。待核三話電視剪輯與電影原聲帶電影尺寸的精確對應。",
+            "checkedAt": "2026-12-26",
+            "resumeWhen": "核對三話授權原片、掛字及電影版的片尾長度。"
           }
         ]
       },
@@ -16363,7 +16599,7 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
         "seasonIds": [
           "2019-winter"
         ],
-        "usageLabel": "第49話劇中使用，最終回省略常規片頭。",
+        "usageLabel": "第 49 話「輝く未来を抱きしめて」（2019-01-27）在劇中使用。最終話省略常規片頭。",
         "credits": [
           {
             "role": "vocals",
@@ -16382,7 +16618,7 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "name": "福富雅之"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-26",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -16541,17 +16777,17 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://www.toei-anim.co.jp/tv/hugtto_precure/episode/summary/49/",
-            "label": "東映動畫｜第49話劇情、角色與播出日期",
+            "label": "東映動畫｜第 49 話日本 TV 原播 2019-01-27",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.mau2.com/anime/hugttoprecure",
-            "label": "MAU2｜逐話掛字、歌曲用途及聲演",
+            "label": "Mau2｜第 22、36、37 話片尾，第 49 話原播插曲",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.youtube.com/watch?v=s6spbJ-OnEw",
@@ -16559,6 +16795,34 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/4834/time",
+            "label": "しょぼいカレンダー｜原播日期及特別用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.asahi.co.jp/precure/hugtto/information/20180106_song.html",
+            "label": "朝日放送｜主題歌名義及詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.marv.jp/titles/mc/9531/",
+            "label": "Marvelous｜電視動畫原聲帶 2 的 TV 尺寸，不含電影短版",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://okamenatto.com/?p=57984",
+            "label": "當期原播觀後記｜第 5 話可能使用本曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "evidence": [
@@ -17313,20 +17577,6 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "targetId": "https://music.apple.com/jp/song/1451173655"
           },
           {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://www.toei-anim.co.jp/tv/hugtto_precure/episode/summary/49/",
-              "https://www.toei-anim.co.jp/tv/hugtto_precure/music/cd01.php",
-              "https://cal.syoboi.jp/tid/4834",
-              "https://www.mau2.com/anime/hugttoprecure"
-            ],
-            "verifiedAt": "2026-11-20",
-            "targetId": "hugtto-precure-in-8"
-          },
-          {
             "target": "video",
             "fields": [
               "title",
@@ -17338,6 +17588,32 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "s6spbJ-OnEw"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.mau2.com/anime/hugttoprecure",
+              "https://cal.syoboi.jp/tid/4834/time",
+              "https://www.toei-anim.co.jp/tv/hugtto_precure/episode/summary/49/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-in-8"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.asahi.co.jp/precure/hugtto/information/20180106_song.html",
+              "https://www.marv.jp/titles/mc/9531/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "hugtto-precure-op-1-song"
           }
         ],
         "recordings": [
@@ -18048,11 +18324,11 @@ export const curated2018WinterSeeds: CuratedCatalogAnimeSeed[] = [
         "followUp": [
           {
             "fields": [
-              "basic_evidence"
+              "recording_format"
             ],
-            "note": "第5話戰鬥場景是否另有主題曲演唱及第15話結他旋律是否為〈キミとともだち〉的明確純演奏仍待核。",
-            "resumeWhen": "取得可對照音樂段落的日本原播掛字、授權片源或製作方 cue sheet。",
-            "checkedAt": "2026-11-20"
+            "note": "第 5 話有當期觀後記指劇中用曲；第 21、31 話僅見しょぼいカレンダー列為插曲，Mau2 兩話未列。本項先以共證第 49 話登記，該話使用版本仍待核。",
+            "checkedAt": "2026-12-26",
+            "resumeWhen": "取得第 5、21、31 及 49 話授權原播分話用曲表、掛字或相應音軌後覆核。"
           }
         ]
       }

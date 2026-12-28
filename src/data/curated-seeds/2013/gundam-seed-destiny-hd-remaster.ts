@@ -2138,7 +2138,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2184,11 +2184,11 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
           "label": "FlyingDog｜Reunion Series 第四彈曲序及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/402127",
@@ -2219,7 +2219,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2238,7 +2238,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2257,7 +2257,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2276,7 +2276,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2296,7 +2296,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2319,7 +2319,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2342,7 +2342,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2809,7 +2809,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2855,11 +2855,11 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
           "label": "FlyingDog｜Reunion Series 第四彈曲序及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/402127",
@@ -2890,7 +2890,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2909,7 +2909,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2928,7 +2928,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2947,7 +2947,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2967,7 +2967,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -2990,7 +2990,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3013,7 +3013,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3334,7 +3334,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3380,11 +3380,11 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
           "label": "FlyingDog｜Reunion Series 第四彈曲序及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/402127",
@@ -3415,7 +3415,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3434,7 +3434,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3453,7 +3453,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3472,7 +3472,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3492,7 +3492,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3515,7 +3515,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3538,7 +3538,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35161.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35161.html",
             "https://www.billboard-japan.com/goods/detail/402127",
             "https://www.animate-onlineshop.jp/pn/pd/1213576/"
           ],
@@ -3954,7 +3954,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4000,11 +4000,11 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
           "label": "FlyingDog｜Reunion Series 第三彈曲序及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/398932",
@@ -4035,7 +4035,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4054,7 +4054,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4073,7 +4073,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4092,7 +4092,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4112,7 +4112,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4135,7 +4135,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4158,7 +4158,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4273,7 +4273,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4319,11 +4319,11 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
           "label": "FlyingDog｜Reunion Series 第二彈曲序及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/358243",
@@ -4361,7 +4361,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
             "https://www.billboard-japan.com/goods/detail/358243",
             "https://gundam-official.com/seed/news/item.php?id=5439"
           ],
@@ -4380,7 +4380,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
             "https://www.billboard-japan.com/goods/detail/358243",
             "https://gundam-official.com/seed/news/item.php?id=5439"
           ],
@@ -4399,7 +4399,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
             "https://www.billboard-japan.com/goods/detail/358243",
             "https://gundam-official.com/seed/news/item.php?id=5439"
           ],
@@ -4418,7 +4418,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
             "https://www.billboard-japan.com/goods/detail/358243",
             "https://gundam-official.com/seed/news/item.php?id=5439"
           ],
@@ -4450,7 +4450,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
             "https://www.billboard-japan.com/goods/detail/358243",
             "https://gundam-official.com/seed/news/item.php?id=5439"
           ],
@@ -4473,7 +4473,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
             "https://www.billboard-japan.com/goods/detail/358243",
             "https://gundam-official.com/seed/news/item.php?id=5439"
           ],
@@ -4496,7 +4496,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35138.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35138.html",
             "https://www.billboard-japan.com/goods/detail/358243",
             "https://gundam-official.com/seed/news/item.php?id=5439"
           ],
@@ -4622,7 +4622,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4668,11 +4668,11 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
           "label": "FlyingDog｜Reunion Series 第三彈曲序及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/398932",
@@ -4703,7 +4703,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4722,7 +4722,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4741,7 +4741,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4760,7 +4760,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4780,7 +4780,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4803,7 +4803,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -4826,7 +4826,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -5674,7 +5674,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5720,11 +5720,11 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
           "verifiedAt": "2026-12-22"
         },
         {
-          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
           "label": "FlyingDog｜Reunion Series 第三彈曲序及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/398932",
@@ -5755,7 +5755,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -5774,7 +5774,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -5793,7 +5793,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -5812,7 +5812,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -5832,7 +5832,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -5855,7 +5855,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
@@ -5878,7 +5878,7 @@ export const gundamSeedDestinyHDRemasterSeed: CuratedCatalogAnimeSeed = {
             "https://anison.online/anime/3335",
             "https://gundam-official.com/seed/news/item.php?id=21244",
             "https://www.sunrise-music.co.jp/list/detail.php?id=878",
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-35157.html",
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-35157.html",
             "https://www.billboard-japan.com/goods/detail/398932",
             "https://gundam-official.com/seed/sped/news/item.php?id=6583&offset=420"
           ],
