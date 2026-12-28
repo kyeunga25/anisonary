@@ -141,7 +141,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "桜庭ローラ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -226,7 +226,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -240,14 +240,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480629711",
           "label": "Apple Music JP｜日本｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/76TX1Ln6NXmc5oWp4LhXag",
@@ -283,6 +283,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "Apple Music 台灣｜1年目① 第 1 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -481,6 +509,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "lXtv-OGDQds"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480629711",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480629711"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -523,6 +611,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-tv-size"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "台灣｜1年目① 第 1 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -624,6 +723,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2017-06-14",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -2842,7 +3001,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "白鳥ひめ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2927,7 +3086,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -2941,14 +3100,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480629711",
           "label": "Apple Music JP｜日本｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/76TX1Ln6NXmc5oWp4LhXag",
@@ -2984,6 +3143,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "Apple Music 台灣｜1年目① 第 1 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3190,6 +3377,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "lXtv-OGDQds"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480629711",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480629711"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -3252,6 +3499,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-another-1480637820"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "台灣｜1年目① 第 1 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -3334,6 +3592,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2018-07-25",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -3379,7 +3697,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "虹野ゆめ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3443,7 +3761,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -3457,14 +3775,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480630038",
           "label": "Apple Music JP｜日本｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/4w1H8SXYIKxeHZOuqZnjaS",
@@ -3479,6 +3797,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "Apple Music 台灣｜1年目① 第 6 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3630,6 +3976,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "2YgJIWJN1Uo"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480630038",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480630038"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -3662,6 +4068,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "台灣｜1年目① 第 6 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -3726,6 +4143,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2018-07-25",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -3775,7 +4252,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "桜庭ローラ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3832,7 +4309,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -3846,14 +4323,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480630038",
           "label": "Apple Music JP｜日本｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/4w1H8SXYIKxeHZOuqZnjaS",
@@ -3868,6 +4345,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "Apple Music 台灣｜1年目① 第 6 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -4018,6 +4523,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "2YgJIWJN1Uo"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480630038",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480630038"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -4050,6 +4615,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "台灣｜1年目① 第 6 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -4114,6 +4690,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2018-07-25",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -5344,7 +5980,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "桜庭ローラ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5401,7 +6037,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -5415,14 +6051,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480630038",
           "label": "Apple Music JP｜日本｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/4w1H8SXYIKxeHZOuqZnjaS",
@@ -5437,6 +6073,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "Apple Music 台灣｜1年目① 第 6 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5587,6 +6251,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "2YgJIWJN1Uo"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480630038",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480630038"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -5619,6 +6343,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "台灣｜1年目① 第 6 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -5683,6 +6418,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2018-07-25",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -6126,7 +6921,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "虹野ゆめ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6197,7 +6992,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -6211,14 +7006,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480629711",
           "label": "Apple Music JP｜日本｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/76TX1Ln6NXmc5oWp4LhXag",
@@ -6233,6 +7028,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "Apple Music 台灣｜1年目① 第 1 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -6387,6 +7210,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "lXtv-OGDQds"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480629711",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480629711"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -6419,6 +7302,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "台灣｜1年目① 第 1 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -6483,6 +7377,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2018-07-25",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -8574,7 +9528,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "虹野ゆめ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -8645,7 +9599,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -8659,14 +9613,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480629711",
           "label": "Apple Music JP｜日本｜1年目① 第 1 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/76TX1Ln6NXmc5oWp4LhXag",
@@ -8681,6 +9635,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "Apple Music 台灣｜1年目① 第 1 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -8835,6 +9817,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "lXtv-OGDQds"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480629711",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480629711",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480629711"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -8867,6 +9909,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480629711",
+          "label": "台灣｜1年目① 第 1 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -8931,6 +9984,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2018-07-25",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "スタートライン!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-start-line-song-original-duet",
+              "position": 1,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -11470,7 +12583,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "香澄真昼"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -11527,7 +12640,7 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Sunrise Music｜2019 年 9 月 29 日數碼發行及曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/s03.html",
@@ -11541,14 +12654,14 @@ export const anime21648: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1480630038",
           "label": "Apple Music JP｜日本｜1年目① 第 6 軌｜せな・りえ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://open.spotify.com/track/4w1H8SXYIKxeHZOuqZnjaS",
@@ -11591,6 +12704,34 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1480629710",
+          "label": "Apple Music 香港｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1480629710",
+          "label": "Apple Music 日本｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1480629710",
+          "label": "Apple Music 台灣｜1年目① 專輯目錄",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "Apple Music 台灣｜1年目① 第 6 軌｜せな・りえ",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -11806,6 +12947,66 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "2YgJIWJN1Uo"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1480629710",
+            "https://music.apple.com/hk/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1480629710",
+            "https://music.apple.com/jp/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1480629710",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1480629710",
+            "https://music.apple.com/tw/song/1480630038",
+            "https://www.sunrise-music.co.jp/list/detail.php?id=475"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1480630038",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480630038"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -11868,6 +13069,17 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-another-1480637833"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480630038",
+          "label": "台灣｜1年目① 第 6 軌｜せな・りえ",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+          "releaseId": "apple-tw-1480629710"
         }
       ],
       "recordings": [
@@ -11983,6 +13195,66 @@ export const anime21648: CuratedAnimeSeed = {
             "value": "2016-08-17",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1480629710",
+          "title": "TVアニメ/データカードダス『アイカツスターズ!』主題歌/挿入歌 1年目①",
+          "artistDisplayName": "AIKATSU☆STARS!",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2019-09-29",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "アイカツ☆ステップ!",
+              "recordingId": "aikatsu-stars-hoshi-no-tsubasa-in-5-song-first-duet",
+              "position": 6,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [

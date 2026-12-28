@@ -5,7 +5,8 @@ import { curatedAnimeDetails, curatedSeasonDetails, curatedSeasons } from "@/dat
 import { curatedAnimeSeeds } from "@/data/curated-seeds";
 import { loadCatalogSearchData } from "@/data/page-data";
 import { publicJsonResponse } from "@/data/public-api-assets";
-import { allThemeSearchText, buildCatalogSearchIndex, creatorSearchText, serializeCatalogSearchIndex, songSearchText } from "@/utils/catalog-search-index";
+import { allThemeSearchText, animeSearchText, buildCatalogSearchIndex, creatorSearchText, serializeCompactSearchIndex, songSearchText } from "@/utils/catalog-search-index";
+import { compactSearchAnime } from "@/utils/catalog-search-compact";
 import { creditRoleLabel } from "@/utils/theme";
 import { buildAnimeSearchText, buildThemeSearchText, normalizeCatalogSearchText } from "@/utils/catalog-search";
 import { groupAnimeForBrowse } from "@/utils/anime-browse";
@@ -89,7 +90,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
   expect(new Set(rows.map((row) => `${row.anime.slug}:${row.theme?.id}`)).size).toBe(themeCount);
   for (const row of rows) {
     expect(row.anime.seasons.some((season) => season.id === row.season.id)).toBe(true);
-    expect(playlistRowHref(row)).toBe(`/anime/${row.anime.slug}/`);
+    expect(playlistRowHref(row)).toBe(`/anime/${row.anime.slug}/#theme-${encodeURIComponent(row.theme!.id)}`);
   }
   // Corrected insert and general theme songs keep their IDs without becoming OP/ED.
   const filterOptions = {
@@ -153,7 +154,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
       ].filter(Boolean).join(" ")))
     ];
     const indexedFields = [
-      work.searchText, ...work.themes.map(allThemeSearchText),
+      animeSearchText(work), ...work.themes.map(allThemeSearchText),
       ...work.themes.map(songSearchText), ...work.themes.map(creatorSearchText)
     ];
     for (const [field, original] of originalFields.entries()) {
@@ -163,7 +164,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
       expect(dropped ?? introduced, work.slug).toBeUndefined();
     }
   }
-  const serialized = serializeCatalogSearchIndex(index);
+  const serialized = serializeCompactSearchIndex(index.map(compactSearchAnime));
   expect(JSON.parse(serialized)).toHaveLength(anime.size);
   expect(serialized).not.toMatch(/posterUrl|bannerUrl|youtubeVideoId|catalogReferences/);
   // Enrichment must be searchable without adding a row for each recording or edition.

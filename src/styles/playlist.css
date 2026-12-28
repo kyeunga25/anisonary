@@ -31,6 +31,8 @@
 .playlist-summary strong { color: var(--color-ink); font-weight: 700; }
 .playlist-summary small { color: var(--color-muted); font-size: 0.7rem; margin-left: 0.7rem; }
 .playlist-summary a { color: var(--color-accent); font-size: 0.78rem; font-weight: 650; text-underline-offset: 0.25em; }
+.playlist-exact-titles:not([hidden]) { align-items: baseline; display: flex; flex: 1 0 100%; flex-wrap: wrap; gap: 0.25rem 0.75rem; }
+.playlist-exact-titles a { line-height: 1.5; min-height: 1.5rem; min-width: 0; overflow-wrap: anywhere; }
 .song-list-heading, .song-row { align-items: center; column-gap: 1rem; display: grid; grid-template-columns: 2rem minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1.6fr) 3rem 5.8rem 0.8rem; }
 .song-list-heading { background: var(--color-subtle); border-block: 1px solid var(--color-border); border-radius: var(--radius-control) var(--radius-control) 0 0; color: var(--color-muted); font-size: 0.72rem; min-height: 2.5rem; padding: 0.6rem 0.8rem; }
 .song-list-heading small { color: var(--color-muted); font-size: 0.65rem; margin-left: 0.15rem; }

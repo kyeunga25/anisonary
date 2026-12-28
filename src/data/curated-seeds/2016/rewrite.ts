@@ -91,7 +91,7 @@ export const anime21382: CuratedAnimeSeed = {
           "label": "Rewrite｜第一期主題曲、詞曲及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4225",
@@ -119,49 +119,49 @@ export const anime21382: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜Philosophyz／ささやかなはじまり 第 1 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1146776276",
           "label": "Apple Music JP｜日本｜Philosophyz／ささやかなはじまり 第 1 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1146776414",
           "label": "Apple Music HK｜香港｜Philosophyz／ささやかなはじまり 第 3 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1146776414",
           "label": "Apple Music JP｜日本｜Philosophyz／ささやかなはじまり 第 3 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1146776418",
           "label": "Apple Music HK｜香港｜Philosophyz／ささやかなはじまり 第 5 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1146776418",
           "label": "Apple Music JP｜日本｜Philosophyz／ささやかなはじまり 第 5 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://key.visualarts.gr.jp/event/ksl_release_party_2017/",
           "label": "Key Sounds Label｜動畫原聲帶四碟曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://key.visualarts.gr.jp/info/2017/04/rewriteoriginal_soundtrack.html",
@@ -175,21 +175,21 @@ export const anime21382: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜動畫原聲帶 1 & 2 第 1 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1422999518",
           "label": "Apple Music JP｜日本｜動畫原聲帶 1 & 2 第 1 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/tw/song/1422999518",
           "label": "Apple Music TW｜台灣｜動畫原聲帶 1 & 2 第 1 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.youtube.com/watch?v=xKUM2hbY-L4",
@@ -197,6 +197,104 @@ export const anime21382: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553",
+          "label": "Aniplex 動畫單曲 KSLA-118｜碟1曲1、3、5",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://key.visualarts.gr.jp/info/2016/05/planetarianrewritecd.html",
+          "label": "Key｜動畫單曲實體發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1146776232",
+          "label": "Apple Music 香港｜Philosophyz／ささやかなはじまり",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1422999517",
+          "label": "Apple Music 香港｜アニメ「Rewrite」Original SoundTrack ～1 & 2～",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1146776232",
+          "label": "Apple Music 日本｜Philosophyz／ささやかなはじまり",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1422999517",
+          "label": "Apple Music 日本｜アニメ「Rewrite」Original SoundTrack ～1 & 2～",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1146776232",
+          "label": "Apple Music 台灣｜Philosophyz／ささやかなはじまり",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1422999517",
+          "label": "Apple Music 台灣｜アニメ「Rewrite」Original SoundTrack ～1 & 2～",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776276",
+          "label": "Apple Music 台灣｜Philosophyz（動畫版）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776414",
+          "label": "Apple Music 台灣｜Philosophyz（TV Size）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776418",
+          "label": "Apple Music 台灣｜Philosophyz（Instrumental）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.rewrite-anime.tv/story/",
+          "label": "動畫官網｜第 1–24 話索引",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/Rewrite",
+          "label": "繁中作品及分話用曲索引",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://oto-atlas.com/en/works/work-syobocal-4225/",
+          "label": "オトアトラス｜第一期第 2–4、6 話片頭",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -283,12 +381,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://www.rewrite-anime.tv/music/first.html"
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553",
+            "https://key.visualarts.gr.jp/info/2016/05/planetarianrewritecd.html"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "ksla-118"
         },
         {
@@ -300,7 +400,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1146776276"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1146776276"
         },
         {
@@ -312,7 +412,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1146776276"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1146776276"
         },
         {
@@ -324,7 +424,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1146776414"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1146776414"
         },
         {
@@ -336,7 +436,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1146776414"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1146776414"
         },
         {
@@ -348,7 +448,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1146776418"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1146776418"
         },
         {
@@ -360,7 +460,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1146776418"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1146776418"
         },
         {
@@ -388,7 +488,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1422999518"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1422999518"
         },
         {
@@ -398,13 +498,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://music.apple.com/hk/song/1422999518",
+            "https://music.apple.com/hk/album/1422999517",
             "https://key.visualarts.gr.jp/event/ksl_release_party_2017/"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "apple-hk-1422999517"
         },
         {
@@ -416,7 +517,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1422999518"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1422999518"
         },
         {
@@ -426,13 +527,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://music.apple.com/jp/song/1422999518",
+            "https://music.apple.com/jp/album/1422999517",
             "https://key.visualarts.gr.jp/event/ksl_release_party_2017/"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "apple-jp-1422999517"
         },
         {
@@ -444,7 +546,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/tw/song/1422999518"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/tw/song/1422999518"
         },
         {
@@ -454,13 +556,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://music.apple.com/tw/song/1422999518",
+            "https://music.apple.com/tw/album/1422999517",
             "https://key.visualarts.gr.jp/event/ksl_release_party_2017/"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "apple-tw-1422999517"
         },
         {
@@ -474,6 +577,104 @@ export const anime21382: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "xKUM2hbY-L4"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1146776232",
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1146776232"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1146776232",
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1146776232"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1146776232",
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-tw-1146776232"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1146776276"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1146776276"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1146776414"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1146776414"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1146776418"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1146776418"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.rewrite-anime.tv/music/first.html",
+            "https://www.rewrite-anime.tv/story/",
+            "https://zh.wikipedia.org/wiki/Rewrite",
+            "https://oto-atlas.com/en/works/work-syobocal-4225/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "rewrite-op-1"
         }
       ],
       "links": [
@@ -484,8 +685,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-original"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-original",
+          "releaseId": "apple-hk-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -494,8 +696,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-original"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-original",
+          "releaseId": "apple-jp-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -504,8 +707,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-hk-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -514,8 +718,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-jp-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -524,8 +729,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-instrumental"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+          "releaseId": "apple-hk-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -534,8 +740,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-instrumental"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+          "releaseId": "apple-jp-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -544,8 +751,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-hk-1422999517"
         },
         {
           "platform": "Apple Music",
@@ -554,8 +762,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-jp-1422999517"
         },
         {
           "platform": "Apple Music",
@@ -564,8 +773,42 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "TW",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-tw-1422999517"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776276",
+          "platform": "Apple Music",
+          "label": "台灣｜Philosophyz（動畫版）",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "rewrite-philosophyz-song-anime-original",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1146776232",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776414",
+          "platform": "Apple Music",
+          "label": "台灣｜Philosophyz（TV Size）",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1146776232",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776418",
+          "platform": "Apple Music",
+          "label": "台灣｜Philosophyz（Instrumental）",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1146776232",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -702,17 +945,113 @@ export const anime21382: CuratedAnimeSeed = {
               "recordingId": "rewrite-philosophyz-song-anime-tv"
             }
           ]
+        },
+        {
+          "id": "apple-hk-1146776232",
+          "title": "Philosophyz/ささやかなはじまり (アニメ「Rewrite」OP&ED)",
+          "artistDisplayName": "VisualArt's / Key Sounds Label",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2016-07-27",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Philosophyz ((TV animation ver.)[TV size Ver.])",
+              "recordingId": "rewrite-philosophyz-song-anime-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz (TV animation Ver.)",
+              "recordingId": "rewrite-philosophyz-song-anime-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz ((TV animation Ver.)[Instrumental])",
+              "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1146776232",
+          "title": "Philosophyz/ささやかなはじまり (アニメ「Rewrite」OP&ED)",
+          "artistDisplayName": "VisualArt's / Key Sounds Label",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2016-07-27",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Philosophyz ((TV animation ver.)[TV size Ver.])",
+              "recordingId": "rewrite-philosophyz-song-anime-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz (TV animation Ver.)",
+              "recordingId": "rewrite-philosophyz-song-anime-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz ((TV animation Ver.)[Instrumental])",
+              "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1146776232",
+          "title": "Philosophyz/ささやかなはじまり (アニメ「Rewrite」OP&ED)",
+          "artistDisplayName": "VisualArt's / Key Sounds Label",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2016-07-27",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Philosophyz ((TV animation ver.)[TV size Ver.])",
+              "recordingId": "rewrite-philosophyz-song-anime-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz (TV animation Ver.)",
+              "recordingId": "rewrite-philosophyz-song-anime-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz ((TV animation Ver.)[Instrumental])",
+              "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "播出話數依節目及分話記錄。實體版、數位曲位與日本電視剪輯分列，未確認母帶相同。",
-          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "note": "第一期第 2–4、6 話片頭，第 1 話同曲用於片尾。動畫單曲明列動畫版、TV Size、伴奏，實際逐話剪輯與母帶仍待核。",
+          "resumeWhen": "取得授權原播畫面及音軌、分話用曲表或權利方版別說明後核對。",
           "fields": [
-            "recording_format",
+            "recordings",
             "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -1419,7 +1758,7 @@ export const anime21382: CuratedAnimeSeed = {
           "label": "Rewrite｜第一期主題曲、詞曲及曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4225",
@@ -1447,49 +1786,49 @@ export const anime21382: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜Philosophyz／ささやかなはじまり 第 1 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1146776276",
           "label": "Apple Music JP｜日本｜Philosophyz／ささやかなはじまり 第 1 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1146776414",
           "label": "Apple Music HK｜香港｜Philosophyz／ささやかなはじまり 第 3 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1146776414",
           "label": "Apple Music JP｜日本｜Philosophyz／ささやかなはじまり 第 3 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1146776418",
           "label": "Apple Music HK｜香港｜Philosophyz／ささやかなはじまり 第 5 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1146776418",
           "label": "Apple Music JP｜日本｜Philosophyz／ささやかなはじまり 第 5 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://key.visualarts.gr.jp/event/ksl_release_party_2017/",
           "label": "Key Sounds Label｜動畫原聲帶四碟曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://key.visualarts.gr.jp/info/2017/04/rewriteoriginal_soundtrack.html",
@@ -1503,21 +1842,21 @@ export const anime21382: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜動畫原聲帶 1 & 2 第 1 曲",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1422999518",
           "label": "Apple Music JP｜日本｜動畫原聲帶 1 & 2 第 1 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/tw/song/1422999518",
           "label": "Apple Music TW｜台灣｜動畫原聲帶 1 & 2 第 1 曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.youtube.com/watch?v=xKUM2hbY-L4",
@@ -1525,6 +1864,97 @@ export const anime21382: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553",
+          "label": "Aniplex 動畫單曲 KSLA-118｜碟1曲1、3、5",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://key.visualarts.gr.jp/info/2016/05/planetarianrewritecd.html",
+          "label": "Key｜動畫單曲實體發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1146776232",
+          "label": "Apple Music 香港｜Philosophyz／ささやかなはじまり",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1422999517",
+          "label": "Apple Music 香港｜アニメ「Rewrite」Original SoundTrack ～1 & 2～",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1146776232",
+          "label": "Apple Music 日本｜Philosophyz／ささやかなはじまり",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1422999517",
+          "label": "Apple Music 日本｜アニメ「Rewrite」Original SoundTrack ～1 & 2～",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1146776232",
+          "label": "Apple Music 台灣｜Philosophyz／ささやかなはじまり",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1422999517",
+          "label": "Apple Music 台灣｜アニメ「Rewrite」Original SoundTrack ～1 & 2～",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776276",
+          "label": "Apple Music 台灣｜Philosophyz（動畫版）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776414",
+          "label": "Apple Music 台灣｜Philosophyz（TV Size）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776418",
+          "label": "Apple Music 台灣｜Philosophyz（Instrumental）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.rewrite-anime.tv/story/",
+          "label": "動畫官網｜第 1–24 話索引",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://zh.wikipedia.org/wiki/Rewrite",
+          "label": "繁中作品及分話用曲索引",
+          "role": "cross_check",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1598,12 +2028,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://www.rewrite-anime.tv/music/first.html"
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553",
+            "https://key.visualarts.gr.jp/info/2016/05/planetarianrewritecd.html"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "ksla-118"
         },
         {
@@ -1615,7 +2047,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1146776276"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1146776276"
         },
         {
@@ -1627,7 +2059,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1146776276"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1146776276"
         },
         {
@@ -1639,7 +2071,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1146776414"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1146776414"
         },
         {
@@ -1651,7 +2083,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1146776414"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1146776414"
         },
         {
@@ -1663,7 +2095,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1146776418"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1146776418"
         },
         {
@@ -1675,7 +2107,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1146776418"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1146776418"
         },
         {
@@ -1703,7 +2135,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1422999518"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/1422999518"
         },
         {
@@ -1713,13 +2145,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://music.apple.com/hk/song/1422999518",
+            "https://music.apple.com/hk/album/1422999517",
             "https://key.visualarts.gr.jp/event/ksl_release_party_2017/"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "apple-hk-1422999517"
         },
         {
@@ -1731,7 +2164,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1422999518"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1422999518"
         },
         {
@@ -1741,13 +2174,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://music.apple.com/jp/song/1422999518",
+            "https://music.apple.com/jp/album/1422999517",
             "https://key.visualarts.gr.jp/event/ksl_release_party_2017/"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "apple-jp-1422999517"
         },
         {
@@ -1759,7 +2193,7 @@ export const anime21382: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/tw/song/1422999518"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/tw/song/1422999518"
         },
         {
@@ -1769,13 +2203,14 @@ export const anime21382: CuratedAnimeSeed = {
             "edition",
             "tracklist",
             "date",
-            "catalog_number"
+            "catalog_number",
+            "type"
           ],
           "sourceUrls": [
-            "https://music.apple.com/tw/song/1422999518",
+            "https://music.apple.com/tw/album/1422999517",
             "https://key.visualarts.gr.jp/event/ksl_release_party_2017/"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "apple-tw-1422999517"
         },
         {
@@ -1790,6 +2225,103 @@ export const anime21382: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "rewrite-ed-1"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1146776232",
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1146776232"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1146776232",
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1146776232"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1146776232",
+            "https://www.aniplex.co.jp/lineup/rewrite/news/detail/?id=38553"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-tw-1146776232"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1146776276"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1146776276"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1146776414"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1146776414"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1146776418"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/tw/song/1146776418"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.rewrite-anime.tv/music/first.html",
+            "https://www.rewrite-anime.tv/story/",
+            "https://zh.wikipedia.org/wiki/Rewrite"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "rewrite-ed-1"
         }
       ],
       "links": [
@@ -1800,8 +2332,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-original"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-original",
+          "releaseId": "apple-hk-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -1810,8 +2343,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-original"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-original",
+          "releaseId": "apple-jp-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -1820,8 +2354,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-hk-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -1830,8 +2365,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-jp-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -1840,8 +2376,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-instrumental"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+          "releaseId": "apple-hk-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -1850,8 +2387,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-instrumental"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+          "releaseId": "apple-jp-1146776232"
         },
         {
           "platform": "Apple Music",
@@ -1860,8 +2398,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-hk-1422999517"
         },
         {
           "platform": "Apple Music",
@@ -1870,8 +2409,9 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-jp-1422999517"
         },
         {
           "platform": "Apple Music",
@@ -1880,8 +2420,42 @@ export const anime21382: CuratedAnimeSeed = {
           "region": "TW",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "rewrite-philosophyz-song-anime-tv"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "releaseId": "apple-tw-1422999517"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776276",
+          "platform": "Apple Music",
+          "label": "台灣｜Philosophyz（動畫版）",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "rewrite-philosophyz-song-anime-original",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1146776232",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776414",
+          "platform": "Apple Music",
+          "label": "台灣｜Philosophyz（TV Size）",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "rewrite-philosophyz-song-anime-tv",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1146776232",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1146776418",
+          "platform": "Apple Music",
+          "label": "台灣｜Philosophyz（Instrumental）",
+          "region": "TW",
+          "linkType": "direct_track",
+          "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+          "availability": "unknown",
+          "releaseId": "apple-tw-1146776232",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -2018,17 +2592,113 @@ export const anime21382: CuratedAnimeSeed = {
               "recordingId": "rewrite-philosophyz-song-anime-tv"
             }
           ]
+        },
+        {
+          "id": "apple-hk-1146776232",
+          "title": "Philosophyz/ささやかなはじまり (アニメ「Rewrite」OP&ED)",
+          "artistDisplayName": "VisualArt's / Key Sounds Label",
+          "type": "single",
+          "region": "HK",
+          "date": {
+            "value": "2016-07-27",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Philosophyz ((TV animation ver.)[TV size Ver.])",
+              "recordingId": "rewrite-philosophyz-song-anime-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz (TV animation Ver.)",
+              "recordingId": "rewrite-philosophyz-song-anime-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz ((TV animation Ver.)[Instrumental])",
+              "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1146776232",
+          "title": "Philosophyz/ささやかなはじまり (アニメ「Rewrite」OP&ED)",
+          "artistDisplayName": "VisualArt's / Key Sounds Label",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2016-07-27",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "Philosophyz ((TV animation ver.)[TV size Ver.])",
+              "recordingId": "rewrite-philosophyz-song-anime-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz (TV animation Ver.)",
+              "recordingId": "rewrite-philosophyz-song-anime-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz ((TV animation Ver.)[Instrumental])",
+              "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1146776232",
+          "title": "Philosophyz/ささやかなはじまり (アニメ「Rewrite」OP&ED)",
+          "artistDisplayName": "VisualArt's / Key Sounds Label",
+          "type": "single",
+          "region": "TW",
+          "date": {
+            "value": "2016-07-27",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Philosophyz ((TV animation ver.)[TV size Ver.])",
+              "recordingId": "rewrite-philosophyz-song-anime-tv",
+              "position": 3,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz (TV animation Ver.)",
+              "recordingId": "rewrite-philosophyz-song-anime-original",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Philosophyz ((TV animation Ver.)[Instrumental])",
+              "recordingId": "rewrite-philosophyz-song-anime-instrumental",
+              "position": 5,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "播出話數依節目及分話記錄。實體版、數位曲位與日本電視剪輯分列，未確認母帶相同。",
-          "resumeWhen": "取得電視掛字、唱片內頁或授權方更新曲頁時，核對剪接長度、編曲、母帶及各區可播放與購買範圍。",
+          "note": "第一期第 1 話用作片尾，該話沒有片頭。動畫單曲明列動畫版、TV Size、伴奏，實際逐話剪輯與母帶仍待核。",
+          "resumeWhen": "取得授權原播畫面及音軌、分話用曲表或權利方版別說明後核對。",
           "fields": [
-            "recording_format",
+            "recordings",
             "platform_availability"
           ],
-          "checkedAt": "2026-12-12"
+          "checkedAt": "2026-12-27"
         }
       ]
     },

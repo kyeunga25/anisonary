@@ -2248,7 +2248,7 @@ export const bungoStrayDogs2: CuratedAnimeSeed = {
           "name": "ラックライフ"
         }
       ],
-      "lastVerifiedAt": "2026-12-05",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2256,7 +2256,7 @@ export const bungoStrayDogs2: CuratedAnimeSeed = {
           "label": "製作方｜美術與主題曲唱片、TV 尺寸和原聲曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-05"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://luck-life.com/discography/1341",
@@ -2327,6 +2327,20 @@ export const bungoStrayDogs2: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1124725860",
+          "label": "Apple Music JP｜日本｜原聲帶第 22 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://www.tvguide.or.jp/db/anime/bungosd/season1/episode24/",
+          "label": "TVガイド｜第 1 季度片尾〈名前を呼ぶよ〉及演唱名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2597,6 +2611,31 @@ export const bungoStrayDogs2: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-05",
           "targetId": "AXetZ5D5RnY"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1124725860"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/1124725860"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://bungo-stray-dogs.jp/tv/goods/?mode=music",
+            "https://www.tvguide.or.jp/db/anime/bungosd/season1/episode24/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bungou-stray-dogs-2nd-season-ed-3-song"
         }
       ],
       "links": [
@@ -2643,6 +2682,16 @@ export const bungoStrayDogs2: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-05",
           "recordingId": "bungou-stray-dogs-2nd-season-ed-3-song-one-shot",
           "releaseId": "apple-jp-1891245981"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1124725860",
+          "label": "日本｜ラックライフ原唱・TV Size（原聲帶第 22 曲）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "bungou-stray-dogs-2nd-season-ed-3-song-tv"
         }
       ],
       "recordings": [

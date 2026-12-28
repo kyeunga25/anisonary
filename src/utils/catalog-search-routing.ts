@@ -1,13 +1,14 @@
 import { MAX_SEARCH_CHUNK_BYTES } from "@/data/catalog-limits";
 import { tokenizeCatalogSearchQuery } from "@/utils/catalog-search";
 
-import { decodeRoutingData, SEARCH_ROUTING_BUCKETS } from "@/utils/catalog-search-routing-wire.mjs";
+import { decodeRoutingData, routingFeature, SEARCH_ROUTING_BUCKETS, SEARCH_ROUTING_VERSION } from "@/utils/catalog-search-routing-wire.mjs";
 
-export { SEARCH_ROUTING_BUCKETS };
+export { routingFeature, SEARCH_ROUTING_BUCKETS, SEARCH_ROUTING_VERSION };
 const MAX_FEATURE_LENGTH = 4;
 const MAX_QUERY_FEATURES = 4;
 export type SearchRoutingBucket = { bucket: number; url: string; bytes: number; records: number };
-export type SearchRoutingManifest = { version: 1; bytes: number; buckets: SearchRoutingBucket[] };
+export type SearchRoutingVersion = 1 | typeof SEARCH_ROUTING_VERSION;
+export type SearchRoutingManifest = { version: SearchRoutingVersion; bytes: number; buckets: SearchRoutingBucket[] };
 type SearchRoutingTable = { data: Uint8Array; view: DataView; stride: number; records: number };
 
 // Hash collisions only union memberships. They can fetch an extra chunk but
@@ -31,18 +32,21 @@ export function forEachCatalogSearchFeature(text: string, visit: (feature: numbe
   }
 }
 
-export function catalogSearchQueryFeatures(query: string): number[] {
+export function catalogSearchQueryFeatures(query: string, version: SearchRoutingVersion = 1): number[] {
   const tokens = tokenizeCatalogSearchQuery(query).sort((a, b) => b.length - a.length);
   const features = new Set<number>();
+  // Keep the original query features. A key collision may broaden routing, but
+  // cannot introduce an extra filter by freeing a slot before the feature cap.
+  const routedFeatures = () => [...new Set(Array.from(features, (feature) => routingFeature(feature, version)))];
   for (const token of tokens) {
     // These broad type terms are cheaper to evaluate in the original index.
     if (token === "op" || token === "ed" || token === "theme") continue;
     for (const part of [token.slice(0, MAX_FEATURE_LENGTH), token.slice(-MAX_FEATURE_LENGTH)]) {
       features.add(catalogSearchFeatureHash(part));
-      if (features.size === MAX_QUERY_FEATURES) return [...features];
+      if (features.size === MAX_QUERY_FEATURES) return routedFeatures();
     }
   }
-  return [...features];
+  return routedFeatures();
 }
 
 export function encodeSearchRoutingBucket(bucket: number, chunkCount: number, features: ReadonlyMap<number, Uint8Array>): string {
@@ -96,9 +100,9 @@ export function encodeSearchRoutingBucket(bucket: number, chunkCount: number, fe
   return source;
 }
 
-export function decodeSearchRoutingBucket(source: string, bucket: SearchRoutingBucket, chunkCount: number): SearchRoutingTable {
+export function decodeSearchRoutingBucket(source: string, bucket: SearchRoutingBucket, chunkCount: number, version: SearchRoutingVersion = 1): SearchRoutingTable {
   if (new TextEncoder().encode(source).byteLength > MAX_SEARCH_CHUNK_BYTES) throw new Error("Invalid search routing bucket");
-  const data = decodeRoutingData(JSON.parse(source), { bucket: bucket.bucket, chunks: chunkCount, records: bucket.records }, MAX_SEARCH_CHUNK_BYTES);
+  const data = decodeRoutingData(JSON.parse(source), { bucket: bucket.bucket, chunks: chunkCount, records: bucket.records }, MAX_SEARCH_CHUNK_BYTES, version);
   const stride = 4 + Math.ceil(chunkCount / 8);
   return { data, view: new DataView(data.buffer), stride, records: bucket.records };
 }

@@ -51,7 +51,7 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
   {"anilistId":169364,"id":"curated-169364","slug":"ikimono-san","seasonIds":["2023-summer"],"startDate":"2023-07-08","titleJa":"いきものさん","titleZhHant":"IKIMONOSAN","titleRomaji":"Ikimono-san","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b169364-2p6UsXRgTI3R.jpg","editorialWeekday":6,"broadcastLabel":"2023原期短篇TV：製作公司明每話90秒；交叉列MBS／TBS系7/7週五深夜25:50頃（曆日7/8約01:50），精確實播起點未知。","status":"finished","officialSiteUrl":"https://www.toei-anim.co.jp/tv/ikimono-san/","anilistUrl":"https://anilist.co/anime/169364","imageSourceUrl":"https://anilist.co/anime/169364","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/424509"],"themes":[{"type":"ED","sequence":1,"titleJa":"もちもち","artistDisplayName":"猫戦","followUp":[{"fields":["basic_evidence"],"note":"製作公司確認2023原期每話90秒TV動畫；此ED的曲名、演唱與精確用途仍待完整逐欄來源，約01:50不是已核實播起點。","resumeWhen":"短篇歌曲階段取得本2023原期此曲的第一方及交叉資料後補齊；精確實播時刻只在有同版放送資料時補。","checkedAt":"2026-10-30"}]}],"verifiedAt":"2026-09-01","metadataSources":[{"label":"動畫官方網站：作品與播出資料","url":"https://www.toei-anim.co.jp/tv/ikimono-san/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/169364","language":"en","role":"identifier","verifiedAt":"2026-09-01"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-09-01"},{"label":"季度首播公開來源","url":"https://annict.com/works/2023-summer?display=list_detailed","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-09-01"},{"label":"季度首播公開來源","url":"https://bgm.tv/subject/424509","language":"zh-Hans","role":"broadcast_cross_check","verifiedAt":"2026-09-01"},{"url":"https://www.newdeer.net/production/ikimonosan","label":"New Deer製作方：2023原TV動畫每話90秒","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://prtimes.jp/main/html/rd/p/000000096.000041766.html","label":"大學原期公告：本作90秒及深夜約25:50交叉","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://animationbusiness.info/archives/14974","label":"Animationbusiness本作訪談：2023年90秒TV動畫交叉","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-30"}],"metadataVerifiedAt":"2026-10-30"},
   {"anilistId":169512,"id":"curated-169512","slug":"uchi-no-kaisha-no-chiisai-senpai-no-hanashi-mini-anime","seasonIds":["2023-summer"],"startDate":"2023-07-08","titleJa":"うちの会社の小さい先輩の話 ミニアニメ","titleZhHant":"公司的小小前輩 迷你動畫","titleRomaji":"Uchi no Kaisha no Chiisai Senpai no Hanashi Mini Anime","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b169512-zNhoKPRClbNY.jpg","editorialWeekday":6,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://twitter.com/smallsenpai_pr","anilistUrl":"https://anilist.co/anime/169512","imageSourceUrl":"https://anilist.co/anime/169512","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/405198"],"themes":[],"verifiedAt":"2026-09-01"},
   {"anilistId":131863,"id":"curated-131863","slug":"liar-liar","seasonIds":["2023-summer"],"startDate":"2023-07-08","titleJa":"ライアー・ライアー","titleZhHant":"謊言遊戲","titleRomaji":"Liar Liar","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131863-G7bfAMPea08v.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/131863-obGtvQ1ncBxA.jpg","editorialWeekday":6,"broadcastLabel":"原期TV：TOKYO MX／サンテレビ2023年7月8日（土）22:30開始，AT-X同日23:30及BS朝日翌日較後；初話同時配信，ABEMA第2話起一週先行配信另列","status":"finished","officialSiteUrl":"https://liar-liar-anime.com/","anilistUrl":"https://anilist.co/anime/131863","imageSourceUrl":"https://anilist.co/anime/131863","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/333979"],"animeThemesUrl":"https://animethemes.moe/anime/liar_liar","themes":[{"type":"OP","sequence":1,"titleJa":"LIES GOES ON","artistDisplayName":"May’n","id":"liar-liar-op-1","songId":"liar-liar-op-1-song","sources":[{"label":"動畫官方網站","url":"https://liar-liar-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/liar_liar","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://liar-liar-anime.com/news/88","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://liar-liar-anime.com/onair","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://liar-liar-anime.com/music","label":"動畫官網兩版片頭CD與伴奏曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://liar-liar-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"May’n","role":"lyrics"},{"name":"古屋真","role":"lyrics"},{"name":"JUVENILE","role":"composition"},{"name":"TeddyLoid","role":"composition"},{"name":"JUVENILE","role":"arrangement"},{"name":"TeddyLoid","role":"arrangement"},{"name":"May’n","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://liar-liar-anime.com/news/88"],"verifiedAt":"2026-10-22","targetId":"liar-liar-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://liar-liar-anime.com/news/88"],"verifiedAt":"2026-10-22","targetId":"liar-liar-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/liar_liar"],"verifiedAt":"2026-09-01","targetId":"liar-liar-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/liar_liar"],"verifiedAt":"2026-09-01","targetId":"liar-liar-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://liar-liar-anime.com/news/88"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"liar-liar-op-1-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"liar-liar-op-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"avex-xndd-00014-b"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"avex-xndd-00015"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"liar-liar-op-1-song-original","title":"LIES GOES ON","format":"unknown","kind":"vocal"},{"id":"liar-liar-op-1-song-instrumental","title":"LIES GOES ON instrumental","format":"unknown","kind":"instrumental"}],"releases":[{"id":"avex-xndd-00014-b","title":"LIES GOES ON","type":"single","artistDisplayName":"May’n","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"LIES GOES ON","recordingId":"liar-liar-op-1-song-original","position":1},{"title":"LIES GOES ON instrumental","recordingId":"liar-liar-op-1-song-instrumental","position":4}],"label":"avex pictures","catalogNumber":"XNDD-00014/B","edition":"CD+Blu-ray"},{"id":"avex-xndd-00015","title":"LIES GOES ON","type":"single","artistDisplayName":"May’n","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"LIES GOES ON","recordingId":"liar-liar-op-1-song-original","position":1},{"title":"LIES GOES ON instrumental","recordingId":"liar-liar-op-1-song-instrumental","position":4}],"label":"avex pictures","catalogNumber":"XNDD-00015","edition":"CD"}]},{"type":"ED","sequence":1,"titleJa":"fakey merry game","artistDisplayName":"SMILE PRINCESS","id":"liar-liar-ed-1","songId":"liar-liar-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://liar-liar-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/liar_liar","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://liar-liar-anime.com/news/88","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://liar-liar-anime.com/onair","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://liar-liar-anime.com/music","label":"動畫官網兩版片尾CD與伴奏、LL版曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://liar-liar-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"やぎぬまかな","role":"lyrics"},{"name":"広川恵一(MONACA)","role":"composition"},{"name":"広川恵一(MONACA)","role":"arrangement"},{"name":"SMILE PRINCESS","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://liar-liar-anime.com/news/88"],"verifiedAt":"2026-10-22","targetId":"liar-liar-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://liar-liar-anime.com/news/88"],"verifiedAt":"2026-10-22","targetId":"liar-liar-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/liar_liar"],"verifiedAt":"2026-09-01","targetId":"liar-liar-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/liar_liar"],"verifiedAt":"2026-09-01","targetId":"liar-liar-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://liar-liar-anime.com/news/88"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"liar-liar-ed-1-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"liar-liar-ed-1-song-instrumental"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"liar-liar-ed-1-song-ll"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"avex-xndd-00012-b"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://liar-liar-anime.com/music"],"verifiedAt":"2026-11-08","targetId":"avex-xndd-00013"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"liar-liar-ed-1-song-original","title":"fakey merry game","format":"unknown","kind":"vocal"},{"id":"liar-liar-ed-1-song-instrumental","title":"fakey merry game <Instrumental>","format":"unknown","kind":"instrumental"},{"id":"liar-liar-ed-1-song-ll","title":"fakey merry game <LL>","format":"unknown","kind":"vocal"}],"releases":[{"id":"avex-xndd-00012-b","title":"fakey merry game","type":"single","artistDisplayName":"SMILE PRINCESS","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"fakey merry game","recordingId":"liar-liar-ed-1-song-original","position":1},{"title":"fakey merry game <Instrumental>","recordingId":"liar-liar-ed-1-song-instrumental","position":3},{"title":"fakey merry game <LL>","recordingId":"liar-liar-ed-1-song-ll","position":5}],"label":"avex pictures","catalogNumber":"XNDD-00012/B","edition":"CD+Blu-ray"},{"id":"avex-xndd-00013","title":"fakey merry game","type":"single","artistDisplayName":"SMILE PRINCESS","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"fakey merry game","recordingId":"liar-liar-ed-1-song-original","position":1},{"title":"fakey merry game <Instrumental>","recordingId":"liar-liar-ed-1-song-instrumental","position":3},{"title":"fakey merry game <LL>","recordingId":"liar-liar-ed-1-song-ll","position":5}],"label":"avex pictures","catalogNumber":"XNDD-00013","edition":"CD"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://liar-liar-anime.com/onair","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://liar-liar-anime.com/news/88","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"22:30"},
-  {"anilistId":154745,"id":"curated-154745","slug":"kanojo-okarishimasu-3rd-season","seasonIds":["2023-summer"],"startDate":"2023-07-08","titleJa":"彼女、お借りします 第3期","titleZhHant":"出租女友（第3期）","titleRomaji":"Kanojo, Okarishimasu 3rd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154745-xBr65cJsL3uW.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/154745-mYTlDofOWUI6.jpg","editorialWeekday":6,"broadcastLabel":"原第3期TV：MBS／TBS系全国28局スーパーアニメイズム枠，2023年7月7日（金）深夜1:23，即7月8日（土）01:23；DMM TV同節目表日深夜1:53先行配信另列，AT-X7月18日較後","status":"finished","officialSiteUrl":"https://kanokari-official.com/3rd/","anilistUrl":"https://anilist.co/anime/154745","imageSourceUrl":"https://anilist.co/anime/154745","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/401783"],"animeThemesUrl":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","themes":[{"type":"OP","sequence":1,"titleJa":"恋愛ミリフィルム","artistDisplayName":"halca","id":"kanojo-okarishimasu-3rd-season-op-1","songId":"kanojo-okarishimasu-3rd-season-op-1-song","sources":[{"label":"動畫官方網站","url":"https://kanokari-official.com/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://kanokari-official.com/3rd/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.sonymusic.co.jp/artist/halca/info/554006","label":"Sony 三版CD與TV版曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/halca/info/553386","label":"Sony 7月8日數位先行","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=7Ca6V5P11ZE","label":"恋愛ミリフィルム 第3期官方無字幕片頭","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanokari-official.com/3rd/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"北澤ゆうほ","role":"lyrics"},{"name":"北澤ゆうほ","role":"composition"},{"name":"江口亮","role":"arrangement"},{"name":"halca","role":"vocals"}],"titleRomaji":"Renai Mili Film","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-op-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-op-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"sony-vvcl-2325-2326"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"sony-vvcl-2327"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"sony-vvcl-2328-2329"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/553386"],"verifiedAt":"2026-11-07","targetId":"sony-halca-renai-miri-film-20230708"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=7Ca6V5P11ZE"],"verifiedAt":"2026-11-07","targetId":"7Ca6V5P11ZE"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"kanojo-okarishimasu-3rd-season-op-1-song-original","title":"恋愛ミリフィルム","format":"full","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-op-1-song-tv","title":"恋愛ミリフィルム -TV ver-","format":"tv","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","title":"恋愛ミリフィルム -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"sony-vvcl-2325-2326","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1},{"title":"恋愛ミリフィルム -Instrumental-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","position":4}],"label":"SACRA MUSIC","catalogNumber":"VVCL-2325〜2326","edition":"初回生産限定盤 CD+DVD"},{"id":"sony-vvcl-2327","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1},{"title":"恋愛ミリフィルム -Instrumental-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","position":4}],"label":"SACRA MUSIC","catalogNumber":"VVCL-2327","edition":"初回仕様限定盤 CD"},{"id":"sony-vvcl-2328-2329","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1},{"title":"恋愛ミリフィルム -Instrumental-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","position":4},{"title":"恋愛ミリフィルム -TV ver-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-tv","position":5}],"label":"SACRA MUSIC","catalogNumber":"VVCL-2328〜2329","edition":"期間生産限定盤 CD+DVD"},{"id":"sony-halca-renai-miri-film-20230708","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-07-08","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1}],"edition":"數位先行單曲"}]},{"type":"ED","sequence":1,"titleJa":"エンドロール","artistDisplayName":"Amber's","id":"kanojo-okarishimasu-3rd-season-ed-1","songId":"kanojo-okarishimasu-3rd-season-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://kanokari-official.com/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://kanokari-official.com/3rd/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://amber-s.com/music","label":"Amber’s 官方三版CD、Anime Edit與Ballad曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=SHD0VM-auPc","label":"エンドロール 官方動畫合作MV","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=hxce7PP61qo","label":"エンドロール 第3期官方無字幕片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanokari-official.com/3rd/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"豊島こうき","role":"lyrics"},{"name":"Amber's","role":"composition"},{"name":"Amber's","role":"arrangement"},{"name":"奈良悠樹","role":"arrangement"},{"name":"Amber's","role":"vocals"}],"titleRomaji":"End Roll","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-ambers-endroll-20230708"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5860-5861"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5862"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5863-5864"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=SHD0VM-auPc"],"verifiedAt":"2026-11-07","targetId":"SHD0VM-auPc"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=hxce7PP61qo"],"verifiedAt":"2026-11-07","targetId":"hxce7PP61qo"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-original","title":"エンドロール","format":"full","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-tv","title":"エンドロール（Anime Edit）","format":"tv","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-instrumental","title":"エンドロール（Instrumental）","format":"unknown","kind":"instrumental"}],"releases":[{"id":"sony-ambers-endroll-20230708","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-07-08","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1}],"edition":"數位先行單曲"},{"id":"sony-escl-5860-5861","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5860~5861","edition":"初回生産限定盤 CD+Blu-ray"},{"id":"sony-escl-5862","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5862","edition":"通常盤 CD"},{"id":"sony-escl-5863-5864","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1},{"title":"エンドロール（Instrumental）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-instrumental","position":5},{"title":"エンドロール（Anime Edit）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-tv","position":6}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5863~5864","edition":"期間生産限定盤 CD+Blu-ray"}]},{"type":"ED","sequence":2,"titleJa":"エンドロール","artistDisplayName":"Amber's","id":"kanojo-okarishimasu-3rd-season-ed-2","songId":"kanojo-okarishimasu-3rd-season-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://kanokari-official.com/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://www.sonymusic.co.jp/artist/ambers/discography/ESCL-5860","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://amber-s.com/music","label":"Amber’s 官方三版CD、Anime Edit與Ballad曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanokari-official.com/3rd/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":[],"credits":[{"name":"Amber's","role":"vocals"}],"titleRomaji":"End Roll (Ballad Version)","versionLabel":"Ballad Version","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.sonymusic.co.jp/artist/ambers/discography/ESCL-5860"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5860-5861"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5862"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5863-5864"}],"followUp":[{"fields":["basic_evidence","use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈エンドロール〉：Sony官方商品普通搜尋索引逐項明「エンドロール（Ballad Version）」及Amber's，並有一般版曲目；普通open僅導覽骨架。兩輪定向核對後，本期第32／33話採Ballad作ED仍只有第三方逐話表，官方Music只明一般版ED；身份已證、用途未證，保原ED2 ID/type/seq，季度暫空。版本標示不另造歌曲或錄音，也不套一般版編曲。","resumeWhen":"待原第3期第32／33話片尾字幕、官方逐話用曲公告或明示本Ballad版的官方ED影片／可讀索引，確認本期ED與季度後解除用途缺口；已證Sony曲名／演唱與版本關係不重查。詳細再補本版本逐項作者、錄音與影片形式、發行及平台。","checkedAt":"2026-10-22"},{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","title":"エンドロール（Ballad Version）","format":"unknown","kind":"vocal"}],"releases":[{"id":"sony-escl-5860-5861","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール（Ballad Version）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","position":4}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5860~5861","edition":"初回生産限定盤 CD+Blu-ray"},{"id":"sony-escl-5862","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール（Ballad Version）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","position":4}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5862","edition":"通常盤 CD"},{"id":"sony-escl-5863-5864","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール（Ballad Version）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","position":4}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5863~5864","edition":"期間生産限定盤 CD+Blu-ray"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://kanokari-official.com/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.sonymusic.co.jp/artist/ambers/discography/ESCL-5860","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"01:23"},
+  {"anilistId":154745,"id":"curated-154745","slug":"kanojo-okarishimasu-3rd-season","seasonIds":["2023-summer"],"startDate":"2023-07-08","titleJa":"彼女、お借りします 第3期","titleZhHant":"出租女友（第3期）","titleRomaji":"Kanojo, Okarishimasu 3rd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154745-xBr65cJsL3uW.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/154745-mYTlDofOWUI6.jpg","editorialWeekday":6,"broadcastLabel":"原第3期TV：MBS／TBS系全国28局スーパーアニメイズム枠，2023年7月7日（金）深夜1:23，即7月8日（土）01:23；DMM TV同節目表日深夜1:53先行配信另列，AT-X7月18日較後","status":"finished","officialSiteUrl":"https://kanokari-official.com/3rd/","anilistUrl":"https://anilist.co/anime/154745","imageSourceUrl":"https://anilist.co/anime/154745","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/401783"],"animeThemesUrl":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","themes":[{"type":"OP","sequence":1,"titleJa":"恋愛ミリフィルム","artistDisplayName":"halca","id":"kanojo-okarishimasu-3rd-season-op-1","songId":"kanojo-okarishimasu-3rd-season-op-1-song","sources":[{"label":"動畫官方網站","url":"https://kanokari-official.com/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://kanokari-official.com/3rd/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.sonymusic.co.jp/artist/halca/info/554006","label":"Sony 三版CD與TV版曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.sonymusic.co.jp/artist/halca/info/553386","label":"Sony 7月8日數位先行","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=7Ca6V5P11ZE","label":"恋愛ミリフィルム 第3期官方無字幕片頭","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanokari-official.com/3rd/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"北澤ゆうほ","role":"lyrics"},{"name":"北澤ゆうほ","role":"composition"},{"name":"江口亮","role":"arrangement"},{"name":"halca","role":"vocals"}],"titleRomaji":"Renai Mili Film","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-op-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-op-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"sony-vvcl-2325-2326"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"sony-vvcl-2327"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/554006"],"verifiedAt":"2026-11-07","targetId":"sony-vvcl-2328-2329"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://www.sonymusic.co.jp/artist/halca/info/553386"],"verifiedAt":"2026-11-07","targetId":"sony-halca-renai-miri-film-20230708"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=7Ca6V5P11ZE"],"verifiedAt":"2026-11-07","targetId":"7Ca6V5P11ZE"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"kanojo-okarishimasu-3rd-season-op-1-song-original","title":"恋愛ミリフィルム","format":"full","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-op-1-song-tv","title":"恋愛ミリフィルム -TV ver-","format":"tv","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","title":"恋愛ミリフィルム -Instrumental-","format":"unknown","kind":"instrumental"}],"releases":[{"id":"sony-vvcl-2325-2326","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1},{"title":"恋愛ミリフィルム -Instrumental-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","position":4}],"label":"SACRA MUSIC","catalogNumber":"VVCL-2325〜2326","edition":"初回生産限定盤 CD+DVD"},{"id":"sony-vvcl-2327","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1},{"title":"恋愛ミリフィルム -Instrumental-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","position":4}],"label":"SACRA MUSIC","catalogNumber":"VVCL-2327","edition":"初回仕様限定盤 CD"},{"id":"sony-vvcl-2328-2329","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1},{"title":"恋愛ミリフィルム -Instrumental-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-instrumental","position":4},{"title":"恋愛ミリフィルム -TV ver-","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-tv","position":5}],"label":"SACRA MUSIC","catalogNumber":"VVCL-2328〜2329","edition":"期間生産限定盤 CD+DVD"},{"id":"sony-halca-renai-miri-film-20230708","title":"恋愛ミリフィルム","type":"single","artistDisplayName":"halca","date":{"value":"2023-07-08","precision":"day"},"tracks":[{"title":"恋愛ミリフィルム","recordingId":"kanojo-okarishimasu-3rd-season-op-1-song-original","position":1}],"edition":"數位先行單曲"}]},{"type":"ED","sequence":1,"titleJa":"エンドロール","artistDisplayName":"Amber's","id":"kanojo-okarishimasu-3rd-season-ed-1","songId":"kanojo-okarishimasu-3rd-season-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://kanokari-official.com/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://kanokari-official.com/3rd/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://amber-s.com/music","label":"Amber’s 官方三版CD、Anime Edit與Ballad曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=SHD0VM-auPc","label":"エンドロール 官方動畫合作MV","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=hxce7PP61qo","label":"エンドロール 第3期官方無字幕片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanokari-official.com/3rd/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"豊島こうき","role":"lyrics"},{"name":"Amber's","role":"composition"},{"name":"Amber's","role":"arrangement"},{"name":"奈良悠樹","role":"arrangement"},{"name":"Amber's","role":"vocals"}],"titleRomaji":"End Roll","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22","targetId":"kanojo-okarishimasu-3rd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season"],"verifiedAt":"2026-09-01","targetId":"kanojo-okarishimasu-3rd-season-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-original"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-tv"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-ambers-endroll-20230708"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5860-5861"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5862"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5863-5864"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=SHD0VM-auPc"],"verifiedAt":"2026-11-07","targetId":"SHD0VM-auPc"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=hxce7PP61qo"],"verifiedAt":"2026-11-07","targetId":"hxce7PP61qo"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-original","title":"エンドロール","format":"full","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-tv","title":"エンドロール（Anime Edit）","format":"tv","kind":"vocal"},{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-instrumental","title":"エンドロール（Instrumental）","format":"unknown","kind":"instrumental"}],"releases":[{"id":"sony-ambers-endroll-20230708","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-07-08","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1}],"edition":"數位先行單曲"},{"id":"sony-escl-5860-5861","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5860~5861","edition":"初回生産限定盤 CD+Blu-ray"},{"id":"sony-escl-5862","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5862","edition":"通常盤 CD"},{"id":"sony-escl-5863-5864","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-original","position":1},{"title":"エンドロール（Instrumental）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-instrumental","position":5},{"title":"エンドロール（Anime Edit）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-tv","position":6}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5863~5864","edition":"期間生産限定盤 CD+Blu-ray"}]},{"type":"ED","sequence":2,"titleJa":"エンドロール","artistDisplayName":"Amber's","id":"kanojo-okarishimasu-3rd-season-ed-2","songId":"kanojo-okarishimasu-3rd-season-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://kanokari-official.com/3rd/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/kanojo_okarishimasu_3rd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://www.sonymusic.co.jp/artist/ambers/discography/ESCL-5860","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/onair/","label":"作品官網｜MBS／TBS電視首播與DMM先行區別","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://amber-s.com/music","label":"Amber’s 官方三版CD、Anime Edit與Ballad曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://amber-s.com/release/cd/","label":"Amber’s官網｜三版第4軌Ballad與#6 Anime Edit","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://ssl.sme.co.jp/artist/ambers/info/553849","label":"Sony Music｜日本動畫製作、三版CD型號及分軌","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://www.youtube.com/watch?v=RcsDxtAoixY","label":"Sony Music提供的Ballad Version Art Track","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://www.youtube.com/watch?v=W_ptuZMqkUg","label":"權利方第32話預告資訊｜9月1日25:23","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/6756/time","label":"しょぼいカレンダー｜第32及33話9月1及8日25:23","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://kanokari-official.com/3rd/music/","label":"作品官網 MUSIC｜ENDING THEME《エンドロール》、Amber's；一般版創作","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/6756/subtitle","label":"しょぼいカレンダー｜片尾欄明指32–33話Ballad","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://en.wikipedia.org/wiki/Rent-A-Girlfriend_season_3","label":"逐話索引與放送公告｜第32–33話Ballad及8/25休播","role":"cross_check","language":"en","verifiedAt":"2026-12-26"},{"url":"https://www.youtube.com/watch?v=hxce7PP61qo","label":"作品方｜正規片尾非Ballad，詞曲／編曲比對","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://www.yukinara.com/work/list/compose_arrange","label":"奈良悠樹本人｜單曲第1及第4軌各有編曲參與","role":"first_party","language":"ja","verifiedAt":"2026-12-26"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://kanokari-official.com/3rd/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"Amber's","role":"vocals"},{"name":"豊島こうき","role":"lyrics"},{"name":"Amber's","role":"composition"},{"name":"奈良悠樹","role":"arrangement"}],"titleRomaji":"End Roll (Ballad Version)","versionLabel":"Ballad Version","evidence":[{"target":"recording","fields":["title","kind"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5860-5861"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5862"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://amber-s.com/music"],"verifiedAt":"2026-11-07","targetId":"sony-escl-5863-5864"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://amber-s.com/release/cd/","https://ssl.sme.co.jp/artist/ambers/info/553849","https://www.youtube.com/watch?v=RcsDxtAoixY","https://cal.syoboi.jp/tid/6756/subtitle","https://en.wikipedia.org/wiki/Rent-A-Girlfriend_season_3"],"verifiedAt":"2026-12-26","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://kanokari-official.com/3rd/music/"],"verifiedAt":"2026-12-26","targetId":"kanojo-okarishimasu-3rd-season-ed-2"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://cal.syoboi.jp/tid/6756/subtitle","https://en.wikipedia.org/wiki/Rent-A-Girlfriend_season_3"],"verifiedAt":"2026-12-26","targetId":"kanojo-okarishimasu-3rd-season-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.youtube.com/watch?v=hxce7PP61qo","https://www.yukinara.com/work/list/compose_arrange","https://amber-s.com/release/cd/","https://ssl.sme.co.jp/artist/ambers/info/553849","https://www.youtube.com/watch?v=RcsDxtAoixY"],"verifiedAt":"2026-12-26"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://amber-s.com/release/cd/","https://www.yukinara.com/work/list/compose_arrange","https://www.youtube.com/watch?v=RcsDxtAoixY"],"verifiedAt":"2026-12-26","targetId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad"},{"target":"release","fields":["title","type","date","tracklist","edition"],"sourceUrls":["https://amber-s.com/release/cd/","https://ssl.sme.co.jp/artist/ambers/info/553849"],"verifiedAt":"2026-12-26","targetId":"sony-escl-5860-5861"},{"target":"release","fields":["title","type","date","tracklist","edition"],"sourceUrls":["https://amber-s.com/release/cd/","https://ssl.sme.co.jp/artist/ambers/info/553849"],"verifiedAt":"2026-12-26","targetId":"sony-escl-5862"},{"target":"release","fields":["title","type","date","tracklist","edition"],"sourceUrls":["https://amber-s.com/release/cd/","https://ssl.sme.co.jp/artist/ambers/info/553849"],"verifiedAt":"2026-12-26","targetId":"sony-escl-5863-5864"},{"target":"video","fields":["type"],"sourceUrls":["https://www.youtube.com/watch?v=RcsDxtAoixY"],"verifiedAt":"2026-12-26","targetId":"RcsDxtAoixY"}],"followUp":[{"fields":["recording_format","platform_links"],"note":"第32、33話採Ballad的分話表與商業版清楚對照，未核首播片尾取樣及是否有另錄短版。奈良悠樹以作品集確認參與Ballad編曲，片尾曲普通版影片另列Amber’s共同編曲，勿直接套給Ballad。Anime Edit是商品獨立軌。","checkedAt":"2026-12-26","resumeWhen":"取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"}],"lastVerifiedAt":"2026-12-26","recordings":[{"id":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","title":"エンドロール（Ballad Version）","format":"unknown","kind":"vocal"}],"releases":[{"id":"sony-escl-5860-5861","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール（Ballad Version）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","position":4}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5860~5861","edition":"初回生産限定盤 CD+Blu-ray"},{"id":"sony-escl-5862","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール（Ballad Version）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","position":4}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5862","edition":"通常盤 CD"},{"id":"sony-escl-5863-5864","title":"エンドロール","type":"single","artistDisplayName":"Amber's","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"エンドロール（Ballad Version）","recordingId":"kanojo-okarishimasu-3rd-season-ed-1-song-ballad","position":4}],"label":"EPIC Records Japan","catalogNumber":"ESCL-5863~5864","edition":"期間生産限定盤 CD+Blu-ray"}],"usageLabel":"獨立分話資料記載：第 32、33 話（第三期第 8、9 話）使用同曲的 Ballad Version 片尾（2023-09-01、09-08）。"}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://kanokari-official.com/3rd/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://kanokari-official.com/3rd/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.sonymusic.co.jp/artist/ambers/discography/ESCL-5860","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"01:23"},
   {"anilistId":158530,"id":"curated-158530","slug":"ai-no-idenshi","seasonIds":["2023-summer"],"startDate":"2023-07-08","titleJa":"AIの遺電子","titleZhHant":"AI電子基因","titleRomaji":"AI no Idenshi","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx158530-CT38yZ23cabT.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/158530-xDK8ZTGf0LGz.jpg","editorialWeekday":6,"broadcastLabel":"原期TV：MBS／TBSアニメイズム枠，2023年7月7日（金）25:53，即7月8日（土）01:53開始；BS-TBS26:30及AT-X7月16日較後，7月7日26:25網路配信另列","status":"finished","officialSiteUrl":"https://ai-no-idenshi.com/","anilistUrl":"https://anilist.co/anime/158530","imageSourceUrl":"https://anilist.co/anime/158530","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/410203"],"animeThemesUrl":"https://animethemes.moe/anime/ai_no_idenshi","themes":[{"type":"OP","sequence":1,"titleJa":"No Frontier","artistDisplayName":"Aile The Shota","id":"ai-no-idenshi-op-1","songId":"ai-no-idenshi-op-1-song","sources":[{"label":"動畫官方網站","url":"https://ai-no-idenshi.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/ai_no_idenshi","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://ai-no-idenshi.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://ai-no-idenshi.com/news/0708.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://ai-no-idenshi.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.youtube.com/watch?v=47uGHvp10kI","label":"No Frontier 官方無字幕片頭","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://ai-no-idenshi.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"Aile The Shota","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://ai-no-idenshi.com/music/","https://ai-no-idenshi.com/news/0708.html"],"verifiedAt":"2026-10-22","targetId":"ai-no-idenshi-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://ai-no-idenshi.com/music/","https://ai-no-idenshi.com/news/0708.html"],"verifiedAt":"2026-10-22","targetId":"ai-no-idenshi-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/ai_no_idenshi"],"verifiedAt":"2026-09-01","targetId":"ai-no-idenshi-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/ai_no_idenshi"],"verifiedAt":"2026-09-01","targetId":"ai-no-idenshi-op-1"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://ai-no-idenshi.com/music/"],"verifiedAt":"2026-11-08","targetId":"ai-no-idenshi-op-1-song-digital-vocal"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://ai-no-idenshi.com/music/"],"verifiedAt":"2026-11-08","targetId":"ainoidenshi-op-20230705"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=47uGHvp10kI"],"verifiedAt":"2026-11-08","targetId":"47uGHvp10kI"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"ai-no-idenshi-op-1-song-digital-vocal","title":"No Frontier","format":"unknown","kind":"vocal"}],"releases":[{"id":"ainoidenshi-op-20230705","title":"No Frontier","type":"single","artistDisplayName":"Aile The Shota","date":{"value":"2023-07-05","precision":"day"},"tracks":[{"title":"No Frontier","recordingId":"ai-no-idenshi-op-1-song-digital-vocal","position":1}],"edition":"數位單曲"}]},{"type":"ED","sequence":1,"titleJa":"勿忘草","artistDisplayName":"GReeeeN","id":"ai-no-idenshi-ed-1","songId":"ai-no-idenshi-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://ai-no-idenshi.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/ai_no_idenshi","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://ai-no-idenshi.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://ai-no-idenshi.com/news/0708.html","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://ai-no-idenshi.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.youtube.com/watch?v=m-nhjGm7j08","label":"勿忘草 官方無字幕片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://ai-no-idenshi.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"GReeeeN","role":"vocals"}],"titleRomaji":"Wasurenagusa","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://ai-no-idenshi.com/music/","https://ai-no-idenshi.com/news/0708.html"],"verifiedAt":"2026-10-22","targetId":"ai-no-idenshi-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://ai-no-idenshi.com/music/","https://ai-no-idenshi.com/news/0708.html"],"verifiedAt":"2026-10-22","targetId":"ai-no-idenshi-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/ai_no_idenshi"],"verifiedAt":"2026-09-01","targetId":"ai-no-idenshi-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/ai_no_idenshi"],"verifiedAt":"2026-09-01","targetId":"ai-no-idenshi-ed-1"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://ai-no-idenshi.com/music/"],"verifiedAt":"2026-11-08","targetId":"ai-no-idenshi-ed-1-song-digital-vocal"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://ai-no-idenshi.com/music/"],"verifiedAt":"2026-11-08","targetId":"ainoidenshi-ed-20230729"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=m-nhjGm7j08"],"verifiedAt":"2026-11-08","targetId":"m-nhjGm7j08"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"ai-no-idenshi-ed-1-song-digital-vocal","title":"勿忘草","format":"unknown","kind":"vocal"}],"releases":[{"id":"ainoidenshi-ed-20230729","title":"勿忘草","type":"single","artistDisplayName":"GReeeeN","date":{"value":"2023-07-29","precision":"day"},"tracks":[{"title":"勿忘草","recordingId":"ai-no-idenshi-ed-1-song-digital-vocal","position":1}],"edition":"數位單曲"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://ai-no-idenshi.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://ai-no-idenshi.com/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://ai-no-idenshi.com/news/0708.html","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"01:53"},
   {"anilistId":142598,"id":"curated-142598","slug":"nanatsu-no-maken-ga-shihai-suru","seasonIds":["2023-summer","2023-fall"],"startDate":"2023-07-08","titleJa":"七つの魔剣が支配する","titleZhHant":"七魔劍支配天下","titleRomaji":"Nanatsu no Maken ga Shihai Suru","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx142598-0jpRK2h0v1hd.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/142598-mNFZbRUAxgFV.jpg","editorialWeekday":6,"broadcastLabel":"日本原期TV：TOKYO MX／BS11 2023年7月7日（金）24:30，即實際7月8日（土）00:30；AT-X同日21:00，海外串流另計","status":"finished","officialSiteUrl":"https://nanatsuma-pr.com/","anilistUrl":"https://anilist.co/anime/142598","imageSourceUrl":"https://anilist.co/anime/142598","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/362006"],"animeThemesUrl":"https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru","themes":[{"type":"OP","sequence":1,"titleJa":"剣花","artistDisplayName":"夢見クジラ feat. みみずく&ふくろう","id":"nanatsu-no-maken-ga-shihai-suru-op-1","songId":"nanatsu-no-maken-ga-shihai-suru-op-1-song","sources":[{"label":"動畫官方網站","url":"https://nanatsuma-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://nanatsuma-pr.com/news/20230602_105","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://maedakaori.jp/news/detail/?id=145","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-22"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/70963/","label":"Lantis 原聲帶第3碟曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://nanatsuma-pr.com/music","label":"動畫官網 原聲帶三碟品番及日期","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://nanatsuma-pr.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"みみずく&ふくろう","role":"vocals"}],"titleRomaji":"Kenka","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://nanatsuma-pr.com/news/20230602_105"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://nanatsuma-pr.com/news/20230602_105"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru"],"verifiedAt":"2026-09-01","targetId":"nanatsu-no-maken-ga-shihai-suru-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru"],"verifiedAt":"2026-09-01","targetId":"nanatsu-no-maken-ga-shihai-suru-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://nanatsuma-pr.com/news/20230602_105"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/70963/","https://nanatsuma-pr.com/music"],"verifiedAt":"2026-11-07","targetId":"nanatsu-no-maken-ga-shihai-suru-op-1-song-soundtrack-vocal"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/70963/","https://nanatsuma-pr.com/music"],"verifiedAt":"2026-11-07","targetId":"lantis-laca-9994-9996"}],"followUp":[{"fields":["use_quarters","lyrics","composition","arrangement","recordings","official_video","releases","platform_links","platform_availability"],"note":"〈剣花〉：原官方2023-06-02公告明OP剣花與正式feat.名義，歌唱留言明みみずく&ふくろう擔當OP歌唱，未把夢見クジラ也推成演唱者。動畫15話跨至10月，但本輪秋季逐曲OP證據未明，僅確認summer；未從動畫跨季自動擴本用途。 舊AnimeThemes與未重讀來源沿用2026-09-01；新增實讀URL才用2026-10-22。","resumeWhen":"取得原期第14話等秋季可讀逐曲OP表或官方逐話credits，確定剣花實作OP後才擴fall；最終話作插曲不能取代OP用途證據。詳細階段沿本曲官方來源補尚缺詞曲編、逐曲演唱角色、錄音、影片形式、發行品與正版平台；不由cast／團體成員表推全員演唱，不由MV或商品收錄推錄音版本或新用途。","checkedAt":"2026-10-22"},{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"nanatsu-no-maken-ga-shihai-suru-op-1-song-soundtrack-vocal","title":"剣花","format":"unknown","kind":"vocal"}],"releases":[{"id":"lantis-laca-9994-9996","title":"TVアニメ『七つの魔剣が支配する』オリジナルサウンドトラック","type":"soundtrack","artistDisplayName":"夢見クジラ","date":{"value":"2023-09-27","precision":"day"},"tracks":[{"title":"剣花","recordingId":"nanatsu-no-maken-ga-shihai-suru-op-1-song-soundtrack-vocal","position":13,"disc":3}],"label":"Lantis","catalogNumber":"LACA-9994~9996","edition":"3 CD"}]},{"type":"ED","sequence":1,"titleJa":"アイム","artistDisplayName":"夢見クジラ feat. つむぎしゃち(from キミのね)","id":"nanatsu-no-maken-ga-shihai-suru-ed-1","songId":"nanatsu-no-maken-ga-shihai-suru-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://nanatsuma-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://nanatsuma-pr.com/news/20230602_105","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://maedakaori.jp/news/detail/?id=145","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-22"},{"url":"https://www.anisil.com/animes/5681-%E4%B8%83%E3%81%A4%E3%81%AE%E9%AD%94%E5%89%A3%E3%81%8C%E6%94%AF%E9%85%8D%E3%81%99%E3%82%8B","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/70963/","label":"Lantis 原聲帶第3碟曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://nanatsuma-pr.com/music","label":"動畫官網 原聲帶三碟品番及日期","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://nanatsuma-pr.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer","2023-fall"],"credits":[{"name":"つむぎしゃち","role":"vocals"}],"titleRomaji":"I'm","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://nanatsuma-pr.com/news/20230602_105"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://nanatsuma-pr.com/news/20230602_105"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru"],"verifiedAt":"2026-09-01","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru"],"verifiedAt":"2026-09-01","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.anisil.com/animes/5681-%E4%B8%83%E3%81%A4%E3%81%AE%E9%AD%94%E5%89%A3%E3%81%8C%E6%94%AF%E9%85%8D%E3%81%99%E3%82%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.anisil.com/animes/5681-%E4%B8%83%E3%81%A4%E3%81%AE%E9%AD%94%E5%89%A3%E3%81%8C%E6%94%AF%E9%85%8D%E3%81%99%E3%82%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://nanatsuma-pr.com/news/20230602_105"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/70963/","https://nanatsuma-pr.com/music"],"verifiedAt":"2026-11-07","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-1-song-soundtrack-vocal"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/70963/","https://nanatsuma-pr.com/music"],"verifiedAt":"2026-11-07","targetId":"lantis-laca-9994-9996"}],"followUp":[{"fields":["recording_format","platform_availability"],"note":"保留已核對的發行與音源；平台入口及有無另外發行的電視剪輯分開記錄。","resumeWhen":"唱片公司公布本曲另行發行的TV剪輯，或正版平台有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"nanatsu-no-maken-ga-shihai-suru-ed-1-song-soundtrack-vocal","title":"アイム","format":"unknown","kind":"vocal"}],"releases":[{"id":"lantis-laca-9994-9996","title":"TVアニメ『七つの魔剣が支配する』オリジナルサウンドトラック","type":"soundtrack","artistDisplayName":"夢見クジラ","date":{"value":"2023-09-27","precision":"day"},"tracks":[{"title":"アイム","recordingId":"nanatsu-no-maken-ga-shihai-suru-ed-1-song-soundtrack-vocal","position":14,"disc":3}],"label":"Lantis","catalogNumber":"LACA-9994~9996","edition":"3 CD"}]},{"type":"ED","sequence":2,"titleJa":"Beyond fate","artistDisplayName":"矢野水音","id":"nanatsu-no-maken-ga-shihai-suru-ed-2","songId":"nanatsu-no-maken-ga-shihai-suru-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://nanatsuma-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://maedakaori.jp/news/detail/?id=145","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-11-07"},{"url":"https://www.anisil.com/animes/5681-%E4%B8%83%E3%81%A4%E3%81%AE%E9%AD%94%E5%89%A3%E3%81%8C%E6%94%AF%E9%85%8D%E3%81%99%E3%82%8B","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://catalog.bandainamcomusiclive.co.jp/release/70963/","label":"Lantis 原聲帶第2碟第7軌","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://nanatsuma-pr.com/music","label":"動畫官網 原聲帶品番及日期","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/us/artist/mion-yano/1453001278","label":"Apple Music 藝人曲目列 Beyond fate","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://music.apple.com/jp/album/1856765700","label":"Apple Music 日本區原聲帶歌手名義","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://nanatsuma-pr.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":[],"credits":[],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/nanatsu_no_maken_ga_shihai_suru"],"verifiedAt":"2026-09-01","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.anisil.com/animes/5681-%E4%B8%83%E3%81%A4%E3%81%AE%E9%AD%94%E5%89%A3%E3%81%8C%E6%94%AF%E9%85%8D%E3%81%99%E3%82%8B"],"verifiedAt":"2026-10-22","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-2-song"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://music.apple.com/us/artist/mion-yano/1453001278","https://music.apple.com/jp/album/1856765700","https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B"],"verifiedAt":"2026-11-07","targetId":"nanatsu-no-maken-ga-shihai-suru-ed-2-song"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://catalog.bandainamcomusiclive.co.jp/release/70963/","https://nanatsuma-pr.com/music"],"verifiedAt":"2026-11-07","targetId":"lantis-laca-9994-9996"}],"followUp":[{"fields":["basic_evidence","use_quarters","recordings","official_video","platform_availability"],"note":"原聲帶第2碟第7軌與數位歌手名義已核。第7話使用類型仍待原播字幕或第一方逐話說明。","resumeWhen":"取得第7話原播字幕或官方逐話曲表後，再確認ED／IN分類與2023夏季用途，並保留原ID。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","releases":[{"id":"lantis-laca-9994-9996","title":"TVアニメ『七つの魔剣が支配する』オリジナルサウンドトラック","type":"soundtrack","artistDisplayName":"夢見クジラ","date":{"value":"2023-09-27","precision":"day"},"tracks":[{"title":"Beyond fate","position":7,"disc":2}],"label":"Lantis","catalogNumber":"LACA-9994~9996","edition":"3 CD"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://zh.wikipedia.org/wiki/%E4%B8%83%E9%AD%94%E5%8A%8D%E6%94%AF%E9%85%8D%E5%A4%A9%E4%B8%8B","label":"原期逐話日期交叉核對；非歌曲原名或作者證據","role":"broadcast_cross_check","language":"zh-Hant","verifiedAt":"2026-10-22"},{"url":"https://maedakaori.jp/news/detail/?id=145","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://nanatsuma-pr.com/news/20230602_105","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"00:30"},
   {"anilistId":148465,"id":"curated-148465","slug":"level-1-dakedo-unique-skill-de-saikyou-desu","seasonIds":["2023-summer"],"startDate":"2023-07-08","titleJa":"レベル1だけどユニークスキルで最強です","titleZhHant":"雖然等級只有1級但固有技能是最強的","titleRomaji":"Level 1 dakedo Unique Skill de Saikyou desu","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx148465-JHRudD6EbUVU.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/148465-BHAQJr9zZPO4.jpg","editorialWeekday":6,"broadcastLabel":"日本原期TV：TOKYO MX 2023年7月8日（土）22:00；BS日テレ23:00，AT-X7/9；dアニメストア7/8 22:30先行配信與TV分開","status":"finished","officialSiteUrl":"https://level1-anime.com","anilistUrl":"https://anilist.co/anime/148465","imageSourceUrl":"https://anilist.co/anime/148465","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/380582"],"animeThemesUrl":"https://animethemes.moe/anime/level_1_dakedo_unique_skill_de_saikyou_desu","themes":[{"type":"OP","sequence":1,"titleJa":"Chase Me","artistDisplayName":"ノラ from 今夜、あの街から","id":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1","songId":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1-song","sources":[{"label":"動畫官方網站","url":"https://level1-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/level_1_dakedo_unique_skill_de_saikyou_desu","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://level1-anime.com/staffcast/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://level1-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://music.apple.com/us/album/chase-me-single/1692754204","label":"Apple Music 正版數位單曲與發行日","language":"ja","role":"first_party","verifiedAt":"2026-11-08"},{"url":"https://barks.jp/news/974897/","label":"片頭數位發行日與演唱交叉核對","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://level1-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"ノラ from 今夜、あの街から","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://level1-anime.com/staffcast/"],"verifiedAt":"2026-10-22","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://level1-anime.com/staffcast/"],"verifiedAt":"2026-10-22","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/level_1_dakedo_unique_skill_de_saikyou_desu"],"verifiedAt":"2026-09-01","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/level_1_dakedo_unique_skill_de_saikyou_desu"],"verifiedAt":"2026-09-01","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://music.apple.com/us/album/chase-me-single/1692754204"],"verifiedAt":"2026-11-08","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1-song-digital-vocal"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://music.apple.com/us/album/chase-me-single/1692754204"],"verifiedAt":"2026-11-08","targetId":"bzone-nora-chase-me-20230708"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1-song-digital-vocal","title":"Chase Me","format":"unknown","kind":"vocal"}],"releases":[{"id":"bzone-nora-chase-me-20230708","title":"Chase Me","type":"single","artistDisplayName":"ノラ from 今夜、あの街から","date":{"value":"2023-07-08","precision":"day"},"tracks":[{"title":"Chase Me","recordingId":"level-1-dakedo-unique-skill-de-saikyou-desu-op-1-song-digital-vocal","position":1}],"edition":"數位單曲"}]},{"type":"ED","sequence":1,"titleJa":"タンバリンの鳴る丘","artistDisplayName":"宮川愛李","id":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1","songId":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://level1-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/level_1_dakedo_unique_skill_de_saikyou_desu","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://level1-anime.com/staffcast/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://level1-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://music.apple.com/hk/album/%E3%82%BF%E3%83%B3%E3%83%90%E3%83%AA%E3%83%B3%E3%81%AE%E9%B3%B4%E3%82%8B%E4%B8%98-single/1692119438","label":"Apple Music 香港版數位單曲與發行日","language":"ja","role":"first_party","verifiedAt":"2026-11-08"},{"url":"https://barks.jp/news/974897/","label":"片尾數位發行日與演唱交叉核對","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://level1-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"宮川愛李","role":"vocals"}],"titleRomaji":"Tambourine no Naru Oka","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://level1-anime.com/staffcast/"],"verifiedAt":"2026-10-22","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://level1-anime.com/staffcast/"],"verifiedAt":"2026-10-22","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/level_1_dakedo_unique_skill_de_saikyou_desu"],"verifiedAt":"2026-09-01","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/level_1_dakedo_unique_skill_de_saikyou_desu"],"verifiedAt":"2026-09-01","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://music.apple.com/hk/album/%E3%82%BF%E3%83%B3%E3%83%90%E3%83%AA%E3%83%B3%E3%81%AE%E9%B3%B4%E3%82%8B%E4%B8%98-single/1692119438"],"verifiedAt":"2026-11-08","targetId":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1-song-digital-vocal"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://music.apple.com/hk/album/%E3%82%BF%E3%83%B3%E3%83%90%E3%83%AA%E3%83%B3%E3%81%AE%E9%B3%B4%E3%82%8B%E4%B8%98-single/1692119438"],"verifiedAt":"2026-11-08","targetId":"bzone-miyakawa-tambourine-20230708"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1-song-digital-vocal","title":"タンバリンの鳴る丘","format":"unknown","kind":"vocal"}],"releases":[{"id":"bzone-miyakawa-tambourine-20230708","title":"タンバリンの鳴る丘","type":"single","artistDisplayName":"宮川愛李","date":{"value":"2023-07-08","precision":"day"},"tracks":[{"title":"タンバリンの鳴る丘","recordingId":"level-1-dakedo-unique-skill-de-saikyou-desu-ed-1-song-digital-vocal","position":1}],"edition":"數位單曲"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://level1-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://level1-anime.com/staffcast/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"22:00"},
@@ -488,301 +488,6 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
   "broadcastTimeJst": "22:30"
 },
   {"anilistId":145140,"id":"curated-145140","slug":"helck","seasonIds":["2023-summer","2023-fall"],"startDate":"2023-07-12","titleJa":"Helck","titleZhHant":"勇者赫魯庫","titleRomaji":"Helck","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx145140-tHT8TT2XSsOh.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/145140-ucGOCSzmWz86.jpg","editorialWeekday":3,"broadcastLabel":"日本原期TV：日本テレビ2023年7月11日（火）25:29，即實際7月12日（水）01:29；AT-X同日23:30、BS日テレ7/12 24:00；Hulu等26:00串流與6月先行上映另計","status":"finished","officialSiteUrl":"https://www.helck-anime.com/","anilistUrl":"https://anilist.co/anime/145140","imageSourceUrl":"https://anilist.co/anime/145140","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/369784"],"animeThemesUrl":"https://animethemes.moe/anime/helck","themes":[{"type":"OP","sequence":1,"titleJa":"It’s My Soul","artistDisplayName":"七海ひろき","id":"helck-op-1","songId":"helck-op-1-song","sources":[{"label":"動畫官方網站","url":"https://www.helck-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/helck","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://www.helck-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/news/2023052618000861/","label":"第一方本期歌曲與用途補充","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.anisil.com/animes/5670-Helck","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.nanamihiroki-artist.com/discography/single/01.html","label":"七海ひろき官方兩版單曲及曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=IH8-5TZ9DxE","label":"It's My Soul 官方MV","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.helck-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"本田正樹","role":"lyrics"},{"name":"本田正樹","role":"composition"},{"name":"本田正樹","role":"arrangement"},{"name":"七海ひろき","role":"vocals"}],"titleRomaji":"It's My Soul","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"helck-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.helck-anime.com/music/","https://www.helck-anime.com/news/2023052618000861/"],"verifiedAt":"2026-10-22","targetId":"helck-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://www.nanamihiroki-artist.com/discography/single/01.html"],"verifiedAt":"2026-11-07","targetId":"helck-op-1-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.nanamihiroki-artist.com/discography/single/01.html"],"verifiedAt":"2026-11-07","targetId":"king-kicm-92136"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.nanamihiroki-artist.com/discography/single/01.html"],"verifiedAt":"2026-11-07","targetId":"king-kicm-2136"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=IH8-5TZ9DxE"],"verifiedAt":"2026-11-07","targetId":"IH8-5TZ9DxE"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"helck-op-1-song-original","title":"It's My Soul","format":"unknown","kind":"vocal"}],"releases":[{"id":"king-kicm-92136","title":"It's My Soul","type":"single","artistDisplayName":"七海ひろき","date":{"value":"2023-07-12","precision":"day"},"tracks":[{"title":"It's My Soul","recordingId":"helck-op-1-song-original","position":1}],"label":"KING RECORDS","catalogNumber":"KICM-92136","edition":"初回限定盤 CD+Blu-ray"},{"id":"king-kicm-2136","title":"It's My Soul","type":"single","artistDisplayName":"七海ひろき","date":{"value":"2023-07-12","precision":"day"},"tracks":[{"title":"It's My Soul","recordingId":"helck-op-1-song-original","position":1}],"label":"KING RECORDS","catalogNumber":"KICM-2136","edition":"通常盤 CD"}]},{"type":"OP","sequence":2,"titleJa":"HELP","artistDisplayName":"愛美","id":"helck-op-2","songId":"helck-op-2-song","sources":[{"label":"動畫官方網站","url":"https://www.helck-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/helck","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://www.helck-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.anisil.com/animes/5670-Helck","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.kingrecords.co.jp/cs/g/gKICM-92144/","label":"King Records 兩版CD、品番與伴奏曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.helck-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-fall"],"credits":[{"name":"愛美","role":"lyrics"},{"name":"志村真白","role":"composition"},{"name":"志村真白","role":"arrangement"},{"name":"愛美","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"helck-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"helck-op-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-op-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-op-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-op-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKICM-92144/"],"verifiedAt":"2026-11-07","targetId":"helck-op-2-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKICM-92144/"],"verifiedAt":"2026-11-07","targetId":"helck-op-2-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKICM-92144/"],"verifiedAt":"2026-11-07","targetId":"king-kicm-92144"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.kingrecords.co.jp/cs/g/gKICM-92144/"],"verifiedAt":"2026-11-07","targetId":"king-kicm-2144"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"helck-op-2-song-original","title":"HELP","format":"unknown","kind":"vocal"},{"id":"helck-op-2-song-instrumental","title":"HELP (Instrumental)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"king-kicm-92144","title":"HELP","type":"single","artistDisplayName":"愛美","date":{"value":"2023-10-25","precision":"day"},"tracks":[{"title":"HELP","recordingId":"helck-op-2-song-original","position":1},{"title":"HELP (Instrumental)","recordingId":"helck-op-2-song-instrumental","position":4}],"label":"KING RECORDS","catalogNumber":"KICM-92144","edition":"初回限定盤 CD+M-CARD"},{"id":"king-kicm-2144","title":"HELP","type":"single","artistDisplayName":"愛美","date":{"value":"2023-10-25","precision":"day"},"tracks":[{"title":"HELP","recordingId":"helck-op-2-song-original","position":1},{"title":"HELP (Instrumental)","recordingId":"helck-op-2-song-instrumental","position":4}],"label":"KING RECORDS","catalogNumber":"KICM-2144","edition":"通常盤 CD"}]},{"type":"ED","sequence":1,"titleJa":"スターチス","artistDisplayName":"saji","id":"helck-ed-1","songId":"helck-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://www.helck-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/helck","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://www.helck-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/news/2023052618000861/","label":"第一方本期歌曲與用途補充","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.anisil.com/animes/5670-Helck","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://news.kingrecords.co.jp/2023/06/16612/","label":"King Records 片尾數位發行及MV公告","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=aepwfotvFWU","label":"スターチス 官方MV","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.helck-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"ヨシダタクミ","role":"lyrics"},{"name":"ヨシダタクミ","role":"composition"},{"name":"ヨシダタクミ","role":"arrangement"},{"name":"ヨシダタクミ","role":"vocals"}],"titleRomaji":"Statice","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"helck-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.helck-anime.com/music/","https://www.helck-anime.com/news/2023052618000861/"],"verifiedAt":"2026-10-22","targetId":"helck-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://news.kingrecords.co.jp/2023/06/16612/"],"verifiedAt":"2026-11-07","targetId":"helck-ed-1-song-digital-vocal"},{"target":"release","fields":["title","type","artist","date","tracklist","edition"],"sourceUrls":["https://news.kingrecords.co.jp/2023/06/16612/"],"verifiedAt":"2026-11-07","targetId":"king-saji-statice-20230616"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=aepwfotvFWU"],"verifiedAt":"2026-11-07","targetId":"aepwfotvFWU"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"helck-ed-1-song-digital-vocal","title":"スターチス","format":"unknown","kind":"vocal"}],"releases":[{"id":"king-saji-statice-20230616","title":"スターチス","type":"single","artistDisplayName":"saji","date":{"value":"2023-06-16","precision":"day"},"tracks":[{"title":"スターチス","recordingId":"helck-ed-1-song-digital-vocal","position":1}],"edition":"數位單曲"}]},{"type":"ED","sequence":2,"titleJa":"ヒカリ","artistDisplayName":"カノエラナ","id":"helck-ed-2","songId":"helck-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://www.helck-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/helck","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://www.helck-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.anisil.com/animes/5670-Helck","label":"本期原名、名義與OP／ED／插曲用途交叉核對","role":"cross_check","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.kanoerana.com/discography/6533.php","label":"カノエラナ官方單曲品番與第2軌曲序","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://www.helck-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-fall"],"credits":[{"name":"カノエラナ","role":"lyrics"},{"name":"カノエラナ","role":"composition"},{"name":"山崎寛子","role":"arrangement"},{"name":"カノエラナ","role":"vocals"}],"titleRomaji":"Hikari","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"helck-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"helck-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/helck"],"verifiedAt":"2026-09-01","targetId":"helck-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://www.anisil.com/animes/5670-Helck"],"verifiedAt":"2026-10-22","targetId":"helck-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.helck-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://www.kanoerana.com/discography/6533.php"],"verifiedAt":"2026-11-07","targetId":"helck-ed-2-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.kanoerana.com/discography/6533.php"],"verifiedAt":"2026-11-07","targetId":"king-kicm-92143"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://www.kanoerana.com/discography/6533.php"],"verifiedAt":"2026-11-07","targetId":"king-kicm-2143"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"helck-ed-2-song-original","title":"ヒカリ","format":"unknown","kind":"vocal"}],"releases":[{"id":"king-kicm-92143","title":"Queen of the Night","type":"single","artistDisplayName":"カノエラナ","date":{"value":"2023-11-01","precision":"day"},"tracks":[{"title":"ヒカリ","recordingId":"helck-ed-2-song-original","position":2}],"label":"KING RECORDS","catalogNumber":"KICM-92143","edition":"初回限定盤 2 CD+M-CARD"},{"id":"king-kicm-2143","title":"Queen of the Night","type":"single","artistDisplayName":"カノエラナ","date":{"value":"2023-11-01","precision":"day"},"tracks":[{"title":"ヒカリ","recordingId":"helck-ed-2-song-original","position":2}],"label":"KING RECORDS","catalogNumber":"KICM-2143","edition":"通常盤 CD"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://en.wikipedia.org/wiki/Helck_%28manga%29","label":"原期逐話日期交叉核對；非歌曲原名或作者證據","role":"broadcast_cross_check","language":"en","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.helck-anime.com/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"01:29"},
-  {
-  "anilistId": 165356,
-  "id": "curated-165356",
-  "slug": "shuumatsu-no-valkyrie-ii-part-2",
-  "seasonIds": [
-    "2023-summer",
-    "2023-fall"
-  ],
-  "startDate": "2023-07-12",
-  "titleJa": "終末のワルキューレⅡ 後編",
-  "titleZhHant": "終末的女武神II（後篇）",
-  "titleRomaji": "Shuumatsu no Valkyrie II Part 2",
-  "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx165356-JllyKMqTyVpe.png",
-  "bannerUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/165356-3ZKJhz8PRkAJ.jpg",
-  "editorialWeekday": 6,
-  "broadcastLabel": "日本TV版首播 2023-10-21 00:30 JST",
-  "status": "finished",
-  "officialSiteUrl": "https://ragnarok-official.com/",
-  "anilistUrl": "https://anilist.co/anime/165356",
-  "imageSourceUrl": "https://anilist.co/anime/165356",
-  "imageSourceLabel": "AniList 公開媒體頁",
-  "wikipediaUrl": "https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8",
-  "sourceReferenceUrls": [
-    "https://annict.com/works/2023-summer?display=list_detailed",
-    "https://bgm.tv/subject/425937"
-  ],
-  "themes": [
-    {
-      "type": "OP",
-      "sequence": 1,
-      "titleJa": "ルードルーズダンス",
-      "artistDisplayName": "美波",
-      "id": "shuumatsu-no-valkyrie-ii-part-2-op-1",
-      "songId": "shuumatsu-no-valkyrie-ii-part-2-op-1-song",
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "sources": [
-        {
-          "url": "https://ragnarok-official.com/2nd/music/op/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-26"
-        },
-        {
-          "label": "Anison Online：2023 年下半年 OP／ED 分類交叉核對",
-          "url": "https://anison.online/season?season_id=4",
-          "language": "ja",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-01"
-        },
-        {
-          "label": "動畫官方網站",
-          "url": "https://ragnarok-official.com/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-01"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E7%9A%84%E5%A5%B3%E6%AD%A6%E7%A5%9E",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-26"
-        },
-        {
-          "url": "https://www.animatetimes.com/tag/details.php?id=15807",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-26"
-        }
-      ],
-      "credits": [
-        {
-          "name": "美波",
-          "role": "vocals"
-        },
-        {
-          "name": "美波",
-          "role": "lyrics"
-        },
-        {
-          "name": "美波",
-          "role": "composition"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://ragnarok-official.com/2nd/music/op/"
-          ],
-          "verifiedAt": "2026-10-26",
-          "targetId": "shuumatsu-no-valkyrie-ii-part-2-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E7%9A%84%E5%A5%B3%E6%AD%A6%E7%A5%9E"
-          ],
-          "verifiedAt": "2026-10-26",
-          "targetId": "shuumatsu-no-valkyrie-ii-part-2-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.animatetimes.com/tag/details.php?id=15807"
-          ],
-          "verifiedAt": "2026-10-26",
-          "targetId": "shuumatsu-no-valkyrie-ii-part-2-op-1-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://ragnarok-official.com/2nd/music/op/"
-          ],
-          "verifiedAt": "2026-10-26"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "official_video",
-            "releases",
-            "platform_links"
-          ],
-          "note": "已核對歌曲原名、演唱名義及原網路版用途；較晚TV版同曲用途尚缺直接對應。",
-          "resumeWhen": "待原期TV版逐曲資料或權利方明示此曲於該TV版使用後，核對用途季度。",
-          "checkedAt": "2026-10-26"
-        }
-      ],
-      "lastVerifiedAt": "2026-10-26"
-    },
-    {
-      "type": "ED",
-      "sequence": 1,
-      "titleJa": "祈",
-      "artistDisplayName": "小野正利",
-      "id": "shuumatsu-no-valkyrie-ii-part-2-ed-1",
-      "songId": "shuumatsu-no-valkyrie-ii-part-2-ed-1-song",
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "sources": [
-        {
-          "url": "https://ragnarok-official.com/2nd/music/ed/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-26"
-        },
-        {
-          "label": "Anison Online：2023 年下半年 OP／ED 分類交叉核對",
-          "url": "https://anison.online/season?season_id=4",
-          "language": "ja",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-01"
-        },
-        {
-          "label": "動畫官方網站",
-          "url": "https://ragnarok-official.com/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-01"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E7%9A%84%E5%A5%B3%E6%AD%A6%E7%A5%9E",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-26"
-        },
-        {
-          "url": "https://www.animatetimes.com/tag/details.php?id=15807",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-26"
-        }
-      ],
-      "credits": [
-        {
-          "name": "小野正利",
-          "role": "vocals"
-        },
-        {
-          "name": "小野正利",
-          "role": "lyrics"
-        },
-        {
-          "name": "SYU",
-          "role": "composition"
-        },
-        {
-          "name": "SYU",
-          "role": "arrangement"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://ragnarok-official.com/2nd/music/ed/"
-          ],
-          "verifiedAt": "2026-10-26",
-          "targetId": "shuumatsu-no-valkyrie-ii-part-2-ed-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E7%B5%82%E6%9C%AB%E7%9A%84%E5%A5%B3%E6%AD%A6%E7%A5%9E"
-          ],
-          "verifiedAt": "2026-10-26",
-          "targetId": "shuumatsu-no-valkyrie-ii-part-2-ed-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.animatetimes.com/tag/details.php?id=15807"
-          ],
-          "verifiedAt": "2026-10-26",
-          "targetId": "shuumatsu-no-valkyrie-ii-part-2-ed-1-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://ragnarok-official.com/2nd/music/ed/"
-          ],
-          "verifiedAt": "2026-10-26"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "official_video",
-            "releases",
-            "platform_links"
-          ],
-          "note": "已核對歌曲原名、演唱名義及原網路版用途；較晚TV版同曲用途尚缺直接對應。",
-          "resumeWhen": "待原期TV版逐曲資料或權利方明示此曲於該TV版使用後，核對用途季度。",
-          "checkedAt": "2026-10-26"
-        }
-      ],
-      "lastVerifiedAt": "2026-10-26"
-    }
-  ],
-  "verifiedAt": "2026-09-01",
-  "metadataVerifiedAt": "2026-09-01",
-  "metadataSources": [
-    {
-      "url": "https://ragnarok-official.com/2nd/onair/",
-      "label": "第一方所述TV版本播出日期資料；僅日期時分",
-      "role": "first_party",
-      "language": "ja",
-      "verifiedAt": "2026-10-26"
-    }
-  ],
-  "broadcastTimeJst": "00:30"
-},
   {"anilistId":163263,"id":"curated-163263","slug":"bungou-stray-dogs-5th-season","seasonIds":["2023-summer"],"startDate":"2023-07-12","titleJa":"文豪ストレイドッグス 第5シーズン","titleZhHant":"文豪Stray Dogs（第5期）","titleRomaji":"Bungou Stray Dogs 5th Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163263-uz881pFAyi7P.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/163263-h3BwSskB0qvB.jpg","editorialWeekday":3,"broadcastLabel":"日本第5シーズン原TV：TOKYO MX 2023年7月12日（水）23:00；サンテレビ同日24:00，BS11翌日23:00；dアニメストア同時配信另列，不混第4シーズン1月表","status":"finished","officialSiteUrl":"https://bungosd.com/","anilistUrl":"https://anilist.co/anime/163263","imageSourceUrl":"https://anilist.co/anime/163263","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/426815"],"animeThemesUrl":"https://animethemes.moe/anime/bungou_stray_dogs_5th_season","themes":[{"type":"OP","sequence":1,"titleJa":"鉄の檻","artistDisplayName":"GRANRODEO","id":"bungou-stray-dogs-5th-season-op-1","songId":"bungou-stray-dogs-5th-season-op-1-song","sources":[{"label":"動畫官方網站","url":"https://bungosd.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/bungou_stray_dogs_5th_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://bungosd.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://bungosd.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bungosd.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"GRANRODEO","role":"vocals"}],"titleRomaji":"Tetsu no Ori","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-10-22","targetId":"bungou-stray-dogs-5th-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-10-22","targetId":"bungou-stray-dogs-5th-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/bungou_stray_dogs_5th_season"],"verifiedAt":"2026-09-01","targetId":"bungou-stray-dogs-5th-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/bungou_stray_dogs_5th_season"],"verifiedAt":"2026-09-01","targetId":"bungou-stray-dogs-5th-season-op-1"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-11-08","targetId":"bungou-stray-dogs-5th-season-op-1-song-ost-tv"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-11-08","targetId":"lantis-laca-19004-19005"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"bungou-stray-dogs-5th-season-op-1-song-ost-tv","title":"鉄の檻(TV Size)","format":"tv","kind":"vocal"}],"releases":[{"id":"lantis-laca-19004-19005","title":"TVアニメ「文豪ストレイドッグス」オリジナルサウンドトラック04・05","type":"soundtrack","artistDisplayName":"岩崎 琢","date":{"value":"2023-10-25","precision":"day"},"tracks":[{"title":"鉄の檻(TV Size)","recordingId":"bungou-stray-dogs-5th-season-op-1-song-ost-tv","position":11,"disc":2}],"label":"Lantis","catalogNumber":"LACA-19004～19005","edition":"2 CD"}]},{"type":"ED","sequence":1,"titleJa":"軌跡","artistDisplayName":"ラックライフ","id":"bungou-stray-dogs-5th-season-ed-1","songId":"bungou-stray-dogs-5th-season-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://bungosd.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/bungou_stray_dogs_5th_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://bungosd.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://bungosd.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.lantis.jp/artist/lucklife/news_1692694859.html","label":"Lantis 片尾單曲與MV公告","language":"ja","role":"first_party","verifiedAt":"2026-11-08"},{"url":"https://www.youtube.com/watch?v=vuYs-1hVXlY","label":"軌跡 官方MV","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://bungosd.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"ラックライフ","role":"vocals"}],"titleRomaji":"Kiseki","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-10-22","targetId":"bungou-stray-dogs-5th-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-10-22","targetId":"bungou-stray-dogs-5th-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/bungou_stray_dogs_5th_season"],"verifiedAt":"2026-09-01","targetId":"bungou-stray-dogs-5th-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/bungou_stray_dogs_5th_season"],"verifiedAt":"2026-09-01","targetId":"bungou-stray-dogs-5th-season-ed-1"},{"target":"recording","fields":["title","format","kind"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-11-08","targetId":"bungou-stray-dogs-5th-season-ed-1-song-ost-tv"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://bungosd.com/music/"],"verifiedAt":"2026-11-08","targetId":"lantis-laca-19004-19005"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=vuYs-1hVXlY"],"verifiedAt":"2026-11-08","targetId":"vuYs-1hVXlY"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"bungou-stray-dogs-5th-season-ed-1-song-ost-tv","title":"軌跡(TV Size)","format":"tv","kind":"vocal"}],"releases":[{"id":"lantis-laca-19004-19005","title":"TVアニメ「文豪ストレイドッグス」オリジナルサウンドトラック04・05","type":"soundtrack","artistDisplayName":"岩崎 琢","date":{"value":"2023-10-25","precision":"day"},"tracks":[{"title":"軌跡(TV Size)","recordingId":"bungou-stray-dogs-5th-season-ed-1-song-ost-tv","position":12,"disc":2}],"label":"Lantis","catalogNumber":"LACA-19004～19005","edition":"2 CD"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://bungosd.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://bungosd.com/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"23:00"},
   {"anilistId":155168,"id":"curated-155168","slug":"hataraku-maou-sama-2nd-season","seasonIds":["2023-summer"],"startDate":"2023-07-13","titleJa":"はたらく魔王さま！！2nd Season","titleZhHant":"打工吧！！魔王大人（第2期）","titleRomaji":"Hataraku Maou-sama!! 2nd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx155168-x7TUG4F0HnQy.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/155168-S9lR447kRCwF.jpg","editorialWeekday":4,"broadcastLabel":"日本2023年2nd Season原TV：TOKYO MX／BS11 2023年7月13日（木）23:30；AT-X翌日22:00；與2022年1st Season及2024年追加串流分開","status":"finished","officialSiteUrl":"https://maousama.jp/","anilistUrl":"https://anilist.co/anime/155168","imageSourceUrl":"https://anilist.co/anime/155168","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/403225"],"animeThemesUrl":"https://animethemes.moe/anime/hataraku_maou_sama_2nd_season","themes":[{"type":"OP","sequence":1,"titleJa":"光のない街","artistDisplayName":"nano.RIPE","id":"hataraku-maou-sama-2nd-season-op-1","songId":"hataraku-maou-sama-2nd-season-op-1-song","sources":[{"label":"動畫官方網站","url":"https://maousama.jp/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hataraku_maou_sama_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://maousama.jp/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://maousama.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.youtube.com/watch?v=krV4Edj8qI0","label":"光のない街 官方MV","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://maousama.jp/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"きみコ","role":"lyrics"},{"name":"佐々木淳","role":"composition"},{"name":"佐々木淳","role":"arrangement"},{"name":"nano.RIPE","role":"vocals"}],"titleRomaji":"Hikari no Nai Machi","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-10-22","targetId":"hataraku-maou-sama-2nd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-10-22","targetId":"hataraku-maou-sama-2nd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hataraku_maou_sama_2nd_season"],"verifiedAt":"2026-09-01","targetId":"hataraku-maou-sama-2nd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hataraku_maou_sama_2nd_season"],"verifiedAt":"2026-09-01","targetId":"hataraku-maou-sama-2nd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-11-08","targetId":"hataraku-maou-sama-2nd-season-op-1-song-original"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-11-08","targetId":"lantis-laca-25066"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-11-08","targetId":"lantis-laca-25067"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=krV4Edj8qI0"],"verifiedAt":"2026-11-08","targetId":"krV4Edj8qI0"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"hataraku-maou-sama-2nd-season-op-1-song-original","title":"光のない街","format":"unknown","kind":"vocal"}],"releases":[{"id":"lantis-laca-25066","title":"光のない街","type":"ep","artistDisplayName":"nano.RIPE","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"光のない街","recordingId":"hataraku-maou-sama-2nd-season-op-1-song-original","position":1}],"label":"Lantis","catalogNumber":"LACA-25066","edition":"CD+Blu-ray"},{"id":"lantis-laca-25067","title":"光のない街","type":"ep","artistDisplayName":"nano.RIPE","date":{"value":"2023-08-23","precision":"day"},"tracks":[{"title":"光のない街","recordingId":"hataraku-maou-sama-2nd-season-op-1-song-original","position":1}],"label":"Lantis","catalogNumber":"LACA-25067","edition":"CD"}]},{"type":"ED","sequence":1,"titleJa":"bloomin'","artistDisplayName":"Liyuu","id":"hataraku-maou-sama-2nd-season-ed-1","songId":"hataraku-maou-sama-2nd-season-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://maousama.jp/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/hataraku_maou_sama_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://maousama.jp/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-07"},{"url":"https://maousama.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.lantis.jp/title/maousama2/news_1691495982.html","label":"Lantis 兩版CD品番與發行日","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=Te3Vc43Cd1k","label":"bloomin' 官方MV","language":"ja","role":"first_party","verifiedAt":"2026-11-07"},{"url":"https://www.youtube.com/watch?v=KOtDrPFGuts","label":"bloomin' 官方無字幕片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-07"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://maousama.jp/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"しらゆき美優","role":"lyrics"},{"name":"白戸佑輔","role":"composition"},{"name":"白戸佑輔","role":"arrangement"},{"name":"Liyuu","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-10-22","targetId":"hataraku-maou-sama-2nd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-10-22","targetId":"hataraku-maou-sama-2nd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/hataraku_maou_sama_2nd_season"],"verifiedAt":"2026-09-01","targetId":"hataraku-maou-sama-2nd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/hataraku_maou_sama_2nd_season"],"verifiedAt":"2026-09-01","targetId":"hataraku-maou-sama-2nd-season-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-11-07","targetId":"hataraku-maou-sama-2nd-season-ed-1-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://maousama.jp/music/"],"verifiedAt":"2026-11-07","targetId":"hataraku-maou-sama-2nd-season-ed-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://maousama.jp/music/","https://www.lantis.jp/title/maousama2/news_1691495982.html"],"verifiedAt":"2026-11-07","targetId":"lantis-lacm-34413"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://maousama.jp/music/","https://www.lantis.jp/title/maousama2/news_1691495982.html"],"verifiedAt":"2026-11-07","targetId":"lantis-lacm-24413"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=Te3Vc43Cd1k"],"verifiedAt":"2026-11-07","targetId":"Te3Vc43Cd1k"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=KOtDrPFGuts"],"verifiedAt":"2026-11-07","targetId":"KOtDrPFGuts"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-07"}],"lastVerifiedAt":"2026-11-07","recordings":[{"id":"hataraku-maou-sama-2nd-season-ed-1-song-original","title":"bloomin’","format":"unknown","kind":"vocal"},{"id":"hataraku-maou-sama-2nd-season-ed-1-song-instrumental","title":"bloomin’ (instrumental)","format":"unknown","kind":"instrumental"}],"releases":[{"id":"lantis-lacm-34413","title":"bloomin’","type":"single","artistDisplayName":"Liyuu","date":{"value":"2023-08-30","precision":"day"},"tracks":[{"title":"bloomin’","recordingId":"hataraku-maou-sama-2nd-season-ed-1-song-original","position":1},{"title":"bloomin’ (instrumental)","recordingId":"hataraku-maou-sama-2nd-season-ed-1-song-instrumental","position":3}],"label":"Lantis","catalogNumber":"LACM-34413","edition":"初回限定盤 CD+Blu-ray"},{"id":"lantis-lacm-24413","title":"bloomin’","type":"single","artistDisplayName":"Liyuu","date":{"value":"2023-08-30","precision":"day"},"tracks":[{"title":"bloomin’","recordingId":"hataraku-maou-sama-2nd-season-ed-1-song-original","position":1},{"title":"bloomin’ (instrumental)","recordingId":"hataraku-maou-sama-2nd-season-ed-1-song-instrumental","position":3}],"label":"Lantis","catalogNumber":"LACM-24413","edition":"通常盤 CD"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://maousama.jp/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://maousama.jp/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"23:30"},
   {"anilistId":163542,"id":"curated-163542","slug":"spy-kyoushitsu-2nd-season","seasonIds":["2023-summer"],"startDate":"2023-07-13","titleJa":"スパイ教室 2nd season","titleZhHant":"間諜教室（第2期）","titleRomaji":"Spy Kyoushitsu 2nd season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx163542-p2TquRJYjPty.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/163542-nV57cYAKtURn.jpg","editorialWeekday":4,"broadcastLabel":"原第2期TV：AT-X 2023年7月13日（木）22:30最早；TOKYO MX／BS日テレ同節目表日24:30（實際7/14）較後，ABEMA／dアニメ23:30屬配信且晚於AT-X","status":"finished","officialSiteUrl":"https://spyroom-anime.com/","anilistUrl":"https://anilist.co/anime/163542","imageSourceUrl":"https://anilist.co/anime/163542","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/428418"],"animeThemesUrl":"https://animethemes.moe/anime/spy_kyoushitsu_2nd_season","themes":[{"type":"OP","sequence":1,"titleJa":"楽園","artistDisplayName":"nonoc","id":"spy-kyoushitsu-2nd-season-op-1","songId":"spy-kyoushitsu-2nd-season-op-1-song","sources":[{"label":"動畫官方網站","url":"https://spyroom-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/spy_kyoushitsu_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://spyroom-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://spyroom-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.youtube.com/watch?v=kFCreo_a0ts","label":"楽園 官方無字幕片頭","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://spyroom-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"深川琴美","role":"lyrics"},{"name":"fu_mou","role":"composition"},{"name":"fu_mou","role":"arrangement"},{"name":"グシミヤギ ヒデユキ","role":"arrangement"},{"name":"nonoc","role":"vocals"}],"titleRomaji":"Rakuen","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-op-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-op-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-op-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-op-1-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-op-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"kadokawa-zmcz-16751"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=kFCreo_a0ts"],"verifiedAt":"2026-11-08","targetId":"kFCreo_a0ts"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"spy-kyoushitsu-2nd-season-op-1-song-original","title":"楽園","format":"unknown","kind":"vocal"},{"id":"spy-kyoushitsu-2nd-season-op-1-song-instrumental","title":"楽園instrumental","format":"unknown","kind":"instrumental"}],"releases":[{"id":"kadokawa-zmcz-16751","title":"楽園","type":"single","artistDisplayName":"nonoc","date":{"value":"2023-08-02","precision":"day"},"tracks":[{"title":"楽園","recordingId":"spy-kyoushitsu-2nd-season-op-1-song-original","position":1},{"title":"楽園instrumental","recordingId":"spy-kyoushitsu-2nd-season-op-1-song-instrumental","position":3}],"label":"KADOKAWA","catalogNumber":"ZMCZ-16751","edition":"CD"}]},{"type":"ED","sequence":1,"titleJa":"ニューサンス","artistDisplayName":"sajou no hana","id":"spy-kyoushitsu-2nd-season-ed-1","songId":"spy-kyoushitsu-2nd-season-ed-1-song","sources":[{"label":"動畫官方網站","url":"https://spyroom-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/spy_kyoushitsu_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://spyroom-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://spyroom-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.youtube.com/watch?v=zu9805-nW3I","label":"ニューサンス 官方無字幕片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://spyroom-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"渡辺翔","role":"lyrics"},{"name":"渡辺翔","role":"composition"},{"name":"sajou no hana","role":"arrangement"},{"name":"sajou no hana","role":"vocals"}],"titleRomaji":"Nuisance","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-1"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-1-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-1"},{"target":"credits","fields":["credits"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-1-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-1-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"kadokawa-zmcz-16752"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=zu9805-nW3I"],"verifiedAt":"2026-11-08","targetId":"zu9805-nW3I"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","recordings":[{"id":"spy-kyoushitsu-2nd-season-ed-1-song-original","title":"ニューサンス","format":"unknown","kind":"vocal"},{"id":"spy-kyoushitsu-2nd-season-ed-1-song-instrumental","title":"ニューサンスinstrumental","format":"unknown","kind":"instrumental"}],"releases":[{"id":"kadokawa-zmcz-16752","title":"ニューサンス","type":"single","artistDisplayName":"sajou no hana","date":{"value":"2023-08-02","precision":"day"},"tracks":[{"title":"ニューサンス","recordingId":"spy-kyoushitsu-2nd-season-ed-1-song-original","position":1},{"title":"ニューサンスinstrumental","recordingId":"spy-kyoushitsu-2nd-season-ed-1-song-instrumental","position":3}],"label":"KADOKAWA","catalogNumber":"ZMCZ-16752","edition":"CD"}]},{"type":"ED","sequence":2,"titleJa":"Pausing Shutter","artistDisplayName":"モニカ（CV：悠木 碧）","id":"spy-kyoushitsu-2nd-season-ed-2","songId":"spy-kyoushitsu-2nd-season-ed-2-song","sources":[{"label":"動畫官方網站","url":"https://spyroom-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/spy_kyoushitsu_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://spyroom-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://spyroom-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.mau2.com/anime/spykyousitu-2","label":"原播逐話特殊片尾","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://animecca.jp/ja/works/supaikyoushitsusekandoshizun","label":"第二季集數換算及逐話片尾交叉核對","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://www.youtube.com/watch?v=0sfNffGaOw8","label":"Pausing Shutter 官方無字幕特殊片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://spyroom-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"真崎エリカ","role":"lyrics"},{"name":"河合泰志","role":"composition"},{"name":"水野谷怜","role":"arrangement"},{"name":"悠木 碧（モニカ）","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-2"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-2-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/","https://www.mau2.com/anime/spykyousitu-2","https://animecca.jp/ja/works/supaikyoushitsusekandoshizun"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-2"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-2-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-2-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"kadokawa-zmcz-16533"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=0sfNffGaOw8"],"verifiedAt":"2026-11-08","targetId":"0sfNffGaOw8"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","usageLabel":"第17話特殊片尾（第2季第5話）","recordings":[{"id":"spy-kyoushitsu-2nd-season-ed-2-song-original","title":"Pausing Shutter","format":"unknown","kind":"vocal"},{"id":"spy-kyoushitsu-2nd-season-ed-2-song-instrumental","title":"Pausing Shutter（instrumental）","format":"unknown","kind":"instrumental"}],"releases":[{"id":"kadokawa-zmcz-16533","title":"スペシャルエンディングテーマCD File.03","type":"single","artistDisplayName":"モニカ（CV：悠木 碧）、ティア（CV：上坂すみれ）","date":{"value":"2023-09-27","precision":"day"},"tracks":[{"title":"Pausing Shutter","recordingId":"spy-kyoushitsu-2nd-season-ed-2-song-original","position":1},{"title":"Pausing Shutter（instrumental）","recordingId":"spy-kyoushitsu-2nd-season-ed-2-song-instrumental","position":3}],"label":"KADOKAWA","catalogNumber":"ZMCZ-16533","edition":"CD"}]},{"type":"ED","sequence":3,"titleJa":"ドレス・ハート・ルージュ","artistDisplayName":"ティア（CV：上坂すみれ）","id":"spy-kyoushitsu-2nd-season-ed-3","songId":"spy-kyoushitsu-2nd-season-ed-3-song","sources":[{"label":"動畫官方網站","url":"https://spyroom-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/spy_kyoushitsu_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://spyroom-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://spyroom-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.mau2.com/anime/spykyousitu-2","label":"原播逐話特殊片尾","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://animecca.jp/ja/works/supaikyoushitsusekandoshizun","label":"第二季集數換算及逐話片尾交叉核對","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://www.youtube.com/watch?v=jSpAJnm3pBo","label":"ドレス・ハート・ルージュ 官方無字幕特殊片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://spyroom-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"真崎エリカ","role":"lyrics"},{"name":"本多友紀","role":"composition"},{"name":"本多友紀","role":"arrangement"},{"name":"上坂すみれ（ティア）","role":"vocals"}],"titleRomaji":"Dress Heart Rouge","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-3"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-3-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-3"},{"target":"credits","fields":["credits"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/","https://www.mau2.com/anime/spykyousitu-2","https://animecca.jp/ja/works/supaikyoushitsusekandoshizun"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-3"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-3-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-3-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"kadokawa-zmcz-16533"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=jSpAJnm3pBo"],"verifiedAt":"2026-11-08","targetId":"jSpAJnm3pBo"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","usageLabel":"第18話特殊片尾（第2季第6話）","recordings":[{"id":"spy-kyoushitsu-2nd-season-ed-3-song-original","title":"ドレス・ハート・ルージュ","format":"unknown","kind":"vocal"},{"id":"spy-kyoushitsu-2nd-season-ed-3-song-instrumental","title":"ドレス・ハート・ルージュ（instrumental）","format":"unknown","kind":"instrumental"}],"releases":[{"id":"kadokawa-zmcz-16533","title":"スペシャルエンディングテーマCD File.03","type":"single","artistDisplayName":"モニカ（CV：悠木 碧）、ティア（CV：上坂すみれ）","date":{"value":"2023-09-27","precision":"day"},"tracks":[{"title":"ドレス・ハート・ルージュ","recordingId":"spy-kyoushitsu-2nd-season-ed-3-song-original","position":2},{"title":"ドレス・ハート・ルージュ（instrumental）","recordingId":"spy-kyoushitsu-2nd-season-ed-3-song-instrumental","position":4}],"label":"KADOKAWA","catalogNumber":"ZMCZ-16533","edition":"CD"}]},{"type":"ED","sequence":4,"titleJa":"Pureness×Careless","artistDisplayName":"アネット（CV：楠木ともり）","id":"spy-kyoushitsu-2nd-season-ed-4","songId":"spy-kyoushitsu-2nd-season-ed-4-song","sources":[{"label":"動畫官方網站","url":"https://spyroom-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/spy_kyoushitsu_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://spyroom-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://spyroom-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.mau2.com/anime/spykyousitu-2","label":"原播逐話特殊片尾","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://animecca.jp/ja/works/supaikyoushitsusekandoshizun","label":"第二季集數換算及逐話片尾交叉核對","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://www.youtube.com/watch?v=1HohY_Acqa4","label":"Pureness×Careless 官方無字幕特殊片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://spyroom-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"Kijibato","role":"lyrics"},{"name":"Kijibato","role":"composition"},{"name":"Kijibato","role":"arrangement"},{"name":"楠木ともり（アネット）","role":"vocals"}],"evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-4-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-4"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-4-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-4"},{"target":"credits","fields":["credits"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/","https://www.mau2.com/anime/spykyousitu-2","https://animecca.jp/ja/works/supaikyoushitsusekandoshizun"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-4"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-4-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-4-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"kadokawa-zmcz-16534"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=1HohY_Acqa4"],"verifiedAt":"2026-11-08","targetId":"1HohY_Acqa4"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","usageLabel":"第19話特殊片尾（第2季第7話）","recordings":[{"id":"spy-kyoushitsu-2nd-season-ed-4-song-original","title":"Pureness×Careless","format":"unknown","kind":"vocal"},{"id":"spy-kyoushitsu-2nd-season-ed-4-song-instrumental","title":"Pureness×Careless（instrumental）","format":"unknown","kind":"instrumental"}],"releases":[{"id":"kadokawa-zmcz-16534","title":"スペシャルエンディングテーマCD File.04","type":"single","artistDisplayName":"アネット（CV：楠木ともり）、リリィ（CV：雨宮 天）","date":{"value":"2023-10-25","precision":"day"},"tracks":[{"title":"Pureness×Careless","recordingId":"spy-kyoushitsu-2nd-season-ed-4-song-original","position":1},{"title":"Pureness×Careless（instrumental）","recordingId":"spy-kyoushitsu-2nd-season-ed-4-song-instrumental","position":3}],"label":"KADOKAWA","catalogNumber":"ZMCZ-16534","edition":"CD"}]},{"type":"ED","sequence":5,"titleJa":"花の日","artistDisplayName":"リリィ（CV：雨宮 天）","id":"spy-kyoushitsu-2nd-season-ed-5","songId":"spy-kyoushitsu-2nd-season-ed-5-song","sources":[{"label":"動畫官方網站","url":"https://spyroom-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/spy_kyoushitsu_2nd_season","language":"en","role":"cross_check","verifiedAt":"2026-09-01"},{"url":"https://spyroom-anime.com/music/","label":"第一方本曲原名、演唱名義與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-11-08"},{"url":"https://spyroom-anime.com/onair/","label":"第一方原期TV日期／時段；先行串流、再播及其他季分開","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://www.mau2.com/anime/spykyousitu-2","label":"原播逐話特殊片尾","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://animecca.jp/ja/works/supaikyoushitsusekandoshizun","label":"第二季集數換算及逐話片尾交叉核對","language":"ja","role":"cross_check","verifiedAt":"2026-11-08"},{"url":"https://www.youtube.com/watch?v=uHB8aTCiePg","label":"花の日 官方無字幕特殊片尾","language":"ja","role":"first_party","verifiedAt":"2026-11-08"}],"links":[{"platform":"作品官網","label":"作品官方網站","url":"https://spyroom-anime.com/","linkType":"official_landing_page","region":"JP"}],"sourceMode":"explicit","seasonIds":["2023-summer"],"credits":[{"name":"真崎エリカ","role":"lyrics"},{"name":"本多友紀","role":"composition"},{"name":"大熊淳生","role":"arrangement"},{"name":"雨宮 天（リリィ）","role":"vocals"}],"titleRomaji":"Hana no Hi","evidence":[{"target":"song","fields":["title","artist"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-5-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22","targetId":"spy-kyoushitsu-2nd-season-ed-5"},{"target":"song","fields":["title","artist"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-5-song"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://animethemes.moe/anime/spy_kyoushitsu_2nd_season"],"verifiedAt":"2026-09-01","targetId":"spy-kyoushitsu-2nd-season-ed-5"},{"target":"credits","fields":["credits"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-10-22"},{"target":"anime_use","fields":["usage"],"sourceUrls":["https://spyroom-anime.com/music/","https://www.mau2.com/anime/spykyousitu-2","https://animecca.jp/ja/works/supaikyoushitsusekandoshizun"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-5"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-5-song-original"},{"target":"recording","fields":["title","kind"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"spy-kyoushitsu-2nd-season-ed-5-song-instrumental"},{"target":"release","fields":["title","type","artist","date","tracklist","catalog_number","edition"],"sourceUrls":["https://spyroom-anime.com/music/"],"verifiedAt":"2026-11-08","targetId":"kadokawa-zmcz-16534"},{"target":"video","fields":["title","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=uHB8aTCiePg"],"verifiedAt":"2026-11-08","targetId":"uHB8aTCiePg"}],"followUp":[{"fields":["platform_availability"],"note":"已核對音源或發行品。地區可用性另行核對。","resumeWhen":"有可直接核對的地區曲目時續補。","checkedAt":"2026-11-08"}],"lastVerifiedAt":"2026-11-08","usageLabel":"第24話特殊片尾（第2季第12話）","recordings":[{"id":"spy-kyoushitsu-2nd-season-ed-5-song-original","title":"花の日","format":"unknown","kind":"vocal"},{"id":"spy-kyoushitsu-2nd-season-ed-5-song-instrumental","title":"花の日（instrumental）","format":"unknown","kind":"instrumental"}],"releases":[{"id":"kadokawa-zmcz-16534","title":"スペシャルエンディングテーマCD File.04","type":"single","artistDisplayName":"アネット（CV：楠木ともり）、リリィ（CV：雨宮 天）","date":{"value":"2023-10-25","precision":"day"},"tracks":[{"title":"花の日","recordingId":"spy-kyoushitsu-2nd-season-ed-5-song-original","position":2},{"title":"花の日（instrumental）","recordingId":"spy-kyoushitsu-2nd-season-ed-5-song-instrumental","position":4}],"label":"KADOKAWA","catalogNumber":"ZMCZ-16534","edition":"CD"}]}],"verifiedAt":"2026-09-01","metadataVerifiedAt":"2026-09-01","metadataSources":[{"url":"https://spyroom-anime.com/onair/","label":"第一方原期TV播出／延期日期補充","role":"first_party","language":"ja","verifiedAt":"2026-10-22"},{"url":"https://spyroom-anime.com/music/","label":"第一方本期曲目與已列資料","role":"first_party","language":"ja","verifiedAt":"2026-10-22"}],"broadcastTimeJst":"22:30"},
@@ -903,17 +608,16 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
   "id": "curated-159926",
   "slug": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen",
   "seasonIds": [
-    "2023-summer",
     "2024-winter"
   ],
-  "startDate": "2023-07-31",
+  "startDate": "2024-01-02",
   "titleJa": "BASTARD!! －暗黒の破壊神－ 地獄の鎮魂歌編",
   "titleZhHant": "BASTARD!! －暗黑破壞神－ 地獄鎮魂歌篇",
   "titleRomaji": "BASTARD!!: Ankoku no Hakaishin - Jigoku no Chinkonka-hen",
   "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159926-gIu4simZv4RD.jpg",
   "bannerUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159926-wcWMKRg86nxz.jpg",
-  "editorialWeekday": 3,
-  "broadcastLabel": "日本TV版首播 2024-01-03 00:00 JST",
+  "editorialWeekday": 2,
+  "broadcastLabel": "2023/7/31 Netflix先行全15話。日本電視版BS11於2024/1/2週二24:00首播第1–3話，1/9起週二25:00播第4–15話，3/26終映（JST實曆均為次日）。",
   "status": "finished",
   "officialSiteUrl": "https://bastard-anime.com/",
   "anilistUrl": "https://anilist.co/anime/159926",
@@ -925,6 +629,13 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
     "https://bgm.tv/subject/414753"
   ],
   "animeThemesUrl": "https://animethemes.moe/anime/bastard_ankoku_no_hakaishin_jigoku_no_chinkonka_hen",
+  "broadcastBySeason": {
+    "2024-winter": {
+      "editorialWeekday": 2,
+      "broadcastTimeJst": "24:00",
+      "broadcastLabel": "2023/7/31 Netflix先行全15話。日本電視版BS11於2024/1/2週二24:00首播第1–3話，1/9起週二25:00播第4–15話，3/26終映（JST實曆均為次日）。"
+    }
+  },
   "themes": [
     {
       "type": "OP",
@@ -968,10 +679,10 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
         },
         {
           "url": "https://www.bs11.jp/anime/bastard2/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
+          "label": "BS11：日本電視版制作、片頭與片尾曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-10-26"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Bastard%21%21_episodes",
@@ -982,16 +693,99 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
         },
         {
           "url": "https://bastard-anime.com/onair/",
-          "label": "本期播出日期參考；不作歌曲或用途證據",
+          "label": "作品官方：BS11／ABEMA首晚連播、通常檔及CS",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-10-26"
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.jungle.ne.jp/newsfeature/co914/",
+          "label": "JUNGLE☆LIFE：NEW DAWN片頭及官方MV",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/6905/time",
+          "label": "しょぼいカレンダー：逐話播映時段",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CO_teQjYKFY",
+          "label": "Warner Music Japan提供的NEW DAWN Art Track：演奏、演唱及詞曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://wmg.jp/coldrain",
+          "label": "Warner Music Japan：NEW DAWN配信與原作片頭",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://coldrain.jp/blogs/discography/new-dawn",
+          "label": "coldrain官方：NEW DAWN單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=L2W70-SyYbA",
+          "label": "coldrain官方NEW DAWN MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
         {
           "name": "coldrain",
           "role": "vocals"
+        },
+        {
+          "name": "Masato",
+          "role": "vocals"
+        },
+        {
+          "name": "Masato",
+          "role": "lyrics"
+        },
+        {
+          "name": "Masato",
+          "role": "composition"
+        },
+        {
+          "name": "Y.K.C",
+          "role": "composition"
+        },
+        {
+          "name": "Masato",
+          "role": "group_member",
+          "groupName": "coldrain"
+        },
+        {
+          "name": "Y.K.C",
+          "role": "group_member",
+          "groupName": "coldrain"
+        },
+        {
+          "name": "Sugi",
+          "role": "group_member",
+          "groupName": "coldrain"
+        },
+        {
+          "name": "RxYxO",
+          "role": "group_member",
+          "groupName": "coldrain"
+        },
+        {
+          "name": "Katsuma",
+          "role": "group_member",
+          "groupName": "coldrain"
         }
       ],
       "evidence": [
@@ -1063,25 +857,157 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-10-26",
           "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-op-1"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.bs11.jp/anime/bastard2/",
+            "https://www.jungle.ne.jp/newsfeature/co914/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-op-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.bs11.jp/anime/bastard2/",
+            "https://www.jungle.ne.jp/newsfeature/co914/",
+            "https://cal.syoboi.jp/tid/6905/time"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-op-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=CO_teQjYKFY"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/coldrain",
+            "https://www.youtube.com/watch?v=CO_teQjYKFY"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-op-1-song-digital-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "edition",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/coldrain",
+            "https://coldrain.jp/blogs/discography/new-dawn"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "wmj-5054197751080"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "date"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/coldrain"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-op-1-song"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=L2W70-SyYbA",
+            "https://www.jungle.ne.jp/newsfeature/co914/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "L2W70-SyYbA"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=CO_teQjYKFY"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "CO_teQjYKFY"
         }
       ],
       "followUp": [
         {
           "fields": [
-            "lyrics",
-            "composition",
             "arrangement",
             "recordings",
-            "official_video",
-            "releases",
             "platform_links"
           ],
-          "note": "已核對歌曲原名、演唱名義、原TV版用途及首播季度；其他季度與音源資料未擴授。",
-          "resumeWhen": "待權利方逐話用曲表或可確認的跨季播映資料出現後，補核其他季度；其餘欄位按正式署名及發行資料補齊。",
-          "checkedAt": "2026-10-26"
+          "note": "已核正式片頭、發行錄音及演奏名義。",
+          "resumeWhen": "待公開原播逐話掛字或完整用曲表，補片頭例外、編曲、電視剪輯及香港正版曲目。",
+          "checkedAt": "2026-12-27"
         }
       ],
-      "lastVerifiedAt": "2026-10-26"
+      "lastVerifiedAt": "2026-12-27",
+      "usageLabel": "日本電視BS11版片頭主題；也用於2023 Netflix原配信版。",
+      "recordings": [
+        {
+          "id": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-op-1-song-digital-vocal",
+          "title": "NEW DAWN",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "wmj-5054197751080",
+          "title": "NEW DAWN",
+          "type": "single",
+          "artistDisplayName": "coldrain",
+          "edition": "數位單曲",
+          "label": "Warner Music Japan",
+          "date": {
+            "value": "2023-08-02",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "NEW DAWN",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-op-1-song-digital-vocal"
+            }
+          ],
+          "catalogNumber": "5054197751080"
+        }
+      ],
+      "releaseDate": "2023-08-02"
     },
     {
       "type": "ED",
@@ -1125,10 +1051,10 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
         },
         {
           "url": "https://www.bs11.jp/anime/bastard2/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
+          "label": "BS11：日本電視版制作、片頭與片尾曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-10-26"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://en.wikipedia.org/wiki/List_of_Bastard%21%21_episodes",
@@ -1139,16 +1065,59 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
         },
         {
           "url": "https://bastard-anime.com/onair/",
-          "label": "本期播出日期參考；不作歌曲或用途證據",
+          "label": "作品官方：BS11／ABEMA首晚連播、通常檔及CS",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-10-26"
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.billboard-japan.com/d%20news/detail/128235/2",
+          "label": "Billboard Japan：原配信版ED與單曲日期",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/6905/time",
+          "label": "しょぼいカレンダー：逐話播映時段",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6uY701d3XCw",
+          "label": "Warner Music Japan提供的La Muse perdue Art Track：演唱及詞曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://wmg.jp/tielle/news/88924",
+          "label": "Warner Music Japan：La Muse perdue是片尾、Disappear是插曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://tielle.lnk.to/La_Muse_perdue",
+          "label": "Warner Music Japan連出的La Muse perdue數位單曲入口",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
         {
           "name": "Tielle",
           "role": "vocals"
+        },
+        {
+          "name": "TIELLE",
+          "role": "lyrics"
+        },
+        {
+          "name": "Steven McNair",
+          "role": "composition"
         }
       ],
       "evidence": [
@@ -1220,29 +1189,146 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-10-26",
           "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-1"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://www.bs11.jp/anime/bastard2/",
+            "https://www.billboard-japan.com/d%20news/detail/128235/2"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-1-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.bs11.jp/anime/bastard2/",
+            "https://www.billboard-japan.com/d%20news/detail/128235/2",
+            "https://cal.syoboi.jp/tid/6905/time"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-1"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=6uY701d3XCw"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://tielle.lnk.to/La_Muse_perdue",
+            "https://www.youtube.com/watch?v=6uY701d3XCw"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-1-song-digital-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "edition"
+          ],
+          "sourceUrls": [
+            "https://tielle.lnk.to/La_Muse_perdue",
+            "https://www.billboard-japan.com/d%20news/detail/128235/2"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "tielle-la-muse-perdue-digital"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "date"
+          ],
+          "sourceUrls": [
+            "https://www.billboard-japan.com/d%20news/detail/128235/2"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-1-song"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=6uY701d3XCw"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "6uY701d3XCw"
         }
       ],
       "followUp": [
         {
           "fields": [
-            "lyrics",
-            "composition",
             "arrangement",
             "recordings",
-            "official_video",
-            "releases",
             "platform_links"
           ],
-          "note": "已核對歌曲原名、演唱名義、原TV版用途及首播季度；其他季度與音源資料未擴授。",
-          "resumeWhen": "待權利方逐話用曲表或可確認的跨季播映資料出現後，補核其他季度；其餘欄位按正式署名及發行資料補齊。",
-          "checkedAt": "2026-10-26"
+          "note": "BS11列此曲為片尾主題，未列逐話例外。",
+          "resumeWhen": "待BS11第1、12、15話及其他例外的掛字或官方逐話曲單，再核編曲、錄音和香港曲目。",
+          "checkedAt": "2026-12-27"
         }
       ],
-      "lastVerifiedAt": "2026-10-26"
+      "lastVerifiedAt": "2026-12-27",
+      "usageLabel": "日本電視BS11版片尾主題；也用於2023 Netflix原配信版。",
+      "recordings": [
+        {
+          "id": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-1-song-digital-vocal",
+          "title": "La Muse perdue",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "tielle-la-muse-perdue-digital",
+          "title": "La Muse perdue",
+          "type": "single",
+          "artistDisplayName": "Tielle",
+          "edition": "數位單曲",
+          "label": "Warner Music Japan",
+          "date": {
+            "value": "2023-07-31",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "La Muse perdue",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-1-song-digital-vocal"
+            }
+          ]
+        }
+      ],
+      "releaseDate": "2023-07-31"
     },
     {
-      "type": "ED",
-      "sequence": 2,
+      "type": "IN",
+      "sequence": 1,
       "titleJa": "Disappear",
       "artistDisplayName": "Tielle",
       "id": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2",
@@ -1277,12 +1363,80 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-10-26"
+        },
+        {
+          "url": "https://wmg.jp/tielle/discography/28435/",
+          "label": "Warner Music Japan：Disappear插曲及數位單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.lisani.jp/0000237522/",
+          "label": "リスアニ！：Disappear為串流版插曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://api.uta-net.com/song/342992/?target=lyricist",
+          "label": "歌ネット：正式曲名、近原作名義的詞曲資料",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.qobuz.com/ca-en/album/disappear-tielle/hqao8oc7ndswc",
+          "label": "Qobuz：加區曲序、詞曲與演唱名義",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/6905/subtitle",
+          "label": "しょぼいカレンダー：Disappear第12、15話片尾位置線索",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://bastard-anime.com/onair/",
+          "label": "作品官方：BS11／ABEMA首晚連播、通常檔及CS",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.bs11.jp/anime/bastard2/",
+          "label": "BS11：日本電視版制作、片頭與片尾曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/6905/time",
+          "label": "しょぼいカレンダー：逐話播映時段",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
         {
           "name": "Tielle",
           "role": "vocals"
+        },
+        {
+          "name": "Sean Bowe",
+          "role": "lyrics"
+        },
+        {
+          "name": "TIELLE",
+          "role": "lyrics"
+        },
+        {
+          "name": "Sean Bowe",
+          "role": "composition"
         }
       ],
       "evidence": [
@@ -1309,27 +1463,135 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-10-26",
           "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2-song"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/tielle/discography/28435/",
+            "https://www.lisani.jp/0000237522/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/tielle/discography/28435/",
+            "https://www.lisani.jp/0000237522/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://api.uta-net.com/song/342992/?target=lyricist",
+            "https://www.qobuz.com/ca-en/album/disappear-tielle/hqao8oc7ndswc",
+            "https://cal.syoboi.jp/tid/6905/subtitle"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/tielle/discography/28435/",
+            "https://www.qobuz.com/ca-en/album/disappear-tielle/hqao8oc7ndswc"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2-song-digital-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "edition",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/tielle/discography/28435/",
+            "https://www.qobuz.com/ca-en/album/disappear-tielle/hqao8oc7ndswc"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "wmj-5054197776922"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "date"
+          ],
+          "sourceUrls": [
+            "https://wmg.jp/tielle/discography/28435/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2-song"
         }
       ],
       "followUp": [
         {
           "fields": [
-            "basic_evidence",
             "use_quarters",
-            "lyrics",
-            "composition",
             "arrangement",
             "recordings",
             "official_video",
-            "releases",
             "platform_links"
           ],
-          "note": "已核對歌曲原名及演唱名義；權利方將原網路版列為插曲，是否兼作片尾及TV版使用仍待核對。",
-          "resumeWhen": "待權利方逐話片尾／插曲表確認是否兼具用途；另待TV版逐曲資料或權利方明示此曲在該TV版使用後，再核用途及季度。",
-          "checkedAt": "2026-10-26"
+          "note": "唱片公司分列片尾主題和此插曲；公開索引的第12、15話片尾位置未指明版本。BS11節目表只證明兩話日期。",
+          "resumeWhen": "取得BS11第12、15話播出版掛字或官方逐話用曲表後，再核是否兼作片尾、電視季度、編曲及音源版本。",
+          "checkedAt": "2026-12-27"
         }
       ],
-      "lastVerifiedAt": "2026-10-26"
+      "lastVerifiedAt": "2026-12-27",
+      "usageLabel": "權利方列作第二期插曲。公開逐話索引記第12、15話的片尾位置，BS11播出版仍待核。",
+      "recordings": [
+        {
+          "id": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2-song-digital-vocal",
+          "title": "Disappear",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "wmj-5054197776922",
+          "title": "Disappear",
+          "type": "single",
+          "artistDisplayName": "Tielle",
+          "edition": "數位單曲",
+          "label": "Warner Music Japan",
+          "date": {
+            "value": "2023-08-25",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Disappear",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "bastard-ankoku-no-hakaishin-jigoku-no-chinkonka-hen-ed-2-song-digital-vocal"
+            }
+          ],
+          "catalogNumber": "5054197776922"
+        }
+      ],
+      "releaseDate": "2023-08-25"
     }
   ],
   "verifiedAt": "2026-09-01",
@@ -1337,20 +1599,47 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
   "metadataSources": [
     {
       "url": "https://bastard-anime.com/onair/",
-      "label": "第一方所述TV版本播出日期資料；僅日期時分",
+      "label": "作品官方：BS11／ABEMA首晚連播、通常檔及CS",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-10-26"
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.bs11.jp/anime/bastard2/",
+      "label": "BS11：日本電視版制作、片頭與片尾曲",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "url": "https://bastard-anime.com/news/index01390000.html",
+      "label": "作品官方：2024年日本電視播出與編成",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "url": "https://thetv.jp/program/0001041813/",
+      "label": "WEBザテレビジョン：BS11起迄及第15話",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/6905/time",
+      "label": "しょぼいカレンダー：逐話播映時段",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
     }
   ],
-  "broadcastTimeJst": "00:00"
+  "broadcastTimeJst": "24:00"
 },
   {"anilistId":165426,"id":"curated-165426","slug":"odekake-kozame","seasonIds":["2023-summer"],"startDate":"2023-08-01","titleJa":"おでかけ子ザメ","titleZhHant":"出門小鯊魚","titleRomaji":"Odekake Kozame","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx165426-Q93dCaAlRx6b.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/165426-n1xsyztkbF8C.jpg","editorialWeekday":2,"broadcastLabel":"原Season1：2023夏WEB配信，交叉列8/1起週二20:00；官方TV登場為各節目CM內，不當完整獨立TV槽。後Season2、電影及追加平台分開。","status":"finished","officialSiteUrl":"https://odekake-kozame.com/","anilistUrl":"https://anilist.co/anime/165426","imageSourceUrl":"https://anilist.co/anime/165426","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[{"type":"ED","sequence":1,"titleJa":"よりみち","artistDisplayName":"子ザメちゃん（CV: 花澤香菜）","followUp":[{"fields":["basic_evidence"],"note":"原Season1為2023夏WEB，官方所列TV登場在其他節目CM內；此ED的逐欄證據仍待補，CM登場不證本曲為完整TV歌曲用途。","resumeWhen":"短WEB歌曲階段取得原S1此曲精確ED用途的第一方及交叉資料後補齊；若有原期完整獨立TV播出版的新公告，再核版本與歌曲，後Season2及電影另列。","checkedAt":"2026-10-30"}]}],"verifiedAt":"2026-09-01","metadataSources":[{"label":"動畫官方網站：作品與播出資料","url":"https://odekake-kozame.com/","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/165426","language":"en","role":"identifier","verifiedAt":"2026-09-01"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-09-01"},{"label":"季度首播公開來源","url":"https://annict.com/works/2023-summer?display=list_detailed","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-09-01"},{"url":"https://odekake-kozame.com/introduction/","label":"子ザメ官方原S1：2023夏與後S2分列","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://odekake-kozame.com/onair/","label":"子ザメ官方原S1：WEB全60話、TV只列CM登場","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://animestyle.jp/news/2023/09/15/25281/","label":"原2023期交叉：8/1起週二20:00 WEB配信","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://eeo.today/media/2023/06/28/93080/","label":"原2023期交叉：8/1起週二20:00 WEB配信","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-30"}],"metadataVerifiedAt":"2026-10-30"},
   {"anilistId":167990,"id":"curated-167990","slug":"celia-sensei-no-wakuwaku-magical-kyoushitsu-season2","seasonIds":["2023-summer"],"startDate":"2023-08-04","titleJa":"セリア先生のわくわくまじかる教室season2","titleZhHant":"瑟莉亞老師的興奮魔法教室 season2","titleRomaji":"Celia-sensei no Wakuwaku Magical Kyoushitsu season2","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx167990-y5GijF1X4xVH.jpg","editorialWeekday":5,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://twitter.com/seireigensouki/","anilistUrl":"https://anilist.co/anime/167990","imageSourceUrl":"https://anilist.co/anime/167990","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[],"verifiedAt":"2026-09-01"},
   {"anilistId":168973,"id":"curated-168973","slug":"kanojo-okarishimasu-temple-collab-mini-anime","seasonIds":["2023-summer"],"startDate":"2023-08-05","titleJa":"彼女、お借りします × てんぷる コラボミニアニメ","titleZhHant":"出租女友 × 妙廟美少女 合作迷你動畫","titleRomaji":"Kanojo, Okarishimasu × Temple Collab Mini Anime","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168973-uGbcIZ8Zqirm.jpg","editorialWeekday":6,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://twitter.com/temple_tvanime","anilistUrl":"https://anilist.co/anime/168973","imageSourceUrl":"https://anilist.co/anime/168973","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed","https://bgm.tv/subject/401783"],"themes":[],"verifiedAt":"2026-09-01"},
   {"anilistId":169771,"id":"curated-169771","slug":"geats-extra-geats-anime-another-grand-prix","seasonIds":["2023-summer"],"startDate":"2023-08-06","titleJa":"ギーツエクストラ ギーツあにめ あなざーぐらんぷり","titleZhHant":"GEATS EXTRA GEATS ANIME ANOTHER GRAND PRIX","titleRomaji":"Geats Extra: Geats Anime - Another Grand Prix","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169771-qDDTBTwkZvDb.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/169771-8KmNMnbPXRni.jpg","editorialWeekday":7,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://www.toei-video.co.jp/special/geats/","anilistUrl":"https://anilist.co/anime/169771","imageSourceUrl":"https://anilist.co/anime/169771","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[],"verifiedAt":"2026-09-01"},
   {"anilistId":185642,"id":"curated-185642","slug":"nanashi-kaidan-2nd-season","seasonIds":["2023-summer"],"startDate":"2023-08-07","titleJa":"ななし怪談 第2作","titleZhHant":"無名怪談（第2作）","titleRomaji":"Nanashi Kaidan 2nd Season","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185642-6q6HLScOrsJl.jpg","editorialWeekday":1,"broadcastLabel":"2023短篇TV新作：8月7～11日於テレビ東京系列「おはスタ」內播出，全5話；07:05–07:30為外層節目，動畫精確起時及淨長未知。","status":"finished","officialSiteUrl":"https://www.youtube.com/playlist?list=PL58O4nPuExbBiaHSLKKVqgM9uQJdv2wLu","anilistUrl":"https://anilist.co/anime/185642","imageSourceUrl":"https://anilist.co/anime/185642","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[],"verifiedAt":"2026-09-01","metadataSources":[{"label":"作品官方影片：作品身份與公開資料","url":"https://www.youtube.com/playlist?list=PL58O4nPuExbBiaHSLKKVqgM9uQJdv2wLu","language":"ja","role":"first_party","verifiedAt":"2026-09-01"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/185642","language":"en","role":"identifier","verifiedAt":"2026-09-01"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-09-01"},{"label":"季度首播公開來源","url":"https://annict.com/works/2023-summer?display=list_detailed","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-09-01"},{"url":"https://prtimes.jp/main/html/rd/p/000000962.000002610.html","label":"ShoPro原2023公告：本期短編集與おはスタ內播出","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://www.ohast.jp/nanasikaidan/","label":"おはスタ官方：2023新作5話與2024第三期分列","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://filmaga.filmarks.com/articles/233401/2/","label":"FILMAGA原夏表：本2023篇於おはスタ內播出交叉","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-30"}],"metadataVerifiedAt":"2026-10-30","themeAvailability":"pending_verification"},
-  {"anilistId":161647,"id":"curated-161647","slug":"kyoukai-senki-kyokkou-no-souki","seasonIds":["2023-summer"],"startDate":"2023-08-10","titleJa":"境界戦機 極鋼ノ装鬼","titleZhHant":"境界戰機 極鋼之裝鬼","titleRomaji":"Kyoukai Senki: Kyokkou no Souki","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161647-5YmfZPcWvZLb.jpg","editorialWeekday":4,"broadcastLabel":"短篇WEB原作：2023-08-10起隔週四20:00於BANDAI SPIRITS官方頻道配信，全6話；官網明ショートフィルム，本體分鐘未知。","status":"finished","officialSiteUrl":"https://www.kyoukai-senki.net/kyokko-no-souki/","anilistUrl":"https://anilist.co/anime/161647","imageSourceUrl":"https://anilist.co/anime/161647","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[{"type":"OP","sequence":1,"titleJa":"呼ぶ声が鳴る方角へ","artistDisplayName":"Organic Call","followUp":[{"fields":["basic_evidence"],"note":"本2023新作為官方明示的短篇WEB、全6話；原OP／ED的曲名、演唱與精確用途仍待逐欄來源對應，本體分鐘及同版日本TV資料尚未建立。","resumeWhen":"短WEB歌曲階段取得本期原用途的第一方及交叉資料後補齊；若出現本期日本TV的新官方公告，先核版本與完整時段，不借主篇。","checkedAt":"2026-10-30"}]},{"type":"ED","sequence":1,"titleJa":"I'll Be There","artistDisplayName":"LINKL PLANET","followUp":[{"fields":["basic_evidence"],"note":"本2023新作為官方明示的短篇WEB、全6話；原OP／ED的曲名、演唱與精確用途仍待逐欄來源對應，本體分鐘及同版日本TV資料尚未建立。","resumeWhen":"短WEB歌曲階段取得本期原用途的第一方及交叉資料後補齊；若出現本期日本TV的新官方公告，先核版本與完整時段，不借主篇。","checkedAt":"2026-10-30"}]}],"verifiedAt":"2026-09-01","metadataSources":[{"url":"https://www.kyoukai-senki.net/kyokko-no-souki/","label":"極鋼本期官方：ショートフィルム與2023原配信，主篇另列","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/161647","language":"en","role":"identifier","verifiedAt":"2026-09-01"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-09-01"},{"label":"季度首播公開來源","url":"https://annict.com/works/2023-summer?display=list_detailed","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-09-01"},{"url":"https://anitrendz.net/news/2023/07/21/kyoukai-senki-kyokko-no-souki-will-premiere-on-on-bandai-spirits-youtube-channel-in-august/","label":"Anime Trending原期：六話WEB配信與主篇分界交叉","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-30"}],"metadataVerifiedAt":"2026-10-30"},
   {"anilistId":170497,"id":"curated-170497","slug":"nandemo-bakukai-koyori-chan","seasonIds":["2023-summer"],"startDate":"2023-08-17","titleJa":"なんでも爆解！こよりチャン","titleZhHant":"什麼都爆解！Koyori醬","titleRomaji":"Nandemo Bakukai! Koyori-chan","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b170497-aIwCSQZJDAMC.png","editorialWeekday":4,"broadcastLabel":"日本首播／時間未整理","status":"airing","officialSiteUrl":"https://www.youtube.com/playlist?list=PLCxKJRIVDrYF788KwW_zGyQFH1IOiOfzt","anilistUrl":"https://anilist.co/anime/170497","imageSourceUrl":"https://anilist.co/anime/170497","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[],"verifiedAt":"2026-09-01"},
   {"anilistId":168999,"id":"curated-168999","slug":"watashi-no-oshi-wa-akuyaku-reijou-rae-to-claire-ni-ichimon-ittou","seasonIds":["2023-summer"],"startDate":"2023-08-25","titleJa":"私の推しは悪役令嬢。 レイとクレアに一問一答","titleZhHant":"我推是反派大小姐 雷與克蕾雅一問一答","titleRomaji":"Watashi no Oshi wa Akuyaku Reijou.: Rae to Claire ni Ichimon Ittou","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b168999-Ae8aWMINMtFb.jpg","editorialWeekday":5,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://www.youtube.com/watch?v=9u0mFNj-uO0&list=PLQyvkHBZA_xCrj7kEO5xiyMCYawg_yQaB","anilistUrl":"https://anilist.co/anime/168999","imageSourceUrl":"https://anilist.co/anime/168999","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[],"verifiedAt":"2026-09-01"},
   {"anilistId":168092,"id":"curated-168092","slug":"houkago-no-breath","seasonIds":["2023-summer"],"startDate":"2023-09-06","titleJa":"放課後のブレス","titleZhHant":"放學後的呼吸","titleRomaji":"Houkago no Breath","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx168092-PS3WhYgF42p0.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/168092-exo18Qssb1zu.jpg","editorialWeekday":3,"broadcastLabel":"日本首播／時間未整理","status":"finished","officialSiteUrl":"https://www.pokemon.co.jp/ex/sv/ja/sp_anime/","anilistUrl":"https://anilist.co/anime/168092","imageSourceUrl":"https://anilist.co/anime/168092","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2023%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://annict.com/works/2023-summer?display=list_detailed"],"themes":[],"verifiedAt":"2026-09-01"},
@@ -1665,6 +1954,1179 @@ export const curated2023SummerSeeds: CuratedCatalogAnimeSeed[] = [
   ],
   "themes": []
 },
+  {
+    "anilistId": 151803,
+    "id": "curated-151803",
+    "slug": "tiger-bunny-2-part-2",
+    "seasonIds": [
+      "2023-summer"
+    ],
+    "startDate": "2023-07-02",
+    "titleJa": "TIGER & BUNNY 2 パート2",
+    "titleZhHant": "TIGER & BUNNY 2 Part 2",
+    "titleRomaji": "TIGER & BUNNY 2 Part 2",
+    "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx151803-g74NJw5pUNrR.jpg",
+    "editorialWeekday": 7,
+    "broadcastLabel": "日本TV原播第14–25話：NHK総合 2023-07-01（六）24:00 起，實際為 7/2（日）00:00 JST，至 9/24。Netflix 於 2022-10-07 先行上架後篇。",
+    "status": "finished",
+    "officialSiteUrl": "https://www.tigerandbunny.net/TB2/",
+    "anilistUrl": "https://anilist.co/anime/151803",
+    "imageSourceUrl": "https://anilist.co/anime/151803",
+    "imageSourceLabel": "AniList 公開媒體頁",
+    "wikipediaUrl": "https://zh.wikipedia.org/wiki/2022%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8",
+    "sourceReferenceUrls": [
+      "https://annict.com/works/9827",
+      "https://youranimes.tw/animes/3782"
+    ],
+    "animeThemesUrl": "https://animethemes.moe/anime/tiger_bunny_2_part_2",
+    "themes": [
+      {
+        "type": "OP",
+        "sequence": 1,
+        "titleJa": "kaleido proud fiesta",
+        "artistDisplayName": "UNISON SQUARE GARDEN",
+        "id": "tiger-bunny-2-part-2-op-1",
+        "songId": "tiger-bunny-2-part-2-op-1-song",
+        "sourceMode": "explicit",
+        "seasonIds": [
+          "2023-summer"
+        ],
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://www.tigerandbunny.net/TB2/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-01"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/tiger_bunny_2_part_2",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-01"
+          },
+          {
+            "url": "https://www.tigerandbunny.net//TB2/music/",
+            "label": "第一方本曲資料；支持欄位依逐曲證據",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-10-26"
+          },
+          {
+            "url": "https://www.animatetimes.com/tag/details.php?id=13674",
+            "label": "本曲逐欄交叉資料；未明欄位不作證",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-10-26"
+          },
+          {
+            "url": "https://zh.wikipedia.org/wiki/TIGER_%26_BUNNY",
+            "label": "本曲逐欄交叉資料；未明欄位不作證",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-10-26"
+          },
+          {
+            "url": "https://www.tigerandbunny.net/TB2/music/",
+            "label": "動畫官網｜前後篇片頭及後篇片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.bn-pictures.co.jp/news/news_detail.html?id=20491&page=top",
+            "label": "BN Pictures｜NHK総合 原播公告",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/6349/time",
+            "label": "日本節目表｜NHK総合 第14–25話日期與時間",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://ccsx.tw/2022/10/02/tigerbunny2-part2-pv/",
+            "label": "CCSX｜後篇沿用前篇片頭並換片尾",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.tvguide.or.jp/db/anime/tigerandbunny/season2/episode14/",
+            "label": "TVガイド｜後篇第14話播出與作品主題曲表",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://seesaawiki.jp/w/radioi_34/d/TIGER%20%26%20BUNNY%202",
+            "label": "分話劇末掛字轉錄｜配信第14–24話與第25話片尾分列",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6IPZ1rmnYks",
+            "label": "TOY’S FACTORY 提供的 Art Track｜詞曲編署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://unison-s-g.com/20th/special/budokan-day2-report/",
+            "label": "樂團官方 20 週年現場報告｜伊藤翼編曲協作",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://unison-s-g.com/ninth-peel/",
+            "label": "UNISON SQUARE GARDEN｜Ninth Peel 四版 CD 第10軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.toysfactory.co.jp/sp/artist/usg/disco/2413",
+            "label": "TOY’S FACTORY｜片頭單曲初回盤 CD 第1軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.toysfactory.co.jp/sp/artist/usg/disco/2414",
+            "label": "TOY’S FACTORY｜片頭單曲通常盤 CD 第1軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.tigerandbunny.net/TB2/movie/",
+            "label": "動畫官網｜片頭、後篇片尾影片",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=0cHoaQdhYoQ",
+            "label": "kaleido proud fiesta 官方無字幕片頭",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=-7zYPOvPABo",
+            "label": "kaleido proud fiesta 官方MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1616993126",
+            "label": "Apple Music｜香港｜kaleido proud fiesta（數位單曲）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1616993126",
+            "label": "Apple Music｜日本｜kaleido proud fiesta（數位單曲）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1679774507",
+            "label": "Apple Music｜香港｜kaleido proud fiesta（Ninth Peel 第 10 軌）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1679774507",
+            "label": "Apple Music｜日本｜kaleido proud fiesta（Ninth Peel 第 10 軌）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1758030088",
+            "label": "Apple Music｜香港｜kaleido proud fiesta（SUB MACHINE, BEST MACHINE）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1758030088",
+            "label": "Apple Music｜日本｜kaleido proud fiesta（SUB MACHINE, BEST MACHINE）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "credits": [
+          {
+            "name": "UNISON SQUARE GARDEN",
+            "role": "vocals"
+          },
+          {
+            "name": "田淵智也",
+            "role": "lyrics"
+          },
+          {
+            "name": "田淵智也",
+            "role": "composition"
+          },
+          {
+            "name": "UNISON SQUARE GARDEN",
+            "role": "arrangement"
+          },
+          {
+            "name": "斎藤宏介",
+            "role": "group_member",
+            "groupName": "UNISON SQUARE GARDEN"
+          },
+          {
+            "name": "田淵智也",
+            "role": "group_member",
+            "groupName": "UNISON SQUARE GARDEN"
+          },
+          {
+            "name": "鈴木貴雄",
+            "role": "group_member",
+            "groupName": "UNISON SQUARE GARDEN"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tigerandbunny.net/TB2/music/",
+              "https://www.bn-pictures.co.jp/news/news_detail.html?id=20491&page=top",
+              "https://cal.syoboi.jp/tid/6349/time",
+              "https://ccsx.tw/2022/10/02/tigerbunny2-part2-pv/",
+              "https://www.tvguide.or.jp/db/anime/tigerandbunny/season2/episode14/",
+              "https://seesaawiki.jp/w/radioi_34/d/TIGER%20%26%20BUNNY%202"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tiger-bunny-2-part-2-op-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tigerandbunny.net/TB2/music/",
+              "https://www.bn-pictures.co.jp/news/news_detail.html?id=20491&page=top",
+              "https://cal.syoboi.jp/tid/6349/time",
+              "https://ccsx.tw/2022/10/02/tigerbunny2-part2-pv/",
+              "https://www.tvguide.or.jp/db/anime/tigerandbunny/season2/episode14/",
+              "https://seesaawiki.jp/w/radioi_34/d/TIGER%20%26%20BUNNY%202"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tiger-bunny-2-part-2-op-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=6IPZ1rmnYks",
+              "https://unison-s-g.com/20th/special/budokan-day2-report/",
+              "https://seesaawiki.jp/w/radioi_34/d/TIGER%20%26%20BUNNY%202",
+              "https://unison-s-g.com/ninth-peel/"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.toysfactory.co.jp/sp/artist/usg/disco/2413",
+              "https://www.toysfactory.co.jp/sp/artist/usg/disco/2414"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tiger-bunny-2-op-1-song-original"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.toysfactory.co.jp/sp/artist/usg/disco/2413"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tfcc-89732-89733"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.toysfactory.co.jp/sp/artist/usg/disco/2414"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tfcc-89734"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://unison-s-g.com/ninth-peel/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tfcc-81001-81003"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://unison-s-g.com/ninth-peel/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tfcc-81004-81005"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://unison-s-g.com/ninth-peel/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tfcc-81006-81007"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://unison-s-g.com/ninth-peel/"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tfcc-81008"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type",
+              "url"
+            ],
+            "sourceUrls": [
+              "https://www.tigerandbunny.net/TB2/movie/",
+              "https://www.youtube.com/watch?v=0cHoaQdhYoQ"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "0cHoaQdhYoQ"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type",
+              "url"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=-7zYPOvPABo"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "-7zYPOvPABo"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1616993126"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/1616993126"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1616993126"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/1616993126"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1679774507"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/1679774507"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1679774507"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/1679774507"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1758030088"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/1758030088"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1758030088"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/1758030088"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "已核商業單曲及專輯曲序。待 NHK 第25話原播掛字核實末話片頭與片尾，以及是否另有發行之 TV 剪輯。",
+            "checkedAt": "2026-12-26",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-26",
+        "usageLabel": "第14–24話常規片頭，沿用前篇。日本TV後篇在 NHK総合 於 2023 年夏播出。第25話配信版另以此曲作片尾，NHK 最終話掛字待核。",
+        "recordings": [
+          {
+            "id": "tiger-bunny-2-op-1-song-original",
+            "title": "kaleido proud fiesta",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "tfcc-89732-89733",
+            "title": "kaleido proud fiesta",
+            "type": "single",
+            "edition": "初回生産限定盤",
+            "catalogNumber": "TFCC-89732-89733",
+            "region": "JP",
+            "artistDisplayName": "UNISON SQUARE GARDEN",
+            "date": {
+              "value": "2022-04-13",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "kaleido proud fiesta",
+                "recordingId": "tiger-bunny-2-op-1-song-original",
+                "disc": 1,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "tfcc-89734",
+            "title": "kaleido proud fiesta",
+            "type": "single",
+            "edition": "通常盤",
+            "catalogNumber": "TFCC-89734",
+            "region": "JP",
+            "artistDisplayName": "UNISON SQUARE GARDEN",
+            "date": {
+              "value": "2022-04-13",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "kaleido proud fiesta",
+                "recordingId": "tiger-bunny-2-op-1-song-original",
+                "disc": 1,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "tfcc-81001-81003",
+            "title": "Ninth Peel",
+            "type": "album",
+            "edition": "完全生産限定盤",
+            "catalogNumber": "TFCC-81001～81003",
+            "artistDisplayName": "UNISON SQUARE GARDEN",
+            "date": {
+              "value": "2023-04-12",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "kaleido proud fiesta",
+                "recordingId": "tiger-bunny-2-op-1-song-original",
+                "disc": 1,
+                "position": 10
+              }
+            ]
+          },
+          {
+            "id": "tfcc-81004-81005",
+            "title": "Ninth Peel",
+            "type": "album",
+            "edition": "初回生産限定盤A",
+            "catalogNumber": "TFCC-81004～81005",
+            "artistDisplayName": "UNISON SQUARE GARDEN",
+            "date": {
+              "value": "2023-04-12",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "kaleido proud fiesta",
+                "recordingId": "tiger-bunny-2-op-1-song-original",
+                "disc": 1,
+                "position": 10
+              }
+            ]
+          },
+          {
+            "id": "tfcc-81006-81007",
+            "title": "Ninth Peel",
+            "type": "album",
+            "edition": "初回生産限定盤B",
+            "catalogNumber": "TFCC-81006～81007",
+            "artistDisplayName": "UNISON SQUARE GARDEN",
+            "date": {
+              "value": "2023-04-12",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "kaleido proud fiesta",
+                "recordingId": "tiger-bunny-2-op-1-song-original",
+                "disc": 1,
+                "position": 10
+              }
+            ]
+          },
+          {
+            "id": "tfcc-81008",
+            "title": "Ninth Peel",
+            "type": "album",
+            "edition": "通常盤",
+            "catalogNumber": "TFCC-81008",
+            "artistDisplayName": "UNISON SQUARE GARDEN",
+            "date": {
+              "value": "2023-04-12",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "kaleido proud fiesta",
+                "recordingId": "tiger-bunny-2-op-1-song-original",
+                "disc": 1,
+                "position": 10
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "url": "https://music.apple.com/hk/song/1616993126",
+            "platform": "Apple Music",
+            "label": "香港｜kaleido proud fiesta（數位單曲）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "tiger-bunny-2-op-1-song-original"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1616993126",
+            "platform": "Apple Music",
+            "label": "日本｜kaleido proud fiesta（數位單曲）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "tiger-bunny-2-op-1-song-original"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1679774507",
+            "platform": "Apple Music",
+            "label": "香港｜kaleido proud fiesta（Ninth Peel 第 10 軌）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1679774507",
+            "platform": "Apple Music",
+            "label": "日本｜kaleido proud fiesta（Ninth Peel 第 10 軌）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1758030088",
+            "platform": "Apple Music",
+            "label": "香港｜kaleido proud fiesta（SUB MACHINE, BEST MACHINE）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1758030088",
+            "platform": "Apple Music",
+            "label": "日本｜kaleido proud fiesta（SUB MACHINE, BEST MACHINE）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26"
+          }
+        ]
+      },
+      {
+        "type": "ED",
+        "sequence": 1,
+        "titleJa": "Pilot",
+        "artistDisplayName": "向井太一",
+        "id": "tiger-bunny-2-part-2-ed-1",
+        "songId": "tiger-bunny-2-part-2-ed-1-song",
+        "sourceMode": "explicit",
+        "seasonIds": [
+          "2023-summer"
+        ],
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://www.tigerandbunny.net/TB2/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-01"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/tiger_bunny_2_part_2",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-01"
+          },
+          {
+            "url": "https://www.tigerandbunny.net//TB2/music/",
+            "label": "第一方本曲資料；支持欄位依逐曲證據",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-10-26"
+          },
+          {
+            "url": "https://www.animatetimes.com/tag/details.php?id=13674",
+            "label": "本曲逐欄交叉資料；未明欄位不作證",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-10-26"
+          },
+          {
+            "url": "https://www.tigerandbunny.net/TB2/music/",
+            "label": "動畫官網｜前後篇片頭及後篇片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.bn-pictures.co.jp/news/news_detail.html?id=20491&page=top",
+            "label": "BN Pictures｜NHK総合 原播公告",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/6349/time",
+            "label": "日本節目表｜NHK総合 第14–25話日期與時間",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://ccsx.tw/2022/10/02/tigerbunny2-part2-pv/",
+            "label": "CCSX｜後篇沿用前篇片頭並換片尾",
+            "role": "cross_check",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.tvguide.or.jp/db/anime/tigerandbunny/season2/episode14/",
+            "label": "TVガイド｜後篇第14話播出與作品主題曲表",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://seesaawiki.jp/w/radioi_34/d/TIGER%20%26%20BUNNY%202",
+            "label": "分話劇末掛字轉錄｜配信第14–24話與第25話片尾分列",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.toysfactory.co.jp/sp/artist/taichimukai/disco/2481",
+            "label": "TOY’S FACTORY｜Pilot 數位單曲與創作署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.toysfactory.co.jp/sp/artist/taichimukai/disco/2590",
+            "label": "TOY’S FACTORY｜CANVAS CD 第5軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.tigerandbunny.net/TB2/movie/",
+            "label": "動畫官網｜片頭、後篇片尾影片",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=JjcSL13YHWY",
+            "label": "Pilot 官方無字幕片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1646171037",
+            "label": "Apple Music｜香港｜Pilot（數位單曲）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1646171037",
+            "label": "Apple Music｜日本｜Pilot（數位單曲）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1692528578",
+            "label": "Apple Music｜香港｜Pilot（CANVAS 第 5 軌）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1692528578",
+            "label": "Apple Music｜日本｜Pilot（CANVAS 第 5 軌）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "credits": [
+          {
+            "name": "向井太一",
+            "role": "vocals"
+          },
+          {
+            "name": "向井太一",
+            "role": "lyrics"
+          },
+          {
+            "name": "CELSIOR COUPE",
+            "role": "composition"
+          },
+          {
+            "name": "向井太一",
+            "role": "composition"
+          },
+          {
+            "name": "CELSIOR COUPE",
+            "role": "arrangement"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.tigerandbunny.net/TB2/music/",
+              "https://www.bn-pictures.co.jp/news/news_detail.html?id=20491&page=top",
+              "https://cal.syoboi.jp/tid/6349/time",
+              "https://ccsx.tw/2022/10/02/tigerbunny2-part2-pv/",
+              "https://www.tvguide.or.jp/db/anime/tigerandbunny/season2/episode14/",
+              "https://seesaawiki.jp/w/radioi_34/d/TIGER%20%26%20BUNNY%202"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tiger-bunny-2-part-2-ed-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.tigerandbunny.net/TB2/music/",
+              "https://www.bn-pictures.co.jp/news/news_detail.html?id=20491&page=top",
+              "https://cal.syoboi.jp/tid/6349/time",
+              "https://ccsx.tw/2022/10/02/tigerbunny2-part2-pv/",
+              "https://www.tvguide.or.jp/db/anime/tigerandbunny/season2/episode14/",
+              "https://seesaawiki.jp/w/radioi_34/d/TIGER%20%26%20BUNNY%202"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tiger-bunny-2-part-2-ed-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.toysfactory.co.jp/sp/artist/taichimukai/disco/2481"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.toysfactory.co.jp/sp/artist/taichimukai/disco/2481",
+              "https://www.toysfactory.co.jp/sp/artist/taichimukai/disco/2590"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tiger-bunny-2-part-2-ed-1-song-original"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://www.toysfactory.co.jp/sp/artist/taichimukai/disco/2481"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "taichi-mukai-pilot-digital-2022-10-05"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.toysfactory.co.jp/sp/artist/taichimukai/disco/2590"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "tfcc-81032"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type",
+              "url"
+            ],
+            "sourceUrls": [
+              "https://www.tigerandbunny.net/TB2/movie/",
+              "https://www.youtube.com/watch?v=JjcSL13YHWY"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "JjcSL13YHWY"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1646171037"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/1646171037"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1646171037"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/1646171037"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1692528578"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/1692528578"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1692528578"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/1692528578"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "已核商業數位單曲及專輯收錄。待取得 NHK 第25話掛字及可辨識的片尾錄音版本說明。",
+            "checkedAt": "2026-12-26",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-26",
+        "usageLabel": "後篇第14–24話常規片尾。第25話配信版改用 kaleido proud fiesta。NHK 最終話掛字待核。",
+        "recordings": [
+          {
+            "id": "tiger-bunny-2-part-2-ed-1-song-original",
+            "title": "Pilot",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "taichi-mukai-pilot-digital-2022-10-05",
+            "title": "Pilot",
+            "type": "single",
+            "edition": "數位單曲",
+            "label": "TOY’S FACTORY",
+            "artistDisplayName": "向井太一",
+            "date": {
+              "value": "2022-10-05",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Pilot",
+                "recordingId": "tiger-bunny-2-part-2-ed-1-song-original",
+                "disc": 1,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "tfcc-81032",
+            "title": "CANVAS",
+            "type": "album",
+            "edition": "CD",
+            "catalogNumber": "TFCC-81032",
+            "region": "JP",
+            "label": "TOY’S FACTORY",
+            "artistDisplayName": "向井太一",
+            "date": {
+              "value": "2023-06-28",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Pilot",
+                "recordingId": "tiger-bunny-2-part-2-ed-1-song-original",
+                "disc": 1,
+                "position": 5
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "url": "https://music.apple.com/hk/song/1646171037",
+            "platform": "Apple Music",
+            "label": "香港｜Pilot（數位單曲）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "tiger-bunny-2-part-2-ed-1-song-original"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1646171037",
+            "platform": "Apple Music",
+            "label": "日本｜Pilot（數位單曲）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "tiger-bunny-2-part-2-ed-1-song-original"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1692528578",
+            "platform": "Apple Music",
+            "label": "香港｜Pilot（CANVAS 第 5 軌）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1692528578",
+            "platform": "Apple Music",
+            "label": "日本｜Pilot（CANVAS 第 5 軌）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26"
+          }
+        ]
+      }
+    ],
+    "verifiedAt": "2026-09-01",
+    "metadataVerifiedAt": "2026-12-26",
+    "metadataSources": [
+      {
+        "url": "https://www.tigerandbunny.net/TB2/",
+        "label": "動畫第一方作品資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-26"
+      },
+      {
+        "url": "https://www.bn-pictures.co.jp/works/works_detail.html?id=463",
+        "label": "BN Pictures 作品頁｜後篇及製作資料",
+        "language": "ja",
+        "verifiedAt": "2026-12-26",
+        "role": "first_party"
+      },
+      {
+        "url": "https://www.bn-pictures.co.jp/news/news_detail.html?id=20491&page=top",
+        "label": "BN Pictures｜NHK総合 原播公告",
+        "language": "ja",
+        "verifiedAt": "2026-12-26",
+        "role": "first_party"
+      },
+      {
+        "url": "https://www.tigerandbunny.net/TB2/news/?cat=5",
+        "label": "動畫官網｜第24話播出及重播公告",
+        "language": "ja",
+        "verifiedAt": "2026-12-26",
+        "role": "first_party"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/6349/time",
+        "label": "日本節目表｜NHK総合 第14–25話日期與時間",
+        "language": "ja",
+        "verifiedAt": "2026-12-26",
+        "role": "broadcast_cross_check"
+      },
+      {
+        "url": "https://www.tigerandbunny.net/TB2/news/?cat=1&offset=10",
+        "label": "動畫官網｜Netflix 後篇 2022-10-07",
+        "language": "ja",
+        "verifiedAt": "2026-12-26",
+        "role": "first_party"
+      },
+      {
+        "url": "https://www.bn-pictures.co.jp/news/news_detail.html?id=20476&page=news",
+        "label": "BN Pictures｜NHK 版與配信版英雄服裝標誌差異",
+        "language": "ja",
+        "verifiedAt": "2026-12-26",
+        "role": "first_party"
+      }
+    ],
+    "broadcastTimeJst": "00:00"
+  },
 ];
 
-export const curated2023SummerAnimeIds = [169087,166988,151513,166973,163571,154789,163132,155982,155730,154391,162893,146065,146836,146953,153339,160188,163205,157397,153360,147103,204619,162983,170220,145064,163079,155418,142877,155971,156040,159322,169322,163136,169364,169512,131863,154745,158530,142598,148465,149883,150970,139435,139606,169373,160447,159831,166829,152802,169363,154643,166104,145140,165356,163263,155168,163542,150972,146646,204545,159926,165426,167990,168973,169771,185642,161647,170497,168999,168092,160831,169526,146472,157957,146638,142274,8687,966,6149,159560,142842,-202323601];
+export const curated2023SummerAnimeIds = [169087,166988,151513,166973,163571,154789,163132,155982,155730,154391,162893,146065,146836,146953,153339,160188,163205,157397,153360,147103,204619,162983,170220,145064,163079,155418,142877,155971,156040,159322,169322,163136,169364,169512,131863,154745,158530,142598,148465,149883,150970,139435,139606,169373,160447,159831,166829,152802,169363,154643,166104,145140,151803,163263,155168,163542,150972,146646,204545,159926,165426,167990,168973,169771,185642,170497,168999,168092,160831,169526,146472,157957,146638,142274,8687,966,6149,159560,142842,-202323601];

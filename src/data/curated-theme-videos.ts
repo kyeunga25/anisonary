@@ -1,3 +1,13 @@
+import { curated2010SummerThemeVideos } from "@/data/curated-theme-videos/2010/summer";
+import { curated2010FallThemeVideos } from "@/data/curated-theme-videos/2010/fall";
+import { curated2011WinterThemeVideos } from "@/data/curated-theme-videos/2011/winter";
+import { curated2011SpringThemeVideos } from "@/data/curated-theme-videos/2011/spring";
+import { curated2011SummerThemeVideos } from "@/data/curated-theme-videos/2011/summer";
+import { curated2011FallThemeVideos } from "@/data/curated-theme-videos/2011/fall";
+import { curated2012WinterThemeVideos } from "@/data/curated-theme-videos/2012/winter";
+import { curated2012SpringThemeVideos } from "@/data/curated-theme-videos/2012/spring";
+import { curated2012SummerThemeVideos } from "@/data/curated-theme-videos/2012/summer";
+import { curated2012FallThemeVideos } from "@/data/curated-theme-videos/2012/fall";
 import { curated2013WinterThemeVideos } from "@/data/curated-theme-videos/2013/winter";
 import { curated2013SpringThemeVideos } from "@/data/curated-theme-videos/2013/spring";
 import { curated2013SummerThemeVideos } from "@/data/curated-theme-videos/2013/summer";
@@ -232,6 +242,16 @@ export const curatedThemeVideoRegistry = validateCuratedThemeVideoRegistry([
   { seasonId: "2013-summer", overrides: curated2013SummerThemeVideos },
   { seasonId: "2013-spring", overrides: curated2013SpringThemeVideos },
   { seasonId: "2013-winter", overrides: curated2013WinterThemeVideos },
+  { seasonId: "2012-fall", overrides: curated2012FallThemeVideos },
+  { seasonId: "2012-summer", overrides: curated2012SummerThemeVideos },
+  { seasonId: "2012-spring", overrides: curated2012SpringThemeVideos },
+  { seasonId: "2012-winter", overrides: curated2012WinterThemeVideos },
+  { seasonId: "2011-fall", overrides: curated2011FallThemeVideos },
+  { seasonId: "2011-summer", overrides: curated2011SummerThemeVideos },
+  { seasonId: "2011-spring", overrides: curated2011SpringThemeVideos },
+  { seasonId: "2011-winter", overrides: curated2011WinterThemeVideos },
+  { seasonId: "2010-fall", overrides: curated2010FallThemeVideos },
+  { seasonId: "2010-summer", overrides: curated2010SummerThemeVideos },
 ] as const);
 
 export const curatedThemeVideoOverrides: CuratedThemeVideoOverrideMap =

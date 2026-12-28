@@ -99,7 +99,7 @@ export const anime20467: CuratedAnimeSeed = {
           "label": "動畫官網｜片頭兩版品番、詞曲編與曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://anime.prisma-illya.jp/2wei/staff/",
@@ -134,7 +134,7 @@ export const anime20467: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜moving soul",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://prisma-illya.jp/portal/archives/1742",
@@ -155,7 +155,7 @@ export const anime20467: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜moving soul (Short Ver.)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.youtube.com/watch?v=DL0TGE45Tlg",
@@ -191,6 +191,69 @@ export const anime20467: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.mau2.com/anime/prismaillya-2/ep/2",
+          "label": "まうまう｜第二期第 2 話片頭",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/3446/subtitle",
+          "label": "しょぼいカレンダー｜第 2–10 話片頭，第 1 話無片頭",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/900322723",
+          "label": "Apple Music 日本｜moving soul",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1533358096",
+          "label": "Apple Music 日本｜moving soul",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1533358098",
+          "label": "Apple Music 日本｜moving soul｜日本數位單曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1045898879",
+          "label": "Apple Music 日本｜ツヴァイ デ プレッツェ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.prisma-illya.jp/portal/archives/1742",
+          "label": "動畫官網｜兩期共用原聲帶",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1579873937",
+          "label": "Apple Music 日本｜TVアニメ『Fate/kaleid liner プリズマ☆イリヤ ツヴァイ!』オリジナルサウンドトラック「ツヴァイ デ プレッツェ」",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1579874002",
+          "label": "Apple Music 日本｜moving soul（Short Ver.）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -260,7 +323,7 @@ export const anime20467: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/900322724"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/900322724"
         },
         {
@@ -298,7 +361,7 @@ export const anime20467: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1045899013"
           ],
-          "verifiedAt": "2026-12-22",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/1045899013"
         },
         {
@@ -411,6 +474,107 @@ export const anime20467: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "KqN9VM9iUQs"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://prisma-illya.jp/portal/archives/1309",
+            "https://www.mau2.com/anime/prismaillya-2/ep/2",
+            "https://cal.syoboi.jp/tid/3446/subtitle"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "fate-kaleid-liner-prisma-illya-2wei-op-1"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/900322723",
+            "https://prisma-illya.jp/portal/archives/1309"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-900322723"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1533358096",
+            "https://prisma-illya.jp/portal/archives/1309"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1533358096"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1533358098"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1533358098"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1045898879",
+            "https://www.prisma-illya.jp/portal/archives/1742"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1045898879"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1579873937",
+            "https://www.prisma-illya.jp/portal/archives/1742"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-jp-1579873937"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1579874002"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/1579874002"
         }
       ],
       "links": [
@@ -421,8 +585,9 @@ export const anime20467: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
-          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-single"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-single",
+          "releaseId": "apple-jp-900322723"
         },
         {
           "url": "https://music.apple.com/jp/song/1045899013",
@@ -431,8 +596,31 @@ export const anime20467: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-22",
-          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-short"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-short",
+          "releaseId": "apple-jp-1045898879"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1533358098",
+          "platform": "Apple Music",
+          "label": "日本｜moving soul｜日本數位單曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-single",
+          "availability": "unknown",
+          "releaseId": "apple-jp-1533358096",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1579874002",
+          "platform": "Apple Music",
+          "label": "日本｜moving soul（Short Ver.）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-short",
+          "availability": "unknown",
+          "releaseId": "apple-jp-1579873937",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -550,17 +738,97 @@ export const anime20467: CuratedAnimeSeed = {
               "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-short"
             }
           ]
+        },
+        {
+          "id": "apple-jp-900322723",
+          "title": "moving soul",
+          "type": "single",
+          "artistDisplayName": "栗林みな実",
+          "region": "JP",
+          "edition": "Apple Music 日本數位版",
+          "date": {
+            "value": "2014-07-30",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "moving soul",
+              "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-single",
+              "disc": 1,
+              "position": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1533358096",
+          "title": "moving soul",
+          "type": "single",
+          "artistDisplayName": "栗林みな実",
+          "region": "JP",
+          "edition": "Apple Music 日本數位版",
+          "date": {
+            "value": "2014-07-30",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "moving soul",
+              "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-single",
+              "disc": 1,
+              "position": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1045898879",
+          "title": "ツヴァイ デ プレッツェ",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "Apple Music 日本數位版",
+          "date": {
+            "value": "2015-10-07",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "moving soul（Short Ver.）",
+              "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-short",
+              "disc": 1,
+              "position": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1579873937",
+          "title": "TVアニメ『Fate/kaleid liner プリズマ☆イリヤ ツヴァイ!』オリジナルサウンドトラック「ツヴァイ デ プレッツェ」",
+          "type": "soundtrack",
+          "artistDisplayName": "加藤達也",
+          "region": "JP",
+          "edition": "Apple Music 日本數位版",
+          "date": {
+            "value": "2015-10-07",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "moving soul（Short Ver.）",
+              "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-2-song-short",
+              "disc": 1,
+              "position": 1
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "作曲、編曲均署 Arte Refact。原聲帶只標 Short Ver.，待核實與首播剪輯的關係。精選輯以 Minami 名義發行。",
+          "note": "第 2–10 話片頭。第 1 話沒有片頭。兩個日本數位單曲與原聲帶兩個曲目各列其發行。原聲帶標示為 Short Ver.，與原播剪輯的關係仍待核。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",
             "recording_format"
           ],
-          "checkedAt": "2026-12-22"
+          "checkedAt": "2026-12-27"
         }
       ]
     },

@@ -109,8 +109,8 @@ let scanned = 0;
 
 // Only generated numeric routing payloads can be excluded from text matching.
 // Source-only scans and backup fixtures do not need the artifact decoder.
-const decodeRoutingData = artifactRoot
-  ? (await import("../src/utils/catalog-search-routing-wire.mjs")).decodeRoutingData
+const routingWire = artifactRoot
+  ? await import("../src/utils/catalog-search-routing-wire.mjs")
   : undefined;
 const routingPaths = new Map();
 const verifiedRoutingPaths = new Set();
@@ -129,7 +129,7 @@ if (artifactRoot) {
     const value = JSON.parse(source);
     if (Buffer.byteLength(source) > 64 * 1024
       || !exactKeys(value, ["version", "bytes", "decodedBytes", "entries", "chunks", "routing"])
-      || value.version !== 3 || !Array.isArray(value.chunks) || !integer(value.chunks.length, 1, 10000)
+      || (value.version !== 3 && value.version !== 4) || !Array.isArray(value.chunks) || !integer(value.chunks.length, 1, 10000)
       || !integer(value.bytes, 0, 8 * 1024 * 1024) || !integer(value.decodedBytes, 0, 8 * 1024 * 1024)
       || !integer(value.entries, 0, 10000)) throw new Error();
     const paths = new Set();
@@ -145,7 +145,7 @@ if (artifactRoot) {
       if (value.chunks.reduce((sum, chunk) => sum + chunk[key], 0) !== value[key]) throw new Error();
     }
     const routing = value.routing;
-    if (!exactKeys(routing, ["version", "bytes", "buckets"]) || routing.version !== 1
+    if (!exactKeys(routing, ["version", "bytes", "buckets"]) || (routing.version !== 1 && routing.version !== routingWire?.SEARCH_ROUTING_VERSION)
       || !integer(routing.bytes, 0, 8 * 1024 * 1024 - value.bytes)
       || !Array.isArray(routing.buckets) || routing.buckets.length > 64) throw new Error();
     const buckets = new Set();
@@ -157,7 +157,7 @@ if (artifactRoot) {
         || bucket.records * (4 + Math.ceil(value.chunks.length / 8)) > 256 * 1024) throw new Error();
       buckets.add(bucket.bucket);
       paths.add(bucket.url);
-      routingPaths.set(bucket.url, { ...bucket, chunks: value.chunks.length });
+      routingPaths.set(bucket.url, { ...bucket, chunks: value.chunks.length, version: routing.version });
     }
     if (routing.buckets.reduce((sum, bucket) => sum + bucket.bytes, 0) !== routing.bytes) throw new Error();
     routingManifestValid = true;
@@ -177,10 +177,10 @@ function routingMetadata(file, bytes, text) {
     && ["data", "chunks", "bucket"].some((key) => Object.hasOwn(value, key)))
     && !/"data"\s*:/u.test(text)) return undefined;
   try {
-    if (!routingManifestValid || !descriptor || !decodeRoutingData
+    if (!routingManifestValid || !descriptor || !routingWire
       || text !== JSON.stringify(value) || bytes.length !== descriptor.bytes
       || createHash("sha256").update(bytes).digest("hex") !== chunkPath.exec(url)[1]) throw new Error();
-    decodeRoutingData(value, descriptor, 256 * 1024);
+    routingWire.decodeRoutingData(value, descriptor, 256 * 1024, descriptor.version);
     verifiedRoutingPaths.add(url);
     return JSON.stringify({ ...value, data: "" });
   } catch {

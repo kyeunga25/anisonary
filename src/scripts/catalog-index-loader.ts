@@ -1,6 +1,6 @@
-import type { CatalogSearchIndex } from "@/utils/catalog-search-index";
+import type { SearchableCatalog } from "@/utils/catalog-search-compact";
 import { parseSearchIndexManifest, searchChunkPathPattern, selectSearchChunks, type SearchIndexChunk } from "@/utils/catalog-search-manifest";
-import { decodeCatalogSearchChunk } from "@/utils/catalog-search-codec";
+import { decodeCatalogSearchChunk, decodeCompactSearchChunk } from "@/utils/catalog-search-codec";
 import { SEARCH_ROUTING_BUCKETS, catalogSearchQueryFeatures, decodeSearchRoutingBucket, searchRoutingMembership } from "@/utils/catalog-search-routing";
 
 async function fetchAsset(chunk: { url: string; bytes: number }, fetcher: typeof fetch, cache: RequestCache): Promise<string> {
@@ -40,7 +40,7 @@ async function fetchAsset(chunk: { url: string; bytes: number }, fetcher: typeof
 
 export function createCatalogIndexLoader(source: string, fetcher: typeof fetch = fetch) {
   const manifest = parseSearchIndexManifest(source);
-  const cache = new Map<string, Promise<CatalogSearchIndex>>();
+  const cache = new Map<string, Promise<SearchableCatalog>>();
   const routingCache = new Map<string, Promise<ReturnType<typeof decodeSearchRoutingBucket>>>();
   const buckets = new Map(manifest.routing.buckets.map((bucket) => [bucket.bucket, bucket]));
   const chunkPositions = new Map(manifest.chunks.map((chunk, i) => [chunk.url, i]));
@@ -67,19 +67,20 @@ export function createCatalogIndexLoader(source: string, fetcher: typeof fetch =
     task.catch(() => { saved.delete(chunk.url); failed.add(chunk.url); });
     return task;
   };
+  const decodeChunk = manifest.version === 4 ? decodeCompactSearchChunk : decodeCatalogSearchChunk;
   const loadChunk = (chunk: SearchIndexChunk) => loadAsset(chunk, cache,
-    (source) => decodeCatalogSearchChunk(source, chunk.entries, chunk.decodedBytes));
+    (source) => decodeChunk(source, chunk.entries, chunk.decodedBytes));
   return {
-    async load(year: string, quarter: string, query = ""): Promise<CatalogSearchIndex> {
+    async load(year: string, quarter: string, query = ""): Promise<SearchableCatalog> {
       let chunks = selectSearchChunks(manifest, year, quarter);
-      const features = catalogSearchQueryFeatures(query);
+      const features = catalogSearchQueryFeatures(query, manifest.routing.version);
       if (features.length && chunks.length > 1 && chunks.some((chunk) => !cache.has(chunk.url))) {
         const needed = [...new Set(features.map((feature) => feature % SEARCH_ROUTING_BUCKETS))];
         // An absent bucket means no indexed field contains any such feature.
         if (needed.some((bucket) => !buckets.has(bucket))) return [];
         const tables = new Map(await Promise.all(needed.map(async (number) => {
           const bucket = buckets.get(number)!;
-          const table = await loadAsset(bucket, routingCache, (source) => decodeSearchRoutingBucket(source, bucket, manifest.chunks.length));
+          const table = await loadAsset(bucket, routingCache, (source) => decodeSearchRoutingBucket(source, bucket, manifest.chunks.length, manifest.routing.version));
           return [number, table] as const;
         })));
         const memberships = features.map((feature) => searchRoutingMembership(tables.get(feature % SEARCH_ROUTING_BUCKETS)!, feature));

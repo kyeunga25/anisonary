@@ -81,7 +81,7 @@ export const anime20921: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -131,7 +131,7 @@ export const anime20921: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜BREAK IT!",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-20"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/616180",
@@ -153,6 +153,69 @@ export const anime20921: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1387405870",
+          "label": "Apple Music 香港｜M&M THE BEST 第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1387405870",
+          "label": "Apple Music 日本｜M&M THE BEST 第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1387405870",
+          "label": "Apple Music 台灣｜M&M THE BEST 第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1387405858",
+          "label": "Apple Music 香港｜M&M THE BEST 版別及發行",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://miyanomamoru.com/s/mm0608/discography/KICS-93711?ima=5456",
+          "label": "宮野真守官網｜M&M THE BEST 發行及第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1387405858",
+          "label": "Apple Music 日本｜M&M THE BEST 版別及發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/931357881",
+          "label": "Apple Music 日本｜BREAK IT! 單曲 版別及發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://miyanomamoru.com/s/mm0608/discography/KICM-1547?ima=4644",
+          "label": "宮野真守官網｜2014 單曲發行及第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1387405858",
+          "label": "Apple Music 台灣｜M&M THE BEST 版別及發行",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -306,6 +369,106 @@ export const anime20921: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "LLhsRrpViBI"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/1387405870",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1387405870"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/1387405870",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1387405870"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1387405870",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1387405870"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1387405858",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1387405858",
+            "https://music.apple.com/hk/song/1387405870",
+            "https://miyanomamoru.com/s/mm0608/discography/KICS-93711?ima=5456"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1387405858",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1387405858",
+            "https://music.apple.com/jp/song/1387405870",
+            "https://miyanomamoru.com/s/mm0608/discography/KICS-93711?ima=5456"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-931357881",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/931357881",
+            "https://music.apple.com/jp/song/931360898",
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-1547?ima=4644"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1387405858",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1387405858",
+            "https://music.apple.com/tw/song/1387405870",
+            "https://miyanomamoru.com/s/mm0608/discography/KICS-93711?ima=5456"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -328,6 +491,39 @@ export const anime20921: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-20",
           "recordingId": "cardfight-vanguard-g-z-in-1-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1387405870",
+          "label": "香港｜M&M THE BEST 第 1 碟第 11 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
+          "releaseId": "apple-hk-1387405858"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1387405870",
+          "label": "日本｜M&M THE BEST 第 1 碟第 11 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
+          "releaseId": "apple-jp-1387405858"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1387405870",
+          "label": "台灣｜M&M THE BEST 第 1 碟第 11 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
+          "releaseId": "apple-tw-1387405858"
         }
       ],
       "recordings": [
@@ -380,6 +576,86 @@ export const anime20921: CuratedAnimeSeed = {
             "value": "2017-02-22",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-1387405858",
+          "title": "MAMORU MIYANO presents M&M THE BEST",
+          "artistDisplayName": "宮野真守",
+          "type": "compilation",
+          "region": "HK",
+          "date": {
+            "value": "2018-06-08",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "BREAK IT!",
+              "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1387405858",
+          "title": "MAMORU MIYANO presents M&M THE BEST",
+          "artistDisplayName": "宮野真守",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2018-06-08",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "BREAK IT!",
+              "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
+              "position": 11,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-931357881",
+          "title": "BREAK IT! - EP",
+          "artistDisplayName": "宮野真守",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2014-11-12",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "BREAK IT!",
+              "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1387405858",
+          "title": "MAMORU MIYANO presents M&M THE BEST",
+          "artistDisplayName": "宮野真守",
+          "type": "compilation",
+          "region": "TW",
+          "date": {
+            "value": "2018-06-08",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "BREAK IT!",
+              "recordingId": "cardfight-vanguard-g-z-in-1-song-studio",
+              "position": 11,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [

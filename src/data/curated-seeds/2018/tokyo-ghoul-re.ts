@@ -2597,7 +2597,7 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "name": "TK"
         }
       ],
-      "lastVerifiedAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2612,7 +2612,7 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "label": "Marvelous｜石田スイ監修2019主題曲合輯",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-03"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4863/subtitle",
@@ -2690,6 +2690,41 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/lingtositesigure/info/470159",
+          "label": "Sony Music｜《Signal》兩版曲序及既有 acoustic 錄音",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/lingtositesigure/info/504413",
+          "label": "Sony Music｜Sui Ishida 精選兩版及第一碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/lingtositesigure/info/454186",
+          "label": "Sony Music｜2015 年 acoustic 配信與作者、導演說明",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1535544497",
+          "label": "Apple Music 香港｜Signal 第 3 軌 acoustic 確切曲目與曲序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1535544497",
+          "label": "Apple Music 日本｜Signal 第 3 軌 acoustic 確切曲目與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2990,6 +3025,90 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "aicl-3682"
+        },
+        {
+          "target": "release",
+          "targetId": "aicl-3152",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/470159"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "aicl-3153",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/470159"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "aicl-3680-3681",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/special/tokyoghoul/music_compilation.html",
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/504413"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "unravel-acoustic-2015",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/454186"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/1535544497",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1535544497"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/1535544497",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1535544497"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -3058,6 +3177,26 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-03",
           "recordingId": "tokyo-ghoul-op-1-song-acoustic",
           "releaseId": "apple-jp-1535618656"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1535544497",
+          "label": "香港｜unravel (acoustic version)（Signal）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1535544497",
+          "label": "日本｜unravel (acoustic version)（Signal）",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "tokyo-ghoul-op-1-song-acoustic"
         }
       ],
       "recordings": [
@@ -3269,6 +3408,89 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
             }
           ],
           "catalogNumber": "AICL-3682"
+        },
+        {
+          "id": "aicl-3152",
+          "title": "Signal",
+          "type": "single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "region": "JP",
+          "edition": "通常盤",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ],
+          "catalogNumber": "AICL-3152",
+          "date": {
+            "value": "2016-09-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "aicl-3153",
+          "title": "Signal",
+          "type": "single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "region": "JP",
+          "edition": "期間限定盤",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ],
+          "catalogNumber": "AICL-3153",
+          "date": {
+            "value": "2016-09-07",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "aicl-3680-3681",
+          "title": "東京喰種トーキョーグール AUTHENTIC SOUND CHRONICLE Compiled by Sui Ishida",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "初回生產限定 2CD",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "disc": 1,
+              "position": 9,
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ],
+          "catalogNumber": "AICL-3680/3681",
+          "date": {
+            "value": "2019-03-27",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "unravel-acoustic-2015",
+          "title": "unravel (acoustic version)",
+          "type": "single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "region": "JP",
+          "edition": "數碼單曲",
+          "tracks": [
+            {
+              "title": "unravel (acoustic version)",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "tokyo-ghoul-op-1-song-acoustic"
+            }
+          ],
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          }
         }
       ],
       "followUp": [

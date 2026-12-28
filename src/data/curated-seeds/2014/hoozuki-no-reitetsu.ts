@@ -136,7 +136,7 @@ export const anime20431: CuratedAnimeSeed = {
           "groupName": "地獄の沙汰オールスターズ"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -242,7 +242,7 @@ export const anime20431: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜地獄の沙汰も君次第",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/813487186",
@@ -306,6 +306,13 @@ export const anime20431: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/813487179",
+          "label": "Apple Music 日本｜發行版別與曲目清單",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -701,6 +708,21 @@ export const anime20431: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "ePSz2NODsdc"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-813487179",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/813487179",
+            "https://music.apple.com/jp/song/813487185"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -722,7 +744,8 @@ export const anime20431: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
-          "recordingId": "hoozuki-no-reitetsu-op-1-song-studio"
+          "recordingId": "hoozuki-no-reitetsu-op-1-song-studio",
+          "releaseId": "apple-jp-813487179"
         },
         {
           "url": "https://music.apple.com/hk/song/813487186",
@@ -998,6 +1021,26 @@ export const anime20431: CuratedAnimeSeed = {
               "disc": 2,
               "position": 9,
               "recordingId": "hoozuki-no-reitetsu-op-1-song-hozuki"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-813487179",
+          "title": "地獄の沙汰も君次第 - EP",
+          "artistDisplayName": "地獄の沙汰オールスターズ",
+          "type": "single",
+          "region": "JP",
+          "date": {
+            "value": "2014-02-19",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "地獄の沙汰も君次第",
+              "recordingId": "hoozuki-no-reitetsu-op-1-song-studio",
+              "position": 1,
+              "disc": 1
             }
           ]
         }

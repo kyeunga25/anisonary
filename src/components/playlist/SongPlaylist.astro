@@ -29,7 +29,7 @@ const weekdayBySlug = initialSeason && Object.fromEntries(seasonAnime.flatMap((a
 const rows = getPlaylistRows(index, options);
 const years = [...new Set(index.flatMap((anime) => anime.seasons.map((season) => season.year)))].sort((a, b) => b - a);
 const initialRows = mode === "season" ? rows : rows.slice(0, PLAYLIST_PAGE_SIZE);
-const animeCount = new Set(rows.map((row) => row.anime.slug)).size;
+const animeCount = new Set(rows.map((row) => row.animeSlug)).size;
 ---
 <section class="playlist" data-catalog-search data-playlist-mode={mode} data-initial-year={options.year} data-initial-quarter={options.quarter} data-initial-sort={initialSort} data-initial-total={rows.length} data-season-weekdays={weekdayBySlug && Object.keys(weekdayBySlug).length ? JSON.stringify(weekdayBySlug) : undefined} aria-label="歌曲列表">
   {quickSeasons.length > 0 && <nav class="playlist-tabs" aria-label="首頁季度歌單">
@@ -65,7 +65,8 @@ const animeCount = new Set(rows.map((row) => row.anime.slug)).size;
     </details>
   </form>
   <div class="playlist-summary">
-    <p id="catalog-search-summary" aria-live="polite"><strong data-catalog-theme-count>{rows.filter((row) => row.theme).length}</strong> 筆歌曲用途 · <span data-catalog-anime-count>{animeCount}</span> 套動畫 <small lang="en">Anime song catalogue</small></p>
+    <p id="catalog-search-summary" aria-live="polite"><strong data-catalog-theme-count>{rows.filter((row) => row.themeId !== undefined).length}</strong> 筆歌曲用途 · <span data-catalog-anime-count>{animeCount}</span> 套動畫 <small lang="en">Anime song catalogue</small></p>
+    {mode === "search" && <p class="playlist-exact-titles" data-search-exact-titles hidden></p>}
     {initialSeason && <a data-playlist-season-link href={mode === "season" ? "/catalog/" : `/seasons/${initialSeason.id}/`}>{mode === "season" ? "按年份瀏覽" : "查看季度"}</a>}
   </div>
   <div class="playlist-load-state" data-search-load-state hidden>
@@ -76,7 +77,7 @@ const animeCount = new Set(rows.map((row) => row.anime.slug)).size;
   <div class="song-list-heading" aria-hidden="true"><span>#</span><span>歌曲 <small>Song</small></span><span>演唱者 <small>Artist</small></span><span>出自動畫 <small>Anime</small></span><span>用途</span><span>季度</span><span></span></div>
   <p class="playlist-empty" data-catalog-search-empty hidden>找不到符合的動畫或歌曲。可重設篩選，或改用日文、繁體中文、羅馬字與其他名稱。</p>
   <ol class="song-list" id="catalog-search-results" tabindex="-1" aria-label="歌曲與動畫">
-    {initialRows.map((row, i) => <SongRow row={row} number={i + 1} songAnchor={mode === "search"} />)}
+    {initialRows.map((row, i) => <SongRow row={row} number={i + 1} />)}
   </ol>
   <nav class="playlist-pagination" aria-label="歌曲列表分頁" data-search-pagination hidden>
     <button type="button" data-search-previous><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7" /></svg>上一頁</button><p aria-live="polite" data-search-page></p><button type="button" data-search-next>下一頁<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></button>

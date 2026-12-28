@@ -1,3 +1,13 @@
+import { curated2010SummerSeeds } from "@/data/curated-seeds/2010/summer";
+import { curated2010FallSeeds } from "@/data/curated-seeds/2010/fall";
+import { curated2011WinterSeeds } from "@/data/curated-seeds/2011/winter";
+import { curated2011SpringSeeds } from "@/data/curated-seeds/2011/spring";
+import { curated2011SummerSeeds } from "@/data/curated-seeds/2011/summer";
+import { curated2011FallSeeds } from "@/data/curated-seeds/2011/fall";
+import { curated2012WinterSeeds } from "@/data/curated-seeds/2012/winter";
+import { curated2012SpringSeeds } from "@/data/curated-seeds/2012/spring";
+import { curated2012SummerSeeds } from "@/data/curated-seeds/2012/summer";
+import { curated2012FallSeeds } from "@/data/curated-seeds/2012/fall";
 import { curated2013WinterSeeds } from "@/data/curated-seeds/2013/winter";
 import { curated2013SpringSeeds } from "@/data/curated-seeds/2013/spring";
 import { curated2013SummerSeeds } from "@/data/curated-seeds/2013/summer";
@@ -124,5 +134,15 @@ export const curatedAnimeSeeds: CuratedCatalogAnimeSeed[] = [
   ...curated2013FallSeeds,
   ...curated2013SummerSeeds,
   ...curated2013SpringSeeds,
-  ...curated2013WinterSeeds
+  ...curated2013WinterSeeds,
+  ...curated2012FallSeeds,
+  ...curated2012SummerSeeds,
+  ...curated2012SpringSeeds,
+  ...curated2012WinterSeeds,
+  ...curated2011FallSeeds,
+  ...curated2011SummerSeeds,
+  ...curated2011SpringSeeds,
+  ...curated2011WinterSeeds,
+  ...curated2010FallSeeds,
+  ...curated2010SummerSeeds
 ];

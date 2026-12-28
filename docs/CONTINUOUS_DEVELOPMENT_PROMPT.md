@@ -14,9 +14,9 @@
 
 ## 來源並行查核
 
-可按工作槽安排最多三個研究工作，另保留主整合工作。按不重疊作品分組，或分查原播逐話、唱片創作名單、地區平台曲目。以既有公開 ID 對齊，研究結果只交付已查核事實、精確來源、欄位支持範圍、核對日期及缺口觸發條件。同一來源由研究工作共用已核結果，避免重複取得。
+依各工具的可用容量與待核工作彈性分派。GPT 子代理與 Vibe 可同時分查原播逐話、唱片創作名單及地區平台曲目，亦可處理不同作品的編修、驗證及交收。分派或轉交前核對任務清單，按公開 ID 共用已核來源，避免重複取得。
 
-研究工作不修改共用 seed、checkpoint 或建置輸出，不自行提交或發布。主整合先比對當前公開資料與既有 override，保留已核名義、用途標籤及歷史關係，再統一修改、驗證、備份、提交及走既有發布流程。動態網頁須確認普通渲染的正文；只取得 shell、搜尋摘要或訪問失敗時，不能當成完整欄位證據。
+各負責者先比對當前公開資料與既有 override，保留已核名義、用途標籤及歷史關係。可直接修改分配的內容及測試，同一檔案的平行修改以獨立副本交收。交付需附精確來源、核對日期、欄位支持範圍、可重現差異、驗證結果及缺口觸發條件。整合前比對最新基線，核對共用歌曲與跨季關係，協調 checkpoint、建置、備份、提交及既有發布流程。動態網頁須確認正常渲染的正文，只有網頁框架、搜尋摘要或訪問失敗時仍待查。
 
 ## 執行狀態
 
@@ -27,3 +27,5 @@
 ## English handoff
 
 Resume the Japanese TV catalogue from the last verified checkpoint. Check the pending release and draft separately. Reconcile seasonal rosters, episode exceptions and exact regional tracks. Preserve the fixed scope, evidence cutoff, stable identities and existing work. Verify song identity and anime use before enriching creators, recordings, releases and official platform appearances. Reuse valid sources, retain actual review dates and save unresolved gaps after two targeted search rounds. Run the applicable checks once and record the public changes and next position. Commit reviewed batches locally with recoverable backups. Push and publish an aggregate only after at least 100 distinct anime-song uses have verified substantive updates against the last verified production baseline; date-only, form-note and follow-up-text changes do not count. Reuse the existing draft PR and verify its new pinned head. Commit and publish only the reviewed, authorised scope; exclude credentials, private information, raw responses, logs and local test artifacts. Pause on request, save progress and resume only with explicit instruction. Keep batch completion and overall completion separate, and verify deployment independently from local builds.
+
+Delegate research, edits and tests according to each tool’s capacity. Track ownership by public ID and field, use separate copies for overlapping edits, and verify changes against the latest baseline before integration.

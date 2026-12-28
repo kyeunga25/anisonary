@@ -786,6 +786,13 @@ export const anime20784: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/839507884",
+          "label": "Apple Music｜香港｜Run With U",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-22"
         }
       ],
       "evidence": [
@@ -976,6 +983,30 @@ export const anime20784: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "by-CgEYZ2Zk"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/839507884"
+          ],
+          "verifiedAt": "2026-12-22",
+          "targetId": "https://music.apple.com/hk/song/839507884"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/839507884"
+          ],
+          "verifiedAt": "2026-12-22",
+          "targetId": "https://music.apple.com/jp/song/839507884"
         }
       ],
       "links": [
@@ -991,6 +1022,26 @@ export const anime20784: CuratedAnimeSeed = {
         },
         {
           "url": "https://music.apple.com/jp/song/816119388",
+          "platform": "Apple Music",
+          "label": "日本｜Run With U",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-22",
+          "recordingId": "lady-jewelpet-ed-1-song-single"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/839507884",
+          "platform": "Apple Music",
+          "label": "香港｜Run With U",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-22",
+          "recordingId": "lady-jewelpet-ed-1-song-single"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/839507884",
           "platform": "Apple Music",
           "label": "日本｜Run With U",
           "region": "JP",

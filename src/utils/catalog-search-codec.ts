@@ -1,6 +1,7 @@
 import { MAX_CATALOG_ANIME, MAX_CATALOG_REFERENCES, MAX_SEARCH_CHUNK_BYTES } from "@/data/catalog-limits";
 import type { PublicSeasonSummary } from "@/types/public-api";
-import { serializeCatalogSearchIndex, type CatalogSearchIndex } from "@/utils/catalog-search-index";
+import { serializeCatalogSearchIndex, serializeCompactSearchIndex, type CatalogSearchIndex } from "@/utils/catalog-search-index";
+import { expandCompactAnime, type CompactSearchIndex, type CompactSearchAnime, type CompactSearchTheme } from "@/utils/catalog-search-compact";
 
 // A string stores a suffix of a known prefix; [string] stores a literal override.
 type Suffix = string | [string];
@@ -14,7 +15,7 @@ const suffix = (value: string, prefix: string): Suffix => value.startsWith(prefi
 // normalization or casing difference stays verbatim in a literal override.
 const prefixText = (value: string) => value.replace(/[A-Z]/g, (letter) => letter.toLowerCase()).replace(/[ \t\r\n\f\v]+/g, " ").replace(/^ +| +$/g, "");
 const themePrefix = (type: string, sequence: number, title: string) => prefixText(`${type} ${type}${sequence} theme ${title}`);
-const animePart = (anime: CatalogSearchIndex[number], season: PublicSeasonSummary) => prefixText([
+const animePart = (anime: Pick<CatalogSearchIndex[number], "titleJa" | "titleZhHant" | "titleRomaji">, season: PublicSeasonSummary) => prefixText([
   anime.titleJa, anime.titleZhHant, anime.titleRomaji, `${season.year} ${season.titleZhHant}`, season.titleJa
 ].filter(Boolean).join(" "));
 const animeSearchText = (anime: CatalogSearchIndex[number]) => prefixText(anime.seasons.map((season) => animePart(anime, season)).join(" "));
@@ -62,6 +63,18 @@ export function encodeCatalogSearchChunk(index: CatalogSearchIndex): string {
 }
 
 export function decodeCatalogSearchChunk(source: string, entries: number, decodedBytes: number): CatalogSearchIndex {
+  const index = readCompactSearchChunk(source, entries, decodedBytes).map(expandCompactAnime);
+  if (byteLength(serializeCatalogSearchIndex(index)) !== decodedBytes) throw new Error("Decoded search chunk byte mismatch");
+  return index;
+}
+
+export function decodeCompactSearchChunk(source: string, entries: number, decodedBytes: number): CompactSearchIndex {
+  const index = readCompactSearchChunk(source, entries, decodedBytes, true);
+  if (byteLength(serializeCompactSearchIndex(index)) !== decodedBytes) throw new Error("Decoded search chunk byte mismatch");
+  return index;
+}
+
+function readCompactSearchChunk(source: string, entries: number, decodedBytes: number, internStrings = false): CompactSearchIndex {
   if (byteLength(source) > MAX_SEARCH_CHUNK_BYTES || !Number.isInteger(decodedBytes) || decodedBytes < 2 || decodedBytes > MAX_SEARCH_CHUNK_BYTES
     || !Number.isInteger(entries) || entries < 0 || entries > MAX_CATALOG_ANIME) throw new Error("Search decoding budget exceeded");
   const value = JSON.parse(source) as { version?: unknown; seasons?: unknown; anime?: unknown };
@@ -88,8 +101,18 @@ export function decodeCatalogSearchChunk(source: string, entries: number, decode
   let remaining = decodedBytes;
   let references = 0;
   const consume = (bytes: number) => { remaining -= bytes; if (remaining < 0) throw new Error("Search decoding budget exceeded"); };
-  const text = (value: unknown) => { const result = plain(value); consume(byteLength(result)); return result; };
-  const joined = (prefix: string, tail: string) => { consume(byteLength(prefix) + byteLength(tail)); return prefix + tail; };
+  // Share repeated strings inside a compact chunk. The pool itself is transient,
+  // and every occurrence still consumes its full decoded byte budget.
+  const strings = internStrings ? new Map<string, string>() : undefined;
+  const intern = (value: string) => {
+    if (!strings || value.length < 16) return value;
+    const existing = strings.get(value);
+    if (existing !== undefined) return existing;
+    if (strings.size < MAX_CATALOG_REFERENCES) strings.set(value, value);
+    return value;
+  };
+  const text = (value: unknown) => { const result = plain(value); consume(byteLength(result)); return intern(result); };
+  const joined = (prefix: string, tail: string) => { consume(byteLength(prefix) + byteLength(tail)); return intern(prefix + tail); };
   const expand = (value: unknown, prefix: string) => {
     if (typeof value === "string") return joined(prefix, value);
     if (!Array.isArray(value) || value.length !== 1) throw invalid();
@@ -107,7 +130,7 @@ export function decodeCatalogSearchChunk(source: string, entries: number, decode
   };
   const rows = list(value.anime);
   if (rows.length !== entries) throw invalid();
-  const index = rows.map<CatalogSearchIndex[number]>((item) => {
+  return rows.map<CompactSearchAnime>((item) => {
     const row = tuple(item, 9);
     const slug = text(row[0]);
     const titleJa = text(row[1]);
@@ -120,24 +143,20 @@ export function decodeCatalogSearchChunk(source: string, entries: number, decode
     const seasonId = text(lookupSeason(row[6]).id);
     const memberships = list(row[7]).map(seasonAt);
     if (!memberships.some((season) => season.id === seasonId)) throw invalid();
-    const anime: CatalogSearchIndex[number] = {
-      slug, titleJa, titleZhHant, titleRomaji, availability: availability as CatalogSearchIndex[number]["availability"],
-      editorialWeekday: weekday === null ? undefined : weekday as number,
-      seasonId, seasons: memberships, searchText: "", themes: []
-    };
-    if (row.length === 10) anime.searchText = text(row[9]);
+    let searchText: string;
+    if (row.length === 10) searchText = text(row[9]);
     else {
       const parts: string[] = [];
       let bytes = 0;
-      for (const season of anime.seasons) {
-        const part = animePart(anime, season);
+      for (const season of memberships) {
+        const part = animePart({ titleJa, titleZhHant, titleRomaji }, season);
         bytes += byteLength(part) + (parts.length ? 1 : 0);
         if (bytes > remaining) throw new Error("Search decoding budget exceeded");
         parts.push(part);
       }
-      anime.searchText = text(prefixText(parts.join(" ")));
+      searchText = text(prefixText(parts.join(" ")));
     }
-    anime.themes = list(row[8]).map((item) => {
+    const themes = list(row[8]).map<CompactSearchTheme>((item) => {
       const row = tuple(item, 10);
       const typeIndex = row[1];
       if (typeof typeIndex !== "number" || !Number.isInteger(typeIndex) || !types[typeIndex]) throw invalid();
@@ -150,19 +169,17 @@ export function decodeCatalogSearchChunk(source: string, entries: number, decode
       const seasonIds = row.length === 11 ? list(row[10]).map((reference) =>
         typeof reference === "string" ? text(reference) : text(lookupSeason(reference).id)
       ) : undefined;
-      const theme: CatalogSearchIndex[number]["themes"][number] = {
-        id, ...(seasonIds ? { seasonIds } : {}), type, sequence, titleJa, artistDisplayName, hasOfficialVideo: row[5] === 1,
-        credits: text(row[6]),
-        terms: [
-          expand(row[7], themePrefix(type, sequence, titleJa)),
-          expand(row[8], prefixText(titleJa)),
-          expand(row[9], prefixText(artistDisplayName))
-        ]
-      };
+      const theme: CompactSearchTheme = [
+        id, type, sequence, titleJa, artistDisplayName, row[5] === 1, text(row[6]),
+        expand(row[7], themePrefix(type, sequence, titleJa)),
+        expand(row[8], prefixText(titleJa)),
+        expand(row[9], prefixText(artistDisplayName))
+      ];
+      if (seasonIds) theme.push(seasonIds);
       return theme;
     });
-    return anime;
+    return [slug, titleJa, titleZhHant ?? null, titleRomaji ?? null,
+      availability as CatalogSearchIndex[number]["availability"], weekday as number | null,
+      seasonId, memberships, searchText, themes];
   });
-  if (byteLength(serializeCatalogSearchIndex(index)) !== decodedBytes) throw new Error("Decoded search chunk byte mismatch");
-  return index;
 }

@@ -44657,4523 +44657,5138 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
   ],
   "animeThemesUrl": "https://animethemes.moe/anime/idolish7_second_beat",
   "themes": [
-    {
-      "type": "OP",
-      "sequence": 1,
-      "titleJa": "DiSCOVER THE FUTURE",
-      "artistDisplayName": "IDOLiSH7",
-      "id": "idolish7-second-beat-op-1",
-      "songId": "idolish7-second-beat-op-1-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-spring",
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://idolish7.com/aninana/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
+  {
+    "type": "OP",
+    "sequence": 1,
+    "titleJa": "DiSCOVER THE FUTURE",
+    "artistDisplayName": "IDOLiSH7",
+    "id": "idolish7-second-beat-op-1",
+    "songId": "idolish7-second-beat-op-1-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-spring",
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://idolish7.com/aninana/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/idolish7_second_beat",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1401",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9784/",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.com/news/2020/9220",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1155",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1179",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1115",
+        "label": "權利方本曲最早已核商業發行",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818946128",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818946129",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818959003",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818959009",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "name": "IDOLiSH7",
+        "role": "vocals"
+      },
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "kz",
+        "role": "composition"
+      },
+      {
+        "name": "kz",
+        "role": "arrangement"
+      },
+      {
+        "name": "真部 裕",
+        "role": "arrangement"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-op-1-song-anime-size"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1115"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-op-1-song"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "lacm-14997"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818946129"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818946129"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://music.apple.com/hk/album/1818946128"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818946128"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818959009"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818959009"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://music.apple.com/hk/album/1818959003"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818959003"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "已核日本原期使用位置及正式發行；原播使用音軌與商業版本的精確對應待驗。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第2–10、12–13話片頭；第15話改作片尾",
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-op-1-song-single-full",
+        "title": "DiSCOVER THE FUTURE",
+        "kind": "vocal",
+        "format": "full"
+      },
+      {
+        "id": "idolish7-second-beat-op-1-song-anime-size",
+        "title": "DiSCOVER THE FUTURE (Anime Size)",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "releaseDate": "2020-05-27",
+    "releases": [
+      {
+        "id": "lacm-14997",
+        "title": "DiSCOVER THE FUTURE",
+        "type": "single",
+        "date": {
+          "value": "2020-08-26",
+          "precision": "day"
         },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/idolish7_second_beat",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
+        "artistDisplayName": "IDOLiSH7",
+        "edition": "CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE",
+            "position": 1,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACM-14997"
+      },
+      {
+        "id": "apple-hk-1818946128",
+        "title": "DiSCOVER THE FUTURE",
+        "type": "single",
+        "date": {
+          "value": "2020-08-26",
+          "precision": "day"
         },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1401",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
+        "artistDisplayName": "IDOLiSH7",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-op-1-song-single-full"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-9784-5",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9784/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
+        "artistDisplayName": "IDOLiSH7",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE (Anime Size)",
+            "position": 3,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9784～5"
+      },
+      {
+        "id": "apple-hk-1818959003",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-24"
+        "artistDisplayName": "加藤達也",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE (Anime Size)",
+            "position": 3,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-op-1-song-anime-size"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "DiSCOVER THE FUTURE｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818946129",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818946128",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "DiSCOVER THE FUTURE (Anime Size)｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818959009",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818959003",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-op-1-song-anime-size"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 1,
+    "titleJa": "ミライノーツを奏でて",
+    "artistDisplayName": "Re:vale",
+    "id": "idolish7-second-beat-ed-1",
+    "songId": "idolish7-second-beat-ed-1-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-spring",
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://idolish7.com/aninana/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/idolish7_second_beat",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1401",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9784/",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.com/news/2020/9220",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1155",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1179",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1115",
+        "label": "權利方本曲最早已核商業發行",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818946323",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818946564",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818959003",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818959014",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "name": "Re:vale",
+        "role": "vocals"
+      },
+      {
+        "name": "真崎エリカ",
+        "role": "lyrics"
+      },
+      {
+        "name": "山本玲史",
+        "role": "composition"
+      },
+      {
+        "name": "川崎智哉",
+        "role": "arrangement"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-1-song-single-full"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-1-song-anime-size"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1115"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-1-song"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "lacm-14998"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818946564"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818946564"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://music.apple.com/hk/album/1818946323"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818946323"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818959014"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818959014"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://music.apple.com/hk/album/1818959003"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818959003"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "已核日本原期使用位置及正式發行；原播使用音軌與商業版本的精確對應待驗。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第2–4、6–9、11、13–14話片尾",
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-ed-1-song-single-full",
+        "title": "ミライノーツを奏でて",
+        "kind": "vocal",
+        "format": "full"
+      },
+      {
+        "id": "idolish7-second-beat-ed-1-song-anime-size",
+        "title": "ミライノーツを奏でて (Anime Size)",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "releaseDate": "2020-06-03",
+    "releases": [
+      {
+        "id": "lacm-14998",
+        "title": "ミライノーツを奏でて",
+        "type": "single",
+        "date": {
+          "value": "2020-08-26",
+          "precision": "day"
         },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
+        "artistDisplayName": "Re:vale",
+        "edition": "CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ミライノーツを奏でて",
+            "position": 1,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACM-14998"
+      },
+      {
+        "id": "apple-hk-1818946323",
+        "title": "ミライノーツを奏でて",
+        "type": "single",
+        "date": {
+          "value": "2020-08-26",
+          "precision": "day"
         },
-        {
-          "url": "https://idolish7.com/news/2020/9220",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "Re:vale",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "ミライノーツを奏でて",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-ed-1-song-single-full"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-9784-5",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "Re:vale",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ミライノーツを奏でて (Anime Size)",
+            "position": 7,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9784～5"
+      },
+      {
+        "id": "apple-hk-1818959003",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "加藤達也",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "ミライノーツを奏でて (Anime Size)",
+            "position": 7,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-ed-1-song-anime-size"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "ミライノーツを奏でて｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818946564",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818946323",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-ed-1-song-single-full"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "ミライノーツを奏でて (Anime Size)｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818959014",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818959003",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-ed-1-song-anime-size"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 2,
+    "titleJa": "DESTINY",
+    "artistDisplayName": "TRIGGER",
+    "id": "idolish7-second-beat-ed-2",
+    "songId": "idolish7-second-beat-ed-2-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://idolish7.com/aninana/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/idolish7_second_beat",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://idolish7.com/news/2017/5843",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608",
+        "label": "しょぼいカレンダー｜第 2 期分話用曲及名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-35657/",
+        "label": "Lantis REGALITY 初回限定盤 LACA-35657｜曲 11、演唱與詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "Mau2 テーマ曲｜第 5 和 15 話的片尾用途，其他劇中曲另列",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://note.com/amane_i7love/n/nffd9624b1869",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://ameblo.jp/ikimonlife/entry-12632605054.html",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1155",
+        "label": "動畫官網｜2020-10-04 由第 3 話復播，TOKYO MX 23:00 與串流同步",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818820884",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818820909",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/news/2020/9356",
+        "label": "製作人公報｜TROYCA、共 15 話及第 3 話起秋季復播",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/news/2020/9103",
+        "label": "專案官網｜第 4 話播到 4 月 19 日，第 5 話起疫情延期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=951",
+        "label": "動畫官網｜第 1 話 2019-12-14 活動先映，2020-01-07 先行配信",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/products/?p=17331",
+        "label": "官方影碟 Vol. 1｜第 1 話活動先映為無字幕 LIVE 段版本",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/time",
+        "label": "しょぼいカレンダー｜逐話日期、片尾用曲與演出名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-35658/",
+        "label": "Lantis REGALITY 豪華盤 LACA-35658｜曲 11 DESTINY",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-15657/",
+        "label": "Lantis REGALITY 通常盤 LACA-15657｜曲 11 DESTINY",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818820909",
+        "label": "Apple Music｜日本｜DESTINY",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "credits": [
+      {
+        "name": "TRIGGER",
+        "role": "vocals"
+      },
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "草野将史",
+        "role": "composition"
+      },
+      {
+        "name": "草野将史",
+        "role": "arrangement"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-2-song-regality-original"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-35657"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818820909"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818820909"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://music.apple.com/hk/album/1818820884"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818820884"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9356",
+          "https://idolish7.com/news/2020/9103",
+          "https://idolish7.com/aninana/news/?p=951",
+          "https://idolish7.com/products/?p=17331",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://idolish7.lantis.jp/discography/laca-35658/",
+          "https://idolish7.lantis.jp/discography/laca-15657/",
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9356",
+          "https://idolish7.com/news/2020/9103",
+          "https://idolish7.com/aninana/news/?p=951",
+          "https://idolish7.com/products/?p=17331",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://idolish7.lantis.jp/discography/laca-35658/",
+          "https://idolish7.lantis.jp/discography/laca-15657/",
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9356",
+          "https://idolish7.com/news/2020/9103",
+          "https://idolish7.com/aninana/news/?p=951",
+          "https://idolish7.com/products/?p=17331",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://idolish7.lantis.jp/discography/laca-35658/",
+          "https://idolish7.lantis.jp/discography/laca-15657/",
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist",
+          "date",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-35657"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist",
+          "date",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35658/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-35658"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist",
+          "date",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-15657/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-15657"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-2-song-regality-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818820909"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1818820909"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "platform_availability",
+          "official_video"
+        ],
+        "note": "REGALITY 三版均為第一碟第 11 軌。原播片尾與專輯錄音的剪輯對應待核。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "usageLabel": "第 5 話「突然の訪問者」特別片尾。TOKYO MX 於 2020-10-18 23:00 首播。TRIGGER 為八乙女楽（羽多野渉）、九条天（斉藤壮馬）、十龍之介（佐藤拓也）。第 5 話受疫情延期，10 月復播先重播第 3、4 話。",
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-ed-2-song-regality-original",
+        "title": "DESTINY",
+        "kind": "vocal",
+        "format": "full",
+        "credits": [
+          {
+            "name": "草野将史",
+            "role": "arrangement"
+          }
+        ]
+      }
+    ],
+    "releaseDate": "2017-09-20",
+    "releases": [
+      {
+        "id": "laca-35657",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1155",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "TRIGGER",
+        "edition": "初回限定盤",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "DESTINY",
+            "position": 11,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-35657"
+      },
+      {
+        "id": "apple-hk-1818820884",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1179",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "TRIGGER",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "DESTINY",
+            "position": 11,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-ed-2-song-regality-original"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-35658",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1115",
-          "label": "權利方本曲最早已核商業發行",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "TRIGGER",
+        "edition": "豪華盤",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "DESTINY",
+            "position": 11,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-35658"
+      },
+      {
+        "id": "laca-15657",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "url": "https://music.apple.com/hk/album/1818946128",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "TRIGGER",
+        "edition": "日本CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "DESTINY",
+            "position": 11,
+            "disc": 1
+          }
+        ],
+        "catalogNumber": "LACA-15657"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "DESTINY｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818820909",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818820884",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-ed-2-song-regality-original"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818820909",
+        "platform": "Apple Music",
+        "label": "日本｜DESTINY",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-ed-2-song-regality-original"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 3,
+    "titleJa": "It's ALL-for you-",
+    "artistDisplayName": "Re:vale",
+    "id": "idolish7-second-beat-ed-3",
+    "songId": "idolish7-second-beat-ed-3-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://idolish7.com/aninana/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/idolish7_second_beat",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1401",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9784/",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1179",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1155",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818959003",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818959094",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "name": "Re:vale",
+        "role": "vocals"
+      },
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "山本玲史",
+        "role": "composition"
+      },
+      {
+        "name": "陶山 隼",
+        "role": "arrangement"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-ed-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-3-song-soundtrack-version"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-3-song"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818959094"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818959094"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://music.apple.com/hk/album/1818959003"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818959003"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "第10話片尾，正式原聲帶以Re:vale署名。若原播掛字或權利方確認個別演唱，補錄音層級名單。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第10話特別片尾（2020/11/22原TV）",
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-ed-3-song-soundtrack-version",
+        "title": "It's ALL-for you-",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releaseDate": "2021-01-13",
+    "releases": [
+      {
+        "id": "laca-9784-5",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "url": "https://music.apple.com/hk/song/1818946129",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "Re:vale",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "It's ALL-for you-",
+            "position": 8,
+            "disc": 2
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9784～5"
+      },
+      {
+        "id": "apple-hk-1818959003",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "url": "https://music.apple.com/hk/album/1818959003",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
+        "artistDisplayName": "加藤達也",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "It's ALL-for you-",
+            "position": 8,
+            "disc": 2,
+            "recordingId": "idolish7-second-beat-ed-3-song-soundtrack-version"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "It's ALL-for you-｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818959094",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818959003",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-ed-3-song-soundtrack-version"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 7,
+    "titleJa": "Last Dimension",
+    "artistDisplayName": "TRIGGER",
+    "id": "idolish7-second-beat-ed-4",
+    "songId": "idolish7-second-beat-ed-4-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://idolish7.com/aninana/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/idolish7_second_beat",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1432",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608",
+        "label": "しょぼいカレンダー｜第 2 期分話用曲及名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/products/?p=17413",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1155",
+        "label": "動畫官網｜2020-10-04 由第 3 話復播，TOKYO MX 23:00 與串流同步",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-35657/",
+        "label": "Lantis REGALITY 初回限定盤 LACA-35657｜曲 11、演唱與詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1179",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818820884",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818820896",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818959003",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818959095",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/time",
+        "label": "しょぼいカレンダー｜逐話日期、片尾用曲與演出名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-35658/",
+        "label": "Lantis REGALITY 豪華盤 LACA-35658｜曲 11 DESTINY",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-15657/",
+        "label": "Lantis REGALITY 通常盤 LACA-15657｜曲 11 DESTINY",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1401",
+        "label": "動畫官網｜第 12 話插曲與原聲帶第二碟第 9 軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9784/",
+        "label": "Lantis BEYOND THE SHiNE｜LACA-9784～9785 碟 1 曲 3 Anime Size、曲 7 Anime Size",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818959095",
+        "label": "Apple Music｜日本｜Last Dimension (Symphonic Edition)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818820896",
+        "label": "Apple Music｜日本｜Last Dimension～引き金をひくのは誰だ～",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "credits": [
+      {
+        "name": "TRIGGER",
+        "role": "vocals"
+      },
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "Shinnosuke",
+        "role": "composition"
+      },
+      {
+        "name": "加藤達也",
+        "role": "arrangement"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-4-song-regality-original"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-35657"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818820896"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818820896"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://music.apple.com/hk/album/1818820884"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818820884"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-ed-4-song-tv-symphonic"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818959095"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818959095"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://music.apple.com/hk/album/1818959003"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818959003"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://cal.syoboi.jp/tid/5608",
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://idolish7.lantis.jp/discography/laca-35658/",
+          "https://idolish7.lantis.jp/discography/laca-15657/",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://idolish7.com/aninana/news/?p=1401",
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-4-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://cal.syoboi.jp/tid/5608",
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://idolish7.lantis.jp/discography/laca-35658/",
+          "https://idolish7.lantis.jp/discography/laca-15657/",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://idolish7.com/aninana/news/?p=1401",
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-4"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://cal.syoboi.jp/tid/5608",
+          "https://idolish7.lantis.jp/discography/laca-35657/",
+          "https://idolish7.lantis.jp/discography/laca-35658/",
+          "https://idolish7.lantis.jp/discography/laca-15657/",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://idolish7.com/aninana/news/?p=1401",
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818959095"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1818959095"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401",
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401",
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-4-song-tv-symphonic"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist",
+          "date",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-35657"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist",
+          "date",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35658/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-35658"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist",
+          "date",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-15657/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-15657"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35657/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-4-song-regality-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818820896"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1818820896"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability",
+          "official_video"
+        ],
+        "note": "Symphonic Edition 收於第二期原聲帶第二碟第 9 軌，編曲加藤達也。《REGALITY》三版第 3 軌另為原版，待核原播剪輯。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "usageLabel": "第 12 話（2020-12-06）插曲，使用 Symphonic Edition。",
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-ed-4-song-regality-original",
+        "title": "Last Dimension～引き金をひくのは誰だ～",
+        "kind": "vocal",
+        "format": "full",
+        "credits": [
+          {
+            "name": "Shinnosuke",
+            "role": "arrangement"
+          }
+        ]
+      },
+      {
+        "id": "idolish7-second-beat-ed-4-song-tv-symphonic",
+        "title": "Last Dimension (Symphonic Edition)",
+        "kind": "vocal",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "加藤達也",
+            "role": "arrangement"
+          }
+        ]
+      }
+    ],
+    "releaseDate": "2017-09-20",
+    "releases": [
+      {
+        "id": "laca-35657",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "url": "https://music.apple.com/hk/song/1818959009",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "name": "IDOLiSH7",
-          "role": "vocals"
+        "artistDisplayName": "TRIGGER",
+        "edition": "初回限定盤",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Last Dimension～引き金をひくのは誰だ～",
+            "position": 3,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-35657"
+      },
+      {
+        "id": "apple-hk-1818820884",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
+        "artistDisplayName": "TRIGGER",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Last Dimension～引き金をひくのは誰だ～",
+            "position": 3,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-ed-4-song-regality-original"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-9784-5",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "name": "kz",
-          "role": "composition"
+        "artistDisplayName": "TRIGGER",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Last Dimension (Symphonic Edition)",
+            "position": 9,
+            "disc": 2
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9784～5"
+      },
+      {
+        "id": "apple-hk-1818959003",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "name": "kz",
-          "role": "arrangement"
+        "artistDisplayName": "加藤達也",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Last Dimension (Symphonic Edition)",
+            "position": 9,
+            "disc": 2,
+            "recordingId": "idolish7-second-beat-ed-4-song-tv-symphonic"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-35658",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "name": "真部 裕",
-          "role": "arrangement"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
+        "artistDisplayName": "TRIGGER",
+        "edition": "豪華盤",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Last Dimension～引き金をひくのは誰だ～",
+            "position": 3,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-35658"
+      },
+      {
+        "id": "laca-15657",
+        "title": "REGALITY",
+        "type": "album",
+        "date": {
+          "value": "2017-09-20",
+          "precision": "day"
         },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
+        "artistDisplayName": "TRIGGER",
+        "edition": "日本CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Last Dimension～引き金をひくのは誰だ～",
+            "position": 3,
+            "disc": 1
+          }
+        ],
+        "catalogNumber": "LACA-15657"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Last Dimension～引き金をひくのは誰だ～｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818820896",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818820884",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-ed-4-song-regality-original"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "Last Dimension (Symphonic Edition)｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818959095",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818959003",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-ed-4-song-tv-symphonic"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818959095",
+        "platform": "Apple Music",
+        "label": "日本｜Last Dimension (Symphonic Edition)",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-ed-4-song-tv-symphonic"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818820896",
+        "platform": "Apple Music",
+        "label": "日本｜Last Dimension～引き金をひくのは誰だ～",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-ed-4-song-regality-original"
+      }
+    ]
+  },
+  {
+    "id": "idolish7-second-beat-in-1",
+    "type": "IN",
+    "sequence": 1,
+    "titleJa": "激情",
+    "artistDisplayName": "TRIGGER & IDOLiSH7",
+    "credits": [
+      {
+        "name": "水野良樹",
+        "role": "lyrics"
+      },
+      {
+        "name": "水野良樹",
+        "role": "composition"
+      },
+      {
+        "name": "鈴木Daichi秀行",
+        "role": "arrangement"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "激情｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818959102",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818959003",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-in-1-song-soundtrack-version"
+      }
+    ],
+    "songId": "idolish7-second-beat-in-1-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1401",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9784/",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1179",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1155",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818959003",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818959102",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-in-1-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-in-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-in-1"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9784/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-in-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-in-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/IDOLiSH7"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "idolish7-second-beat-in-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://cal.syoboi.jp/tid/5608/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-1-song-soundtrack-version"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-1-song"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818959102"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818959102"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://music.apple.com/hk/album/1818959003"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818959003"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "已核日本原期使用位置及正式發行；原播使用音軌與商業版本的精確對應待驗。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第15話劇中演唱（2020/12/27原TV）",
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-in-1-song-soundtrack-version",
+        "title": "激情",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releaseDate": "2021-01-13",
+    "releases": [
+      {
+        "id": "laca-9784-5",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1"
+        "artistDisplayName": "TRIGGER & IDOLiSH7",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "激情",
+            "position": 16,
+            "disc": 2
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9784～5"
+      },
+      {
+        "id": "apple-hk-1818959003",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
         },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1"
+        "artistDisplayName": "加藤達也",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "激情",
+            "position": 16,
+            "disc": 2,
+            "recordingId": "idolish7-second-beat-in-1-song-soundtrack-version"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 5,
+    "id": "idolish7-second-beat-ed-5",
+    "titleJa": "DiSCOVER THE FUTURE",
+    "artistDisplayName": "IDOLiSH7",
+    "songId": "idolish7-second-beat-op-1-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://idolish7.com/aninana/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/idolish7_second_beat",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1401",
+        "label": "動畫官網｜第 12 話插曲與原聲帶第二碟第 9 軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9784/",
+        "label": "Lantis BEYOND THE SHiNE｜LACA-9784～9785 碟 1 曲 3 Anime Size、曲 7 Anime Size",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608",
+        "label": "しょぼいカレンダー｜第 2 期分話用曲及名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/news/2020/9220",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "Mau2 テーマ曲｜第 5 和 15 話的片尾用途，其他劇中曲另列",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1155",
+        "label": "動畫官網｜2020-10-04 由第 3 話復播，TOKYO MX 23:00 與串流同步",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1179",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1115",
+        "label": "權利方本曲最早已核商業發行",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818946128",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818946129",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818959003",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818959009",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/news/2020/9356",
+        "label": "製作人公報｜TROYCA、共 15 話及第 3 話起秋季復播",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/news/2020/9103",
+        "label": "專案官網｜第 4 話播到 4 月 19 日，第 5 話起疫情延期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5608/time",
+        "label": "しょぼいカレンダー｜逐話日期、片尾用曲與演出名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1476",
+        "label": "動畫官網 Vol. 7｜第 15 話標題、收錄及 TROYCA 影碟資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://animeanime.jp/article/2020/12/27/58522.html",
+        "label": "アニメ！アニメ！｜2020-12-27 第 15 話末話原播",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/lacm-14997/",
+        "label": "Lantis LACM-14997｜正曲 T1、off vocal T3、作詞／作編曲／弦編曲",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-35922/",
+        "label": "Lantis Opus 初回限定盤 A LACA-35922｜2022-01-12 碟 1 曲 15",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818946129",
+        "label": "Apple Music｜日本｜DiSCOVER THE FUTURE",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818946131",
+        "label": "Apple Music｜香港｜DiSCOVER THE FUTURE (Off Vocal)",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818946131",
+        "label": "Apple Music｜日本｜DiSCOVER THE FUTURE (Off Vocal)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818790705",
+        "label": "Apple Music｜香港｜DiSCOVER THE FUTURE",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818790705",
+        "label": "Apple Music｜日本｜DiSCOVER THE FUTURE",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818959009",
+        "label": "Apple Music｜日本｜DiSCOVER THE FUTURE (Anime Size)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "DiSCOVER THE FUTURE｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818946129",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818946128",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "DiSCOVER THE FUTURE (Anime Size)｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818959009",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818959003",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-op-1-song-anime-size"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818946129",
+        "platform": "Apple Music",
+        "label": "日本｜DiSCOVER THE FUTURE",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818946131",
+        "platform": "Apple Music",
+        "label": "香港｜DiSCOVER THE FUTURE (Off Vocal)",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-op-1-song-off"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818946131",
+        "platform": "Apple Music",
+        "label": "日本｜DiSCOVER THE FUTURE (Off Vocal)",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-op-1-song-off"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818790705",
+        "platform": "Apple Music",
+        "label": "香港｜DiSCOVER THE FUTURE",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818790705",
+        "platform": "Apple Music",
+        "label": "日本｜DiSCOVER THE FUTURE",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818959009",
+        "platform": "Apple Music",
+        "label": "日本｜DiSCOVER THE FUTURE (Anime Size)",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "idolish7-second-beat-op-1-song-anime-size"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-op-1-song-anime-size"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "lacm-14997"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818946129"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818946129"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9220",
+          "https://music.apple.com/hk/album/1818946128"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818946128"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818959009"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818959009"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179",
+          "https://music.apple.com/hk/album/1818959003"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818959003"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9356",
+          "https://idolish7.com/news/2020/9103",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://idolish7.com/aninana/discography/?p=1476",
+          "https://animeanime.jp/article/2020/12/27/58522.html",
+          "https://idolish7.lantis.jp/discography/lacm-14997/",
+          "https://idolish7.lantis.jp/discography/laca-9784/",
+          "https://idolish7.lantis.jp/discography/laca-35922/",
+          "https://cal.syoboi.jp/tid/5608",
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9356",
+          "https://idolish7.com/news/2020/9103",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://idolish7.com/aninana/discography/?p=1476",
+          "https://animeanime.jp/article/2020/12/27/58522.html",
+          "https://idolish7.lantis.jp/discography/lacm-14997/",
+          "https://idolish7.lantis.jp/discography/laca-9784/",
+          "https://idolish7.lantis.jp/discography/laca-35922/",
+          "https://cal.syoboi.jp/tid/5608",
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-ed-5"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/news/2020/9356",
+          "https://idolish7.com/news/2020/9103",
+          "https://idolish7.com/aninana/news/?p=1155",
+          "https://cal.syoboi.jp/tid/5608/time",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://idolish7.com/aninana/discography/?p=1476",
+          "https://animeanime.jp/article/2020/12/27/58522.html",
+          "https://idolish7.lantis.jp/discography/lacm-14997/",
+          "https://idolish7.lantis.jp/discography/laca-9784/",
+          "https://idolish7.lantis.jp/discography/laca-35922/",
+          "https://cal.syoboi.jp/tid/5608",
+          "https://idolish7.com/aninana/news/?p=1401"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/lacm-14997/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818946129"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1818946129"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/lacm-14997/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "idolish7-second-beat-op-1-song-off"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818946131"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1818946131"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818946131"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1818946131"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/lacm-14997/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "lacm-14997"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35922/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "laca-35922"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818790705"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1818790705"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818790705"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1818790705"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818959009"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1818959009"
+      }
+    ],
+    "sourceMode": "explicit",
+    "credits": [
+      {
+        "name": "IDOLiSH7",
+        "role": "vocals"
+      },
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "kz",
+        "role": "composition"
+      },
+      {
+        "name": "kz",
+        "role": "arrangement"
+      },
+      {
+        "name": "真部 裕",
+        "role": "arrangement"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-op-1-song-single-full",
+        "title": "DiSCOVER THE FUTURE",
+        "kind": "vocal",
+        "format": "full"
+      },
+      {
+        "id": "idolish7-second-beat-op-1-song-anime-size",
+        "title": "DiSCOVER THE FUTURE (Anime Size)",
+        "kind": "vocal",
+        "format": "tv"
+      },
+      {
+        "id": "idolish7-second-beat-op-1-song-off",
+        "title": "DiSCOVER THE FUTURE (Off Vocal)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "lacm-14997",
+        "title": "DiSCOVER THE FUTURE",
+        "type": "single",
+        "date": {
+          "value": "2020-08-26",
+          "precision": "day"
         },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://idolish7.com/aninana/news/?p=1155",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song-single-full"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song-anime-size"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1115"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "lacm-14997"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818946129"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818946129"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://music.apple.com/hk/album/1818946128"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818946128"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9784-5"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818959009"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818959009"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://music.apple.com/hk/album/1818959003"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818959003"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "已核日本原期使用位置及正式發行；原播使用音軌與商業版本的精確對應待驗。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第2–10、12–13話片頭；第15話改作片尾",
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-op-1-song-single-full",
-          "title": "DiSCOVER THE FUTURE",
-          "kind": "vocal",
-          "format": "full"
-        },
-        {
-          "id": "idolish7-second-beat-op-1-song-anime-size",
-          "title": "DiSCOVER THE FUTURE (Anime Size)",
-          "kind": "vocal",
-          "format": "tv"
-        }
-      ],
-      "releaseDate": "2020-05-27",
-      "releases": [
-        {
-          "id": "lacm-14997",
-          "title": "DiSCOVER THE FUTURE",
-          "type": "single",
-          "date": {
-            "value": "2020-08-26",
-            "precision": "day"
+        "artistDisplayName": "IDOLiSH7",
+        "edition": "CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE",
+            "position": 1,
+            "disc": 1
           },
-          "artistDisplayName": "IDOLiSH7",
-          "edition": "CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE",
-              "position": 1,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACM-14997"
-        },
-        {
-          "id": "apple-hk-1818946128",
-          "title": "DiSCOVER THE FUTURE",
-          "type": "single",
-          "date": {
-            "value": "2020-08-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "IDOLiSH7",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-op-1-song-single-full"
-            }
-          ],
-          "label": "Lantis"
-        },
-        {
-          "id": "laca-9784-5",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "IDOLiSH7",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE (Anime Size)",
-              "position": 3,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9784～5"
-        },
-        {
-          "id": "apple-hk-1818959003",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "加藤達也",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE (Anime Size)",
-              "position": 3,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-op-1-song-anime-size"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "DiSCOVER THE FUTURE｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818946129",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818946128",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-op-1-song-single-full"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "DiSCOVER THE FUTURE (Anime Size)｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818959009",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818959003",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-op-1-song-anime-size"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 1,
-      "titleJa": "ミライノーツを奏でて",
-      "artistDisplayName": "Re:vale",
-      "id": "idolish7-second-beat-ed-1",
-      "songId": "idolish7-second-beat-ed-1-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-spring",
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://idolish7.com/aninana/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/idolish7_second_beat",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1401",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9784/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.com/news/2020/9220",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1155",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1179",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1115",
-          "label": "權利方本曲最早已核商業發行",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818946323",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818946564",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818959003",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818959014",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "name": "Re:vale",
-          "role": "vocals"
-        },
-        {
-          "name": "真崎エリカ",
-          "role": "lyrics"
-        },
-        {
-          "name": "山本玲史",
-          "role": "composition"
-        },
-        {
-          "name": "川崎智哉",
-          "role": "arrangement"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://idolish7.com/aninana/news/?p=1155",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-1-song-single-full"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-1-song-anime-size"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1115"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-1-song"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "lacm-14998"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818946564"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818946564"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://music.apple.com/hk/album/1818946323"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818946323"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9784-5"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818959014"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818959014"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://music.apple.com/hk/album/1818959003"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818959003"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "已核日本原期使用位置及正式發行；原播使用音軌與商業版本的精確對應待驗。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第2–4、6–9、11、13–14話片尾",
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-ed-1-song-single-full",
-          "title": "ミライノーツを奏でて",
-          "kind": "vocal",
-          "format": "full"
-        },
-        {
-          "id": "idolish7-second-beat-ed-1-song-anime-size",
-          "title": "ミライノーツを奏でて (Anime Size)",
-          "kind": "vocal",
-          "format": "tv"
-        }
-      ],
-      "releaseDate": "2020-06-03",
-      "releases": [
-        {
-          "id": "lacm-14998",
-          "title": "ミライノーツを奏でて",
-          "type": "single",
-          "date": {
-            "value": "2020-08-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ミライノーツを奏でて",
-              "position": 1,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACM-14998"
-        },
-        {
-          "id": "apple-hk-1818946323",
-          "title": "ミライノーツを奏でて",
-          "type": "single",
-          "date": {
-            "value": "2020-08-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "ミライノーツを奏でて",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-ed-1-song-single-full"
-            }
-          ],
-          "label": "Lantis"
-        },
-        {
-          "id": "laca-9784-5",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ミライノーツを奏でて (Anime Size)",
-              "position": 7,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9784～5"
-        },
-        {
-          "id": "apple-hk-1818959003",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "加藤達也",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "ミライノーツを奏でて (Anime Size)",
-              "position": 7,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-ed-1-song-anime-size"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "ミライノーツを奏でて｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818946564",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818946323",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-ed-1-song-single-full"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "ミライノーツを奏でて (Anime Size)｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818959014",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818959003",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-ed-1-song-anime-size"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 2,
-      "titleJa": "DESTINY",
-      "artistDisplayName": "TRIGGER",
-      "id": "idolish7-second-beat-ed-2",
-      "songId": "idolish7-second-beat-ed-2-song",
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://idolish7.com/aninana/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/idolish7_second_beat",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://idolish7.com/news/2017/5843",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-35657/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://note.com/amane_i7love/n/nffd9624b1869",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://ameblo.jp/ikimonlife/entry-12632605054.html",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1155",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818820884",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818820909",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "name": "TRIGGER",
-          "role": "vocals"
-        },
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "草野将史",
-          "role": "composition"
-        },
-        {
-          "name": "草野将史",
-          "role": "arrangement"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2017/5843"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-2-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-2-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-2-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2017/5843"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle",
-            "https://note.com/amane_i7love/n/nffd9624b1869",
-            "https://ameblo.jp/ikimonlife/entry-12632605054.html"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-2-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-2-song-regality-original"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-2-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-35657"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818820909"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818820909"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/",
-            "https://music.apple.com/hk/album/1818820884"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818820884"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "第5話原播位置有獨立逐話曲表及同期回顧，REGALITY確認歌手及正式曲名。原播掛字與剪輯待核。",
-          "resumeWhen": "待原播第5話片尾掛字或製作方逐話音樂說明。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第5話特別片尾（2020/10/18原TV）",
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-ed-2-song-regality-original",
-          "title": "DESTINY",
-          "kind": "vocal",
-          "format": "full",
-          "credits": [
-            {
-              "name": "草野将史",
-              "role": "arrangement"
-            }
-          ]
-        }
-      ],
-      "releaseDate": "2017-09-20",
-      "releases": [
-        {
-          "id": "laca-35657",
-          "title": "REGALITY",
-          "type": "album",
-          "date": {
-            "value": "2017-09-20",
-            "precision": "day"
-          },
-          "artistDisplayName": "TRIGGER",
-          "edition": "豪華盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "DESTINY",
-              "position": 11,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-35657"
-        },
-        {
-          "id": "apple-hk-1818820884",
-          "title": "REGALITY",
-          "type": "album",
-          "date": {
-            "value": "2017-09-20",
-            "precision": "day"
-          },
-          "artistDisplayName": "TRIGGER",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "DESTINY",
-              "position": 11,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-ed-2-song-regality-original"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "DESTINY｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818820909",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818820884",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-ed-2-song-regality-original"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 3,
-      "titleJa": "It's ALL-for you-",
-      "artistDisplayName": "Re:vale",
-      "id": "idolish7-second-beat-ed-3",
-      "songId": "idolish7-second-beat-ed-3-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://idolish7.com/aninana/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/idolish7_second_beat",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1401",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9784/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1179",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1155",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818959003",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818959094",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "name": "Re:vale",
-          "role": "vocals"
-        },
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "山本玲史",
-          "role": "composition"
-        },
-        {
-          "name": "陶山 隼",
-          "role": "arrangement"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-3"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://idolish7.com/aninana/news/?p=1155",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-3"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-3-song-soundtrack-version"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-3-song"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9784-5"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818959094"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818959094"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://music.apple.com/hk/album/1818959003"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818959003"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "第10話片尾，正式原聲帶以Re:vale署名。若原播掛字或權利方確認個別演唱，補錄音層級名單。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第10話特別片尾（2020/11/22原TV）",
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-ed-3-song-soundtrack-version",
-          "title": "It's ALL-for you-",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releaseDate": "2021-01-13",
-      "releases": [
-        {
-          "id": "laca-9784-5",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "It's ALL-for you-",
-              "position": 8,
-              "disc": 2
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9784～5"
-        },
-        {
-          "id": "apple-hk-1818959003",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "加藤達也",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "It's ALL-for you-",
-              "position": 8,
-              "disc": 2,
-              "recordingId": "idolish7-second-beat-ed-3-song-soundtrack-version"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "It's ALL-for you-｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818959094",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818959003",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-ed-3-song-soundtrack-version"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 4,
-      "titleJa": "Last Dimension",
-      "artistDisplayName": "TRIGGER",
-      "id": "idolish7-second-beat-ed-4",
-      "songId": "idolish7-second-beat-ed-4-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://idolish7.com/aninana/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/idolish7_second_beat",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1432",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.com/products/?p=17413",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1155",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-35657/",
-          "label": "權利方曲目與發行音源說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1179",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818820884",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818820896",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818959003",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818959095",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "name": "TRIGGER",
-          "role": "vocals"
-        },
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "Shinnosuke",
-          "role": "composition"
-        },
-        {
-          "name": "加藤達也",
-          "role": "arrangement"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1432"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-4-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-ed-4-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=17413",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-4-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=17413",
-            "https://idolish7.com/aninana/news/?p=1155",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-4"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-4-song-regality-original"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-4-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/",
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-35657"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818820896"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818820896"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-35657/",
-            "https://music.apple.com/hk/album/1818820884"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818820884"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-ed-4-song-tv-symphonic"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9784-5"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818959095"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818959095"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://music.apple.com/hk/album/1818959003"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818959003"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "第12話無字幕片尾列在Blu-ray第6卷；原聲帶列Symphonic Edition並標「挿入歌」，目前只登記已證實的片尾用途。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第12話特別片尾｜Symphonic Edition（2020/12/6原TV）",
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-ed-4-song-regality-original",
-          "title": "Last Dimension～引き金をひくのは誰だ～",
-          "kind": "vocal",
-          "format": "full",
-          "credits": [
-            {
-              "name": "Shinnosuke",
-              "role": "arrangement"
-            }
-          ]
-        },
-        {
-          "id": "idolish7-second-beat-ed-4-song-tv-symphonic",
-          "title": "Last Dimension (Symphonic Edition)",
-          "kind": "vocal",
-          "format": "unknown",
-          "credits": [
-            {
-              "name": "加藤達也",
-              "role": "arrangement"
-            }
-          ]
-        }
-      ],
-      "releaseDate": "2017-09-20",
-      "releases": [
-        {
-          "id": "laca-35657",
-          "title": "REGALITY",
-          "type": "album",
-          "date": {
-            "value": "2017-09-20",
-            "precision": "day"
-          },
-          "artistDisplayName": "TRIGGER",
-          "edition": "豪華盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "Last Dimension～引き金をひくのは誰だ～",
-              "position": 3,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-35657"
-        },
-        {
-          "id": "apple-hk-1818820884",
-          "title": "REGALITY",
-          "type": "album",
-          "date": {
-            "value": "2017-09-20",
-            "precision": "day"
-          },
-          "artistDisplayName": "TRIGGER",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Last Dimension～引き金をひくのは誰だ～",
-              "position": 3,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-ed-4-song-regality-original"
-            }
-          ],
-          "label": "Lantis"
-        },
-        {
-          "id": "laca-9784-5",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "TRIGGER",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "Last Dimension (Symphonic Edition)",
-              "position": 9,
-              "disc": 2
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9784～5"
-        },
-        {
-          "id": "apple-hk-1818959003",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "加藤達也",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Last Dimension (Symphonic Edition)",
-              "position": 9,
-              "disc": 2,
-              "recordingId": "idolish7-second-beat-ed-4-song-tv-symphonic"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Last Dimension～引き金をひくのは誰だ～｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818820896",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818820884",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-ed-4-song-regality-original"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "Last Dimension (Symphonic Edition)｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818959095",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818959003",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-ed-4-song-tv-symphonic"
-        }
-      ]
-    },
-    {
-      "id": "idolish7-second-beat-in-1",
-      "type": "IN",
-      "sequence": 1,
-      "titleJa": "激情",
-      "artistDisplayName": "TRIGGER & IDOLiSH7",
-      "credits": [
-        {
-          "name": "水野良樹",
-          "role": "lyrics"
-        },
-        {
-          "name": "水野良樹",
-          "role": "composition"
-        },
-        {
-          "name": "鈴木Daichi秀行",
-          "role": "arrangement"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "激情｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818959102",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818959003",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-in-1-song-soundtrack-version"
-        }
-      ],
-      "songId": "idolish7-second-beat-in-1-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1401",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9784/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1179",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1155",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818959003",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818959102",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-in-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-in-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-in-1"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-in-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-in-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-in-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://idolish7.com/aninana/news/?p=1155",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-1-song-soundtrack-version"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-1-song"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9784-5"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818959102"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818959102"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://music.apple.com/hk/album/1818959003"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818959003"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "已核日本原期使用位置及正式發行；原播使用音軌與商業版本的精確對應待驗。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第15話劇中演唱（2020/12/27原TV）",
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-in-1-song-soundtrack-version",
-          "title": "激情",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releaseDate": "2021-01-13",
-      "releases": [
-        {
-          "id": "laca-9784-5",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "TRIGGER & IDOLiSH7",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "激情",
-              "position": 16,
-              "disc": 2
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9784～5"
-        },
-        {
-          "id": "apple-hk-1818959003",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "加藤達也",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "激情",
-              "position": 16,
-              "disc": 2,
-              "recordingId": "idolish7-second-beat-in-1-song-soundtrack-version"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 5,
-      "id": "idolish7-second-beat-ed-5",
-      "titleJa": "DiSCOVER THE FUTURE",
-      "artistDisplayName": "IDOLiSH7",
-      "songId": "idolish7-second-beat-op-1-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://idolish7.com/aninana/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/idolish7_second_beat",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1401",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9784/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/IDOLiSH7",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://idolish7.com/news/2020/9220",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5608/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1155",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1179",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1115",
-          "label": "權利方本曲最早已核商業發行",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818946128",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818946129",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818959003",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818959009",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "DiSCOVER THE FUTURE｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818946129",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818946128",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-op-1-song-single-full"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "DiSCOVER THE FUTURE (Anime Size)｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818959009",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818959003",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-op-1-song-anime-size"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9784/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/IDOLiSH7"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5608"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1401"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song-single-full"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song-anime-size"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/news/?p=1115"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "lacm-14997"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818946129"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818946129"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://music.apple.com/hk/album/1818946128"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818946128"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9784-5"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818959009"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818959009"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179",
-            "https://music.apple.com/hk/album/1818959003"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818959003"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/news/2020/9220",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://cal.syoboi.jp/tid/5608/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-op-1-song"
-        }
-      ],
-      "sourceMode": "explicit",
-      "credits": [
-        {
-          "name": "IDOLiSH7",
-          "role": "vocals"
-        },
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "kz",
-          "role": "composition"
-        },
-        {
-          "name": "kz",
-          "role": "arrangement"
-        },
-        {
-          "name": "真部 裕",
-          "role": "arrangement"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-op-1-song-single-full",
-          "title": "DiSCOVER THE FUTURE",
-          "kind": "vocal",
-          "format": "full"
-        },
-        {
-          "id": "idolish7-second-beat-op-1-song-anime-size",
-          "title": "DiSCOVER THE FUTURE (Anime Size)",
-          "kind": "vocal",
-          "format": "tv"
-        }
-      ],
-      "releases": [
-        {
-          "id": "lacm-14997",
-          "title": "DiSCOVER THE FUTURE",
-          "type": "single",
-          "date": {
-            "value": "2020-08-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "IDOLiSH7",
-          "edition": "CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE",
-              "position": 1,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACM-14997"
-        },
-        {
-          "id": "apple-hk-1818946128",
-          "title": "DiSCOVER THE FUTURE",
-          "type": "single",
-          "date": {
-            "value": "2020-08-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "IDOLiSH7",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-op-1-song-single-full"
-            }
-          ],
-          "label": "Lantis"
-        },
-        {
-          "id": "laca-9784-5",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "IDOLiSH7",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE (Anime Size)",
-              "position": 3,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9784～5"
-        },
-        {
-          "id": "apple-hk-1818959003",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "加藤達也",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "DiSCOVER THE FUTURE (Anime Size)",
-              "position": 3,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-op-1-song-anime-size"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "releaseDate": "2020-05-27",
-      "seasonIds": [],
-      "usageLabel": "第15話特別片尾（2020/12/27原TV）",
-      "lastVerifiedAt": "2026-11-15",
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "原片頭歌曲用於終回片尾；已確認原單曲及原聲帶Anime Size，終回剪輯待核。",
-          "resumeWhen": "待原播第15話片尾掛字或官方分集公告明示片尾使用。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    },
-    {
-      "type": "IN",
-      "sequence": 2,
-      "id": "idolish7-second-beat-in-2",
-      "titleJa": "SILVER SKY",
-      "artistDisplayName": "Re:vale",
-      "songId": "idolish7-second-beat-silver-sky-song",
-      "sources": [
-        {
-          "url": "https://idolish7.com/products/?p=13081",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://utaten.com/specialArticle/index/4975",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=_CvDxDyZkpk",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818828311",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818828312",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/news/?p=1125",
-          "label": "Blu-ray第1話先行活動無字幕演唱版本說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "SILVER SKY｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818828312",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818828311",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-silver-sky-song-original-single-full"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081",
-            "https://utaten.com/specialArticle/index/4975",
-            "https://www.mau2.com/anime/idolishsevensecondbeat"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-silver-sky-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=_CvDxDyZkpk",
-            "https://idolish7.com/products/?p=13081",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://utaten.com/specialArticle/index/4975"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-silver-sky-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-silver-sky-song-original-single-full"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "lacm-14494"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818828312"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818828312"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081",
-            "https://music.apple.com/hk/album/1818828311"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818828311"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-spring",
-        "2020-fall"
-      ],
-      "usageLabel": "第1、10話插曲｜第10話回憶場景",
-      "lastVerifiedAt": "2026-11-15",
-      "releaseDate": "2016-06-22",
-      "credits": [
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "網本ナオノブ",
-          "role": "composition"
-        },
-        {
-          "name": "網本ナオノブ",
-          "role": "arrangement"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-silver-sky-song-original-single-full",
-          "title": "SILVER SKY",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "lacm-14494",
-          "title": "SILVER SKY",
-          "type": "single",
-          "date": {
-            "value": "2016-06-22",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "SILVER SKY",
-              "position": 1,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACM-14494"
-        },
-        {
-          "id": "apple-hk-1818828311",
-          "title": "SILVER SKY",
-          "type": "single",
-          "date": {
-            "value": "2016-06-22",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "SILVER SKY",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-silver-sky-song-original-single-full"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "第1話有先行活動無字幕演唱影像；第10話演唱名義與重用的精確錄音仍待辨識。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    },
-    {
-      "type": "IN",
-      "sequence": 3,
-      "id": "idolish7-second-beat-in-3",
-      "titleJa": "フレフレ！青春賛歌",
-      "artistDisplayName": "和泉一織（増田俊樹）、七瀬陸（小野賢章）、九条天（斉藤壮馬）",
-      "songId": "idolish7-second-beat-furefure-song",
-      "sources": [
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9647/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://note.com/amane_i7love/n/nffd9624b1869",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818802672",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818802846",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "フレフレ！青春賛歌｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818802846",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818802672",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-furefure-song-collection-full"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-furefure-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-3"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-furefure-song-collection-full"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9647-8"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818802846"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818802846"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://music.apple.com/hk/album/1818802672"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818802672"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "usageLabel": "第15話劇中演唱｜Shuffle Unit",
-      "lastVerifiedAt": "2026-11-15",
-      "credits": [
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "山田竜平",
-          "role": "composition"
-        },
-        {
-          "name": "山田竜平",
-          "role": "arrangement"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-furefure-song-collection-full",
-          "title": "フレフレ！青春賛歌",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "laca-9647-8",
-          "title": "アイドリッシュセブン Collection Album vol.1",
-          "type": "compilation",
-          "date": {
-            "value": "2018-09-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "和泉一織（増田俊樹）、七瀬陸（小野賢章）、九条天（斉藤壮馬）",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "フレフレ！青春賛歌",
-              "position": 3,
-              "disc": 2
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9647～8"
-        },
-        {
-          "id": "apple-hk-1818802672",
-          "title": "アイドリッシュセブン Collection Album vol.1",
-          "type": "compilation",
-          "date": {
-            "value": "2018-09-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "和泉一織（増田俊樹）、七瀬陸（小野賢章）、九条天（斉藤壮馬）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "フレフレ！青春賛歌",
-              "position": 3,
-              "disc": 2,
-              "recordingId": "idolish7-second-beat-furefure-song-collection-full"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "權利方確認三組演出與原作發行；動畫劇中演唱和一般原作錄音的精確配對仍待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    },
-    {
-      "type": "IN",
-      "sequence": 4,
-      "id": "idolish7-second-beat-in-4",
-      "titleJa": "男子タルモノ！〜MATSURI〜",
-      "artistDisplayName": "二階堂大和（白井悠介）、和泉三月（代永翼）、六弥ナギ（江口拓也）、八乙女楽（羽多野渉）",
-      "songId": "idolish7-second-beat-matsuri-song",
-      "sources": [
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9647/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://note.com/amane_i7love/n/nffd9624b1869",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818802672",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818802848",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "男子タルモノ！〜MATSURI〜｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818802848",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818802672",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-matsuri-song-collection-full"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-matsuri-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-4"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-matsuri-song-collection-full"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9647-8"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818802848"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818802848"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://music.apple.com/hk/album/1818802672"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818802672"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "usageLabel": "第15話劇中演唱｜Shuffle Unit",
-      "lastVerifiedAt": "2026-11-15",
-      "credits": [
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "木下智哉",
-          "role": "composition"
-        },
-        {
-          "name": "木下智哉",
-          "role": "arrangement"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-matsuri-song-collection-full",
-          "title": "男子タルモノ！〜MATSURI〜",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "laca-9647-8",
-          "title": "アイドリッシュセブン Collection Album vol.1",
-          "type": "compilation",
-          "date": {
-            "value": "2018-09-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "二階堂大和（白井悠介）、和泉三月（代永翼）、六弥ナギ（江口拓也）、八乙女楽（羽多野渉）",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "男子タルモノ！〜MATSURI〜",
-              "position": 4,
-              "disc": 2
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9647～8"
-        },
-        {
-          "id": "apple-hk-1818802672",
-          "title": "アイドリッシュセブン Collection Album vol.1",
-          "type": "compilation",
-          "date": {
-            "value": "2018-09-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "二階堂大和（白井悠介）、和泉三月（代永翼）、六弥ナギ（江口拓也）、八乙女楽（羽多野渉）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "男子タルモノ！〜MATSURI〜",
-              "position": 4,
-              "disc": 2,
-              "recordingId": "idolish7-second-beat-matsuri-song-collection-full"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "權利方確認三組演出與原作發行；動畫劇中演唱和一般原作錄音的精確配對仍待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    },
-    {
-      "type": "IN",
-      "sequence": 5,
-      "id": "idolish7-second-beat-in-5",
-      "titleJa": "LOVE&GAME",
-      "artistDisplayName": "四葉環（KENN）、逢坂壮五（阿部敦）、十龍之介（佐藤拓也）",
-      "songId": "idolish7-second-beat-love-and-game-song",
-      "sources": [
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9647/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://note.com/amane_i7love/n/nffd9624b1869",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818802672",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818802849",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "LOVE&GAME｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818802849",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818802672",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-love-and-game-song-collection-full"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-love-and-game-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-5"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-love-and-game-song-collection-full"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9647-8"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818802849"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818802849"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://music.apple.com/hk/album/1818802672"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818802672"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "usageLabel": "第15話劇中演唱｜Shuffle Unit",
-      "lastVerifiedAt": "2026-11-15",
-      "credits": [
-        {
-          "name": "結城アイラ",
-          "role": "lyrics"
-        },
-        {
-          "name": "木下智哉",
-          "role": "composition"
-        },
-        {
-          "name": "陶山 隼",
-          "role": "arrangement"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-love-and-game-song-collection-full",
-          "title": "LOVE&GAME",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "laca-9647-8",
-          "title": "アイドリッシュセブン Collection Album vol.1",
-          "type": "compilation",
-          "date": {
-            "value": "2018-09-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "四葉環（KENN）、逢坂壮五（阿部敦）、十龍之介（佐藤拓也）",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "LOVE&GAME",
-              "position": 5,
-              "disc": 2
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9647～8"
-        },
-        {
-          "id": "apple-hk-1818802672",
-          "title": "アイドリッシュセブン Collection Album vol.1",
-          "type": "compilation",
-          "date": {
-            "value": "2018-09-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "四葉環（KENN）、逢坂壮五（阿部敦）、十龍之介（佐藤拓也）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "LOVE&GAME",
-              "position": 5,
-              "disc": 2,
-              "recordingId": "idolish7-second-beat-love-and-game-song-collection-full"
-            }
-          ],
-          "label": "Lantis"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "權利方確認三組演出與原作發行；動畫劇中演唱和一般原作錄音的精確配對仍待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    },
-    {
-      "type": "IN",
-      "sequence": 6,
-      "id": "idolish7-second-beat-in-6",
-      "titleJa": "Dis one.",
-      "artistDisplayName": "Re:vale",
-      "songId": "idolish7-second-beat-dis-one-song",
-      "sources": [
-        {
-          "url": "https://idolish7.com/products/?p=13081",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.lantis.jp/discography/laca-9647/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://note.com/amane_i7love/n/nffd9624b1869",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://idolish7.com/aninana/discography/?p=1179",
-          "label": "權利方曲目與發行音源說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1818828311",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1818828318",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Dis one.｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1818828318",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1818828311",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "idolish7-second-beat-dis-one-song-original-single-full"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081",
-            "https://idolish7.lantis.jp/discography/laca-9647/",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-dis-one-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tbs.co.jp/tbs-ch/item/a0386/",
-            "https://idolish7.com/products/?p=13081",
-            "https://www.mau2.com/anime/idolishsevensecondbeat",
-            "https://note.com/amane_i7love/n/nffd9624b1869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-in-6"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081",
-            "https://idolish7.lantis.jp/discography/laca-9647/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-dis-one-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-dis-one-song-original-single-full"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-dis-one-song-instrumental-soundtrack"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "lacm-14494"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1818828318"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1818828318"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/products/?p=13081",
-            "https://music.apple.com/hk/album/1818828311"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1818828311"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "laca-9784-5"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://idolish7.com/aninana/discography/?p=1179"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "idolish7-second-beat-dis-one-song-instrumental-soundtrack"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "usageLabel": "第8、15話插曲",
-      "lastVerifiedAt": "2026-11-15",
-      "credits": [
-        {
-          "name": "真崎エリカ",
-          "role": "lyrics"
-        },
-        {
-          "name": "田中俊亮",
-          "role": "composition"
-        },
-        {
-          "name": "田中俊亮",
-          "role": "arrangement"
-        }
-      ],
-      "releaseDate": "2016-06-22",
-      "recordings": [
-        {
-          "id": "idolish7-second-beat-dis-one-song-original-single-full",
-          "title": "Dis one.",
-          "kind": "vocal",
-          "format": "full"
-        },
-        {
-          "id": "idolish7-second-beat-dis-one-song-instrumental-soundtrack",
-          "title": "Dis one. (Instrumental)",
-          "kind": "instrumental",
-          "format": "unknown",
-          "credits": [
-            {
-              "name": "蓮尾理之",
-              "role": "arrangement"
-            }
-          ]
-        }
-      ],
-      "releases": [
-        {
-          "id": "lacm-14494",
-          "title": "SILVER SKY",
-          "type": "single",
-          "date": {
-            "value": "2016-06-22",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "Dis one.",
-              "position": 2,
-              "disc": 1
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACM-14494"
-        },
-        {
-          "id": "apple-hk-1818828311",
-          "title": "SILVER SKY",
-          "type": "single",
-          "date": {
-            "value": "2016-06-22",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Dis one.",
-              "position": 2,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-dis-one-song-original-single-full"
-            }
-          ],
-          "label": "Lantis"
-        },
-        {
-          "id": "laca-9784-5",
-          "title": "BEYOND THE SHiNE",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-13",
-            "precision": "day"
-          },
-          "artistDisplayName": "Re:vale",
-          "edition": "2CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "Dis one. (Instrumental)",
-              "position": 4,
-              "disc": 1,
-              "recordingId": "idolish7-second-beat-dis-one-song-instrumental-soundtrack"
-            }
-          ],
-          "label": "Lantis",
-          "catalogNumber": "LACA-9784～5"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "原作演唱與動畫原聲帶伴奏分列；第8、15話畫面所用錄音待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    }
-  ],
+          {
+            "title": "DiSCOVER THE FUTURE (Off Vocal)",
+            "disc": 1,
+            "position": 3,
+            "recordingId": "idolish7-second-beat-op-1-song-off"
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACM-14997"
+      },
+      {
+        "id": "apple-hk-1818946128",
+        "title": "DiSCOVER THE FUTURE",
+        "type": "single",
+        "date": {
+          "value": "2020-08-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "IDOLiSH7",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-op-1-song-single-full"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-9784-5",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
+        },
+        "artistDisplayName": "IDOLiSH7",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE (Anime Size)",
+            "position": 3,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9784～5"
+      },
+      {
+        "id": "apple-hk-1818959003",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
+        },
+        "artistDisplayName": "加藤達也",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE (Anime Size)",
+            "position": 3,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-op-1-song-anime-size"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-35922",
+        "title": "Opus",
+        "type": "album",
+        "artistDisplayName": "IDOLiSH7",
+        "region": "JP",
+        "edition": "初回限定盤A",
+        "catalogNumber": "LACA-35922",
+        "date": {
+          "value": "2022-01-12",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE",
+            "disc": 1,
+            "position": 15,
+            "recordingId": "idolish7-second-beat-op-1-song-single-full"
+          }
+        ]
+      }
+    ],
+    "releaseDate": "2020-05-27",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "usageLabel": "第 15 話以同名片頭曲作特別片尾，TOKYO MX 首播 2020-12-27 23:00。IDOLiSH7 成員為和泉一織（増田俊樹）、二階堂大和（白井悠介）、和泉三月（代永翼）、四葉環（KENN）、逢坂壮五（阿部敦）、六弥ナギ（江口拓也）、七瀬陸（小野賢章）。",
+    "lastVerifiedAt": "2026-12-26",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability",
+          "official_video"
+        ],
+        "note": "LACM-14997 碟 1 曲 1 正曲、曲 3 off vocal，LACA-9784～9785 碟 1 曲 3 為 Anime Size，Opus 初回限定盤 A LACA-35922 碟 1 曲 15。真部 裕為弦編曲。待核第 15 話片尾剪輯與原聲帶 Anime Size 的錄音關係。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 2,
+    "id": "idolish7-second-beat-in-2",
+    "titleJa": "SILVER SKY",
+    "artistDisplayName": "Re:vale",
+    "songId": "idolish7-second-beat-silver-sky-song",
+    "sources": [
+      {
+        "url": "https://idolish7.com/products/?p=13081",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://utaten.com/specialArticle/index/4975",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=_CvDxDyZkpk",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818828311",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818828312",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/news/?p=1125",
+        "label": "Blu-ray第1話先行活動無字幕演唱版本說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "SILVER SKY｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818828312",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818828311",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-silver-sky-song-original-single-full"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081",
+          "https://utaten.com/specialArticle/index/4975",
+          "https://www.mau2.com/anime/idolishsevensecondbeat"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-silver-sky-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=_CvDxDyZkpk",
+          "https://idolish7.com/products/?p=13081",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://utaten.com/specialArticle/index/4975"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-silver-sky-song"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-silver-sky-song-original-single-full"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "lacm-14494"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818828312"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818828312"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081",
+          "https://music.apple.com/hk/album/1818828311"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818828311"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-spring",
+      "2020-fall"
+    ],
+    "usageLabel": "第1、10話插曲｜第10話回憶場景",
+    "lastVerifiedAt": "2026-11-15",
+    "releaseDate": "2016-06-22",
+    "credits": [
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "網本ナオノブ",
+        "role": "composition"
+      },
+      {
+        "name": "網本ナオノブ",
+        "role": "arrangement"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-silver-sky-song-original-single-full",
+        "title": "SILVER SKY",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "lacm-14494",
+        "title": "SILVER SKY",
+        "type": "single",
+        "date": {
+          "value": "2016-06-22",
+          "precision": "day"
+        },
+        "artistDisplayName": "Re:vale",
+        "edition": "CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "SILVER SKY",
+            "position": 1,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACM-14494"
+      },
+      {
+        "id": "apple-hk-1818828311",
+        "title": "SILVER SKY",
+        "type": "single",
+        "date": {
+          "value": "2016-06-22",
+          "precision": "day"
+        },
+        "artistDisplayName": "Re:vale",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "SILVER SKY",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-silver-sky-song-original-single-full"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "第1話有先行活動無字幕演唱影像；第10話演唱名義與重用的精確錄音仍待辨識。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 3,
+    "id": "idolish7-second-beat-in-3",
+    "titleJa": "フレフレ！青春賛歌",
+    "artistDisplayName": "和泉一織（増田俊樹）、七瀬陸（小野賢章）、九条天（斉藤壮馬）",
+    "songId": "idolish7-second-beat-furefure-song",
+    "sources": [
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9647/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://note.com/amane_i7love/n/nffd9624b1869",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818802672",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818802846",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "フレフレ！青春賛歌｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818802846",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818802672",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-furefure-song-collection-full"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-furefure-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-furefure-song-collection-full"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9647-8"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818802846"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818802846"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://music.apple.com/hk/album/1818802672"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818802672"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "usageLabel": "第15話劇中演唱｜Shuffle Unit",
+    "lastVerifiedAt": "2026-11-15",
+    "credits": [
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "山田竜平",
+        "role": "composition"
+      },
+      {
+        "name": "山田竜平",
+        "role": "arrangement"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-furefure-song-collection-full",
+        "title": "フレフレ！青春賛歌",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "laca-9647-8",
+        "title": "アイドリッシュセブン Collection Album vol.1",
+        "type": "compilation",
+        "date": {
+          "value": "2018-09-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "和泉一織（増田俊樹）、七瀬陸（小野賢章）、九条天（斉藤壮馬）",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "フレフレ！青春賛歌",
+            "position": 3,
+            "disc": 2
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9647～8"
+      },
+      {
+        "id": "apple-hk-1818802672",
+        "title": "アイドリッシュセブン Collection Album vol.1",
+        "type": "compilation",
+        "date": {
+          "value": "2018-09-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "和泉一織（増田俊樹）、七瀬陸（小野賢章）、九条天（斉藤壮馬）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "フレフレ！青春賛歌",
+            "position": 3,
+            "disc": 2,
+            "recordingId": "idolish7-second-beat-furefure-song-collection-full"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "權利方確認三組演出與原作發行；動畫劇中演唱和一般原作錄音的精確配對仍待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 4,
+    "id": "idolish7-second-beat-in-4",
+    "titleJa": "男子タルモノ！〜MATSURI〜",
+    "artistDisplayName": "二階堂大和（白井悠介）、和泉三月（代永翼）、六弥ナギ（江口拓也）、八乙女楽（羽多野渉）",
+    "songId": "idolish7-second-beat-matsuri-song",
+    "sources": [
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9647/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://note.com/amane_i7love/n/nffd9624b1869",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818802672",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818802848",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "男子タルモノ！〜MATSURI〜｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818802848",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818802672",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-matsuri-song-collection-full"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-matsuri-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-4"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-matsuri-song-collection-full"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9647-8"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818802848"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818802848"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://music.apple.com/hk/album/1818802672"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818802672"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "usageLabel": "第15話劇中演唱｜Shuffle Unit",
+    "lastVerifiedAt": "2026-11-15",
+    "credits": [
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "木下智哉",
+        "role": "composition"
+      },
+      {
+        "name": "木下智哉",
+        "role": "arrangement"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-matsuri-song-collection-full",
+        "title": "男子タルモノ！〜MATSURI〜",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "laca-9647-8",
+        "title": "アイドリッシュセブン Collection Album vol.1",
+        "type": "compilation",
+        "date": {
+          "value": "2018-09-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "二階堂大和（白井悠介）、和泉三月（代永翼）、六弥ナギ（江口拓也）、八乙女楽（羽多野渉）",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "男子タルモノ！〜MATSURI〜",
+            "position": 4,
+            "disc": 2
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9647～8"
+      },
+      {
+        "id": "apple-hk-1818802672",
+        "title": "アイドリッシュセブン Collection Album vol.1",
+        "type": "compilation",
+        "date": {
+          "value": "2018-09-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "二階堂大和（白井悠介）、和泉三月（代永翼）、六弥ナギ（江口拓也）、八乙女楽（羽多野渉）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "男子タルモノ！〜MATSURI〜",
+            "position": 4,
+            "disc": 2,
+            "recordingId": "idolish7-second-beat-matsuri-song-collection-full"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "權利方確認三組演出與原作發行；動畫劇中演唱和一般原作錄音的精確配對仍待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 5,
+    "id": "idolish7-second-beat-in-5",
+    "titleJa": "LOVE&GAME",
+    "artistDisplayName": "四葉環（KENN）、逢坂壮五（阿部敦）、十龍之介（佐藤拓也）",
+    "songId": "idolish7-second-beat-love-and-game-song",
+    "sources": [
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9647/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://note.com/amane_i7love/n/nffd9624b1869",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818802672",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818802849",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "LOVE&GAME｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818802849",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818802672",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-love-and-game-song-collection-full"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-love-and-game-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-5"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-love-and-game-song-collection-full"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9647-8"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818802849"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818802849"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://music.apple.com/hk/album/1818802672"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818802672"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "usageLabel": "第15話劇中演唱｜Shuffle Unit",
+    "lastVerifiedAt": "2026-11-15",
+    "credits": [
+      {
+        "name": "結城アイラ",
+        "role": "lyrics"
+      },
+      {
+        "name": "木下智哉",
+        "role": "composition"
+      },
+      {
+        "name": "陶山 隼",
+        "role": "arrangement"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-love-and-game-song-collection-full",
+        "title": "LOVE&GAME",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "laca-9647-8",
+        "title": "アイドリッシュセブン Collection Album vol.1",
+        "type": "compilation",
+        "date": {
+          "value": "2018-09-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "四葉環（KENN）、逢坂壮五（阿部敦）、十龍之介（佐藤拓也）",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "LOVE&GAME",
+            "position": 5,
+            "disc": 2
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9647～8"
+      },
+      {
+        "id": "apple-hk-1818802672",
+        "title": "アイドリッシュセブン Collection Album vol.1",
+        "type": "compilation",
+        "date": {
+          "value": "2018-09-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "四葉環（KENN）、逢坂壮五（阿部敦）、十龍之介（佐藤拓也）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "LOVE&GAME",
+            "position": 5,
+            "disc": 2,
+            "recordingId": "idolish7-second-beat-love-and-game-song-collection-full"
+          }
+        ],
+        "label": "Lantis"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "權利方確認三組演出與原作發行；動畫劇中演唱和一般原作錄音的精確配對仍待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 6,
+    "id": "idolish7-second-beat-in-6",
+    "titleJa": "Dis one.",
+    "artistDisplayName": "Re:vale",
+    "songId": "idolish7-second-beat-dis-one-song",
+    "sources": [
+      {
+        "url": "https://idolish7.com/products/?p=13081",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-9647/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/idolishsevensecondbeat",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://note.com/amane_i7love/n/nffd9624b1869",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.com/aninana/discography/?p=1179",
+        "label": "權利方曲目與發行音源說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1818828311",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818828318",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Dis one.｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1818828318",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1818828311",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "idolish7-second-beat-dis-one-song-original-single-full"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081",
+          "https://idolish7.lantis.jp/discography/laca-9647/",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-dis-one-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/tbs-ch/item/a0386/",
+          "https://idolish7.com/products/?p=13081",
+          "https://www.mau2.com/anime/idolishsevensecondbeat",
+          "https://note.com/amane_i7love/n/nffd9624b1869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-in-6"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081",
+          "https://idolish7.lantis.jp/discography/laca-9647/"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-dis-one-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-dis-one-song-original-single-full"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-dis-one-song-instrumental-soundtrack"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "lacm-14494"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818828318"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1818828318"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/products/?p=13081",
+          "https://music.apple.com/hk/album/1818828311"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1818828311"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "laca-9784-5"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://idolish7.com/aninana/discography/?p=1179"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "idolish7-second-beat-dis-one-song-instrumental-soundtrack"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "usageLabel": "第8、15話插曲",
+    "lastVerifiedAt": "2026-11-15",
+    "credits": [
+      {
+        "name": "真崎エリカ",
+        "role": "lyrics"
+      },
+      {
+        "name": "田中俊亮",
+        "role": "composition"
+      },
+      {
+        "name": "田中俊亮",
+        "role": "arrangement"
+      }
+    ],
+    "releaseDate": "2016-06-22",
+    "recordings": [
+      {
+        "id": "idolish7-second-beat-dis-one-song-original-single-full",
+        "title": "Dis one.",
+        "kind": "vocal",
+        "format": "full"
+      },
+      {
+        "id": "idolish7-second-beat-dis-one-song-instrumental-soundtrack",
+        "title": "Dis one. (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown",
+        "credits": [
+          {
+            "name": "蓮尾理之",
+            "role": "arrangement"
+          }
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "id": "lacm-14494",
+        "title": "SILVER SKY",
+        "type": "single",
+        "date": {
+          "value": "2016-06-22",
+          "precision": "day"
+        },
+        "artistDisplayName": "Re:vale",
+        "edition": "CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Dis one.",
+            "position": 2,
+            "disc": 1
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACM-14494"
+      },
+      {
+        "id": "apple-hk-1818828311",
+        "title": "SILVER SKY",
+        "type": "single",
+        "date": {
+          "value": "2016-06-22",
+          "precision": "day"
+        },
+        "artistDisplayName": "Re:vale",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Dis one.",
+            "position": 2,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-dis-one-song-original-single-full"
+          }
+        ],
+        "label": "Lantis"
+      },
+      {
+        "id": "laca-9784-5",
+        "title": "BEYOND THE SHiNE",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-13",
+          "precision": "day"
+        },
+        "artistDisplayName": "Re:vale",
+        "edition": "2CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Dis one. (Instrumental)",
+            "position": 4,
+            "disc": 1,
+            "recordingId": "idolish7-second-beat-dis-one-song-instrumental-soundtrack"
+          }
+        ],
+        "label": "Lantis",
+        "catalogNumber": "LACA-9784～5"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "原作演唱與動畫原聲帶伴奏分列；第8、15話畫面所用錄音待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ]
+  }
+],
   "metadataVerifiedAt": "2026-09-02",
   "metadataSources": [
     {
@@ -102863,6 +103478,48 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "zh-Hant",
           "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://wkwkproject.com/wkwkband/",
+          "label": "樂團官網｜SRCL-11660～11661 CD 原版與 Anime Size 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/SRCL-11660",
+          "label": "CDJapan｜動畫盤碟1曲1、3 補核",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1548496900",
+          "label": "Apple Music 香港｜心誰にも（Special Edition）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1548497078",
+          "label": "Apple Music 香港｜心誰にも（Special Edition）",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://anime.shadowverse.jp/archive/1st/story/ep_39.html",
+          "label": "動畫官網｜第 39 話節目資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.tvguide.or.jp/db/anime/shadowverse/season1/episode39/",
+          "label": "TVガイド｜第 39 話節目資料與後半片尾曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -102941,6 +103598,50 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-15",
           "targetId": "apple-hk-1535762019"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://wkwkproject.com/wkwkband/",
+            "https://www.cdjapan.co.jp/product/SRCL-11660"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "shadowverse-ed-2-song-srcl-11660"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "edition",
+            "tracklist",
+            "date"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1548496900"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "apple-hk-1548496900"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1548497078"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/1548497078"
         }
       ],
       "credits": [
@@ -102976,6 +103677,17 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           "availability": "unknown",
           "verifiedAt": "2026-11-15",
           "recordingId": "shadowverse-ed-2-song-single-full"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1548497078",
+          "platform": "Apple Music",
+          "label": "香港｜心誰にも（Special Edition）",
+          "region": "HK",
+          "linkType": "direct_track",
+          "recordingId": "shadowverse-ed-2-song-single-full",
+          "availability": "unknown",
+          "releaseId": "apple-hk-1548496900",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "seasonIds": [
@@ -102985,11 +103697,13 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
       "followUp": [
         {
           "fields": [
-            "recordings"
+            "basic_evidence",
+            "recordings",
+            "platform_availability"
           ],
-          "note": "兩份逐話記錄支持劇中用曲。第39話的片尾字幕切點仍待核。",
-          "resumeWhen": "待可辨識原播畫面釐清有無同曲兼播片尾及音軌剪輯。",
-          "checkedAt": "2026-11-15"
+          "note": "第 39 話的舊分話紀錄列為劇中用曲，節目資料另列本歌曲為後半片尾。場景與片尾切點、剪輯及母帶仍待核，實體動畫盤曲3另收 Anime Size。",
+          "resumeWhen": "取得有清楚字幕與音軌的授權第 39 話原播或製作方逐話用曲表後核對。",
+          "checkedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -103018,6 +103732,49 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
               "position": 1,
               "disc": 1,
               "recordingId": "shadowverse-ed-2-song-single-full"
+            }
+          ],
+          "label": "Sony Music Records"
+        },
+        {
+          "id": "shadowverse-ed-2-song-srcl-11660",
+          "title": "心誰にも",
+          "type": "single",
+          "date": {
+            "value": "2021-01-27",
+            "precision": "day"
+          },
+          "artistDisplayName": "ゲーム実況者わくわくバンド",
+          "edition": "動畫盤（期間生産限定）",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "心誰にも",
+              "position": 1,
+              "recordingId": "shadowverse-ed-2-song-single-full",
+              "disc": 1
+            }
+          ],
+          "label": "Sony Music Records",
+          "catalogNumber": "SRCL-11660"
+        },
+        {
+          "id": "apple-hk-1548496900",
+          "title": "心誰にも",
+          "type": "ep",
+          "date": {
+            "value": "2021-01-27",
+            "precision": "day"
+          },
+          "artistDisplayName": "ゲーム実況者わくわくバンド",
+          "edition": "香港區數位版",
+          "region": "HK",
+          "tracks": [
+            {
+              "title": "心誰にも",
+              "position": 1,
+              "recordingId": "shadowverse-ed-2-song-single-full",
+              "disc": 1
             }
           ],
           "label": "Sony Music Records"
@@ -118563,6 +119320,27 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "zh-Hant",
           "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6818485256",
+          "label": "Apple Music HK｜香港｜スペースエコー 第 9 曲",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6818485256",
+          "label": "Apple Music JP｜日本｜スペースエコー 第 9 曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6818485642",
+          "label": "Apple Music JP｜日本｜スノードロップ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-12"
         }
       ],
       "links": [
@@ -118575,6 +119353,36 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           "releaseId": "apple-hk-6818485639",
           "availability": "unknown",
           "verifiedAt": "2026-11-15",
+          "recordingId": "shokugeki-no-souma-gou-no-sara-snowdrop-song-2016-original-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6818485256",
+          "label": "香港｜スペースエコー 第 9 曲",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "shokugeki-no-souma-gou-no-sara-snowdrop-song-2016-original-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6818485256",
+          "label": "日本｜スペースエコー 第 9 曲",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
+          "recordingId": "shokugeki-no-souma-gou-no-sara-snowdrop-song-2016-original-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6818485642",
+          "label": "日本｜スノードロップ",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-12",
           "recordingId": "shokugeki-no-souma-gou-no-sara-snowdrop-song-2016-original-single"
         }
       ],
@@ -118709,6 +119517,42 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-15",
           "targetId": "ZiR6LEHPoJI"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6818485256"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/hk/song/6818485256"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6818485256"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/6818485256"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6818485642"
+          ],
+          "verifiedAt": "2026-12-12",
+          "targetId": "https://music.apple.com/jp/song/6818485642"
         }
       ],
       "sourceMode": "explicit",
@@ -118716,7 +119560,7 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
         "2020-summer"
       ],
       "usageLabel": "第12話（2020/9/19）劇中插曲；原為《食戟之靈 貳之皿》片尾",
-      "lastVerifiedAt": "2026-11-15",
+      "lastVerifiedAt": "2026-12-12",
       "credits": [
         {
           "name": "nano.RIPE",

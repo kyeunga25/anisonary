@@ -3981,7 +3981,7 @@ export const anime12711: CuratedAnimeSeed = {
           "groupName": "ST☆RISH"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4038,7 +4038,7 @@ export const anime12711: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜夢追人へのSymphony（單曲）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/628326842",
@@ -4052,7 +4052,21 @@ export const anime12711: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜夢追人へのSymphony（off vocal）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=628326840&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://itunes.apple.com/lookup?id=628326842&country=jp",
+          "label": "Apple 日本｜曲目、發行及地區供應",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-05"
         }
       ],
       "evidence": [
@@ -4192,6 +4206,56 @@ export const anime12711: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "kicm-3254"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=628326840&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-628325979"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://itunes.apple.com/lookup?id=628326842&country=jp"
+          ],
+          "verifiedAt": "2026-12-05",
+          "targetId": "apple-jp-628325979"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-628325979",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/628326840"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-628325979",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/628326842"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -4277,6 +4341,32 @@ export const anime12711: CuratedAnimeSeed = {
             }
           ],
           "catalogNumber": "KICM-3254"
+        },
+        {
+          "id": "apple-jp-628325979",
+          "title": "Maji LOVE 2000% - EP",
+          "artistDisplayName": "ST☆RISH",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2013-04-24",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "夢追人へのSymphony",
+              "recordingId": "uta-no-prince-sama-maji-love-legend-star-in-10-song-single",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "夢追人へのSymphony ～instrumental～",
+              "recordingId": "uta-no-prince-sama-maji-love-legend-star-in-10-song-off-vocal",
+              "position": 4,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [

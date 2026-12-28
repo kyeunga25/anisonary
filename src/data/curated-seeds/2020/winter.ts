@@ -2733,6496 +2733,6796 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
   ],
   "animeThemesUrl": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
   "themes": [
-    {
-      "type": "OP",
-      "sequence": 1,
-      "titleJa": "ギンギラ銀河",
-      "titleRomaji": "Gingira Ginga",
-      "artistDisplayName": "すとぷり",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2019-fall",
-        "2020-winter",
-        "2020-spring",
-        "2020-summer"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/14",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/24",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-          "label": "BSテレ東署名及詞曲編",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/topics/191223.html",
-          "label": "Level-5 原播首話日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
-          "label": "東京電視台第29話新片頭",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.stpr.com/discography/artist/2/detail/78/",
-          "label": "STPR 原專輯第2軌",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://strawberryprinceforever.stpr.com/",
-          "label": "STPR 精選專輯Happy碟第5軌",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-19"
-        },
-        {
-          "url": "https://store.stpr.com/products/stpr-1006",
-          "label": "STPR 日本通常盤資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1492388645",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1492388990",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1786321560",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-19"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1786321573",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-19"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=clh2UXayN_I",
-          "label": "「妖怪学園Y ～Nとの遭遇～」オープニングテーマ『ギンギラ銀河』",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=H_rd_qjk6sI",
-          "label": "【妖怪ウォッチOP】ギンギラ銀河／すとぷり【ナユタン星人】",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://prtimes.jp/main/html/rd/p/000000269.000059399.html",
-          "label": "權利方精選收錄及詞曲編",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
-          "label": "KADOKAWA 第1卷租賃 DVD 無字幕片頭特典收錄內容",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "すとぷり"
-        },
-        {
-          "role": "lyrics",
-          "name": "ナユタン星人"
-        },
-        {
-          "role": "composition",
-          "name": "ナユタン星人"
-        },
-        {
-          "role": "arrangement",
-          "name": "ナユタン星人"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/youkaigakueny/ep/14"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/youkaigakueny/ep/24"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://www.youkai-watch.jp/topics/191223.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/",
-            "https://store.stpr.com/products/stpr-1006"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1006"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/",
-            "https://music.apple.com/hk/album/1492388645"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1492388645"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1492388990"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1492388990"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/",
-            "https://music.apple.com/hk/album/1786321560"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1786321560"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1786321573"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1786321573"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=clh2UXayN_I",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "clh2UXayN_I"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=H_rd_qjk6sI",
-            "https://www.stpr.com/discography/artist/2/detail/78/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "H_rd_qjk6sI"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-            "https://www.stpr.com/discography/artist/2/detail/78/",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-9011"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "edition",
-            "catalog_number",
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "pros-1939"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "edition",
-            "catalog_number",
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "stpr-9050"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "edition",
-            "catalog_number",
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "stpr-1018-21"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1786321573"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://music.apple.com/hk/song/1786321573"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "edition",
-            "tracklist",
-            "date"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/album/1786321560"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "apple-hk-1786321560"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "遊戲片尾與動畫原用法分立，另有第37、52話特殊片尾；原播掛字有待核實。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-19",
-      "usageLabel": "日本原播第1–28話常規片頭。第37及52話改作特別片尾，詳見同曲的片尾用途。",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next",
-          "title": "ギンギラ銀河",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "stpr-1006",
-          "title": "すとろべりーねくすとっ！",
-          "type": "album",
-          "date": {
-            "value": "2020-01-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "すとぷり",
-          "edition": "日本通常盤 CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 2,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-1006"
-        },
-        {
-          "id": "apple-hk-1492388645",
-          "title": "すとろべりーねくすとっ！",
-          "type": "album",
-          "date": {
-            "value": "2020-01-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Gingira Ginga",
-              "position": 2,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "apple-hk-1786321560",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Gingira Ginga",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "stpr-9011",
-          "title": "すとろべりーねくすとっ！",
-          "type": "album",
-          "date": {
-            "value": "2020-01-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "すとぷり",
-          "edition": "初回限定ライブ映像盤B（CD+DVD）",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 2,
-              "disc": 1
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-9011"
-        },
-        {
-          "id": "pros-1939",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "artistDisplayName": "すとぷり",
-          "edition": "FC 限定版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "catalogNumber": "PROS-1939"
-        },
-        {
-          "id": "stpr-9050",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "artistDisplayName": "すとぷり",
-          "edition": "初回限定版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "catalogNumber": "STPR-9050"
-        },
-        {
-          "id": "stpr-1018-21",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "artistDisplayName": "すとぷり",
-          "edition": "通常版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "catalogNumber": "STPR-1018/21"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Gingira Ginga｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1492388990",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1492388645",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "Gingira Ginga｜Apple Music HK（3:19）",
-          "url": "https://music.apple.com/hk/song/1786321573",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1786321560",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-19"
-        },
-        {
-          "platform": "KADOKAWA",
-          "label": "第1卷租賃 DVD 無字幕片頭特典",
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
-          "linkType": "official_landing_page",
-          "region": "JP",
-          "verifiedAt": "2026-11-19",
-          "availability": "unknown"
-        }
-      ],
-      "releaseDate": "2020-01-15"
-    },
-    {
-      "type": "OP",
-      "sequence": 2,
-      "titleJa": "大宇宙ランデブー",
-      "titleRomaji": "Dai Uchuu Rendezvous",
-      "artistDisplayName": "すとぷり",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-summer",
-        "2020-fall",
-        "2021-winter"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲與換曲集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 動畫官方主題曲影片索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
-          "label": "東京電視台第29話片頭",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25709_202010091825.html",
-          "label": "東京電視台第40話片頭",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
-          "label": "東京電視台第51話片頭及詞曲編",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.stpr.com/discography/artist/2/detail/70/",
-          "label": "STPR 數位單曲發行",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.stpr.com/discography/artist/2/detail/68/",
-          "label": "STPR 專輯發行及第4軌",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1525160123",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1525160125",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1537700813",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1537700820",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=Q60Xbp1BSCc",
-          "label": "「妖怪学園Y ～Nとの遭遇～」オープニングテーマ『大宇宙ランデブー』",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=sB7X6EtVtgo",
-          "label": "【妖怪学園Y】大宇宙ランデブー／すとぷり【ナユタン星人】",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://note.com/stpr/n/nfca2a44ef516",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://store.stpr.com/products/stpr-1009",
-          "label": "權利方實體發行日期、曲序及版別",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-37th-ep/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/52",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ZYyLqIToGxU",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "すとぷり"
-        },
-        {
-          "role": "lyrics",
-          "name": "ナユタン星人"
-        },
-        {
-          "role": "composition",
-          "name": "ナユタン星人"
-        },
-        {
-          "role": "arrangement",
-          "name": "ナユタン星人"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/youkaigakueny"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25709_202010091825.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/70/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/70/",
-            "https://music.apple.com/hk/album/1525160123"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1525160123"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1525160125"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1525160125"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/68/",
-            "https://music.apple.com/hk/album/1537700813"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1537700813"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1537700820"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1537700820"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=Q60Xbp1BSCc",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "Q60Xbp1BSCc"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=sB7X6EtVtgo",
-            "https://www.stpr.com/discography/artist/2/detail/70/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "sB7X6EtVtgo"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://note.com/stpr/n/nfca2a44ef516",
-            "https://www.stpr.com/discography/artist/2/detail/68/",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://store.stpr.com/products/stpr-1009"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1009"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://store.stpr.com/products/stpr-1009",
-            "https://www.stpr.com/discography/artist/2/detail/68/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1009"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/68/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-            "https://kakkon.net/gakuen-y-37th-ep/",
-            "https://www.mau2.com/anime/youkaigakueny/ep/52",
-            "https://www.mau2.com/anime/youkaigakueny"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ZYyLqIToGxU"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "ZYyLqIToGxU"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "第37話按同期觀播所記開場掛字，與逐話資料庫概括列全段片頭有別。第58話劇中片段及第63話特殊片尾另留待核。",
-          "resumeWhen": "待原期可公開瀏覽的逐集畫音或權利方署名，核對剪輯及分區供應。",
-          "checkedAt": "2026-11-16"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-16",
-      "usageLabel": "第29–36、38–51話原播常規片頭。第37話從劇情直接開始並呈現開場掛字，第52話省略片頭。",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single",
-          "title": "大宇宙ランデブー",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1525160123",
-          "title": "大宇宙ランデブー",
-          "type": "single",
-          "date": {
-            "value": "2020-08-10",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Daiuchu Rendezvous",
-              "position": 1,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "apple-hk-1537700813",
-          "title": "Strawberry Prince",
-          "type": "album",
-          "date": {
-            "value": "2020-11-11",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Daiuchu Rendezvous",
-              "position": 4
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "stpr-1009",
-          "title": "Strawberry Prince",
-          "type": "album",
-          "date": {
-            "value": "2020-11-11",
-            "precision": "day"
-          },
-          "artistDisplayName": "すとぷり",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "大宇宙ランデブー",
-              "position": 4,
-              "disc": 1
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-1009"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Daiuchu Rendezvous｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1525160125",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1525160123",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "Daiuchu Rendezvous｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1537700820",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1537700813",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "releaseDate": "2020-08-10"
-    },
-    {
-      "type": "OP",
-      "sequence": 3,
-      "titleJa": "いにしえロマンティック",
-      "titleRomaji": "Inishie Romantic",
-      "artistDisplayName": "P丸様。feat.YSPクラブ",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2021-winter",
-        "2021-spring"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
-          "label": "Level-5 高等部首播換曲公告",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲與換曲集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 動畫官方主題曲影片索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-          "label": "東京電視台正式歌唱名義及詞曲",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
-          "label": "東京電視台第63話片頭",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://linkco.re/507qDYEh?lang=ja",
-          "label": "TuneCore Japan 數位單曲",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://store.universal-music.co.jp/products/stpr1011",
-          "label": "Universal Music《Sunny!!》STPR-1011曲序及署名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1550271869",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1550271873",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1556015178",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1556015670",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=LWAxX3Mi4Go",
-          "label": "「妖怪学園Y ～Nとの遭遇～」オープニングテーマ『いにしえロマンティック』",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ip1Jk6ahD1k",
-          "label": "【妖怪学園Y】いにしえロマンティック/P丸様。feat.YSPクラブ【ナユタン星人】",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "P丸様。feat.YSPクラブ"
-        },
-        {
-          "role": "lyrics",
-          "name": "ナユタン星人"
-        },
-        {
-          "role": "composition",
-          "name": "ナユタン星人"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://linkco.re/507qDYEh?lang=ja"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://linkco.re/507qDYEh?lang=ja",
-            "https://music.apple.com/hk/album/1550271869"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1550271869"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1550271873"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1550271873"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://store.universal-music.co.jp/products/stpr1011",
-            "https://music.apple.com/hk/album/1556015178"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1556015178"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1556015670"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1556015670"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://store.universal-music.co.jp/products/stpr1011"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1011"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=LWAxX3Mi4Go",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "LWAxX3Mi4Go"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ip1Jk6ahD1k",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "ip1Jk6ahD1k"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "高等部預排及逐話曲表一致。音樂發行與實際TV剪輯的對應待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第53–63話高等部片頭（2021/1/22起）",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single",
-          "title": "いにしえロマンティック",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1550271869",
-          "title": "いにしえロマンティック",
-          "type": "single",
-          "date": {
-            "value": "2021-01-23",
-            "precision": "day"
-          },
-          "artistDisplayName": "Nayutan Seijin & Pmarusama",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "いにしえロマンティック",
-              "position": 1,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single"
-            }
-          ]
-        },
-        {
-          "id": "apple-hk-1556015178",
-          "title": "Sunny!!",
-          "type": "album",
-          "date": {
-            "value": "2021-03-17",
-            "precision": "day"
-          },
-          "artistDisplayName": "Pmarusama",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Inishie Romantic",
-              "position": 9
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "stpr-1011",
-          "title": "Sunny!!",
-          "type": "album",
-          "date": {
-            "value": "2021-03-17",
-            "precision": "day"
-          },
-          "artistDisplayName": "P丸様。",
-          "edition": "日本通常盤 CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "いにしえロマンティック",
-              "position": 9
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-1011"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "いにしえロマンティック｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1550271873",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1550271869",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "Inishie Romantic｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1556015670",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1556015178",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "platform": "Spotify",
-          "label": "いにしえロマンティック｜Spotify",
-          "url": "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z",
-          "linkType": "direct_track",
-          "region": "UNKNOWN",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "releaseDate": "2021-01-23"
-    },
-    {
-      "type": "ED",
-      "sequence": 1,
-      "titleJa": "生まれ変わっても",
-      "titleRomaji": "Umarekawatte mo",
-      "artistDisplayName": "望原カナ（CV：花澤香菜）",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1-song",
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/topics/191223.html",
-          "label": "Level-5 第1話首播日及望原カナ配音名單",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-          "label": "東京電視台第1話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=8JGk6d2K874",
-          "label": "Level-5 第1話原篇",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "第1話用曲紀錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "第1話歌曲及演唱逐話曲表",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-osaka.co.jp/onair/detail/oaid=1795589/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-start/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://anime-research.seesaa.net/article/473264910.html",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "name": "望原カナ（CV：花澤香菜）",
-          "role": "vocals"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/topics/191223.html",
-            "https://www.tv-osaka.co.jp/onair/detail/oaid=1795589/",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://kakkon.net/gakuen-y-start/",
-            "https://anime-research.seesaa.net/article/473264910.html"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1-song"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "原播回顧列角色演唱及末段；待正式掛字確認原曲、創作署名及片尾配置。",
-          "resumeWhen": "待權利方第1話原片尾可辨識或有正式逐話用曲紀錄。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "逐話紀錄列第1話（2019/12/27）特殊片尾"
-    },
-    {
-      "type": "ED",
-      "sequence": 2,
-      "titleJa": "Y学園へ行こう ワイワイ編",
-      "titleRomaji": "Y Gakuen e Ikou Waiwai-hen",
-      "artistDisplayName": "ろん",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-winter",
-        "2020-spring",
-        "2020-summer"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
-          "label": "Level-5 電影企劃的官方MV",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-          "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-          "label": "KADOKAWA 無字幕輪替片尾特典",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=LyB2gFCd6eo",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-          "label": "權利方影片上架及形式說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
-          "label": "KADOKAWA 第1卷租賃 DVD 無字幕片尾特典收錄內容",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "ろん"
-        },
-        {
-          "role": "lyrics",
-          "name": "ピノリーノ"
-        },
-        {
-          "role": "composition",
-          "name": "ぽこ"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=LyB2gFCd6eo",
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "LyB2gFCd6eo"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=LyB2gFCd6eo"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song-rights-holder-mv-audio"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=LyB2gFCd6eo",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "LyB2gFCd6eo"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability",
-            "recording_format"
-          ],
-          "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-19",
-      "usageLabel": "第2、6、11、17、22、28、33話片尾曲",
-      "versionLabel": "ワイワイ編｜共通歌詞、各編獨立作曲與演唱",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song-rights-holder-mv-audio",
-          "title": "Y学園へ行こう ワイワイ編（官方MV演唱）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "links": [
-        {
-          "platform": "KADOKAWA",
-          "label": "第1卷租賃 DVD 無字幕片尾特典",
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
-          "linkType": "official_landing_page",
-          "region": "JP",
-          "verifiedAt": "2026-11-19",
-          "availability": "unknown"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 3,
-      "titleJa": "Y学園へ行こう 疾走編",
-      "titleRomaji": "Y Gakuen e Ikou Shisshou-hen",
-      "artistDisplayName": "96猫",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-winter",
-        "2020-spring",
-        "2020-summer"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
-          "label": "Level-5 電影企劃的官方MV",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-          "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-          "label": "KADOKAWA 無字幕輪替片尾特典",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=PZkwcpPg0FI",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-          "label": "權利方影片上架及形式說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02",
-          "label": "KADOKAWA 第2卷租賃 DVD 無字幕片尾特典收錄內容",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "96猫"
-        },
-        {
-          "role": "lyrics",
-          "name": "ピノリーノ"
-        },
-        {
-          "role": "composition",
-          "name": "しょー"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=PZkwcpPg0FI",
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "PZkwcpPg0FI"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=PZkwcpPg0FI"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song-rights-holder-mv-audio"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=PZkwcpPg0FI",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "PZkwcpPg0FI"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability",
-            "recording_format"
-          ],
-          "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-19",
-      "usageLabel": "第3、7、12、18、23、29、36話片尾曲",
-      "versionLabel": "疾走編｜共通歌詞、各編獨立作曲與演唱",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song-rights-holder-mv-audio",
-          "title": "Y学園へ行こう 疾走編（官方MV演唱）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "links": [
-        {
-          "platform": "KADOKAWA",
-          "label": "第2卷租賃 DVD 無字幕片尾特典",
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02",
-          "linkType": "official_landing_page",
-          "region": "JP",
-          "verifiedAt": "2026-11-19",
-          "availability": "unknown"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 4,
-      "titleJa": "Y学園へ行こう 青春ロック編",
-      "titleRomaji": "Y Gakuen e Ikou Seishun Rock-hen",
-      "artistDisplayName": "+α/あるふぁきゅん。",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-winter",
-        "2020-spring",
-        "2020-summer"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
-          "label": "Level-5 電影企劃的官方MV",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-          "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-          "label": "KADOKAWA 無字幕輪替片尾特典",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=5VGHV9BBoJ8",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-          "label": "權利方影片上架及形式說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03",
-          "label": "KADOKAWA 第3卷租賃 DVD 無字幕片尾特典收錄內容",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "+α/あるふぁきゅん。"
-        },
-        {
-          "role": "lyrics",
-          "name": "ピノリーノ"
-        },
-        {
-          "role": "composition",
-          "name": "ゴイサーマン"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=5VGHV9BBoJ8",
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "5VGHV9BBoJ8"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=5VGHV9BBoJ8"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song-rights-holder-mv-audio"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=5VGHV9BBoJ8",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "5VGHV9BBoJ8"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability",
-            "recording_format"
-          ],
-          "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-19",
-      "usageLabel": "第4、9、13、19、26、30話片尾曲",
-      "versionLabel": "青春ロック編｜共通歌詞、各編獨立作曲與演唱",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song-rights-holder-mv-audio",
-          "title": "Y学園へ行こう 青春ロック編（官方MV演唱）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "links": [
-        {
-          "platform": "KADOKAWA",
-          "label": "第3卷租賃 DVD 無字幕片尾特典",
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03",
-          "linkType": "official_landing_page",
-          "region": "JP",
-          "verifiedAt": "2026-11-19",
-          "availability": "unknown"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 5,
-      "titleJa": "Y学園へ行こう 学園ドタバタ編",
-      "titleRomaji": "Y Gakuen e Ikou Gakuen Dotabata-hen",
-      "artistDisplayName": "莉犬（すとぷり）",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-winter",
-        "2020-spring",
-        "2020-summer"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
-          "label": "Level-5 電影企劃的官方MV",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/24",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-          "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-          "label": "KADOKAWA 無字幕輪替片尾特典",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=NB2hlxugyaU",
-          "label": "【映画 妖怪学園Y】Y学園へ行こう 学園ドタバタ編【莉犬】",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.stpr.com/discography/artist/7/detail/123/",
-          "label": "STPR 莉犬《タイムカプセル》第2軌",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://store.stpr.com/products/stpr-1005",
-          "label": "STPR 日本通常盤資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1489406580",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1489406918",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04",
-          "label": "KADOKAWA 第4卷租賃 DVD 無字幕片尾特典收錄內容",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "莉犬（すとぷり）"
-        },
-        {
-          "role": "lyrics",
-          "name": "ピノリーノ"
-        },
-        {
-          "role": "composition",
-          "name": "サカモフ（坂本英城）"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/youkaigakueny/ep/24"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=NB2hlxugyaU",
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "NB2hlxugyaU"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/7/detail/123/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/7/detail/123/",
-            "https://store.stpr.com/products/stpr-1005"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1005"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/7/detail/123/",
-            "https://music.apple.com/hk/album/1489406580"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1489406580"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1489406918"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1489406918"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "官方把本篇列為五首輪替片尾之一。已發行《タイムカプセル》原曲與原播剪輯仍待比對。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-19",
-      "usageLabel": "第5、10、15、21、24、32話TV片尾；同曲另用於2019劇場版",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule",
-          "title": "Y学園へ行こう 学園ドタバタ編",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "stpr-1005",
-          "title": "タイムカプセル",
-          "type": "album",
-          "date": {
-            "value": "2019-12-11",
-            "precision": "day"
-          },
-          "artistDisplayName": "莉犬",
-          "edition": "日本通常盤 CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "Y学園へ行こう 学園ドタバタ編",
-              "position": 2,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-1005"
-        },
-        {
-          "id": "apple-hk-1489406580",
-          "title": "タイムカプセル",
-          "type": "album",
-          "date": {
-            "value": "2019-12-11",
-            "precision": "day"
-          },
-          "artistDisplayName": "Rinu",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Ygakuene Ikou Gakuen Dotabatahen",
-              "position": 2,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
-            }
-          ],
-          "label": "STPR Records"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Ygakuene Ikou Gakuen Dotabatahen｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1489406918",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1489406580",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
-        },
-        {
-          "platform": "KADOKAWA",
-          "label": "第4卷租賃 DVD 無字幕片尾特典",
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04",
-          "linkType": "official_landing_page",
-          "region": "JP",
-          "verifiedAt": "2026-11-19",
-          "availability": "unknown"
-        }
-      ],
-      "releaseDate": "2019-12-11",
-      "versionLabel": "学園ドタバタ編｜共通歌詞、各編獨立作曲與演唱"
-    },
-    {
-      "type": "ED",
-      "sequence": 6,
-      "titleJa": "リターントゥ地球",
-      "titleRomaji": "Return to Chikyuu",
-      "artistDisplayName": "戸松遥",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-winter",
-        "2020-spring",
-        "2020-summer",
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
-          "label": "官方宣傳貼文的公開存檔，標示戸松遥演唱",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://utaten.com/lyric/mi21112703/",
-          "label": "歌曲詞曲署名交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=OkitvMxxs40",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
-          "label": "權利方影片上架及形式說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=Is-Bu5wX5aY",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "戸松遥"
-        },
-        {
-          "role": "lyrics",
-          "name": "日野晃博"
-        },
-        {
-          "role": "composition",
-          "name": "今泉吾弥"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=OkitvMxxs40",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "OkitvMxxs40"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.youtube.com/watch?v=OkitvMxxs40",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://utaten.com/lyric/mi21112703/",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=OkitvMxxs40"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song-level5-published-ed-audio"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=OkitvMxxs40"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "OkitvMxxs40"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=Is-Bu5wX5aY",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "Is-Bu5wX5aY"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "兩個官方影片的標示時長相同，實際剪輯和商購錄音待核。第38話有劇中接入片尾的線索。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第8、16、25、35、38、42、43、45話片尾曲",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song-level5-published-ed-audio",
-          "title": "リターントゥ地球（公開片尾影片音源）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 7,
-      "titleJa": "Y学園へ行こう 8bit編",
-      "titleRomaji": "Y Gakuen e Ikou 8bit-hen",
-      "artistDisplayName": "そらる",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-spring",
-        "2020-summer"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
-          "label": "Level-5 電影企劃的官方MV",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
-          "label": "第一方本曲資料；支持欄位依逐曲證據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/14",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-          "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-          "label": "KADOKAWA 無字幕輪替片尾特典",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://reikondoh.com/info.html",
-          "label": "ねこうどん（近藤嶺）公布作曲、編曲及4月3日首用",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=WTvG6Zkath4",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
-          "label": "權利方影片上架及形式說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05",
-          "label": "KADOKAWA 第5卷租賃 DVD 無字幕片尾特典收錄內容",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "そらる"
-        },
-        {
-          "role": "lyrics",
-          "name": "ピノリーノ"
-        },
-        {
-          "name": "ねこうどん（近藤嶺）",
-          "role": "composition"
-        },
-        {
-          "name": "ねこうどん（近藤嶺）",
-          "role": "arrangement"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/youkaigakueny/ep/14"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
-            "https://reikondoh.com/info.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
-            "https://reikondoh.com/info.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=WTvG6Zkath4",
-            "https://www.youkai-watch.jp/y-gakuen-movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "WTvG6Zkath4"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=WTvG6Zkath4"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song-rights-holder-mv-audio"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=WTvG6Zkath4",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "WTvG6Zkath4"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://reikondoh.com/info.html",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability",
-            "recording_format"
-          ],
-          "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-19",
-      "usageLabel": "第14、20、27、31話片尾曲",
-      "versionLabel": "8bit編｜共通歌詞、各編獨立作曲與演唱",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song-rights-holder-mv-audio",
-          "title": "Y学園へ行こう 8bit編（官方MV演唱）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "links": [
-        {
-          "platform": "KADOKAWA",
-          "label": "第5卷租賃 DVD 無字幕片尾特典",
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05",
-          "linkType": "official_landing_page",
-          "region": "JP",
-          "verifiedAt": "2026-11-19",
-          "availability": "unknown"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 8,
-      "titleJa": "侵略魔少女エルゼメキア",
-      "titleRomaji": "Shinryaku Mashoujo Elzemekia",
-      "artistDisplayName": "エルゼメキア（CV：P丸様。）",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-summer",
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ElmwkIvfaAY",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
-          "label": "營運官方貼文存檔列角色演唱名義",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://store.universal-music.co.jp/products/stpr1011",
-          "label": "Universal Music《Sunny!!》第10軌曲序與署名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=vB7DGvJhui8",
-          "label": "侵略魔少女エルゼメキア",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1556015178",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1556015828",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=d4pV_eRj770",
-          "label": "「妖怪学園Y ～Nとの遭遇～」エンディングテーマ『侵略魔少女エルゼメキア』",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "エルゼメキア（CV：P丸様。）"
-        },
-        {
-          "role": "lyrics",
-          "name": "日野晃博"
-        },
-        {
-          "role": "composition",
-          "name": "今泉吾弥"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.youtube.com/watch?v=ElmwkIvfaAY",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ElmwkIvfaAY",
-            "https://store.universal-music.co.jp/products/stpr1011"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://store.universal-music.co.jp/products/stpr1011",
-            "https://www.youtube.com/watch?v=vB7DGvJhui8"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://store.universal-music.co.jp/products/stpr1011"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1011"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://store.universal-music.co.jp/products/stpr1011",
-            "https://music.apple.com/hk/album/1556015178"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1556015178"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1556015828"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1556015828"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=d4pV_eRj770",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "d4pV_eRj770"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=vB7DGvJhui8",
-            "https://store.universal-music.co.jp/products/stpr1011"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "vB7DGvJhui8"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ElmwkIvfaAY"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "ElmwkIvfaAY"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "角色名義及唱片錄音已核；不同話的原TV用段、原播音軌與各官方上架的對應待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第34、41、44、46話片尾曲",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album",
-          "title": "侵略魔少女エルゼメキア",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "stpr-1011",
-          "title": "Sunny!!",
-          "type": "album",
-          "date": {
-            "value": "2021-03-17",
-            "precision": "day"
-          },
-          "artistDisplayName": "P丸様。",
-          "edition": "日本通常盤 CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "侵略魔少女エルゼメキア",
-              "position": 10,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-1011"
-        },
-        {
-          "id": "apple-hk-1556015178",
-          "title": "Sunny!!",
-          "type": "album",
-          "date": {
-            "value": "2021-03-17",
-            "precision": "day"
-          },
-          "artistDisplayName": "Pmarusama",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Sinryaku Mashoujo Eruzemekia",
-              "position": 10,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
-            }
-          ],
-          "label": "STPR Records"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Sinryaku Mashoujo Eruzemekia｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1556015828",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1556015178",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
-        }
-      ],
-      "releaseDate": "2021-03-17"
-    },
-    {
-      "type": "ED",
-      "sequence": 9,
-      "titleJa": "キラボシ共和国国歌",
-      "titleRomaji": "Kiraboshi Kyouwakoku Kokka",
-      "artistDisplayName": "山本そな、小金はな、熊田たまき、小林けんしん、大宰府主婦合唱部“ODEN”",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-39th-ep/",
-          "label": "同期第39話觀後紀錄及製作人貼文",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/39",
-          "label": "第39話逐話片尾曲表",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=jF9nFneYqzc",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 官方TV主題曲索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-          "label": "東京電視台逐話原播日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "日本逐話主題曲及實際輪替集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲交叉記錄",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://x.com/game_yokai/status/1316945944567447555",
-          "label": "製作方公告：公開影片為特別版本",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
-          "label": "權利方影片上架及形式說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=pZXsyy7tfgs",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "role": "lyrics",
-          "name": "日野晃博"
-        },
-        {
-          "role": "composition",
-          "name": "西郷憲一郎"
-        },
-        {
-          "name": "山本そな",
-          "role": "vocals"
-        },
-        {
-          "name": "小金はな",
-          "role": "vocals"
-        },
-        {
-          "name": "熊田たまき",
-          "role": "vocals"
-        },
-        {
-          "name": "小林けんしん",
-          "role": "vocals"
-        },
-        {
-          "name": "大宰府主婦合唱部“ODEN”",
-          "role": "vocals"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=jF9nFneYqzc",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "jF9nFneYqzc"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://kakkon.net/gakuen-y-39th-ep/",
-            "https://www.mau2.com/anime/youkaigakueny/ep/39",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-            "https://www.youtube.com/watch?v=jF9nFneYqzc",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://cal.syoboi.jp/tid/5549/subtitle",
-            "https://kakkon.net/gakuen-y-39th-ep/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=jF9nFneYqzc"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=jF9nFneYqzc",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://kakkon.net/gakuen-y-39th-ep/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=jF9nFneYqzc",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=jF9nFneYqzc"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song-special-video-audio"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=jF9nFneYqzc"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "jF9nFneYqzc"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=pZXsyy7tfgs",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pZXsyy7tfgs"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "原播第39、40話與公佈日10/16分列。官方文字明示YouTube特別版，原播剪輯與第43話劇中用法仍待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第39、40話原TV片尾（2020/10/2、10/9）",
-      "versionLabel": "官方影片特別版與原播片尾分列",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song-special-video-audio",
-          "title": "キラボシ共和国国歌（官方影片特別版）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 10,
-      "titleJa": "宇宙神秘ブギ",
-      "titleRomaji": "Uchuu Shinpi Boogie",
-      "artistDisplayName": "莉犬（すとぷり）",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall",
-        "2021-winter"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/",
-          "label": "Level-5 無字幕片尾及11月27日首用公告",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=7pLcL_FKUIg",
-          "label": "「妖怪学園Y ～Nとの遭遇～」エンディングテーマ『宇宙神秘ブギ』",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=L2NknelL6mE",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲與換曲集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 動畫官方主題曲影片索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
-          "label": "東京電視台第51話播出日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://note.com/stpr/n/n7cf2a13006cf",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-50th-ep/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=1kK8hFe-GWU",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "莉犬（すとぷり）"
-        },
-        {
-          "role": "lyrics",
-          "name": "日野晃博"
-        },
-        {
-          "role": "composition",
-          "name": "今泉吾弥"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/youkaigakueny"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=7pLcL_FKUIg",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "7pLcL_FKUIg"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=L2NknelL6mE",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "L2NknelL6mE"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=L2NknelL6mE",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=L2NknelL6mE"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
-            "https://note.com/stpr/n/n7cf2a13006cf",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=L2NknelL6mE"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song-artist-video-audio"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=L2NknelL6mE",
-            "https://note.com/stpr/n/n7cf2a13006cf"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "L2NknelL6mE"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/",
-            "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
-            "https://kakkon.net/gakuen-y-50th-ep/",
-            "https://www.mau2.com/anime/youkaigakueny"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=1kK8hFe-GWU"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "1kK8hFe-GWU"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability",
-            "platform_links",
-            "releases"
-          ],
-          "note": "Level-5的無字幕片尾與藝人官方製作的影片均可核，正式商購錄音待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-16",
-      "usageLabel": "第47–51話原播片尾。第50話（2020/12/25）劇中另有校歌合唱，片尾仍用本曲。網路特別篇第49.5話另列。",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song-artist-video-audio",
-          "title": "宇宙神秘ブギ（莉犬官方影片演唱）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 11,
-      "titleJa": "ＹＳＰ！",
-      "titleRomaji": "YSP!",
-      "artistDisplayName": "キング・クリームソーダ",
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song",
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2021-winter"
-      ],
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
-          "label": "Level-5 高等部換曲公告",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/53",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-24"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "逐話主題曲與換曲集數",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
-          "label": "Level-5 動畫官方主題曲影片索引",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-          "label": "東京電視台正式片尾曲與詞曲編",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202101/25709_202101230700.html",
-          "label": "BS東テレ第53話節目資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202103/25709_202103261825.html",
-          "label": "東京電視台第62話播出日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=B44jbby77wc",
-          "label": "「妖怪学園Y ～Nとの遭遇～」エンディングテーマ『ＹＳＰ！』",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-63th-ep/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ORosDMI2zpc",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "credits": [
-        {
-          "role": "vocals",
-          "name": "キング・クリームソーダ"
-        },
-        {
-          "role": "lyrics",
-          "name": "日野晃博"
-        },
-        {
-          "role": "composition",
-          "name": "今泉吾弥"
-        },
-        {
-          "role": "arrangement",
-          "name": "西郷憲一郎"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/youkaigakueny/ep/53"
-          ],
-          "verifiedAt": "2026-10-24",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
-            "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202101/25709_202101230700.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202103/25709_202103261825.html",
-            "https://cal.syoboi.jp/tid/5549/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=B44jbby77wc",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "B44jbby77wc"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle",
-            "https://kakkon.net/gakuen-y-63th-ep/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ORosDMI2zpc"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "ORosDMI2zpc"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability",
-            "platform_links"
-          ],
-          "note": "LEVEL5ch與BANDAI SPIRITS分別有上架。唱片版、原播剪輯及兩支影片的畫面差異待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "usageLabel": "第53–62話高等部片尾（2021/1/22–3/26）"
-    },
-    {
-      "type": "ED",
-      "sequence": 12,
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-12",
-      "titleJa": "ギンギラ銀河",
-      "artistDisplayName": "すとぷり",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song",
-      "sources": [
-        {
-          "url": "https://www.stpr.com/discography/artist/2/detail/78/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-52th-ep/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://strawberryprinceforever.stpr.com/",
-          "label": "STPR 精選專輯Happy碟第5軌",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-19"
-        },
-        {
-          "url": "https://store.stpr.com/products/stpr-1006",
-          "label": "STPR 日本通常盤資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1492388645",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1492388990",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1786321560",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-19"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1786321573",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-19"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/37",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny/ep/52",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Gingira Ginga｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1492388990",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1492388645",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "Gingira Ginga｜Apple Music HK（3:19）",
-          "url": "https://music.apple.com/hk/song/1786321573",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1786321560",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle",
-            "https://kakkon.net/gakuen-y-52th-ep/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/",
-            "https://store.stpr.com/products/stpr-1006"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1006"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/",
-            "https://music.apple.com/hk/album/1492388645"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1492388645"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1492388990"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1492388990"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/",
-            "https://music.apple.com/hk/album/1786321560"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1786321560"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1786321573"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1786321573"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-9011"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/78/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
-            "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
-            "https://www.mau2.com/anime/youkaigakueny/ep/37",
-            "https://www.mau2.com/anime/youkaigakueny/ep/52",
-            "https://cal.syoboi.jp/tid/5549/subtitle",
-            "https://kakkon.net/gakuen-y-52th-ep/"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-12"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "edition",
-            "catalog_number",
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "pros-1939"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "edition",
-            "catalog_number",
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "stpr-9050"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "edition",
-            "catalog_number",
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://strawberryprinceforever.stpr.com/"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "stpr-1018-21"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1786321573"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://music.apple.com/hk/song/1786321573"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "edition",
-            "tracklist",
-            "date"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/album/1786321560"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "apple-hk-1786321560"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-summer",
-        "2021-winter"
-      ],
-      "usageLabel": "日本原播第37話（2020/9/18）及第52話（2021/1/15）特別片尾。第52話由劇中決戰後段開始使用。",
-      "lastVerifiedAt": "2026-11-19",
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "逐話錄與同期觀播資料支持第37及52話的結尾用途。第52話音樂從劇情尚在進行時起，保留片尾用途。第38話正篇用曲留待另外確認。",
-          "resumeWhen": "待取得兩話原期正片畫音或分集曲目表，核對實際起點、剪輯及原聲關聯。",
-          "checkedAt": "2026-11-16"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next",
-          "title": "ギンギラ銀河",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "stpr-1006",
-          "title": "すとろべりーねくすとっ！",
-          "type": "album",
-          "date": {
-            "value": "2020-01-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "すとぷり",
-          "edition": "日本通常盤 CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 2,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-1006"
-        },
-        {
-          "id": "apple-hk-1492388645",
-          "title": "すとろべりーねくすとっ！",
-          "type": "album",
-          "date": {
-            "value": "2020-01-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Gingira Ginga",
-              "position": 2,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "apple-hk-1786321560",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Gingira Ginga",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "stpr-9011",
-          "title": "すとろべりーねくすとっ！",
-          "type": "album",
-          "date": {
-            "value": "2020-01-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "すとぷり",
-          "edition": "初回限定ライブ映像盤B（CD+DVD）",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 2,
-              "disc": 1
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-9011"
-        },
-        {
-          "id": "pros-1939",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "artistDisplayName": "すとぷり",
-          "edition": "FC 限定版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "catalogNumber": "PROS-1939"
-        },
-        {
-          "id": "stpr-9050",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "artistDisplayName": "すとぷり",
-          "edition": "初回限定版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "catalogNumber": "STPR-9050"
-        },
-        {
-          "id": "stpr-1018-21",
-          "title": "Strawberry Prince Forever",
-          "type": "compilation",
-          "artistDisplayName": "すとぷり",
-          "edition": "通常版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ギンギラ銀河",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "date": {
-            "value": "2025-01-08",
-            "precision": "day"
-          },
-          "catalogNumber": "STPR-1018/21"
-        }
-      ],
-      "releaseDate": "2020-01-15"
-    },
-    {
-      "type": "ED",
-      "sequence": 13,
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-13",
-      "titleJa": "大宇宙ランデブー",
-      "artistDisplayName": "すとぷり",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song",
-      "sources": [
-        {
-          "url": "https://www.stpr.com/discography/artist/2/detail/68/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/youkaigakueny",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5549/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-63th-ep/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.stpr.com/discography/artist/2/detail/70/",
-          "label": "STPR 數位單曲發行",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1525160123",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1525160125",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1537700813",
-          "label": "Apple Music 香港發行及曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1537700820",
-          "label": "Apple Music 香港曲目入口",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://store.stpr.com/products/stpr-1009",
-          "label": "權利方實體發行日期、曲序及版別",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
-          "label": "東京電視台第63話日期與節目表仍列常規片尾",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
-          "label": "KADOKAWA第8卷特典將此曲標為無字片尾；卷收第29–32話",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08",
-          "label": "KADOKAWA 第8卷租賃 DVD 無字幕片尾特典收錄內容",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-11-19"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Daiuchu Rendezvous｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1525160125",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1525160123",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "Daiuchu Rendezvous｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1537700820",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1537700813",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "platform": "KADOKAWA",
-          "label": "第8卷租賃 DVD 無字幕片尾特典",
-          "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08",
-          "linkType": "official_landing_page",
-          "region": "JP",
-          "verifiedAt": "2026-11-19",
-          "availability": "unknown"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/68/",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
-            "https://www.mau2.com/anime/youkaigakueny",
-            "https://cal.syoboi.jp/tid/5549/subtitle",
-            "https://kakkon.net/gakuen-y-63th-ep/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/70/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/70/",
-            "https://music.apple.com/hk/album/1525160123"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1525160123"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1525160125"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1525160125"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.stpr.com/discography/artist/2/detail/68/",
-            "https://music.apple.com/hk/album/1537700813"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1537700813"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1537700820"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1537700820"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://store.stpr.com/products/stpr-1009"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1009"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "tracklist"
-          ],
-          "sourceUrls": [
-            "https://store.stpr.com/products/stpr-1009",
-            "https://www.stpr.com/discography/artist/2/detail/68/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "stpr-1009"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url",
-            "type"
-          ],
-          "sourceUrls": [
-            "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08"
-          ],
-          "verifiedAt": "2026-11-19",
-          "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "usageLabel": "逐話曲表列第63話（2021/4/2）特別片尾",
-      "lastVerifiedAt": "2026-11-19",
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "東京電視台第63話節目表仍列高等部常規片尾。KADOKAWA第8卷特典列本曲無字片尾，但第8卷收錄第29–32話。逐話交叉來源列本曲作末話特別片尾。",
-          "resumeWhen": "待第63話原片尾掛字或權利方精確明示末話特別片尾，再掛入季度。",
-          "checkedAt": "2026-11-16"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single",
-          "title": "大宇宙ランデブー",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1525160123",
-          "title": "大宇宙ランデブー",
-          "type": "single",
-          "date": {
-            "value": "2020-08-10",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Daiuchu Rendezvous",
-              "position": 1,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "apple-hk-1537700813",
-          "title": "Strawberry Prince",
-          "type": "album",
-          "date": {
-            "value": "2020-11-11",
-            "precision": "day"
-          },
-          "artistDisplayName": "Strawberry Prince",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Daiuchu Rendezvous",
-              "position": 4
-            }
-          ],
-          "label": "STPR Records"
-        },
-        {
-          "id": "stpr-1009",
-          "title": "Strawberry Prince",
-          "type": "album",
-          "date": {
-            "value": "2020-11-11",
-            "precision": "day"
-          },
-          "artistDisplayName": "すとぷり",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "大宇宙ランデブー",
-              "position": 4,
-              "disc": 1
-            }
-          ],
-          "label": "STPR Records",
-          "catalogNumber": "STPR-1009"
-        }
-      ],
-      "releaseDate": "2020-08-10"
-    },
-    {
-      "type": "IN",
-      "sequence": 1,
-      "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-in-1",
-      "titleJa": "Y学園校歌",
-      "artistDisplayName": "寺刃ジンペイたち（作中の斉唱）",
-      "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song",
-      "sources": [
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25709_202012251755.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ncn8Z-m5-rk",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-50th-ep/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://kakkon.net/gakuen-y-63th-ep/",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.universal-music.co.jp/level5/products/uk1aa-00479/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.universal-music.co.jp/level5/products/uk1aa-00478/",
-          "label": "權利方曲目與發行音源說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1547759950",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1547760613",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1547766194",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1547766833",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        }
-      ],
-      "links": [
-        {
-          "platform": "Apple Music",
-          "label": "Y学園校歌 -ワイワイ学園生活-｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1547760613",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1547759950",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "Y学園校歌（劇場原聲帶收錄）｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1547766833",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1547766194",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25709_202012251755.html",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
-            "https://www.youtube.com/watch?v=ncn8Z-m5-rk",
-            "https://kakkon.net/gakuen-y-50th-ep/",
-            "https://kakkon.net/gakuen-y-63th-ep/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-in-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
-            "https://www.universal-music.co.jp/level5/products/uk1aa-00479/",
-            "https://www.youtube.com/watch?v=ncn8Z-m5-rk",
-            "https://kakkon.net/gakuen-y-50th-ep/",
-            "https://kakkon.net/gakuen-y-63th-ep/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ncn8Z-m5-rk"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-official-submission-demo"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ncn8Z-m5-rk"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "ncn8Z-m5-rk"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.universal-music.co.jp/level5/products/uk1aa-00479/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind"
-          ],
-          "sourceUrls": [
-            "https://www.universal-music.co.jp/level5/products/uk1aa-00478/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1547760613"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1547760613"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.universal-music.co.jp/level5/products/uk1aa-00479/",
-            "https://music.apple.com/hk/album/1547759950"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1547759950"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1547766833"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1547766833"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.universal-music.co.jp/level5/products/uk1aa-00478/",
-            "https://music.apple.com/hk/album/1547766194"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1547766194"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25709_202012251755.html",
-            "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
-            "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
-            "https://kakkon.net/gakuen-y-50th-ep/",
-            "https://kakkon.net/gakuen-y-63th-ep/"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-in-1"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-fall",
-        "2021-spring"
-      ],
-      "usageLabel": "日本原播第50話（2020/12/25）大戰前向各地號召合唱；第63話（2021/4/2）為マタロウ送別會的劇中合唱。",
-      "lastVerifiedAt": "2026-11-16",
-      "recordings": [
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-official-submission-demo",
-          "title": "Y学園校歌（官方徵集示範）",
-          "kind": "vocal",
-          "format": "unknown"
-        },
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version",
-          "title": "Y学園校歌 -ワイワイ学園生活-",
-          "kind": "vocal",
-          "format": "unknown"
-        },
-        {
-          "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version",
-          "title": "Y学園校歌（劇場原聲帶收錄）",
-          "kind": "vocal",
-          "format": "unknown"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1547759950",
-          "title": "妖怪学園Y ～Nとの遭遇～（オリジナル・サウンドトラック）",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-20",
-            "precision": "day"
-          },
-          "artistDisplayName": "西郷憲一郎withレベルファイブ・サウンドチーム",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Y学園校歌 -ワイワイ学園生活-",
-              "position": 30,
-              "disc": 1,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version"
-            }
-          ],
-          "label": "Universal Sigma"
-        },
-        {
-          "id": "apple-hk-1547766194",
-          "title": "妖怪学園Y 猫はHEROになれるか（オリジナル・サウンドトラック）",
-          "type": "soundtrack",
-          "date": {
-            "value": "2021-01-20",
-            "precision": "day"
-          },
-          "artistDisplayName": "西郷憲一郎withレベルファイブ・サウンドチーム",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "Y学園校歌（劇場原聲帶收錄）",
-              "position": 63,
-              "disc": 1,
-              "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version"
-            }
-          ],
-          "label": "Universal Sigma"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "同期觀播記錄分開記第50話劇中合唱及其後的〈宇宙神秘ブギ〉片尾。TV原聲帶、電影原聲帶及投稿示範各有發行署名。",
-          "resumeWhen": "待可辨識第50、63話原片掛字或製作方正式逐集合唱名單，核對兩話個別實唱者、剪輯和正式錄音的關係。",
-          "checkedAt": "2026-11-16"
-        }
-      ]
-    }
-  ],
+  {
+    "type": "OP",
+    "sequence": 1,
+    "titleJa": "ギンギラ銀河",
+    "titleRomaji": "Gingira Ginga",
+    "artistDisplayName": "すとぷり",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2019-fall",
+      "2020-winter",
+      "2020-spring",
+      "2020-summer"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/14",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/24",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+        "label": "BSテレ東署名及詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/topics/191223.html",
+        "label": "Level-5 原播首話日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
+        "label": "東京電視台第29話新片頭",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.stpr.com/discography/artist/2/detail/78/",
+        "label": "STPR 原專輯第2軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://strawberryprinceforever.stpr.com/",
+        "label": "STPR 精選專輯Happy碟第5軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "url": "https://store.stpr.com/products/stpr-1006",
+        "label": "STPR 日本通常盤資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1492388645",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1492388990",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1786321560",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1786321573",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=clh2UXayN_I",
+        "label": "「妖怪学園Y ～Nとの遭遇～」オープニングテーマ『ギンギラ銀河』",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=H_rd_qjk6sI",
+        "label": "【妖怪ウォッチOP】ギンギラ銀河／すとぷり【ナユタン星人】",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://prtimes.jp/main/html/rd/p/000000269.000059399.html",
+        "label": "權利方精選收錄及詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
+        "label": "KADOKAWA 第1卷租賃 DVD 無字幕片頭特典收錄內容",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-11-19"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "すとぷり"
+      },
+      {
+        "role": "lyrics",
+        "name": "ナユタン星人"
+      },
+      {
+        "role": "composition",
+        "name": "ナユタン星人"
+      },
+      {
+        "role": "arrangement",
+        "name": "ナユタン星人"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/youkaigakueny/ep/14"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/youkaigakueny/ep/24"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://www.youkai-watch.jp/topics/191223.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/",
+          "https://store.stpr.com/products/stpr-1006"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1006"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/",
+          "https://music.apple.com/hk/album/1492388645"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1492388645"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1492388990"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1492388990"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/",
+          "https://music.apple.com/hk/album/1786321560"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1786321560"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1786321573"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1786321573"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=clh2UXayN_I",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "clh2UXayN_I"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=H_rd_qjk6sI",
+          "https://www.stpr.com/discography/artist/2/detail/78/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "H_rd_qjk6sI"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+          "https://www.stpr.com/discography/artist/2/detail/78/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-9011"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "catalog_number",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "pros-1939"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "catalog_number",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "stpr-9050"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "catalog_number",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "stpr-1018-21"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1786321573"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://music.apple.com/hk/song/1786321573"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/album/1786321560"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "apple-hk-1786321560"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "遊戲片尾與動畫原用法分立，另有第37、52話特殊片尾；原播掛字有待核實。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-19",
+    "usageLabel": "日本原播第1–28話常規片頭。第37及52話改作特別片尾，詳見同曲的片尾用途。",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next",
+        "title": "ギンギラ銀河",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "stpr-1006",
+        "title": "すとろべりーねくすとっ！",
+        "type": "album",
+        "date": {
+          "value": "2020-01-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "すとぷり",
+        "edition": "日本通常盤 CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 2,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-1006"
+      },
+      {
+        "id": "apple-hk-1492388645",
+        "title": "すとろべりーねくすとっ！",
+        "type": "album",
+        "date": {
+          "value": "2020-01-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Gingira Ginga",
+            "position": 2,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "apple-hk-1786321560",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Gingira Ginga",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "stpr-9011",
+        "title": "すとろべりーねくすとっ！",
+        "type": "album",
+        "date": {
+          "value": "2020-01-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "すとぷり",
+        "edition": "初回限定ライブ映像盤B（CD+DVD）",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 2,
+            "disc": 1
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-9011"
+      },
+      {
+        "id": "pros-1939",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "artistDisplayName": "すとぷり",
+        "edition": "FC 限定版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "catalogNumber": "PROS-1939"
+      },
+      {
+        "id": "stpr-9050",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "artistDisplayName": "すとぷり",
+        "edition": "初回限定版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "catalogNumber": "STPR-9050"
+      },
+      {
+        "id": "stpr-1018-21",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "artistDisplayName": "すとぷり",
+        "edition": "通常版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "catalogNumber": "STPR-1018/21"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Gingira Ginga｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1492388990",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1492388645",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "Gingira Ginga｜Apple Music HK（3:19）",
+        "url": "https://music.apple.com/hk/song/1786321573",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1786321560",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "platform": "KADOKAWA",
+        "label": "第1卷租賃 DVD 無字幕片頭特典",
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "verifiedAt": "2026-11-19",
+        "availability": "unknown"
+      }
+    ],
+    "releaseDate": "2020-01-15"
+  },
+  {
+    "type": "OP",
+    "sequence": 2,
+    "titleJa": "大宇宙ランデブー",
+    "titleRomaji": "Dai Uchuu Rendezvous",
+    "artistDisplayName": "すとぷり",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-summer",
+      "2020-fall",
+      "2021-winter"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲與換曲集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 動畫官方主題曲影片索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
+        "label": "東京電視台第29話片頭",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25709_202010091825.html",
+        "label": "東京電視台第40話片頭",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
+        "label": "東京電視台第51話片頭及詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.stpr.com/discography/artist/2/detail/70/",
+        "label": "STPR 數位單曲發行",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.stpr.com/discography/artist/2/detail/68/",
+        "label": "STPR 專輯發行及第4軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1525160123",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1525160125",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1537700813",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537700820",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Q60Xbp1BSCc",
+        "label": "「妖怪学園Y ～Nとの遭遇～」オープニングテーマ『大宇宙ランデブー』",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=sB7X6EtVtgo",
+        "label": "【妖怪学園Y】大宇宙ランデブー／すとぷり【ナユタン星人】",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://note.com/stpr/n/nfca2a44ef516",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://store.stpr.com/products/stpr-1009",
+        "label": "權利方實體發行日期、曲序及版別",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-37th-ep/",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/52",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ZYyLqIToGxU",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "すとぷり"
+      },
+      {
+        "role": "lyrics",
+        "name": "ナユタン星人"
+      },
+      {
+        "role": "composition",
+        "name": "ナユタン星人"
+      },
+      {
+        "role": "arrangement",
+        "name": "ナユタン星人"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/youkaigakueny"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202007/25709_202007241825.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25709_202010091825.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/70/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/70/",
+          "https://music.apple.com/hk/album/1525160123"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1525160123"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1525160125"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1525160125"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/68/",
+          "https://music.apple.com/hk/album/1537700813"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1537700813"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537700820"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1537700820"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=Q60Xbp1BSCc",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "Q60Xbp1BSCc"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=sB7X6EtVtgo",
+          "https://www.stpr.com/discography/artist/2/detail/70/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "sB7X6EtVtgo"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://note.com/stpr/n/nfca2a44ef516",
+          "https://www.stpr.com/discography/artist/2/detail/68/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://store.stpr.com/products/stpr-1009"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1009"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://store.stpr.com/products/stpr-1009",
+          "https://www.stpr.com/discography/artist/2/detail/68/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1009"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/68/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+          "https://kakkon.net/gakuen-y-37th-ep/",
+          "https://www.mau2.com/anime/youkaigakueny/ep/52",
+          "https://www.mau2.com/anime/youkaigakueny"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ZYyLqIToGxU"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "ZYyLqIToGxU"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "第37話按同期觀播所記開場掛字，與逐話資料庫概括列全段片頭有別。第58話劇中片段及第63話特殊片尾另留待核。",
+        "resumeWhen": "待原期可公開瀏覽的逐集畫音或權利方署名，核對剪輯及分區供應。",
+        "checkedAt": "2026-11-16"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-16",
+    "usageLabel": "第29–36、38–51話原播常規片頭。第37話從劇情直接開始並呈現開場掛字，第52話省略片頭。",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single",
+        "title": "大宇宙ランデブー",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1525160123",
+        "title": "大宇宙ランデブー",
+        "type": "single",
+        "date": {
+          "value": "2020-08-10",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Daiuchu Rendezvous",
+            "position": 1,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "apple-hk-1537700813",
+        "title": "Strawberry Prince",
+        "type": "album",
+        "date": {
+          "value": "2020-11-11",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Daiuchu Rendezvous",
+            "position": 4
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "stpr-1009",
+        "title": "Strawberry Prince",
+        "type": "album",
+        "date": {
+          "value": "2020-11-11",
+          "precision": "day"
+        },
+        "artistDisplayName": "すとぷり",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "大宇宙ランデブー",
+            "position": 4,
+            "disc": 1
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-1009"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Daiuchu Rendezvous｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1525160125",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1525160123",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "Daiuchu Rendezvous｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1537700820",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1537700813",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "releaseDate": "2020-08-10"
+  },
+  {
+    "type": "OP",
+    "sequence": 3,
+    "titleJa": "いにしえロマンティック",
+    "titleRomaji": "Inishie Romantic",
+    "artistDisplayName": "P丸様。feat.YSPクラブ",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2021-winter",
+      "2021-spring"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
+        "label": "Level-5 高等部首播換曲公告",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲與換曲集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 動畫官方主題曲影片索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+        "label": "東京電視台正式歌唱名義及詞曲",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
+        "label": "東京電視台第63話片頭",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://linkco.re/507qDYEh?lang=ja",
+        "label": "TuneCore Japan 數位單曲",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://store.universal-music.co.jp/products/stpr1011",
+        "label": "Universal Music《Sunny!!》STPR-1011曲序及署名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1550271869",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1550271873",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1556015178",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1556015670",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LWAxX3Mi4Go",
+        "label": "「妖怪学園Y ～Nとの遭遇～」オープニングテーマ『いにしえロマンティック』",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ip1Jk6ahD1k",
+        "label": "【妖怪学園Y】いにしえロマンティック/P丸様。feat.YSPクラブ【ナユタン星人】",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "P丸様。feat.YSPクラブ"
+      },
+      {
+        "role": "lyrics",
+        "name": "ナユタン星人"
+      },
+      {
+        "role": "composition",
+        "name": "ナユタン星人"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://linkco.re/507qDYEh?lang=ja"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://linkco.re/507qDYEh?lang=ja",
+          "https://music.apple.com/hk/album/1550271869"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1550271869"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1550271873"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1550271873"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://store.universal-music.co.jp/products/stpr1011",
+          "https://music.apple.com/hk/album/1556015178"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1556015178"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1556015670"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1556015670"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://store.universal-music.co.jp/products/stpr1011"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1011"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=LWAxX3Mi4Go",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "LWAxX3Mi4Go"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ip1Jk6ahD1k",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "ip1Jk6ahD1k"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "高等部預排及逐話曲表一致。音樂發行與實際TV剪輯的對應待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第53–63話高等部片頭（2021/1/22起）",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single",
+        "title": "いにしえロマンティック",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1550271869",
+        "title": "いにしえロマンティック",
+        "type": "single",
+        "date": {
+          "value": "2021-01-23",
+          "precision": "day"
+        },
+        "artistDisplayName": "Nayutan Seijin & Pmarusama",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "いにしえロマンティック",
+            "position": 1,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single"
+          }
+        ]
+      },
+      {
+        "id": "apple-hk-1556015178",
+        "title": "Sunny!!",
+        "type": "album",
+        "date": {
+          "value": "2021-03-17",
+          "precision": "day"
+        },
+        "artistDisplayName": "Pmarusama",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Inishie Romantic",
+            "position": 9
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "stpr-1011",
+        "title": "Sunny!!",
+        "type": "album",
+        "date": {
+          "value": "2021-03-17",
+          "precision": "day"
+        },
+        "artistDisplayName": "P丸様。",
+        "edition": "日本通常盤 CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "いにしえロマンティック",
+            "position": 9
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-1011"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "いにしえロマンティック｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1550271873",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1550271869",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-3-song-digital-single"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "Inishie Romantic｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1556015670",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1556015178",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "platform": "Spotify",
+        "label": "いにしえロマンティック｜Spotify",
+        "url": "https://open.spotify.com/track/3B0ycsAFuMmjNCoSrHIA7z",
+        "linkType": "direct_track",
+        "region": "UNKNOWN",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "releaseDate": "2021-01-23"
+  },
+  {
+    "type": "ED",
+    "sequence": 1,
+    "titleJa": "生まれ変わっても",
+    "titleRomaji": "Umarekawatte mo",
+    "artistDisplayName": "望原カナ（CV：花澤香菜）",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/topics/191223.html",
+        "label": "LEVEL5｜首話及望原カナ由花澤香菜演出",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+        "label": "東京電視台第1話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=8JGk6d2K874",
+        "label": "Level-5 第1話原篇",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "まうまう｜第1與63話主題曲欄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "第1話歌曲及演唱逐話曲表",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-osaka.co.jp/onair/detail/oaid=1795589/",
+        "label": "大阪電視台｜第1話2019-12-27 18:00與オー・エル・エム",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-start/",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://anime-research.seesaa.net/article/473264910.html",
+        "label": "アニメ調査室｜ED1明列第1話與花澤香菜",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549",
+        "label": "しょぼいカレンダー｜第1話角色與詞曲，第63話片尾轉用",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://umetyan2912.hatenablog.com/entry/2020/07/19/214443",
+        "label": "分話觀看筆記｜第1話ED演唱及詞曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "credits": [
+      {
+        "name": "望原カナ（CV：花澤香菜）",
+        "role": "vocals"
+      },
+      {
+        "name": "日野晃博",
+        "role": "lyrics"
+      },
+      {
+        "name": "今泉吾弥",
+        "role": "composition"
+      },
+      {
+        "name": "花澤香菜",
+        "role": "group_member",
+        "groupName": "望原カナ（CV：花澤香菜）"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/topics/191223.html",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1795589/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://anime-research.seesaa.net/article/473264910.html",
+          "https://cal.syoboi.jp/tid/5549",
+          "https://umetyan2912.hatenablog.com/entry/2020/07/19/214443"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/topics/191223.html",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1795589/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://anime-research.seesaa.net/article/473264910.html",
+          "https://cal.syoboi.jp/tid/5549",
+          "https://umetyan2912.hatenablog.com/entry/2020/07/19/214443"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/topics/191223.html",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1795589/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://anime-research.seesaa.net/article/473264910.html",
+          "https://cal.syoboi.jp/tid/5549",
+          "https://umetyan2912.hatenablog.com/entry/2020/07/19/214443"
+        ],
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "releases",
+          "platform_links",
+          "official_video",
+          "arrangement"
+        ],
+        "note": "首話分集記載與系列常規歌曲分開。待核片尾掛字、編曲及個別發行音源。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "usageLabel": "第 1 話特別片尾（2019-12-27），分話記錄列望原カナ演唱。"
+  },
+  {
+    "type": "ED",
+    "sequence": 2,
+    "titleJa": "Y学園へ行こう ワイワイ編",
+    "titleRomaji": "Y Gakuen e Ikou Waiwai-hen",
+    "artistDisplayName": "ろん",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-winter",
+      "2020-spring",
+      "2020-summer"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
+        "label": "Level-5 電影企劃的官方MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+        "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+        "label": "KADOKAWA 無字幕輪替片尾特典",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=LyB2gFCd6eo",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+        "label": "權利方影片上架及形式說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
+        "label": "KADOKAWA 第1卷租賃 DVD 無字幕片尾特典收錄內容",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-11-19"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "ろん"
+      },
+      {
+        "role": "lyrics",
+        "name": "ピノリーノ"
+      },
+      {
+        "role": "composition",
+        "name": "ぽこ"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=LyB2gFCd6eo",
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "LyB2gFCd6eo"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=LyB2gFCd6eo"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song-rights-holder-mv-audio"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=LyB2gFCd6eo",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "LyB2gFCd6eo"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability",
+          "recording_format"
+        ],
+        "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-19",
+    "usageLabel": "第2、6、11、17、22、28、33話片尾曲",
+    "versionLabel": "ワイワイ編｜共通歌詞、各編獨立作曲與演唱",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-2-song-rights-holder-mv-audio",
+        "title": "Y学園へ行こう ワイワイ編（官方MV演唱）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "platform": "KADOKAWA",
+        "label": "第1卷租賃 DVD 無字幕片尾特典",
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec01",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "verifiedAt": "2026-11-19",
+        "availability": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 3,
+    "titleJa": "Y学園へ行こう 疾走編",
+    "titleRomaji": "Y Gakuen e Ikou Shisshou-hen",
+    "artistDisplayName": "96猫",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-winter",
+      "2020-spring",
+      "2020-summer"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
+        "label": "Level-5 電影企劃的官方MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+        "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+        "label": "KADOKAWA 無字幕輪替片尾特典",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PZkwcpPg0FI",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+        "label": "權利方影片上架及形式說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02",
+        "label": "KADOKAWA 第2卷租賃 DVD 無字幕片尾特典收錄內容",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-11-19"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "96猫"
+      },
+      {
+        "role": "lyrics",
+        "name": "ピノリーノ"
+      },
+      {
+        "role": "composition",
+        "name": "しょー"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=PZkwcpPg0FI",
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "PZkwcpPg0FI"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=PZkwcpPg0FI"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song-rights-holder-mv-audio"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=PZkwcpPg0FI",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "PZkwcpPg0FI"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability",
+          "recording_format"
+        ],
+        "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-19",
+    "usageLabel": "第3、7、12、18、23、29、36話片尾曲",
+    "versionLabel": "疾走編｜共通歌詞、各編獨立作曲與演唱",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-3-song-rights-holder-mv-audio",
+        "title": "Y学園へ行こう 疾走編（官方MV演唱）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "platform": "KADOKAWA",
+        "label": "第2卷租賃 DVD 無字幕片尾特典",
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec02",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "verifiedAt": "2026-11-19",
+        "availability": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 4,
+    "titleJa": "Y学園へ行こう 青春ロック編",
+    "titleRomaji": "Y Gakuen e Ikou Seishun Rock-hen",
+    "artistDisplayName": "+α/あるふぁきゅん。",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-winter",
+      "2020-spring",
+      "2020-summer"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
+        "label": "Level-5 電影企劃的官方MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+        "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+        "label": "KADOKAWA 無字幕輪替片尾特典",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5VGHV9BBoJ8",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+        "label": "權利方影片上架及形式說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03",
+        "label": "KADOKAWA 第3卷租賃 DVD 無字幕片尾特典收錄內容",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-11-19"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "+α/あるふぁきゅん。"
+      },
+      {
+        "role": "lyrics",
+        "name": "ピノリーノ"
+      },
+      {
+        "role": "composition",
+        "name": "ゴイサーマン"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=5VGHV9BBoJ8",
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "5VGHV9BBoJ8"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=5VGHV9BBoJ8"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song-rights-holder-mv-audio"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=5VGHV9BBoJ8",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "5VGHV9BBoJ8"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability",
+          "recording_format"
+        ],
+        "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-19",
+    "usageLabel": "第4、9、13、19、26、30話片尾曲",
+    "versionLabel": "青春ロック編｜共通歌詞、各編獨立作曲與演唱",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-4-song-rights-holder-mv-audio",
+        "title": "Y学園へ行こう 青春ロック編（官方MV演唱）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "platform": "KADOKAWA",
+        "label": "第3卷租賃 DVD 無字幕片尾特典",
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec03",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "verifiedAt": "2026-11-19",
+        "availability": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 5,
+    "titleJa": "Y学園へ行こう 学園ドタバタ編",
+    "titleRomaji": "Y Gakuen e Ikou Gakuen Dotabata-hen",
+    "artistDisplayName": "莉犬（すとぷり）",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-winter",
+      "2020-spring",
+      "2020-summer"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
+        "label": "Level-5 電影企劃的官方MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/24",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+        "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+        "label": "KADOKAWA 無字幕輪替片尾特典",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NB2hlxugyaU",
+        "label": "【映画 妖怪学園Y】Y学園へ行こう 学園ドタバタ編【莉犬】",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.stpr.com/discography/artist/7/detail/123/",
+        "label": "STPR 莉犬《タイムカプセル》第2軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://store.stpr.com/products/stpr-1005",
+        "label": "STPR 日本通常盤資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1489406580",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1489406918",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04",
+        "label": "KADOKAWA 第4卷租賃 DVD 無字幕片尾特典收錄內容",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-11-19"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "莉犬（すとぷり）"
+      },
+      {
+        "role": "lyrics",
+        "name": "ピノリーノ"
+      },
+      {
+        "role": "composition",
+        "name": "サカモフ（坂本英城）"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/youkaigakueny/ep/24"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_7.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=NB2hlxugyaU",
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "NB2hlxugyaU"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/7/detail/123/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/7/detail/123/",
+          "https://store.stpr.com/products/stpr-1005"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1005"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/7/detail/123/",
+          "https://music.apple.com/hk/album/1489406580"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1489406580"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1489406918"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1489406918"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "官方把本篇列為五首輪替片尾之一。已發行《タイムカプセル》原曲與原播剪輯仍待比對。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-19",
+    "usageLabel": "第5、10、15、21、24、32話TV片尾；同曲另用於2019劇場版",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule",
+        "title": "Y学園へ行こう 学園ドタバタ編",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "stpr-1005",
+        "title": "タイムカプセル",
+        "type": "album",
+        "date": {
+          "value": "2019-12-11",
+          "precision": "day"
+        },
+        "artistDisplayName": "莉犬",
+        "edition": "日本通常盤 CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "Y学園へ行こう 学園ドタバタ編",
+            "position": 2,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-1005"
+      },
+      {
+        "id": "apple-hk-1489406580",
+        "title": "タイムカプセル",
+        "type": "album",
+        "date": {
+          "value": "2019-12-11",
+          "precision": "day"
+        },
+        "artistDisplayName": "Rinu",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Ygakuene Ikou Gakuen Dotabatahen",
+            "position": 2,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
+          }
+        ],
+        "label": "STPR Records"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Ygakuene Ikou Gakuen Dotabatahen｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1489406918",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1489406580",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-5-song-time-capsule"
+      },
+      {
+        "platform": "KADOKAWA",
+        "label": "第4卷租賃 DVD 無字幕片尾特典",
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec04",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "verifiedAt": "2026-11-19",
+        "availability": "unknown"
+      }
+    ],
+    "releaseDate": "2019-12-11",
+    "versionLabel": "学園ドタバタ編｜共通歌詞、各編獨立作曲與演唱"
+  },
+  {
+    "type": "ED",
+    "sequence": 6,
+    "titleJa": "リターントゥ地球",
+    "titleRomaji": "Return to Chikyuu",
+    "artistDisplayName": "戸松遥",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-winter",
+      "2020-spring",
+      "2020-summer",
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
+        "label": "官方宣傳貼文的公開存檔，標示戸松遥演唱",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://utaten.com/lyric/mi21112703/",
+        "label": "歌曲詞曲署名交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=OkitvMxxs40",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
+        "label": "權利方影片上架及形式說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Is-Bu5wX5aY",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "戸松遥"
+      },
+      {
+        "role": "lyrics",
+        "name": "日野晃博"
+      },
+      {
+        "role": "composition",
+        "name": "今泉吾弥"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=OkitvMxxs40",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "OkitvMxxs40"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.youtube.com/watch?v=OkitvMxxs40",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_6.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://utaten.com/lyric/mi21112703/",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=OkitvMxxs40"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song-level5-published-ed-audio"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=OkitvMxxs40"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "OkitvMxxs40"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=Is-Bu5wX5aY",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "Is-Bu5wX5aY"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "兩個官方影片的標示時長相同，實際剪輯和商購錄音待核。第38話有劇中接入片尾的線索。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第8、16、25、35、38、42、43、45話片尾曲",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-6-song-level5-published-ed-audio",
+        "title": "リターントゥ地球（公開片尾影片音源）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 7,
+    "titleJa": "Y学園へ行こう 8bit編",
+    "titleRomaji": "Y Gakuen e Ikou 8bit-hen",
+    "artistDisplayName": "そらる",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-spring",
+      "2020-summer"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/y-gakuen-movie/",
+        "label": "Level-5 電影企劃的官方MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html",
+        "label": "第一方本曲資料；支持欄位依逐曲證據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/14",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+        "label": "BSテレ東輪替歌的正式詞曲及演唱署名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+        "label": "KADOKAWA 無字幕輪替片尾特典",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://reikondoh.com/info.html",
+        "label": "ねこうどん（近藤嶺）公布作曲、編曲及4月3日首用",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=WTvG6Zkath4",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/",
+        "label": "權利方影片上架及形式說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05",
+        "label": "KADOKAWA 第5卷租賃 DVD 無字幕片尾特典收錄內容",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-11-19"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "そらる"
+      },
+      {
+        "role": "lyrics",
+        "name": "ピノリーノ"
+      },
+      {
+        "name": "ねこうどん（近藤嶺）",
+        "role": "composition"
+      },
+      {
+        "name": "ねこうどん（近藤嶺）",
+        "role": "arrangement"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/news/index.html"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/youkaigakueny/ep/14"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_5.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_4.html",
+          "https://reikondoh.com/info.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202002/25709_202002080700.html",
+          "https://reikondoh.com/info.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=WTvG6Zkath4",
+          "https://www.youkai-watch.jp/y-gakuen-movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "WTvG6Zkath4"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=WTvG6Zkath4"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song-rights-holder-mv-audio"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=WTvG6Zkath4",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/special/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "WTvG6Zkath4"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://reikondoh.com/info.html",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/201912/25709_201912280700.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability",
+          "recording_format"
+        ],
+        "note": "輪播各編共享歌詞，旋律與演唱者分開。未核可商購或可等同原播剪輯的錄音。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-19",
+    "usageLabel": "第14、20、27、31話片尾曲",
+    "versionLabel": "8bit編｜共通歌詞、各編獨立作曲與演唱",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-7-song-rights-holder-mv-audio",
+        "title": "Y学園へ行こう 8bit編（官方MV演唱）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "platform": "KADOKAWA",
+        "label": "第5卷租賃 DVD 無字幕片尾特典",
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec05",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "verifiedAt": "2026-11-19",
+        "availability": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 8,
+    "titleJa": "侵略魔少女エルゼメキア",
+    "titleRomaji": "Shinryaku Mashoujo Elzemekia",
+    "artistDisplayName": "エルゼメキア（CV：P丸様。）",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-summer",
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ElmwkIvfaAY",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
+        "label": "營運官方貼文存檔列角色演唱名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://store.universal-music.co.jp/products/stpr1011",
+        "label": "Universal Music《Sunny!!》第10軌曲序與署名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vB7DGvJhui8",
+        "label": "侵略魔少女エルゼメキア",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1556015178",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1556015828",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=d4pV_eRj770",
+        "label": "「妖怪学園Y ～Nとの遭遇～」エンディングテーマ『侵略魔少女エルゼメキア』",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "エルゼメキア（CV：P丸様。）"
+      },
+      {
+        "role": "lyrics",
+        "name": "日野晃博"
+      },
+      {
+        "role": "composition",
+        "name": "今泉吾弥"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://twfan.net/hashtag/%E5%A6%96%E6%80%AA%E5%AD%A6%E5%9C%92Y/new/11",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.youtube.com/watch?v=ElmwkIvfaAY",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ElmwkIvfaAY",
+          "https://store.universal-music.co.jp/products/stpr1011"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://store.universal-music.co.jp/products/stpr1011",
+          "https://www.youtube.com/watch?v=vB7DGvJhui8"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://store.universal-music.co.jp/products/stpr1011"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1011"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://store.universal-music.co.jp/products/stpr1011",
+          "https://music.apple.com/hk/album/1556015178"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1556015178"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1556015828"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1556015828"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=d4pV_eRj770",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "d4pV_eRj770"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=vB7DGvJhui8",
+          "https://store.universal-music.co.jp/products/stpr1011"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "vB7DGvJhui8"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ElmwkIvfaAY"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "ElmwkIvfaAY"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "角色名義及唱片錄音已核；不同話的原TV用段、原播音軌與各官方上架的對應待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第34、41、44、46話片尾曲",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album",
+        "title": "侵略魔少女エルゼメキア",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "stpr-1011",
+        "title": "Sunny!!",
+        "type": "album",
+        "date": {
+          "value": "2021-03-17",
+          "precision": "day"
+        },
+        "artistDisplayName": "P丸様。",
+        "edition": "日本通常盤 CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "侵略魔少女エルゼメキア",
+            "position": 10,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-1011"
+      },
+      {
+        "id": "apple-hk-1556015178",
+        "title": "Sunny!!",
+        "type": "album",
+        "date": {
+          "value": "2021-03-17",
+          "precision": "day"
+        },
+        "artistDisplayName": "Pmarusama",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Sinryaku Mashoujo Eruzemekia",
+            "position": 10,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
+          }
+        ],
+        "label": "STPR Records"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Sinryaku Mashoujo Eruzemekia｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1556015828",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1556015178",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-8-song-sunny-album"
+      }
+    ],
+    "releaseDate": "2021-03-17"
+  },
+  {
+    "type": "ED",
+    "sequence": 9,
+    "titleJa": "キラボシ共和国国歌",
+    "titleRomaji": "Kiraboshi Kyouwakoku Kokka",
+    "artistDisplayName": "山本そな、小金はな、熊田たまき、小林けんしん、大宰府主婦合唱部“ODEN”",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-39th-ep/",
+        "label": "同期第39話觀後紀錄及製作人貼文",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/39",
+        "label": "第39話逐話片尾曲表",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=jF9nFneYqzc",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 官方TV主題曲索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+        "label": "東京電視台逐話原播日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "日本逐話主題曲及實際輪替集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://x.com/game_yokai/status/1316945944567447555",
+        "label": "製作方公告：公開影片為特別版本",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
+        "label": "權利方影片上架及形式說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pZXsyy7tfgs",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "role": "lyrics",
+        "name": "日野晃博"
+      },
+      {
+        "role": "composition",
+        "name": "西郷憲一郎"
+      },
+      {
+        "name": "山本そな",
+        "role": "vocals"
+      },
+      {
+        "name": "小金はな",
+        "role": "vocals"
+      },
+      {
+        "name": "熊田たまき",
+        "role": "vocals"
+      },
+      {
+        "name": "小林けんしん",
+        "role": "vocals"
+      },
+      {
+        "name": "大宰府主婦合唱部“ODEN”",
+        "role": "vocals"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=jF9nFneYqzc",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "jF9nFneYqzc"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://kakkon.net/gakuen-y-39th-ep/",
+          "https://www.mau2.com/anime/youkaigakueny/ep/39",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+          "https://www.youtube.com/watch?v=jF9nFneYqzc",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5549/subtitle",
+          "https://kakkon.net/gakuen-y-39th-ep/"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=jF9nFneYqzc"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=jF9nFneYqzc",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://kakkon.net/gakuen-y-39th-ep/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=jF9nFneYqzc",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=jF9nFneYqzc"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song-special-video-audio"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=jF9nFneYqzc"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "jF9nFneYqzc"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=pZXsyy7tfgs",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pZXsyy7tfgs"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "原播第39、40話與公佈日10/16分列。官方文字明示YouTube特別版，原播剪輯與第43話劇中用法仍待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第39、40話原TV片尾（2020/10/2、10/9）",
+    "versionLabel": "官方影片特別版與原播片尾分列",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-9-song-special-video-audio",
+        "title": "キラボシ共和国国歌（官方影片特別版）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 10,
+    "titleJa": "宇宙神秘ブギ",
+    "titleRomaji": "Uchuu Shinpi Boogie",
+    "artistDisplayName": "莉犬（すとぷり）",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall",
+      "2021-winter"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/",
+        "label": "Level-5 無字幕片尾及11月27日首用公告",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=7pLcL_FKUIg",
+        "label": "「妖怪学園Y ～Nとの遭遇～」エンディングテーマ『宇宙神秘ブギ』",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=L2NknelL6mE",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲與換曲集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 動畫官方主題曲影片索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
+        "label": "東京電視台第51話播出日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://note.com/stpr/n/n7cf2a13006cf",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-50th-ep/",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1kK8hFe-GWU",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "莉犬（すとぷり）"
+      },
+      {
+        "role": "lyrics",
+        "name": "日野晃博"
+      },
+      {
+        "role": "composition",
+        "name": "今泉吾弥"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/youkaigakueny"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=7pLcL_FKUIg",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "7pLcL_FKUIg"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=L2NknelL6mE",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "L2NknelL6mE"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=L2NknelL6mE",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202101/25709_202101081825.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=L2NknelL6mE"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/",
+          "https://note.com/stpr/n/n7cf2a13006cf",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=L2NknelL6mE"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song-artist-video-audio"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=L2NknelL6mE",
+          "https://note.com/stpr/n/n7cf2a13006cf"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "L2NknelL6mE"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201204/",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
+          "https://kakkon.net/gakuen-y-50th-ep/",
+          "https://www.mau2.com/anime/youkaigakueny"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=1kK8hFe-GWU"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "1kK8hFe-GWU"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability",
+          "platform_links",
+          "releases"
+        ],
+        "note": "Level-5的無字幕片尾與藝人官方製作的影片均可核，正式商購錄音待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-16",
+    "usageLabel": "第47–51話原播片尾。第50話（2020/12/25）劇中另有校歌合唱，片尾仍用本曲。網路特別篇第49.5話另列。",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-10-song-artist-video-audio",
+        "title": "宇宙神秘ブギ（莉犬官方影片演唱）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 11,
+    "titleJa": "ＹＳＰ！",
+    "titleRomaji": "YSP!",
+    "artistDisplayName": "キング・クリームソーダ",
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song",
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2021-winter"
+    ],
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/youkai_watch_jam_youkai_gakuen_y_n_to_no_souguu",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
+        "label": "Level-5 高等部換曲公告",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/53",
+        "label": "本曲逐欄交叉資料；未明欄位不作證",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-24"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "逐話主題曲與換曲集數",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/",
+        "label": "Level-5 動畫官方主題曲影片索引",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+        "label": "東京電視台正式片尾曲與詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202101/25709_202101230700.html",
+        "label": "BS東テレ第53話節目資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202103/25709_202103261825.html",
+        "label": "東京電視台第62話播出日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=B44jbby77wc",
+        "label": "「妖怪学園Y ～Nとの遭遇～」エンディングテーマ『ＹＳＰ！』",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-63th-ep/",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ORosDMI2zpc",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "credits": [
+      {
+        "role": "vocals",
+        "name": "キング・クリームソーダ"
+      },
+      {
+        "role": "lyrics",
+        "name": "日野晃博"
+      },
+      {
+        "role": "composition",
+        "name": "今泉吾弥"
+      },
+      {
+        "role": "arrangement",
+        "name": "西郷憲一郎"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://japan-anime-song.com/youkai-gakuen-y-n-tono-souguu-22383/"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/youkaigakueny/ep/53"
+        ],
+        "verifiedAt": "2026-10-24",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
+          "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202101/25709_202101230700.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202103/25709_202103261825.html",
+          "https://cal.syoboi.jp/tid/5549/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=B44jbby77wc",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/movie/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "B44jbby77wc"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/201215/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/staff/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle",
+          "https://kakkon.net/gakuen-y-63th-ep/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-11"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ORosDMI2zpc"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "ORosDMI2zpc"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability",
+          "platform_links"
+        ],
+        "note": "LEVEL5ch與BANDAI SPIRITS分別有上架。唱片版、原播剪輯及兩支影片的畫面差異待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "usageLabel": "第53–62話高等部片尾（2021/1/22–3/26）"
+  },
+  {
+    "type": "ED",
+    "sequence": 12,
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-12",
+    "titleJa": "ギンギラ銀河",
+    "artistDisplayName": "すとぷり",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song",
+    "sources": [
+      {
+        "url": "https://www.stpr.com/discography/artist/2/detail/78/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-52th-ep/",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://strawberryprinceforever.stpr.com/",
+        "label": "STPR 精選專輯Happy碟第5軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "url": "https://store.stpr.com/products/stpr-1006",
+        "label": "STPR 日本通常盤資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1492388645",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1492388990",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1786321560",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1786321573",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/37",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny/ep/52",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Gingira Ginga｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1492388990",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1492388645",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "Gingira Ginga｜Apple Music HK（3:19）",
+        "url": "https://music.apple.com/hk/song/1786321573",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1786321560",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-19"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549/subtitle",
+          "https://kakkon.net/gakuen-y-52th-ep/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/",
+          "https://store.stpr.com/products/stpr-1006"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1006"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/",
+          "https://music.apple.com/hk/album/1492388645"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1492388645"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1492388990"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1492388990"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/",
+          "https://music.apple.com/hk/album/1786321560"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1786321560"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1786321573"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1786321573"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-9011"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/78/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25709_202009181825.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_3.html",
+          "https://www.tv-tokyo.co.jp/anime/youkai-watch2020/episodes/index_2.html",
+          "https://www.mau2.com/anime/youkaigakueny/ep/37",
+          "https://www.mau2.com/anime/youkaigakueny/ep/52",
+          "https://cal.syoboi.jp/tid/5549/subtitle",
+          "https://kakkon.net/gakuen-y-52th-ep/"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-12"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "catalog_number",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "pros-1939"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "catalog_number",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "stpr-9050"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "edition",
+          "catalog_number",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://strawberryprinceforever.stpr.com/"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "stpr-1018-21"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1786321573"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://music.apple.com/hk/song/1786321573"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/album/1786321560"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "apple-hk-1786321560"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-summer",
+      "2021-winter"
+    ],
+    "usageLabel": "日本原播第37話（2020/9/18）及第52話（2021/1/15）特別片尾。第52話由劇中決戰後段開始使用。",
+    "lastVerifiedAt": "2026-11-19",
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "逐話錄與同期觀播資料支持第37及52話的結尾用途。第52話音樂從劇情尚在進行時起，保留片尾用途。第38話正篇用曲留待另外確認。",
+        "resumeWhen": "待取得兩話原期正片畫音或分集曲目表，核對實際起點、剪輯及原聲關聯。",
+        "checkedAt": "2026-11-16"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next",
+        "title": "ギンギラ銀河",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "stpr-1006",
+        "title": "すとろべりーねくすとっ！",
+        "type": "album",
+        "date": {
+          "value": "2020-01-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "すとぷり",
+        "edition": "日本通常盤 CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 2,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-1006"
+      },
+      {
+        "id": "apple-hk-1492388645",
+        "title": "すとろべりーねくすとっ！",
+        "type": "album",
+        "date": {
+          "value": "2020-01-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Gingira Ginga",
+            "position": 2,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-1-song-strawberry-next"
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "apple-hk-1786321560",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Gingira Ginga",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "stpr-9011",
+        "title": "すとろべりーねくすとっ！",
+        "type": "album",
+        "date": {
+          "value": "2020-01-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "すとぷり",
+        "edition": "初回限定ライブ映像盤B（CD+DVD）",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 2,
+            "disc": 1
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-9011"
+      },
+      {
+        "id": "pros-1939",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "artistDisplayName": "すとぷり",
+        "edition": "FC 限定版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "catalogNumber": "PROS-1939"
+      },
+      {
+        "id": "stpr-9050",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "artistDisplayName": "すとぷり",
+        "edition": "初回限定版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "catalogNumber": "STPR-9050"
+      },
+      {
+        "id": "stpr-1018-21",
+        "title": "Strawberry Prince Forever",
+        "type": "compilation",
+        "artistDisplayName": "すとぷり",
+        "edition": "通常版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ギンギラ銀河",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "date": {
+          "value": "2025-01-08",
+          "precision": "day"
+        },
+        "catalogNumber": "STPR-1018/21"
+      }
+    ],
+    "releaseDate": "2020-01-15"
+  },
+  {
+    "type": "ED",
+    "sequence": 13,
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-13",
+    "titleJa": "大宇宙ランデブー",
+    "artistDisplayName": "すとぷり",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song",
+    "sources": [
+      {
+        "url": "https://www.stpr.com/discography/artist/2/detail/68/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/youkaigakueny",
+        "label": "まうまう｜第1與63話主題曲欄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-63th-ep/",
+        "label": "KAKKON.NET｜第63話末段召喚マタロウ時開始出現本曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.stpr.com/discography/artist/2/detail/70/",
+        "label": "STPR｜2020-08-10數位單曲",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1525160123",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1525160125",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1537700813",
+        "label": "Apple Music 香港發行及曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537700820",
+        "label": "Apple Music 香港曲目入口",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://store.stpr.com/products/stpr-1009",
+        "label": "STPR商店｜Strawberry Prince 2020-11-11通常盤",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
+        "label": "東京電視台｜末話2021-04-02 18:25、製作欄及常規片尾宣傳欄",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/",
+        "label": "KADOKAWA第8卷特典將此曲標為無字片尾；卷收第29–32話",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08",
+        "label": "KADOKAWA 第8卷租賃 DVD 無字幕片尾特典收錄內容",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-11-19"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210402/",
+        "label": "LEVEL5｜第63話原播與當日網路重播另列",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tv-osaka.co.jp/onair/detail/oaid=1936251/",
+        "label": "大阪電視台｜同一錄音名義於第34話片頭，ナユタン星人詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5549",
+        "label": "しょぼいカレンダー｜第1話角色與詞曲，第63話片尾轉用",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://store-annex.universal-music.co.jp/product/stpr1009/",
+        "label": "Universal Music｜通常盤STPR-1009及共通CD第4軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/daiuchu-rendezvous/1525160125",
+        "label": "Apple Music香港｜數位單曲曲目3:28，目錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/daiuchu-rendezvous/1537700820",
+        "label": "Apple Music香港｜專輯第4軌曲目3:26，目錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=NnxuKjBWFWQ",
+        "label": "すとぷり - Topic｜大宇宙ランデブー",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=V38vLw-bzA0",
+        "label": "すとぷり - Topic｜大宇宙ランデブー",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.fanplus.co.jp/news/20200815783335c7d.html",
+        "label": "Fanplus Music｜官方MV首發、頻道與連結",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=sB7X6EtVtgo",
+        "label": "すとぷりちゃんねる｜【妖怪学園Y】大宇宙ランデブー／すとぷり【ナユタン星人】",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1525160125",
+        "label": "Apple Music｜日本｜大宇宙ランデブー",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537700820",
+        "label": "Apple Music｜日本｜大宇宙ランデブー（Strawberry Prince）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Daiuchu Rendezvous｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1525160125",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1525160123",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "Daiuchu Rendezvous｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1537700820",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1537700813",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "platform": "KADOKAWA",
+        "label": "第8卷租賃 DVD 無字幕片尾特典",
+        "url": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08",
+        "linkType": "official_landing_page",
+        "region": "JP",
+        "verifiedAt": "2026-11-19",
+        "availability": "unknown"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1525160125",
+        "platform": "Apple Music",
+        "label": "日本｜大宇宙ランデブー",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537700820",
+        "platform": "Apple Music",
+        "label": "日本｜大宇宙ランデブー（Strawberry Prince）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/70/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/70/",
+          "https://music.apple.com/hk/album/1525160123"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1525160123"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1525160125"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1525160125"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.stpr.com/discography/artist/2/detail/68/",
+          "https://music.apple.com/hk/album/1537700813"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1537700813"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537700820"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1537700820"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://store.stpr.com/products/stpr-1009"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1009"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://store.stpr.com/products/stpr-1009",
+          "https://www.stpr.com/discography/artist/2/detail/68/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "stpr-1009"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08"
+        ],
+        "verifiedAt": "2026-11-19",
+        "targetId": "https://promo.kadokawa.co.jp/mfkids/youkai-watch-dvd/yokai-gakuen/rental/#spec08"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210402/",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1936251/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549",
+          "https://kakkon.net/gakuen-y-63th-ep/",
+          "https://www.stpr.com/discography/artist/2/detail/70/",
+          "https://store.stpr.com/products/stpr-1009",
+          "https://store-annex.universal-music.co.jp/product/stpr1009/",
+          "https://music.apple.com/hk/song/daiuchu-rendezvous/1525160125",
+          "https://music.apple.com/hk/song/daiuchu-rendezvous/1537700820",
+          "https://www.youtube.com/watch?v=NnxuKjBWFWQ",
+          "https://www.youtube.com/watch?v=V38vLw-bzA0",
+          "https://music.fanplus.co.jp/news/20200815783335c7d.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210402/",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1936251/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549",
+          "https://kakkon.net/gakuen-y-63th-ep/",
+          "https://www.stpr.com/discography/artist/2/detail/70/",
+          "https://store.stpr.com/products/stpr-1009",
+          "https://store-annex.universal-music.co.jp/product/stpr1009/",
+          "https://music.apple.com/hk/song/daiuchu-rendezvous/1525160125",
+          "https://music.apple.com/hk/song/daiuchu-rendezvous/1537700820",
+          "https://www.youtube.com/watch?v=NnxuKjBWFWQ",
+          "https://www.youtube.com/watch?v=V38vLw-bzA0",
+          "https://music.fanplus.co.jp/news/20200815783335c7d.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-ed-13"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202104/25709_202104021825.html",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210402/",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1936251/",
+          "https://www.mau2.com/anime/youkaigakueny",
+          "https://cal.syoboi.jp/tid/5549",
+          "https://kakkon.net/gakuen-y-63th-ep/",
+          "https://www.stpr.com/discography/artist/2/detail/70/",
+          "https://store.stpr.com/products/stpr-1009",
+          "https://store-annex.universal-music.co.jp/product/stpr1009/",
+          "https://music.apple.com/hk/song/daiuchu-rendezvous/1525160125",
+          "https://music.apple.com/hk/song/daiuchu-rendezvous/1537700820",
+          "https://www.youtube.com/watch?v=NnxuKjBWFWQ",
+          "https://www.youtube.com/watch?v=V38vLw-bzA0",
+          "https://music.fanplus.co.jp/news/20200815783335c7d.html"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=sB7X6EtVtgo"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sB7X6EtVtgo"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=NnxuKjBWFWQ"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "NnxuKjBWFWQ"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=V38vLw-bzA0"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "V38vLw-bzA0"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1525160125"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1525160125"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537700820"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537700820"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://store.stpr.com/products/stpr-1009",
+          "https://store-annex.universal-music.co.jp/product/stpr1009/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "stpr-1009"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2021-spring"
+    ],
+    "usageLabel": "第 63 話特別片尾（2021-04-02），歌曲在劇情尾段已開始。",
+    "lastVerifiedAt": "2026-12-26",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability"
+        ],
+        "note": "第 63 話按分話表及觀映記錄區分片尾與系列片頭。待核原播尾段能否對應單曲或專輯錄音。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single",
+        "title": "大宇宙ランデブー",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1525160123",
+        "title": "大宇宙ランデブー",
+        "type": "single",
+        "date": {
+          "value": "2020-08-10",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Daiuchu Rendezvous",
+            "position": 1,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-op-2-song-digital-single"
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "apple-hk-1537700813",
+        "title": "Strawberry Prince",
+        "type": "album",
+        "date": {
+          "value": "2020-11-11",
+          "precision": "day"
+        },
+        "artistDisplayName": "Strawberry Prince",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Daiuchu Rendezvous",
+            "position": 4
+          }
+        ],
+        "label": "STPR Records"
+      },
+      {
+        "id": "stpr-1009",
+        "title": "Strawberry Prince",
+        "type": "album",
+        "date": {
+          "value": "2020-11-11",
+          "precision": "day"
+        },
+        "artistDisplayName": "すとぷり",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "大宇宙ランデブー",
+            "position": 4,
+            "disc": 1
+          }
+        ],
+        "label": "STPR Records",
+        "catalogNumber": "STPR-1009"
+      }
+    ],
+    "releaseDate": "2020-08-10",
+    "credits": [
+      {
+        "name": "すとぷり",
+        "role": "vocals"
+      },
+      {
+        "name": "ナユタン星人",
+        "role": "lyrics"
+      },
+      {
+        "name": "ナユタン星人",
+        "role": "composition"
+      },
+      {
+        "name": "ナユタン星人",
+        "role": "arrangement"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 1,
+    "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-in-1",
+    "titleJa": "Y学園校歌",
+    "artistDisplayName": "寺刃ジンペイたち（作中の斉唱）",
+    "songId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song",
+    "sources": [
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25709_202012251755.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ncn8Z-m5-rk",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-50th-ep/",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://kakkon.net/gakuen-y-63th-ep/",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.universal-music.co.jp/level5/products/uk1aa-00479/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.universal-music.co.jp/level5/products/uk1aa-00478/",
+        "label": "權利方曲目與發行音源說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1547759950",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1547760613",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1547766194",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1547766833",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      }
+    ],
+    "links": [
+      {
+        "platform": "Apple Music",
+        "label": "Y学園校歌 -ワイワイ学園生活-｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1547760613",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1547759950",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "Y学園校歌（劇場原聲帶收錄）｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1547766833",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1547766194",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25709_202012251755.html",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
+          "https://www.youtube.com/watch?v=ncn8Z-m5-rk",
+          "https://kakkon.net/gakuen-y-50th-ep/",
+          "https://kakkon.net/gakuen-y-63th-ep/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-in-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
+          "https://www.universal-music.co.jp/level5/products/uk1aa-00479/",
+          "https://www.youtube.com/watch?v=ncn8Z-m5-rk",
+          "https://kakkon.net/gakuen-y-50th-ep/",
+          "https://kakkon.net/gakuen-y-63th-ep/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ncn8Z-m5-rk"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-official-submission-demo"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ncn8Z-m5-rk"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "ncn8Z-m5-rk"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.universal-music.co.jp/level5/products/uk1aa-00479/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.universal-music.co.jp/level5/products/uk1aa-00478/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1547760613"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1547760613"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.universal-music.co.jp/level5/products/uk1aa-00479/",
+          "https://music.apple.com/hk/album/1547759950"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1547759950"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1547766833"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1547766833"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.universal-music.co.jp/level5/products/uk1aa-00478/",
+          "https://music.apple.com/hk/album/1547766194"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1547766194"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25709_202012251755.html",
+          "https://www.tv-osaka.co.jp/onair/detail/oaid=1980362/",
+          "https://www.youkai-watch.jp/yokai-gakuen-y-info/topics/210326/",
+          "https://kakkon.net/gakuen-y-50th-ep/",
+          "https://kakkon.net/gakuen-y-63th-ep/"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-in-1"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall",
+      "2021-spring"
+    ],
+    "usageLabel": "日本原播第50話（2020/12/25）大戰前向各地號召合唱；第63話（2021/4/2）為マタロウ送別會的劇中合唱。",
+    "lastVerifiedAt": "2026-11-16",
+    "recordings": [
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-official-submission-demo",
+        "title": "Y学園校歌（官方徵集示範）",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version",
+        "title": "Y学園校歌 -ワイワイ学園生活-",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version",
+        "title": "Y学園校歌（劇場原聲帶收錄）",
+        "kind": "vocal",
+        "format": "unknown"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1547759950",
+        "title": "妖怪学園Y ～Nとの遭遇～（オリジナル・サウンドトラック）",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-20",
+          "precision": "day"
+        },
+        "artistDisplayName": "西郷憲一郎withレベルファイブ・サウンドチーム",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Y学園校歌 -ワイワイ学園生活-",
+            "position": 30,
+            "disc": 1,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-tv-soundtrack-version"
+          }
+        ],
+        "label": "Universal Sigma"
+      },
+      {
+        "id": "apple-hk-1547766194",
+        "title": "妖怪学園Y 猫はHEROになれるか（オリジナル・サウンドトラック）",
+        "type": "soundtrack",
+        "date": {
+          "value": "2021-01-20",
+          "precision": "day"
+        },
+        "artistDisplayName": "西郷憲一郎withレベルファイブ・サウンドチーム",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "Y学園校歌（劇場原聲帶收錄）",
+            "position": 63,
+            "disc": 1,
+            "recordingId": "youkai-watch-jam-youkai-gakuen-y-n-to-no-souguu-y-school-song-song-movie-soundtrack-version"
+          }
+        ],
+        "label": "Universal Sigma"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "同期觀播記錄分開記第50話劇中合唱及其後的〈宇宙神秘ブギ〉片尾。TV原聲帶、電影原聲帶及投稿示範各有發行署名。",
+        "resumeWhen": "待可辨識第50、63話原片掛字或製作方正式逐集合唱名單，核對兩話個別實唱者、剪輯和正式錄音的關係。",
+        "checkedAt": "2026-11-16"
+      }
+    ]
+  }
+],
   "verifiedAt": "2026-09-02",
   "metadataVerifiedAt": "2026-11-15",
   "metadataSources": [
@@ -113377,7 +113677,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "titleJa": "ミラクルっと♥Link Ring！",
       "artistDisplayName": "Machico",
       "sourceMode": "explicit",
-      "lastVerifiedAt": "2026-11-15",
+      "lastVerifiedAt": "2026-12-27",
       "sources": [
         {
           "url": "https://www.marv.jp/titles/mc/9759/",
@@ -113448,6 +113748,13 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://www.marv.jp/titles/mc/9757/",
+          "label": "唱片公司原發行規格、曲序與版本",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -113568,6 +113875,32 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-15",
           "targetId": "apple-jp-1500528542"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist",
+            "edition",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9757/"
+          ],
+          "verifiedAt": "2026-11-15",
+          "targetId": "healin-good-precure-jp-mjss-09252-3"
+        },
+        {
+          "target": "release",
+          "targetId": "healin-good-precure-jp-mjss-09252-3",
+          "fields": [
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/titles/mc/9757/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
@@ -113698,6 +114031,28 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             }
           ],
           "label": "マーベラス"
+        },
+        {
+          "id": "healin-good-precure-jp-mjss-09252-3",
+          "title": "ヒーリングっど♥プリキュア 主題歌シングル",
+          "type": "single",
+          "date": {
+            "value": "2020-03-25",
+            "precision": "day"
+          },
+          "artistDisplayName": "北川理恵、Machico",
+          "edition": "CD＋DVD",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "ミラクルっと♥Link Ring！",
+              "position": 2,
+              "disc": 1,
+              "recordingId": "healin-good-precure-ed-1-song-single-vocal"
+            }
+          ],
+          "label": "マーベラス",
+          "catalogNumber": "MJSS-09252～3"
         }
       ]
     },
@@ -117639,7 +117994,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "作品方、放送方或唱片公司正式資料",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://bna-anime.com/news/20200622_01.php",
@@ -117710,6 +118065,20 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "cross_check",
           "language": "zh-Hant",
           "verifiedAt": "2026-11-16"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/552151",
+          "label": "OTOTOY｜數位發行的位元深度、取樣率及第 1 碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/552152",
+          "label": "OTOTOY｜數位發行的位元深度、取樣率及第 1 碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -117889,6 +118258,36 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-16",
           "targetId": "apple-hk-1514612263"
+        },
+        {
+          "target": "release",
+          "targetId": "bna-ototoy-552151",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/552151",
+            "https://bna-anime.com/music/"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "bna-ototoy-552152",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/552152",
+            "https://bna-anime.com/music/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "sourceMode": "explicit",
@@ -117896,7 +118295,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         "2020-spring"
       ],
       "usageLabel": "第12話「Anima-City」正片高潮插曲。日本 Netflix 5/6 先行；富士電視台6/24深夜原播片尾署名為插入歌。",
-      "lastVerifiedAt": "2026-11-16",
+      "lastVerifiedAt": "2026-12-27",
       "credits": [
         {
           "name": "影森みちる（CV：諸星すみれ）",
@@ -118003,6 +118402,54 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             }
           ],
           "label": "TOHO CO., LTD."
+        },
+        {
+          "id": "bna-ototoy-552151",
+          "title": "アニメ『BNA ビー・エヌ・エー』Complete album",
+          "type": "soundtrack",
+          "date": {
+            "value": "2020-06-24",
+            "precision": "day"
+          },
+          "artistDisplayName": "Various Artists",
+          "edition": "OTOTOY 數位版（24-bit／48 kHz）",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "Ready to",
+              "position": 1,
+              "recordingId": "bna-op-1-song-original-full"
+            },
+            {
+              "title": "Ready to(Instrumental)",
+              "position": 5,
+              "recordingId": "bna-op-1-song-album-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "bna-ototoy-552152",
+          "title": "アニメ『BNA ビー・エヌ・エー』Complete album",
+          "type": "soundtrack",
+          "date": {
+            "value": "2020-06-24",
+            "precision": "day"
+          },
+          "artistDisplayName": "Various Artists",
+          "edition": "OTOTOY 數位版（16-bit／44.1 kHz）",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "Ready to",
+              "position": 1,
+              "recordingId": "bna-op-1-song-original-full"
+            },
+            {
+              "title": "Ready to(Instrumental)",
+              "position": 5,
+              "recordingId": "bna-op-1-song-album-instrumental"
+            }
+          ]
         }
       ],
       "releaseDate": "2020-03-21",
@@ -118031,7 +118478,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "作品方、放送方或唱片公司正式資料",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://bna-anime.com/onair/",
@@ -118116,6 +118563,20 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "cross_check",
           "language": "zh-Hant",
           "verifiedAt": "2026-11-16"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/552151",
+          "label": "OTOTOY｜數位發行的位元深度、取樣率及第 1 碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://ototoy.jp/_/default/p/552152",
+          "label": "OTOTOY｜數位發行的位元深度、取樣率及第 1 碟曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -118297,6 +118758,36 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-16",
           "targetId": "apple-hk-1514612263"
+        },
+        {
+          "target": "release",
+          "targetId": "bna-ototoy-552151",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/552151",
+            "https://bna-anime.com/music/"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "bna-ototoy-552152",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://ototoy.jp/_/default/p/552152",
+            "https://bna-anime.com/music/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "sourceMode": "explicit",
@@ -118305,7 +118796,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         "2020-spring"
       ],
       "usageLabel": "第4話「Dolphin Daydream」及第9話「Human Scapegoat」正片中使用例行片尾曲。第4話3/21 Netflix 日本先行，第9話5/6先行，兩話均於春季在富士電視台放送。",
-      "lastVerifiedAt": "2026-11-16",
+      "lastVerifiedAt": "2026-12-27",
       "credits": [
         {
           "name": "AAAMYYY",
@@ -118412,6 +118903,54 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             }
           ],
           "label": "TOHO CO., LTD."
+        },
+        {
+          "id": "bna-ototoy-552151",
+          "title": "アニメ『BNA ビー・エヌ・エー』Complete album",
+          "type": "soundtrack",
+          "date": {
+            "value": "2020-06-24",
+            "precision": "day"
+          },
+          "artistDisplayName": "Various Artists",
+          "edition": "OTOTOY 數位版（24-bit／48 kHz）",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "NIGHT RUNNING",
+              "position": 2,
+              "recordingId": "bna-ed-1-song-original-full"
+            },
+            {
+              "title": "NIGHT RUNNING(Instrumental)",
+              "position": 6,
+              "recordingId": "bna-ed-1-song-album-instrumental"
+            }
+          ]
+        },
+        {
+          "id": "bna-ototoy-552152",
+          "title": "アニメ『BNA ビー・エヌ・エー』Complete album",
+          "type": "soundtrack",
+          "date": {
+            "value": "2020-06-24",
+            "precision": "day"
+          },
+          "artistDisplayName": "Various Artists",
+          "edition": "OTOTOY 數位版（16-bit／44.1 kHz）",
+          "region": "JP",
+          "tracks": [
+            {
+              "title": "NIGHT RUNNING",
+              "position": 2,
+              "recordingId": "bna-ed-1-song-original-full"
+            },
+            {
+              "title": "NIGHT RUNNING(Instrumental)",
+              "position": 6,
+              "recordingId": "bna-ed-1-song-album-instrumental"
+            }
+          ]
         }
       ],
       "releaseDate": "2020-03-21",
@@ -118505,149 +119044,10 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
   "broadcastTimeJst": "00:55"
 },
   {
-    anilistId: 115519,
-    id: "curated-115519",
-    slug: "cinderella-girls-gekijou-extra-stage",
-    seasonIds: ["2020-winter"],
-    startDate: "2020-03-24",
-    titleJa: "アイドルマスター シンデレラガールズ劇場 Extra Stage",
-    titleZhHant: "灰姑娘女孩劇場 Extra Stage",
-    titleRomaji: "Cinderella Girls Gekijou: Extra Stage",
-    posterUrl:
-      "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx115519-9b8GNmYAyLZx.png",
-    editorialWeekday: 2,
-    broadcastLabel: "日本網絡首播／時間未整理",
-    status: "finished",
-    officialSiteUrl: "https://cingeki-anime.com/",
-    anilistUrl: "https://anilist.co/anime/115519",
-    imageSourceUrl: "https://anilist.co/anime/115519",
-    imageSourceLabel: "AniList 公開媒體頁",
-    wikipediaUrl:
-      "https://zh.wikipedia.org/wiki/2020%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8",
-    sourceReferenceUrls: [
-      "https://youranimes.tw/animes/328",
-      "https://annict.com/works/7404",
-      "https://cinderella-library.idolmaster-official.jp/history/detail/?p=20200324_1",
-    ],
-    themes: [
-      {
-        type: "ED",
-        sequence: 1,
-        titleJa: "Sing the Prologue♪",
-        artistDisplayName: "大坪由佳、会沢紗弥、立花日菜、花谷麻妃、鈴木絵理",
-      },
-      {
-        type: "ED",
-        sequence: 2,
-        titleJa: "春恋フレーム",
-        titleRomaji: "Harukoi Frame",
-        artistDisplayName: "長島光那",
-      },
-      {
-        type: "ED",
-        sequence: 3,
-        titleJa: "私色のプレリュード",
-        titleRomaji: "Watashi-iro no Prelude",
-        artistDisplayName: "藤田茜",
-      },
-      {
-        type: "ED",
-        sequence: 4,
-        titleJa: "世界滅亡 or KISS",
-        titleRomaji: "Sekai Metsubou or KISS",
-        artistDisplayName: "深川芹亜",
-      },
-      {
-        type: "ED",
-        sequence: 5,
-        titleJa: "ダイアモンド・アテンション",
-        titleRomaji: "Diamond Attention",
-        artistDisplayName:
-          "武田羅梨沙多胡、伊達朱里紗、都丸ちよ、生田輝、佳山みさ",
-      },
-      {
-        type: "ED",
-        sequence: 6,
-        titleJa: "オヤマトペ♪",
-        titleRomaji: "Oyamatope♪",
-        artistDisplayName: "藤本彩花",
-      },
-      {
-        type: "ED",
-        sequence: 7,
-        titleJa: "弾丸サバイバー",
-        titleRomaji: "Dangan Survival",
-        artistDisplayName: "村中知",
-      },
-      {
-        type: "ED",
-        sequence: 8,
-        titleJa: "Shinobi 4.0 忍者のすゝめ",
-        titleRomaji: "Shinobi 4.0 Ninja no Susume",
-        artistDisplayName: "田澤茉純",
-      },
-      {
-        type: "ED",
-        sequence: 9,
-        titleJa: "君のステージ衣装、本当は…",
-        titleRomaji: "Kimi no Stage Ishou, Hontou wa...",
-        artistDisplayName: "飯田友子、関口理咲、中澤ミナ、集貝はな、田辺留依",
-      },
-      {
-        type: "ED",
-        sequence: 10,
-        titleJa: "Priceless Donuts Cyu♡",
-        artistDisplayName: "都丸ちよ",
-      },
-      {
-        type: "ED",
-        sequence: 11,
-        titleJa: "思い出じゃない今日を",
-        titleRomaji: "Omoide ja Nai Kyou o",
-        artistDisplayName: "武田羅梨沙多胡",
-      },
-      {
-        type: "ED",
-        sequence: 12,
-        titleJa: "初夢をあなたと",
-        titleRomaji: "Hatsuyume o Anata to",
-        artistDisplayName: "森下来奈",
-      },
-      {
-        type: "ED",
-        sequence: 13,
-        titleJa: "Life is HaRMONY",
-        artistDisplayName: "河瀬茉希、櫻薫、天野聡美、M・A・O、松嵜麗",
-      },
-      {
-        type: "ED",
-        sequence: 14,
-        titleJa: "Milky Mode",
-        artistDisplayName: "野口瑠璃子",
-      },
-      {
-        type: "ED",
-        sequence: 15,
-        titleJa: "泡沫のアイオーン",
-        titleRomaji: "Utakata no Aeon",
-        artistDisplayName: "田辺留依",
-      },
-      {
-        type: "ED",
-        sequence: 16,
-        titleJa: "満願成就♪巫女の神頼み！",
-        titleRomaji: "Mangan Jouju♪ Miko no Kamidanomi!",
-        artistDisplayName: "新田ひより",
-      },
-    ],
-    verifiedAt: "2026-09-02",
-  },
-  {
   "anilistId": 112686,
   "id": "curated-112686",
   "slug": "7seeds-2",
   "seasonIds": [
-    "2020-winter",
     "2021-winter"
   ],
   "startDate": "2021-01-04",
@@ -118677,7 +119077,6 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "songId": "7seeds-2-op-1-song",
       "sourceMode": "explicit",
       "seasonIds": [
-        "2020-winter",
         "2021-winter"
       ],
       "sources": [
@@ -118721,7 +119120,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "本期播出日期參考；不作歌曲或用途證據",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-10-26"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.reddit.com/r/AnimeThemes/comments/fv3vwz/7_seeds_2nd_season_winter_2020_oped_collection/",
@@ -118936,7 +119335,8 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "usage"
           ],
           "sourceUrls": [
-            "https://7seeds.jp/news/29.php"
+            "https://7seeds.jp/news/29.php",
+            "https://7seeds.jp/onair/"
           ],
           "verifiedAt": "2026-10-26",
           "targetId": "7seeds-2-op-1"
@@ -119308,7 +119708,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "checkedAt": "2026-11-16"
         }
       ],
-      "lastVerifiedAt": "2026-11-19",
+      "lastVerifiedAt": "2026-12-27",
       "links": [
         {
           "platform": "Apple Music",
@@ -119511,7 +119911,6 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "songId": "7seeds-2-ed-1-song",
       "sourceMode": "explicit",
       "seasonIds": [
-        "2020-winter",
         "2021-winter"
       ],
       "sources": [
@@ -119555,7 +119954,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "本期播出日期參考；不作歌曲或用途證據",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-10-26"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.reddit.com/r/AnimeThemes/comments/fv3vwz/7_seeds_2nd_season_winter_2020_oped_collection/",
@@ -119686,7 +120085,8 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "usage"
           ],
           "sourceUrls": [
-            "https://www.universal-music.co.jp/cidergirl/news/2019-12-27/"
+            "https://www.universal-music.co.jp/cidergirl/news/2019-12-27/",
+            "https://7seeds.jp/onair/"
           ],
           "verifiedAt": "2026-10-26",
           "targetId": "7seeds-2-ed-1"
@@ -119903,7 +120303,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "checkedAt": "2026-11-19"
         }
       ],
-      "lastVerifiedAt": "2026-11-19",
+      "lastVerifiedAt": "2026-12-27",
       "links": [
         {
           "platform": "Apple Music",
@@ -120014,9 +120414,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "id": "7seeds-2-ed-2",
       "songId": "7seeds-2-ed-2-song",
       "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-winter"
-      ],
+      "seasonIds": [],
       "sources": [
         {
           "label": "動畫官方網站",
@@ -120034,10 +120432,10 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         },
         {
           "url": "https://ja.wikipedia.org/wiki/7SEEDS",
-          "label": "本曲逐欄交叉資料；未明欄位不作證",
+          "label": "日本語維基百科｜生きてゆく第 24 話特別片尾交叉索引",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.animatetimes.com/news/details.php?id=1616028118&p=4",
@@ -120083,10 +120481,10 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         },
         {
           "url": "https://anison.online/anime/591",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
+          "label": "アニソン・オンライン｜第 2 期另列生きてゆく為片尾",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/album/1581373117",
@@ -120108,6 +120506,55 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "first_party",
           "language": "en",
           "verifiedAt": "2026-11-19"
+        },
+        {
+          "url": "https://st-kai.jp/works/7seeds/",
+          "label": "Studio KAI｜日本製作與第 2 期原配信日期",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://flowers.shogakukan.co.jp/1538/",
+          "label": "小學館｜第 13–24 話日本電視播出",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://s.mxtv.jp/anime/7seeds/episode.html",
+          "label": "TOKYO MX｜第 24 話日本原播日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/5899/time",
+          "label": "しょぼいカレンダー｜第 24 話 TOKYO MX 與延時 BSフジ重播的日期時段",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://7seeds.jp/news/39.php",
+          "label": "製作公司｜第 2 期片尾映像更換公告",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://anitubu.com/archives/post-47372.html",
+          "label": "TOKYO MX 第 24 話同期實況｜有片末歌唱的記錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "label": "日本電視第二期首播時間",
+          "url": "https://7seeds.jp/onair/",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
@@ -120131,14 +120578,17 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "usage"
           ],
           "sourceUrls": [
-            "https://ototoy.jp/_/default/p/905573",
-            "https://7seeds.jp/news/31.php",
-            "https://www.reddit.com/r/AnimeThemes/comments/fv3vwz/7_seeds_2nd_season_winter_2020_oped_collection/",
-            "https://ja.wikipedia.org/wiki/7SEEDS",
+            "https://st-kai.jp/works/7seeds/",
+            "https://flowers.shogakukan.co.jp/1538/",
+            "https://s.mxtv.jp/anime/7seeds/episode.html",
+            "https://cal.syoboi.jp/tid/5899/time",
+            "https://7seeds.jp/news/39.php",
             "https://anison.online/anime/591",
-            "https://www.animatetimes.com/news/details.php?id=1616028118&p=4"
+            "https://ja.wikipedia.org/wiki/7SEEDS",
+            "https://anitubu.com/archives/post-47372.html",
+            "https://7seeds.jp/onair/"
           ],
-          "verifiedAt": "2026-11-16",
+          "verifiedAt": "2026-12-27",
           "targetId": "7seeds-2-ed-2"
         },
         {
@@ -120285,16 +120735,16 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         {
           "fields": [
             "use_quarters",
-            "recordings",
+            "recording_format",
             "arrangement",
             "platform_availability"
           ],
-          "note": "原聲帶供稿用lovinyuu歌唱名義，平台另與未知瑠共同列名。商業版約1分53秒。日本冬季報導亦列為ED2。TOKYO MX及BSフジ第24話實際掛字、原聲帶實體曲序及編曲署名仍待核實。",
-          "resumeWhen": "取得 TOKYO MX 或 BSフジ第24話完整片尾掛字或權利方逐話曲表，分台確認終話用曲；取得實體原聲帶附冊後核曲序與編曲。",
-          "checkedAt": "2026-11-19"
+          "note": "OTOTOY 原聲帶第 39 軌長約 1:53。TOKYO MX 終話觀眾記錄有片末歌唱，未指認曲名。製作方確認更換片尾映像；官網未列下卷原聲帶 Vol.2 特典的逐軌資料。",
+          "resumeWhen": "取得 TOKYO MX 或 BSフジ第 24 話原播掛字及片末音軌，核對片位、曲名及錄音。實體 CD 曲序與編曲待附冊或權利方資料。",
+          "checkedAt": "2026-12-27"
         }
       ],
-      "lastVerifiedAt": "2026-11-19",
+      "lastVerifiedAt": "2026-12-27",
       "links": [
         {
           "platform": "Apple Music",
@@ -120319,7 +120769,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "releaseId": "7seeds-ototoy-905573"
         }
       ],
-      "usageLabel": "Netflix 原版第24話（第二期第12話）特別片尾。TOKYO MX 與 BSフジ第24話的實播用曲待核。",
+      "usageLabel": "Netflix 原版第 24 話（第 2 期第 12 話）特別片尾。TOKYO MX 於 2021 年 3 月 22 日播出該話，同期有片末歌唱觀察；日本電視版曲名仍待核。",
       "releaseDate": "2021-01-27",
       "recordings": [
         {
@@ -120382,7 +120832,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
       "label": "第一方原期TV播出日期資料；僅日期時分",
       "role": "first_party",
       "language": "ja",
-      "verifiedAt": "2026-11-16"
+      "verifiedAt": "2026-12-27"
     },
     {
       "url": "https://7seeds.jp/news/31.php",
@@ -125799,7 +126249,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "label": "avex 音樂合輯曲序及演唱名義",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://www.takaratomy-arts.co.jp/company/pdf/R_0915Prichan_Pripara5th.pdf",
@@ -125855,14 +126305,35 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "label": "mu-mo 日本區正版下載曲目",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://sp-m.mu-mo.net/album/486901/",
             "label": "mu-mo 日本區數位發行與曲序",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.uta-net.com/song/274768/",
+            "label": "歌曲授權資料｜寝ても覚めてもDREAMIN' GIRL演唱與詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/prichan/staff/",
+            "label": "東京電視台｜動畫製作及角色演唱人員",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200",
+            "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "links": [
@@ -125874,8 +126345,19 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "linkType": "digital_purchase",
             "availability": "unknown",
             "releaseId": "mu-mo-486901",
-            "verifiedAt": "2026-11-19",
+            "verifiedAt": "2026-12-28",
             "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1477949143",
+            "label": "日本｜寝ても覚めてもDREAMIN' GIRL",
+            "region": "JP",
+            "linkType": "direct_track",
+            "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal",
+            "releaseId": "apple-jp-1477949128",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -125926,9 +126408,10 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             ],
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869",
-              "https://sp-m.mu-mo.net/music/5037928/"
+              "https://sp-m.mu-mo.net/music/5037928/",
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "release",
@@ -125942,7 +126425,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
               "https://avex.jp/prichan/discography/detail.php?id=1016869",
               "https://sp-m.mu-mo.net/album/486901/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "link",
@@ -125953,7 +126436,75 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://sp-m.mu-mo.net/music/5037928/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.uta-net.com/song/274768/",
+              "https://www.tv-tokyo.co.jp/anime/prichan/staff/"
+            ],
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "eyca-12635-6"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "eyca-12637-8"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "apple-jp-1477949128"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1477949143"
           }
         ],
         "sourceMode": "explicit",
@@ -125962,18 +126513,17 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "2019-spring"
         ],
         "usageLabel": "日本原播劇中演唱第61、62話；短摘或回想第77話。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "followUp": [
           {
             "fields": [
-              "recordings",
-              "platform_availability",
-              "releases",
-              "platform_links"
+              "recording_format",
+              "official_video",
+              "platform_availability"
             ],
-            "note": "已列可查證的舞台、短摘或回想片段，個別剪輯及其商業錄音對應留待比對。",
-            "resumeWhen": "待正版正片音軌或唱片方逐版資料核對原播剪輯，並核地區完整播放。",
-            "checkedAt": "2026-11-16"
+            "note": "曲目及角色名義可對照兩季。各話舞台、回想或短摘的剪輯、完整播放地區及相符官方影片仍待查。",
+            "resumeWhen": "取得原播掛字及音軌對照、正式錄音長度、官方影片或平台地區授權資料後再核。",
+            "checkedAt": "2026-12-28"
           }
         ],
         "recordings": [
@@ -125981,11 +126531,19 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "id": "kiratto-prichan-season-2-in-5-song-music-collection-vocal",
             "title": "寝ても覚めてもDREAMIN' GIRL",
             "format": "unknown",
-            "kind": "vocal",
+            "kind": "character",
             "credits": [
               {
                 "role": "vocals",
-                "name": "Meltic StAr（芹澤優、若井友希、森嶋優花）"
+                "name": "芹澤優"
+              },
+              {
+                "role": "vocals",
+                "name": "若井友希"
+              },
+              {
+                "role": "vocals",
+                "name": "森嶋優花"
               }
             ]
           }
@@ -126005,6 +126563,94 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
                 "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
               }
             ]
+          },
+          {
+            "id": "eyca-12635-6",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "V.A.",
+            "type": "soundtrack",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "DX 2CD＋DVD",
+            "tracks": [
+              {
+                "title": "寝ても覚めてもDREAMIN' GIRL",
+                "position": 9,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
+              }
+            ],
+            "catalogNumber": "EYCA-12635/6"
+          },
+          {
+            "id": "eyca-12637-8",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "V.A.",
+            "type": "soundtrack",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "通常盤 2CD",
+            "tracks": [
+              {
+                "title": "寝ても覚めてもDREAMIN' GIRL",
+                "position": 9,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
+              }
+            ],
+            "catalogNumber": "EYCA-12637/8"
+          },
+          {
+            "id": "apple-jp-1477949128",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "Various Artists",
+            "type": "album",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "日本數位版",
+            "tracks": [
+              {
+                "title": "寝ても覚めてもDREAMIN' GIRL",
+                "position": 9,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-season-2-in-5-song-music-collection-vocal"
+              }
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "芹澤優"
+          },
+          {
+            "role": "vocals",
+            "name": "若井友希"
+          },
+          {
+            "role": "vocals",
+            "name": "森嶋優花"
+          },
+          {
+            "role": "lyrics",
+            "name": "マイクスギヤマ"
+          },
+          {
+            "role": "composition",
+            "name": "石塚玲依"
+          },
+          {
+            "role": "arrangement",
+            "name": "石塚玲依"
           }
         ]
       },
@@ -127223,7 +127869,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "label": "avex 音樂合輯曲序及演唱名義",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://www.takaratomy-arts.co.jp/company/pdf/R_0915Prichan_Pripara5th.pdf",
@@ -127279,14 +127925,42 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "label": "mu-mo 日本區正版下載曲目",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://sp-m.mu-mo.net/album/486901/",
             "label": "mu-mo 日本區數位發行與曲序",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.uta-net.com/song/274770/",
+            "label": "歌曲授權資料｜乙女アテンションプリーズ演唱與詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/prichan/staff/",
+            "label": "東京電視台｜動畫製作及角色演唱人員",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.joysound.com/web/search/song/775265",
+            "label": "JOYSOUND｜乙女アテンションプリーズ 演唱、作詞及作曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200",
+            "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "links": [
@@ -127298,8 +127972,19 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "linkType": "digital_purchase",
             "availability": "unknown",
             "releaseId": "mu-mo-486901",
-            "verifiedAt": "2026-11-19",
+            "verifiedAt": "2026-12-28",
             "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1477949138",
+            "label": "日本｜乙女アテンションプリーズ",
+            "region": "JP",
+            "linkType": "direct_track",
+            "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal",
+            "releaseId": "apple-jp-1477949128",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -127350,9 +128035,10 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             ],
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016869",
-              "https://sp-m.mu-mo.net/music/5037927/"
+              "https://sp-m.mu-mo.net/music/5037927/",
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "release",
@@ -127366,7 +128052,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
               "https://avex.jp/prichan/discography/detail.php?id=1016869",
               "https://sp-m.mu-mo.net/album/486901/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "link",
@@ -127377,7 +128063,76 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://sp-m.mu-mo.net/music/5037927/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.uta-net.com/song/274770/",
+              "https://www.tv-tokyo.co.jp/anime/prichan/staff/",
+              "https://www.joysound.com/web/search/song/775265"
+            ],
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "eyca-12635-6"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "eyca-12637-8"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "apple-jp-1477949128"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1477949138"
           }
         ],
         "sourceMode": "explicit",
@@ -127386,18 +128141,17 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "2019-fall"
         ],
         "usageLabel": "日本原播劇中演唱第66、69、79話；短摘或回想第76、77話。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "followUp": [
           {
             "fields": [
-              "recordings",
-              "platform_availability",
-              "releases",
-              "platform_links"
+              "recording_format",
+              "official_video",
+              "platform_availability"
             ],
-            "note": "已列可查證的舞台、短摘或回想片段，個別剪輯及其商業錄音對應留待比對。",
-            "resumeWhen": "待正版正片音軌或唱片方逐版資料核對原播剪輯，並核地區完整播放。",
-            "checkedAt": "2026-11-16"
+            "note": "曲目及角色名義可對照兩季。各話舞台、回想或短摘的剪輯、完整播放地區及相符官方影片仍待查。",
+            "resumeWhen": "取得原播掛字及音軌對照、正式錄音長度、官方影片或平台地區授權資料後再核。",
+            "checkedAt": "2026-12-28"
           }
         ],
         "recordings": [
@@ -127405,11 +128159,19 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "id": "kiratto-prichan-season-2-in-8-song-music-collection-vocal",
             "title": "乙女アテンションプリーズ",
             "format": "unknown",
-            "kind": "vocal",
+            "kind": "character",
             "credits": [
               {
                 "role": "vocals",
-                "name": "ミラクル☆キラッツ（林鼓子、久保田未夢、厚木那奈美）"
+                "name": "林鼓子"
+              },
+              {
+                "role": "vocals",
+                "name": "久保田未夢"
+              },
+              {
+                "role": "vocals",
+                "name": "厚木那奈美"
               }
             ]
           }
@@ -127429,6 +128191,98 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
                 "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
               }
             ]
+          },
+          {
+            "id": "eyca-12635-6",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "V.A.",
+            "type": "soundtrack",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "DX 2CD＋DVD",
+            "tracks": [
+              {
+                "title": "乙女アテンションプリーズ",
+                "position": 6,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
+              }
+            ],
+            "catalogNumber": "EYCA-12635/6"
+          },
+          {
+            "id": "eyca-12637-8",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "V.A.",
+            "type": "soundtrack",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "通常盤 2CD",
+            "tracks": [
+              {
+                "title": "乙女アテンションプリーズ",
+                "position": 6,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
+              }
+            ],
+            "catalogNumber": "EYCA-12637/8"
+          },
+          {
+            "id": "apple-jp-1477949128",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "Various Artists",
+            "type": "album",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "日本數位版",
+            "tracks": [
+              {
+                "title": "乙女アテンションプリーズ",
+                "position": 6,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-season-2-in-8-song-music-collection-vocal"
+              }
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "林鼓子"
+          },
+          {
+            "role": "vocals",
+            "name": "久保田未夢"
+          },
+          {
+            "role": "vocals",
+            "name": "厚木那奈美"
+          },
+          {
+            "role": "lyrics",
+            "name": "栗原暁"
+          },
+          {
+            "role": "composition",
+            "name": "栗原暁"
+          },
+          {
+            "role": "composition",
+            "name": "前田佑"
+          },
+          {
+            "role": "arrangement",
+            "name": "前田佑"
           }
         ]
       },
@@ -129247,14 +130101,14 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "label": "avex 音樂合輯曲序及演唱名義",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://avex.jp/prichan/discography/detail.php?id=1016091",
             "label": "avex 角色單曲與伴奏曲序",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://www.takaratomy-arts.co.jp/company/pdf/R_0915Prichan_Pripara5th.pdf",
@@ -129317,35 +130171,63 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "label": "mu-mo 日本區正版下載曲目",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://sp-m.mu-mo.net/album/424382/",
             "label": "mu-mo 日本區數位發行與曲序",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://sp-m.mu-mo.net/music/4555085/",
             "label": "mu-mo 日本區正版下載曲目",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://sp-m.mu-mo.net/music/5037926/",
             "label": "mu-mo 日本區正版下載曲目",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://sp-m.mu-mo.net/album/486901/",
             "label": "mu-mo 日本區數位發行與曲序",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.uta-net.com/song/274767/",
+            "label": "歌曲授權資料｜フォーチュン・カラット演唱與詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://www.tv-tokyo.co.jp/anime/prichan/staff/",
+            "label": "東京電視台｜動畫製作及角色演唱人員",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.joysound.com/web/search/song/727471",
+            "label": "JOYSOUND｜フォーチュン・カラット 演唱、作詞及作曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200",
+            "label": "Apple Music 日本｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "links": [
@@ -129357,7 +130239,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "linkType": "digital_purchase",
             "availability": "unknown",
             "releaseId": "mu-mo-424382",
-            "verifiedAt": "2026-11-19",
+            "verifiedAt": "2026-12-28",
             "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
           },
           {
@@ -129368,7 +130250,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "linkType": "digital_purchase",
             "availability": "unknown",
             "releaseId": "mu-mo-424382",
-            "verifiedAt": "2026-11-19",
+            "verifiedAt": "2026-12-28",
             "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-inst"
           },
           {
@@ -129379,7 +130261,18 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "linkType": "digital_purchase",
             "availability": "unknown",
             "releaseId": "mu-mo-486901",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1477949145",
+            "label": "日本｜フォーチュン・カラット",
+            "region": "JP",
+            "linkType": "direct_track",
+            "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal",
+            "releaseId": "apple-jp-1477949128",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -129434,9 +130327,11 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             ],
             "sourceUrls": [
               "https://avex.jp/prichan/discography/detail.php?id=1016091",
-              "https://sp-m.mu-mo.net/music/4555081/"
+              "https://sp-m.mu-mo.net/music/4555081/",
+              "https://avex.jp/prichan/discography/detail.php?id=1016869",
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "release",
@@ -129450,7 +130345,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
               "https://avex.jp/prichan/discography/detail.php?id=1016091",
               "https://sp-m.mu-mo.net/album/424382/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "link",
@@ -129461,7 +130356,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://sp-m.mu-mo.net/music/4555081/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "recording",
@@ -129474,7 +130369,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
               "https://avex.jp/prichan/discography/detail.php?id=1016091",
               "https://sp-m.mu-mo.net/music/4555085/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "link",
@@ -129485,7 +130380,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://sp-m.mu-mo.net/music/4555085/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "release",
@@ -129499,7 +130394,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
               "https://avex.jp/prichan/discography/detail.php?id=1016869",
               "https://sp-m.mu-mo.net/album/486901/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "target": "link",
@@ -129510,7 +130405,76 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://sp-m.mu-mo.net/music/5037926/"
             ],
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.uta-net.com/song/274767/",
+              "https://www.tv-tokyo.co.jp/anime/prichan/staff/",
+              "https://www.joysound.com/web/search/song/727471"
+            ],
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "eyca-12635-6"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://avex.jp/prichan/discography/detail.php?id=1016869"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "eyca-12637-8"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "apple-jp-1477949128"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type",
+              "availability"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1477949128&country=jp&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1477949145"
           }
         ],
         "sourceMode": "explicit",
@@ -129520,18 +130484,17 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "2020-winter"
         ],
         "usageLabel": "日本原播劇中演唱第79、80、82、99話；短摘或回想第76、90話。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "followUp": [
           {
             "fields": [
-              "recordings",
-              "platform_availability",
-              "releases",
-              "platform_links"
+              "recording_format",
+              "official_video",
+              "platform_availability"
             ],
-            "note": "已列可查證的舞台、短摘或回想片段，個別剪輯及其商業錄音對應留待比對。",
-            "resumeWhen": "待正版正片音軌或唱片方逐版資料核對原播剪輯，並核地區完整播放。",
-            "checkedAt": "2026-11-16"
+            "note": "曲目及角色名義可對照兩季。各話舞台、回想或短摘的剪輯、完整播放地區及相符官方影片仍待查。",
+            "resumeWhen": "取得原播掛字及音軌對照、正式錄音長度、官方影片或平台地區授權資料後再核。",
+            "checkedAt": "2026-12-28"
           }
         ],
         "recordings": [
@@ -129539,11 +130502,11 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "id": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal",
             "title": "フォーチュン・カラット",
             "format": "unknown",
-            "kind": "vocal",
+            "kind": "character",
             "credits": [
               {
                 "role": "vocals",
-                "name": "白鳥アンジュ（三森すずこ）"
+                "name": "三森すずこ"
               }
             ]
           },
@@ -129588,6 +130551,86 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
                 "position": 11
               }
             ]
+          },
+          {
+            "id": "eyca-12635-6",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "V.A.",
+            "type": "soundtrack",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "DX 2CD＋DVD",
+            "tracks": [
+              {
+                "title": "フォーチュン・カラット",
+                "position": 11,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
+              }
+            ],
+            "catalogNumber": "EYCA-12635/6"
+          },
+          {
+            "id": "eyca-12637-8",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "V.A.",
+            "type": "soundtrack",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "通常盤 2CD",
+            "tracks": [
+              {
+                "title": "フォーチュン・カラット",
+                "position": 11,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
+              }
+            ],
+            "catalogNumber": "EYCA-12637/8"
+          },
+          {
+            "id": "apple-jp-1477949128",
+            "title": "キラッとプリ☆チャン♪ミュージックコレクション",
+            "artistDisplayName": "Various Artists",
+            "type": "album",
+            "region": "JP",
+            "date": {
+              "value": "2019-09-11",
+              "precision": "day"
+            },
+            "edition": "日本數位版",
+            "tracks": [
+              {
+                "title": "フォーチュン・カラット",
+                "position": 11,
+                "disc": 1,
+                "recordingId": "kiratto-prichan-fortune-carat-song-2nd-channel-vocal"
+              }
+            ]
+          }
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "三森すずこ"
+          },
+          {
+            "role": "lyrics",
+            "name": "真崎エリカ"
+          },
+          {
+            "role": "composition",
+            "name": "桑原聖"
+          },
+          {
+            "role": "arrangement",
+            "name": "酒井拓也"
           }
         ]
       },
@@ -150105,4 +151148,4 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
 export const curated2020WinterSeeds: CuratedCatalogAnimeSeed[] =
   curated2020WinterSeedRows;
 
-export const curated2020WinterAnimeIds = [113242,113472,108092,105190,114417,104051,110090,113469,101350,104461,109298,110350,114657,101367,112293,113397,113851,114656,106479,108628,113463,98515,101168,106863,107420,108450,111951,113470,104391,104462,108463,108617,109964,99807,104936,106625,107067,110495,110613,111501,107201,105228,110615,107651,110178,113932,101634,114448,112033,112748,109586,117280,115794,110354,115519,112686,116979,131459,8687,966,6149,-201723701,-2020011401,-2020010101,];
+export const curated2020WinterAnimeIds = [113242,113472,108092,105190,114417,104051,110090,113469,101350,104461,109298,110350,114657,101367,112293,113397,113851,114656,106479,108628,113463,98515,101168,106863,107420,108450,111951,113470,104391,104462,108463,108617,109964,99807,104936,106625,107067,110495,110613,111501,107201,105228,110615,107651,110178,113932,101634,114448,112033,112748,109586,117280,115794,110354,112686,116979,131459,8687,966,6149,-201723701,-2020011401,-2020010101,];

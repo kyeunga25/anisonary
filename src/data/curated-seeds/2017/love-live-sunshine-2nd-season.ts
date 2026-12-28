@@ -1241,7 +1241,7 @@ export const loveLiveSunshineSecondSeason: CuratedAnimeSeed = {
           "name": "EFFY"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1284,7 +1284,7 @@ export const loveLiveSunshineSecondSeason: CuratedAnimeSeed = {
           "label": "作詞者畑亜貴｜兩季樂曲、演唱及分話用途",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://itunes.apple.com/lookup?id=1891258584&country=hk",
@@ -1348,6 +1348,62 @@ export const loveLiveSunshineSecondSeason: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+          "label": "Lantis 官方目錄｜初回限定盤碟2曲1",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://www.lovelive-anime.jp/uranohoshi/news.php?offset=716",
+          "label": "作品官網｜初回限定盤正式品番 LACA-39800～39803",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/LACA-39800",
+          "label": "CDJapan｜初回限定盤 4 CD 及 Blu-ray、碟2曲1",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "en"
+        },
+        {
+          "url": "https://www.lovelive-anime.jp/uranohoshi/story.php",
+          "label": "Sunshine!! 第二期第 13 話節目資料",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/4692/subtitle",
+          "label": "しょぼいカレンダー｜第二期第 13 話片頭",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://ishidamashii.hatenablog.com/entry/2018/01/04/004705",
+          "label": "同期觀察｜終回播出片頭",
+          "role": "cross_check",
+          "verifiedAt": "2026-12-27",
+          "language": "ja"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Q1L0MGkFBbc",
+          "label": "Aqours - Topic｜青空Jumping Heart【オープニング主題歌】 (TVサイズ)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j8JEa22CcPQ",
+          "label": "Aqours - Topic｜青空Jumping Heart",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1689,6 +1745,61 @@ export const loveLiveSunshineSecondSeason: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-04",
           "targetId": "https://music.apple.com/jp/song/1891258586"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "tracklist",
+            "edition",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/69200/",
+            "https://www.lovelive-anime.jp/uranohoshi/news.php?offset=716",
+            "https://akihata.jp/works/music/37469/",
+            "https://www.cdjapan.co.jp/product/LACA-39800"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "laca-39800-39803"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://www.lovelive-anime.jp/uranohoshi/story.php",
+            "https://cal.syoboi.jp/tid/4692/subtitle",
+            "https://ishidamashii.hatenablog.com/entry/2018/01/04/004705"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "love-live-sunshine-2nd-season-op-2"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=Q1L0MGkFBbc"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "Q1L0MGkFBbc"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=j8JEa22CcPQ"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "j8JEa22CcPQ"
         }
       ],
       "links": [
@@ -1992,6 +2103,27 @@ export const loveLiveSunshineSecondSeason: CuratedAnimeSeed = {
               "disc": 2
             }
           ]
+        },
+        {
+          "id": "laca-39800-39803",
+          "title": "Aqours CHRONICLE (2015～2017)",
+          "type": "compilation",
+          "artistDisplayName": "Aqours",
+          "region": "JP",
+          "edition": "初回限定盤（4 CD、Blu-ray）",
+          "tracks": [
+            {
+              "title": "青空Jumping Heart",
+              "disc": 2,
+              "position": 1,
+              "recordingId": "aqours-aozora-jumping-heart-song-original"
+            }
+          ],
+          "catalogNumber": "LACA-39800～39803",
+          "date": {
+            "value": "2020-10-07",
+            "precision": "day"
+          }
         }
       ],
       "followUp": [

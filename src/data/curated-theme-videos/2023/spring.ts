@@ -109,4 +109,5 @@ export const curated2023SpringThemeVideos = {
   "140754:ED:1": [{"youtubeVideoId":"SQx3EhYK5p8","title":"TVアニメ『異世界召喚は二度目です』ノンクレジットED【メイビーME「Be ambitious!!!」】","channelName":"ABC Animation Channel","type":"creditless_ed","officialStatus":"official","embeddable":false}],
   "140754:OP:1": [{"youtubeVideoId":"z4NS2yqor-o","title":"TVアニメ『異世界召喚は二度目です』ノンクレジットOP【秘密結社ニルヴァージュ∀「Continue Distortion」】","channelName":"ABC Animation Channel","type":"creditless_op","officialStatus":"official","embeddable":false}],
   "148098:ED:1": [{"youtubeVideoId":"sHFXbXDH83M","title":"TVアニメ「おとなりに銀河」ノンクレジットED / 五色しおり(CV.和久井優)「Near Stella」","channelName":"「KING AMUSEMENT CREATIVE」公式チャンネル","type":"creditless_ed","officialStatus":"official","embeddable":false}],
+  "144188:ED:2": [{"youtubeVideoId":"LY00DakGH5U","title":"中野慕情 (カラオケver.)","channelName":"アリス・ギア・アイギス 公式","type":"other","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;

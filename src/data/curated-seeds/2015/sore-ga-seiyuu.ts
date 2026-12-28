@@ -4870,7 +4870,7 @@ export const anime21009: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4932,6 +4932,34 @@ export const anime21009: CuratedAnimeSeed = {
         {
           "url": "https://music.apple.com/jp/song/898997600",
           "label": "Apple Music｜日本｜MOON PRIDE (off vocal ver.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.kingrecords.co.jp/cs/g/gKICM-1533/",
+          "label": "King Records｜セーラームーン盤與ももクロ盤曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://sailormoon-official.com/animation/news/moon_pride.php",
+          "label": "セーラームーン｜主題歌與版別",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.asagei.com/excerpt/34355",
+          "label": "アサ芸プラス｜地面電視版及兩曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://sailormoon-official.com/animation/news/crystal_2.php",
+          "label": "セーラームーン｜先行配信及主題曲",
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
@@ -5091,6 +5119,70 @@ export const anime21009: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "sore-ga-seiyuu-in-10-song-off-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://sailormoon-official.com/animation/news/moon_pride.php",
+            "https://www.asagei.com/excerpt/34355",
+            "https://sailormoon-official.com/animation/news/crystal_2.php"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kizm-295-6"
+        },
+        {
+          "target": "release",
+          "targetId": "kizm-295-6",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.kingrecords.co.jp/cs/g/gKICM-1533/"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://sailormoon-official.com/animation/news/moon_pride.php",
+            "https://www.asagei.com/excerpt/34355",
+            "https://sailormoon-official.com/animation/news/crystal_2.php"
+          ],
+          "verifiedAt": "2026-12-20",
+          "targetId": "kicm-1533"
+        },
+        {
+          "target": "release",
+          "targetId": "kicm-1533",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.kingrecords.co.jp/cs/g/gKICM-1533/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -5158,6 +5250,62 @@ export const anime21009: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        }
+      ],
+      "releases": [
+        {
+          "id": "kizm-295-6",
+          "title": "MOON PRIDE",
+          "type": "single",
+          "artistDisplayName": "ももいろクローバーZ",
+          "region": "JP",
+          "edition": "セーラームーン盤",
+          "tracks": [
+            {
+              "title": "MOON PRIDE",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "sore-ga-seiyuu-in-10-song-digital"
+            },
+            {
+              "title": "MOON PRIDE (off vocal ver.)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "sore-ga-seiyuu-in-10-song-off-vocal"
+            }
+          ],
+          "catalogNumber": "KIZM-295～6",
+          "date": {
+            "value": "2014-07-30",
+            "precision": "day"
+          }
+        },
+        {
+          "id": "kicm-1533",
+          "title": "MOON PRIDE",
+          "type": "single",
+          "artistDisplayName": "ももいろクローバーZ",
+          "region": "JP",
+          "edition": "ももクロ盤",
+          "tracks": [
+            {
+              "title": "MOON PRIDE",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "sore-ga-seiyuu-in-10-song-digital"
+            },
+            {
+              "title": "MOON PRIDE (off vocal ver.)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "sore-ga-seiyuu-in-10-song-off-vocal"
+            }
+          ],
+          "catalogNumber": "KICM-1533",
+          "date": {
+            "value": "2014-07-30",
+            "precision": "day"
+          }
         }
       ]
     },

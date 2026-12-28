@@ -3183,7 +3183,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
     "broadcastLabel": "日本短篇TV：2026-07-03起TOKYO MX週五25:30，BS11 7月7日起週二25:05（JST）。Hulu同版オンエア版首三話各12分鐘；AT-Xデレギュラ版、完全デレギュラ版及迷你動畫另計。"
   },
   {"anilistId":212308,"id":"curated-212308","slug":"pan-no-akachan-tv","seasonIds":["2026-summer"],"startDate":"2026-07-04","titleJa":"パンの赤ちゃん","titleZhHant":"麵包寶寶","titleRomaji":"Pan no Akachan (TV)","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212308-HUdh20Djd7cm.jpg","editorialWeekday":6,"broadcastLabel":"2026-07-04起・TV節目內嵌動畫・每週六「土曜はナニする！？」內（節目8:30起；動畫精確起點／分鐘未知）","status":"airing","officialSiteUrl":"https://www.ktv.jp/pan-aka-tv/","anilistUrl":"https://anilist.co/anime/212308","imageSourceUrl":"https://anilist.co/anime/212308","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://natalie.mu/comic/news/672257"],"uzureaUrl":"https://uzurea.net/summer-2026-anime-theme-songs/","themes":[],"metadataSources":[{"label":"パンの赤ちゃん：本期日本TV番組內單元（母節目時刻／長度不套動畫本體）：関西テレビ放送（發表／資料提供；刊載：カンテレ）","url":"https://www.ktv.jp/pan-aka-tv/","language":"ja","role":"first_party","verifiedAt":"2026-10-31"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/212308","language":"en","role":"identifier","verifiedAt":"2026-08-10"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-08-10"},{"label":"UZUREA：季度主題曲與官方影片索引","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"theme_cross_check","verifiedAt":"2026-08-10"},{"label":"季度首播公開來源","url":"https://natalie.mu/comic/news/672257","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-08-10"},{"url":"https://prtimes.jp/main/html/rd/p/000000542.000024007.html","label":"パンの赤ちゃん：本期日本TV番組內單元（母節目時刻／長度不套動畫本體）：株式会社チョコレイト（發表／資料提供；刊載：PR TIMES）","role":"first_party","language":"ja","verifiedAt":"2026-10-31"}],"metadataVerifiedAt":"2026-08-10"},
-  {"anilistId":178789,"id":"curated-178789","slug":"mushoku-tensei-3","seasonIds":["2026-summer"],"startDate":"2026-07-04","titleJa":"無職転生Ⅲ ～異世界行ったら本気だす～","titleZhHant":"無職轉生III～到了異世界就拿出真本事～","titleRomaji":"Mushoku Tensei III: Isekai Ittara Honki Dasu","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178789-hNXjKFzUq7mk.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/178789-9nHWmoRLlcLu.jpg","editorialWeekday":6,"broadcastLabel":"日本TV第3期：2026-07-04 TOKYO MX先行特別放送第1、2話，各30分鐘番組槽；7/5各局連續播出兩話，7/12起每週日通常時間單話放送。BS11第3、4話另有改期公告。槽非淨片長。","status":"airing","officialSiteUrl":"https://mushokutensei.jp/","anilistUrl":"https://anilist.co/anime/178789","imageSourceUrl":"https://anilist.co/anime/178789","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://mantan-web.jp/article/20260620dog00m200006000a.html"],"animeThemesUrl":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","uzureaUrl":"https://uzurea.net/summer-2026-anime-theme-songs/","themes":[{"type":"OP","sequence":1,"titleJa":"決意の唄","titleRomaji":"Ketsui no Uta","artistDisplayName":"大原ゆい子","youtubeUrl":"https://www.youtube.com/watch?v=3F8-KF40VhI","credits":[{"name":"大原ゆい子","role":"vocals"},{"name":"大原ゆい子","role":"lyrics"},{"name":"大原ゆい子","role":"composition"},{"name":"MANYO","role":"arrangement"},{"name":"KOCHO（民族コーラス）","role":"vocals"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=3F8-KF40VhI","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"KOCHO 官方 WORKS：決意の唄創作與民族コーラス","url":"https://kocho.net/WORKS_Chorus.html","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/news/260706_1/","label":"決意の唄：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"決意の唄：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://kocho.net/WORKS_Chorus.html"],"verifiedAt":"2026-10-14"},{"target":"song","targetId":"mushoku-tensei-3-op-1-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260706_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-1","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260706_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"mushoku-tensei-3-op-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"}],"songId":"mushoku-tensei-3-op-1-song","sourceMode":"explicit"},{"type":"OP","sequence":2,"titleJa":"芽吹の唄","artistDisplayName":"大原ゆい子","titleRomaji":"Mebuki no Uta","credits":[{"name":"大原ゆい子","role":"vocals"}],"sources":[{"label":"動畫官方網站","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"大原ゆい子官方公告：芽吹の唄 OP 及 full 配信","url":"https://yuiko-ohara.com/news/260720/","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/news/260720_1/","label":"芽吹の唄：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"芽吹の唄：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"anime_use","fields":["title","artist","usage"],"sourceUrls":["https://yuiko-ohara.com/news/260720/"],"verifiedAt":"2026-10-14","targetId":"mushoku-tensei-3-op-2"},{"target":"recording","fields":["title","artist","format","kind"],"sourceUrls":["https://yuiko-ohara.com/news/260720/"],"verifiedAt":"2026-10-14","targetId":"ohara-yuiko-mebuki-no-uta-full"},{"target":"song","targetId":"mushoku-tensei-3-op-2-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260720_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-2","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260720_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"mushoku-tensei-3-op-2-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-2","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"}],"songId":"mushoku-tensei-3-op-2-song","recordings":[{"id":"ohara-yuiko-mebuki-no-uta-full","title":"芽吹の唄","format":"full","kind":"vocal","credits":[{"name":"大原ゆい子","role":"vocals"}]}],"sourceMode":"explicit"},{"type":"ED","sequence":1,"titleJa":"祈り、終われば","titleRomaji":"Inori, Owareba","artistDisplayName":"中島美嘉","credits":[{"name":"中島美嘉","role":"vocals"},{"name":"シノダ","role":"lyrics"},{"name":"シノダ","role":"composition"},{"name":"ヒトリエ","role":"arrangement"}],"sources":[{"label":"TOHO animation チャンネル 官方影片","url":"https://www.youtube.com/watch?v=UKcJqQqiXq0","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"Sony Music 官方公告：祈り、終われば創作名單","url":"https://www.sonymusic.co.jp/artist/MikaNakashima/info/584803","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"Sony Music 官方公告：祈り、終われば MV","url":"https://www.sonymusic.co.jp/artist/MikaNakashima/info/585539","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/music/","label":"祈り、終われば：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"祈り、終われば：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://www.sonymusic.co.jp/artist/MikaNakashima/info/584803"],"verifiedAt":"2026-10-14"},{"target":"link","fields":["url","type"],"sourceUrls":["https://www.sonymusic.co.jp/artist/MikaNakashima/info/585539"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=nxRzMbPv42w"},{"target":"song","targetId":"mushoku-tensei-3-ed-1-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-1","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"mushoku-tensei-3-ed-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"}],"songId":"mushoku-tensei-3-ed-1-song","links":[{"platform":"YouTube","label":"祈り、終われば 官方 MV","url":"https://www.youtube.com/watch?v=nxRzMbPv42w","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"},{"type":"OP","sequence":3,"titleJa":"光の唄","artistDisplayName":"大原ゆい子","songId":"ohara-yuiko-hikari-no-uta","credits":[{"name":"大原ゆい子","role":"vocals"}],"sources":[{"label":"動畫官網 MUSIC：無職轉生 III 主題曲","url":"https://mushokutensei.jp/music/","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"官方配信入口：光の唄與大原ゆい子","url":"https://nex-tone.link/A9jaiA9cu","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"しょぼいカレンダー：無職轉生 III 用途交叉核對","url":"https://cal.syoboi.jp/quarter/2026q3","language":"ja","role":"cross_check","verifiedAt":"2026-10-14"},{"label":"動畫官網公告：第14話 光の唄無字幕 OP","url":"https://mushokutensei.jp/news/260928_1/","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/news/260816_1/","label":"光の唄：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"光の唄：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"link","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260928_1/"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=icDXBve8tGc"},{"target":"anime_use","fields":["title","artist","usage"],"sourceUrls":["https://mushokutensei.jp/news/260928_1/","https://nex-tone.link/A9jaiA9cu","https://cal.syoboi.jp/quarter/2026q3"],"verifiedAt":"2026-10-14","targetId":"mushoku-tensei-3-op-3"},{"target":"song","targetId":"ohara-yuiko-hikari-no-uta","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260816_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-3","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260816_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"ohara-yuiko-hikari-no-uta","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-3","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"}],"links":[{"platform":"YouTube","label":"光の唄 第14話官方無字幕 OP","url":"https://www.youtube.com/watch?v=icDXBve8tGc","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"},{"type":"ED","sequence":2,"titleJa":"一縷","artistDisplayName":"大原ゆい子","songId":"ohara-yuiko-ichiru","versionLabel":"第13話エンディングテーマ","credits":[{"name":"大原ゆい子","role":"vocals"},{"name":"大原ゆい子","role":"lyrics"},{"name":"大原ゆい子","role":"composition"},{"name":"Manyo","role":"arrangement"}],"sources":[{"label":"動畫官網 MUSIC：第13話 ED 一縷","url":"https://mushokutensei.jp/music/","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"官方配信入口：一縷與大原ゆい子","url":"https://nex-tone.link/GSJFySa3m","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"しょぼいカレンダー：無職轉生 III 用途交叉核對","url":"https://cal.syoboi.jp/quarter/2026q3","language":"ja","role":"cross_check","verifiedAt":"2026-10-14"},{"label":"Qobuz JP：一縷正版商品與製作者名單","url":"https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k","language":"ja","role":"cross_check","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/news/260920_1/","label":"一縷：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"一縷：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"anime_use","fields":["title","artist","usage"],"sourceUrls":["https://mushokutensei.jp/music/","https://nex-tone.link/GSJFySa3m","https://cal.syoboi.jp/quarter/2026q3"],"verifiedAt":"2026-10-14","targetId":"mushoku-tensei-3-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k"],"verifiedAt":"2026-10-14"},{"target":"link","fields":["title","artist","url"],"sourceUrls":["https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k"],"verifiedAt":"2026-10-14","targetId":"https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k"},{"target":"song","targetId":"ohara-yuiko-ichiru","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260920_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-2","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260920_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"ohara-yuiko-ichiru","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-2","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"}],"links":[{"platform":"Qobuz","label":"一縷 正版配信商品","url":"https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k","linkType":"direct_album","region":"JP","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"}],"metadataVerifiedAt":"2026-07-25","metadataSources":[{"label":"動畫官方網站：作品與播出資料","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/178789","language":"en","role":"identifier","verifiedAt":"2026-07-25"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-07-25"},{"label":"AnimeThemes：OP／ED 曲目交叉核對","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA：季度主題曲與官方影片索引","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"季度首播公開來源","url":"https://mantan-web.jp/article/20260620dog00m200006000a.html","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-07-25"},{"url":"https://mushokutensei.jp/news/260620_3/","label":"無職転生Ⅲ ～異世界行ったら本気だす～：本期形式／播出排程：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://www.bs11.jp/topics/anime/2607-09-anime/","label":"無職転生Ⅲ ～異世界行ったら本気だす～：本期形式／播出排程：BS11播出方（發表／資料提供；刊載：BS11官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://mushokutensei.jp/news/260708_1/","label":"無職転生Ⅲ ～異世界行ったら本気だす～：本期形式／播出排程：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"}]},
+  {"anilistId":178789,"id":"curated-178789","slug":"mushoku-tensei-3","seasonIds":["2026-summer"],"startDate":"2026-07-04","titleJa":"無職転生Ⅲ ～異世界行ったら本気だす～","titleZhHant":"無職轉生III～到了異世界就拿出真本事～","titleRomaji":"Mushoku Tensei III: Isekai Ittara Honki Dasu","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178789-hNXjKFzUq7mk.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/178789-9nHWmoRLlcLu.jpg","editorialWeekday":6,"broadcastLabel":"日本TV第3期：2026-07-04 TOKYO MX先行特別放送第1、2話，各30分鐘番組槽；7/5各局連續播出兩話，7/12起每週日通常時間單話放送。BS11第3、4話另有改期公告。槽非淨片長。","status":"airing","officialSiteUrl":"https://mushokutensei.jp/","anilistUrl":"https://anilist.co/anime/178789","imageSourceUrl":"https://anilist.co/anime/178789","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://mantan-web.jp/article/20260620dog00m200006000a.html"],"animeThemesUrl":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","uzureaUrl":"https://uzurea.net/summer-2026-anime-theme-songs/","themes":[{"type":"OP","sequence":1,"titleJa":"決意の唄","titleRomaji":"Ketsui no Uta","artistDisplayName":"大原ゆい子","youtubeUrl":"https://www.youtube.com/watch?v=3F8-KF40VhI","credits":[{"name":"大原ゆい子","role":"vocals"},{"name":"大原ゆい子","role":"lyrics"},{"name":"大原ゆい子","role":"composition"},{"name":"MANYO","role":"arrangement"},{"name":"KOCHO（民族コーラス）","role":"vocals"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=3F8-KF40VhI","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"KOCHO 官方 WORKS：決意の唄創作與民族コーラス","url":"https://kocho.net/WORKS_Chorus.html","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/news/260706_1/","label":"決意の唄：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"決意の唄：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/music/","label":"動畫官方第3期配信與原聲帶","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6785404439","label":"Apple Music 香港曲目「Ketsui No Uta」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6785404439","label":"Apple Music 日本曲目「決意の唄」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6785404436","label":"Apple Music 香港發行「Ketsui No Uta - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://kocho.net/WORKS_Chorus.html"],"verifiedAt":"2026-10-14"},{"target":"song","targetId":"mushoku-tensei-3-op-1-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260706_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-1","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260706_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"mushoku-tensei-3-op-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-1","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260706_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://nex-tone.link/jwg3EC4NV","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"ohara-yuiko-ketsui-no-uta","fields":["title","kind"],"sourceUrls":["https://music.apple.com/hk/song/6785404439","https://music.apple.com/jp/song/6785404439"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6785404436","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6785404436","https://music.apple.com/hk/song/6785404439"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6785404439","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6785404439"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6785404439","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6785404439"],"verifiedAt":"2026-12-26"}],"songId":"mushoku-tensei-3-op-1-song","sourceMode":"explicit","usageLabel":"第1話片頭曲","seasonIds":["2026-summer"],"links":[{"platform":"NexTone Link","label":"決意の唄 官方配信入口","url":"https://nex-tone.link/jwg3EC4NV","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 香港・Ketsui No Uta","url":"https://music.apple.com/hk/song/6785404439","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-ketsui-no-uta","releaseId":"apple-hk-6785404436"},{"platform":"Apple Music","label":"Apple Music 日本・決意の唄","url":"https://music.apple.com/jp/song/6785404439","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-ketsui-no-uta"}],"recordings":[{"id":"ohara-yuiko-ketsui-no-uta","title":"決意の唄","kind":"vocal","format":"unknown"}],"releases":[{"id":"apple-hk-6785404436","title":"Ketsui No Uta - Single","type":"single","artistDisplayName":"Yuiko Ohara","region":"HK","edition":"香港數位版","date":{"value":"2026-07-05","precision":"day"},"tracks":[{"title":"Ketsui No Uta","disc":1,"position":1,"recordingId":"ohara-yuiko-ketsui-no-uta"}]}]},{"type":"OP","sequence":2,"titleJa":"芽吹の唄","artistDisplayName":"大原ゆい子","titleRomaji":"Mebuki no Uta","credits":[{"name":"大原ゆい子","role":"vocals"}],"sources":[{"label":"動畫官方網站","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"大原ゆい子官方公告：芽吹の唄 OP 及 full 配信","url":"https://yuiko-ohara.com/news/260720/","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/news/260720_1/","label":"芽吹の唄：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"芽吹の唄：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"},{"url":"https://mushokutensei.jp/news/260720_2/","label":"動畫官方：第4話OP 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/news/260727_2/","label":"動畫官方：第5話OP 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/news/260803_1/","label":"動畫官方：第6話OP 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/news/260810_4/","label":"動畫官方：第7話OP 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/music/","label":"動畫官方第3期配信與原聲帶","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6791076421","label":"Apple Music 香港曲目「Mebuki No Uta」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6791076421","label":"Apple Music 日本曲目「芽吹の唄」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6791076415","label":"Apple Music 香港發行「Mebuki No Uta - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"anime_use","fields":["title","artist","usage"],"sourceUrls":["https://yuiko-ohara.com/news/260720/"],"verifiedAt":"2026-10-14","targetId":"mushoku-tensei-3-op-2"},{"target":"recording","fields":["title","artist","format","kind"],"sourceUrls":["https://yuiko-ohara.com/news/260720/"],"verifiedAt":"2026-10-14","targetId":"ohara-yuiko-mebuki-no-uta-full"},{"target":"song","targetId":"mushoku-tensei-3-op-2-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260720_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-2","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260720_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"mushoku-tensei-3-op-2-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-2","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-2","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260720_2/","https://mushokutensei.jp/news/260727_2/","https://mushokutensei.jp/news/260803_1/","https://mushokutensei.jp/news/260810_4/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://nex-tone.link/9cfVwZ92i","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://www.youtube.com/watch?v=Es0mqcdYw9Q","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260720_2/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://www.youtube.com/watch?v=7ClAoZKbuhA","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260727_2/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://www.youtube.com/watch?v=24_Q2ND4vEo","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260803_1/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://www.youtube.com/watch?v=FXO4KFzLwfk","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260810_4/"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6791076415","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6791076415","https://music.apple.com/hk/song/6791076421"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6791076421","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6791076421"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6791076421","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6791076421"],"verifiedAt":"2026-12-26"}],"songId":"mushoku-tensei-3-op-2-song","recordings":[{"id":"ohara-yuiko-mebuki-no-uta-full","title":"芽吹の唄","format":"full","kind":"vocal","credits":[{"name":"大原ゆい子","role":"vocals"}]}],"sourceMode":"explicit","usageLabel":"第4–7話片頭曲","seasonIds":["2026-summer"],"links":[{"platform":"NexTone Link","label":"芽吹の唄 官方配信入口","url":"https://nex-tone.link/9cfVwZ92i","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"YouTube","label":"芽吹の唄 第4話官方無字幕 OP","url":"https://www.youtube.com/watch?v=Es0mqcdYw9Q","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"YouTube","label":"芽吹の唄 第5話官方無字幕 OP","url":"https://www.youtube.com/watch?v=7ClAoZKbuhA","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"YouTube","label":"芽吹の唄 第6話官方無字幕 OP","url":"https://www.youtube.com/watch?v=24_Q2ND4vEo","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"YouTube","label":"芽吹の唄 第7話官方無字幕 OP","url":"https://www.youtube.com/watch?v=FXO4KFzLwfk","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 香港・Mebuki No Uta","url":"https://music.apple.com/hk/song/6791076421","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-mebuki-no-uta-full","releaseId":"apple-hk-6791076415"},{"platform":"Apple Music","label":"Apple Music 日本・芽吹の唄","url":"https://music.apple.com/jp/song/6791076421","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-mebuki-no-uta-full"}],"releases":[{"id":"apple-hk-6791076415","title":"Mebuki No Uta - Single","type":"single","artistDisplayName":"Yuiko Ohara","region":"HK","edition":"香港數位版","date":{"value":"2026-07-20","precision":"day"},"tracks":[{"title":"Mebuki No Uta","disc":1,"position":1,"recordingId":"ohara-yuiko-mebuki-no-uta-full"}]}]},{"type":"ED","sequence":1,"titleJa":"祈り、終われば","titleRomaji":"Inori, Owareba","artistDisplayName":"中島美嘉","credits":[{"name":"中島美嘉","role":"vocals"},{"name":"シノダ","role":"lyrics"},{"name":"シノダ","role":"composition"},{"name":"ヒトリエ","role":"arrangement"}],"sources":[{"label":"TOHO animation チャンネル 官方影片","url":"https://www.youtube.com/watch?v=UKcJqQqiXq0","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"Sony Music 官方公告：祈り、終われば創作名單","url":"https://www.sonymusic.co.jp/artist/MikaNakashima/info/584803","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"Sony Music 官方公告：祈り、終われば MV","url":"https://www.sonymusic.co.jp/artist/MikaNakashima/info/585539","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/music/","label":"祈り、終われば：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"祈り、終われば：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"},{"url":"https://mushokutensei.jp/news/260713_1/","label":"動畫官方：ED 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6782046325","label":"Apple Music 香港曲目「祈り、終われば」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6800687550","label":"Apple Music 香港曲目「祈り、終われば」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6800687553","label":"Apple Music 香港曲目「祈り、終われば (TV Size)」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6800687554","label":"Apple Music 香港曲目「祈り、終われば (Instrumental)」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6782046325","label":"Apple Music 日本曲目「祈り、終われば」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6800687550","label":"Apple Music 日本曲目「祈り、終われば」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6800687553","label":"Apple Music 日本曲目「祈り、終われば (TV Size)」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6800687554","label":"Apple Music 日本曲目「祈り、終われば (Instrumental)」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6782046323","label":"Apple Music 香港發行「祈り、終われば - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6800687548","label":"Apple Music 香港發行「祈り、終われば - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://www.sonymusic.co.jp/artist/MikaNakashima/info/584803"],"verifiedAt":"2026-10-14"},{"target":"link","fields":["url","type"],"sourceUrls":["https://www.sonymusic.co.jp/artist/MikaNakashima/info/585539"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=nxRzMbPv42w"},{"target":"song","targetId":"mushoku-tensei-3-ed-1-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-1","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"mushoku-tensei-3-ed-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-1","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260713_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://smar.lnk.to/InoriOwareba","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"nakashima-inori-owareba-tv","fields":["title","kind","format"],"sourceUrls":["https://music.apple.com/hk/song/6800687553","https://music.apple.com/jp/song/6800687553"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"nakashima-inori-owareba-instrumental","fields":["title","kind"],"sourceUrls":["https://music.apple.com/hk/song/6800687554","https://music.apple.com/jp/song/6800687554"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6782046323","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6782046323","https://music.apple.com/hk/song/6782046325"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6800687548","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6800687548","https://music.apple.com/hk/song/6800687550","https://music.apple.com/hk/song/6800687553","https://music.apple.com/hk/song/6800687554"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6782046325","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6782046325"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6800687550","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6800687550"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6800687553","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6800687553"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6800687554","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6800687554"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6782046325","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6782046325"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6800687550","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6800687550"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6800687553","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6800687553"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6800687554","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6800687554"],"verifiedAt":"2026-12-26"}],"songId":"mushoku-tensei-3-ed-1-song","links":[{"platform":"YouTube","label":"祈り、終われば 官方 MV","url":"https://www.youtube.com/watch?v=nxRzMbPv42w","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"},{"platform":"Sony Music","label":"祈り、終われば 官方配信入口","url":"https://smar.lnk.to/InoriOwareba","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 香港・祈り、終われば（祈り、終われば - Single）","url":"https://music.apple.com/hk/song/6782046325","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","releaseId":"apple-hk-6782046323"},{"platform":"Apple Music","label":"Apple Music 香港・祈り、終われば（祈り、終われば - Single）","url":"https://music.apple.com/hk/song/6800687550","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","releaseId":"apple-hk-6800687548"},{"platform":"Apple Music","label":"Apple Music 香港・祈り、終われば (TV Size)","url":"https://music.apple.com/hk/song/6800687553","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"nakashima-inori-owareba-tv","releaseId":"apple-hk-6800687548"},{"platform":"Apple Music","label":"Apple Music 香港・祈り、終われば (Instrumental)","url":"https://music.apple.com/hk/song/6800687554","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"nakashima-inori-owareba-instrumental","releaseId":"apple-hk-6800687548"},{"platform":"Apple Music","label":"Apple Music 日本・祈り、終われば（祈り、終われば - Single）","url":"https://music.apple.com/jp/song/6782046325","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 日本・祈り、終われば（祈り、終われば - Single）","url":"https://music.apple.com/jp/song/6800687550","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 日本・祈り、終われば (TV Size)","url":"https://music.apple.com/jp/song/6800687553","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"nakashima-inori-owareba-tv"},{"platform":"Apple Music","label":"Apple Music 日本・祈り、終われば (Instrumental)","url":"https://music.apple.com/jp/song/6800687554","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"nakashima-inori-owareba-instrumental"}],"sourceMode":"explicit","usageLabel":"第1、3–5、7–12、14話片尾曲","seasonIds":["2026-summer"],"recordings":[{"id":"nakashima-inori-owareba-tv","title":"祈り、終われば (TV Size)","kind":"vocal","format":"tv"},{"id":"nakashima-inori-owareba-instrumental","title":"祈り、終われば (Instrumental)","kind":"instrumental","format":"unknown"}],"releases":[{"id":"apple-hk-6782046323","title":"祈り、終われば - Single","type":"single","artistDisplayName":"中島美嘉","region":"HK","edition":"香港數位版","date":{"value":"2026-07-04","precision":"day"},"tracks":[{"title":"祈り、終われば","disc":1,"position":1}]},{"id":"apple-hk-6800687548","title":"祈り、終われば - Single","type":"single","artistDisplayName":"中島美嘉","region":"HK","edition":"香港數位版","date":{"value":"2026-08-26","precision":"day"},"tracks":[{"title":"祈り、終われば","disc":1,"position":1},{"title":"祈り、終われば (TV Size)","disc":1,"position":2,"recordingId":"nakashima-inori-owareba-tv"},{"title":"祈り、終われば (Instrumental)","disc":1,"position":3,"recordingId":"nakashima-inori-owareba-instrumental"}]}]},{"type":"OP","sequence":3,"titleJa":"光の唄","artistDisplayName":"大原ゆい子","songId":"ohara-yuiko-hikari-no-uta","credits":[{"name":"大原ゆい子","role":"vocals"}],"sources":[{"label":"動畫官網 MUSIC：無職轉生 III 主題曲","url":"https://mushokutensei.jp/music/","language":"ja","role":"first_party","verifiedAt":"2026-12-26"},{"label":"官方配信入口：光の唄與大原ゆい子","url":"https://nex-tone.link/A9jaiA9cu","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"しょぼいカレンダー：無職轉生 III 用途交叉核對","url":"https://cal.syoboi.jp/quarter/2026q3","language":"ja","role":"cross_check","verifiedAt":"2026-10-14"},{"label":"動畫官網公告：第14話 光の唄無字幕 OP","url":"https://mushokutensei.jp/news/260928_1/","language":"ja","role":"first_party","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/news/260816_1/","label":"光の唄：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"光の唄：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"},{"url":"https://mushokutensei.jp/news/260817_1/","label":"動畫官方：第8話OP 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/news/260831_1/","label":"動畫官方：第10話OP 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/news/260907_1/","label":"動畫官方：第11話OP 公告","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6798082477","label":"Apple Music 香港曲目「Hikari No Uta」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6798082477","label":"Apple Music 日本曲目「光の唄」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6798082470","label":"Apple Music 香港發行「Hikari No Uta - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"link","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260928_1/"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=icDXBve8tGc"},{"target":"anime_use","fields":["title","artist","usage"],"sourceUrls":["https://mushokutensei.jp/news/260928_1/","https://nex-tone.link/A9jaiA9cu","https://cal.syoboi.jp/quarter/2026q3"],"verifiedAt":"2026-10-14","targetId":"mushoku-tensei-3-op-3"},{"target":"song","targetId":"ohara-yuiko-hikari-no-uta","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260816_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-3","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260816_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"ohara-yuiko-hikari-no-uta","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-3","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-op-3","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260817_1/","https://mushokutensei.jp/news/260831_1/","https://mushokutensei.jp/news/260907_1/","https://mushokutensei.jp/news/260928_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://nex-tone.link/A9jaiA9cu","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://www.youtube.com/watch?v=t_VzPD5NznA","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260817_1/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://www.youtube.com/watch?v=-gGuKY_4V2U","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260831_1/"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://www.youtube.com/watch?v=yb-cdQhbTRU","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/news/260907_1/"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"ohara-yuiko-hikari-no-uta-digital","fields":["title","kind"],"sourceUrls":["https://music.apple.com/hk/song/6798082477","https://music.apple.com/jp/song/6798082477"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6798082470","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6798082470","https://music.apple.com/hk/song/6798082477"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6798082477","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6798082477"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6798082477","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6798082477"],"verifiedAt":"2026-12-26"}],"links":[{"platform":"YouTube","label":"光の唄 第14話官方無字幕 OP","url":"https://www.youtube.com/watch?v=icDXBve8tGc","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"},{"platform":"NexTone Link","label":"光の唄 官方配信入口","url":"https://nex-tone.link/A9jaiA9cu","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"YouTube","label":"光の唄 第8話官方無字幕 OP","url":"https://www.youtube.com/watch?v=t_VzPD5NznA","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"YouTube","label":"光の唄 第10話官方無字幕 OP","url":"https://www.youtube.com/watch?v=-gGuKY_4V2U","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"YouTube","label":"光の唄 第11話官方無字幕 OP","url":"https://www.youtube.com/watch?v=yb-cdQhbTRU","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 香港・Hikari No Uta","url":"https://music.apple.com/hk/song/6798082477","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-hikari-no-uta-digital","releaseId":"apple-hk-6798082470"},{"platform":"Apple Music","label":"Apple Music 日本・光の唄","url":"https://music.apple.com/jp/song/6798082477","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-hikari-no-uta-digital"}],"sourceMode":"explicit","usageLabel":"第8、10、11、14話片頭曲","seasonIds":["2026-summer"],"recordings":[{"id":"ohara-yuiko-hikari-no-uta-digital","title":"光の唄","kind":"vocal","format":"unknown"}],"releases":[{"id":"apple-hk-6798082470","title":"Hikari No Uta - Single","type":"single","artistDisplayName":"Yuiko Ohara","region":"HK","edition":"香港數位版","date":{"value":"2026-08-17","precision":"day"},"tracks":[{"title":"Hikari No Uta","disc":1,"position":1,"recordingId":"ohara-yuiko-hikari-no-uta-digital"}]}]},{"type":"ED","sequence":2,"titleJa":"一縷","artistDisplayName":"大原ゆい子","songId":"ohara-yuiko-ichiru","versionLabel":"第13話エンディングテーマ","credits":[{"name":"大原ゆい子","role":"vocals"},{"name":"大原ゆい子","role":"lyrics"},{"name":"大原ゆい子","role":"composition"},{"name":"Manyo","role":"arrangement"}],"sources":[{"label":"動畫官網 MUSIC：第13話 ED 一縷","url":"https://mushokutensei.jp/music/","language":"ja","role":"first_party","verifiedAt":"2026-12-26"},{"label":"官方配信入口：一縷與大原ゆい子","url":"https://nex-tone.link/GSJFySa3m","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"しょぼいカレンダー：無職轉生 III 用途交叉核對","url":"https://cal.syoboi.jp/quarter/2026q3","language":"ja","role":"cross_check","verifiedAt":"2026-10-14"},{"label":"Qobuz JP：一縷正版商品與製作者名單","url":"https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k","language":"ja","role":"cross_check","verifiedAt":"2026-10-14"},{"url":"https://mushokutensei.jp/news/260920_1/","label":"一縷：曲名／演唱／動畫用途：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)","label":"一縷：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6810029435","label":"Apple Music 香港曲目「Ichiru」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6810029435","label":"Apple Music 日本曲目「一縷」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6810029429","label":"Apple Music 香港發行「Ichiru - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"anime_use","fields":["title","artist","usage"],"sourceUrls":["https://mushokutensei.jp/music/","https://nex-tone.link/GSJFySa3m","https://cal.syoboi.jp/quarter/2026q3"],"verifiedAt":"2026-10-14","targetId":"mushoku-tensei-3-ed-2"},{"target":"credits","fields":["credits"],"sourceUrls":["https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k"],"verifiedAt":"2026-10-14"},{"target":"link","fields":["title","artist","url"],"sourceUrls":["https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k"],"verifiedAt":"2026-10-14","targetId":"https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k"},{"target":"song","targetId":"ohara-yuiko-ichiru","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260920_1/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-2","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260920_1/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"ohara-yuiko-ichiru","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-2","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E7%84%A1%E8%81%B7%E8%BD%89%E7%94%9F%EF%BD%9E%E5%88%B0%E4%BA%86%E7%95%B0%E4%B8%96%E7%95%8C%E5%B0%B1%E6%8B%BF%E5%87%BA%E7%9C%9F%E6%9C%AC%E4%BA%8B%EF%BD%9E_(%E5%8B%95%E7%95%AB)"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-2","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260920_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://nex-tone.link/GSJFySa3m","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"ohara-yuiko-ichiru-full","fields":["title","kind","format"],"sourceUrls":["https://music.apple.com/hk/song/6810029435","https://music.apple.com/jp/song/6810029435","https://mushokutensei.jp/news/260920_1/"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6810029429","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6810029429","https://music.apple.com/hk/song/6810029435"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6810029435","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6810029435"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6810029435","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6810029435"],"verifiedAt":"2026-12-26"}],"links":[{"platform":"Qobuz","label":"一縷 正版配信商品","url":"https://www.qobuz.com/jp-ja/album/-/h6hhvgnzvtu4k","linkType":"direct_album","region":"JP","verifiedAt":"2026-10-14","availability":"unknown"},{"platform":"NexTone Link","label":"一縷 官方配信入口","url":"https://nex-tone.link/GSJFySa3m","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 香港・Ichiru","url":"https://music.apple.com/hk/song/6810029435","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-ichiru-full","releaseId":"apple-hk-6810029429"},{"platform":"Apple Music","label":"Apple Music 日本・一縷","url":"https://music.apple.com/jp/song/6810029435","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-ichiru-full"}],"sourceMode":"explicit","usageLabel":"第13話片尾曲","seasonIds":["2026-summer"],"recordings":[{"id":"ohara-yuiko-ichiru-full","title":"一縷","kind":"vocal","format":"full"}],"releases":[{"id":"apple-hk-6810029429","title":"Ichiru - Single","type":"single","artistDisplayName":"Yuiko Ohara","region":"HK","edition":"香港數位版","date":{"value":"2026-09-21","precision":"day"},"tracks":[{"title":"Ichiru","disc":1,"position":1,"recordingId":"ohara-yuiko-ichiru-full"}]}]},{"titleJa":"決意の唄","titleRomaji":"Ketsui no Uta","artistDisplayName":"大原ゆい子","songId":"mushoku-tensei-3-op-1-song","credits":[{"name":"大原ゆい子","role":"vocals"},{"name":"大原ゆい子","role":"lyrics"},{"name":"大原ゆい子","role":"composition"},{"name":"MANYO","role":"arrangement"},{"name":"KOCHO（民族コーラス）","role":"vocals"}],"sourceMode":"explicit","id":"mushoku-tensei-3-ed-3","type":"ED","sequence":3,"sources":[{"url":"https://mushokutensei.jp/news/260706_1/","label":"動畫官方第1話片頭曲","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://tricast.org/mushokutensei3-02/","label":"第2話觀後記：片尾職員表配樂","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"label":"KOCHO 官方 WORKS：決意の唄創作與民族コーラス","url":"https://kocho.net/WORKS_Chorus.html","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://music.apple.com/hk/song/6785404439","label":"Apple Music 香港曲目「Ketsui No Uta」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6785404439","label":"Apple Music 日本曲目「決意の唄」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6785404436","label":"Apple Music 香港發行「Ketsui No Uta - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"song","targetId":"mushoku-tensei-3-op-1-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260706_1/","https://cal.syoboi.jp/tid/7891","https://tricast.org/mushokutensei3-02/"],"verifiedAt":"2026-12-26"},{"target":"anime_use","targetId":"mushoku-tensei-3-ed-3","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260706_1/","https://cal.syoboi.jp/tid/7891","https://tricast.org/mushokutensei3-02/"],"verifiedAt":"2026-12-26"},{"target":"credits","fields":["credits"],"sourceUrls":["https://kocho.net/WORKS_Chorus.html"],"verifiedAt":"2026-10-14"},{"target":"recording","targetId":"ohara-yuiko-ketsui-no-uta","fields":["title","kind"],"sourceUrls":["https://music.apple.com/hk/song/6785404439","https://music.apple.com/jp/song/6785404439"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6785404436","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6785404436","https://music.apple.com/hk/song/6785404439"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6785404439","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6785404439"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6785404439","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6785404439"],"verifiedAt":"2026-12-26"}],"usageLabel":"第2話片尾職員表（第1話片頭曲）","seasonIds":["2026-summer"],"recordings":[{"id":"ohara-yuiko-ketsui-no-uta","title":"決意の唄","kind":"vocal","format":"unknown"}],"releases":[{"id":"apple-hk-6785404436","title":"Ketsui No Uta - Single","type":"single","artistDisplayName":"Yuiko Ohara","region":"HK","edition":"香港數位版","date":{"value":"2026-07-05","precision":"day"},"tracks":[{"title":"Ketsui No Uta","disc":1,"position":1,"recordingId":"ohara-yuiko-ketsui-no-uta"}]}],"links":[{"platform":"Apple Music","label":"Apple Music 香港・Ketsui No Uta","url":"https://music.apple.com/hk/song/6785404439","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-ketsui-no-uta","releaseId":"apple-hk-6785404436"},{"platform":"Apple Music","label":"Apple Music 日本・決意の唄","url":"https://music.apple.com/jp/song/6785404439","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"ohara-yuiko-ketsui-no-uta"}]},{"id":"mushoku-tensei-3-in-1","songId":"mushoku-tensei-3-in-1-song","type":"IN","sequence":1,"titleJa":"ひかり","artistDisplayName":"安保心結","sourceMode":"explicit","sources":[{"url":"https://mushokutensei.jp/news/260727_1/","label":"動畫官方：第5話插曲、演唱、創作人及完整版配信","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/music/","label":"動畫官方第3期配信與原聲帶","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6793046371","label":"Apple Music 香港曲目「Hikari」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6812943733","label":"Apple Music 香港曲目「Hikari」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6793046371","label":"Apple Music 日本曲目「ひかり」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6812943733","label":"Apple Music 日本曲目「ひかり」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6793046365","label":"Apple Music 香港發行「Hikari - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6812943593","label":"Apple Music 香港發行「Mushoku Tensei Jobless Reincarnation Season3 (Original Soundtrack 1)」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"song","targetId":"mushoku-tensei-3-in-1-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260727_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"anime_use","targetId":"mushoku-tensei-3-in-1","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260727_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"credits","fields":["credits"],"sourceUrls":["https://mushokutensei.jp/news/260727_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://nex-tone.link/gLGtrT3dE","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"mushoku-tensei-3-hikari-full","fields":["title","kind","format"],"sourceUrls":["https://music.apple.com/hk/song/6793046371","https://music.apple.com/jp/song/6793046371","https://mushokutensei.jp/news/260727_1/"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6793046365","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6793046365","https://music.apple.com/hk/song/6793046371"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6812943593","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6812943593","https://music.apple.com/hk/song/6812943733"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6793046371","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6793046371"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6812943733","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6812943733"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6793046371","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6793046371"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6812943733","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6812943733"],"verifiedAt":"2026-12-26"}],"usageLabel":"第5話插曲","seasonIds":["2026-summer"],"credits":[{"role":"vocals","name":"安保心結"},{"role":"lyrics","name":"大原ゆい子"},{"role":"composition","name":"藤澤慶昌"},{"role":"arrangement","name":"藤澤慶昌"}],"links":[{"platform":"NexTone Link","label":"ひかり 官方配信入口","url":"https://nex-tone.link/gLGtrT3dE","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 香港・Hikari（Hikari - Single）","url":"https://music.apple.com/hk/song/6793046371","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"mushoku-tensei-3-hikari-full","releaseId":"apple-hk-6793046365"},{"platform":"Apple Music","label":"Apple Music 香港・Hikari（Mushoku Tensei Jobless Reincarnation Season3 (Original Soundtrack 1)）","url":"https://music.apple.com/hk/song/6812943733","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","releaseId":"apple-hk-6812943593"},{"platform":"Apple Music","label":"Apple Music 日本・ひかり（ひかり - Single）","url":"https://music.apple.com/jp/song/6793046371","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"mushoku-tensei-3-hikari-full"},{"platform":"Apple Music","label":"Apple Music 日本・ひかり（『無職転生Ⅲ ～異世界行ったら本気だす～』オリジナル・サウンドトラック1）","url":"https://music.apple.com/jp/song/6812943733","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"}],"recordings":[{"id":"mushoku-tensei-3-hikari-full","title":"ひかり","kind":"vocal","format":"full"}],"releases":[{"id":"apple-hk-6793046365","title":"Hikari - Single","type":"single","artistDisplayName":"安保心結","region":"HK","edition":"香港數位版","date":{"value":"2026-07-27","precision":"day"},"tracks":[{"title":"Hikari","disc":1,"position":1,"recordingId":"mushoku-tensei-3-hikari-full"}]},{"id":"apple-hk-6812943593","title":"Mushoku Tensei Jobless Reincarnation Season3 (Original Soundtrack 1)","type":"soundtrack","artistDisplayName":"Yoshiaki Fujisawa","region":"HK","edition":"香港數位版","date":{"value":"2026-09-28","precision":"day"},"tracks":[{"title":"Hikari","disc":1,"position":15}]}]},{"id":"mushoku-tensei-3-in-2","songId":"mushoku-tensei-3-in-2-song","type":"IN","sequence":2,"titleJa":"終焉の炎","artistDisplayName":"ナナホシ（CV：若山詩音）","sourceMode":"explicit","sources":[{"url":"https://mushokutensei.jp/news/260823_1/","label":"動畫官方：第9話插曲、演唱、創作人及完整版配信","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://cal.syoboi.jp/tid/7891","label":"しょぼいカレンダー：逐話用途與演職員","role":"cross_check","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://mushokutensei.jp/music/","label":"動畫官方第3期配信與原聲帶","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6797458233","label":"Apple Music 香港曲目「Syuuen No Honoo」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/song/6812943697","label":"Apple Music 香港曲目「Syuuen No Honoo」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6797458233","label":"Apple Music 日本曲目「終焉の炎」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/jp/song/6812943697","label":"Apple Music 日本曲目「終焉の炎」","role":"first_party","language":"ja","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6797458232","label":"Apple Music 香港發行「Syuuen No Honoo - Single」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"},{"url":"https://music.apple.com/hk/album/6812943593","label":"Apple Music 香港發行「Mushoku Tensei Jobless Reincarnation Season3 (Original Soundtrack 1)」","role":"first_party","language":"zh-Hant","verifiedAt":"2026-12-26"}],"evidence":[{"target":"song","targetId":"mushoku-tensei-3-in-2-song","fields":["title","artist"],"sourceUrls":["https://mushokutensei.jp/news/260823_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"anime_use","targetId":"mushoku-tensei-3-in-2","fields":["usage"],"sourceUrls":["https://mushokutensei.jp/news/260823_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"credits","fields":["credits"],"sourceUrls":["https://mushokutensei.jp/news/260823_1/","https://cal.syoboi.jp/tid/7891"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://nex-tone.link/jnzeDJpyr","fields":["url","type"],"sourceUrls":["https://mushokutensei.jp/music/"],"verifiedAt":"2026-12-26"},{"target":"recording","targetId":"mushoku-tensei-3-syuuen-no-honoo-full","fields":["title","kind","format"],"sourceUrls":["https://music.apple.com/hk/song/6797458233","https://music.apple.com/jp/song/6797458233","https://mushokutensei.jp/news/260823_1/"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6797458232","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6797458232","https://music.apple.com/hk/song/6797458233"],"verifiedAt":"2026-12-26"},{"target":"release","targetId":"apple-hk-6812943593","fields":["title","type","artist","date","edition","tracklist"],"sourceUrls":["https://music.apple.com/hk/album/6812943593","https://music.apple.com/hk/song/6812943697"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6797458233","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6797458233"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/hk/song/6812943697","fields":["url","type"],"sourceUrls":["https://music.apple.com/hk/song/6812943697"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6797458233","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6797458233"],"verifiedAt":"2026-12-26"},{"target":"link","targetId":"https://music.apple.com/jp/song/6812943697","fields":["url","type"],"sourceUrls":["https://music.apple.com/jp/song/6812943697"],"verifiedAt":"2026-12-26"}],"usageLabel":"第9話插曲","seasonIds":["2026-summer"],"credits":[{"role":"vocals","name":"ナナホシ（CV：若山詩音）"},{"role":"lyrics","name":"大原ゆい子"},{"role":"composition","name":"藤澤慶昌"},{"role":"arrangement","name":"藤澤慶昌"}],"links":[{"platform":"NexTone Link","label":"終焉の炎 官方配信入口","url":"https://nex-tone.link/jnzeDJpyr","linkType":"official_landing_page","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"},{"platform":"Apple Music","label":"Apple Music 香港・Syuuen No Honoo（Syuuen No Honoo - Single）","url":"https://music.apple.com/hk/song/6797458233","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"mushoku-tensei-3-syuuen-no-honoo-full","releaseId":"apple-hk-6797458232"},{"platform":"Apple Music","label":"Apple Music 香港・Syuuen No Honoo（Mushoku Tensei Jobless Reincarnation Season3 (Original Soundtrack 1)）","url":"https://music.apple.com/hk/song/6812943697","linkType":"direct_track","region":"HK","verifiedAt":"2026-12-26","availability":"unknown","releaseId":"apple-hk-6812943593"},{"platform":"Apple Music","label":"Apple Music 日本・終焉の炎（終焉の炎 - Single）","url":"https://music.apple.com/jp/song/6797458233","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown","recordingId":"mushoku-tensei-3-syuuen-no-honoo-full"},{"platform":"Apple Music","label":"Apple Music 日本・終焉の炎（『無職転生Ⅲ ～異世界行ったら本気だす～』オリジナル・サウンドトラック1）","url":"https://music.apple.com/jp/song/6812943697","linkType":"direct_track","region":"JP","verifiedAt":"2026-12-26","availability":"unknown"}],"recordings":[{"id":"mushoku-tensei-3-syuuen-no-honoo-full","title":"終焉の炎","kind":"vocal","format":"full"}],"releases":[{"id":"apple-hk-6797458232","title":"Syuuen No Honoo - Single","type":"single","artistDisplayName":"Nanahoshi (CV:Shion Wakayama)","region":"HK","edition":"香港數位版","date":{"value":"2026-08-24","precision":"day"},"tracks":[{"title":"Syuuen No Honoo","disc":1,"position":1,"recordingId":"mushoku-tensei-3-syuuen-no-honoo-full"}]},{"id":"apple-hk-6812943593","title":"Mushoku Tensei Jobless Reincarnation Season3 (Original Soundtrack 1)","type":"soundtrack","artistDisplayName":"Yoshiaki Fujisawa","region":"HK","edition":"香港數位版","date":{"value":"2026-09-28","precision":"day"},"tracks":[{"title":"Syuuen No Honoo","disc":1,"position":13}]}]}],"metadataVerifiedAt":"2026-07-25","metadataSources":[{"label":"動畫官方網站：作品與播出資料","url":"https://mushokutensei.jp/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/178789","language":"en","role":"identifier","verifiedAt":"2026-07-25"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-07-25"},{"label":"AnimeThemes：OP／ED 曲目交叉核對","url":"https://animethemes.moe/anime/mushoku_tensei_iii_isekai_ittara_honki_dasu","language":"en","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA：季度主題曲與官方影片索引","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"季度首播公開來源","url":"https://mantan-web.jp/article/20260620dog00m200006000a.html","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-07-25"},{"url":"https://mushokutensei.jp/news/260620_3/","label":"無職転生Ⅲ ～異世界行ったら本気だす～：本期形式／播出排程：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://www.bs11.jp/topics/anime/2607-09-anime/","label":"無職転生Ⅲ ～異世界行ったら本気だす～：本期形式／播出排程：BS11播出方（發表／資料提供；刊載：BS11官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://mushokutensei.jp/news/260708_1/","label":"無職転生Ⅲ ～異世界行ったら本気だす～：本期形式／播出排程：TV動畫無職転生官方來源（發表／資料提供；刊載：mushokutensei.jp 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"}]},
   {"anilistId":185542,"id":"curated-185542","slug":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii","seasonIds":["2026-summer"],"startDate":"2026-07-04","titleJa":"骸骨騎士様、只今異世界へお出掛け中Ⅱ","titleZhHant":"骸骨騎士大人異世界冒險中II","titleRomaji":"Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu II","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185542-6a9LCWlLHa0T.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/185542-v15vqOvUWSF5.jpg","editorialWeekday":6,"broadcastTimeJst":"20:30","status":"airing","officialSiteUrl":"https://skeleton-knight.com/","anilistUrl":"https://anilist.co/anime/185542","imageSourceUrl":"https://anilist.co/anime/185542","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://natalie.mu/comic/news/674563"],"animeThemesUrl":"https://animethemes.moe/anime/gaikotsu_kishisama_tadaima_isekai_e_odekakechuu_ii","uzureaUrl":"https://uzurea.net/summer-2026-anime-theme-songs/","themes":[{"type":"OP","sequence":1,"titleJa":"浪漫街道、お散歩中","artistDisplayName":"PelleK","youtubeUrl":"https://www.youtube.com/watch?v=9Qr1nkwhqvM","credits":[{"name":"PelleK","role":"vocals"},{"name":"hotaru","role":"lyrics"},{"name":"eba","role":"composition"},{"name":"PelleK","role":"composition"},{"name":"eba","role":"arrangement"},{"name":"伊藤翼","role":"arrangement"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=9Qr1nkwhqvM","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://skeleton-knight.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/gaikotsu_kishisama_tadaima_isekai_e_odekakechuu_ii","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"動畫官網 MUSIC：浪漫街道、お散歩中創作名單","url":"https://skeleton-knight.com/music/1613","language":"ja","role":"first_party","verifiedAt":"2026-10-30"},{"label":"PONY CANYON 提供的 PelleK Art Track","url":"https://www.youtube.com/watch?v=Hik-WeENVDw","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD","label":"浪漫街道、お散歩中：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://skeleton-knight.com/music/1613"],"verifiedAt":"2026-10-14"},{"target":"song","fields":["title"],"sourceUrls":["https://skeleton-knight.com/music/1613"],"verifiedAt":"2026-10-14","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-op-1-song"},{"target":"link","fields":["url","type"],"sourceUrls":["https://www.youtube.com/watch?v=Hik-WeENVDw"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=Hik-WeENVDw"},{"target":"video","fields":["title","artist","type","url"],"sourceUrls":["https://www.youtube.com/watch?v=Hik-WeENVDw"],"verifiedAt":"2026-10-14","targetId":"Hik-WeENVDw"},{"target":"song","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-op-1-song","fields":["title","artist"],"sourceUrls":["https://skeleton-knight.com/music/1613"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-op-1","fields":["usage"],"sourceUrls":["https://skeleton-knight.com/music/1613"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-op-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-op-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD"],"verifiedAt":"2026-10-30"}],"songId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-op-1-song","titleRomaji":"Roman Kaidou, Osanpo-chuu","links":[{"platform":"YouTube","label":"浪漫街道、お散歩中 官方 Art Track","url":"https://www.youtube.com/watch?v=Hik-WeENVDw","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"},{"type":"ED","sequence":1,"titleJa":"奇跡は起きない","titleRomaji":"Kiseki wa Okinai","artistDisplayName":"DIALOGUE＋","youtubeUrl":"https://www.youtube.com/watch?v=UTR6_vbX5lQ","credits":[{"name":"DIALOGUE＋","role":"vocals"},{"name":"田淵智也","role":"lyrics"},{"name":"田淵智也","role":"composition"},{"name":"半田翼","role":"arrangement"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=UTR6_vbX5lQ","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://skeleton-knight.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/gaikotsu_kishisama_tadaima_isekai_e_odekakechuu_ii","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"動畫官網 MUSIC：奇跡は起きない創作名單","url":"https://skeleton-knight.com/music/1456","language":"ja","role":"first_party","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD","label":"奇跡は起きない：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://skeleton-knight.com/music/1456"],"verifiedAt":"2026-10-14"},{"target":"recording","fields":["title","artist","credits","kind"],"sourceUrls":["https://skeleton-knight.com/music/1456"],"verifiedAt":"2026-10-14","targetId":"dialogue-kiseki-wa-okinai-vocal"},{"target":"song","targetId":"tabuchi-tomoya-kiseki-wa-okinai","fields":["title","artist"],"sourceUrls":["https://skeleton-knight.com/music/1456"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-ed-1","fields":["usage"],"sourceUrls":["https://skeleton-knight.com/music/1456"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"tabuchi-tomoya-kiseki-wa-okinai","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-ed-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD"],"verifiedAt":"2026-10-30"}],"songId":"tabuchi-tomoya-kiseki-wa-okinai","recordings":[{"id":"dialogue-kiseki-wa-okinai-vocal","title":"奇跡は起きない","format":"unknown","kind":"vocal","credits":[{"name":"DIALOGUE＋","role":"vocals"},{"name":"半田翼","role":"arrangement"}]}],"sourceMode":"explicit"},{"type":"ED","sequence":2,"titleJa":"奇跡は起きない","artistDisplayName":"PelleK","songId":"tabuchi-tomoya-kiseki-wa-okinai","versionLabel":"第2期11話スペシャルED","credits":[{"name":"PelleK","role":"vocals"},{"name":"田淵智也","role":"lyrics"},{"name":"田淵智也","role":"composition"},{"name":"半田翼","role":"arrangement"}],"sources":[{"label":"動畫官網 MUSIC：第11話 PelleK 特別 ED 及創作名單","url":"https://skeleton-knight.com/music/1980","language":"ja","role":"first_party","verifiedAt":"2026-10-30"},{"label":"第11話特別 ED 演唱版本交叉核對","url":"https://note.com/suduke_umeboshi/n/nee66dd74344d","language":"ja","role":"cross_check","verifiedAt":"2026-10-14"},{"label":"動畫官網：PelleK 第11話特別 ED 映像公告","url":"https://skeleton-knight.com/","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD","label":"奇跡は起きない：曲名／演唱／動畫用途：中文維基百科條目編輯者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://skeleton-knight.com/music/1980"],"verifiedAt":"2026-10-14"},{"target":"anime_use","fields":["title","artist","usage"],"sourceUrls":["https://skeleton-knight.com/music/1980","https://note.com/suduke_umeboshi/n/nee66dd74344d"],"verifiedAt":"2026-10-14","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-ed-2"},{"target":"link","fields":["url","type"],"sourceUrls":["https://skeleton-knight.com/"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=VTnNIRemKgk"},{"target":"recording","fields":["title","artist","credits","kind"],"sourceUrls":["https://skeleton-knight.com/music/1980"],"verifiedAt":"2026-10-14","targetId":"pellek-kiseki-wa-okinai-vocal"},{"target":"song","targetId":"tabuchi-tomoya-kiseki-wa-okinai","fields":["title","artist"],"sourceUrls":["https://skeleton-knight.com/music/1980"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-ed-2","fields":["usage"],"sourceUrls":["https://skeleton-knight.com/music/1980"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"tabuchi-tomoya-kiseki-wa-okinai","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"gaikotsu-kishi-sama-tadaima-isekai-e-odekakechuu-ii-ed-2","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E9%AA%B8%E9%AA%A8%E9%A8%8E%E5%A3%AB%E5%A4%A7%E4%BA%BA%E7%95%B0%E4%B8%96%E7%95%8C%E5%86%92%E9%9A%AA%E4%B8%AD"],"verifiedAt":"2026-10-30"}],"links":[{"platform":"YouTube","label":"奇跡は起きない PelleK 特別 ED 音源使用映像","url":"https://www.youtube.com/watch?v=VTnNIRemKgk","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"recordings":[{"id":"pellek-kiseki-wa-okinai-vocal","title":"奇跡は起きない","format":"unknown","kind":"vocal","credits":[{"name":"PelleK","role":"vocals"},{"name":"半田翼","role":"arrangement"}]}],"sourceMode":"explicit"}],"metadataVerifiedAt":"2026-07-25","metadataSources":[{"label":"動畫官方網站：作品與播出資料","url":"https://skeleton-knight.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/185542","language":"en","role":"identifier","verifiedAt":"2026-07-25"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-07-25"},{"label":"AnimeThemes：OP／ED 曲目交叉核對","url":"https://animethemes.moe/anime/gaikotsu_kishisama_tadaima_isekai_e_odekakechuu_ii","language":"en","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA：季度主題曲與官方影片索引","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"季度首播公開來源","url":"https://natalie.mu/comic/news/674563","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-07-25"},{"url":"https://skeleton-knight.com/onair2","label":"骸骨騎士様、只今異世界へお出掛け中Ⅱ：本期形式／播出排程：TV動畫骸骨騎士様第二期官方來源（發表／資料提供；刊載：skeleton-knight.com 官方網站）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://filmarks.com/animes/3367/6266","label":"骸骨騎士様、只今異世界へお出掛け中Ⅱ：同版識別／分鐘（獨立資料庫）：Filmarks獨立資料庫條目（發表／資料提供；刊載：Filmarks）","role":"broadcast_cross_check","language":"ja","verifiedAt":"2026-10-30"}],"broadcastLabel":"日本TV第2期：2026-07-04 AT-X第1話20:30先行；7/6起每週一22:00常規放送，TOKYO MX／BS11為7/9起每週四24:00。同版24分鐘為獨立資料庫記錄，非第一方本體分鐘。"},
   {"anilistId":186863,"id":"curated-186863","slug":"neko-to-ryuu","seasonIds":["2026-summer"],"startDate":"2026-07-04","titleJa":"猫と竜","titleZhHant":"貓與龍","titleRomaji":"Neko to Ryuu","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186863-AO4efoB8HuzA.png","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/186863-hRsC2yxvILTx.jpg","editorialWeekday":6,"broadcastTimeJst":"21:00","status":"airing","officialSiteUrl":"https://nekoryuu-pr.com/","anilistUrl":"https://anilist.co/anime/186863","imageSourceUrl":"https://anilist.co/anime/186863","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://natalie.mu/comic/news/674803"],"animeThemesUrl":"https://animethemes.moe/anime/neko_to_ryuu","uzureaUrl":"https://uzurea.net/summer-2026-anime-theme-songs/","themes":[{"type":"OP","sequence":1,"titleJa":"猫日","titleRomaji":"Nekojitsu","artistDisplayName":"suis from ヨルシカ","youtubeUrl":"https://www.youtube.com/watch?v=ZH8xYK5vac0","credits":[{"name":"suis from ヨルシカ","role":"vocals"},{"name":"suis","role":"lyrics"},{"name":"キタニタツヤ","role":"composition"},{"name":"キタニタツヤ","role":"arrangement"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=ZH8xYK5vac0","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://nekoryuu-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/neko_to_ryuu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"ヨルシカ官方公告：猫日名稱、讀音與創作名單","url":"https://yorushika.com/news/detail/11813","language":"ja","role":"first_party","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E8%B2%93%E8%88%87%E9%BE%8D","label":"猫日：曲名／演唱／動畫用途：中文維基百科條目貢獻者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://yorushika.com/news/detail/11813"],"verifiedAt":"2026-10-14"},{"target":"song","fields":["title"],"sourceUrls":["https://yorushika.com/news/detail/11813"],"verifiedAt":"2026-10-14","targetId":"neko-to-ryuu-op-1-song"},{"target":"link","fields":["url","type"],"sourceUrls":["https://yorushika.com/news/detail/11813"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=xi4rGcyeYr8"},{"target":"song","targetId":"neko-to-ryuu-op-1-song","fields":["title","artist"],"sourceUrls":["https://yorushika.com/news/detail/11813"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"neko-to-ryuu-op-1","fields":["usage"],"sourceUrls":["https://yorushika.com/news/detail/11813"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"neko-to-ryuu-op-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E8%B2%93%E8%88%87%E9%BE%8D"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"neko-to-ryuu-op-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E8%B2%93%E8%88%87%E9%BE%8D"],"verifiedAt":"2026-10-30"}],"songId":"neko-to-ryuu-op-1-song","links":[{"platform":"YouTube","label":"猫日 使用 PV","url":"https://www.youtube.com/watch?v=xi4rGcyeYr8","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"},{"type":"ED","sequence":1,"titleJa":"ただいまの場所","titleRomaji":"Tadaima no Basho","artistDisplayName":"shallm","youtubeUrl":"https://www.youtube.com/watch?v=CmP5HMtIOEY","credits":[{"name":"shallm","role":"vocals"},{"name":"lia","role":"vocals"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=CmP5HMtIOEY","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://nekoryuu-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/neko_to_ryuu","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"Universal Music 官方公告：ただいまの場所演唱與影片","url":"https://www.universal-music.co.jp/shallm/news/2026-07-09/","language":"ja","role":"first_party","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E8%B2%93%E8%88%87%E9%BE%8D","label":"ただいまの場所：曲名／演唱／動畫用途：中文維基百科條目貢獻者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://www.universal-music.co.jp/shallm/news/2026-07-09/"],"verifiedAt":"2026-10-14"},{"target":"link","fields":["url","type"],"sourceUrls":["https://www.universal-music.co.jp/shallm/news/2026-07-09/"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=CuPyVWq5Bes"},{"target":"link","fields":["url","type"],"sourceUrls":["https://www.universal-music.co.jp/shallm/news/2026-07-09/"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=CmP5HMtIOEY"},{"target":"song","targetId":"neko-to-ryuu-ed-1-song","fields":["title","artist"],"sourceUrls":["https://www.universal-music.co.jp/shallm/news/2026-07-09/"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"neko-to-ryuu-ed-1","fields":["usage"],"sourceUrls":["https://www.universal-music.co.jp/shallm/news/2026-07-09/"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"neko-to-ryuu-ed-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E8%B2%93%E8%88%87%E9%BE%8D"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"neko-to-ryuu-ed-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/%E8%B2%93%E8%88%87%E9%BE%8D"],"verifiedAt":"2026-10-30"}],"songId":"neko-to-ryuu-ed-1-song","links":[{"platform":"YouTube","label":"ただいまの場所 官方 MV","url":"https://www.youtube.com/watch?v=CuPyVWq5Bes","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"},{"platform":"YouTube","label":"ただいまの場所 官方無字幕 ED","url":"https://www.youtube.com/watch?v=CmP5HMtIOEY","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"}],"metadataVerifiedAt":"2026-07-25","metadataSources":[{"label":"動畫官方網站：作品與播出資料","url":"https://nekoryuu-pr.com/","language":"ja","role":"first_party","verifiedAt":"2026-10-30"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/186863","language":"en","role":"identifier","verifiedAt":"2026-07-25"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-07-25"},{"label":"AnimeThemes：OP／ED 曲目交叉核對","url":"https://animethemes.moe/anime/neko_to_ryuu","language":"en","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA：季度主題曲與官方影片索引","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"季度首播公開來源","url":"https://natalie.mu/comic/news/674803","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-07-25"},{"url":"https://www.bs4.jp/nekoryuu/","label":"猫と竜：本期形式／播出排程：BS日テレ 播出方官方節目頁（發表／資料提供；刊載：BS日テレ）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/%E8%B2%93%E8%88%87%E9%BE%8D","label":"猫と竜：本期形式／播出排程：中文維基百科條目貢獻者（發表／資料提供；刊載：中文維基百科）","role":"localized_cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"broadcastLabel":"日本TV：2026-07-04起TOKYO MX每週六21:00；BS日テレ為7/6起每週一23:30–24:00完整番組槽。6/27為另行WEB先行配信；槽非淨片長。"},
   {"anilistId":187538,"id":"curated-187538","slug":"black-torch","seasonIds":["2026-summer"],"startDate":"2026-07-04","titleJa":"BLACK TORCH","titleZhHant":"BLACK TORCH 闇黑燈火","titleRomaji":"BLACK TORCH","posterUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187538-fXVXKYUA3VV6.jpg","bannerUrl":"https://s4.anilist.co/file/anilistcdn/media/anime/banner/187538-287evzCezNl0.jpg","editorialWeekday":6,"broadcastTimeJst":"22:00","status":"airing","officialSiteUrl":"https://blacktorch-anime.com","anilistUrl":"https://anilist.co/anime/187538","imageSourceUrl":"https://anilist.co/anime/187538","imageSourceLabel":"AniList 公開媒體頁","wikipediaUrl":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","sourceReferenceUrls":["https://natalie.mu/comic/news/674966"],"animeThemesUrl":"https://animethemes.moe/anime/black_torch","uzureaUrl":"https://uzurea.net/summer-2026-anime-theme-songs/","themes":[{"type":"OP","sequence":1,"titleJa":"FREEZE ME UP","artistDisplayName":"SiM","youtubeUrl":"https://www.youtube.com/watch?v=2FjRzlo5zHI","credits":[{"name":"SiM","role":"vocals"},{"name":"MAH","role":"group_member","groupName":"SiM"},{"name":"SHOW-HATE","role":"group_member","groupName":"SiM"},{"name":"SIN","role":"group_member","groupName":"SiM"},{"name":"GODRi","role":"group_member","groupName":"SiM"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=2FjRzlo5zHI","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://blacktorch-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/black_torch","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"動畫官網公告：FREEZE ME UP 無字幕 OP","url":"https://blacktorch-anime.com/news/post-7/","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"PONY CANYON 官方公告：SiM 成員及主題曲","url":"https://news.ponycanyon.co.jp/2026/08/124240","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://prtimes.jp/main/html/rd/p/000000809.000051825.html","label":"FREEZE ME UP：曲名／演唱／動畫用途：HIKE（100studio運營；原研究明示自家新聞稿發行者）（發表／資料提供；刊載：PR TIMES）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/BLACK_TORCH","label":"FREEZE ME UP：曲名／演唱／動畫用途：中文維基百科條目貢獻者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"link","fields":["url","type"],"sourceUrls":["https://blacktorch-anime.com/news/post-7/"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=2FjRzlo5zHI"},{"target":"credits","fields":["credits"],"sourceUrls":["https://news.ponycanyon.co.jp/2026/08/124240"],"verifiedAt":"2026-10-14"},{"target":"song","targetId":"black-torch-op-1-song","fields":["title","artist"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000000809.000051825.html"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"black-torch-op-1","fields":["usage"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000000809.000051825.html"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"black-torch-op-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/BLACK_TORCH"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"black-torch-op-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/BLACK_TORCH"],"verifiedAt":"2026-10-30"}],"songId":"black-torch-op-1-song","links":[{"platform":"YouTube","label":"FREEZE ME UP 官方無字幕 OP","url":"https://www.youtube.com/watch?v=2FjRzlo5zHI","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"},{"type":"ED","sequence":1,"titleJa":"Groooovy","artistDisplayName":"I Don’t Like Mondays.","youtubeUrl":"https://www.youtube.com/watch?v=yaX2p36llik","credits":[{"name":"I Don’t Like Mondays.","role":"vocals"},{"name":"YU","role":"lyrics"},{"name":"Takahiro Yamaguchi","role":"lyrics"},{"name":"I Don’t Like Mondays.","role":"composition"},{"name":"I Don’t Like Mondays.","role":"arrangement"}],"sources":[{"label":"官方 YouTube 影片","url":"https://www.youtube.com/watch?v=yaX2p36llik","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"動畫官方網站","url":"https://blacktorch-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AnimeThemes","url":"https://animethemes.moe/anime/black_torch","language":"en","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA 主題曲清單","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"cross_check","verifiedAt":"2026-07-25"},{"label":"Avex 官方公告：Groooovy 創作名單","url":"https://img.avexnet.jp/news/1034802","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"label":"藝人官方 DISCOGRAPHY：Groooovy MV 及無字幕 ED","url":"https://idlms.com/discography/detail.php?id=1021591","language":"ja","role":"first_party","verifiedAt":"2026-10-14"},{"url":"https://prtimes.jp/main/html/rd/p/000000809.000051825.html","label":"Groooovy：曲名／演唱／動畫用途：HIKE（100studio運營；原研究明示自家新聞稿發行者）（發表／資料提供；刊載：PR TIMES）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/BLACK_TORCH","label":"Groooovy：曲名／演唱／動畫用途：中文維基百科條目貢獻者（發表／資料提供；刊載：中文維基百科）","role":"cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"evidence":[{"target":"credits","fields":["credits"],"sourceUrls":["https://img.avexnet.jp/news/1034802"],"verifiedAt":"2026-10-14"},{"target":"link","fields":["url","type"],"sourceUrls":["https://idlms.com/discography/detail.php?id=1021591"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=PCpMF_19VQk"},{"target":"link","fields":["url","type"],"sourceUrls":["https://idlms.com/discography/detail.php?id=1021591"],"verifiedAt":"2026-10-14","targetId":"https://www.youtube.com/watch?v=yaX2p36llik"},{"target":"song","targetId":"black-torch-ed-1-song","fields":["title","artist"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000000809.000051825.html"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"black-torch-ed-1","fields":["usage"],"sourceUrls":["https://prtimes.jp/main/html/rd/p/000000809.000051825.html"],"verifiedAt":"2026-10-30"},{"target":"song","targetId":"black-torch-ed-1-song","fields":["title","artist"],"sourceUrls":["https://zh.wikipedia.org/wiki/BLACK_TORCH"],"verifiedAt":"2026-10-30"},{"target":"anime_use","targetId":"black-torch-ed-1","fields":["usage"],"sourceUrls":["https://zh.wikipedia.org/wiki/BLACK_TORCH"],"verifiedAt":"2026-10-30"}],"songId":"black-torch-ed-1-song","links":[{"platform":"YouTube","label":"Groooovy 官方 MV","url":"https://www.youtube.com/watch?v=PCpMF_19VQk","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"},{"platform":"YouTube","label":"Groooovy 官方無字幕 ED","url":"https://www.youtube.com/watch?v=yaX2p36llik","linkType":"direct_track","region":"GLOBAL","verifiedAt":"2026-10-14","availability":"unknown"}],"sourceMode":"explicit"}],"metadataVerifiedAt":"2026-07-25","metadataSources":[{"label":"動畫官方網站：作品與播出資料","url":"https://blacktorch-anime.com/","language":"ja","role":"first_party","verifiedAt":"2026-07-25"},{"label":"AniList：作品識別與公開圖像","url":"https://anilist.co/anime/187538","language":"en","role":"identifier","verifiedAt":"2026-07-25"},{"label":"繁體中文季度列表交叉對照","url":"https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E6%97%A5%E6%9C%AC%E5%8B%95%E7%95%AB%E5%88%97%E8%A1%A8","language":"zh-Hant","role":"localized_cross_check","verifiedAt":"2026-07-25"},{"label":"AnimeThemes：OP／ED 曲目交叉核對","url":"https://animethemes.moe/anime/black_torch","language":"en","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"UZUREA：季度主題曲與官方影片索引","url":"https://uzurea.net/summer-2026-anime-theme-songs/","language":"ja","role":"theme_cross_check","verifiedAt":"2026-07-25"},{"label":"季度首播公開來源","url":"https://natalie.mu/comic/news/674966","language":"ja","role":"broadcast_cross_check","verifiedAt":"2026-07-25"},{"url":"https://prtimes.jp/main/html/rd/p/000000809.000051825.html","label":"BLACK TORCH：本期形式／播出排程：HIKE（100studio運營；原研究明示自家新聞稿發行者）（發表／資料提供；刊載：PR TIMES）","role":"first_party","language":"ja","verifiedAt":"2026-10-30"},{"url":"https://zh.wikipedia.org/wiki/BLACK_TORCH","label":"BLACK TORCH：本期形式／播出排程：中文維基百科條目貢獻者（發表／資料提供；刊載：中文維基百科）","role":"localized_cross_check","language":"zh-Hant","verifiedAt":"2026-10-30"}],"broadcastLabel":"日本TV本期：2026-07-04起TOKYO MX每週六22:00–22:30完整番組槽；依製作方HIKE（100studio運營）經PR TIMES發表的本期公告。槽非淨片長，不套較後配信公告。"},
@@ -14960,7 +14960,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網 OP 製作名單：本曲創作與主題歌協力",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.youtube.com/watch?v=6C3zYwUmMKE",
@@ -14995,7 +14995,91 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官方：另一版片頭動畫使用同一首 Amore",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-07"
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://prtimes.jp/main/html/rd/p/000000171.000086721.html",
+            "label": "インフィニット：全四曲歌手、創作人與配信資料",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7910",
+            "label": "しょぼいカレンダー：逐話用途與演職員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6781591910",
+            "label": "Apple Music 香港曲目「Amore」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6788717438",
+            "label": "Apple Music 香港曲目「Amore」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6788717450",
+            "label": "Apple Music 香港曲目「Amore (TV ver.)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6788717451",
+            "label": "Apple Music 香港曲目「Amore (Instrumental)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6781591910",
+            "label": "Apple Music 日本曲目「Amore」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6788717438",
+            "label": "Apple Music 日本曲目「Amore」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6788717450",
+            "label": "Apple Music 日本曲目「Amore (TV ver.)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6788717451",
+            "label": "Apple Music 日本曲目「Amore (Instrumental)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6781591897",
+            "label": "Apple Music 香港發行「Amore - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6788717424",
+            "label": "Apple Music 香港發行「Amore (Special Edition) - EP」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "songId": "kimi-ga-shinu-made-koi-wo-shitai-op-1-song",
@@ -15192,6 +15276,163 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://www.kimishinu-anime.com/story/op2/"
             ],
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "kimi-ga-shinu-made-koi-wo-shitai-op-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.kimishinu-anime.com/story/op/",
+              "https://cal.syoboi.jp/tid/7910",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://reona.lnk.to/Amore",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6781591897",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6781591897",
+              "https://music.apple.com/hk/song/6781591910"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6788717424",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6788717424",
+              "https://music.apple.com/hk/song/6788717438",
+              "https://music.apple.com/hk/song/6788717450",
+              "https://music.apple.com/hk/song/6788717451"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6781591910",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6781591910"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6788717438",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788717438"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6788717450",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788717450"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6788717451",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788717451"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6781591910",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6781591910"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6788717438",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6788717438"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6788717450",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6788717450"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6788717451",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6788717451"
+            ],
+            "verifiedAt": "2026-12-26"
           }
         ],
         "recordings": [
@@ -15295,6 +15536,56 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             ],
             "edition": "期間生産限定盤（CD＋BD）",
             "catalogNumber": "VVCL-2951～2"
+          },
+          {
+            "id": "apple-hk-6781591897",
+            "title": "Amore - Single",
+            "type": "single",
+            "artistDisplayName": "ReoNa",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-08",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Amore",
+                "disc": 1,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-6788717424",
+            "title": "Amore (Special Edition) - EP",
+            "type": "ep",
+            "artistDisplayName": "ReoNa",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-22",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Amore",
+                "disc": 1,
+                "position": 1
+              },
+              {
+                "title": "Amore (TV ver.)",
+                "disc": 1,
+                "position": 5,
+                "recordingId": "reona-amore-tv"
+              },
+              {
+                "title": "Amore (Instrumental)",
+                "disc": 1,
+                "position": 6,
+                "recordingId": "reona-amore-instrumental"
+              }
+            ]
           }
         ],
         "links": [
@@ -15324,9 +15615,104 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "region": "UNKNOWN",
             "verifiedAt": "2026-10-14",
             "availability": "unknown"
+          },
+          {
+            "platform": "ReoNa",
+            "label": "Amore 官方數位配信",
+            "url": "https://reona.lnk.to/Amore",
+            "linkType": "official_landing_page",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Amore（Amore - Single）",
+            "url": "https://music.apple.com/hk/song/6781591910",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-6781591897"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Amore（Amore (Special Edition) - EP）",
+            "url": "https://music.apple.com/hk/song/6788717438",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "releaseId": "apple-hk-6788717424"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Amore (TV ver.)",
+            "url": "https://music.apple.com/hk/song/6788717450",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "reona-amore-tv",
+            "releaseId": "apple-hk-6788717424"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Amore (Instrumental)",
+            "url": "https://music.apple.com/hk/song/6788717451",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "reona-amore-instrumental",
+            "releaseId": "apple-hk-6788717424"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Amore（Amore - Single）",
+            "url": "https://music.apple.com/jp/song/6781591910",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Amore（Amore (Special Edition) - EP）",
+            "url": "https://music.apple.com/jp/song/6788717438",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Amore (TV ver.)",
+            "url": "https://music.apple.com/jp/song/6788717450",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "reona-amore-tv"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Amore (Instrumental)",
+            "url": "https://music.apple.com/jp/song/6788717451",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "reona-amore-instrumental"
           }
         ],
-        "sourceMode": "explicit"
+        "sourceMode": "explicit",
+        "idAliases": [
+          "kimi-shinu-op-1"
+        ],
+        "seasonIds": [
+          "2026-summer"
+        ]
       },
       {
         "type": "ED",
@@ -15387,7 +15773,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網 ENDING MUSIC：エテルネル創作名單",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.youtube.com/watch?v=Gg0X6dgyZw8",
@@ -15409,6 +15795,55 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "url": "https://prtimes.jp/main/html/rd/p/000000171.000086721.html",
+            "label": "インフィニット：全四曲歌手、創作人與配信資料",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7910",
+            "label": "しょぼいカレンダー：逐話用途與演職員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6786537978",
+            "label": "Apple Music 香港曲目「Eternel」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6786537979",
+            "label": "Apple Music 香港曲目「Eternel (Instrumental)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6786537978",
+            "label": "Apple Music 日本曲目「エテルネル」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6786537979",
+            "label": "Apple Music 日本曲目「エテルネル(Instrumental)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6786537977",
+            "label": "Apple Music 香港發行「Eternel - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "songId": "kimi-ga-shinu-made-koi-wo-shitai-ed-1-song",
@@ -15507,6 +15942,124 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://zh.wikipedia.org/wiki/%E8%88%87%E5%A6%B3%E7%9B%B8%E6%88%80%E5%88%B0%E7%94%9F%E5%91%BD%E7%9B%A1%E9%A0%AD"
             ],
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "kimi-ga-shinu-made-koi-wo-shitai-ed-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.kimishinu-anime.com/music/ending.html",
+              "https://cal.syoboi.jp/tid/7910",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://nex-tone.link/g2PQMLEVG",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "kimishinu-eternel-digital",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6786537978",
+              "https://music.apple.com/jp/song/6786537978",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "kimishinu-eternel-instrumental",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6786537979",
+              "https://music.apple.com/jp/song/6786537979"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6786537977",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6786537977",
+              "https://music.apple.com/hk/song/6786537978",
+              "https://music.apple.com/hk/song/6786537979"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6786537978",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6786537978"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6786537979",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6786537979"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6786537978",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6786537978"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6786537979",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6786537979"
+            ],
+            "verifiedAt": "2026-12-26"
           }
         ],
         "recordings": [
@@ -15515,6 +16068,18 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "title": "エテルネル -Acoustic Piano Version-",
             "format": "unknown",
             "kind": "rearrangement"
+          },
+          {
+            "id": "kimishinu-eternel-digital",
+            "title": "エテルネル",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "kimishinu-eternel-instrumental",
+            "title": "エテルネル(Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
           }
         ],
         "links": [
@@ -15526,9 +16091,94 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "region": "GLOBAL",
             "verifiedAt": "2026-10-14",
             "availability": "unknown"
+          },
+          {
+            "platform": "NexTone Link",
+            "label": "エテルネル 官方配信入口",
+            "url": "https://nex-tone.link/g2PQMLEVG",
+            "linkType": "official_landing_page",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Eternel",
+            "url": "https://music.apple.com/hk/song/6786537978",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-eternel-digital",
+            "releaseId": "apple-hk-6786537977"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Eternel (Instrumental)",
+            "url": "https://music.apple.com/hk/song/6786537979",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-eternel-instrumental",
+            "releaseId": "apple-hk-6786537977"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・エテルネル",
+            "url": "https://music.apple.com/jp/song/6786537978",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-eternel-digital"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・エテルネル(Instrumental)",
+            "url": "https://music.apple.com/jp/song/6786537979",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-eternel-instrumental"
           }
         ],
-        "sourceMode": "explicit"
+        "sourceMode": "explicit",
+        "idAliases": [
+          "kimi-shinu-ed-1"
+        ],
+        "seasonIds": [
+          "2026-summer"
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6786537977",
+            "title": "Eternel - Single",
+            "type": "single",
+            "artistDisplayName": "sajou no hana",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-15",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Eternel",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "kimishinu-eternel-digital"
+              },
+              {
+                "title": "Eternel (Instrumental)",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "kimishinu-eternel-instrumental"
+              }
+            ]
+          }
+        ]
       },
       {
         "id": "kimi-ga-shinu-made-koi-wo-shitai-ed-2",
@@ -15548,7 +16198,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官方：特殊片尾曲與角色演唱",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-07"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.youtube.com/watch?v=Ih45BgTUxlA",
@@ -15562,7 +16212,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "しょぼいカレンダー：實際話數與歌曲用途",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-07"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://zh.wikipedia.org/wiki/%E8%88%87%E5%A6%B3%E7%9B%B8%E6%88%80%E5%88%B0%E7%94%9F%E5%91%BD%E7%9B%A1%E9%A0%AD",
@@ -15570,6 +16220,48 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "url": "https://prtimes.jp/main/html/rd/p/000000171.000086721.html",
+            "label": "インフィニット：全四曲歌手、創作人與配信資料",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6803322664",
+            "label": "Apple Music 香港曲目「Statice」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6803322846",
+            "label": "Apple Music 香港曲目「Statice (Instrumental)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6803322664",
+            "label": "Apple Music 日本曲目「スターチス」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6803322846",
+            "label": "Apple Music 日本曲目「スターチス(Instrumental)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6803322661",
+            "label": "Apple Music 香港發行「Statice - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "evidence": [
@@ -15601,6 +16293,274 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://zh.wikipedia.org/wiki/%E8%88%87%E5%A6%B3%E7%9B%B8%E6%88%80%E5%88%B0%E7%94%9F%E5%91%BD%E7%9B%A1%E9%A0%AD"
             ],
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "kimi-ga-shinu-made-koi-wo-shitai-ed-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.kimishinu-anime.com/story/ed2/",
+              "https://cal.syoboi.jp/tid/7910",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.kimishinu-anime.com/story/ed2/",
+              "https://cal.syoboi.jp/tid/7910",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://www.youtube.com/watch?v=Ih45BgTUxlA",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://nex-tone.link/QYDybYkNy",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "kimishinu-statice-digital",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6803322664",
+              "https://music.apple.com/jp/song/6803322664",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "kimishinu-statice-instrumental",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6803322846",
+              "https://music.apple.com/jp/song/6803322846"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6803322661",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6803322661",
+              "https://music.apple.com/hk/song/6803322664",
+              "https://music.apple.com/hk/song/6803322846"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6803322664",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6803322664"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6803322846",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6803322846"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6803322664",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6803322664"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6803322846",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6803322846"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "リジィ・セイラン（CV：瀬戸麻沙美）"
+          },
+          {
+            "role": "vocals",
+            "name": "モード・アリ（CV：石川由依）"
+          },
+          {
+            "role": "lyrics",
+            "name": "Fty"
+          },
+          {
+            "role": "composition",
+            "name": "Fty"
+          },
+          {
+            "role": "arrangement",
+            "name": "Fty"
+          }
+        ],
+        "links": [
+          {
+            "platform": "YouTube",
+            "label": "第7、8話特殊片尾曲「スターチス」無字幕映像",
+            "url": "https://www.youtube.com/watch?v=Ih45BgTUxlA",
+            "linkType": "direct_track",
+            "region": "GLOBAL",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "NexTone Link",
+            "label": "スターチス 官方配信入口",
+            "url": "https://nex-tone.link/QYDybYkNy",
+            "linkType": "official_landing_page",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Statice",
+            "url": "https://music.apple.com/hk/song/6803322664",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-statice-digital",
+            "releaseId": "apple-hk-6803322661"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Statice (Instrumental)",
+            "url": "https://music.apple.com/hk/song/6803322846",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-statice-instrumental",
+            "releaseId": "apple-hk-6803322661"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・スターチス",
+            "url": "https://music.apple.com/jp/song/6803322664",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-statice-digital"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・スターチス(Instrumental)",
+            "url": "https://music.apple.com/jp/song/6803322846",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-statice-instrumental"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "kimishinu-statice-digital",
+            "title": "スターチス",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "kimishinu-statice-instrumental",
+            "title": "スターチス(Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6803322661",
+            "title": "Statice - Single",
+            "type": "single",
+            "artistDisplayName": "LIZZY SEIRAN(CV:ASAMI SETO) & MAUD ALI(CV:YUI ISHIKAWA)",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-08-26",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Statice",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "kimishinu-statice-digital"
+              },
+              {
+                "title": "Statice (Instrumental)",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "kimishinu-statice-instrumental"
+              }
+            ]
           }
         ]
       },
@@ -15622,14 +16582,14 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官方：第12話插曲及角色演唱",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-07"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://cal.syoboi.jp/tid/7910",
             "label": "しょぼいカレンダー：實際話數與歌曲用途",
             "role": "cross_check",
             "language": "ja",
-            "verifiedAt": "2026-11-07"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://zh.wikipedia.org/wiki/%E8%88%87%E5%A6%B3%E7%9B%B8%E6%88%80%E5%88%B0%E7%94%9F%E5%91%BD%E7%9B%A1%E9%A0%AD",
@@ -15637,6 +16597,48 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "url": "https://prtimes.jp/main/html/rd/p/000000171.000086721.html",
+            "label": "インフィニット：全四曲歌手、創作人與配信資料",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6810503514",
+            "label": "Apple Music 香港曲目「Cookie&cream」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6810503529",
+            "label": "Apple Music 香港曲目「Cookie&cream (Instrumental)」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6810503514",
+            "label": "Apple Music 日本曲目「Cookie&Cream」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6810503529",
+            "label": "Apple Music 日本曲目「Cookie&Cream(Instrumental)」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6810503227",
+            "label": "Apple Music 香港發行「Cookie&cream - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "evidence": [
@@ -15666,6 +16668,278 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://zh.wikipedia.org/wiki/%E8%88%87%E5%A6%B3%E7%9B%B8%E6%88%80%E5%88%B0%E7%94%9F%E5%91%BD%E7%9B%A1%E9%A0%AD"
             ],
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "kimi-ga-shinu-made-koi-wo-shitai-in-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.kimishinu-anime.com/story/is/",
+              "https://cal.syoboi.jp/tid/7910",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.kimishinu-anime.com/story/is/",
+              "https://cal.syoboi.jp/tid/7910",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://www.youtube.com/watch?v=uIsJuZrY64g",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://nex-tone.link/PJ2JJN67k",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "kimishinu-cookie-cream-digital",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6810503514",
+              "https://music.apple.com/jp/song/6810503514",
+              "https://prtimes.jp/main/html/rd/p/000000171.000086721.html"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "kimishinu-cookie-cream-instrumental",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6810503529",
+              "https://music.apple.com/jp/song/6810503529"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6810503227",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6810503227",
+              "https://music.apple.com/hk/song/6810503514",
+              "https://music.apple.com/hk/song/6810503529"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6810503514",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6810503514"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6810503529",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6810503529"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6810503514",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6810503514"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6810503529",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6810503529"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "credits": [
+          {
+            "role": "vocals",
+            "name": "トツキ・シーナ（CV：高橋李依）"
+          },
+          {
+            "role": "vocals",
+            "name": "カガリ・ミミ（CV：日高里菜）"
+          },
+          {
+            "role": "lyrics",
+            "name": "橋本由香利"
+          },
+          {
+            "role": "lyrics",
+            "name": "ミズノゲンキ"
+          },
+          {
+            "role": "composition",
+            "name": "橋本由香利"
+          },
+          {
+            "role": "arrangement",
+            "name": "設楽哲也"
+          }
+        ],
+        "links": [
+          {
+            "platform": "YouTube",
+            "label": "第12話插曲「Cookie＆Cream」官方 MV",
+            "url": "https://www.youtube.com/watch?v=uIsJuZrY64g",
+            "linkType": "direct_track",
+            "region": "GLOBAL",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "NexTone Link",
+            "label": "Cookie＆Cream 官方配信入口",
+            "url": "https://nex-tone.link/PJ2JJN67k",
+            "linkType": "official_landing_page",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Cookie&cream",
+            "url": "https://music.apple.com/hk/song/6810503514",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-cookie-cream-digital",
+            "releaseId": "apple-hk-6810503227"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Cookie&cream (Instrumental)",
+            "url": "https://music.apple.com/hk/song/6810503529",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-cookie-cream-instrumental",
+            "releaseId": "apple-hk-6810503227"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Cookie&Cream",
+            "url": "https://music.apple.com/jp/song/6810503514",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-cookie-cream-digital"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Cookie&Cream(Instrumental)",
+            "url": "https://music.apple.com/jp/song/6810503529",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "kimishinu-cookie-cream-instrumental"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "kimishinu-cookie-cream-digital",
+            "title": "Cookie&Cream",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "kimishinu-cookie-cream-instrumental",
+            "title": "Cookie&Cream(Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6810503227",
+            "title": "Cookie&cream - Single",
+            "type": "single",
+            "artistDisplayName": "トツキ・シーナ(CV:高橋李依) & カガリ・ミミ(CV:日高里菜)",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-09-23",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Cookie&cream",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "kimishinu-cookie-cream-digital"
+              },
+              {
+                "title": "Cookie&cream (Instrumental)",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "kimishinu-cookie-cream-instrumental"
+              }
+            ]
           }
         ]
       }
@@ -16021,7 +17295,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網 OPENING MUSIC：GO GHOST 創作名單與 King Gnu 團隊",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-30"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://ssl.sme.co.jp/artist/kinggnu/info/585642",
@@ -16043,6 +17317,34 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "en",
             "verifiedAt": "2026-10-30"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7936",
+            "label": "しょぼいカレンダー：逐話用途與演職員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6794271993",
+            "label": "Apple Music 香港曲目「GO GHOST」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6794271993",
+            "label": "Apple Music 日本曲目「GO GHOST」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6794271990",
+            "label": "Apple Music 香港發行「GO GHOST - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "songId": "ghost-in-the-shell-2026-op-1-song",
@@ -16207,6 +17509,72 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://en.wikipedia.org/wiki/The_Ghost_in_the_Shell_(2026_TV_series)"
             ],
             "verifiedAt": "2026-10-30"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "ghost-in-the-shell-2026-op-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.theghostintheshell-anime.jp/music/",
+              "https://cal.syoboi.jp/tid/7936"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "king-gnu-go-ghost-digital",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6794271993",
+              "https://music.apple.com/jp/song/6794271993"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6794271990",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6794271990",
+              "https://music.apple.com/hk/song/6794271993"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6794271993",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6794271993"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6794271993",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6794271993"
+            ],
+            "verifiedAt": "2026-12-26"
           }
         ],
         "links": [
@@ -16236,9 +17604,63 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "region": "GLOBAL",
             "verifiedAt": "2026-10-14",
             "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・GO GHOST",
+            "url": "https://music.apple.com/hk/song/6794271993",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "king-gnu-go-ghost-digital",
+            "releaseId": "apple-hk-6794271990"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・GO GHOST",
+            "url": "https://music.apple.com/jp/song/6794271993",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "king-gnu-go-ghost-digital"
           }
         ],
-        "sourceMode": "explicit"
+        "sourceMode": "explicit",
+        "seasonIds": [
+          "2026-summer"
+        ],
+        "recordings": [
+          {
+            "id": "king-gnu-go-ghost-digital",
+            "title": "GO GHOST",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6794271990",
+            "title": "GO GHOST - Single",
+            "type": "single",
+            "artistDisplayName": "King Gnu",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-29",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "GO GHOST",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "king-gnu-go-ghost-digital"
+              }
+            ]
+          }
+        ]
       },
       {
         "type": "ED",
@@ -16334,7 +17756,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網 ENDING MUSIC：Blue／MILLENNIUM PARADE featuring 名義及創作",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.qobuz.com/jp-ja/album/blue-millennium-parade-saya-gray-daniel-caesar-daiki-tsuneta/pk2di6wehuwhe",
@@ -16356,6 +17778,34 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "en",
             "verifiedAt": "2026-10-30"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7936",
+            "label": "しょぼいカレンダー：逐話用途與演職員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6787976426",
+            "label": "Apple Music 香港曲目「Blue」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6787976426",
+            "label": "Apple Music 日本曲目「Blue」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6787976235",
+            "label": "Apple Music 香港發行「Blue - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "songId": "ghost-in-the-shell-2026-ed-1-song",
@@ -16506,6 +17956,72 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://en.wikipedia.org/wiki/The_Ghost_in_the_Shell_(2026_TV_series)"
             ],
             "verifiedAt": "2026-10-30"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "ghost-in-the-shell-2026-ed-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.theghostintheshell-anime.jp/music/ending/",
+              "https://cal.syoboi.jp/tid/7936"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "millennium-parade-blue-digital",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6787976426",
+              "https://music.apple.com/jp/song/6787976426"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6787976235",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6787976235",
+              "https://music.apple.com/hk/song/6787976426"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6787976426",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6787976426"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6787976426",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6787976426"
+            ],
+            "verifiedAt": "2026-12-26"
           }
         ],
         "links": [
@@ -16535,9 +18051,63 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "region": "GLOBAL",
             "verifiedAt": "2026-10-14",
             "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Blue",
+            "url": "https://music.apple.com/hk/song/6787976426",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "millennium-parade-blue-digital",
+            "releaseId": "apple-hk-6787976235"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Blue",
+            "url": "https://music.apple.com/jp/song/6787976426",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "millennium-parade-blue-digital"
           }
         ],
-        "sourceMode": "explicit"
+        "sourceMode": "explicit",
+        "seasonIds": [
+          "2026-summer"
+        ],
+        "recordings": [
+          {
+            "id": "millennium-parade-blue-digital",
+            "title": "Blue",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6787976235",
+            "title": "Blue - Single",
+            "type": "single",
+            "artistDisplayName": "MILLENNIUM PARADE, Saya Gray, Daniel Caesar & Daiki Tsuneta",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-08",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Blue",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "millennium-parade-blue-digital"
+              }
+            ]
+          }
+        ]
       }
     ],
     "metadataVerifiedAt": "2026-07-25",
@@ -18933,7 +20503,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網 MUSIC：Why? RED induction／Weiter! Weiter! 原文創作名單",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-26"
           },
           {
             "label": "AnimeThemes",
@@ -18976,6 +20546,41 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "ja",
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "url": "https://www.anica.jp/anime/13059/youjo-senki-ii",
+            "label": "Anica：第2至11話與第12話片尾",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7890",
+            "label": "しょぼいカレンダー：逐話用途與演職員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6788976160",
+            "label": "Apple Music 香港曲目「Why? Red Induction」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6788976160",
+            "label": "Apple Music 日本曲目「Why? RED induction」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6788976153",
+            "label": "Apple Music 香港發行「Why? Red Induction / Awake Anew - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "songId": "youjo-senki-2-op-1-song",
@@ -19059,6 +20664,73 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://www.animatetimes.com/news/details.php?id=1782892365"
             ],
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "youjo-senki-2-op-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://youjo-senki.jp/",
+              "https://cal.syoboi.jp/tid/7890",
+              "https://www.anica.jp/anime/13059/youjo-senki-ii"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "myth-roid-why-red-induction",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788976160",
+              "https://music.apple.com/jp/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6788976153",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6788976153",
+              "https://music.apple.com/hk/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6788976160",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6788976160",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
           }
         ],
         "links": [
@@ -19084,19 +20756,74 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "region": "JP",
             "verifiedAt": "2026-10-14",
             "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Why? Red Induction",
+            "url": "https://music.apple.com/hk/song/6788976160",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "myth-roid-why-red-induction",
+            "releaseId": "apple-hk-6788976153"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Why? RED induction",
+            "url": "https://music.apple.com/jp/song/6788976160",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "myth-roid-why-red-induction"
           }
         ],
-        "sourceMode": "explicit"
+        "sourceMode": "explicit",
+        "usageLabel": "第2–11話片頭曲",
+        "seasonIds": [
+          "2026-summer"
+        ],
+        "recordings": [
+          {
+            "id": "myth-roid-why-red-induction",
+            "title": "Why? RED induction",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6788976153",
+            "title": "Why? Red Induction / Awake Anew - Single",
+            "type": "single",
+            "artistDisplayName": "MYTH & ROID",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-16",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Why? Red Induction",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "myth-roid-why-red-induction"
+              }
+            ]
+          }
+        ]
       },
       {
         "type": "ED",
         "sequence": 1,
         "titleJa": "Weiter! Weiter!",
-        "artistDisplayName": "ターニャ・デグレチャフ (CV：悠⽊ 碧)",
+        "artistDisplayName": "ターニャ・デグレチャフ（CV：悠木碧）",
         "youtubeUrl": "https://www.youtube.com/watch?v=x2k_iYCGKvE",
         "credits": [
           {
-            "name": "ターニャ・デグレチャフ (CV：悠⽊ 碧)",
+            "name": "ターニャ・デグレチャフ（CV：悠木碧）",
             "role": "vocals"
           },
           {
@@ -19132,7 +20859,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網 MUSIC：Why? RED induction／Weiter! Weiter! 原文創作名單",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-26"
           },
           {
             "label": "AnimeThemes",
@@ -19161,6 +20888,41 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "ja",
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "url": "https://www.anica.jp/anime/13059/youjo-senki-ii",
+            "label": "Anica：第2至11話與第12話片尾",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7890",
+            "label": "しょぼいカレンダー：逐話用途與演職員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6788976301",
+            "label": "Apple Music 香港曲目「Weiter! Weiter!」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6788976301",
+            "label": "Apple Music 日本曲目「Weiter! Weiter!」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6788976299",
+            "label": "Apple Music 香港發行「Weiter! Weiter! - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "songId": "youjo-senki-2-ed-1-song",
@@ -19222,6 +20984,99 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://www.animatetimes.com/news/details.php?id=1782892365"
             ],
             "verifiedAt": "2026-11-07"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "youjo-senki-2-ed-1",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://youjo-senki.jp/",
+              "https://cal.syoboi.jp/tid/7890",
+              "https://www.anica.jp/anime/13059/youjo-senki-ii"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "recording",
+            "targetId": "youjo-senki-weiter-weiter",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788976301",
+              "https://music.apple.com/jp/song/6788976301"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6788976299",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6788976299",
+              "https://music.apple.com/hk/song/6788976301"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6788976301",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788976301"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6788976301",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6788976301"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "song",
+            "targetId": "youjo-senki-2-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://youjo-senki.jp/",
+              "https://cal.syoboi.jp/tid/7890",
+              "https://music.apple.com/jp/song/6788976301"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://youjo-senki.jp/",
+              "https://cal.syoboi.jp/tid/7890",
+              "https://music.apple.com/jp/song/6788976301"
+            ],
+            "verifiedAt": "2026-12-26"
           }
         ],
         "links": [
@@ -19238,9 +21093,317 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "url": "https://nex-tone.link/U4sZm3zRR",
             "linkType": "official_landing_page",
             "region": "JP"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Weiter! Weiter!",
+            "url": "https://music.apple.com/hk/song/6788976301",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "youjo-senki-weiter-weiter",
+            "releaseId": "apple-hk-6788976299"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Weiter! Weiter!",
+            "url": "https://music.apple.com/jp/song/6788976301",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "youjo-senki-weiter-weiter"
           }
         ],
-        "sourceMode": "explicit"
+        "sourceMode": "explicit",
+        "usageLabel": "第2–11話片尾曲",
+        "seasonIds": [
+          "2026-summer"
+        ],
+        "recordings": [
+          {
+            "id": "youjo-senki-weiter-weiter",
+            "title": "Weiter! Weiter!",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6788976299",
+            "title": "Weiter! Weiter! - Single",
+            "type": "single",
+            "artistDisplayName": "ターニャ・デグレチャフ(CV:悠木碧)",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-01",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Weiter! Weiter!",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "youjo-senki-weiter-weiter"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "titleJa": "Why? RED induction",
+        "artistDisplayName": "MYTH & ROID",
+        "songId": "youjo-senki-2-op-1-song",
+        "credits": [
+          {
+            "name": "MYTH & ROID",
+            "role": "vocals"
+          },
+          {
+            "name": "MYTH & ROID",
+            "role": "lyrics"
+          },
+          {
+            "name": "MYTH & ROID",
+            "role": "composition"
+          },
+          {
+            "name": "MYTH & ROID",
+            "role": "arrangement"
+          },
+          {
+            "name": "KIHOW",
+            "role": "group_member",
+            "groupName": "MYTH & ROID"
+          },
+          {
+            "name": "Tom-H@ck",
+            "role": "group_member",
+            "groupName": "MYTH & ROID"
+          },
+          {
+            "name": "hotaru",
+            "role": "group_member",
+            "groupName": "MYTH & ROID"
+          }
+        ],
+        "sourceMode": "explicit",
+        "id": "youjo-senki-2-ed-2",
+        "type": "ED",
+        "sequence": 2,
+        "sources": [
+          {
+            "url": "https://youjo-senki.jp/",
+            "label": "動畫官方常規片頭曲及創作人",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7890",
+            "label": "しょぼいカレンダー：逐話用途與演職員",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://www.anica.jp/anime/13059/youjo-senki-ii",
+            "label": "Anica：第2至11話與第12話片尾",
+            "role": "cross_check",
+            "language": "en",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://mythandroid.com/profiles",
+            "label": "MYTH & ROID 官方 PROFILE：三位團隊成員",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-14"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6788976160",
+            "label": "Apple Music 香港曲目「Why? Red Induction」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6788976160",
+            "label": "Apple Music 日本曲目「Why? RED induction」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/album/6788976153",
+            "label": "Apple Music 香港發行「Why? Red Induction / Awake Anew - Single」",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "targetId": "youjo-senki-2-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://youjo-senki.jp/",
+              "https://cal.syoboi.jp/tid/7890",
+              "https://www.anica.jp/anime/13059/youjo-senki-ii"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "anime_use",
+            "targetId": "youjo-senki-2-ed-2",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://youjo-senki.jp/",
+              "https://cal.syoboi.jp/tid/7890",
+              "https://www.anica.jp/anime/13059/youjo-senki-ii"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://mythandroid.com/profiles"
+            ],
+            "verifiedAt": "2026-10-14"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://youjo-senki.jp/"
+            ],
+            "verifiedAt": "2026-10-14"
+          },
+          {
+            "target": "recording",
+            "targetId": "myth-roid-why-red-induction",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788976160",
+              "https://music.apple.com/jp/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-hk-6788976153",
+            "fields": [
+              "title",
+              "type",
+              "artist",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/album/6788976153",
+              "https://music.apple.com/hk/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/hk/song/6788976160",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/6788976160",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6788976160"
+            ],
+            "verifiedAt": "2026-12-26"
+          }
+        ],
+        "usageLabel": "第12話片尾曲（常規片頭曲）",
+        "seasonIds": [
+          "2026-summer"
+        ],
+        "recordings": [
+          {
+            "id": "myth-roid-why-red-induction",
+            "title": "Why? RED induction",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "apple-hk-6788976153",
+            "title": "Why? Red Induction / Awake Anew - Single",
+            "type": "single",
+            "artistDisplayName": "MYTH & ROID",
+            "region": "HK",
+            "edition": "香港數位版",
+            "date": {
+              "value": "2026-07-16",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Why? Red Induction",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "myth-roid-why-red-induction"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 香港・Why? Red Induction",
+            "url": "https://music.apple.com/hk/song/6788976160",
+            "linkType": "direct_track",
+            "region": "HK",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "myth-roid-why-red-induction",
+            "releaseId": "apple-hk-6788976153"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "Apple Music 日本・Why? RED induction",
+            "url": "https://music.apple.com/jp/song/6788976160",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-26",
+            "availability": "unknown",
+            "recordingId": "myth-roid-why-red-induction"
+          }
+        ]
       }
     ],
     "metadataVerifiedAt": "2026-07-25",

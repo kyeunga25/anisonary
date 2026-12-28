@@ -139,7 +139,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "i☆Ris"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -260,6 +260,27 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3DxIXEwiUn0",
+          "label": "i☆Ris - Topic｜Make it! (Instrumental)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=flMwzlwZUMQ",
+          "label": "avex｜i☆Ris / Make it！(Short Ver.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=laIs2PlD8RI",
+          "label": "avex｜i☆Ris / Make it！（ダンスVer）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -439,6 +460,42 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-op-1"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=3DxIXEwiUn0"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "3DxIXEwiUn0"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=flMwzlwZUMQ"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "flMwzlwZUMQ"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=laIs2PlD8RI"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "laIs2PlD8RI"
         }
       ],
       "links": [
@@ -574,7 +631,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "分話與演唱依節目表、發行資料及分話轉錄。商品錄音與電視剪輯分開核對。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -645,7 +701,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "i☆Ris"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -738,6 +794,27 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eoXXu3kCQ5M",
+          "label": "avex｜i☆Ris / ミラクル☆パラダイス",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=0eM-ox7r0VU",
+          "label": "avex｜i☆Ris / ミラクル☆パラダイス (Short Ver.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vPcI4UjNG-I",
+          "label": "avex｜i☆Ris / ミラクル☆パラダイス（ダンスVer）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -930,6 +1007,42 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-op-2"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=eoXXu3kCQ5M"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "eoXXu3kCQ5M"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=0eM-ox7r0VU"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "0eM-ox7r0VU"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=vPcI4UjNG-I"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "vPcI4UjNG-I"
         }
       ],
       "links": [
@@ -1095,7 +1208,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "分話與演唱依節目表、發行資料及分話轉錄。商品錄音與電視剪輯分開核對。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -1162,7 +1274,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "i☆Ris"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1220,6 +1332,20 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ATgpXuYDR5s",
+          "label": "avex｜i☆Ris / Realize!(Short Ver.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=gPbX09zOOLM",
+          "label": "i☆Ris - Topic｜Realize!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1388,6 +1514,30 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "eyca-10494-5"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=ATgpXuYDR5s"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "ATgpXuYDR5s"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=gPbX09zOOLM"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "gPbX09zOOLM"
         }
       ],
       "links": [
@@ -1536,8 +1686,7 @@ export const anime20742: CuratedAnimeSeed = {
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",
-            "recording_format",
-            "official_video"
+            "recording_format"
           ],
           "checkedAt": "2026-12-22"
         }
@@ -1572,7 +1721,7 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1637,6 +1786,20 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=YCklgEjewy8",
+          "label": "avex｜Prizmmy☆ / Jumpin'! Dancin'!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=y12ZcYNlG8s",
+          "label": "avex｜Prizmmy☆ / 「Jumpin'! Dancin'!」ダンスマスターVer. MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -1811,6 +1974,30 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "eyca-10494-5"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=YCklgEjewy8"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "YCklgEjewy8"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=y12ZcYNlG8s"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "y12ZcYNlG8s"
         }
       ],
       "links": [
@@ -1952,8 +2139,7 @@ export const anime20742: CuratedAnimeSeed = {
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",
-            "recording_format",
-            "official_video"
+            "recording_format"
           ],
           "checkedAt": "2026-12-22"
         }
@@ -1988,7 +2174,7 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2074,6 +2260,13 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=vTMMmFj405k",
+          "label": "avex｜Prism☆Box / 「キラキランウェイ☆」ダンスマスターVer.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2240,6 +2433,18 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-ed-2"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=vTMMmFj405k"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "vTMMmFj405k"
         }
       ],
       "links": [
@@ -2353,7 +2558,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "分話與演唱依節目表、發行資料及分話轉錄。商品錄音與電視剪輯分開核對。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -2390,7 +2594,7 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2504,6 +2708,20 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ox2QmIBxTCk",
+          "label": "avex｜Prizmmy☆ / 「I Just Wanna Be With You ～仮想（ヴァーチャル）と真実（リアル）の狭間で～」MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=S-MPgRCvbog",
+          "label": "avex｜Prizmmy☆ / 「I Just Wanna Be With You ～仮想（ヴァーチャル）と真実（リアル）の狭間で～」ダンスマスターVer.",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2708,6 +2926,30 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-ed-3"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=ox2QmIBxTCk"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "ox2QmIBxTCk"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=S-MPgRCvbog"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "S-MPgRCvbog"
         }
       ],
       "links": [
@@ -2872,7 +3114,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "分話表有列至第 36 話的版本。テレビ東京第 37、38 話均列本曲為片尾。作詞依電視台及 JOYSOUND 署名。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -2940,7 +3181,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "i☆Ris"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3061,6 +3302,27 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3DxIXEwiUn0",
+          "label": "i☆Ris - Topic｜Make it! (Instrumental)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=flMwzlwZUMQ",
+          "label": "avex｜i☆Ris / Make it！(Short Ver.)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=laIs2PlD8RI",
+          "label": "avex｜i☆Ris / Make it！（ダンスVer）",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -3240,6 +3502,42 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-in-1"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=3DxIXEwiUn0"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "3DxIXEwiUn0"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=flMwzlwZUMQ"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "flMwzlwZUMQ"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=laIs2PlD8RI"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "laIs2PlD8RI"
         }
       ],
       "links": [
@@ -3375,7 +3673,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "分話與演唱依節目表、發行資料及分話轉錄。商品錄音與電視剪輯分開核對。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -4694,7 +4991,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "レオナ・ウェスト"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4787,6 +5084,20 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=-au-AE9XKB4",
+          "label": "DressingPafe - Topic｜No D & D code",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eT16CFjSavI",
+          "label": "DressingPafe - Topic｜No D & D code (inst)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -4958,6 +5269,30 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-in-6"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=-au-AE9XKB4"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "-au-AE9XKB4"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=eT16CFjSavI"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "eT16CFjSavI"
         }
       ],
       "links": [
@@ -5086,7 +5421,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "另有分話表列第 21 話，待該話原播掛字核對。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -5300,7 +5634,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "北条そふぃ"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5350,28 +5684,28 @@ export const anime20742: CuratedAnimeSeed = {
           "label": "Apple Music HK｜香港｜伴奏版",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/973381871",
           "label": "Apple Music JP｜日本｜伴奏版",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/973381558",
           "label": "Apple Music HK｜香港｜演唱版",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/973381558",
           "label": "Apple Music JP｜日本｜演唱版",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-12"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://w.atwiki.jp/3kshiki/pages/225.html",
@@ -5386,6 +5720,20 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1009469",
+          "label": "avex｜ミニアルバム EYCA-10334、CD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/EYCA-10334",
+          "label": "CDJapan｜EYCA-10334 曲目與演出名義",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5490,7 +5838,7 @@ export const anime20742: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/973381871"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/973381871"
         },
         {
@@ -5502,7 +5850,7 @@ export const anime20742: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/973381871"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/973381871"
         },
         {
@@ -5527,7 +5875,7 @@ export const anime20742: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/973381558"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/hk/song/973381558"
         },
         {
@@ -5539,7 +5887,7 @@ export const anime20742: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/973381558"
           ],
-          "verifiedAt": "2026-12-12",
+          "verifiedAt": "2026-12-27",
           "targetId": "https://music.apple.com/jp/song/973381558"
         },
         {
@@ -5555,6 +5903,39 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-in-8"
+        },
+        {
+          "target": "release",
+          "targetId": "eyca-10334",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1009469",
+            "https://www.cdjapan.co.jp/product/EYCA-10334"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "pripara-apple-973381549",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/973381558",
+            "https://music.apple.com/jp/song/973381558",
+            "https://music.apple.com/hk/song/973381871",
+            "https://music.apple.com/jp/song/973381871"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -5565,8 +5946,9 @@ export const anime20742: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "pripara-3rd-season-in-19-song-backing"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-19-song-backing",
+          "releaseId": "pripara-apple-973381549"
         },
         {
           "platform": "Apple Music",
@@ -5575,8 +5957,9 @@ export const anime20742: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "pripara-3rd-season-in-19-song-backing"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-19-song-backing",
+          "releaseId": "pripara-apple-973381549"
         },
         {
           "platform": "Apple Music",
@@ -5585,8 +5968,9 @@ export const anime20742: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "pripara-3rd-season-in-19-song-character"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-19-song-character",
+          "releaseId": "pripara-apple-973381549"
         },
         {
           "platform": "Apple Music",
@@ -5595,8 +5979,9 @@ export const anime20742: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-12",
-          "recordingId": "pripara-3rd-season-in-19-song-character"
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-19-song-character",
+          "releaseId": "pripara-apple-973381549"
         }
       ],
       "recordings": [
@@ -5676,6 +6061,52 @@ export const anime20742: CuratedAnimeSeed = {
             "value": "2019-03-27",
             "precision": "day"
           }
+        },
+        {
+          "title": "プリパラ アイドルソング♪コレクションbySoLaMi♡SMILE&北条コスモ&ファルル",
+          "type": "ep",
+          "artistDisplayName": "SoLaMi♡SMILE＆北条コスモ＆ファルル",
+          "date": {
+            "value": "2015-03-18",
+            "precision": "day"
+          },
+          "id": "eyca-10334",
+          "region": "JP",
+          "catalogNumber": "EYCA-10334",
+          "edition": "日本 CD（9 軌）",
+          "tracks": [
+            {
+              "title": "HAPPYぱLUCKY(inst)",
+              "disc": 1,
+              "position": 7,
+              "recordingId": "pripara-3rd-season-in-19-song-backing"
+            }
+          ]
+        },
+        {
+          "title": "プリパラ アイドルソング♪コレクションbySoLaMi♡SMILE&北条コスモ&ファルル",
+          "type": "ep",
+          "artistDisplayName": "SoLaMi♡SMILE＆北条コスモ＆ファルル",
+          "date": {
+            "value": "2015-03-18",
+            "precision": "day"
+          },
+          "id": "pripara-apple-973381549",
+          "edition": "Apple Music 香港・日本（6 軌）",
+          "tracks": [
+            {
+              "title": "HAPPYぱLUCKY",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "pripara-3rd-season-in-19-song-character"
+            },
+            {
+              "title": "HAPPYぱLUCKY(inst)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "pripara-3rd-season-in-19-song-backing"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -5688,6 +6119,14 @@ export const anime20742: CuratedAnimeSeed = {
             "recording_format"
           ],
           "checkedAt": "2026-12-22"
+        },
+        {
+          "fields": [
+            "releases"
+          ],
+          "note": "avex 的 CD 曲表把第 1、7 軌均列為伴奏，CDJapan 將第 1 軌列作人聲版。只對應兩處一致的第 7 軌。數碼版另核。",
+          "resumeWhen": "取得 EYCA-10334 內頁曲表或發行方勘誤後核對第 1 軌。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },
@@ -5732,7 +6171,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "レオナ・ウェスト"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5825,6 +6264,20 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=l5yMGat2vv8",
+          "label": "DressingPafe - Topic｜CHANGE! MY WORLD",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=s14mmbmwQhg",
+          "label": "DressingPafe - Topic｜CHANGE! MY WORLD (inst)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5995,6 +6448,30 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-in-9"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=l5yMGat2vv8"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "l5yMGat2vv8"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=s14mmbmwQhg"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "s14mmbmwQhg"
         }
       ],
       "links": [
@@ -6123,7 +6600,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "分話與演唱依節目表、發行資料及分話轉錄。商品錄音與電視剪輯分開核對。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -6471,7 +6947,7 @@ export const anime20742: CuratedAnimeSeed = {
           "groupName": "ファルル"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6578,6 +7054,55 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1009469",
+          "label": "avex｜ミニアルバム EYCA-10334、CD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/EYCA-10334",
+          "label": "CDJapan｜EYCA-10334 曲目與演出名義",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/973381865",
+          "label": "Apple Music｜香港｜0-week-old",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381865",
+          "label": "Apple Music｜日本｜0-week-old",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/973381873",
+          "label": "Apple Music｜香港｜0-week-old(inst)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381873",
+          "label": "Apple Music｜日本｜0-week-old(inst)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=pHrt0FMCgvs",
+          "label": "Faruru(CV.Chinatsu Akasaki) - Topic｜0-week-old",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -6788,6 +7313,99 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-in-11"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/973381865"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/973381865"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/973381865"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/973381865"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/973381873"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/973381873"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/973381873"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/973381873"
+        },
+        {
+          "target": "release",
+          "targetId": "eyca-10334",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1009469",
+            "https://www.cdjapan.co.jp/product/EYCA-10334"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "pripara-apple-973381549",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/973381865",
+            "https://music.apple.com/jp/song/973381865",
+            "https://music.apple.com/hk/song/973381873",
+            "https://music.apple.com/jp/song/973381873"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=pHrt0FMCgvs"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "pHrt0FMCgvs"
         }
       ],
       "links": [
@@ -6840,6 +7458,50 @@ export const anime20742: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-20",
           "recordingId": "pripara-3rd-season-in-31-song-character"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/973381865",
+          "platform": "Apple Music",
+          "label": "香港｜0-week-old",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-31-song-character",
+          "releaseId": "pripara-apple-973381549"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381865",
+          "platform": "Apple Music",
+          "label": "日本｜0-week-old",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-31-song-character",
+          "releaseId": "pripara-apple-973381549"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/973381873",
+          "platform": "Apple Music",
+          "label": "香港｜0-week-old(inst)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-31-song-backing",
+          "releaseId": "pripara-apple-973381549"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381873",
+          "platform": "Apple Music",
+          "label": "日本｜0-week-old(inst)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-3rd-season-in-31-song-backing",
+          "releaseId": "pripara-apple-973381549"
         }
       ],
       "recordings": [
@@ -6973,6 +7635,58 @@ export const anime20742: CuratedAnimeSeed = {
             "value": "2016-03-09",
             "precision": "day"
           }
+        },
+        {
+          "title": "プリパラ アイドルソング♪コレクションbySoLaMi♡SMILE&北条コスモ&ファルル",
+          "type": "ep",
+          "artistDisplayName": "SoLaMi♡SMILE＆北条コスモ＆ファルル",
+          "date": {
+            "value": "2015-03-18",
+            "precision": "day"
+          },
+          "id": "eyca-10334",
+          "region": "JP",
+          "catalogNumber": "EYCA-10334",
+          "edition": "日本 CD（9 軌）",
+          "tracks": [
+            {
+              "title": "0-week-old",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "pripara-3rd-season-in-31-song-character"
+            },
+            {
+              "title": "0-week-old(inst)",
+              "disc": 1,
+              "position": 9,
+              "recordingId": "pripara-3rd-season-in-31-song-backing"
+            }
+          ]
+        },
+        {
+          "title": "プリパラ アイドルソング♪コレクションbySoLaMi♡SMILE&北条コスモ&ファルル",
+          "type": "ep",
+          "artistDisplayName": "SoLaMi♡SMILE＆北条コスモ＆ファルル",
+          "date": {
+            "value": "2015-03-18",
+            "precision": "day"
+          },
+          "id": "pripara-apple-973381549",
+          "edition": "Apple Music 香港・日本（6 軌）",
+          "tracks": [
+            {
+              "title": "0-week-old",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "pripara-3rd-season-in-31-song-character"
+            },
+            {
+              "title": "0-week-old(inst)",
+              "disc": 1,
+              "position": 6,
+              "recordingId": "pripara-3rd-season-in-31-song-backing"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -6980,7 +7694,6 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "第 35 話轉錄註明第二段歌詞，未另算新錄音。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
@@ -7018,7 +7731,7 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "vocals"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7069,6 +7782,55 @@ export const anime20742: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://avex.jp/pripara/discography/detail.php?id=1009469",
+          "label": "avex｜ミニアルバム EYCA-10334、CD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/EYCA-10334",
+          "label": "CDJapan｜EYCA-10334 曲目與演出名義",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/973381561",
+          "label": "Apple Music｜香港｜君100%人生",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381561",
+          "label": "Apple Music｜日本｜君100%人生",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/973381872",
+          "label": "Apple Music｜香港｜君100%人生(inst)",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381872",
+          "label": "Apple Music｜日本｜君100%人生(inst)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VhzoGJoIMvQ",
+          "label": "Cosmo Hojo(CV.Nozomi Yamamoto) - Topic｜Kimi100%Jinsei",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -7155,6 +7917,112 @@ export const anime20742: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "pripara-in-12"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1009469",
+            "https://www.cdjapan.co.jp/product/EYCA-10334"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "pripara-2nd-season-in-31-song-backing"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/973381561"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/973381561"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/973381561"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/973381561"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/973381872"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/hk/song/973381872"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/973381872"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://music.apple.com/jp/song/973381872"
+        },
+        {
+          "target": "release",
+          "targetId": "eyca-10334",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/pripara/discography/detail.php?id=1009469",
+            "https://www.cdjapan.co.jp/product/EYCA-10334"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "pripara-apple-973381549",
+          "fields": [
+            "title",
+            "edition",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/973381561",
+            "https://music.apple.com/jp/song/973381561",
+            "https://music.apple.com/hk/song/973381872",
+            "https://music.apple.com/jp/song/973381872"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=VhzoGJoIMvQ"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "VhzoGJoIMvQ"
         }
       ],
       "recordings": [
@@ -7162,6 +8030,12 @@ export const anime20742: CuratedAnimeSeed = {
           "id": "pripara-2nd-season-in-31-song-character",
           "title": "君100%人生",
           "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "pripara-2nd-season-in-31-song-backing",
+          "title": "君100%人生 (inst)",
+          "kind": "instrumental",
           "format": "unknown"
         }
       ],
@@ -7207,6 +8081,58 @@ export const anime20742: CuratedAnimeSeed = {
             "value": "2015-06-17",
             "precision": "day"
           }
+        },
+        {
+          "title": "プリパラ アイドルソング♪コレクションbySoLaMi♡SMILE&北条コスモ&ファルル",
+          "type": "ep",
+          "artistDisplayName": "SoLaMi♡SMILE＆北条コスモ＆ファルル",
+          "date": {
+            "value": "2015-03-18",
+            "precision": "day"
+          },
+          "id": "eyca-10334",
+          "region": "JP",
+          "catalogNumber": "EYCA-10334",
+          "edition": "日本 CD（9 軌）",
+          "tracks": [
+            {
+              "title": "君100%人生",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "pripara-2nd-season-in-31-song-character"
+            },
+            {
+              "title": "君100%人生(inst)",
+              "disc": 1,
+              "position": 8,
+              "recordingId": "pripara-2nd-season-in-31-song-backing"
+            }
+          ]
+        },
+        {
+          "title": "プリパラ アイドルソング♪コレクションbySoLaMi♡SMILE&北条コスモ&ファルル",
+          "type": "ep",
+          "artistDisplayName": "SoLaMi♡SMILE＆北条コスモ＆ファルル",
+          "date": {
+            "value": "2015-03-18",
+            "precision": "day"
+          },
+          "id": "pripara-apple-973381549",
+          "edition": "Apple Music 香港・日本（6 軌）",
+          "tracks": [
+            {
+              "title": "君100%人生",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "pripara-2nd-season-in-31-song-character"
+            },
+            {
+              "title": "君100%人生(inst)",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "pripara-2nd-season-in-31-song-backing"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -7214,11 +8140,56 @@ export const anime20742: CuratedAnimeSeed = {
           "note": "另有轉錄列第 32 話，待原片確認。",
           "resumeWhen": "取得首播掛字、授權正片或發行方分話及音源說明後核對剪輯、演出及各地區上架。",
           "fields": [
-            "official_video",
             "platform_availability",
             "recording_format"
           ],
           "checkedAt": "2026-12-22"
+        }
+      ],
+      "links": [
+        {
+          "url": "https://music.apple.com/hk/song/973381561",
+          "platform": "Apple Music",
+          "label": "香港｜君100%人生",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-2nd-season-in-31-song-character",
+          "releaseId": "pripara-apple-973381549"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381561",
+          "platform": "Apple Music",
+          "label": "日本｜君100%人生",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-2nd-season-in-31-song-character",
+          "releaseId": "pripara-apple-973381549"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/973381872",
+          "platform": "Apple Music",
+          "label": "香港｜君100%人生(inst)",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-2nd-season-in-31-song-backing",
+          "releaseId": "pripara-apple-973381549"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/973381872",
+          "platform": "Apple Music",
+          "label": "日本｜君100%人生(inst)",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "pripara-2nd-season-in-31-song-backing",
+          "releaseId": "pripara-apple-973381549"
         }
       ]
     },

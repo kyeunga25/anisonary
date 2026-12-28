@@ -38,7 +38,7 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
       "sequence": 1,
       "titleJa": "Black Crack",
       "artistDisplayName": "葛葉",
-      "usageLabel": "日本 TV 作品的官方片頭主題曲。AT-X 同版 12 話個別的片頭起點及省略情形待逐話核對。",
+      "usageLabel": "動畫官網及 Netflix Anime 標為片頭主題。AT-X 首輪已播全 12 話，第 1 話用曲例外及各話電視剪輯待查。",
       "credits": [
         {
           "role": "vocals",
@@ -57,15 +57,15 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "name": "加藤冴人"
         }
       ],
-      "lastVerifiedAt": "2026-12-05",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://gnw-anime.com/music.html",
-          "label": "製作方｜片頭片尾、演唱與詞曲編",
+          "label": "動畫官網｜片頭片尾、曲名、演唱及詞曲編",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-05"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.universal-music.co.jp/kuzuha/blackcrack1108/",
@@ -90,10 +90,10 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
         },
         {
           "url": "https://cal.syoboi.jp/tid/7195/time",
-          "label": "AT-X 逐話節目表交叉｜首回 10 月 30 日 23:00",
+          "label": "しょぼいカレンダー｜AT-X 2024 年 10 月 30 日至 2025 年 1 月 22 日逐話原播",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-05"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.youtube.com/watch?v=2Pm_7yOD9Ds",
@@ -129,6 +129,90 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=RSgFABl6wG4",
+          "label": "Netflix Anime｜原配信制式主題映像",
+          "role": "first_party",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.tvguide.or.jp/db/anime/gnw/season1/episode12/",
+          "label": "TV Guide Web｜第 12 話音樂欄列兩首主題曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://gnw-anime.com/cast-staff.html",
+          "label": "動畫官網｜NAZ 日本製作及主題曲名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://gnw-anime.com/news_20231012.html",
+          "label": "動畫官網｜Netflix 原作 2023 年 10 月 12 日先行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.at-x.com/program/detail/19037",
+          "label": "AT-X｜2025 年 10 月 19 日全 12 話重播及製作名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.at-x.com/pdf/program/9646d9765fbd644abb99512741f141f0.pdf#page=1",
+          "label": "AT-X 2024 年 11 月節目編成｜第 1、2 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.at-x.com/pdf/program/0b160bc7f135f916aa98d6e028aff0f5.pdf#page=1",
+          "label": "AT-X 2025 年 1 月節目編成｜第 12 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://anisonlist.net/good-night-world/",
+          "label": "AnisonList｜第 1 話片尾和第 2–12 話主題曲索引，未指 AT-X",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=_na2fF-Sj-M",
+          "label": "葛葉官方頻道｜數位下載版第 4 軌標為 Anime Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://sp-m.mu-mo.net/album/1196782/",
+          "label": "mu-mo｜日本下載版第 1 軌與第 4 軌 Anime Size",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://open.spotify.com/intl-ja/track/50YCh8wL8YVI0W18apljDC",
+          "label": "Spotify｜Black Crack 官方專輯曲目頁；地區播放待核",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=tpSlJnFHv38",
+          "label": "藝人官方頻道｜歌曲 MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -153,11 +237,11 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           ],
           "sourceUrls": [
             "https://gnw-anime.com/music.html",
-            "https://anison.online/anime/240",
-            "https://www.tvguide.or.jp/db/anime/gnw/season1/episode7/",
+            "https://www.youtube.com/watch?v=RSgFABl6wG4",
+            "https://www.tvguide.or.jp/db/anime/gnw/season1/episode12/",
             "https://cal.syoboi.jp/tid/7195/time"
           ],
-          "verifiedAt": "2026-12-05",
+          "verifiedAt": "2026-12-27",
           "targetId": "good-night-world-op-1"
         },
         {
@@ -335,6 +419,69 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-05",
           "targetId": "https://music.apple.com/jp/song/1708432347"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=_na2fF-Sj-M",
+            "https://sp-m.mu-mo.net/album/1196782/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "mu-mo-jp-1196782"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/intl-ja/track/50YCh8wL8YVI0W18apljDC"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://open.spotify.com/intl-ja/track/50YCh8wL8YVI0W18apljDC"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://sp-m.mu-mo.net/album/1196782/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://sp-m.mu-mo.net/album/1196782/"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=RSgFABl6wG4"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "RSgFABl6wG4"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=tpSlJnFHv38"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "tpSlJnFHv38"
         }
       ],
       "links": [
@@ -370,6 +517,26 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-05",
           "recordingId": "good-night-world-op-1-song-single",
           "releaseId": "apple-jp-1708432344"
+        },
+        {
+          "platform": "Spotify",
+          "label": "Black Crack",
+          "linkType": "direct_track",
+          "region": "UNKNOWN",
+          "recordingId": "good-night-world-op-1-song-single",
+          "url": "https://open.spotify.com/intl-ja/track/50YCh8wL8YVI0W18apljDC",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "platform": "mu-mo",
+          "label": "日本｜Black Crack（數位下載版）",
+          "linkType": "digital_purchase",
+          "region": "JP",
+          "releaseId": "mu-mo-jp-1196782",
+          "url": "https://sp-m.mu-mo.net/album/1196782/",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -533,6 +700,32 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        },
+        {
+          "id": "mu-mo-jp-1196782",
+          "title": "Black Crack",
+          "artistDisplayName": "葛葉",
+          "type": "single",
+          "region": "JP",
+          "edition": "mu-mo 日本數位下載版",
+          "date": {
+            "value": "2023-11-08",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Black Crack",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "good-night-world-op-1-song-single"
+            },
+            {
+              "title": "Black Crack (Anime Size)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "good-night-world-op-1-song-anime-size"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -540,11 +733,12 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "fields": [
             "use_quarters",
             "basic_evidence",
-            "recording_format"
+            "recording_format",
+            "platform_availability"
           ],
-          "note": "作品已核日本 AT-X 首輪，官方主題曲可核；各話實際使用及跨季例外仍需核對 AT-X 版。",
-          "resumeWhen": "有 AT-X 原播各話掛字及片頭片尾音軌，可逐話核實後才填歌曲季度用途。",
-          "checkedAt": "2026-12-05"
+          "note": "Netflix 有獨立主題映像，另有藝人 MV。逐話索引記載第 1 話片末為葛葉同曲、第 2–12 話為通常主題配置，未指 AT-X 播出版。",
+          "resumeWhen": "取得 AT-X 原播首回、跨季及終話的掛字和實際音軌，核對片頭片尾與剪輯，再填相應季度。",
+          "checkedAt": "2026-12-27"
         }
       ],
       "seasonIds": []
@@ -556,7 +750,7 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
       "sequence": 1,
       "titleJa": "salvia",
       "artistDisplayName": "Nornis",
-      "usageLabel": "日本 TV 作品的官方片尾主題曲。AT-X 同版 12 話個別的片尾起點及省略情形待逐話核對。",
+      "usageLabel": "動畫官網及 Netflix Anime 標為片尾主題。AT-X 首輪已播全 12 話，第 1 話用曲例外及各話電視剪輯待查。",
       "credits": [
         {
           "role": "vocals",
@@ -579,15 +773,15 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "name": "Masahiro \"Godspeed\" Aoki"
         }
       ],
-      "lastVerifiedAt": "2026-12-05",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://gnw-anime.com/music.html",
-          "label": "製作方｜片頭片尾、演唱與詞曲編",
+          "label": "動畫官網｜片頭片尾、曲名、演唱及詞曲編",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-05"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.anycolor.co.jp/news/ozt0nf2f8tkf",
@@ -612,10 +806,10 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
         },
         {
           "url": "https://cal.syoboi.jp/tid/7195/time",
-          "label": "AT-X 逐話節目表交叉｜首回 10 月 30 日 23:00",
+          "label": "しょぼいカレンダー｜AT-X 2024 年 10 月 30 日至 2025 年 1 月 22 日逐話原播",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-12-05"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://www.oricon.co.jp/prof/895497/products/1487139/1/",
@@ -644,6 +838,76 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=6viO9qyw424",
+          "label": "Netflix Anime｜原配信制式主題映像",
+          "role": "first_party",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.tvguide.or.jp/db/anime/gnw/season1/episode12/",
+          "label": "TV Guide Web｜第 12 話音樂欄列兩首主題曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://gnw-anime.com/cast-staff.html",
+          "label": "動畫官網｜NAZ 日本製作及主題曲名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://gnw-anime.com/news_20231012.html",
+          "label": "動畫官網｜Netflix 原作 2023 年 10 月 12 日先行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.at-x.com/program/detail/19037",
+          "label": "AT-X｜2025 年 10 月 19 日全 12 話重播及製作名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.at-x.com/pdf/program/9646d9765fbd644abb99512741f141f0.pdf#page=1",
+          "label": "AT-X 2024 年 11 月節目編成｜第 1、2 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.at-x.com/pdf/program/0b160bc7f135f916aa98d6e028aff0f5.pdf#page=1",
+          "label": "AT-X 2025 年 1 月節目編成｜第 12 話",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://anisonlist.net/good-night-world/",
+          "label": "AnisonList｜第 1 話片尾和第 2–12 話主題曲索引，未指 AT-X",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://open.spotify.com/intl-ja/track/7wpOUgvFf8YdnY7D9clJuX",
+          "label": "Spotify｜salvia 官方專輯曲目頁；地區播放待核",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=PpbA7VeSauk",
+          "label": "藝人官方頻道｜歌曲 MV",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -668,11 +932,11 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           ],
           "sourceUrls": [
             "https://gnw-anime.com/music.html",
-            "https://anison.online/anime/240",
-            "https://www.tvguide.or.jp/db/anime/gnw/season1/episode7/",
+            "https://www.youtube.com/watch?v=6viO9qyw424",
+            "https://www.tvguide.or.jp/db/anime/gnw/season1/episode12/",
             "https://cal.syoboi.jp/tid/7195/time"
           ],
-          "verifiedAt": "2026-12-05",
+          "verifiedAt": "2026-12-27",
           "targetId": "good-night-world-ed-1"
         },
         {
@@ -809,6 +1073,42 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-05",
           "targetId": "https://music.apple.com/jp/song/1706767605"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://open.spotify.com/intl-ja/track/7wpOUgvFf8YdnY7D9clJuX"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "https://open.spotify.com/intl-ja/track/7wpOUgvFf8YdnY7D9clJuX"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=6viO9qyw424"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "6viO9qyw424"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=PpbA7VeSauk"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "PpbA7VeSauk"
         }
       ],
       "links": [
@@ -844,6 +1144,16 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-05",
           "recordingId": "good-night-world-ed-1-song-single",
           "releaseId": "apple-jp-1706767599"
+        },
+        {
+          "platform": "Spotify",
+          "label": "salvia",
+          "linkType": "direct_track",
+          "region": "UNKNOWN",
+          "recordingId": "good-night-world-ed-1-song-single",
+          "url": "https://open.spotify.com/intl-ja/track/7wpOUgvFf8YdnY7D9clJuX",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -954,11 +1264,12 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
           "fields": [
             "use_quarters",
             "basic_evidence",
-            "recording_format"
+            "recording_format",
+            "platform_availability"
           ],
-          "note": "作品已核日本 AT-X 首輪，官方主題曲可核；各話實際使用及跨季例外仍需核對 AT-X 版。",
-          "resumeWhen": "有 AT-X 原播各話掛字及片頭片尾音軌，可逐話核實後才填歌曲季度用途。",
-          "checkedAt": "2026-12-05"
+          "note": "Netflix 有獨立主題映像，另有藝人 MV。逐話索引記載第 1 話片末為葛葉同曲、第 2–12 話為通常主題配置，未指 AT-X 播出版。",
+          "resumeWhen": "取得 AT-X 原播首回、跨季及終話的掛字和實際音軌，核對片頭片尾與剪輯，再填相應季度。",
+          "checkedAt": "2026-12-27"
         }
       ],
       "seasonIds": []
@@ -966,6 +1277,20 @@ export const goodNightWorldTv: CuratedAnimeSeed = {
   ],
   "verifiedAt": "2026-09-01",
   "metadataSources": [
+    {
+      "url": "https://gnw-anime.com/cast-staff.html",
+      "label": "動畫官網｜NAZ 日本製作及主題曲名義",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.at-x.com/program/detail/19037",
+      "label": "AT-X｜2025 年 10 月 19 日全 12 話重播及製作名義",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
+    },
     {
       "label": "動畫官方網站：作品與播出資料",
       "url": "https://gnw-anime.com/",

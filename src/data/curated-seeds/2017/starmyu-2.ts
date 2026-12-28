@@ -3025,7 +3025,7 @@ export const starmyu2: CuratedAnimeSeed = {
           "name": "前口渉"
         }
       ],
-      "lastVerifiedAt": "2026-12-05",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3090,6 +3090,27 @@ export const starmyu2: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-05"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1804614584",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "label": "Apple Music 香港｜☆☆永遠★STAGE☆☆ フルバージョン 碟6曲13"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1804614584",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "label": "Apple Music 日本｜☆☆永遠★STAGE☆☆ フルバージョン 碟6曲13"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1804614584",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2026-12-27",
+          "label": "Apple Music 台灣｜☆☆永遠★STAGE☆☆ フルバージョン 碟6曲13"
         }
       ],
       "evidence": [
@@ -3289,6 +3310,42 @@ export const starmyu2: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-05",
           "targetId": "m_YYjM7xzuE"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/1804614584",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1804614584"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/1804614584",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1804614584"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1804614584",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1804614584"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -3324,6 +3381,39 @@ export const starmyu2: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-05",
           "recordingId": "starmyu-eien-stage-song-team-ootori-full",
           "releaseId": "apple-jp-1804605833"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1804614584",
+          "label": "香港｜☆SHOW TIME All-Star☆｜☆☆永遠★STAGE☆☆",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "starmyu-eien-stage-song-team-ootori-full",
+          "releaseId": "apple-hk-1804605833"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1804614584",
+          "label": "日本｜☆SHOW TIME All-Star☆｜☆☆永遠★STAGE☆☆",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "starmyu-eien-stage-song-team-ootori-full",
+          "releaseId": "apple-jp-1804605833"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1804614584",
+          "label": "台灣｜☆SHOW TIME All-Star☆｜☆☆永遠★STAGE☆☆",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "starmyu-eien-stage-song-team-ootori-full",
+          "releaseId": "apple-tw-1804605833"
         }
       ],
       "recordings": [
@@ -3476,6 +3566,17 @@ export const starmyu2: CuratedAnimeSeed = {
               "disc": 6
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "platform_availability",
+            "recording_format"
+          ],
+          "note": "第 12 幕片尾剪輯、星谷獨唱版的長度及各地實際播放權限待核。",
+          "resumeWhen": "取得原播掛字、唱片公司版本說明或地區播放授權資料後再核對。",
+          "checkedAt": "2026-12-27"
         }
       ]
     },

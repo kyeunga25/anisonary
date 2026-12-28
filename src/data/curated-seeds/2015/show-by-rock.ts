@@ -1586,7 +1586,7 @@ export const anime20843: CuratedAnimeSeed = {
           "groupName": "トライクロニカ"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1643,42 +1643,42 @@ export const anime20843: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜キミと☆Are You Ready?",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/991260053",
           "label": "Apple Music｜日本｜キミと☆Are You Ready?",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/991260055",
           "label": "Apple Music｜香港｜キミと☆Are You Ready? (Instrumental)",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/991260055",
           "label": "Apple Music｜日本｜キミと☆Are You Ready? (Instrumental)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1020737815",
           "label": "Apple Music｜香港｜キミと☆Are You Ready?（第一期 TV edit）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/1020737815",
           "label": "Apple Music｜日本｜キミと☆Are You Ready?（第一期 TV edit）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://showbyrock-anime-s.com/music/8.php",
@@ -1707,6 +1707,69 @@ export const anime20843: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/991260052",
+          "label": "Apple Music 香港｜トライクロニカ單曲 EP發行資料",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/991260052",
+          "label": "Apple Music 日本｜トライクロニカ單曲 EP發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/991260053",
+          "label": "Apple Music 台灣｜トライクロニカ單曲 EP確切曲目與碟序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/991260055",
+          "label": "Apple Music 台灣｜トライクロニカ單曲 EP確切曲目與碟序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/991260052",
+          "label": "Apple Music 台灣｜トライクロニカ單曲 EP發行資料",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/1020737134",
+          "label": "Apple Music 香港｜第一期 OST Plus發行資料",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1020737134",
+          "label": "Apple Music 日本｜第一期 OST Plus發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1020737815",
+          "label": "Apple Music 台灣｜第一期 OST Plus確切曲目與碟序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/1020737134",
+          "label": "Apple Music 台灣｜第一期 OST Plus發行資料",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -2006,6 +2069,135 @@ export const anime20843: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "uW-U-Rj1mWI"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-991260052",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/991260052",
+            "https://music.apple.com/hk/song/991260053",
+            "https://music.apple.com/hk/song/991260055"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-991260052",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/991260052",
+            "https://music.apple.com/jp/song/991260053",
+            "https://music.apple.com/jp/song/991260055"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-991260052",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/991260052",
+            "https://music.apple.com/tw/song/991260053",
+            "https://music.apple.com/tw/song/991260055"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-1020737134",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/1020737134",
+            "https://music.apple.com/hk/song/1020737815"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1020737134",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1020737134",
+            "https://music.apple.com/jp/song/1020737815"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-1020737134",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/1020737134",
+            "https://music.apple.com/tw/song/1020737815"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/991260053",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/991260053"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/991260055",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/991260055"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/1020737815",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1020737815"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -2017,7 +2209,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-season-2-in-5-song-single"
+          "recordingId": "show-by-rock-season-2-in-5-song-single",
+          "releaseId": "apple-hk-991260052"
         },
         {
           "platform": "Apple Music",
@@ -2027,7 +2220,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-season-2-in-5-song-single"
+          "recordingId": "show-by-rock-season-2-in-5-song-single",
+          "releaseId": "apple-jp-991260052"
         },
         {
           "platform": "Apple Music",
@@ -2037,7 +2231,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-season-2-in-5-song-instrumental"
+          "recordingId": "show-by-rock-season-2-in-5-song-instrumental",
+          "releaseId": "apple-hk-991260052"
         },
         {
           "platform": "Apple Music",
@@ -2047,7 +2242,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-season-2-in-5-song-instrumental"
+          "recordingId": "show-by-rock-season-2-in-5-song-instrumental",
+          "releaseId": "apple-jp-991260052"
         },
         {
           "platform": "Apple Music",
@@ -2057,7 +2253,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv"
+          "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv",
+          "releaseId": "apple-hk-1020737134"
         },
         {
           "platform": "Apple Music",
@@ -2067,7 +2264,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv"
+          "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv",
+          "releaseId": "apple-jp-1020737134"
         },
         {
           "platform": "Apple Music",
@@ -2078,6 +2276,39 @@ export const anime20843: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
           "recordingId": "show-by-rock-season-2-in-5-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/991260053",
+          "label": "台灣｜Kimi To☆Are You Ready?",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "show-by-rock-season-2-in-5-song-single",
+          "releaseId": "apple-tw-991260052"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/991260055",
+          "label": "台灣｜Kimi To☆Are You Ready? (Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "show-by-rock-season-2-in-5-song-instrumental",
+          "releaseId": "apple-tw-991260052"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1020737815",
+          "label": "台灣｜Kimi to☆Are You Ready? (TV size)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv",
+          "releaseId": "apple-tw-1020737134"
         }
       ],
       "recordings": [
@@ -2175,6 +2406,144 @@ export const anime20843: CuratedAnimeSeed = {
             "value": "2022-04-06",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-991260052",
+          "title": "Kimi To☆Are You Ready? (From TV Anime \"Show By Rock!!\" by Trichronika) - EP",
+          "artistDisplayName": "トライクロニカ(CV:宮野真守、村瀬歩、逢坂良太)",
+          "type": "ep",
+          "region": "HK",
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Kimi To☆Are You Ready?",
+              "recordingId": "show-by-rock-season-2-in-5-song-single",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Kimi To☆Are You Ready? (Instrumental)",
+              "recordingId": "show-by-rock-season-2-in-5-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-991260052",
+          "title": "Kimi To☆Are You Ready? (From TV Anime \"Show By Rock!!\" by Trichronika) - EP",
+          "artistDisplayName": "トライクロニカ(CV:宮野真守、村瀬歩、逢坂良太)",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "キミと☆Are You Ready?",
+              "recordingId": "show-by-rock-season-2-in-5-song-single",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "キミと☆Are You Ready?(instrumental)",
+              "recordingId": "show-by-rock-season-2-in-5-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-991260052",
+          "title": "Kimi To☆Are You Ready? (From TV Anime \"Show By Rock!!\" by Trichronika) - EP",
+          "artistDisplayName": "トライクロニカ(CV:宮野真守、村瀬歩、逢坂良太)",
+          "type": "ep",
+          "region": "TW",
+          "date": {
+            "value": "2015-05-20",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Kimi To☆Are You Ready?",
+              "recordingId": "show-by-rock-season-2-in-5-song-single",
+              "position": 1,
+              "disc": 1
+            },
+            {
+              "title": "Kimi To☆Are You Ready? (Instrumental)",
+              "recordingId": "show-by-rock-season-2-in-5-song-instrumental",
+              "position": 3,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-hk-1020737134",
+          "title": "TV Anime \"SHOW BY ROCK!!\" OST Plus",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "HK",
+          "date": {
+            "value": "2015-07-22",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Kimi to☆Are You Ready? (TV size)",
+              "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv",
+              "position": 7,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1020737134",
+          "title": "TV Anime \"SHOW BY ROCK!!\" OST Plus",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "JP",
+          "date": {
+            "value": "2015-07-22",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "キミと☆Are You Ready?(TV edit)",
+              "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv",
+              "position": 7,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-1020737134",
+          "title": "TV Anime \"SHOW BY ROCK!!\" OST Plus",
+          "artistDisplayName": "Various Artists",
+          "type": "soundtrack",
+          "region": "TW",
+          "date": {
+            "value": "2015-07-22",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Kimi to☆Are You Ready? (TV size)",
+              "recordingId": "show-by-rock-season-2-in-5-song-first-ost-tv",
+              "position": 7,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -4869,7 +5238,7 @@ export const anime20843: CuratedAnimeSeed = {
           "groupName": "プラズマジカ"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4933,28 +5302,28 @@ export const anime20843: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜流星ドリームライン",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/994857250",
           "label": "Apple Music｜日本｜流星ドリームライン",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/994857252",
           "label": "Apple Music｜香港｜流星ドリームライン (Instrumental)",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/jp/song/994857252",
           "label": "Apple Music｜日本｜流星ドリームライン (Instrumental)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-21"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://music.apple.com/hk/song/1020737896",
@@ -5025,6 +5394,41 @@ export const anime20843: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/994857247",
+          "label": "Apple Music 香港｜プラズマジカ雙主打 EP發行資料",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/994857247",
+          "label": "Apple Music 日本｜プラズマジカ雙主打 EP發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/994857250",
+          "label": "Apple Music 台灣｜プラズマジカ雙主打 EP確切曲目與碟序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/994857252",
+          "label": "Apple Music 台灣｜プラズマジカ雙主打 EP確切曲目與碟序",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/994857247",
+          "label": "Apple Music 台灣｜プラズマジカ雙主打 EP發行資料",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -5434,6 +5838,78 @@ export const anime20843: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "gEL0ViuSyF8"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-hk-994857247",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/994857247",
+            "https://music.apple.com/hk/song/994857250",
+            "https://music.apple.com/hk/song/994857252"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-994857247",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/994857247",
+            "https://music.apple.com/jp/song/994857250",
+            "https://music.apple.com/jp/song/994857252"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-tw-994857247",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/994857247",
+            "https://music.apple.com/tw/song/994857250",
+            "https://music.apple.com/tw/song/994857252"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/994857250",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/994857250"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/tw/song/994857252",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/994857252"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -5445,7 +5921,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-stars-in-6-song-released-vocal"
+          "recordingId": "show-by-rock-stars-in-6-song-released-vocal",
+          "releaseId": "apple-hk-994857247"
         },
         {
           "platform": "Apple Music",
@@ -5455,7 +5932,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-stars-in-6-song-released-vocal"
+          "recordingId": "show-by-rock-stars-in-6-song-released-vocal",
+          "releaseId": "apple-jp-994857247"
         },
         {
           "platform": "Apple Music",
@@ -5465,7 +5943,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-stars-in-6-song-instrumental"
+          "recordingId": "show-by-rock-stars-in-6-song-instrumental",
+          "releaseId": "apple-hk-994857247"
         },
         {
           "platform": "Apple Music",
@@ -5475,7 +5954,8 @@ export const anime20843: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
-          "recordingId": "show-by-rock-stars-in-6-song-instrumental"
+          "recordingId": "show-by-rock-stars-in-6-song-instrumental",
+          "releaseId": "apple-jp-994857247"
         },
         {
           "platform": "Apple Music",
@@ -5546,6 +6026,28 @@ export const anime20843: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
           "recordingId": "show-by-rock-stars-in-6-song-best"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/994857250",
+          "label": "台灣｜Ryusei Dreamline",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "show-by-rock-stars-in-6-song-released-vocal",
+          "releaseId": "apple-tw-994857247"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/994857252",
+          "label": "台灣｜Ryusei Dreamline (Instrumental)",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "show-by-rock-stars-in-6-song-instrumental",
+          "releaseId": "apple-tw-994857247"
         }
       ],
       "recordings": [
@@ -5667,6 +6169,84 @@ export const anime20843: CuratedAnimeSeed = {
             "value": "2022-04-06",
             "precision": "day"
           }
+        },
+        {
+          "id": "apple-hk-994857247",
+          "title": "Meikyu Destiny / Ryusei Dreamline (From TV Anime \"Show By Rock!!\" by Plasmagica Double A-Side)  - EP",
+          "artistDisplayName": "プラズマジカ(CV:稲川英里、上坂すみれ、沼倉愛美、佐倉綾音)",
+          "type": "ep",
+          "region": "HK",
+          "date": {
+            "value": "2015-06-03",
+            "precision": "day"
+          },
+          "edition": "香港串流版",
+          "tracks": [
+            {
+              "title": "Ryusei Dreamline",
+              "recordingId": "show-by-rock-stars-in-6-song-released-vocal",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Ryusei Dreamline (Instrumental)",
+              "recordingId": "show-by-rock-stars-in-6-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-994857247",
+          "title": "Meikyu Destiny / Ryusei Dreamline (From TV Anime \"Show By Rock!!\" by Plasmagica Double A-Side)  - EP",
+          "artistDisplayName": "プラズマジカ(CV:稲川英里、上坂すみれ、沼倉愛美、佐倉綾音)",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2015-06-03",
+            "precision": "day"
+          },
+          "edition": "日本串流版",
+          "tracks": [
+            {
+              "title": "流星ドリームライン",
+              "recordingId": "show-by-rock-stars-in-6-song-released-vocal",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "流星ドリームライン(Instrumental)",
+              "recordingId": "show-by-rock-stars-in-6-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-994857247",
+          "title": "Meikyu Destiny / Ryusei Dreamline (From TV Anime \"Show By Rock!!\" by Plasmagica Double A-Side)  - EP",
+          "artistDisplayName": "プラズマジカ(CV:稲川英里、上坂すみれ、沼倉愛美、佐倉綾音)",
+          "type": "ep",
+          "region": "TW",
+          "date": {
+            "value": "2015-06-03",
+            "precision": "day"
+          },
+          "edition": "台灣串流版",
+          "tracks": [
+            {
+              "title": "Ryusei Dreamline",
+              "recordingId": "show-by-rock-stars-in-6-song-released-vocal",
+              "position": 2,
+              "disc": 1
+            },
+            {
+              "title": "Ryusei Dreamline (Instrumental)",
+              "recordingId": "show-by-rock-stars-in-6-song-instrumental",
+              "position": 4,
+              "disc": 1
+            }
+          ]
         }
       ],
       "followUp": [

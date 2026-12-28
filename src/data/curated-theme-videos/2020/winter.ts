@@ -683,60 +683,6 @@ export const curated2020WinterThemeVideos = {
       "recordingId": "mushikago-no-cagaster-op-1-song-digital"
     }
   ],
-  "112686:ED:2": [
-    {
-      "youtubeVideoId": "Rkkp398hHqU",
-      "title": "生きてゆく",
-      "channelName": "Release - Topic",
-      "type": "art_track",
-      "officialStatus": "official",
-      "embeddable": false,
-      "embedAvailability": "unknown",
-      "recordingId": "7seeds-2-ed-2-song-soundtrack-vocal"
-    }
-  ],
-  "112686:ED:1": [
-    {
-      "youtubeVideoId": "XpYFmO5RT5k",
-      "title": "Synchro",
-      "channelName": "サイダーガール",
-      "type": "art_track",
-      "officialStatus": "official",
-      "embeddable": false,
-      "embedAvailability": "unknown",
-      "recordingId": "7seeds-2-ed-1-song-album-vocal"
-    }
-  ],
-  "112686:OP:1": [
-    {
-      "youtubeVideoId": "6d74CgjbeC8",
-      "title": "上白石萌音 - 「From The Seeds」（Full Ver.）",
-      "channelName": "MONEofficialVEVO",
-      "type": "music_video",
-      "officialStatus": "official",
-      "embeddable": false,
-      "embedAvailability": "unknown"
-    },
-    {
-      "youtubeVideoId": "VoNZeFRDT3o",
-      "title": "アニメ『7SEEDS』 第2期PV",
-      "channelName": "TVアニメ『7SEEDS』公式",
-      "type": "pv",
-      "officialStatus": "official",
-      "embeddable": false,
-      "embedAvailability": "unknown"
-    },
-    {
-      "youtubeVideoId": "7Ez8esnP31U",
-      "title": "From The Seeds",
-      "channelName": "上白石萌音",
-      "type": "art_track",
-      "officialStatus": "licensed",
-      "embeddable": false,
-      "embedAvailability": "unknown",
-      "recordingId": "7seeds-2-op-1-song-single-vocal"
-    }
-  ],
   "110613:ED:1": [
     {
       "youtubeVideoId": "YN4BTya4W0k",
@@ -2851,4 +2797,5 @@ export const curated2020WinterThemeVideos = {
   "-201723701:ED:1": [{"youtubeVideoId": "80217-myj5Y", "title": "イトヲカシ「蒼い炎」動畫版30秒告知", "channelName": "avex", "type": "pv", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "-201723701:OP:2": [{"youtubeVideoId": "OaXiTwgkDAw", "title": "BiSH / PAiNT it BLACK[OFFICIAL VIDEO]", "channelName": "BiSH", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "GDktypsVf9Y", "title": "PAiNT it BLACK Official Audio", "channelName": "BiSH", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown", "recordingId": "black-clover-2017-op-2-song-studio"}],
   "-201723701:ED:2": [{"youtubeVideoId": "XfdJDXQYn4s", "title": "SWANKY DANK / Amazing Dreams【Official Video】", "channelName": "avex", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "113472:ED:13": [{"youtubeVideoId":"sB7X6EtVtgo","title":"【妖怪学園Y】大宇宙ランデブー／すとぷり【ナユタン星人】","channelName":"すとぷりちゃんねる","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"NnxuKjBWFWQ","title":"大宇宙ランデブー","channelName":"すとぷり - Topic","type":"art_track","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"V38vLw-bzA0","title":"大宇宙ランデブー","channelName":"すとぷり - Topic","type":"art_track","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;

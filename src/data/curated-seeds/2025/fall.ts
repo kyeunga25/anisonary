@@ -2712,7 +2712,9 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
     "titleZhHant": "私を喰べたい、ひとでなし",
     "titleRomaji": "Watashi wo Tabetai, Hitodenashi",
     "editorialWeekday": 4,
-    "broadcastLabel": "日本首播／詳細時間未整理",
+    "broadcastLabel": "AT-X 週四 22:30 JST",
+    "broadcastTimeJst": "22:30",
+    "metadataSources": [{"url":"https://wata-tabe.com/onair/","label":"動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30","role":"first_party","language":"ja","verifiedAt":"2026-12-27"}],
     "status": "finished",
     "officialSiteUrl": "https://wata-tabe.com/",
     "anilistUrl": "https://anilist.co/anime/183385",
@@ -2754,6 +2756,69 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "multi",
             "verifiedAt": "2026-10-16"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/story/op/",
+            "label": "動畫官網｜日本電視片頭映像與正式音樂署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCSP0000006839",
+            "label": "Pony Canyon｜PCSP.06839 數位發行與名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3089580",
+            "label": "OTOTOY 日本｜PCSP.06839 的曲目與版本",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=11CW6yxaU8E",
+            "label": "株式会社インフィニット 官方影片｜贄-nie-｜吉乃、無字幕片頭",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Yk6szHbYQl4",
+            "label": "吉乃 官方影片｜贄-nie-｜吉乃官方 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.ponycanyon.co.jp/2025/10/115073",
+            "label": "Pony Canyon｜原版數位發行及吉乃官方 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "credits": [
@@ -2791,18 +2856,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "watashi-wo-tabetai-hitodenashi-op-1-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/music/opening/",
-              "https://youranimes.tw/bangumi/202510"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-op-1"
           },
           {
             "target": "credits",
@@ -2924,6 +2977,74 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "https://mora.jp/package/43000004/PCSP-06839_F/"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/story/op/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-op-1"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006839",
+              "https://ototoy.jp/_/default/p/3089580"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-op-1-song-digital"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3089580"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3089580"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=11CW6yxaU8E",
+              "https://wata-tabe.com/story/op/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "11CW6yxaU8E"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=Yk6szHbYQl4",
+              "https://news.ponycanyon.co.jp/2025/10/115073"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "Yk6szHbYQl4"
           }
         ],
         "releaseDate": "2025-10-02",
@@ -2945,13 +3066,17 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "贄-nie-",
-                "recordingId": "watashi-wo-tabetai-hitodenashi-op-1-song-original"
+                "recordingId": "watashi-wo-tabetai-hitodenashi-op-1-song-original",
+                "position": 1
               }
             ],
             "date": {
               "value": "2025-10-02",
               "precision": "day"
-            }
+            },
+            "catalogNumber": "PCSP.06839",
+            "label": "ポニーキャニオン",
+            "edition": "數位單曲"
           }
         ],
         "links": [
@@ -3008,6 +3133,33 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "region": "JP",
             "verifiedAt": "2026-10-16",
             "availability": "unknown"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3089580",
+            "platform": "OTOTOY",
+            "label": "日本數位單曲｜贄-nie-",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watashi-wo-tabetai-hitodenashi-op-1-song-digital"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-op-1",
+        "usageLabel": "全 13 話常規片頭；分話索引列第 1 至 13 話片頭使用。",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "影片形式與發行版本已分列；日本原播剪輯和商業版本的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
           }
         ]
       },
@@ -3035,17 +3187,17 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://wata-tabe.com/music/ost/",
-            "label": "動畫官網：OST、角色版與收錄",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://wata-tabe.com/movie/",
-            "label": "動畫官網：明列full size的角色版MV及特殊ED影片",
+            "label": "動畫官網 MOVIE｜授權影片、使用話數與形式",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://lnk.to/watatabe_hinako",
@@ -3053,6 +3205,118 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "multi",
             "verifiedAt": "2026-10-16"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/story/ed/",
+            "label": "動畫官網｜常規〈リリィ〉與比名子署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/story/ed-ayame/",
+            "label": "動畫官網｜第 8 話特殊片尾畫面及比名子版音樂署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/news/539/",
+            "label": "製作方上映會紀錄｜比名子、汐莉合唱版用於活動片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://anitubu.com/archives/post-95033.html",
+            "label": "同期日本原播觀察｜第 13 話保留〈リリィ〉",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCSP0000006824",
+            "label": "Pony Canyon｜PCSP.06824 數位發行與名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3089585",
+            "label": "OTOTOY 日本｜PCSP.06824 的曲目與版本",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7fNDrLOl_nI",
+            "label": "株式会社インフィニット 官方影片｜リリィ｜比名子原版無字幕片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=NUH5CN0G0Lg",
+            "label": "ぽにきゃん-Anime PONY CANYON 官方影片｜リリィ｜比名子原版全長 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=n0kcyUKIkSg",
+            "label": "株式会社インフィニット 官方影片｜リリィ｜第 8 話後悔の傷口特殊片尾映像",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=b4ypHVf8Rs4",
+            "label": "ぽにきゃん-Anime PONY CANYON 官方影片｜リリィ［Special ver.］｜上映會合唱版片尾映像",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "credits": [
@@ -3071,6 +3335,34 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           {
             "name": "佐藤厚仁",
             "role": "arrangement"
+          },
+          {
+            "name": "山本淳也（Drums）",
+            "role": "other"
+          },
+          {
+            "name": "雨宮麻未子（Violin）",
+            "role": "other"
+          },
+          {
+            "name": "佐藤厚仁（Guitar / Bass / All Other Instruments）",
+            "role": "other"
+          },
+          {
+            "name": "北澤ゆうほ（Vocal Direction）",
+            "role": "other"
+          },
+          {
+            "name": "佐藤厚仁（Vocal Direction）",
+            "role": "other"
+          },
+          {
+            "name": "青木礼門（Recording / Mixing）",
+            "role": "other"
+          },
+          {
+            "name": "多田雄太（Mastering）",
+            "role": "other"
           }
         ],
         "evidence": [
@@ -3086,18 +3378,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "watashi-wo-tabetai-hitodenashi-ed-1-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/music/ending/",
-              "https://youranimes.tw/bangumi/202510"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-ed-1"
           },
           {
             "target": "credits",
@@ -3286,6 +3566,184 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "https://mora.jp/package/43000004/PCSP-06824_F/"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/story/ed/",
+              "https://wata-tabe.com/story/ed-ayame/",
+              "https://wata-tabe.com/news/539/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time",
+              "https://anitubu.com/archives/post-95033.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-ed-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ed/",
+              "https://wata-tabe.com/story/ed-ayame/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006824",
+              "https://ototoy.jp/_/default/p/3089585"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-lily-hinako-tv"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006824",
+              "https://ototoy.jp/_/default/p/3089585"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-lily-hinako-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006824",
+              "https://ototoy.jp/_/default/p/3089585"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-lily-hinako-digital"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3089585"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3089585"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=7fNDrLOl_nI",
+              "https://wata-tabe.com/story/ed/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "7fNDrLOl_nI"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=NUH5CN0G0Lg",
+              "https://wata-tabe.com/movie/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "NUH5CN0G0Lg"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=n0kcyUKIkSg",
+              "https://wata-tabe.com/story/ed-ayame/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "n0kcyUKIkSg"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=b4ypHVf8Rs4",
+              "https://wata-tabe.com/news/539/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "b4ypHVf8Rs4"
           }
         ],
         "releaseDate": "2025-10-03",
@@ -3369,6 +3827,24 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
                 "role": "vocals"
               }
             ]
+          },
+          {
+            "id": "watatabe-lily-hinako-tv",
+            "title": "リリィ (TV size)",
+            "kind": "character",
+            "format": "tv",
+            "credits": [
+              {
+                "name": "八百歳比名子（CV:上田麗奈）",
+                "role": "vocals"
+              }
+            ]
+          },
+          {
+            "id": "watatabe-lily-hinako-instrumental",
+            "title": "リリィ (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
           }
         ],
         "releases": [
@@ -3381,15 +3857,21 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "リリィ",
-                "recordingId": "watatabe-lily-hinako-full"
+                "recordingId": "watatabe-lily-hinako-full",
+                "disc": 1,
+                "position": 1
               },
               {
                 "title": "リリィ［Another ver.］",
-                "recordingId": "watatabe-lily-shiori-full"
+                "recordingId": "watatabe-lily-shiori-full",
+                "disc": 2,
+                "position": 1
               },
               {
                 "title": "リリィ［Special ver.］",
-                "recordingId": "watatabe-lily-special"
+                "recordingId": "watatabe-lily-special",
+                "disc": 2,
+                "position": 22
               }
             ],
             "date": {
@@ -3409,13 +3891,57 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "リリィ",
-                "recordingId": "watatabe-lily-hinako-full"
+                "recordingId": "watatabe-lily-hinako-full",
+                "position": 1
+              },
+              {
+                "title": "リリィ (TV size)",
+                "position": 2,
+                "recordingId": "watatabe-lily-hinako-tv"
+              },
+              {
+                "title": "リリィ (Instrumental)",
+                "position": 3,
+                "recordingId": "watatabe-lily-hinako-instrumental"
               }
             ],
             "date": {
               "value": "2025-10-03",
               "precision": "day"
-            }
+            },
+            "catalogNumber": "PCSP.06824",
+            "label": "ポニーキャニオン",
+            "edition": "數位單曲"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "リリィ",
+                "disc": 1,
+                "position": 1
+              },
+              {
+                "title": "リリィ［Another ver.］",
+                "disc": 2,
+                "position": 1
+              },
+              {
+                "title": "リリィ［Special ver.］",
+                "disc": 2,
+                "position": 22
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
           }
         ],
         "links": [
@@ -3492,6 +4018,43 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "region": "JP",
             "verifiedAt": "2026-10-16",
             "availability": "unknown"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3089585",
+            "platform": "OTOTOY",
+            "label": "日本數位單曲｜リリィ",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-lily-hinako-digital"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-ed-1",
+        "usageLabel": "第 1 至 3、5 至 10、12 至 13 話片尾。第 8 話採〈後悔の傷口 —episode Ayame—〉畫面，仍由八百歳比名子演唱〈リリィ〉。",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "第 8 話畫面獨立；上映會合唱版另收原聲帶，活動使用由製作方說明。日本原播剪輯和發行 TV size 的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
           }
         ]
       },
@@ -3519,10 +4082,10 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://wata-tabe.com/music/ost/",
-            "label": "動畫官網：OST與第4話ED收錄",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://wata-tabe.com/movie/",
@@ -3544,6 +4107,76 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "multi",
             "verifiedAt": "2026-10-16"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/story/ed2/",
+            "label": "動畫官網｜第 4 話美胡角色歌片尾映像與作家",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCSP0000006907",
+            "label": "Pony Canyon｜PCSP.06907 數位發行與名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3135024",
+            "label": "OTOTOY 日本｜PCSP.06907 的曲目與版本",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=DZRKVZy2P8A",
+            "label": "株式会社インフィニット 官方影片｜太陽、なってあげよっか？♡｜第 4 話無字幕片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "credits": [
@@ -3581,18 +4214,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "watashi-wo-tabetai-hitodenashi-ed-2-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/music/ending2/",
-              "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-ed-2"
           },
           {
             "target": "credits",
@@ -3756,9 +4377,135 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "https://mora.jp/package/43000004/PCSP-06907_F/"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/story/ed2/",
+              "https://wata-tabe.com/music/ost/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-ed-2"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006907",
+              "https://ototoy.jp/_/default/p/3135024"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-taiyou-miko-tv"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006907",
+              "https://ototoy.jp/_/default/p/3135024"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-taiyou-miko-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006907",
+              "https://ototoy.jp/_/default/p/3135024"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-taiyou-miko-digital"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3135024"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3135024"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=DZRKVZy2P8A",
+              "https://wata-tabe.com/story/ed2/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "DZRKVZy2P8A"
           }
         ],
-        "usageLabel": "第4話 ED",
+        "usageLabel": "第 4 話特別片尾，社 美胡（CV：ファイルーズあい）演唱。",
         "releaseDate": "2025-10-24",
         "recordings": [
           {
@@ -3772,6 +4519,24 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
                 "role": "vocals"
               }
             ]
+          },
+          {
+            "id": "watatabe-taiyou-miko-tv",
+            "title": "太陽、なってあげよっか?♡ (TV size)",
+            "kind": "character",
+            "format": "tv",
+            "credits": [
+              {
+                "name": "社 美胡（CV:ファイルーズあい）",
+                "role": "vocals"
+              }
+            ]
+          },
+          {
+            "id": "watatabe-taiyou-miko-instrumental",
+            "title": "太陽、なってあげよっか?♡ (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
           }
         ],
         "releases": [
@@ -3784,7 +4549,9 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "太陽、なってあげよっか？♡",
-                "recordingId": "watatabe-taiyou-miko-full"
+                "recordingId": "watatabe-taiyou-miko-full",
+                "disc": 1,
+                "position": 24
               }
             ],
             "date": {
@@ -3804,13 +4571,47 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "太陽、なってあげよっか？♡",
-                "recordingId": "watatabe-taiyou-miko-full"
+                "recordingId": "watatabe-taiyou-miko-full",
+                "position": 1
+              },
+              {
+                "title": "太陽、なってあげよっか?♡ (TV size)",
+                "position": 2,
+                "recordingId": "watatabe-taiyou-miko-tv"
+              },
+              {
+                "title": "太陽、なってあげよっか?♡ (Instrumental)",
+                "position": 3,
+                "recordingId": "watatabe-taiyou-miko-instrumental"
               }
             ],
             "date": {
               "value": "2025-10-24",
               "precision": "day"
-            }
+            },
+            "catalogNumber": "PCSP.06907",
+            "label": "ポニーキャニオン",
+            "edition": "數位單曲"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "太陽、なってあげよっか？♡",
+                "disc": 1,
+                "position": 24
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
           }
         ],
         "links": [
@@ -3877,6 +4678,42 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "region": "JP",
             "verifiedAt": "2026-10-16",
             "availability": "unknown"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3135024",
+            "platform": "OTOTOY",
+            "label": "日本數位單曲｜太陽、なってあげよっか？♡",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-taiyou-miko-digital"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-ed-2",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "影片形式與發行版本已分列；日本原播剪輯和商業版本的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
           }
         ]
       },
@@ -3904,24 +4741,24 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://wata-tabe.com/music/ost/",
-            "label": "動畫官網：OST、角色版與收錄",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://wata-tabe.com/movie/",
-            "label": "動畫官網：明列full size的角色版MV及特殊ED影片",
+            "label": "動畫官網 MOVIE｜授權影片、使用話數與形式",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://wata-tabe.com/story/ed3/",
-            "label": "動畫官網：汐莉版ED個別演奏及錄音團隊",
+            "label": "動畫官網｜第 11 話汐莉版片尾映像與作家",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://lnk.to/watatabe_shiori",
@@ -3929,6 +4766,76 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "multi",
             "verifiedAt": "2026-10-16"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCSP0000006957",
+            "label": "Pony Canyon｜PCSP.06957 數位發行與名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3277540",
+            "label": "OTOTOY 日本｜PCSP.06957 的曲目與版本",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=6zZI6mzSNTo",
+            "label": "株式会社インフィニット 官方影片｜リリィ［Another ver.］｜第 11 話無字幕片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=aSQ7y43uOYA",
+            "label": "ぽにきゃん-Anime PONY CANYON 官方影片｜リリィ［Another ver.］｜汐莉全長 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "credits": [
@@ -3990,18 +4897,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "watashi-wo-tabetai-hitodenashi-ed-1-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/music/ending3/",
-              "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-ed-3"
           },
           {
             "target": "credits",
@@ -4188,9 +5083,148 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "https://mora.jp/package/43000004/PCSP-06957_F/"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/story/ed3/",
+              "https://wata-tabe.com/music/ost/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-ed-3"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006957",
+              "https://ototoy.jp/_/default/p/3277540"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-lily-shiori-tv"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006957",
+              "https://ototoy.jp/_/default/p/3277540"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-lily-shiori-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.ponycanyon.co.jp/music/PCSP0000006957",
+              "https://ototoy.jp/_/default/p/3277540"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-lily-shiori-digital"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3277540"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3277540"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=6zZI6mzSNTo",
+              "https://wata-tabe.com/story/ed3/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "6zZI6mzSNTo"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=aSQ7y43uOYA",
+              "https://wata-tabe.com/movie/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "aSQ7y43uOYA"
           }
         ],
-        "usageLabel": "第11話 ED",
+        "usageLabel": "第 11 話特別片尾，近江汐莉（CV：石川由依）演唱另一版本。",
         "releaseDate": "2025-12-12",
         "recordings": [
           {
@@ -4272,6 +5306,24 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
                 "role": "vocals"
               }
             ]
+          },
+          {
+            "id": "watatabe-lily-shiori-tv",
+            "title": "リリィ (Another ver. / TV size)",
+            "kind": "character",
+            "format": "tv",
+            "credits": [
+              {
+                "name": "近江汐莉（CV:石川由依）",
+                "role": "vocals"
+              }
+            ]
+          },
+          {
+            "id": "watatabe-lily-shiori-instrumental",
+            "title": "リリィ (Another ver. / Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
           }
         ],
         "releases": [
@@ -4284,15 +5336,21 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "リリィ",
-                "recordingId": "watatabe-lily-hinako-full"
+                "recordingId": "watatabe-lily-hinako-full",
+                "disc": 1,
+                "position": 1
               },
               {
                 "title": "リリィ［Another ver.］",
-                "recordingId": "watatabe-lily-shiori-full"
+                "recordingId": "watatabe-lily-shiori-full",
+                "disc": 2,
+                "position": 1
               },
               {
                 "title": "リリィ［Special ver.］",
-                "recordingId": "watatabe-lily-special"
+                "recordingId": "watatabe-lily-special",
+                "disc": 2,
+                "position": 22
               }
             ],
             "date": {
@@ -4312,13 +5370,57 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "リリィ［Another ver.］",
-                "recordingId": "watatabe-lily-shiori-full"
+                "recordingId": "watatabe-lily-shiori-full",
+                "position": 1
+              },
+              {
+                "title": "リリィ (Another ver. / TV size)",
+                "position": 2,
+                "recordingId": "watatabe-lily-shiori-tv"
+              },
+              {
+                "title": "リリィ (Another ver. / Instrumental)",
+                "position": 3,
+                "recordingId": "watatabe-lily-shiori-instrumental"
               }
             ],
             "date": {
               "value": "2025-12-12",
               "precision": "day"
-            }
+            },
+            "catalogNumber": "PCSP.06957",
+            "label": "ポニーキャニオン",
+            "edition": "數位單曲"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "リリィ",
+                "disc": 1,
+                "position": 1
+              },
+              {
+                "title": "リリィ［Another ver.］",
+                "disc": 2,
+                "position": 1
+              },
+              {
+                "title": "リリィ［Special ver.］",
+                "disc": 2,
+                "position": 22
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
           }
         ],
         "links": [
@@ -4385,6 +5487,42 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "region": "JP",
             "verifiedAt": "2026-10-16",
             "availability": "unknown"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3277540",
+            "platform": "OTOTOY",
+            "label": "日本數位單曲｜リリィ［Another ver.］",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-lily-shiori-digital"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-ed-3",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "影片形式與發行版本已分列；日本原播剪輯和商業版本的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
           }
         ]
       },
@@ -4394,7 +5532,7 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "titleJa": "灯る",
         "artistDisplayName": "Yuqi from UQiYO",
         "songId": "watashi-wo-tabetai-hitodenashi-in-1-song",
-        "usageLabel": "第5・13話 挿入歌",
+        "usageLabel": "第 5、6、13 話插曲，三話官網均列 Yuqi from UQiYO 名義。",
         "sourceMode": "explicit",
         "credits": [
           {
@@ -4417,10 +5555,10 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "sources": [
           {
             "url": "https://wata-tabe.com/story/ep05/",
-            "label": "動畫官網：插曲與創作名單",
-            "language": "ja",
+            "label": "動畫官網第 5 話｜逐話插曲與音樂署名",
             "role": "first_party",
-            "verifiedAt": "2026-10-16"
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97",
@@ -4438,10 +5576,94 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://wata-tabe.com/movie/",
-            "label": "官方歌曲影片／製作方資料",
+            "label": "動畫官網 MOVIE｜授權影片、使用話數與形式",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.ponycanyon.co.jp/2025/11/116403",
+            "label": "Pony Canyon｜Yuqi 自述插曲製作角色與個人歌唱",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://uqiyo.com/biography/",
+            "label": "UQiYO 官方履歷｜Yuqi 與音樂企劃",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/story/ep06/",
+            "label": "動畫官網第 6 話｜逐話插曲與音樂署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/story/ep13/",
+            "label": "動畫官網第 13 話｜逐話插曲與音樂署名",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/music/ost/",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=XwP4_Di0ZnU",
+            "label": "Stem Music Inc. 官方影片｜灯る｜第 5 話官方插曲 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "evidence": [
@@ -4457,18 +5679,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "watashi-wo-tabetai-hitodenashi-in-1-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/story/ep05/",
-              "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-in-1"
           },
           {
             "target": "credits",
@@ -4504,6 +5714,106 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "https://www.youtube.com/watch?v=XwP4_Di0ZnU"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep05/",
+              "https://news.ponycanyon.co.jp/2025/11/116403",
+              "https://uqiyo.com/biography/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-1-song"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep05/",
+              "https://news.ponycanyon.co.jp/2025/11/116403"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/movie/",
+              "https://wata-tabe.com/story/ep05/",
+              "https://wata-tabe.com/story/ep06/",
+              "https://wata-tabe.com/story/ep13/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-1"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=XwP4_Di0ZnU",
+              "https://wata-tabe.com/movie/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "XwP4_Di0ZnU"
           }
         ],
         "recordings": [
@@ -4524,6 +5834,76 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-10-16",
             "availability": "unknown",
             "recordingId": "watashi-wo-tabetai-hitodenashi-in-1-song-original"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-in-1",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "releases": [
+          {
+            "id": "watatabe-pccg-02473",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "灯る",
+                "disc": 2,
+                "position": 6,
+                "recordingId": "watashi-wo-tabetai-hitodenashi-in-1-song-original"
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "2CD",
+            "catalogNumber": "PCCG-02473",
+            "label": "ポニーキャニオン"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "灯る",
+                "disc": 2,
+                "position": 6
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "正片剪輯與原聲帶發行母帶的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
           }
         ]
       },
@@ -4533,7 +5913,7 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "titleJa": "通り雨のように",
         "artistDisplayName": "Yuqi from UQiYO",
         "songId": "watashi-wo-tabetai-hitodenashi-in-2-song",
-        "usageLabel": "第7・12話 挿入歌",
+        "usageLabel": "第 7、12 話插曲。",
         "sourceMode": "explicit",
         "credits": [
           {
@@ -4556,10 +5936,10 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "sources": [
           {
             "url": "https://wata-tabe.com/story/ep07/",
-            "label": "動畫官網：插曲與創作名單",
-            "language": "ja",
+            "label": "動畫官網第 7 話｜逐話插曲與音樂署名",
             "role": "first_party",
-            "verifiedAt": "2026-10-16"
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97",
@@ -4570,17 +5950,87 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://wata-tabe.com/story/ep12/",
-            "label": "第12話公開credits",
-            "language": "ja",
+            "label": "動畫官網第 12 話｜逐話插曲與音樂署名",
             "role": "first_party",
-            "verifiedAt": "2026-10-16"
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://wata-tabe.com/movie/",
-            "label": "官方歌曲影片／製作方資料",
+            "label": "動畫官網 MOVIE｜授權影片、使用話數與形式",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.ponycanyon.co.jp/2025/11/116403",
+            "label": "Pony Canyon｜Yuqi 自述插曲製作角色與個人歌唱",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://uqiyo.com/biography/",
+            "label": "UQiYO 官方履歷｜Yuqi 與音樂企劃",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/music/ost/",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=2_UuztBtx44",
+            "label": "Stem Music Inc. 官方影片｜通り雨のように｜第 7 話官方插曲 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "evidence": [
@@ -4596,18 +6046,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "watashi-wo-tabetai-hitodenashi-in-2-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/story/ep07/",
-              "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-in-2"
           },
           {
             "target": "credits",
@@ -4643,6 +6081,105 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "https://www.youtube.com/watch?v=2_UuztBtx44"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep07/",
+              "https://news.ponycanyon.co.jp/2025/11/116403",
+              "https://uqiyo.com/biography/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-2-song"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep07/",
+              "https://news.ponycanyon.co.jp/2025/11/116403"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/movie/",
+              "https://wata-tabe.com/story/ep07/",
+              "https://wata-tabe.com/story/ep12/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-2"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=2_UuztBtx44",
+              "https://wata-tabe.com/movie/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "2_UuztBtx44"
           }
         ],
         "recordings": [
@@ -4663,6 +6200,76 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-10-16",
             "availability": "unknown",
             "recordingId": "watashi-wo-tabetai-hitodenashi-in-2-song-original"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-in-2",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "releases": [
+          {
+            "id": "watatabe-pccg-02473",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "通り雨のように",
+                "disc": 2,
+                "position": 12,
+                "recordingId": "watashi-wo-tabetai-hitodenashi-in-2-song-original"
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "2CD",
+            "catalogNumber": "PCCG-02473",
+            "label": "ポニーキャニオン"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "通り雨のように",
+                "disc": 2,
+                "position": 12
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "正片剪輯與原聲帶發行母帶的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
           }
         ]
       },
@@ -4672,7 +6279,7 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "titleJa": "泡",
         "artistDisplayName": "Yuqi from UQiYO",
         "songId": "watashi-wo-tabetai-hitodenashi-in-3-song",
-        "usageLabel": "第11・12話 挿入歌",
+        "usageLabel": "第 11、12 話插曲，兩話官網均列作詞與演唱者。",
         "sourceMode": "explicit",
         "credits": [
           {
@@ -4695,10 +6302,10 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "sources": [
           {
             "url": "https://wata-tabe.com/story/ep11/",
-            "label": "動畫官網：插曲與創作名單",
-            "language": "ja",
+            "label": "動畫官網第 11 話｜逐話插曲與音樂署名",
             "role": "first_party",
-            "verifiedAt": "2026-10-16"
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97",
@@ -4709,10 +6316,73 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://wata-tabe.com/story/ep12/",
-            "label": "第12話公開credits",
-            "language": "ja",
+            "label": "動畫官網第 12 話｜逐話插曲與音樂署名",
             "role": "first_party",
-            "verifiedAt": "2026-10-16"
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.ponycanyon.co.jp/2025/11/116403",
+            "label": "Pony Canyon｜Yuqi 自述插曲製作角色與個人歌唱",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://uqiyo.com/biography/",
+            "label": "UQiYO 官方履歷｜Yuqi 與音樂企劃",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/music/ost/",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "evidence": [
@@ -4730,18 +6400,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "targetId": "watashi-wo-tabetai-hitodenashi-in-3-song"
           },
           {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/story/ep11/",
-              "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-in-3"
-          },
-          {
             "target": "credits",
             "fields": [
               "credits"
@@ -4750,9 +6408,188 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
               "https://wata-tabe.com/story/ep11/"
             ],
             "verifiedAt": "2026-10-16"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep11/",
+              "https://news.ponycanyon.co.jp/2025/11/116403",
+              "https://uqiyo.com/biography/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-3-song"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep11/",
+              "https://news.ponycanyon.co.jp/2025/11/116403"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/story/ep11/",
+              "https://wata-tabe.com/story/ep12/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-3"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep11/",
+              "https://wata-tabe.com/story/ep12/",
+              "https://wata-tabe.com/music/ost/",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-3-song-original"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
           }
         ],
-        "links": []
+        "links": [
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-in-3",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "recordings": [
+          {
+            "id": "watashi-wo-tabetai-hitodenashi-in-3-song-original",
+            "title": "泡",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "watatabe-pccg-02473",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "泡",
+                "disc": 2,
+                "position": 18,
+                "recordingId": "watashi-wo-tabetai-hitodenashi-in-3-song-original"
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "2CD",
+            "catalogNumber": "PCCG-02473",
+            "label": "ポニーキャニオン"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "泡",
+                "disc": 2,
+                "position": 18
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "正片剪輯與原聲帶發行母帶的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+          }
+        ]
       },
       {
         "type": "IN",
@@ -4760,7 +6597,7 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "titleJa": "愛し子",
         "artistDisplayName": "Yuqi from UQiYO",
         "songId": "watashi-wo-tabetai-hitodenashi-in-4-song",
-        "usageLabel": "第12話 挿入歌",
+        "usageLabel": "第 12 話插曲。",
         "sourceMode": "explicit",
         "credits": [
           {
@@ -4783,10 +6620,10 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
         "sources": [
           {
             "url": "https://wata-tabe.com/story/ep12/",
-            "label": "動畫官網：插曲與創作名單",
-            "language": "ja",
+            "label": "動畫官網第 12 話｜逐話插曲與音樂署名",
             "role": "first_party",
-            "verifiedAt": "2026-10-16"
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           },
           {
             "url": "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97",
@@ -4797,10 +6634,80 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
           },
           {
             "url": "https://wata-tabe.com/movie/",
-            "label": "官方歌曲影片／製作方資料",
+            "label": "動畫官網 MOVIE｜授權影片、使用話數與形式",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-10-16"
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.ponycanyon.co.jp/2025/11/116403",
+            "label": "Pony Canyon｜Yuqi 自述插曲製作角色與個人歌唱",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://uqiyo.com/biography/",
+            "label": "UQiYO 官方履歷｜Yuqi 與音樂企劃",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+            "label": "まうまう｜分話片頭、片尾與插曲交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7561/time",
+            "label": "しょぼいカレンダー｜首末話原播與逐話用曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/music/ost/",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=OaV6g25SmS4",
+            "label": "Stem Music Inc. 官方影片｜愛し子｜第 12 話官方插曲 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "evidence": [
@@ -4816,18 +6723,6 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "watashi-wo-tabetai-hitodenashi-in-4-song"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://wata-tabe.com/story/ep12/",
-              "https://www.anisil.com/animes/6417-%E7%A7%81%E3%82%92%E5%96%B0%E3%81%B9%E3%81%9F%E3%81%84%E3%80%81%E3%81%B2%E3%81%A8%E3%81%A7%E3%81%AA%E3%81%97"
-            ],
-            "verifiedAt": "2026-10-16",
-            "targetId": "watashi-wo-tabetai-hitodenashi-in-4"
           },
           {
             "target": "credits",
@@ -4863,6 +6758,104 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-10-16",
             "targetId": "https://www.youtube.com/watch?v=OaV6g25SmS4"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep12/",
+              "https://news.ponycanyon.co.jp/2025/11/116403",
+              "https://uqiyo.com/biography/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-4-song"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/story/ep12/",
+              "https://news.ponycanyon.co.jp/2025/11/116403"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/movie/",
+              "https://wata-tabe.com/story/ep12/",
+              "https://www.mau2.com/anime/watasiwotabetaihitodenasi",
+              "https://cal.syoboi.jp/tid/7561/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-4"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=OaV6g25SmS4",
+              "https://wata-tabe.com/movie/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "OaV6g25SmS4"
           }
         ],
         "recordings": [
@@ -4883,6 +6876,330 @@ export const curated2025FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-10-16",
             "availability": "unknown",
             "recordingId": "watashi-wo-tabetai-hitodenashi-in-4-song-original"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          }
+        ],
+        "id": "watashi-wo-tabetai-hitodenashi-in-4",
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "releases": [
+          {
+            "id": "watatabe-pccg-02473",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "愛し子",
+                "disc": 2,
+                "position": 21,
+                "recordingId": "watashi-wo-tabetai-hitodenashi-in-4-song-original"
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "2CD",
+            "catalogNumber": "PCCG-02473",
+            "label": "ポニーキャニオン"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "愛し子",
+                "disc": 2,
+                "position": 21
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "正片剪輯與原聲帶發行母帶的對應、香港可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+          }
+        ]
+      },
+      {
+        "id": "watashi-wo-tabetai-hitodenashi-in-5",
+        "type": "IN",
+        "sequence": 5,
+        "titleJa": "波の唄",
+        "songId": "watashi-wo-tabetai-hitodenashi-in-5-song",
+        "artistDisplayName": "井内啓二（作曲・編曲）",
+        "credits": [
+          {
+            "name": "井内啓二",
+            "role": "composition"
+          },
+          {
+            "name": "井内啓二",
+            "role": "arrangement"
+          }
+        ],
+        "seasonIds": [
+          "2025-fall"
+        ],
+        "usageLabel": "第 1 話開頭插曲。井内啓二作曲及編曲；原播的演出名義與人聲與否待核。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://wata-tabe.com/onair/",
+            "label": "動畫官網｜AT-X 原播 22:30、TOKYO MX 23:30",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/movie/",
+            "label": "動畫官網 MOVIE｜授權影片、使用話數與形式",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.ponycanyon.co.jp/2025/11/116617",
+            "label": "Pony Canyon｜井内啓二親述〈波の唄〉用於第 1 話開頭",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=rbK_vlK7RqM",
+            "label": "Stem Music Inc. 官方影片｜波の唄｜第 1 話官方插曲 MV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.yodobashi.com/product/100000009004170877/",
+            "label": "Yodobashi｜〈波の唄〉碟1曲2及作編曲署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://wata-tabe.com/music/ost/",
+            "label": "動畫官網｜PCCG-02473、日版發行及三種〈リリィ〉演出名義",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.ponycanyon.co.jp/music/PCCG000002473",
+            "label": "Pony Canyon｜PCCG-02473 日本 CD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4524135270672.html",
+            "label": "Joshin｜PCCG-02473 雙碟曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "label": "OTOTOY 日本｜原聲帶下載發行與雙碟曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=rbK_vlK7RqM",
+              "https://www.yodobashi.com/product/100000009004170877/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-5-song"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=rbK_vlK7RqM",
+              "https://www.yodobashi.com/product/100000009004170877/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/onair/",
+              "https://wata-tabe.com/movie/",
+              "https://news.ponycanyon.co.jp/2025/11/116617",
+              "https://www.youtube.com/watch?v=rbK_vlK7RqM",
+              "https://www.yodobashi.com/product/100000009004170877/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-wo-tabetai-hitodenashi-in-5"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://wata-tabe.com/music/ost/",
+              "https://www.ponycanyon.co.jp/music/PCCG000002473",
+              "https://joshinweb.jp/dp/4524135270672.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-pccg-02473"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watatabe-ototoy-3320251"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/3320251"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://ototoy.jp/_/default/p/3320251"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=rbK_vlK7RqM",
+              "https://wata-tabe.com/movie/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "rbK_vlK7RqM"
+          }
+        ],
+        "releases": [
+          {
+            "id": "watatabe-pccg-02473",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "波の唄",
+                "disc": 1,
+                "position": 2
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "2CD",
+            "catalogNumber": "PCCG-02473",
+            "label": "ポニーキャニオン"
+          },
+          {
+            "id": "watatabe-ototoy-3320251",
+            "title": "TVアニメ「私を喰べたい、ひとでなし」オリジナル・サウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "井内啓二",
+            "region": "JP",
+            "tracks": [
+              {
+                "title": "波の唄",
+                "disc": 1,
+                "position": 2
+              }
+            ],
+            "date": {
+              "value": "2025-12-24",
+              "precision": "day"
+            },
+            "edition": "OTOTOY 日本數位版（16 bit／44.1 kHz）",
+            "label": "ポニーキャニオン"
+          }
+        ],
+        "links": [
+          {
+            "url": "https://ototoy.jp/_/default/p/3320251",
+            "platform": "OTOTOY",
+            "label": "日本數位原聲帶｜OTOTOY",
+            "linkType": "direct_album",
+            "verifiedAt": "2026-12-27",
+            "region": "JP",
+            "availability": "unknown",
+            "releaseId": "watatabe-ototoy-3320251"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "basic_evidence",
+              "lyrics",
+              "recordings",
+              "platform_availability"
+            ],
+            "note": "第一方與零售曲表列作曲與編曲；沒有可核演唱或人聲署名。PCCG-02473 第 1 碟第 2 軌可核，原播和發行剪輯的關係待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
           }
         ]
       }

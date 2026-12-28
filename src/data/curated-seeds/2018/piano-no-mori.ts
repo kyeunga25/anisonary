@@ -105,7 +105,7 @@ export const pianoNoMoriSpring2018: CuratedAnimeSeed = {
           "name": "富貴晴美"
         }
       ],
-      "lastVerifiedAt": "2026-12-03",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -212,6 +212,27 @@ export const pianoNoMoriSpring2018: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-03"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1477807034",
+          "label": "Apple Music 日本｜FAVORITE COLLECTION AND MORE 第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1477807033",
+          "label": "Apple Music 日本｜FAVORITE COLLECTION AND MORE 版別及發行",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://columbia.jp/prod-info/COCQ-85468-9/",
+          "label": "日本哥倫比亞｜FAVORITE COLLECTION AND MORE 第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -465,6 +486,49 @@ export const pianoNoMoriSpring2018: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-03",
           "targetId": "https://music.apple.com/jp/song/1455814613"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/1477807034",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1477807034"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "apple-jp-1477807033",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1477807033",
+            "https://music.apple.com/jp/song/1477807034",
+            "https://columbia.jp/prod-info/COCQ-85468-9/"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "targetId": "cocq-85468-9",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://columbia.jp/prod-info/COCQ-85468-9/"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -511,6 +575,16 @@ export const pianoNoMoriSpring2018: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-03",
           "recordingId": "piano-no-mori-2-op-1-song-tv",
           "releaseId": "apple-jp-1455814610"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1477807034",
+          "label": "日本｜FAVORITE COLLECTION AND MORE 第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "releaseId": "apple-jp-1477807033",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "recordings": [
@@ -712,6 +786,45 @@ export const pianoNoMoriSpring2018: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        },
+        {
+          "id": "apple-jp-1477807033",
+          "title": "TVアニメ「ピアノの森」 FAVORITE COLLECTION AND MORE",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-08-28",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "海ヘ (TVアニメ『ピアノの森』 オープニングテーマ)",
+              "position": 1,
+              "disc": 1
+            }
+          ]
+        },
+        {
+          "id": "cocq-85468-9",
+          "title": "FAVORITE COLLECTION AND MORE",
+          "artistDisplayName": "Various Artists",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2019-08-28",
+            "precision": "day"
+          },
+          "edition": "日本CD版",
+          "tracks": [
+            {
+              "title": "海ヘ (TVアニメ『ピアノの森』 オープニングテーマ)",
+              "position": 1,
+              "disc": 1
+            }
+          ],
+          "catalogNumber": "COCQ-85468-9"
         }
       ],
       "followUp": [

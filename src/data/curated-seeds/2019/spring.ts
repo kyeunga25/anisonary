@@ -90735,6 +90735,20 @@ export const curated2019SpringSeeds: CuratedCatalogAnimeSeed[] = [
             "language": "ja",
             "role": "first_party",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1810156159&country=tw&entity=song&limit=200",
+            "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://itunes.apple.com/lookup?id=1811560162&country=tw&entity=song&limit=200",
+            "label": "Apple Music 台灣｜發行品、曲序及曲目地區",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-11-20"
           }
         ],
         "credits": [
@@ -90891,6 +90905,46 @@ export const curated2019SpringSeeds: CuratedCatalogAnimeSeed[] = [
               }
             ],
             "catalogNumber": "PCCG-90174"
+          },
+          {
+            "id": "apple-tw-1810156159",
+            "title": "毎日くらいまっくす☆/そして、群青にとけていく - EP",
+            "artistDisplayName": "ミルキィホームズ",
+            "type": "ep",
+            "region": "TW",
+            "date": {
+              "value": "2018-10-17",
+              "precision": "day"
+            },
+            "edition": "台灣數位版",
+            "tracks": [
+              {
+                "title": "毎日くらいまっくす☆",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "cardfight-vanguard-zoku-koukousei-hen-ed-2-song-vocal"
+              }
+            ]
+          },
+          {
+            "id": "apple-tw-1811560162",
+            "title": "ミルキィパレード!!!!",
+            "artistDisplayName": "ミルキィホームズ",
+            "type": "album",
+            "region": "TW",
+            "date": {
+              "value": "2019-01-16",
+              "precision": "day"
+            },
+            "edition": "台灣數位版",
+            "tracks": [
+              {
+                "title": "毎日くらいまっくす☆",
+                "position": 14,
+                "disc": 1,
+                "recordingId": "cardfight-vanguard-zoku-koukousei-hen-ed-2-song-vocal"
+              }
+            ]
           }
         ],
         "links": [
@@ -90947,6 +91001,28 @@ export const curated2019SpringSeeds: CuratedCatalogAnimeSeed[] = [
             "recordingId": "cardfight-vanguard-zoku-koukousei-hen-ed-2-song-vocal",
             "releaseId": "apple-jp-1811560162",
             "availability": "available",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1810156370",
+            "label": "台灣｜毎日くらいまっくす☆",
+            "region": "TW",
+            "linkType": "direct_track",
+            "recordingId": "cardfight-vanguard-zoku-koukousei-hen-ed-2-song-vocal",
+            "releaseId": "apple-tw-1810156159",
+            "availability": "unknown",
+            "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1811560920",
+            "label": "台灣｜毎日くらいまっくす☆",
+            "region": "TW",
+            "linkType": "direct_track",
+            "recordingId": "cardfight-vanguard-zoku-koukousei-hen-ed-2-song-vocal",
+            "releaseId": "apple-tw-1811560162",
+            "availability": "unknown",
             "verifiedAt": "2026-11-20"
           }
         ],
@@ -91153,6 +91229,58 @@ export const curated2019SpringSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "pccg-90174"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1810156159&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-tw-1810156159"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1811560162&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "apple-tw-1811560162"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1810156159&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/tw/song/1810156370"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://itunes.apple.com/lookup?id=1811560162&country=tw&entity=song&limit=200"
+            ],
+            "verifiedAt": "2026-11-20",
+            "targetId": "https://music.apple.com/tw/song/1811560920"
           }
         ],
         "lastVerifiedAt": "2026-11-20"

@@ -73652,7 +73652,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "name": "富貴晴美"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-27",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -73724,6 +73724,55 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1370310939",
+            "label": "Apple Music 日本｜Piano Selection Vol.V 第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1394367316",
+            "label": "Apple Music 日本｜Piano Best Collection I 第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/album/1370310932",
+            "label": "Apple Music 日本｜Piano Selection Vol.V 版別及發行",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://columbia.jp/pianonomori/pianoselection.html",
+            "label": "日本哥倫比亞｜Piano Selection Vol.V 標準與高音質配信",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/album/1394367315",
+            "label": "Apple Music 日本｜Piano Best Collection I 版別及發行",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://columbia.jp/prod-info/COCQ-85420/",
+            "label": "日本哥倫比亞｜Piano Best Collection I 發行與第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://columbia.jp/prod-info/COKM-42010/",
+            "label": "日本哥倫比亞｜Vol.V 單曲曲目與片頭編曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
           }
         ],
         "evidence": [
@@ -73937,6 +73986,109 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "piano-no-mori-2-op-1-song-tv"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1370310939",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1370310939"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "link",
+            "targetId": "https://music.apple.com/jp/song/1394367316",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1394367316"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-jp-1370310932",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/album/1370310932",
+              "https://music.apple.com/jp/song/1370310939",
+              "https://columbia.jp/pianonomori/pianoselection.html"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-jp-1394367315",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/album/1394367315",
+              "https://music.apple.com/jp/song/1394367316",
+              "https://columbia.jp/prod-info/COCQ-85420/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "release",
+            "targetId": "cocq-85420",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://columbia.jp/prod-info/COCQ-85420/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "release",
+            "targetId": "cokm-42010",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://columbia.jp/pianonomori/pianoselection.html",
+              "https://columbia.jp/prod-info/COKM-42010/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "release",
+            "targetId": "cokm-42011",
+            "fields": [
+              "title",
+              "date",
+              "edition",
+              "tracklist",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://columbia.jp/pianonomori/pianoselection.html",
+              "https://columbia.jp/prod-info/COKM-42010/"
+            ],
+            "verifiedAt": "2026-12-27"
           }
         ],
         "recordings": [
@@ -74076,6 +74228,104 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               }
             ],
             "catalogNumber": "COCX-40745-6"
+          },
+          {
+            "id": "apple-jp-1370310932",
+            "title": "TVアニメ「ピアノの森」 Piano Selection V 海ヘ (TVアニメ「ピアノの森」オープニングテーマ) - Single",
+            "artistDisplayName": "一ノ瀬 海",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2018-05-07",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "TVアニメ「ピアノの森」 Piano Selection V 海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
+                "position": 1,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1394367315",
+            "title": "TVアニメ「ピアノの森」 Piano Best Collection I",
+            "artistDisplayName": "Various Artists",
+            "type": "album",
+            "region": "JP",
+            "date": {
+              "value": "2018-06-20",
+              "precision": "day"
+            },
+            "edition": "日本串流版",
+            "tracks": [
+              {
+                "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
+                "position": 1,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "cocq-85420",
+            "title": "Piano Best Collection I",
+            "artistDisplayName": "Various Artists",
+            "type": "album",
+            "region": "JP",
+            "date": {
+              "value": "2018-06-20",
+              "precision": "day"
+            },
+            "edition": "日本CD版",
+            "tracks": [
+              {
+                "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
+                "position": 1,
+                "disc": 1
+              }
+            ],
+            "catalogNumber": "COCQ-85420"
+          },
+          {
+            "id": "cokm-42010",
+            "title": "「ピアノの森」Piano Selection Vol.V 海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
+            "artistDisplayName": "一ノ瀬 海",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2018-05-07",
+              "precision": "day"
+            },
+            "edition": "日本數碼單曲",
+            "tracks": [
+              {
+                "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
+                "position": 1,
+                "disc": 1
+              }
+            ],
+            "catalogNumber": "COKM-42010"
+          },
+          {
+            "id": "cokm-42011",
+            "title": "「ピアノの森」Piano Selection Vol.V 海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
+            "artistDisplayName": "一ノ瀬 海",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2018-05-07",
+              "precision": "day"
+            },
+            "edition": "日本96 kHz／24-bit版",
+            "tracks": [
+              {
+                "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
+                "position": 1,
+                "disc": 1
+              }
+            ],
+            "catalogNumber": "COKM-42011"
           }
         ],
         "links": [
@@ -74111,6 +74361,26 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "releaseId": "apple-jp-1455814610",
             "availability": "available",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1370310939",
+            "label": "日本｜Piano Selection Vol.V 第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "releaseId": "apple-jp-1370310932"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1394367316",
+            "label": "日本｜Piano Best Collection I 第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "releaseId": "apple-jp-1394367315"
           }
         ],
         "followUp": [

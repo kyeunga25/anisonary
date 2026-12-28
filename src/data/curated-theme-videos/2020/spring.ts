@@ -1,6 +1,29 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2020SpringThemeVideos = {
+  "109616:OP:2": [
+    {
+      "youtubeVideoId": "GF6BXTluSIU",
+      "title": "無限の住人 武闘編｜唱片官方 Art Track",
+      "channelName": "人間椅子",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "mugen-no-juunin-immortal-op-2-song-butouhen-digital-full"
+    }
+  ],
+  "109616:OP:1": [
+    {
+      "youtubeVideoId": "pOJvBzRKKuk",
+      "title": "SURVIVE OF VISION｜清春官方 MV",
+      "channelName": "清春",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    }
+  ],
   "97938:OP:4": [
     {
       "youtubeVideoId": "6VZt5anxEXE",

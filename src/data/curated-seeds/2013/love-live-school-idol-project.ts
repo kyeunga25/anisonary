@@ -6865,7 +6865,7 @@ export const anime15051: CuratedAnimeSeed = {
           "groupName": "μ's"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-27",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6944,6 +6944,20 @@ export const anime15051: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6761808945",
+          "label": "Apple Music 香港｜Complete BEST BOX Chapter.02 第 10 軌｜μ’s 九人版",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6761808945",
+          "label": "Apple Music 日本｜Complete BEST BOX Chapter.02 第 10 軌｜μ’s 九人版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "evidence": [
@@ -7131,6 +7145,30 @@ export const anime15051: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "laca-9281"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/hk/song/6761808945",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6761808945"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "targetId": "https://music.apple.com/jp/song/6761808945",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6761808945"
+          ],
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -7193,6 +7231,26 @@ export const anime15051: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
           "recordingId": "love-live-sunshine-in-1-song-nine-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6761808945",
+          "label": "香港｜Complete BEST BOX Chapter.02 第 10 軌｜μ’s 九人版",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "love-live-sunshine-in-1-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6761808945",
+          "label": "日本｜Complete BEST BOX Chapter.02 第 10 軌｜μ’s 九人版",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-27",
+          "recordingId": "love-live-sunshine-in-1-song-single"
         }
       ],
       "recordings": [

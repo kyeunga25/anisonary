@@ -23454,7 +23454,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "label": "作品方、放送方或唱片公司正式資料",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-16"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.aikatsu.net/aikatsuonparade/story/music.html",
@@ -23539,6 +23539,34 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283373",
+            "label": "Apple Music｜香港｜カレンダーガール",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283373",
+            "label": "Apple Music｜日本｜カレンダーガール",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283376",
+            "label": "Apple Music｜香港｜カレンダーガール（OFF VOCAL）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283376",
+            "label": "Apple Music｜日本｜カレンダーガール（OFF VOCAL）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "links": [
@@ -23595,6 +23623,46 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "verifiedAt": "2026-11-19",
             "releaseId": "apple-hk-1481304429",
             "recordingId": "aikatsu-on-parade-ed-5-song-apple-1481304628"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283373",
+            "platform": "Apple Music",
+            "label": "香港｜カレンダーガール",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-5-song-original-series-cd"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283373",
+            "platform": "Apple Music",
+            "label": "日本｜カレンダーガール",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-5-song-original-series-cd"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283376",
+            "platform": "Apple Music",
+            "label": "香港｜カレンダーガール（OFF VOCAL）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-5-song-original-series-instrumental"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283376",
+            "platform": "Apple Music",
+            "label": "日本｜カレンダーガール（OFF VOCAL）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-5-song-original-series-instrumental"
           }
         ],
         "evidence": [
@@ -23687,7 +23755,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "sourceUrls": [
               "https://www.aikatsu.net/aikatsustars_02/cd/single/01.html"
             ],
-            "verifiedAt": "2026-11-16",
+            "verifiedAt": "2026-12-26",
             "targetId": "lacm-14013"
           },
           {
@@ -23874,11 +23942,59 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "https://music.apple.com/hk/song/1481304628"
             ],
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6835283373"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/6835283373"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6835283373"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/6835283373"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6835283376"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/6835283376"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6835283376"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/6835283376"
           }
         ],
         "sourceMode": "explicit",
         "usageLabel": "日本TV正篇第7話回用片尾。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-26",
         "credits": [
           {
             "name": "こだまさおり",
@@ -23965,7 +24081,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "value": "2012-11-21",
               "precision": "day"
             },
-            "artistDisplayName": "わか・ふうり・すなお from STAR☆ANIS",
+            "artistDisplayName": "STAR☆ANIS",
             "edition": "CD",
             "region": "JP",
             "tracks": [
@@ -26483,7 +26599,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "label": "作品方、放送方或唱片公司正式資料",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-16"
+            "verifiedAt": "2026-12-26"
           },
           {
             "url": "https://www.aikatsu.net/aikatsuonparade/story/music.html",
@@ -26540,6 +26656,34 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283032",
+            "label": "Apple Music｜香港｜ヒラリ／ヒトリ／キラリ",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283032",
+            "label": "Apple Music｜日本｜ヒラリ／ヒトリ／キラリ",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283034",
+            "label": "Apple Music｜香港｜ヒラリ／ヒトリ／キラリ（OFF VOCAL）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283034",
+            "label": "Apple Music｜日本｜ヒラリ／ヒトリ／キラリ（OFF VOCAL）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-26"
           }
         ],
         "links": [
@@ -26574,6 +26718,46 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "verifiedAt": "2026-11-19",
             "releaseId": "apple-hk-1481296891",
             "recordingId": "aikatsu-on-parade-ed-11-song-apple-1481297265"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283032",
+            "platform": "Apple Music",
+            "label": "香港｜ヒラリ／ヒトリ／キラリ",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283032",
+            "platform": "Apple Music",
+            "label": "日本｜ヒラリ／ヒトリ／キラリ",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6835283034",
+            "platform": "Apple Music",
+            "label": "香港｜ヒラリ／ヒトリ／キラリ（OFF VOCAL）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-instrumental"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6835283034",
+            "platform": "Apple Music",
+            "label": "日本｜ヒラリ／ヒトリ／キラリ（OFF VOCAL）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-26",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-instrumental"
           }
         ],
         "evidence": [
@@ -26666,7 +26850,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "sourceUrls": [
               "https://www.aikatsu.net/aikatsustars_02/cd/single/05.html"
             ],
-            "verifiedAt": "2026-11-16",
+            "verifiedAt": "2026-12-26",
             "targetId": "lacm-14099"
           },
           {
@@ -26773,11 +26957,59 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "https://music.apple.com/hk/song/1481297265"
             ],
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6835283032"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/6835283032"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6835283032"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/6835283032"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6835283034"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/hk/song/6835283034"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6835283034"
+            ],
+            "verifiedAt": "2026-12-26",
+            "targetId": "https://music.apple.com/jp/song/6835283034"
           }
         ],
         "sourceMode": "explicit",
         "usageLabel": "日本TV正篇第15話回用片尾。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-26",
         "credits": [
           {
             "name": "只野菜摘",
@@ -26840,7 +27072,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "value": "2013-06-26",
               "precision": "day"
             },
-            "artistDisplayName": "わか・ふうり・すなお・れみ・もえ・えり・ゆな・りすこ from STAR☆ANIS",
+            "artistDisplayName": "STAR☆ANIS",
             "edition": "CD",
             "region": "JP",
             "tracks": [
@@ -36459,339 +36691,1787 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "https://animethemes.moe/anime/bokutachi_wa_benkyou_ga_dekinai_2",
     themes: [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "Can now, Can now",
-        artistDisplayName: "Study",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://boku-ben.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/bokutachi_wa_benkyou_ga_dekinai_2",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
-    "url": "https://boku-ben.com/music/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
-    "url": "https://boku-ben.com/movie/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "アニしま：原文歌曲與用途",
-    "url": "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/movie/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/movie/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "type": "OP",
+        "sequence": 1,
+        "titleJa": "Can now, Can now",
+        "artistDisplayName": "Study",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "已核發行曲序與原播用途；正片剪輯及香港平台可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得日本原播完整掛字、正式發行版別或香港地區曲目頁後補核。"
+          }
+        ],
+        "songId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://boku-ben.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/bokutachi_wa_benkyou_ga_dekinai_2",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
+            "url": "https://boku-ben.com/music/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
+            "url": "https://boku-ben.com/movie/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "アニしま：原文歌曲與用途",
+            "url": "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81",
+            "language": "multi",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://boku-ben.com/study/music/s_02.html",
+            "label": "Study 官方唱片｜兩首歌的五人歌唱、兩版 CD 曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5416",
+            "label": "しょぼいカレンダー｜片頭、片尾與第 13 話特別片尾署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://boku-ben.com/onair/",
+            "label": "動畫官網 ONAIR｜第二期 2019 秋原播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=p6HWwmPJdi4",
+            "label": "Aniplex｜第二期片頭映像",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/bokutatihabenkyougadekinai-2",
+            "label": "まうまう｜第二期逐話曲表與兩首文化祭插曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://anitubu.com/archives/post-31279.html",
+            "label": "同期日本原播觀察｜第 13 話片頭與更換片尾",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Cd3nPXDRntA",
+            "label": "Aniplex｜Study MV YouTube Edit",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537814045",
+            "label": "Apple Music｜日本｜Can now, Can now",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537814468",
+            "label": "Apple Music｜日本｜Can now, Can now（Instrumental）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html",
+              "https://cal.syoboi.jp/tid/5416"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/onair/",
+              "https://www.youtube.com/watch?v=p6HWwmPJdi4",
+              "https://www.mau2.com/anime/bokutatihabenkyougadekinai-2",
+              "https://anitubu.com/archives/post-31279.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html",
+              "https://cal.syoboi.jp/tid/5416"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/music/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/movie/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-commercial"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "svwc-70446-70447"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "svwc-70448"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=p6HWwmPJdi4"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "p6HWwmPJdi4"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=Cd3nPXDRntA"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "Cd3nPXDRntA"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537814045"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537814045"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537814468"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537814468"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537814468"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-inst"
+          }
+        ],
+        "id": "bokutachi-wa-benkyou-ga-dekinai-op-1",
+        "credits": [
+          {
+            "name": "白石晴香",
+            "role": "vocals"
+          },
+          {
+            "name": "富田美憂",
+            "role": "vocals"
+          },
+          {
+            "name": "鈴代紗弓",
+            "role": "vocals"
+          },
+          {
+            "name": "Lynn",
+            "role": "vocals"
+          },
+          {
+            "name": "朝日奈丸佳",
+            "role": "vocals"
+          },
+          {
+            "name": "園田健太郎",
+            "role": "lyrics"
+          },
+          {
+            "name": "園田健太郎",
+            "role": "composition"
+          },
+          {
+            "name": "鈴木Daichi秀行",
+            "role": "arrangement"
+          },
+          {
+            "name": "白石晴香",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "富田美憂",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "鈴代紗弓",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "Lynn",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "朝日奈丸佳",
+            "role": "group_member",
+            "groupName": "Study"
+          }
+        ],
+        "usageLabel": "第二期常規片頭，第 1 至 13 話。同期觀察也記錄最終話保留本曲片頭。",
+        "recordings": [
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-commercial",
+            "title": "Can now, Can now",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-inst",
+            "title": "Can now, Can now（Instrumental）",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "svwc-70446-70447",
+            "title": "Can now, Can now",
+            "type": "single",
+            "artistDisplayName": "Study",
+            "region": "JP",
+            "edition": "Study盤（CD＋Blu-ray）",
+            "catalogNumber": "SVWC-70446-70447",
+            "date": {
+              "value": "2019-10-30",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Can now, Can now",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-commercial"
+              }
+            ]
+          },
+          {
+            "id": "svwc-70448",
+            "title": "Can now, Can now",
+            "type": "single",
+            "artistDisplayName": "Study",
+            "region": "JP",
+            "edition": "ぼく勉盤",
+            "catalogNumber": "SVWC-70448",
+            "date": {
+              "value": "2019-10-30",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Can now, Can now",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-commercial"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537814045",
+            "label": "日本｜Can now, Can now",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-commercial"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537814468",
+            "label": "日本｜Can now, Can now（Instrumental）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-op-1-song-inst"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "放課後のリバティ",
-        artistDisplayName: "halca",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://boku-ben.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/bokutachi_wa_benkyou_ga_dekinai_2",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
-    "url": "https://boku-ben.com/music/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
-    "url": "https://boku-ben.com/movie/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "アニしま：原文歌曲與用途",
-    "url": "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/movie/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://boku-ben.com/movie/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "type": "ED",
+        "sequence": 1,
+        "titleJa": "放課後のリバティ",
+        "artistDisplayName": "halca",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "official_video"
+            ],
+            "note": "已核發行曲序與原播用途；正片剪輯及香港平台可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得日本原播完整掛字、正式發行版別或香港地區曲目頁後補核。"
+          }
+        ],
+        "songId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://boku-ben.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/bokutachi_wa_benkyou_ga_dekinai_2",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
+            "url": "https://boku-ben.com/music/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "TVアニメ「ぼくたちは勉強ができない」公式サイト：原文歌曲與用途",
+            "url": "https://boku-ben.com/movie/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
+            "label": "アニしま｜第二期第 12、13 話用途及創作署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81",
+            "language": "multi",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/halca/info/510228",
+            "label": "Sony Music｜halca 第 4 張單曲、三版品番與第二期片尾",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5416",
+            "label": "しょぼいカレンダー｜片頭、片尾與第 13 話特別片尾署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://boku-ben.com/onair/",
+            "label": "動畫官網 ONAIR｜第二期 2019 秋原播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.neowing.co.jp/product/VVCL-1542",
+            "label": "Neowing｜VVCL-1542 曲序及 Instrumental",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.amazon.co.jp/tracks/B08179VZ17",
+            "label": "Amazon Music 日本｜halca 單曲曲目",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1537904358",
+            "label": "Apple Music｜香港｜放課後のリバティ",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537904358",
+            "label": "Apple Music｜日本｜放課後のリバティ",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1537904361",
+            "label": "Apple Music｜香港｜放課後のリバティ -instrumental-",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537904361",
+            "label": "Apple Music｜日本｜放課後のリバティ -instrumental-",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1537905017",
+            "label": "Apple Music｜香港｜放課後のリバティ（Assortrip）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537905017",
+            "label": "Apple Music｜日本｜放課後のリバティ（Assortrip）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1537909481",
+            "label": "Apple Music｜香港｜放課後のリバティ（數位單曲）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537909481",
+            "label": "Apple Music｜日本｜放課後のリバティ（數位單曲）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/halca/info/510228",
+              "https://cal.syoboi.jp/tid/5416"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/onair/",
+              "https://www.sonymusic.co.jp/artist/halca/info/510228",
+              "https://cal.syoboi.jp/tid/5416"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://cal.syoboi.jp/tid/5416",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/music/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/movie/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://zh.wikipedia.org/wiki/%E6%88%91%E5%80%91%E7%9C%9F%E7%9A%84%E5%AD%B8%E4%B8%8D%E4%BE%86%EF%BC%81"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/halca/info/510228",
+              "https://www.neowing.co.jp/product/VVCL-1542"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-commercial"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/halca/info/510228",
+              "https://www.neowing.co.jp/product/VVCL-1542"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-inst"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/halca/info/510228",
+              "https://www.neowing.co.jp/product/VVCL-1542"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "vvcl-1542"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.amazon.co.jp/tracks/B08179VZ17"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.amazon.co.jp/tracks/B08179VZ17"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537904358"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/1537904358"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537904358"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537904358"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537904361"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/1537904361"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537904361"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537904361"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537905017"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/1537905017"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537905017"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537905017"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1537909481"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/1537909481"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537909481"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537909481"
+          }
+        ],
+        "id": "bokutachi-wa-benkyou-ga-dekinai-ed-1",
+        "credits": [
+          {
+            "name": "halca",
+            "role": "vocals"
+          },
+          {
+            "name": "宮嶋淳子",
+            "role": "lyrics"
+          },
+          {
+            "name": "本田正樹",
+            "role": "composition"
+          },
+          {
+            "name": "本田正樹",
+            "role": "arrangement"
+          }
+        ],
+        "usageLabel": "第二期第 1 至 12 話片尾。",
+        "recordings": [
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-commercial",
+            "title": "放課後のリバティ",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-inst",
+            "title": "放課後のリバティ -instrumental-",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "vvcl-1542",
+            "title": "放課後のリバティ",
+            "type": "single",
+            "artistDisplayName": "halca",
+            "region": "JP",
+            "edition": "通常盤",
+            "catalogNumber": "VVCL-1542",
+            "date": {
+              "value": "2019-11-13",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "放課後のリバティ",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-commercial"
+              },
+              {
+                "title": "放課後のリバティ -instrumental-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-inst"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "url": "https://music.amazon.co.jp/tracks/B08179VZ17",
+            "platform": "Amazon Music",
+            "label": "日本曲目｜放課後のリバティ",
+            "linkType": "direct_track",
+            "region": "JP",
+            "verifiedAt": "2026-12-27",
+            "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1537904358",
+            "label": "香港｜放課後のリバティ",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-commercial"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537904358",
+            "label": "日本｜放課後のリバティ",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-commercial"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1537904361",
+            "label": "香港｜放課後のリバティ -instrumental-",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-inst"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537904361",
+            "label": "日本｜放課後のリバティ -instrumental-",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-1-song-inst"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1537905017",
+            "label": "香港｜放課後のリバティ（Assortrip）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537905017",
+            "label": "日本｜放課後のリバティ（Assortrip）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1537909481",
+            "label": "香港｜放課後のリバティ（數位單曲）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537909481",
+            "label": "日本｜放課後のリバティ（數位單曲）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 2,
-        titleJa: "関係≧方程式",
-        artistDisplayName: "Study",
-"followUp": [
-  {
-    "fields": [
-      "basic_evidence",
-      "use_quarters"
-    ],
-    "note": "本曲第13話片尾用途的第一方資料仍待確認，實際使用季度亦待核對。",
-    "resumeWhen": "取得本期官方資料明確列出本曲作為第13話片尾曲，並核對日本原播日期後，補充用途與使用季度。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"seasonIds": [],
+        "type": "ED",
+        "sequence": 2,
+        "titleJa": "関係≧方程式",
+        "artistDisplayName": "Study",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "official_video"
+            ],
+            "note": "已核發行曲序與原播用途；正片剪輯及香港平台可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得日本原播完整掛字、正式發行版別或香港地區曲目頁後補核。"
+          }
+        ],
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "id": "bokutachi-wa-benkyou-ga-dekinai-ed-2",
+        "songId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song",
+        "credits": [
+          {
+            "name": "白石晴香",
+            "role": "vocals"
+          },
+          {
+            "name": "富田美憂",
+            "role": "vocals"
+          },
+          {
+            "name": "鈴代紗弓",
+            "role": "vocals"
+          },
+          {
+            "name": "Lynn",
+            "role": "vocals"
+          },
+          {
+            "name": "朝日奈丸佳",
+            "role": "vocals"
+          },
+          {
+            "name": "橋本由香利",
+            "role": "lyrics"
+          },
+          {
+            "name": "橋本由香利",
+            "role": "composition"
+          },
+          {
+            "name": "橋本由香利",
+            "role": "arrangement"
+          },
+          {
+            "name": "白石晴香",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "富田美憂",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "鈴代紗弓",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "Lynn",
+            "role": "group_member",
+            "groupName": "Study"
+          },
+          {
+            "name": "朝日奈丸佳",
+            "role": "group_member",
+            "groupName": "Study"
+          }
+        ],
+        "usageLabel": "第 13 話特別片尾，Study 五人演唱。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://boku-ben.com/study/music/s_02.html",
+            "label": "Study 官方唱片｜兩首歌的五人歌唱、兩版 CD 曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://verygoo.jp/creators/hashimotoyukari/",
+            "label": "VERY GOO｜橋本由香利履歷列〈関係≧方程式〉詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5416",
+            "label": "しょぼいカレンダー｜片頭、片尾與第 13 話特別片尾署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://boku-ben.com/onair/",
+            "label": "動畫官網 ONAIR｜第二期 2019 秋原播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://anitubu.com/archives/post-31279.html",
+            "label": "同期日本原播觀察｜第 13 話片頭與更換片尾",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
+            "label": "アニしま｜第二期第 12、13 話用途及創作署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537814466",
+            "label": "Apple Music｜日本｜関係≧方程式",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1537814469",
+            "label": "Apple Music｜日本｜関係≧方程式（Instrumental）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html",
+              "https://verygoo.jp/creators/hashimotoyukari/",
+              "https://cal.syoboi.jp/tid/5416"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/onair/",
+              "https://cal.syoboi.jp/tid/5416",
+              "https://anitubu.com/archives/post-31279.html",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-2"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html",
+              "https://verygoo.jp/creators/hashimotoyukari/",
+              "https://cal.syoboi.jp/tid/5416"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-commercial"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "svwc-70446-70447"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/study/music/s_02.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "svwc-70448"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537814466"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537814466"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537814469"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1537814469"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1537814469"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-inst"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-commercial",
+            "title": "関係≧方程式",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-inst",
+            "title": "関係≧方程式（Instrumental）",
+            "kind": "instrumental",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "svwc-70446-70447",
+            "title": "Can now, Can now",
+            "type": "single",
+            "artistDisplayName": "Study",
+            "region": "JP",
+            "edition": "Study盤（CD＋Blu-ray）",
+            "catalogNumber": "SVWC-70446-70447",
+            "date": {
+              "value": "2019-10-30",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "関係≧方程式",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-commercial"
+              }
+            ]
+          },
+          {
+            "id": "svwc-70448",
+            "title": "Can now, Can now",
+            "type": "single",
+            "artistDisplayName": "Study",
+            "region": "JP",
+            "edition": "ぼく勉盤",
+            "catalogNumber": "SVWC-70448",
+            "date": {
+              "value": "2019-10-30",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "関係≧方程式",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-commercial"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537814466",
+            "label": "日本｜関係≧方程式",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-commercial"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1537814469",
+            "label": "日本｜関係≧方程式（Instrumental）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "bokutachi-wa-benkyou-ga-dekinai-ed-2-song-inst"
+          }
+        ]
       },
+      {
+        "id": "bokutachi-wa-benkyou-ga-dekinai-in-1",
+        "type": "IN",
+        "sequence": 1,
+        "titleJa": "ワンダー・ピュアマジック！",
+        "artistDisplayName": "川瀬あゆ子（CV：大地葉）、海原智波（CV：阿澄佳奈）",
+        "songId": "bokutachi-wa-benkyou-ga-dekinai-in-1-song",
+        "credits": [
+          {
+            "name": "大地葉",
+            "role": "vocals"
+          },
+          {
+            "name": "阿澄佳奈",
+            "role": "vocals"
+          },
+          {
+            "name": "西田圭稀",
+            "role": "lyrics"
+          },
+          {
+            "name": "西田圭稀",
+            "role": "composition"
+          },
+          {
+            "name": "西田圭稀",
+            "role": "arrangement"
+          }
+        ],
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "usageLabel": "第 12 話文化祭舞台插曲。分話觀察辨識兩人歌唱，特典 CD 另署名三人版。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://boku-ben.com/bddvd/2nd/06.html",
+            "label": "動畫官網｜第二期第六卷特典 CD 的文化祭歌曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
+            "label": "アニしま｜第二期第 12、13 話用途及創作署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/bokutatihabenkyougadekinai-2",
+            "label": "まうまう｜第二期逐話曲表與兩首文化祭插曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-in-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
+              "https://www.mau2.com/anime/bokutatihabenkyougadekinai-2"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-in-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-in-1-song-bonus-cd"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "anzx-14931-14932"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "anzb-14931-14932"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-in-1-song-bonus-cd",
+            "title": "ワンダー・ピュアマジック！",
+            "kind": "character",
+            "format": "unknown",
+            "credits": [
+              {
+                "name": "Lynn",
+                "role": "vocals"
+              },
+              {
+                "name": "大地葉",
+                "role": "vocals"
+              },
+              {
+                "name": "阿澄佳奈",
+                "role": "vocals"
+              },
+              {
+                "name": "西田圭稀",
+                "role": "lyrics"
+              },
+              {
+                "name": "西田圭稀",
+                "role": "composition"
+              },
+              {
+                "name": "西田圭稀",
+                "role": "arrangement"
+              }
+            ]
+          }
+        ],
+        "releases": [
+          {
+            "id": "anzx-14931-14932",
+            "title": "ぼくたちは勉強ができない！ 第6巻 特典CD オリジナル・サウンドトラック Vol.3",
+            "type": "soundtrack",
+            "artistDisplayName": "中山真斗 ほか",
+            "region": "JP",
+            "edition": "第 6 卷 Blu-ray 完全生産限定版",
+            "catalogNumber": "ANZX-14931-14932",
+            "date": {
+              "value": "2020-06-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "ワンダー・ピュアマジック！",
+                "disc": 2,
+                "position": 1,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-in-1-song-bonus-cd"
+              }
+            ]
+          },
+          {
+            "id": "anzb-14931-14932",
+            "title": "ぼくたちは勉強ができない！ 第6巻 特典CD オリジナル・サウンドトラック Vol.3",
+            "type": "soundtrack",
+            "artistDisplayName": "中山真斗 ほか",
+            "region": "JP",
+            "edition": "第 6 卷 DVD 完全生産限定版",
+            "catalogNumber": "ANZB-14931-14932",
+            "date": {
+              "value": "2020-06-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "ワンダー・ピュアマジック！",
+                "disc": 2,
+                "position": 1,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-in-1-song-bonus-cd"
+              }
+            ]
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "platform_links",
+              "official_video"
+            ],
+            "note": "特典 CD 另署名桐須真冬（CV：Lynn）；原播與唱片聲部分配須以日本原播掛字再核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得日本原播完整掛字、正式發行版別或香港地區曲目頁後補核。"
+          }
+        ]
+      },
+      {
+        "id": "bokutachi-wa-benkyou-ga-dekinai-in-2",
+        "type": "IN",
+        "sequence": 2,
+        "titleJa": "星空のプレリュード",
+        "artistDisplayName": "武元うるか（CV：鈴代紗弓）",
+        "songId": "bokutachi-wa-benkyou-ga-dekinai-in-2-song",
+        "credits": [
+          {
+            "name": "鈴代紗弓",
+            "role": "vocals"
+          },
+          {
+            "name": "西田圭稀",
+            "role": "lyrics"
+          },
+          {
+            "name": "西田圭稀",
+            "role": "composition"
+          },
+          {
+            "name": "西田圭稀",
+            "role": "arrangement"
+          }
+        ],
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "usageLabel": "第 12 話文化祭舞台插曲。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://boku-ben.com/bddvd/2nd/06.html",
+            "label": "動畫官網｜第二期第六卷特典 CD 的文化祭歌曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
+            "label": "アニしま｜第二期第 12、13 話用途及創作署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/bokutatihabenkyougadekinai-2",
+            "label": "まうまう｜第二期逐話曲表與兩首文化祭插曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-in-2-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/",
+              "https://www.mau2.com/anime/bokutatihabenkyougadekinai-2"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-in-2"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html",
+              "https://anime-song-info.com/201910-autumn-anime-boku-ben-2nd-op-ed-song/"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "bokutachi-wa-benkyou-ga-dekinai-in-2-song-bonus-cd"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "anzx-14931-14932"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://boku-ben.com/bddvd/2nd/06.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "anzb-14931-14932"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "bokutachi-wa-benkyou-ga-dekinai-in-2-song-bonus-cd",
+            "title": "星空のプレリュード",
+            "kind": "character",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "anzx-14931-14932",
+            "title": "ぼくたちは勉強ができない！ 第6巻 特典CD オリジナル・サウンドトラック Vol.3",
+            "type": "soundtrack",
+            "artistDisplayName": "中山真斗 ほか",
+            "region": "JP",
+            "edition": "第 6 卷 Blu-ray 完全生産限定版",
+            "catalogNumber": "ANZX-14931-14932",
+            "date": {
+              "value": "2020-06-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "星空のプレリュード",
+                "disc": 2,
+                "position": 2,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-in-2-song-bonus-cd"
+              }
+            ]
+          },
+          {
+            "id": "anzb-14931-14932",
+            "title": "ぼくたちは勉強ができない！ 第6巻 特典CD オリジナル・サウンドトラック Vol.3",
+            "type": "soundtrack",
+            "artistDisplayName": "中山真斗 ほか",
+            "region": "JP",
+            "edition": "第 6 卷 DVD 完全生産限定版",
+            "catalogNumber": "ANZB-14931-14932",
+            "date": {
+              "value": "2020-06-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "星空のプレリュード",
+                "disc": 2,
+                "position": 2,
+                "recordingId": "bokutachi-wa-benkyou-ga-dekinai-in-2-song-bonus-cd"
+              }
+            ]
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "platform_links",
+              "official_video"
+            ],
+            "note": "已核發行曲序與原播用途；正片剪輯及香港平台可用性待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得日本原播完整掛字、正式發行版別或香港地區曲目頁後補核。"
+          }
+        ]
+      }
     ],
 "seasonIds": [
   "2019-fall"
@@ -36885,150 +38565,741 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "https://animethemes.moe/anime/watashi_nouryoku_wa_heikinchi_de_tte_itta_yo_ne",
     themes: [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "スマイルスキル＝スキスキル！",
-        artistDisplayName:
-          "赤き誓い［マイル（CV：和氣あず未）、レーナ（CV：徳井青空）、メーヴィス（CV：内村史子）、ポーリン（CV：田澤茉純）］",
-"followUp": [
-  {
-    "fields": [
-      "basic_evidence",
-      "use_quarters"
-    ],
-    "note": "原演唱名義中四個角色與配音者的完整第一方對應仍待確認，實際使用季度亦待核對。",
-    "resumeWhen": "取得同版第一方資料，完整列出赤き誓い四個角色與和氣あず未、徳井青空、内村史子、田澤茉純的演唱名義對應，並核明使用季度後補充。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"seasonIds": [],
+        "type": "OP",
+        "sequence": 1,
+        "titleJa": "スマイルスキル＝スキスキル！",
+        "artistDisplayName": "赤き誓い［マイル（CV：和氣あず未）、レーナ（CV：徳井青空）、メーヴィス（CV：内村史子）、ポーリン（CV：田澤茉純）］",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "商業全長及伴奏由發行公告確認；缺電視剪輯的可識別錄音與香港正版入口。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得日本原播完整掛字、正式發行版別或香港地區曲目頁後補核。"
+          }
+        ],
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1",
+        "songId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song",
+        "credits": [
+          {
+            "name": "和氣あず未",
+            "role": "vocals"
+          },
+          {
+            "name": "徳井青空",
+            "role": "vocals"
+          },
+          {
+            "name": "内村史子",
+            "role": "vocals"
+          },
+          {
+            "name": "田澤茉純",
+            "role": "vocals"
+          },
+          {
+            "name": "畑亜貴",
+            "role": "lyrics"
+          },
+          {
+            "name": "tatsuo",
+            "role": "composition"
+          },
+          {
+            "name": "tatsuo",
+            "role": "arrangement"
+          },
+          {
+            "name": "和氣あず未",
+            "role": "group_member",
+            "groupName": "赤き誓い"
+          },
+          {
+            "name": "徳井青空",
+            "role": "group_member",
+            "groupName": "赤き誓い"
+          },
+          {
+            "name": "内村史子",
+            "role": "group_member",
+            "groupName": "赤き誓い"
+          },
+          {
+            "name": "田澤茉純",
+            "role": "group_member",
+            "groupName": "赤き誓い"
+          }
+        ],
+        "usageLabel": "第 2 至 4、6 至 12 話片頭。第 1、5 話沒有片頭主題曲。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "url": "https://noukin-anime.com/news/detail.php?id=1077317",
+            "label": "動畫官網｜OP／ED 全長配信、單曲品番、作家與伴奏曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=LIxxULJ92PY",
+            "label": "avex pictures 官方 MV｜四名角色與 CV",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5417",
+            "label": "しょぼいカレンダー｜OP／ED 話數及終話片尾劇伴",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://noukin-anime.com/onair/",
+            "label": "動畫官網 ONAIR｜AT-X 2019 年 10 月原播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasinouryokuhaheikintidetteittayone",
+            "label": "まうまう｜第 1、5 話沒有片頭及最終話更換片尾",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1483937614",
+            "label": "Apple Music｜日本｜スマイルスキル＝スキスキル！",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1483937616",
+            "label": "Apple Music｜日本｜スマイルスキル＝スキスキル！ Instrumental",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1700188799",
+            "label": "Apple Music｜香港｜スマイルスキル＝スキスキル！（TV Size）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1700188799",
+            "label": "Apple Music｜日本｜スマイルスキル＝スキスキル！（TV Size）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317",
+              "https://www.youtube.com/watch?v=LIxxULJ92PY",
+              "https://cal.syoboi.jp/tid/5417"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/onair/",
+              "https://noukin-anime.com/news/detail.php?id=1077317",
+              "https://www.mau2.com/anime/watasinouryokuhaheikintidetteittayone",
+              "https://cal.syoboi.jp/tid/5417"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317",
+              "https://www.youtube.com/watch?v=LIxxULJ92PY",
+              "https://cal.syoboi.jp/tid/5417"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-commercial"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-inst"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "eyca-12675"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=LIxxULJ92PY"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "LIxxULJ92PY"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1483937614"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1483937614"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1483937616"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1483937616"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1700188799"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/1700188799"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1700188799"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1700188799"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1700188799",
+              "https://music.apple.com/jp/song/1700188799"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-tv-size"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-commercial",
+            "title": "スマイルスキル＝スキスキル！",
+            "kind": "vocal",
+            "format": "full"
+          },
+          {
+            "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-inst",
+            "title": "スマイルスキル＝スキスキル！ Instrumental",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-tv-size",
+            "title": "スマイルスキル＝スキスキル！（TV Size）",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "eyca-12675",
+            "title": "スマイルスキル＝スキスキル！",
+            "type": "single",
+            "artistDisplayName": "赤き誓い",
+            "region": "JP",
+            "edition": "CD",
+            "catalogNumber": "EYCA-12675",
+            "date": {
+              "value": "2019-10-30",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "スマイルスキル＝スキスキル！",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-commercial"
+              },
+              {
+                "title": "スマイルスキル＝スキスキル！ Instrumental",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-inst"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1483937614",
+            "label": "日本｜スマイルスキル＝スキスキル！",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-commercial"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1483937616",
+            "label": "日本｜スマイルスキル＝スキスキル！ Instrumental",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-inst"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1700188799",
+            "label": "香港｜スマイルスキル＝スキスキル！（TV Size）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-tv-size"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1700188799",
+            "label": "日本｜スマイルスキル＝スキスキル！（TV Size）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-op-1-song-tv-size"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "ゲンザイ↑バンザイ↑",
-        artistDisplayName: "マイル（CV：和氣あず未）",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://noukin-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/watashi_nouryoku_wa_heikinchi_de_tte_itta_yo_ne",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "エイベックス・ピクチャーズ（刊載：歌ネット）：提供公告中的原文歌曲、用途與同頁創作資料",
-    "url": "https://www.uta-net.com/anime/news/news.php?id=229",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "アニしま：原文歌曲與用途",
-    "url": "https://anime-song-info.com/201910-autumn-anime-noukin-op-ed-song/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://www.uta-net.com/anime/news/news.php?id=229"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.uta-net.com/anime/news/news.php?id=229"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-noukin-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-noukin-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://www.uta-net.com/anime/news/news.php?id=229"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "マイル（CV：和氣あず未）",
-    "role": "vocals"
-  },
-  {
-    "name": "畑亜貴",
-    "role": "lyrics"
-  },
-  {
-    "name": "永塚健登",
-    "role": "composition"
-  },
-  {
-    "name": "tatsuo",
-    "role": "arrangement"
-  }
-],
-      },
+        "type": "ED",
+        "sequence": 1,
+        "titleJa": "ゲンザイ↑バンザイ↑",
+        "artistDisplayName": "マイル（CV：和氣あず未）",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "商業全長及伴奏由發行公告確認；缺電視剪輯的可識別錄音與香港正版入口。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得日本原播完整掛字、正式發行版別或香港地區曲目頁後補核。"
+          }
+        ],
+        "songId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://noukin-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/watashi_nouryoku_wa_heikinchi_de_tte_itta_yo_ne",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "エイベックス・ピクチャーズ（刊載：歌ネット）：提供公告中的原文歌曲、用途與同頁創作資料",
+            "url": "https://www.uta-net.com/anime/news/news.php?id=229",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "アニしま：原文歌曲與用途",
+            "url": "https://anime-song-info.com/201910-autumn-anime-noukin-op-ed-song/",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://noukin-anime.com/news/detail.php?id=1077317",
+            "label": "動畫官網｜OP／ED 全長配信、單曲品番、作家與伴奏曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=XKfXPWatQC4",
+            "label": "avex pictures 官方 MV｜マイル歌唱與詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5417",
+            "label": "しょぼいカレンダー｜OP／ED 話數及終話片尾劇伴",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://noukin-anime.com/onair/",
+            "label": "動畫官網 ONAIR｜AT-X 2019 年 10 月原播",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/watasinouryokuhaheikintidetteittayone",
+            "label": "まうまう｜第 1、5 話沒有片頭及最終話更換片尾",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1700188800",
+            "label": "Apple Music｜香港｜ゲンザイ↑バンザイ↑（TV Size）",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1700188800",
+            "label": "Apple Music｜日本｜ゲンザイ↑バンザイ↑（TV Size）",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317",
+              "https://www.youtube.com/watch?v=XKfXPWatQC4",
+              "https://cal.syoboi.jp/tid/5417"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/onair/",
+              "https://noukin-anime.com/news/detail.php?id=1077317",
+              "https://www.mau2.com/anime/watasinouryokuhaheikintidetteittayone",
+              "https://cal.syoboi.jp/tid/5417"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317",
+              "https://www.youtube.com/watch?v=XKfXPWatQC4",
+              "https://cal.syoboi.jp/tid/5417"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "song",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.uta-net.com/anime/news/news.php?id=229"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "song",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://anime-song-info.com/201910-autumn-anime-noukin-op-ed-song/"
+            ],
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-commercial"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-inst"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://noukin-anime.com/news/detail.php?id=1077317"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "eyca-12676"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=XKfXPWatQC4"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "XKfXPWatQC4"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1700188800"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/1700188800"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1700188800"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/1700188800"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1700188800",
+              "https://music.apple.com/jp/song/1700188800"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-tv-size"
+          }
+        ],
+        "credits": [
+          {
+            "name": "和氣あず未",
+            "role": "vocals"
+          },
+          {
+            "name": "畑亜貴",
+            "role": "lyrics"
+          },
+          {
+            "name": "永塚健登",
+            "role": "composition"
+          },
+          {
+            "name": "tatsuo",
+            "role": "arrangement"
+          }
+        ],
+        "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1",
+        "usageLabel": "第 1 至 11 話片尾。第 12 話片尾改用劇伴。",
+        "recordings": [
+          {
+            "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-commercial",
+            "title": "ゲンザイ↑バンザイ↑",
+            "kind": "vocal",
+            "format": "full"
+          },
+          {
+            "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-inst",
+            "title": "ゲンザイ↑バンザイ↑ Instrumental",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-tv-size",
+            "title": "ゲンザイ↑バンザイ↑（TV Size）",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "eyca-12676",
+            "title": "ゲンザイ↑バンザイ↑",
+            "type": "single",
+            "artistDisplayName": "マイル（CV：和氣あず未）",
+            "region": "JP",
+            "edition": "CD",
+            "catalogNumber": "EYCA-12676",
+            "date": {
+              "value": "2019-10-30",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "ゲンザイ↑バンザイ↑",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-commercial"
+              },
+              {
+                "title": "ゲンザイ↑バンザイ↑ Instrumental",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-inst"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1700188800",
+            "label": "香港｜ゲンザイ↑バンザイ↑（TV Size）",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-tv-size"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1700188800",
+            "label": "日本｜ゲンザイ↑バンザイ↑（TV Size）",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27",
+            "recordingId": "watashi-nouryoku-wa-heikinchi-de-tte-itta-yo-ne-ed-1-song-tv-size"
+          }
+        ]
+      }
     ],
 "seasonIds": [
   "2019-fall"
@@ -47021,98 +49292,1103 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
     officialSiteUrl: "https://www.zxtcg.com/reunion/",
     animeThemesUrl: "https://animethemes.moe/anime/zx_code_reunion",
     themes: [
-      {
-        type: "OP",
-        sequence: 1,
-        titleJa: "Destiny",
-        artistDisplayName: "小倉唯",
-"followUp": [
   {
-    "fields": [
-      "basic_evidence",
-      "use_quarters"
+    "type": "OP",
+    "sequence": 1,
+    "titleJa": "Destiny",
+    "artistDisplayName": "小倉唯",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability"
+        ],
+        "note": "已分列兩版單曲和 MV。電視剪輯與唱片的對應待核。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
     ],
-    "note": "本用途的原文曲名、完整演唱名義與片頭用途仍缺本版第一方逐欄資料，實際使用季度亦待確認。",
-    "resumeWhen": "取得可公開查閱的新同版第一方曲表，明確列出原曲名、完整角色／配音演唱名義及片頭用途，並補齊此版本的相應交叉資料及使用季度後補充。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"seasonIds": [],
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "id": "z-x-code-reunion-op-1",
+    "songId": "z-x-code-reunion-op-1-song",
+    "usageLabel": "片頭為第 1–12 話。TOKYO MX 23:00 原播首末為 2019-10-08、2019-12-24；第 1 話的片頭演出另有當時報導。",
+    "lastVerifiedAt": "2026-12-26",
+    "sourceMode": "explicit",
+    "credits": [
+      {
+        "name": "小倉唯",
+        "role": "vocals"
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "ガール・ミーツ・ガール",
-        artistDisplayName: "小倉唯、内田彩",
-"followUp": [
-  {
-    "fields": [
-      "basic_evidence",
-      "use_quarters"
-    ],
-    "note": "本用途的原文曲名、完整演唱名義與片尾用途仍缺本版第一方逐欄資料，實際使用季度亦待確認。交叉資料對此版本的演唱名義或用途也尚未核齊。",
-    "resumeWhen": "取得可公開查閱的新同版第一方曲表，明確列出原曲名、完整角色／配音演唱名義及片尾用途，並補齊此版本的相應交叉資料及使用季度後補充。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"seasonIds": [],
+        "name": "織田あすか",
+        "role": "lyrics"
       },
       {
-        type: "ED",
-        sequence: 2,
-        titleJa: "ガール・ミーツ・ガール",
-        artistDisplayName: "水瀬いのり、長縄まりあ",
-"followUp": [
-  {
-    "fields": [
-      "basic_evidence",
-      "use_quarters"
-    ],
-    "note": "本用途的原文曲名、完整演唱名義與片尾用途仍缺本版第一方逐欄資料，實際使用季度亦待確認。交叉資料對此版本的演唱名義或用途也尚未核齊。",
-    "resumeWhen": "取得可公開查閱的新同版第一方曲表，明確列出原曲名、完整角色／配音演唱名義及片尾用途，並補齊此版本的相應交叉資料及使用季度後補充。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"seasonIds": [],
+        "name": "上松範康",
+        "role": "composition"
       },
       {
-        type: "ED",
-        sequence: 3,
-        titleJa: "ガール・ミーツ・ガール",
-        artistDisplayName: "鈴木愛奈、富田美憂",
-"followUp": [
-  {
-    "fields": [
-      "basic_evidence",
-      "use_quarters"
+        "name": "岩橋星実",
+        "role": "arrangement"
+      }
     ],
-    "note": "本用途的原文曲名、完整演唱名義與片尾用途仍缺本版第一方逐欄資料，實際使用季度亦待確認。交叉資料對此版本的演唱名義或用途也尚未核齊。",
-    "resumeWhen": "取得可公開查閱的新同版第一方曲表，明確列出原曲名、完整角色／配音演唱名義及片尾用途，並補齊此版本的相應交叉資料及使用季度後補充。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"seasonIds": [],
+    "sources": [
+      {
+        "url": "https://cal.syoboi.jp/tid/5439/time",
+        "label": "しょぼいカレンダー｜TOKYO MX 每話 23:00 首播表，四個演唱版本與詞曲編",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
       },
       {
-        type: "ED",
-        sequence: 4,
-        titleJa: "ガール・ミーツ・ガール",
-        artistDisplayName:
-          "小倉唯、内田彩、水瀬いのり、長縄まりあ、鈴木愛奈、富田美憂",
-"followUp": [
-  {
-    "fields": [
-      "basic_evidence",
-      "use_quarters"
+        "url": "https://www.animatetimes.com/tag/details.php?id=8870",
+        "label": "Animate Times｜2019 秋日本 TV、製作パッショーネ和製作委員會",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://times.abema.tv/articles/-/7023068?page=1",
+        "label": "ABEMA TIMES｜第 1 話實際播出、小倉唯 OP 與雙人 ED",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=MUtP6_D02gk",
+        "label": "獲日本製作委員會授權的官方全話影片頁；說明列製作、動畫工作室及 Elements Garden",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://animeuknews.net/2020/12/z-x-code-reunion-review/",
+        "label": "Anime UK News｜十二話日語影碟片頭用曲與無字幕版",
+        "role": "cross_check",
+        "language": "en",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.kingrecords.co.jp/cs/g/gKICM-91987/",
+        "label": "King Records CD｜2019-10-30，KICM-91987 碟 1 曲 1 正曲、曲 3 伴奏；KICM-1988 碟 1 曲 1 正曲、曲 3 TV size、曲 4 伴奏；詞曲編",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=bedyMVzqIgc",
+        "label": "小倉 唯 YouTube OFFICIAL CHANNEL｜小倉唯「Destiny」MUSIC VIDEO(Full ver.)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5439",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1482998887",
+        "label": "Apple Music｜香港｜Destiny",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1482998887",
+        "label": "Apple Music｜日本｜Destiny",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1482998889",
+        "label": "Apple Music｜香港｜Destiny (off vocal ver.)",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1482998889",
+        "label": "Apple Music｜日本｜Destiny (off vocal ver.)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1608111888",
+        "label": "Apple Music｜日本｜Destiny（Tarte）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
     ],
-    "note": "本用途的原文曲名、完整演唱名義與片尾用途仍缺本版第一方逐欄資料，實際使用季度亦待確認。",
-    "resumeWhen": "取得可公開查閱的新同版第一方曲表，明確列出原曲名、完整角色／配音演唱名義及片尾用途，並補齊此版本的相應交叉資料及使用季度後補充。",
-    "checkedAt": "2026-10-31"
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://times.abema.tv/articles/-/7023068?page=1",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://animeuknews.net/2020/12/z-x-code-reunion-review/",
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/",
+          "https://www.youtube.com/watch?v=bedyMVzqIgc",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://times.abema.tv/articles/-/7023068?page=1",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://animeuknews.net/2020/12/z-x-code-reunion-review/",
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/",
+          "https://www.youtube.com/watch?v=bedyMVzqIgc",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://times.abema.tv/articles/-/7023068?page=1",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://animeuknews.net/2020/12/z-x-code-reunion-review/",
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/",
+          "https://www.youtube.com/watch?v=bedyMVzqIgc",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-op-1-song-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1482998887"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1482998887"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1482998887"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1482998887"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-op-1-song-off"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1482998889"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1482998889"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1482998889"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1482998889"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "kicm-91987"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "kicm-1988"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1608111888"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1608111888"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=bedyMVzqIgc",
+          "https://www.kingrecords.co.jp/cs/g/gKICM-91987/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "bedyMVzqIgc"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "z-x-code-reunion-op-1-song-original",
+        "title": "Destiny",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "z-x-code-reunion-op-1-song-off",
+        "title": "Destiny (off vocal ver.)",
+        "kind": "instrumental",
+        "format": "unknown"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://music.apple.com/hk/song/1482998887",
+        "platform": "Apple Music",
+        "label": "香港｜Destiny",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "z-x-code-reunion-op-1-song-original"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1482998887",
+        "platform": "Apple Music",
+        "label": "日本｜Destiny",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "z-x-code-reunion-op-1-song-original"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1482998889",
+        "platform": "Apple Music",
+        "label": "香港｜Destiny (off vocal ver.)",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "z-x-code-reunion-op-1-song-off"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1482998889",
+        "platform": "Apple Music",
+        "label": "日本｜Destiny (off vocal ver.)",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "z-x-code-reunion-op-1-song-off"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1608111888",
+        "platform": "Apple Music",
+        "label": "日本｜Destiny（Tarte）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "releases": [
+      {
+        "id": "kicm-91987",
+        "title": "Destiny",
+        "type": "single",
+        "artistDisplayName": "小倉唯",
+        "region": "JP",
+        "edition": "期間限定盤 CD＋DVD",
+        "catalogNumber": "KICM-91987",
+        "date": {
+          "value": "2019-10-30",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "Destiny",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "z-x-code-reunion-op-1-song-original"
+          },
+          {
+            "title": "Destiny (off vocal ver.)",
+            "disc": 1,
+            "position": 3,
+            "recordingId": "z-x-code-reunion-op-1-song-off"
+          }
+        ]
+      },
+      {
+        "id": "kicm-1988",
+        "title": "Destiny",
+        "type": "single",
+        "artistDisplayName": "小倉唯",
+        "region": "JP",
+        "edition": "通常盤 CD",
+        "catalogNumber": "KICM-1988",
+        "date": {
+          "value": "2019-10-30",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "Destiny",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "z-x-code-reunion-op-1-song-original"
+          },
+          {
+            "title": "Destiny (off vocal ver.)",
+            "disc": 1,
+            "position": 3,
+            "recordingId": "z-x-code-reunion-op-1-song-off"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 1,
+    "titleJa": "ガール・ミーツ・ガール",
+    "artistDisplayName": "小倉唯、内田彩",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "releases",
+          "platform_links",
+          "official_video"
+        ],
+        "note": "發行介紹列版本 A 與演唱者，待特典碟封套或曲序表確認實際音軌位置與長度。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "id": "z-x-code-reunion-ed-1",
+    "songId": "z-x-code-reunion-ed-1-song",
+    "usageLabel": "第 1–3 話片尾。TOKYO MX 首播為 2019-10-08、10-15、10-22。影碟特典 CD 版本 A。",
+    "lastVerifiedAt": "2026-12-26",
+    "sourceMode": "explicit",
+    "credits": [
+      {
+        "name": "小倉唯",
+        "role": "vocals"
+      },
+      {
+        "name": "内田彩",
+        "role": "vocals"
+      },
+      {
+        "name": "織田あすか",
+        "role": "lyrics"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "composition"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "arrangement"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cal.syoboi.jp/tid/5439/time",
+        "label": "しょぼいカレンダー｜TOKYO MX 每話 23:00 首播表，四個演唱版本與詞曲編",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.animatetimes.com/tag/details.php?id=8870",
+        "label": "Animate Times｜2019 秋日本 TV、製作パッショーネ和製作委員會",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=MUtP6_D02gk",
+        "label": "獲日本製作委員會授權的官方全話影片頁；說明列製作、動畫工作室及 Elements Garden",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+        "label": "anemo 發行消息｜兩盒規格、發行日、附錄 CD A/B/C/D 演唱者",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://times.abema.tv/articles/-/7023068?page=1",
+        "label": "ABEMA TIMES｜第 1 話實際播出、小倉唯 OP 與雙人 ED",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5439",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://times.abema.tv/articles/-/7023068?page=1",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://times.abema.tv/articles/-/7023068?page=1",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://times.abema.tv/articles/-/7023068?page=1",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song-version-a"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "z-x-code-reunion-ed-1-song-version-a",
+        "title": "ガール・ミーツ・ガール（バージョンA）",
+        "kind": "character",
+        "format": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 2,
+    "titleJa": "ガール・ミーツ・ガール",
+    "artistDisplayName": "水瀬いのり、長縄まりあ",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "releases",
+          "platform_links",
+          "official_video"
+        ],
+        "note": "發行介紹列版本 B 與演唱者，待特典碟封套或曲序表確認實際音軌位置與長度。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "id": "z-x-code-reunion-ed-2",
+    "songId": "z-x-code-reunion-ed-1-song",
+    "usageLabel": "第 4–5 話片尾。TOKYO MX 首播為 2019-10-29、11-05。影碟特典 CD 版本 B。",
+    "lastVerifiedAt": "2026-12-26",
+    "sourceMode": "explicit",
+    "credits": [
+      {
+        "name": "水瀬いのり",
+        "role": "vocals"
+      },
+      {
+        "name": "長縄まりあ",
+        "role": "vocals"
+      },
+      {
+        "name": "織田あすか",
+        "role": "lyrics"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "composition"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "arrangement"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cal.syoboi.jp/tid/5439/time",
+        "label": "しょぼいカレンダー｜TOKYO MX 每話 23:00 首播表，四個演唱版本與詞曲編",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.animatetimes.com/tag/details.php?id=8870",
+        "label": "Animate Times｜2019 秋日本 TV、製作パッショーネ和製作委員會",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=MUtP6_D02gk",
+        "label": "獲日本製作委員會授權的官方全話影片頁；說明列製作、動畫工作室及 Elements Garden",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+        "label": "anemo 發行消息｜兩盒規格、發行日、附錄 CD A/B/C/D 演唱者",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5439",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://times.abema.tv/articles/-/7026099",
+        "label": "ABEMA TIMES｜第 4 話片尾演唱者及角色更換",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439",
+          "https://times.abema.tv/articles/-/7026099"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439",
+          "https://times.abema.tv/articles/-/7026099"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439",
+          "https://times.abema.tv/articles/-/7026099"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song-version-b"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "z-x-code-reunion-ed-1-song-version-b",
+        "title": "ガール・ミーツ・ガール（バージョンB）",
+        "kind": "character",
+        "format": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 3,
+    "titleJa": "ガール・ミーツ・ガール",
+    "artistDisplayName": "鈴木愛奈、富田美憂",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "releases",
+          "platform_links",
+          "official_video"
+        ],
+        "note": "發行介紹列版本 C 與演唱者，待特典碟封套或曲序表確認實際音軌位置與長度。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "id": "z-x-code-reunion-ed-3",
+    "songId": "z-x-code-reunion-ed-1-song",
+    "usageLabel": "第 6–7 話片尾。TOKYO MX 首播為 2019-11-12、11-19。影碟特典 CD 版本 C。",
+    "lastVerifiedAt": "2026-12-26",
+    "sourceMode": "explicit",
+    "credits": [
+      {
+        "name": "鈴木愛奈",
+        "role": "vocals"
+      },
+      {
+        "name": "富田美憂",
+        "role": "vocals"
+      },
+      {
+        "name": "織田あすか",
+        "role": "lyrics"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "composition"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "arrangement"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cal.syoboi.jp/tid/5439/time",
+        "label": "しょぼいカレンダー｜TOKYO MX 每話 23:00 首播表，四個演唱版本與詞曲編",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.animatetimes.com/tag/details.php?id=8870",
+        "label": "Animate Times｜2019 秋日本 TV、製作パッショーネ和製作委員會",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=MUtP6_D02gk",
+        "label": "獲日本製作委員會授權的官方全話影片頁；說明列製作、動畫工作室及 Elements Garden",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+        "label": "anemo 發行消息｜兩盒規格、發行日、附錄 CD A/B/C/D 演唱者",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5439",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song-version-c"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "z-x-code-reunion-ed-1-song-version-c",
+        "title": "ガール・ミーツ・ガール（バージョンC）",
+        "kind": "character",
+        "format": "unknown"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 4,
+    "titleJa": "ガール・ミーツ・ガール",
+    "artistDisplayName": "小倉唯、内田彩、水瀬いのり、長縄まりあ、鈴木愛奈、富田美憂",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "releases",
+          "platform_links",
+          "official_video"
+        ],
+        "note": "發行介紹列版本 D 與演唱者，待特典碟封套或曲序表確認實際音軌位置與長度。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "id": "z-x-code-reunion-ed-4",
+    "songId": "z-x-code-reunion-ed-1-song",
+    "usageLabel": "第 8–12 話片尾。TOKYO MX 首播為 2019-11-26、12-03、12-10、12-17、12-24。影碟特典 CD 版本 D。",
+    "lastVerifiedAt": "2026-12-26",
+    "sourceMode": "explicit",
+    "credits": [
+      {
+        "name": "小倉唯",
+        "role": "vocals"
+      },
+      {
+        "name": "内田彩",
+        "role": "vocals"
+      },
+      {
+        "name": "水瀬いのり",
+        "role": "vocals"
+      },
+      {
+        "name": "長縄まりあ",
+        "role": "vocals"
+      },
+      {
+        "name": "鈴木愛奈",
+        "role": "vocals"
+      },
+      {
+        "name": "富田美憂",
+        "role": "vocals"
+      },
+      {
+        "name": "織田あすか",
+        "role": "lyrics"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "composition"
+      },
+      {
+        "name": "都丸椋太",
+        "role": "arrangement"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cal.syoboi.jp/tid/5439/time",
+        "label": "しょぼいカレンダー｜TOKYO MX 每話 23:00 首播表，四個演唱版本與詞曲編",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.animatetimes.com/tag/details.php?id=8870",
+        "label": "Animate Times｜2019 秋日本 TV、製作パッショーネ和製作委員會",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=MUtP6_D02gk",
+        "label": "獲日本製作委員會授權的官方全話影片頁；說明列製作、動畫工作室及 Elements Garden",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+        "label": "anemo 發行消息｜兩盒規格、發行日、附錄 CD A/B/C/D 演唱者",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5439",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-4"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://cal.syoboi.jp/tid/5439/time",
+          "https://www.animatetimes.com/tag/details.php?id=8870",
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=MUtP6_D02gk",
+          "https://www.anemo.co.jp/movienews/dvd-blu-ray/zxtcg-20200117/",
+          "https://cal.syoboi.jp/tid/5439"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "z-x-code-reunion-ed-1-song-version-d"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "z-x-code-reunion-ed-1-song-version-d",
+        "title": "ガール・ミーツ・ガール（バージョンD）",
+        "kind": "character",
+        "format": "unknown"
+      }
+    ]
   }
 ],
-"seasonIds": [],
-      },
-    ],
 "seasonIds": [
   "2019-fall"
 ],
@@ -51272,267 +54548,723 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
     animeThemesUrl: "https://animethemes.moe/anime/assassins_pride",
     themes: [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "Share the light",
-        artistDisplayName: "Run Girls, Run!",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "assassins-pride-op-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://assassinspride-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/assassins_pride",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "avex 官方影片",
-    "url": "https://www.youtube.com/watch?v=X4n3vMXv_9k",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TVアニメ「アサシンズプライド」公式サイト：原文歌曲與用途",
-    "url": "https://assassinspride-anime.com/discography/detail.php?id=1017091",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "assassins-pride-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://assassinspride-anime.com/discography/detail.php?id=1017091"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "assassins-pride-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://assassinspride-anime.com/discography/detail.php?id=1017091"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "assassins-pride-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "assassins-pride-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://assassinspride-anime.com/discography/detail.php?id=1017091"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "Run Girls, Run!",
-    "role": "vocals"
-  },
-  {
-    "name": "只野菜摘",
-    "role": "lyrics"
-  },
-  {
-    "name": "田中秀和(MONACA)",
-    "role": "composition"
-  },
-  {
-    "name": "田中秀和(MONACA)",
-    "role": "arrangement"
-  }
-],
+        "type": "OP",
+        "sequence": 1,
+        "titleJa": "Share the light",
+        "artistDisplayName": "Run Girls, Run!",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_links"
+            ],
+            "note": "原聲帶第2碟第17軌是TV size。單曲與伴奏的長度分類及各地確切曲目待核。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播完整片尾掛字、唱片方的版本標示或各地正版曲目頁時，按缺欄位再核。"
+          }
+        ],
+        "songId": "assassins-pride-op-1-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://assassinspride-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/assassins_pride",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "avex 官方影片",
+            "url": "https://www.youtube.com/watch?v=X4n3vMXv_9k",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "url": "https://assassinspride-anime.com/discography/detail.php?id=1017091",
+            "label": "TVアニメ「アサシンズプライド」公式サイト：原文歌曲與用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5424/time",
+            "label": "日本電視播期、片頭話數與名義交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://assassinspride-anime.com/onair/",
+            "label": "官方日本TV初播時段",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/assassinspride",
+            "label": "日本原播逐話主題曲紀錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://assassinspride-anime.com/news/detail.php?id=1075438",
+            "label": "動畫官方片頭團體成員與演唱公告",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://assassinspride-anime.com/discography/detail.php?id=1017151",
+            "label": "官方原聲帶、型號、TV size與雙碟曲表",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4562475298604.html",
+            "label": "原聲帶發行型號、碟次與主題曲曲序交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017091",
+              "https://cal.syoboi.jp/tid/5424/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-op-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017091",
+              "https://assassinspride-anime.com/onair/",
+              "https://www.mau2.com/anime/assassinspride",
+              "https://cal.syoboi.jp/tid/5424/time"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-op-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017091",
+              "https://assassinspride-anime.com/news/detail.php?id=1075438",
+              "https://cal.syoboi.jp/tid/5424/time"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017091"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-op-1-song-single"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017091"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-op-1-song-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017151",
+              "https://joshinweb.jp/dp/4562475298604.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-op-1-song-tv"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017091"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "eyca-12731-b"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017091"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "eyca-12732"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017151",
+              "https://joshinweb.jp/dp/4562475298604.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "eyca-12860-12861"
+          }
+        ],
+        "credits": [
+          {
+            "name": "Run Girls, Run!",
+            "role": "vocals"
+          },
+          {
+            "name": "只野菜摘",
+            "role": "lyrics"
+          },
+          {
+            "name": "田中秀和",
+            "role": "composition"
+          },
+          {
+            "name": "田中秀和",
+            "role": "arrangement"
+          },
+          {
+            "name": "林鼓子",
+            "role": "group_member",
+            "groupName": "Run Girls, Run!"
+          },
+          {
+            "name": "森嶋優花",
+            "role": "group_member",
+            "groupName": "Run Girls, Run!"
+          },
+          {
+            "name": "厚木那奈美",
+            "role": "group_member",
+            "groupName": "Run Girls, Run!"
+          }
+        ],
+        "id": "assassins-pride-op-1",
+        "usageLabel": "第2–11話片頭（第1、12話無本曲片頭）",
+        "recordings": [
+          {
+            "id": "assassins-pride-op-1-song-single",
+            "title": "Share the light",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "assassins-pride-op-1-song-instrumental",
+            "title": "Share the light（Instrumental）",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "assassins-pride-op-1-song-tv",
+            "title": "Share the light TV size",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "eyca-12731-b",
+            "title": "Share the light",
+            "type": "single",
+            "artistDisplayName": "Run Girls, Run!",
+            "region": "JP",
+            "edition": "CD＋Blu-ray",
+            "catalogNumber": "EYCA-12731/B",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Share the light",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "assassins-pride-op-1-song-single"
+              },
+              {
+                "title": "Share the light（Instrumental）",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "assassins-pride-op-1-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "eyca-12732",
+            "title": "Share the light",
+            "type": "single",
+            "artistDisplayName": "Run Girls, Run!",
+            "region": "JP",
+            "edition": "CD",
+            "catalogNumber": "EYCA-12732",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Share the light",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "assassins-pride-op-1-song-single"
+              },
+              {
+                "title": "Share the light（Instrumental）",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "assassins-pride-op-1-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "eyca-12860-12861",
+            "title": "アサシンズプライド オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "MONACA",
+            "region": "JP",
+            "edition": "2CD",
+            "catalogNumber": "EYCA-12860～1",
+            "date": {
+              "value": "2020-01-29",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Share the light TV size",
+                "disc": 2,
+                "position": 17,
+                "recordingId": "assassins-pride-op-1-song-tv"
+              }
+            ]
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "異人たちの時間",
-        artistDisplayName: "メリダ＝アンジェル（CV：楠木ともり）",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "assassins-pride-ed-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://assassinspride-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/assassins_pride",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "Merida Angel - Topic 授權影片",
-    "url": "https://www.youtube.com/watch?v=hxkrtgupv8s",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TVアニメ「アサシンズプライド」公式サイト：原文歌曲與用途",
-    "url": "https://assassinspride-anime.com/discography/detail.php?id=1017092",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "Wikipedia：原文歌曲與用途",
-    "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "assassins-pride-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://assassinspride-anime.com/discography/detail.php?id=1017092"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "assassins-pride-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://assassinspride-anime.com/discography/detail.php?id=1017092"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "assassins-pride-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "assassins-pride-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://assassinspride-anime.com/discography/detail.php?id=1017092"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "メリダ＝アンジェル（CV：楠木ともり）",
-    "role": "vocals"
-  },
-  {
-    "name": "高橋邦幸（MONACA）",
-    "role": "composition"
-  },
-  {
-    "name": "高橋邦幸（MONACA）",
-    "role": "arrangement"
-  }
-],
-      },
+        "type": "ED",
+        "sequence": 1,
+        "titleJa": "異人たちの時間",
+        "artistDisplayName": "メリダ＝アンジェル（CV：楠木ともり）",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "原聲帶第2碟第22軌為TV size。原角色名義演唱的單曲版與伴奏另列。AWA 只核到日本曲目目錄。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得原播完整片尾掛字、唱片方的版本標示或各地正版曲目頁時，按缺欄位再核。"
+          }
+        ],
+        "songId": "assassins-pride-ed-1-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://assassinspride-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/assassins_pride",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "Merida Angel - Topic 授權影片",
+            "url": "https://www.youtube.com/watch?v=hxkrtgupv8s",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "url": "https://assassinspride-anime.com/discography/detail.php?id=1017092",
+            "label": "TVアニメ「アサシンズプライド」公式サイト：原文歌曲與用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "label": "Wikipedia：原文歌曲與用途",
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B5%E3%82%B7%E3%83%B3%E3%82%BA%E3%83%97%E3%83%A9%E3%82%A4%E3%83%89",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.mau2.com/anime/assassinspride",
+            "label": "日本原播逐話主題曲紀錄",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://assassinspride-anime.com/onair/",
+            "label": "官方日本TV初播時段",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.animatetimes.com/news/details.php?id=1577423133&p=2",
+            "label": "第12話監督與演唱者訪談說明終話片尾演出",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.tvguide.or.jp/db/anime/assassinspride/season1/episode12/",
+            "label": "第12話片尾原名及角色演唱名義",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cdinfo-master.com/albums/45624752973310/",
+            "label": "片尾單曲各軌作者與資料交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5424/time",
+            "label": "日本電視播期、片頭話數與名義交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.mynavi.jp/article/20191010-assassinspride/3",
+            "label": "演唱者訪談區別片尾完整音源與電視剪輯",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://assassinspride-anime.com/discography/detail.php?id=1017151",
+            "label": "官方原聲帶、型號、TV size與雙碟曲表",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://joshinweb.jp/dp/4562475298604.html",
+            "label": "原聲帶發行型號、碟次與主題曲曲序交叉核對",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://s.awa.fm/track/b5da9610a874c0171e70",
+            "label": "AWA 日本公開曲目頁｜異人たちの時間 TV size",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017092",
+              "https://www.mau2.com/anime/assassinspride"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-ed-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017092",
+              "https://assassinspride-anime.com/onair/",
+              "https://www.mau2.com/anime/assassinspride",
+              "https://www.animatetimes.com/news/details.php?id=1577423133&p=2",
+              "https://www.tvguide.or.jp/db/anime/assassinspride/season1/episode12/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-ed-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017092",
+              "https://cdinfo-master.com/albums/45624752973310/",
+              "https://cal.syoboi.jp/tid/5424/time"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017092",
+              "https://news.mynavi.jp/article/20191010-assassinspride/3",
+              "https://cdinfo-master.com/albums/45624752973310/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-ed-1-song-single"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017092"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-ed-1-song-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017151",
+              "https://joshinweb.jp/dp/4562475298604.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "assassins-pride-ed-1-song-tv"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017092",
+              "https://cdinfo-master.com/albums/45624752973310/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "eyca-12733"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://assassinspride-anime.com/discography/detail.php?id=1017151",
+              "https://joshinweb.jp/dp/4562475298604.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "eyca-12860-12861"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://s.awa.fm/track/b5da9610a874c0171e70"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://s.awa.fm/track/b5da9610a874c0171e70"
+          }
+        ],
+        "credits": [
+          {
+            "name": "楠木ともり（メリダ＝アンジェル）",
+            "role": "vocals"
+          },
+          {
+            "name": "只野菜摘",
+            "role": "lyrics"
+          },
+          {
+            "name": "高橋邦幸",
+            "role": "composition"
+          },
+          {
+            "name": "高橋邦幸",
+            "role": "arrangement"
+          }
+        ],
+        "id": "assassins-pride-ed-1",
+        "usageLabel": "第1–12話片尾",
+        "recordings": [
+          {
+            "id": "assassins-pride-ed-1-song-single",
+            "title": "異人たちの時間",
+            "kind": "character",
+            "format": "full"
+          },
+          {
+            "id": "assassins-pride-ed-1-song-instrumental",
+            "title": "異人たちの時間（Instrumental）",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "assassins-pride-ed-1-song-tv",
+            "title": "異人たちの時間 TV size",
+            "kind": "character",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "eyca-12733",
+            "title": "異人たちの時間",
+            "type": "single",
+            "artistDisplayName": "メリダ＝アンジェル（CV：楠木ともり）",
+            "region": "JP",
+            "edition": "CD",
+            "catalogNumber": "EYCA-12733",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "異人たちの時間",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "assassins-pride-ed-1-song-single"
+              },
+              {
+                "title": "異人たちの時間（Instrumental）",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "assassins-pride-ed-1-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "eyca-12860-12861",
+            "title": "アサシンズプライド オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "MONACA",
+            "region": "JP",
+            "edition": "2CD",
+            "catalogNumber": "EYCA-12860～1",
+            "date": {
+              "value": "2020-01-29",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "異人たちの時間 TV size",
+                "disc": 2,
+                "position": 22,
+                "recordingId": "assassins-pride-ed-1-song-tv"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "AWA",
+            "label": "日本｜異人たちの時間 TV size",
+            "url": "https://s.awa.fm/track/b5da9610a874c0171e70",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "assassins-pride-ed-1-song-tv",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ]
+      }
     ],
 "seasonIds": [
   "2019-fall"
@@ -51607,656 +55339,4223 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx107660-hgknnyaLchJW.png",
     bannerUrl:
       "https://s4.anilist.co/file/anilistcdn/media/anime/banner/107660-AxwrzHkXzYYN.jpg",
-    broadcastLabel: "2019日本TV第1期；西日本電視台常規水曜25:55–26:25、北海道日曜25:15–25:45等完整30分鐘槽，非淨片長。初回球賽延後與Netflix先行另分，不借2021或FINAL。",
+    broadcastLabel: "日本TV第1期，富士電視台節目日2019/10/9–12/25，常規水曜24:55–25:25。首、末話實播25:25（實曆10/10、12/26 01:25）。BS富士第12話2020/1/1 24:00，高知另公告2020/1/9開播。日本Netflix於2019/10/8先行配信。",
     officialSiteUrl: "https://bst-anime.com/",
     animeThemesUrl: "https://animethemes.moe/anime/beastars",
     themes: [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "Wild Side",
-        artistDisplayName: "ALI",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "note": "已核2019年秋日本TV用途；逐話及跨年最終話的實際用曲仍待直接核對，不推定其他季度。",
-    "resumeWhen": "取得同版本逐曲用話與日本實際播出日期的直接資料，核明最終話或完整使用範圍後再更新使用季度。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"songId": "beastars-op-1-song",
-"seasonIds": [
-  "2019-fall"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://bst-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/beastars",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TOHO animation 官方影片",
-    "url": "https://www.youtube.com/watch?v=bgo9dJB_icw",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "アニソンチャート：歌曲原文與用途",
-    "url": "https://animemusicranking.com/ja/series/263/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "beastars-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "beastars-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "type": "OP",
+        "sequence": 1,
+        "titleJa": "Wild Side",
+        "artistDisplayName": "ALI",
+        "followUp": [
+          {
+            "fields": [
+              "arrangement",
+              "platform_availability"
+            ],
+            "note": "已核完整版與 Anime Ver. 發行。兩版編曲有別，各話播放的剪接或錄音版本仍欠直接證據；港日連結僅核對目錄。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得當年各版完整編曲署名、原播掛字或可對照的合法版本，再核實際音源及地區播放。"
+          }
+        ],
+        "songId": "beastars-op-1-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://bst-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/beastars",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "TOHO animation 官方影片",
+            "url": "https://www.youtube.com/watch?v=bgo9dJB_icw",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "アニソンチャート：歌曲原文與用途",
+            "url": "https://animemusicranking.com/ja/series/263/",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://bst-anime.com/sp/",
+            "label": "動畫官方：第一期原播及追加台、主題曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=u5heWZ9occg",
+            "label": "Sony Music Labels 發行元資料：Wild Side 詞與曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.uta-net.com/song/277960/?target=art",
+            "label": "歌ネット：Wild Side 詞曲署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://alienlibertyinternational.com/cate/1128",
+            "label": "ALI：Wild Side 首批與通常 CD 曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.j-wave.co.jp/2019/12/191119-sonartrax-hip-hopfunk-bandaliwild-sidetvbeastars.html",
+            "label": "J-WAVE：ALI 成員訪談對照片中與完整版編曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://alienlibertyinternational.com/cate/1107",
+            "label": "ALI：Anime Ver. 數碼發行與日本 Netflix 先行日",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.billboard-japan.com/d_news/detail/82496/2",
+            "label": "Billboard JAPAN：ALI 單曲曲序及版本",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/wild-side/1537780574",
+            "label": "Apple Music 香港｜Wild Side",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577",
+            "label": "Apple Music 香港｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/wild-side/1537780574",
+            "label": "Apple Music 日本｜Wild Side",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577",
+            "label": "Apple Music 日本｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805",
+            "label": "Apple Music 香港｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805",
+            "label": "Apple Music 日本｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://bst-anime.com/sp/",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-op-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://bst-anime.com/sp/",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-op-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=u5heWZ9occg",
+              "https://www.uta-net.com/song/277960/?target=art"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://news.j-wave.co.jp/2019/12/191119-sonartrax-hip-hopfunk-bandaliwild-sidetvbeastars.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-op-1-song-full"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://alienlibertyinternational.com/cate/1107",
+              "https://www.billboard-japan.com/d_news/detail/82496/2",
+              "https://news.j-wave.co.jp/2019/12/191119-sonartrax-hip-hopfunk-bandaliwild-sidetvbeastars.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-op-1-song-anime"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://www.billboard-japan.com/d_news/detail/82496/2"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "ali-005"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://www.billboard-japan.com/d_news/detail/82496/2"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "ali-006"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side/1537780574"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/wild-side/1537780574"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side/1537780574",
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1537780573"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side/1537780574"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/wild-side/1537780574"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side/1537780574",
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1537780573"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1537778804"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1537778804"
+          }
+        ],
+        "id": "beastars-op-1",
+        "usageLabel": "第2–12話片頭曲。第1話無片頭，曲目另作第1話片尾。",
+        "credits": [
+          {
+            "name": "ALI",
+            "role": "vocals"
+          },
+          {
+            "name": "LEO",
+            "role": "lyrics"
+          },
+          {
+            "name": "JUA",
+            "role": "lyrics"
+          },
+          {
+            "name": "ALI",
+            "role": "composition"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "beastars-op-1-song-full",
+            "title": "Wild Side",
+            "kind": "vocal",
+            "format": "full"
+          },
+          {
+            "id": "beastars-op-1-song-anime",
+            "title": "Wild Side -Anime Ver.-",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "ali-005",
+            "title": "Wild Side",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "edition": "初回限定盤 CD＋DVD",
+            "catalogNumber": "ALI-005",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "ali-006",
+            "title": "Wild Side",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "edition": "通常盤 CD",
+            "catalogNumber": "ALI-006",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1537780573",
+            "title": "Wild Side",
+            "type": "ep",
+            "artistDisplayName": "ALI",
+            "region": "HK",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537780573",
+            "title": "Wild Side",
+            "type": "ep",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1537778804",
+            "title": "Wild Side -Anime Ver.-",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "HK",
+            "date": {
+              "value": "2019-10-09",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537778804",
+            "title": "Wild Side -Anime Ver.-",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "date": {
+              "value": "2019-10-09",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Wild Side",
+            "url": "https://music.apple.com/hk/song/wild-side/1537780574",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-op-1-song-full",
+            "releaseId": "apple-hk-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-hk-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Wild Side",
+            "url": "https://music.apple.com/jp/song/wild-side/1537780574",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-op-1-song-full",
+            "releaseId": "apple-jp-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-jp-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-hk-1537778804",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-jp-1537778804",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "Le zoo",
-        artistDisplayName: "YURiKA",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "note": "已核2019年秋日本TV用途；逐話及跨年最終話的實際用曲仍待直接核對，不推定其他季度。",
-    "resumeWhen": "取得同版本逐曲用話與日本實際播出日期的直接資料，核明最終話或完整使用範圍後再更新使用季度。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"songId": "beastars-ed-1-song",
-"seasonIds": [
-  "2019-fall"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://bst-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/beastars",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TOHO animation 官方影片",
-    "url": "https://www.youtube.com/watch?v=rMweKnCCQXg",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "アニソンチャート：歌曲原文與用途",
-    "url": "https://animemusicranking.com/ja/series/263/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "beastars-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "beastars-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/",
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "YURiKA",
-    "role": "vocals"
-  },
-  {
-    "name": "唐沢美帆",
-    "role": "lyrics"
-  },
-  {
-    "name": "神前 暁",
-    "role": "composition"
-  },
-  {
-    "name": "神前 暁",
-    "role": "arrangement"
-  }
-],
+        "type": "ED",
+        "sequence": 1,
+        "titleJa": "Le zoo",
+        "artistDisplayName": "YURiKA",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "已分別核對動畫盤／數碼發行的演唱和伴奏，以及另發的 TV サイズ。一般單曲音源的格式及港日播放仍待核實。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得發行者對一般單曲各軌長版或剪輯的標示，或可驗證的港日播放紀錄。"
+          }
+        ],
+        "songId": "beastars-ed-1-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://bst-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/beastars",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "TOHO animation 官方影片",
+            "url": "https://www.youtube.com/watch?v=rMweKnCCQXg",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "アニソンチャート：歌曲原文與用途",
+            "url": "https://animemusicranking.com/ja/series/263/",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.yu-ri-ka.com/discography/lezoo/",
+            "label": "YURiKA：Le zoo 動畫盤、藝人盤及曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://monaca.jp/wiki/BEASTARS",
+            "label": "動畫音樂製作 MONACA：曲目、演奏者與逐話用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://tohoentertainmentonline.com/shop/g/gTASC01003/",
+            "label": "TOHO：Le zoo 實體動畫盤",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934",
+            "label": "Apple Music 日本｜Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934",
+            "label": "Apple Music 香港｜Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/le-zoo/1486723571",
+            "label": "Apple Music 香港｜Le zoo",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/le-zoo-instrumental/1486723588",
+            "label": "Apple Music 香港｜Le zoo(Instrumental)",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/le-zoo/1486723571",
+            "label": "Apple Music 日本｜Le zoo",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/le-zoo-instrumental/1486723588",
+            "label": "Apple Music 日本｜Le zoo(Instrumental)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-1-song-vocal"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-1-song-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934",
+              "https://music.apple.com/hk/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-1-song-tv"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "thcs-60253"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "thcs-60254"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/le-zoo/1486723571"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/le-zoo/1486723571"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/le-zoo-instrumental/1486723588"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/le-zoo-instrumental/1486723588"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/le-zoo/1486723571",
+              "https://music.apple.com/hk/song/le-zoo-instrumental/1486723588"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1486723569"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/le-zoo/1486723571"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/le-zoo/1486723571"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/le-zoo-instrumental/1486723588"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/le-zoo-instrumental/1486723588"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/le-zoo/1486723571",
+              "https://music.apple.com/jp/song/le-zoo-instrumental/1486723588"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1486723569"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1483038930"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1483038930"
+          }
+        ],
+        "credits": [
+          {
+            "name": "YURiKA",
+            "role": "vocals"
+          },
+          {
+            "name": "唐沢美帆",
+            "role": "lyrics"
+          },
+          {
+            "name": "神前 暁",
+            "role": "composition"
+          },
+          {
+            "name": "神前 暁",
+            "role": "arrangement"
+          }
+        ],
+        "id": "beastars-ed-1",
+        "usageLabel": "第2、5、8、9話片尾曲。",
+        "recordings": [
+          {
+            "id": "beastars-ed-1-song-vocal",
+            "title": "Le zoo",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-1-song-instrumental",
+            "title": "Le zoo(Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-1-song-tv",
+            "title": "Le zoo(TVサイズ)",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "thcs-60253",
+            "title": "Le zoo",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "edition": "アニメ盤",
+            "catalogNumber": "THCS-60253",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Le zoo",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-1-song-vocal"
+              },
+              {
+                "title": "Le zoo(Instrumental)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-ed-1-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "thcs-60254",
+            "title": "Le zoo",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "edition": "アーティスト盤",
+            "catalogNumber": "THCS-60254",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Le zoo",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-1-song-vocal"
+              },
+              {
+                "title": "Le zoo(Instrumental)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-ed-1-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1486723569",
+            "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+            "type": "ep",
+            "artistDisplayName": "YURiKA",
+            "region": "HK",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Le zoo",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-1-song-vocal"
+              },
+              {
+                "title": "Le zoo(Instrumental)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-ed-1-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1486723569",
+            "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+            "type": "ep",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Le zoo",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-1-song-vocal"
+              },
+              {
+                "title": "Le zoo(Instrumental)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-ed-1-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1483038930",
+            "title": "Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "HK",
+            "date": {
+              "value": "2019-10-17",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-1-song-tv"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1483038930",
+            "title": "Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "date": {
+              "value": "2019-10-17",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-1-song-tv"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Le zoo",
+            "url": "https://music.apple.com/hk/song/le-zoo/1486723571",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-1-song-vocal",
+            "releaseId": "apple-hk-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Le zoo(Instrumental)",
+            "url": "https://music.apple.com/hk/song/le-zoo-instrumental/1486723588",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-1-song-instrumental",
+            "releaseId": "apple-hk-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Le zoo",
+            "url": "https://music.apple.com/jp/song/le-zoo/1486723571",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-1-song-vocal",
+            "releaseId": "apple-jp-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Le zoo(Instrumental)",
+            "url": "https://music.apple.com/jp/song/le-zoo-instrumental/1486723588",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-1-song-instrumental",
+            "releaseId": "apple-jp-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "url": "https://music.apple.com/hk/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-1-song-tv",
+            "releaseId": "apple-hk-1483038930",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Le zoo(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "url": "https://music.apple.com/jp/song/le-zoo-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483038934",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-1-song-tv",
+            "releaseId": "apple-jp-1483038930",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 2,
-        titleJa: "眠れる本能",
-        artistDisplayName: "YURiKA",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "note": "已核2019年秋日本TV用途；逐話及跨年最終話的實際用曲仍待直接核對，不推定其他季度。",
-    "resumeWhen": "取得同版本逐曲用話與日本實際播出日期的直接資料，核明最終話或完整使用範圍後再更新使用季度。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"songId": "beastars-ed-2-song",
-"seasonIds": [
-  "2019-fall"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://bst-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/beastars",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TOHO animation 官方影片",
-    "url": "https://www.youtube.com/watch?v=s_mb4D2RPRs",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "アニソンチャート：歌曲原文與用途",
-    "url": "https://animemusicranking.com/ja/series/263/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "beastars-ed-2-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-2",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "beastars-ed-2-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-2",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/",
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "YURiKA",
-    "role": "vocals"
-  },
-  {
-    "name": "唐沢美帆",
-    "role": "lyrics"
-  },
-  {
-    "name": "広川恵一",
-    "role": "composition"
-  },
-  {
-    "name": "広川恵一",
-    "role": "arrangement"
-  }
-],
+        "type": "ED",
+        "sequence": 2,
+        "titleJa": "眠れる本能",
+        "artistDisplayName": "YURiKA",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "已分別核對動畫盤／數碼發行的演唱和伴奏，以及另發的 TV サイズ。一般單曲音源的格式及港日播放仍待核實。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得發行者對一般單曲各軌長版或剪輯的標示，或可驗證的港日播放紀錄。"
+          }
+        ],
+        "songId": "beastars-ed-2-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://bst-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/beastars",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "TOHO animation 官方影片",
+            "url": "https://www.youtube.com/watch?v=s_mb4D2RPRs",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "アニソンチャート：歌曲原文與用途",
+            "url": "https://animemusicranking.com/ja/series/263/",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.yu-ri-ka.com/discography/lezoo/",
+            "label": "YURiKA：Le zoo 動畫盤、藝人盤及曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://monaca.jp/wiki/BEASTARS",
+            "label": "動畫音樂製作 MONACA：曲目、演奏者與逐話用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://tohoentertainmentonline.com/shop/g/gTASC01003/",
+            "label": "TOHO：Le zoo 實體動畫盤",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266",
+            "label": "Apple Music 日本｜眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266",
+            "label": "Apple Music 香港｜眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575",
+            "label": "Apple Music 香港｜眠れる本能",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594",
+            "label": "Apple Music 香港｜眠れる本能(Instrumental)",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575",
+            "label": "Apple Music 日本｜眠れる本能",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594",
+            "label": "Apple Music 日本｜眠れる本能(Instrumental)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-2-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-2"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-2-song-vocal"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-2-song-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266",
+              "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-2-song-tv"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "thcs-60253"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575",
+              "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1486723569"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575",
+              "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1486723569"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1483939264"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1483939264"
+          }
+        ],
+        "credits": [
+          {
+            "name": "YURiKA",
+            "role": "vocals"
+          },
+          {
+            "name": "唐沢美帆",
+            "role": "lyrics"
+          },
+          {
+            "name": "広川恵一",
+            "role": "composition"
+          },
+          {
+            "name": "広川恵一",
+            "role": "arrangement"
+          }
+        ],
+        "id": "beastars-ed-2",
+        "usageLabel": "第3、7、10話片尾曲。",
+        "recordings": [
+          {
+            "id": "beastars-ed-2-song-vocal",
+            "title": "眠れる本能",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-2-song-instrumental",
+            "title": "眠れる本能(Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-2-song-tv",
+            "title": "眠れる本能(TVサイズ)",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "thcs-60253",
+            "title": "Le zoo",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "edition": "アニメ盤",
+            "catalogNumber": "THCS-60253",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "眠れる本能",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "beastars-ed-2-song-vocal"
+              },
+              {
+                "title": "眠れる本能(Instrumental)",
+                "disc": 1,
+                "position": 5,
+                "recordingId": "beastars-ed-2-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1486723569",
+            "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+            "type": "ep",
+            "artistDisplayName": "YURiKA",
+            "region": "HK",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "眠れる本能",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "beastars-ed-2-song-vocal"
+              },
+              {
+                "title": "眠れる本能(Instrumental)",
+                "disc": 1,
+                "position": 5,
+                "recordingId": "beastars-ed-2-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1486723569",
+            "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+            "type": "ep",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "眠れる本能",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "beastars-ed-2-song-vocal"
+              },
+              {
+                "title": "眠れる本能(Instrumental)",
+                "disc": 1,
+                "position": 5,
+                "recordingId": "beastars-ed-2-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1483939264",
+            "title": "眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "HK",
+            "date": {
+              "value": "2019-10-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-2-song-tv"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1483939264",
+            "title": "眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "date": {
+              "value": "2019-10-24",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-2-song-tv"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜眠れる本能",
+            "url": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-2-song-vocal",
+            "releaseId": "apple-hk-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜眠れる本能(Instrumental)",
+            "url": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-2-song-instrumental",
+            "releaseId": "apple-hk-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜眠れる本能",
+            "url": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD/1486723575",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-2-song-vocal",
+            "releaseId": "apple-jp-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜眠れる本能(Instrumental)",
+            "url": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-instrumental/1486723594",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-2-song-instrumental",
+            "releaseId": "apple-jp-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "url": "https://music.apple.com/hk/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-2-song-tv",
+            "releaseId": "apple-hk-1483939264",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜眠れる本能(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "url": "https://music.apple.com/jp/song/%E7%9C%A0%E3%82%8C%E3%82%8B%E6%9C%AC%E8%83%BD-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1483939266",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-2-song-tv",
+            "releaseId": "apple-jp-1483939264",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 3,
-        titleJa: "マーブル",
-        artistDisplayName: "YURiKA",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "note": "已核2019年秋日本TV用途；逐話及跨年最終話的實際用曲仍待直接核對，不推定其他季度。",
-    "resumeWhen": "取得同版本逐曲用話與日本實際播出日期的直接資料，核明最終話或完整使用範圍後再更新使用季度。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"songId": "beastars-ed-3-song",
-"seasonIds": [
-  "2019-fall"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://bst-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/beastars",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TOHO animation 官方影片",
-    "url": "https://www.youtube.com/watch?v=A8JUszX9sZ8",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "アニソンチャート：歌曲原文與用途",
-    "url": "https://animemusicranking.com/ja/series/263/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "beastars-ed-3-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-3",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "beastars-ed-3-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-3",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/",
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "YURiKA",
-    "role": "vocals"
-  },
-  {
-    "name": "唐沢美帆",
-    "role": "lyrics"
-  },
-  {
-    "name": "高橋邦幸",
-    "role": "composition"
-  },
-  {
-    "name": "高橋邦幸",
-    "role": "arrangement"
-  }
-],
+        "type": "ED",
+        "sequence": 3,
+        "titleJa": "マーブル",
+        "artistDisplayName": "YURiKA",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "已分別核對動畫盤／數碼發行的演唱和伴奏，以及另發的 TV サイズ。一般單曲音源的格式及港日播放仍待核實。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得發行者對一般單曲各軌長版或剪輯的標示，或可驗證的港日播放紀錄。"
+          }
+        ],
+        "songId": "beastars-ed-3-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://bst-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/beastars",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "TOHO animation 官方影片",
+            "url": "https://www.youtube.com/watch?v=A8JUszX9sZ8",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "アニソンチャート：歌曲原文與用途",
+            "url": "https://animemusicranking.com/ja/series/263/",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.yu-ri-ka.com/discography/lezoo/",
+            "label": "YURiKA：Le zoo 動畫盤、藝人盤及曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://monaca.jp/wiki/BEASTARS",
+            "label": "動畫音樂製作 MONACA：曲目、演奏者與逐話用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://tohoentertainmentonline.com/shop/g/gTASC01003/",
+            "label": "TOHO：Le zoo 實體動畫盤",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813",
+            "label": "Apple Music 日本｜マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813",
+            "label": "Apple Music 香港｜マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585",
+            "label": "Apple Music 香港｜マーブル",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595",
+            "label": "Apple Music 香港｜マーブル(Instrumental)",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585",
+            "label": "Apple Music 日本｜マーブル",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595",
+            "label": "Apple Music 日本｜マーブル(Instrumental)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-3-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-3"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://monaca.jp/wiki/BEASTARS"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-3-song-vocal"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-3-song-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813",
+              "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-3-song-tv"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/discography/lezoo/",
+              "https://tohoentertainmentonline.com/shop/g/gTASC01003/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "thcs-60253"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585",
+              "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1486723569"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585",
+              "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1486723569"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1484768812"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1484768812"
+          }
+        ],
+        "credits": [
+          {
+            "name": "YURiKA",
+            "role": "vocals"
+          },
+          {
+            "name": "唐沢美帆",
+            "role": "lyrics"
+          },
+          {
+            "name": "高橋邦幸",
+            "role": "composition"
+          },
+          {
+            "name": "高橋邦幸",
+            "role": "arrangement"
+          }
+        ],
+        "id": "beastars-ed-3",
+        "usageLabel": "第4、6、11話片尾曲。",
+        "recordings": [
+          {
+            "id": "beastars-ed-3-song-vocal",
+            "title": "マーブル",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-3-song-instrumental",
+            "title": "マーブル(Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-3-song-tv",
+            "title": "マーブル(TVサイズ)",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "thcs-60253",
+            "title": "Le zoo",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "edition": "アニメ盤",
+            "catalogNumber": "THCS-60253",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "マーブル",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "beastars-ed-3-song-vocal"
+              },
+              {
+                "title": "マーブル(Instrumental)",
+                "disc": 1,
+                "position": 6,
+                "recordingId": "beastars-ed-3-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1486723569",
+            "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+            "type": "ep",
+            "artistDisplayName": "YURiKA",
+            "region": "HK",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "マーブル",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "beastars-ed-3-song-vocal"
+              },
+              {
+                "title": "マーブル(Instrumental)",
+                "disc": 1,
+                "position": 6,
+                "recordingId": "beastars-ed-3-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1486723569",
+            "title": "TVアニメ「BEASTARS」エンディングテーマ「Le zoo」アニメ盤",
+            "type": "ep",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "date": {
+              "value": "2019-11-20",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "マーブル",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "beastars-ed-3-song-vocal"
+              },
+              {
+                "title": "マーブル(Instrumental)",
+                "disc": 1,
+                "position": 6,
+                "recordingId": "beastars-ed-3-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1484768812",
+            "title": "マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "HK",
+            "date": {
+              "value": "2019-10-31",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-3-song-tv"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1484768812",
+            "title": "マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "date": {
+              "value": "2019-10-31",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-3-song-tv"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜マーブル",
+            "url": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-3-song-vocal",
+            "releaseId": "apple-hk-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜マーブル(Instrumental)",
+            "url": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-3-song-instrumental",
+            "releaseId": "apple-hk-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜マーブル",
+            "url": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB/1486723585",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-3-song-vocal",
+            "releaseId": "apple-jp-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜マーブル(Instrumental)",
+            "url": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-instrumental/1486723595",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-3-song-instrumental",
+            "releaseId": "apple-jp-1486723569",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "url": "https://music.apple.com/hk/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-3-song-tv",
+            "releaseId": "apple-hk-1484768812",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜マーブル(TVサイズ) (TVアニメ「BEASTARS」エンディングテーマ)",
+            "url": "https://music.apple.com/jp/song/%E3%83%9E%E3%83%BC%E3%83%96%E3%83%AB-tv%E3%82%B5%E3%82%A4%E3%82%BA-tv%E3%82%A2%E3%83%8B%E3%83%A1-beastars-%E3%82%A8%E3%83%B3%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%86%E3%83%BC%E3%83%9E/1484768813",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-3-song-tv",
+            "releaseId": "apple-jp-1484768812",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ]
       },
       {
-        type: "ED",
-        sequence: 4,
-        titleJa: "月に浮かぶ物語",
-        artistDisplayName: "YURiKA",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "note": "已核2019年秋日本TV用途；逐話及跨年最終話的實際用曲仍待直接核對，不推定其他季度。",
-    "resumeWhen": "取得同版本逐曲用話與日本實際播出日期的直接資料，核明最終話或完整使用範圍後再更新使用季度。",
-    "checkedAt": "2026-10-31"
-  }
-],
-"songId": "beastars-ed-4-song",
-"seasonIds": [
-  "2019-fall"
-],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://bst-anime.com/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/beastars",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "YURiKA - Topic 授權影片",
-    "url": "https://www.youtube.com/watch?v=SiP3e1bD4F4",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "アニソンチャート：歌曲原文與用途",
-    "url": "https://animemusicranking.com/ja/series/263/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "YURiKA Official Website：歌曲原文與用途",
-    "url": "https://www.yu-ri-ka.com/news/191226/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "beastars-ed-4-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-4",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "beastars-ed-4-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-4",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "beastars-ed-4-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://www.yu-ri-ka.com/news/191226/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "beastars-ed-4",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.yu-ri-ka.com/news/191226/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://bst-anime.com/",
-      "https://animemusicranking.com/ja/series/263/"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "YURiKA",
-    "role": "vocals"
-  },
-  {
-    "name": "唐沢美帆",
-    "role": "lyrics"
-  },
-  {
-    "name": "神前 暁",
-    "role": "composition"
-  },
-  {
-    "name": "広川恵一",
-    "role": "arrangement"
-  }
-],
+        "type": "ED",
+        "sequence": 4,
+        "titleJa": "月に浮かぶ物語",
+        "artistDisplayName": "YURiKA",
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability"
+            ],
+            "note": "第12話 TV サイズ收錄於第1卷特典，與日語數碼單曲分列。單曲兩軌長度版本及實際港日播放仍待核實。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得發行商標示的單曲版本或可驗證的港日播放紀錄。"
+          }
+        ],
+        "songId": "beastars-ed-4-song",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "sourceMode": "explicit",
+        "sources": [
+          {
+            "label": "動畫官方網站",
+            "url": "https://bst-anime.com/",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "label": "AnimeThemes",
+            "url": "https://animethemes.moe/anime/beastars",
+            "language": "en",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "YURiKA - Topic 授權影片",
+            "url": "https://www.youtube.com/watch?v=SiP3e1bD4F4",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-09-02"
+          },
+          {
+            "label": "アニソンチャート：歌曲原文與用途",
+            "url": "https://animemusicranking.com/ja/series/263/",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.yu-ri-ka.com/news/191226/",
+            "label": "YURiKA：第12話片尾、日語翻唱及發行",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://monaca.jp/wiki/BEASTARS",
+            "label": "動畫音樂製作 MONACA：曲目、演奏者與逐話用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://monaca.jp/wiki/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E%28%E6%9B%B2%29",
+            "label": "MONACA：日語錄音、實體附錄 CD 和數碼版曲位",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://tohoentertainmentonline.com/shop/g/gTASD01153/",
+            "label": "TOHO：第12話片尾 TV サイズ商品曲目",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611",
+            "label": "Apple Music 香港｜月に浮かぶ物語",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613",
+            "label": "Apple Music 香港｜月に浮かぶ物語 (Instrumental)",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611",
+            "label": "Apple Music 日本｜月に浮かぶ物語",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613",
+            "label": "Apple Music 日本｜月に浮かぶ物語 (Instrumental)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "lastVerifiedAt": "2026-12-27",
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/news/191226/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-4-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/news/191226/",
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-4"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/news/191226/",
+              "https://monaca.jp/wiki/BEASTARS"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://www.yu-ri-ka.com/news/191226/",
+              "https://monaca.jp/wiki/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E%28%E6%9B%B2%29"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-4-song-japanese"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E%28%E6%9B%B2%29"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-4-song-instrumental"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E%28%E6%9B%B2%29",
+              "https://tohoentertainmentonline.com/shop/g/gTASD01153/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-4-song-ep12"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E%28%E6%9B%B2%29",
+              "https://tohoentertainmentonline.com/shop/g/gTASD01153/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "tbr29241d-2"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E%28%E6%9B%B2%29",
+              "https://tohoentertainmentonline.com/shop/g/gTASD01153/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "tdv29245d-2"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611",
+              "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1490510609"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611",
+              "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1490510609"
+          }
+        ],
+        "credits": [
+          {
+            "name": "YURiKA",
+            "role": "vocals"
+          },
+          {
+            "name": "唐沢美帆",
+            "role": "lyrics"
+          },
+          {
+            "name": "神前 暁",
+            "role": "composition"
+          },
+          {
+            "name": "広川恵一",
+            "role": "arrangement"
+          }
+        ],
+        "id": "beastars-ed-4",
+        "usageLabel": "第12話片尾曲。插曲〈A Tale of Moon〉的日語翻唱。",
+        "recordings": [
+          {
+            "id": "beastars-ed-4-song-japanese",
+            "title": "月に浮かぶ物語",
+            "kind": "vocal",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-4-song-instrumental",
+            "title": "月に浮かぶ物語 (Instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
+          },
+          {
+            "id": "beastars-ed-4-song-ep12",
+            "title": "月に浮かぶ物語 -ep12-",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "tbr29241d-2",
+            "title": "TVアニメ「BEASTARS」スペシャルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "JP",
+            "edition": "Vol.1 初回限定 Blu-ray 特典 CD",
+            "catalogNumber": "TBR29241D-2",
+            "date": {
+              "value": "2020-03-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "月に浮かぶ物語 -ep12-",
+                "disc": 1,
+                "position": 19,
+                "recordingId": "beastars-ed-4-song-ep12"
+              }
+            ]
+          },
+          {
+            "id": "tdv29245d-2",
+            "title": "TVアニメ「BEASTARS」スペシャルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "JP",
+            "edition": "Vol.1 初回限定 DVD 特典 CD",
+            "catalogNumber": "TDV29245D-2",
+            "date": {
+              "value": "2020-03-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "月に浮かぶ物語 -ep12-",
+                "disc": 1,
+                "position": 19,
+                "recordingId": "beastars-ed-4-song-ep12"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1490510609",
+            "title": "月に浮かぶ物語",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "HK",
+            "date": {
+              "value": "2019-12-26",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "月に浮かぶ物語",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-4-song-japanese"
+              },
+              {
+                "title": "月に浮かぶ物語 (Instrumental)",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "beastars-ed-4-song-instrumental"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1490510609",
+            "title": "月に浮かぶ物語",
+            "type": "single",
+            "artistDisplayName": "YURiKA",
+            "region": "JP",
+            "date": {
+              "value": "2019-12-26",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "月に浮かぶ物語",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-ed-4-song-japanese"
+              },
+              {
+                "title": "月に浮かぶ物語 (Instrumental)",
+                "disc": 1,
+                "position": 2,
+                "recordingId": "beastars-ed-4-song-instrumental"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜月に浮かぶ物語",
+            "url": "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-4-song-japanese",
+            "releaseId": "apple-hk-1490510609",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜月に浮かぶ物語 (Instrumental)",
+            "url": "https://music.apple.com/hk/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-4-song-instrumental",
+            "releaseId": "apple-hk-1490510609",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜月に浮かぶ物語",
+            "url": "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E/1490510611",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-4-song-japanese",
+            "releaseId": "apple-jp-1490510609",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜月に浮かぶ物語 (Instrumental)",
+            "url": "https://music.apple.com/jp/song/%E6%9C%88%E3%81%AB%E6%B5%AE%E3%81%8B%E3%81%B6%E7%89%A9%E8%AA%9E-instrumental/1490510613",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-4-song-instrumental",
+            "releaseId": "apple-jp-1490510609",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ]
       },
+      {
+        "id": "beastars-ed-5",
+        "type": "ED",
+        "sequence": 5,
+        "songId": "beastars-op-1-song",
+        "titleJa": "Wild Side",
+        "artistDisplayName": "ALI",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "usageLabel": "第1話特別片尾曲。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "credits": [
+          {
+            "name": "ALI",
+            "role": "vocals"
+          },
+          {
+            "name": "LEO",
+            "role": "lyrics"
+          },
+          {
+            "name": "JUA",
+            "role": "lyrics"
+          },
+          {
+            "name": "ALI",
+            "role": "composition"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://bst-anime.com/sp/",
+            "label": "動畫官方：第一期原播及追加台、主題曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=u5heWZ9occg",
+            "label": "Sony Music Labels 發行元資料：Wild Side 詞與曲",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.uta-net.com/song/277960/?target=art",
+            "label": "歌ネット：Wild Side 詞曲署名",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://alienlibertyinternational.com/cate/1128",
+            "label": "ALI：Wild Side 首批與通常 CD 曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://news.j-wave.co.jp/2019/12/191119-sonartrax-hip-hopfunk-bandaliwild-sidetvbeastars.html",
+            "label": "J-WAVE：ALI 成員訪談對照片中與完整版編曲",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://alienlibertyinternational.com/cate/1107",
+            "label": "ALI：Anime Ver. 數碼發行與日本 Netflix 先行日",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.billboard-japan.com/d_news/detail/82496/2",
+            "label": "Billboard JAPAN：ALI 單曲曲序及版本",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/wild-side/1537780574",
+            "label": "Apple Music 香港｜Wild Side",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577",
+            "label": "Apple Music 香港｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/wild-side/1537780574",
+            "label": "Apple Music 日本｜Wild Side",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577",
+            "label": "Apple Music 日本｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805",
+            "label": "Apple Music 香港｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805",
+            "label": "Apple Music 日本｜Wild Side -Anime Ver.-",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://bst-anime.com/sp/",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-op-1-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://bst-anime.com/sp/",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-5"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=u5heWZ9occg",
+              "https://www.uta-net.com/song/277960/?target=art"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://news.j-wave.co.jp/2019/12/191119-sonartrax-hip-hopfunk-bandaliwild-sidetvbeastars.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-op-1-song-full"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://alienlibertyinternational.com/cate/1107",
+              "https://www.billboard-japan.com/d_news/detail/82496/2",
+              "https://news.j-wave.co.jp/2019/12/191119-sonartrax-hip-hopfunk-bandaliwild-sidetvbeastars.html"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-op-1-song-anime"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://www.billboard-japan.com/d_news/detail/82496/2"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "ali-005"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://alienlibertyinternational.com/cate/1128",
+              "https://www.billboard-japan.com/d_news/detail/82496/2"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "ali-006"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side/1537780574"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/wild-side/1537780574"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side/1537780574",
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1537780573"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side/1537780574"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/wild-side/1537780574"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side/1537780574",
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1537780573"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1537778804"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1537778804"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "beastars-op-1-song-full",
+            "title": "Wild Side",
+            "kind": "vocal",
+            "format": "full"
+          },
+          {
+            "id": "beastars-op-1-song-anime",
+            "title": "Wild Side -Anime Ver.-",
+            "kind": "vocal",
+            "format": "tv"
+          }
+        ],
+        "releases": [
+          {
+            "id": "ali-005",
+            "title": "Wild Side",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "edition": "初回限定盤 CD＋DVD",
+            "catalogNumber": "ALI-005",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "ali-006",
+            "title": "Wild Side",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "edition": "通常盤 CD",
+            "catalogNumber": "ALI-006",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1537780573",
+            "title": "Wild Side",
+            "type": "ep",
+            "artistDisplayName": "ALI",
+            "region": "HK",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537780573",
+            "title": "Wild Side",
+            "type": "ep",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "date": {
+              "value": "2019-11-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-full"
+              },
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1537778804",
+            "title": "Wild Side -Anime Ver.-",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "HK",
+            "date": {
+              "value": "2019-10-09",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1537778804",
+            "title": "Wild Side -Anime Ver.-",
+            "type": "single",
+            "artistDisplayName": "ALI",
+            "region": "JP",
+            "date": {
+              "value": "2019-10-09",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Wild Side -Anime Ver.-",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "beastars-op-1-song-anime"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Wild Side",
+            "url": "https://music.apple.com/hk/song/wild-side/1537780574",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-op-1-song-full",
+            "releaseId": "apple-hk-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537780577",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-hk-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Wild Side",
+            "url": "https://music.apple.com/jp/song/wild-side/1537780574",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-op-1-song-full",
+            "releaseId": "apple-jp-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537780577",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-jp-1537780573",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/hk/song/wild-side-anime-ver/1537778805",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-hk-1537778804",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Wild Side -Anime Ver.-",
+            "url": "https://music.apple.com/jp/song/wild-side-anime-ver/1537778805",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-op-1-song-anime",
+            "releaseId": "apple-jp-1537778804",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "arrangement",
+              "platform_availability",
+              "official_video"
+            ],
+            "note": "已核完整版與 Anime Ver. 發行。兩版編曲有別，各話播放的剪接或錄音版本仍欠直接證據；港日連結僅核對目錄。第1話片尾影片待查。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得當年各版完整編曲署名、原播掛字或可對照的合法版本，再核實際音源及地區播放。"
+          }
+        ]
+      },
+      {
+        "id": "beastars-in-1",
+        "type": "IN",
+        "sequence": 1,
+        "songId": "beastars-many-stories-song",
+        "titleJa": "Many Stories",
+        "artistDisplayName": "Chica",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "usageLabel": "第1話插曲。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "credits": [
+          {
+            "name": "Chica",
+            "role": "vocals"
+          },
+          {
+            "name": "Chica",
+            "role": "lyrics"
+          },
+          {
+            "name": "神前 暁",
+            "role": "composition"
+          },
+          {
+            "name": "神前 暁",
+            "role": "arrangement"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://monaca.jp/wiki/BEASTARS",
+            "label": "動畫音樂製作 MONACA：曲目、演奏者與逐話用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://monaca.jp/wiki/Many_Stories",
+            "label": "MONACA：Many Stories 演唱、創作及原聲帶",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://books.rakuten.co.jp/rb/16100775/",
+            "label": "樂天 Books：OST 實體發行與碟軌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/many-stories/1489576192",
+            "label": "Apple Music 香港｜Many Stories",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/many-stories/1489576192",
+            "label": "Apple Music 日本｜Many Stories",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/Many_Stories",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-many-stories-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/Many_Stories",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-in-1"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/Many_Stories"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/Many_Stories"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-many-stories-song-ost"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/Many_Stories",
+              "https://books.rakuten.co.jp/rb/16100775/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "thca-60258"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/many-stories/1489576192"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/many-stories/1489576192"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/many-stories/1489576192"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1489576181"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/many-stories/1489576192"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/many-stories/1489576192"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/many-stories/1489576192"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1489576181"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "beastars-many-stories-song-ost",
+            "title": "Many Stories",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "thca-60258",
+            "title": "TVアニメ「BEASTARS」オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "JP",
+            "edition": "CD",
+            "catalogNumber": "THCA-60258",
+            "date": {
+              "value": "2019-12-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Many Stories",
+                "disc": 1,
+                "position": 8,
+                "recordingId": "beastars-many-stories-song-ost"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1489576181",
+            "title": "TVアニメ「BEASTARS」オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "HK",
+            "date": {
+              "value": "2019-12-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Many Stories",
+                "disc": 1,
+                "position": 8,
+                "recordingId": "beastars-many-stories-song-ost"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1489576181",
+            "title": "TVアニメ「BEASTARS」オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "JP",
+            "date": {
+              "value": "2019-12-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Many Stories",
+                "disc": 1,
+                "position": 8,
+                "recordingId": "beastars-many-stories-song-ost"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜Many Stories",
+            "url": "https://music.apple.com/hk/song/many-stories/1489576192",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-many-stories-song-ost",
+            "releaseId": "apple-hk-1489576181",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜Many Stories",
+            "url": "https://music.apple.com/jp/song/many-stories/1489576192",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-many-stories-song-ost",
+            "releaseId": "apple-jp-1489576181",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "official_video"
+            ],
+            "note": "已核原聲帶所收演唱音源。各話所用剪輯、確切片中錄音、官方影片及港日播放仍有待核實。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得正版分話音源資料、官方有對應版本的影片或可驗證的港日播放紀錄再核。"
+          }
+        ]
+      },
+      {
+        "id": "beastars-in-2",
+        "type": "IN",
+        "sequence": 2,
+        "songId": "beastars-ed-4-song",
+        "titleJa": "A Tale of Moon",
+        "artistDisplayName": "Chica",
+        "seasonIds": [
+          "2019-fall"
+        ],
+        "usageLabel": "第3、5、10話插曲。Chica 英語演唱，與第12話片尾為同曲不同錄音。",
+        "lastVerifiedAt": "2026-12-27",
+        "sourceMode": "explicit",
+        "credits": [
+          {
+            "name": "Chica",
+            "role": "vocals"
+          },
+          {
+            "name": "唐沢美帆",
+            "role": "lyrics"
+          },
+          {
+            "name": "神前 暁",
+            "role": "composition"
+          },
+          {
+            "name": "神前 暁",
+            "role": "arrangement"
+          },
+          {
+            "name": "Chica",
+            "role": "translation"
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://monaca.jp/wiki/BEASTARS",
+            "label": "動畫音樂製作 MONACA：曲目、演奏者與逐話用途",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://monaca.jp/wiki/A_Tale_of_Moon",
+            "label": "MONACA：A Tale of Moon 原詞、英譯、演唱及原聲帶",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+            "label": "富士電視台：第一期日本首播節目與最終話",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.mau2.com/anime/beastars",
+            "label": "まうまう：分話片頭、片尾與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/5455/subtitle",
+            "label": "しょぼいカレンダー：分話主題與劇中歌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://www.yu-ri-ka.com/news/191226/",
+            "label": "YURiKA：第12話片尾、日語翻唱及發行",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://books.rakuten.co.jp/rb/16100775/",
+            "label": "樂天 Books：OST 實體發行與碟軌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/a-tale-of-moon/1489576297",
+            "label": "Apple Music 香港｜A Tale of Moon",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/a-tale-of-moon/1489576297",
+            "label": "Apple Music 日本｜A Tale of Moon",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "evidence": [
+          {
+            "target": "song",
+            "fields": [
+              "title",
+              "artist"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/A_Tale_of_Moon",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle",
+              "https://www.yu-ri-ka.com/news/191226/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-4-song"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/A_Tale_of_Moon",
+              "https://www.fujitv.co.jp/b_hp/beastars/",
+              "https://www.mau2.com/anime/beastars",
+              "https://cal.syoboi.jp/tid/5455/subtitle",
+              "https://www.yu-ri-ka.com/news/191226/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-in-2"
+          },
+          {
+            "target": "credits",
+            "fields": [
+              "credits"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/A_Tale_of_Moon"
+            ],
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/A_Tale_of_Moon"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "beastars-ed-4-song-chica"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://monaca.jp/wiki/BEASTARS",
+              "https://monaca.jp/wiki/A_Tale_of_Moon",
+              "https://books.rakuten.co.jp/rb/16100775/"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "thca-60258"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/a-tale-of-moon/1489576297"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/hk/song/a-tale-of-moon/1489576297"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/a-tale-of-moon/1489576297"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-hk-1489576181"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/a-tale-of-moon/1489576297"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "https://music.apple.com/jp/song/a-tale-of-moon/1489576297"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist",
+              "date"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/a-tale-of-moon/1489576297"
+            ],
+            "verifiedAt": "2026-12-27",
+            "targetId": "apple-jp-1489576181"
+          }
+        ],
+        "recordings": [
+          {
+            "id": "beastars-ed-4-song-chica",
+            "title": "A Tale of Moon",
+            "kind": "vocal",
+            "format": "unknown"
+          }
+        ],
+        "releases": [
+          {
+            "id": "thca-60258",
+            "title": "TVアニメ「BEASTARS」オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "JP",
+            "edition": "CD",
+            "catalogNumber": "THCA-60258",
+            "date": {
+              "value": "2019-12-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "A Tale of Moon",
+                "disc": 1,
+                "position": 19,
+                "recordingId": "beastars-ed-4-song-chica"
+              }
+            ]
+          },
+          {
+            "id": "apple-hk-1489576181",
+            "title": "TVアニメ「BEASTARS」オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "HK",
+            "date": {
+              "value": "2019-12-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "A Tale of Moon",
+                "disc": 1,
+                "position": 19,
+                "recordingId": "beastars-ed-4-song-chica"
+              }
+            ]
+          },
+          {
+            "id": "apple-jp-1489576181",
+            "title": "TVアニメ「BEASTARS」オリジナルサウンドトラック",
+            "type": "soundtrack",
+            "artistDisplayName": "神前 暁",
+            "region": "JP",
+            "date": {
+              "value": "2019-12-18",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "A Tale of Moon",
+                "disc": 1,
+                "position": 19,
+                "recordingId": "beastars-ed-4-song-chica"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "label": "香港｜A Tale of Moon",
+            "url": "https://music.apple.com/hk/song/a-tale-of-moon/1489576297",
+            "linkType": "direct_track",
+            "region": "HK",
+            "recordingId": "beastars-ed-4-song-chica",
+            "releaseId": "apple-hk-1489576181",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          },
+          {
+            "platform": "Apple Music",
+            "label": "日本｜A Tale of Moon",
+            "url": "https://music.apple.com/jp/song/a-tale-of-moon/1489576297",
+            "linkType": "direct_track",
+            "region": "JP",
+            "recordingId": "beastars-ed-4-song-chica",
+            "releaseId": "apple-jp-1489576181",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-27"
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "official_video"
+            ],
+            "note": "已核原聲帶所收演唱音源。各話所用剪輯、確切片中錄音、官方影片及港日播放仍有待核實。",
+            "checkedAt": "2026-12-27",
+            "resumeWhen": "取得正版分話音源資料、官方有對應版本的影片或可驗證的港日播放紀錄再核。"
+          }
+        ]
+      }
     ],
 "seasonIds": [
   "2019-fall"
@@ -52310,13 +59609,48 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
     "language": "ja",
     "role": "broadcast_cross_check",
     "verifiedAt": "2026-10-31"
+  },
+  {
+    "label": "富士電視台：第一期日本首播節目與最終話",
+    "url": "https://www.fujitv.co.jp/b_hp/beastars/",
+    "language": "ja",
+    "role": "first_party",
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "label": "富士電視台 2019 年秋季度編成",
+    "url": "https://www.fujitv.co.jp/company/action/pdf/b201910.pdf#page=4",
+    "language": "ja",
+    "role": "first_party",
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "label": "しょぼいカレンダー：各台逐話節目日與時刻",
+    "url": "https://cal.syoboi.jp/tid/5455/time",
+    "language": "ja",
+    "role": "broadcast_cross_check",
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "label": "動畫官方：第一期原播及追加台、主題曲",
+    "url": "https://bst-anime.com/sp/",
+    "language": "ja",
+    "role": "first_party",
+    "verifiedAt": "2026-12-27"
+  },
+  {
+    "label": "ALI：Anime Ver. 數碼發行與日本 Netflix 先行日",
+    "url": "https://alienlibertyinternational.com/cate/1107",
+    "language": "ja",
+    "role": "first_party",
+    "verifiedAt": "2026-12-27"
   }
 ],
   },
   {
   "anilistId": 109616,
   "slug": "mugen-no-juunin-immortal",
-  "startDate": "2019-10-10",
+  "startDate": "2020-04-07",
   "titleJa": "無限の住人-IMMORTAL-",
   "titleZhHant": "無限之住人-IMMORTAL-",
   "titleRomaji": "Mugen no Juunin: IMMORTAL",
@@ -52501,11 +59835,16 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
           "language": "en",
           "role": "first_party",
           "verifiedAt": "2026-11-19"
+        },
+        {
+          "label": "電視原播時段及第二期片頭更換",
+          "url": "https://www.animatetimes.com/news/details.php?id=1593516253",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "seasonIds": [
-        "2019-fall",
-        "2020-winter",
         "2020-spring"
       ],
       "followUp": [
@@ -52559,7 +59898,8 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "https://www.mau2.com/anime/mugennojuuninimmortal/ep/19",
             "https://cal.syoboi.jp/tid/5500",
             "https://cal.syoboi.jp/tid/5500/time",
-            "https://zh.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E4%B9%8B%E4%BD%8F%E4%BA%BA"
+            "https://zh.wikipedia.org/wiki/%E7%84%A1%E9%99%90%E4%B9%8B%E4%BD%8F%E4%BA%BA",
+            "https://www.animatetimes.com/news/details.php?id=1593516253"
           ],
           "verifiedAt": "2026-11-16",
           "targetId": "mugen-no-juunin-immortal-op-1"
@@ -52739,7 +60079,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
         }
       ],
       "usageLabel": "Amazon Prime Video原配信片頭，秋季第2話起已核，冬季第15、19話仍使用。日本地上波另有編排，第1–12話使用本曲（2020年4/7–6/23節目日）。",
-      "lastVerifiedAt": "2026-11-19",
+      "lastVerifiedAt": "2026-12-27",
       "credits": [
         {
           "name": "清春",
@@ -52929,7 +60269,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
           "label": "原期歌曲、名義與逐話用途交叉核對",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://anitubu.com/archives/post-40784.html",
@@ -53007,6 +60347,13 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
           "language": "en",
           "role": "first_party",
           "verifiedAt": "2026-11-19"
+        },
+        {
+          "label": "電視原播時段及第二期片頭更換",
+          "url": "https://www.animatetimes.com/news/details.php?id=1593516253",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [
@@ -53056,7 +60403,8 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "https://cal.syoboi.jp/tid/5500",
             "https://cal.syoboi.jp/tid/5500/time",
             "https://www.newton.com.tw/wiki/%E7%84%A1%E9%99%90%E4%B9%8B%E4%BD%8F%E4%BA%BA-IMMORTAL-/23510776",
-            "https://anitubu.com/archives/post-40784.html"
+            "https://anitubu.com/archives/post-40784.html",
+            "https://www.animatetimes.com/news/details.php?id=1593516253"
           ],
           "verifiedAt": "2026-11-16",
           "targetId": "mugen-no-juunin-immortal-op-2"
@@ -53256,10 +60604,11 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       ],
       "sourceMode": "explicit",
       "seasonIds": [
+        "2020-spring",
         "2020-summer"
       ],
-      "usageLabel": "日本地上波第13–23話片頭。6/30節目日TOKYO MX 25:35、MBS 27:00首次播出（實曆7/1），9/8節目日最後使用；第24話終幕省略常規片頭。",
-      "lastVerifiedAt": "2026-11-19",
+      "usageLabel": "日本電視第 13–23 話片頭。第 13 話節目日為 6 月 30 日，TOKYO MX 25:35、MBS 27:00（實曆 7 月 1 日）。第 24 話省略常規片頭。",
+      "lastVerifiedAt": "2026-12-27",
       "credits": [
         {
           "name": "人間椅子",
@@ -53391,10 +60740,10 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "sources": [
         {
           "url": "https://mugen-immortal.com/story/164/",
-          "label": "動畫製作方終幕分集",
+          "label": "動畫官網｜第 24 話終幕識別",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://s.mxtv.jp/jyushin/timetable/2009.pdf",
@@ -53412,10 +60761,10 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
         },
         {
           "url": "https://anitubu.com/archives/post-40784.html",
-          "label": "9/16電視直播紀錄包含原播畫面掛字，可核對曲名及四位演唱者",
+          "label": "日本電視終幕同期實況｜片末掛字列曲名及插曲",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://cal.syoboi.jp/tid/5500",
@@ -53449,8 +60798,43 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
           "url": "https://cal.syoboi.jp/tid/5500/time",
           "role": "cross_check",
           "language": "ja",
-          "label": "TOKYO MX終幕9/15節目日25:35的精確時刻",
-          "verifiedAt": "2026-11-16"
+          "label": "しょぼいカレンダー｜原配信及 TOKYO MX 逐話時刻",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://news.ponycanyon.co.jp/2020/02/37184",
+          "label": "Pony Canyon｜日本製作、先行配信與地上波原播時段",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.mau2.com/anime/mugennojuuninimmortal",
+          "label": "まうまう｜第 2 話與終幕插曲記錄",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/5500/subtitle",
+          "label": "しょぼいカレンダー｜第 2 話、終幕及浜崎博嗣詞曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://films.hatenablog.com/entry/mugen-no-juunin-immortal-episode-01",
+          "label": "第 1 話掛字轉錄｜列插曲及浜崎博嗣詞曲",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://mugen-immortal.com/music/",
+          "label": "動畫官網｜石橋英子原聲帶 PCCG-01932 完整曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "links": [],
@@ -53489,14 +60873,26 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
           ],
           "sourceUrls": [
             "https://mugen-immortal.com/story/164/",
-            "https://s.mxtv.jp/jyushin/timetable/2009.pdf",
-            "https://mugen-immortal.com/streaming_onair/",
+            "https://news.ponycanyon.co.jp/2020/02/37184",
             "https://anitubu.com/archives/post-40784.html",
-            "https://cal.syoboi.jp/tid/5500",
             "https://cal.syoboi.jp/tid/5500/time"
           ],
-          "verifiedAt": "2026-11-16",
+          "verifiedAt": "2026-12-27",
           "targetId": "mugen-no-juunin-immortal-in-1"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://mugen-immortal.com/story/164/",
+            "https://anitubu.com/archives/post-40784.html",
+            "https://cal.syoboi.jp/tid/5500/time"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "mugen-no-juunin-immortal-in-1-song-tv-episode24-vocal"
         }
       ],
       "sourceMode": "explicit",
@@ -53530,28 +60926,34 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "seasonIds": [
         "2020-summer"
       ],
-      "usageLabel": "終幕（第24話）日本地上波劇中插曲。TOKYO MX 2020/9/15 25:35（翌日01:35 JST）；終回掛字明列插曲。",
-      "lastVerifiedAt": "2026-11-16",
+      "usageLabel": "日本地上波第 24 話終幕的劇中插曲。TOKYO MX 2020 年 9 月 15 日 25:35（翌日 01:35 JST），同日時的片末掛字列為插曲。",
+      "lastVerifiedAt": "2026-12-27",
       "followUp": [
         {
           "fields": [
             "use_quarters",
             "arrangement",
-            "recordings",
+            "recording_format",
             "releases",
             "platform_links"
           ],
-          "note": "可辨日本電視終回的原播掛字。第1、2話及3/26 Prime Video終回尚待本版詞曲及實唱比對。",
-          "resumeWhen": "待合法原配信或第一方逐話曲表、原播掛字確認早期話數、3月原配信演唱名義及其與電視版的關係。另查正式發行與音源。",
-          "checkedAt": "2026-11-16"
+          "note": "早期掛字轉錄列第 1 話，另兩份索引列第 2 話，尚待分版本核實。動畫官網的石橋英子原聲帶 PCCG-01932 曲序未列此曲。",
+          "resumeWhen": "取得第一、二話及 Prime Video 終幕原片的完整掛字與實際歌唱，再確認各話、剪輯及演出名義。發行待權利方獨立曲目。",
+          "checkedAt": "2026-12-27"
+        }
+      ],
+      "recordings": [
+        {
+          "id": "mugen-no-juunin-immortal-in-1-song-tv-episode24-vocal",
+          "title": "ころころ・ろーりん（日本電視終幕劇中歌唱）",
+          "kind": "vocal",
+          "format": "unknown"
         }
       ]
     }
   ],
   "seasonIds": [
-    "2019-fall",
     "2020-spring",
-    "2020-winter",
     "2020-summer"
   ],
   "editorialWeekday": 2,
@@ -53647,6 +61049,13 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "role": "broadcast_cross_check",
       "language": "ja",
       "verifiedAt": "2026-11-16"
+    },
+    {
+      "label": "電視原播時段及第二期片頭更換",
+      "url": "https://www.animatetimes.com/news/details.php?id=1593516253",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
     }
   ],
   "broadcastTimeJst": "25:35"
@@ -55878,259 +63287,2331 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
     officialSiteUrl: "https://www.tbs.co.jp/anime/hoshiai/",
     animeThemesUrl: "https://animethemes.moe/anime/hoshiai_no_sora",
     themes: [
+  {
+    "type": "OP",
+    "sequence": 1,
+    "titleJa": "水槽",
+    "artistDisplayName": "中島愛",
+    "followUp": [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "水槽",
-        artistDisplayName: "中島愛",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
+        "fields": [
+          "recording_format",
+          "platform_availability"
+        ],
+        "note": "第 7 話插入依逐話曲表，另有用曲名單未列。第 12 話片頭以外的插入段落待原播掛字或分段表確認。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
     ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "hoshiai-no-sora-op-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://www.tbs.co.jp/anime/hoshiai/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/hoshiai_no_sora",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TBSテレビ／TVアニメ「星合の空」公式サイト：原文歌曲與用途",
-    "url": "https://www.tbs.co.jp/anime/hoshiai/music/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "アニしま：原文歌曲與用途",
-    "url": "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "hoshiai-no-sora-op-1-song",
-    "fields": [
-      "title",
-      "artist"
+    "songId": "hoshiai-no-sora-op-1-song",
+    "seasonIds": [
+      "2019-fall"
     ],
-    "sourceUrls": [
-      "https://www.tbs.co.jp/anime/hoshiai/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "hoshiai-no-sora-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.tbs.co.jp/anime/hoshiai/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "hoshiai-no-sora-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "hoshiai-no-sora-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://www.tbs.co.jp/anime/hoshiai/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "中島愛",
-    "role": "vocals"
-  },
-  {
-    "name": "新藤晴一",
-    "role": "lyrics"
-  },
-  {
-    "name": "矢吹香那",
-    "role": "composition"
-  },
-  {
-    "name": "トオミヨウ",
-    "role": "arrangement"
-  }
-],
+    "sourceMode": "explicit",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tbs.co.jp/anime/hoshiai/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "籠の中の僕らは",
-        artistDisplayName: "AIKI from bless4",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "hoshiai-no-sora-ed-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "動畫官方網站",
-    "url": "https://www.tbs.co.jp/anime/hoshiai/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "AnimeThemes",
-    "url": "https://animethemes.moe/anime/hoshiai_no_sora",
-    "language": "en",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "TBSテレビ／TVアニメ「星合の空」公式サイト：原文歌曲與用途",
-    "url": "https://www.tbs.co.jp/anime/hoshiai/music/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "アニしま：原文歌曲與用途",
-    "url": "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "hoshiai-no-sora-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://www.tbs.co.jp/anime/hoshiai/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "hoshiai-no-sora-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.tbs.co.jp/anime/hoshiai/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "hoshiai-no-sora-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "hoshiai-no-sora-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "credits",
-    "fields": [
-      "credits"
-    ],
-    "sourceUrls": [
-      "https://www.tbs.co.jp/anime/hoshiai/music/"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
-"credits": [
-  {
-    "name": "AIKI from bless4",
-    "role": "vocals"
-  },
-  {
-    "name": "Motokiyo",
-    "role": "lyrics"
-  },
-  {
-    "name": "Motokiyo",
-    "role": "composition"
-  },
-  {
-    "name": "河合英嗣",
-    "role": "arrangement"
-  }
-],
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/hoshiai_no_sora",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
       },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/music/",
+        "label": "TBS 電視台｜片頭、片尾名義與詞曲編及 TV size 原聲帶",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "アニしま：原文歌曲與用途",
+        "url": "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/",
+        "language": "ja",
+        "role": "cross_check",
+        "verifiedAt": "2026-10-31"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/onair/",
+        "label": "TBS 電視台｜TBS 與 BS-TBS 首播資訊",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+        "label": "TBS 電視台｜エイトビット與日本製作委員會",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464/time",
+        "label": "しょぼいカレンダー｜TBS 各話及排播異動、主題曲與插曲例外",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora",
+        "label": "Mau2 テーマ曲｜OP、ED 與插曲逐話對照（片尾曲名漏「の」，以官方為準）",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora/ep/12",
+        "label": "Mau2 第 12 話｜OP 與 ED、原播曆日，未另列水槽插曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+        "label": "FlyingDog 星合盤｜VTCL-35308（2019-11-06）第 1 曲本曲／第 4 曲伴奏",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+        "label": "FlyingDog 本好き盤｜VTCL-35309（2019-11-06）第 2 曲本曲／第 5 曲伴奏",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+        "label": "FlyingDog green diary 通常盤｜2021-02-03，VTCL-60543 第 9 曲水槽",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+        "label": "FlyingDog 原聲帶 VTCL-60515｜2019-12-25，第 1 曲水槽 TV size、第 40 曲籠の中の僕らは TV size",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+        "label": "FlyingDog｜中島 愛 - 水槽 (Full Ver.)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291286",
+        "label": "Apple Music｜香港｜水槽",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291286",
+        "label": "Apple Music｜日本｜水槽",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793108",
+        "label": "Apple Music｜香港｜水槽 TV size ver.",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793108",
+        "label": "Apple Music｜日本｜水槽 TV size ver.",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291492",
+        "label": "Apple Music｜香港｜水槽（本好き盤）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291492",
+        "label": "Apple Music｜日本｜水槽（本好き盤）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1549505844",
+        "label": "Apple Music｜香港｜水槽（green diary）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1549505844",
+        "label": "Apple Music｜日本｜水槽（green diary）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
     ],
+    "lastVerifiedAt": "2026-12-26",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1484291286"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1484291286"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1484291286"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1484291286"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-inst"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1490793108"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1490793108"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1490793108"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1490793108"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-35308"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-35309"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-60515"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1484291492"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1484291492"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1484291492"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1484291492"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1549505844"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1549505844"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1549505844"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1549505844"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "rwjb3mTRL_4"
+      }
+    ],
+    "credits": [
+      {
+        "name": "中島愛",
+        "role": "vocals"
+      },
+      {
+        "name": "新藤晴一",
+        "role": "lyrics"
+      },
+      {
+        "name": "矢吹香那",
+        "role": "composition"
+      },
+      {
+        "name": "トオミヨウ",
+        "role": "arrangement"
+      }
+    ],
+    "id": "hoshiai-no-sora-op-1",
+    "usageLabel": "第 4–6、8–10、12 話片頭。TBS 第 5、6 話在 11 月 15 日連播（曆日）。",
+    "recordings": [
+      {
+        "id": "hoshiai-no-sora-op-1-song-studio",
+        "title": "水槽",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-op-1-song-inst",
+        "title": "水槽（Instrumental）",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-op-1-song-tv",
+        "title": "水槽 TV size ver.",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://music.apple.com/hk/song/1484291286",
+        "platform": "Apple Music",
+        "label": "香港｜水槽",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291286",
+        "platform": "Apple Music",
+        "label": "日本｜水槽",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793108",
+        "platform": "Apple Music",
+        "label": "香港｜水槽 TV size ver.",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793108",
+        "platform": "Apple Music",
+        "label": "日本｜水槽 TV size ver.",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291492",
+        "platform": "Apple Music",
+        "label": "香港｜水槽（本好き盤）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291492",
+        "platform": "Apple Music",
+        "label": "日本｜水槽（本好き盤）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1549505844",
+        "platform": "Apple Music",
+        "label": "香港｜水槽（green diary）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1549505844",
+        "platform": "Apple Music",
+        "label": "日本｜水槽（green diary）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "releases": [
+      {
+        "id": "vtcl-35308",
+        "title": "水槽／髪飾りの天使",
+        "type": "single",
+        "artistDisplayName": "中島愛",
+        "region": "JP",
+        "edition": "星合盤",
+        "catalogNumber": "VTCL-35308",
+        "date": {
+          "value": "2019-11-06",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "hoshiai-no-sora-op-1-song-studio"
+          },
+          {
+            "title": "水槽（Instrumental）",
+            "disc": 1,
+            "position": 4,
+            "recordingId": "hoshiai-no-sora-op-1-song-inst"
+          }
+        ]
+      },
+      {
+        "id": "vtcl-35309",
+        "title": "髪飾りの天使／水槽",
+        "type": "single",
+        "artistDisplayName": "中島愛",
+        "region": "JP",
+        "edition": "本好き盤",
+        "catalogNumber": "VTCL-35309",
+        "date": {
+          "value": "2019-11-06",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽",
+            "disc": 1,
+            "position": 2,
+            "recordingId": "hoshiai-no-sora-op-1-song-studio"
+          },
+          {
+            "title": "水槽（Instrumental）",
+            "disc": 1,
+            "position": 5,
+            "recordingId": "hoshiai-no-sora-op-1-song-inst"
+          }
+        ]
+      },
+      {
+        "id": "vtcl-60515",
+        "title": "TVアニメ「星合の空」ORIGINAL SOUNDTRACK",
+        "type": "soundtrack",
+        "artistDisplayName": "jizue",
+        "region": "JP",
+        "edition": "CD",
+        "catalogNumber": "VTCL-60515",
+        "date": {
+          "value": "2019-12-25",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽 TV size ver.",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "hoshiai-no-sora-op-1-song-tv"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 1,
+    "titleJa": "籠の中の僕らは",
+    "artistDisplayName": "AIKI from bless4",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability"
+        ],
+        "note": "VTCL-35301 第 1 曲正曲、第 3 曲伴奏；VTCL-60515 第 40 曲為 TV size。待核對原播逐話是否使用相同剪輯。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "songId": "hoshiai-no-sora-ed-1-song",
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "sourceMode": "explicit",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tbs.co.jp/anime/hoshiai/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/hoshiai_no_sora",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/music/",
+        "label": "TBS 電視台｜片頭、片尾名義與詞曲編及 TV size 原聲帶",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "アニしま：原文歌曲與用途",
+        "url": "https://anime-song-info.com/201910-autumn-anime-hoshiai-op-ed-song/",
+        "language": "ja",
+        "role": "cross_check",
+        "verifiedAt": "2026-10-31"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/onair/",
+        "label": "TBS 電視台｜TBS 與 BS-TBS 首播資訊",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+        "label": "TBS 電視台｜エイトビット與日本製作委員會",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464/time",
+        "label": "しょぼいカレンダー｜TBS 各話及排播異動、主題曲與插曲例外",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora",
+        "label": "Mau2 テーマ曲｜OP、ED 與插曲逐話對照（片尾曲名漏「の」，以官方為準）",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora/ep/12",
+        "label": "Mau2 第 12 話｜OP 與 ED、原播曆日，未另列水槽插曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A026430/VTCL-35301.html",
+        "label": "FlyingDog 單曲 VTCL-35301｜2019-10-30，第 1 曲本曲／第 3 曲伴奏",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+        "label": "FlyingDog 原聲帶 VTCL-60515｜2019-12-25，第 1 曲水槽 TV size、第 40 曲籠の中の僕らは TV size",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=i8t-F_mYfGE",
+        "label": "FlyingDog｜AIKI from bless4「籠の中の僕らは」Music Video",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1483588503",
+        "label": "Apple Music｜香港｜籠の中の僕らは",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1483588503",
+        "label": "Apple Music｜日本｜籠の中の僕らは",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793149",
+        "label": "Apple Music｜香港｜籠の中の僕らは TV size ver.",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793149",
+        "label": "Apple Music｜日本｜籠の中の僕らは TV size ver.",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A026430/VTCL-35301.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=i8t-F_mYfGE",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A026430/VTCL-35301.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=i8t-F_mYfGE",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A026430/VTCL-35301.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=i8t-F_mYfGE",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A026430/VTCL-35301.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-ed-1-song-studio"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1483588503"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1483588503"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1483588503"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1483588503"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A026430/VTCL-35301.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-ed-1-song-inst"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-ed-1-song-tv"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1490793149"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1490793149"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1490793149"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1490793149"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A026430/VTCL-35301.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-35301"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-60515"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=i8t-F_mYfGE"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "i8t-F_mYfGE"
+      }
+    ],
+    "credits": [
+      {
+        "name": "AIKI from bless4",
+        "role": "vocals"
+      },
+      {
+        "name": "Motokiyo",
+        "role": "lyrics"
+      },
+      {
+        "name": "Motokiyo",
+        "role": "composition"
+      },
+      {
+        "name": "河合英嗣",
+        "role": "arrangement"
+      }
+    ],
+    "id": "hoshiai-no-sora-ed-1",
+    "usageLabel": "第 2–12 話片尾，TBS 首播曆日首末為 2019-10-18、2019-12-27。第 1 話片尾使用水槽。第 5、6 話於 11 月 15 日連播。",
+    "recordings": [
+      {
+        "id": "hoshiai-no-sora-ed-1-song-studio",
+        "title": "籠の中の僕らは",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-ed-1-song-inst",
+        "title": "籠の中の僕らは（Instrumental）",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-ed-1-song-tv",
+        "title": "籠の中の僕らは TV size ver.",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://music.apple.com/hk/song/1483588503",
+        "platform": "Apple Music",
+        "label": "香港｜籠の中の僕らは",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-ed-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1483588503",
+        "platform": "Apple Music",
+        "label": "日本｜籠の中の僕らは",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-ed-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793149",
+        "platform": "Apple Music",
+        "label": "香港｜籠の中の僕らは TV size ver.",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-ed-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793149",
+        "platform": "Apple Music",
+        "label": "日本｜籠の中の僕らは TV size ver.",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-ed-1-song-tv"
+      }
+    ],
+    "releases": [
+      {
+        "id": "vtcl-35301",
+        "title": "籠の中の僕らは",
+        "type": "single",
+        "artistDisplayName": "AIKI from bless4",
+        "region": "JP",
+        "edition": "通常盤",
+        "catalogNumber": "VTCL-35301",
+        "date": {
+          "value": "2019-10-30",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "籠の中の僕らは",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "hoshiai-no-sora-ed-1-song-studio"
+          },
+          {
+            "title": "籠の中の僕らは（Instrumental）",
+            "disc": 1,
+            "position": 3,
+            "recordingId": "hoshiai-no-sora-ed-1-song-inst"
+          }
+        ]
+      },
+      {
+        "id": "vtcl-60515",
+        "title": "TVアニメ「星合の空」ORIGINAL SOUNDTRACK",
+        "type": "soundtrack",
+        "artistDisplayName": "jizue",
+        "region": "JP",
+        "edition": "CD",
+        "catalogNumber": "VTCL-60515",
+        "date": {
+          "value": "2019-12-25",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "籠の中の僕らは TV size ver.",
+            "disc": 1,
+            "position": 40,
+            "recordingId": "hoshiai-no-sora-ed-1-song-tv"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 2,
+    "titleJa": "水槽",
+    "artistDisplayName": "中島愛",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability",
+          "official_video"
+        ],
+        "note": "第 7 話插入依逐話曲表，另有用曲名單未列。第 12 話片頭以外的插入段落待原播掛字或分段表確認。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "songId": "hoshiai-no-sora-op-1-song",
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "sourceMode": "explicit",
+    "sources": [
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/music/",
+        "label": "TBS 電視台｜片頭、片尾名義與詞曲編及 TV size 原聲帶",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/onair/",
+        "label": "TBS 電視台｜TBS 與 BS-TBS 首播資訊",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+        "label": "TBS 電視台｜エイトビット與日本製作委員會",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464/time",
+        "label": "しょぼいカレンダー｜TBS 各話及排播異動、主題曲與插曲例外",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora",
+        "label": "Mau2 テーマ曲｜OP、ED 與插曲逐話對照（片尾曲名漏「の」，以官方為準）",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora/ep/12",
+        "label": "Mau2 第 12 話｜OP 與 ED、原播曆日，未另列水槽插曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+        "label": "FlyingDog 星合盤｜VTCL-35308（2019-11-06）第 1 曲本曲／第 4 曲伴奏",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+        "label": "FlyingDog 本好き盤｜VTCL-35309（2019-11-06）第 2 曲本曲／第 5 曲伴奏",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+        "label": "FlyingDog green diary 通常盤｜2021-02-03，VTCL-60543 第 9 曲水槽",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+        "label": "FlyingDog 原聲帶 VTCL-60515｜2019-12-25，第 1 曲水槽 TV size、第 40 曲籠の中の僕らは TV size",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+        "label": "FlyingDog｜水槽官方全長 MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291286",
+        "label": "Apple Music｜香港｜水槽",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291286",
+        "label": "Apple Music｜日本｜水槽",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793108",
+        "label": "Apple Music｜香港｜水槽 TV size ver.",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793108",
+        "label": "Apple Music｜日本｜水槽 TV size ver.",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291492",
+        "label": "Apple Music｜香港｜水槽（本好き盤）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291492",
+        "label": "Apple Music｜日本｜水槽（本好き盤）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1549505844",
+        "label": "Apple Music｜香港｜水槽（green diary）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1549505844",
+        "label": "Apple Music｜日本｜水槽（green diary）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1484291286"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1484291286"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1484291286"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1484291286"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-inst"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1490793108"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1490793108"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1490793108"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1490793108"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-35308"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-35309"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-60515"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1484291492"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1484291492"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1484291492"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1484291492"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1549505844"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1549505844"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1549505844"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1549505844"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-ed-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "credits": [
+      {
+        "name": "中島愛",
+        "role": "vocals"
+      },
+      {
+        "name": "新藤晴一",
+        "role": "lyrics"
+      },
+      {
+        "name": "矢吹香那",
+        "role": "composition"
+      },
+      {
+        "name": "トオミヨウ",
+        "role": "arrangement"
+      }
+    ],
+    "id": "hoshiai-no-sora-ed-2",
+    "usageLabel": "第 1 話片尾使用片頭曲〈水槽〉。",
+    "recordings": [
+      {
+        "id": "hoshiai-no-sora-op-1-song-studio",
+        "title": "水槽",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-op-1-song-inst",
+        "title": "水槽（Instrumental）",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-op-1-song-tv",
+        "title": "水槽 TV size ver.",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://music.apple.com/hk/song/1484291286",
+        "platform": "Apple Music",
+        "label": "香港｜水槽",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291286",
+        "platform": "Apple Music",
+        "label": "日本｜水槽",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793108",
+        "platform": "Apple Music",
+        "label": "香港｜水槽 TV size ver.",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793108",
+        "platform": "Apple Music",
+        "label": "日本｜水槽 TV size ver.",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291492",
+        "platform": "Apple Music",
+        "label": "香港｜水槽（本好き盤）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291492",
+        "platform": "Apple Music",
+        "label": "日本｜水槽（本好き盤）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1549505844",
+        "platform": "Apple Music",
+        "label": "香港｜水槽（green diary）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1549505844",
+        "platform": "Apple Music",
+        "label": "日本｜水槽（green diary）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "releases": [
+      {
+        "id": "vtcl-35308",
+        "title": "水槽／髪飾りの天使",
+        "type": "single",
+        "artistDisplayName": "中島愛",
+        "region": "JP",
+        "edition": "星合盤",
+        "catalogNumber": "VTCL-35308",
+        "date": {
+          "value": "2019-11-06",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "hoshiai-no-sora-op-1-song-studio"
+          },
+          {
+            "title": "水槽（Instrumental）",
+            "disc": 1,
+            "position": 4,
+            "recordingId": "hoshiai-no-sora-op-1-song-inst"
+          }
+        ]
+      },
+      {
+        "id": "vtcl-35309",
+        "title": "髪飾りの天使／水槽",
+        "type": "single",
+        "artistDisplayName": "中島愛",
+        "region": "JP",
+        "edition": "本好き盤",
+        "catalogNumber": "VTCL-35309",
+        "date": {
+          "value": "2019-11-06",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽",
+            "disc": 1,
+            "position": 2,
+            "recordingId": "hoshiai-no-sora-op-1-song-studio"
+          },
+          {
+            "title": "水槽（Instrumental）",
+            "disc": 1,
+            "position": 5,
+            "recordingId": "hoshiai-no-sora-op-1-song-inst"
+          }
+        ]
+      },
+      {
+        "id": "vtcl-60515",
+        "title": "TVアニメ「星合の空」ORIGINAL SOUNDTRACK",
+        "type": "soundtrack",
+        "artistDisplayName": "jizue",
+        "region": "JP",
+        "edition": "CD",
+        "catalogNumber": "VTCL-60515",
+        "date": {
+          "value": "2019-12-25",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽 TV size ver.",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "hoshiai-no-sora-op-1-song-tv"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 1,
+    "titleJa": "水槽",
+    "artistDisplayName": "中島愛",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability",
+          "official_video"
+        ],
+        "note": "第 7 話插入依逐話曲表，另有用曲名單未列。第 12 話片頭以外的插入段落待原播掛字或分段表確認。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "songId": "hoshiai-no-sora-op-1-song",
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "sourceMode": "explicit",
+    "sources": [
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/music/",
+        "label": "TBS 電視台｜片頭、片尾名義與詞曲編及 TV size 原聲帶",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/onair/",
+        "label": "TBS 電視台｜TBS 與 BS-TBS 首播資訊",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+        "label": "TBS 電視台｜エイトビット與日本製作委員會",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464/time",
+        "label": "しょぼいカレンダー｜TBS 各話及排播異動、主題曲與插曲例外",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora",
+        "label": "Mau2 テーマ曲｜OP、ED 與插曲逐話對照（片尾曲名漏「の」，以官方為準）",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/hosiainosora/ep/12",
+        "label": "Mau2 第 12 話｜OP 與 ED、原播曆日，未另列水槽插曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+        "label": "FlyingDog 星合盤｜VTCL-35308（2019-11-06）第 1 曲本曲／第 4 曲伴奏",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+        "label": "FlyingDog 本好き盤｜VTCL-35309（2019-11-06）第 2 曲本曲／第 5 曲伴奏",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+        "label": "FlyingDog green diary 通常盤｜2021-02-03，VTCL-60543 第 9 曲水槽",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+        "label": "FlyingDog 原聲帶 VTCL-60515｜2019-12-25，第 1 曲水槽 TV size、第 40 曲籠の中の僕らは TV size",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+        "label": "FlyingDog｜水槽官方全長 MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5464",
+        "label": "しょぼいカレンダー｜逐話用曲與創作名義",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291286",
+        "label": "Apple Music｜香港｜水槽",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291286",
+        "label": "Apple Music｜日本｜水槽",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793108",
+        "label": "Apple Music｜香港｜水槽 TV size ver.",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793108",
+        "label": "Apple Music｜日本｜水槽 TV size ver.",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291492",
+        "label": "Apple Music｜香港｜水槽（本好き盤）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291492",
+        "label": "Apple Music｜日本｜水槽（本好き盤）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1549505844",
+        "label": "Apple Music｜香港｜水槽（green diary）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1549505844",
+        "label": "Apple Music｜日本｜水槽（green diary）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1484291286"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1484291286"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1484291286"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1484291286"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-inst"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1490793108"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1490793108"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1490793108"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1490793108"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-35308"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-35309"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vtcl-60515"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1484291492"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1484291492"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1484291492"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1484291492"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1549505844"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1549505844"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1549505844"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1549505844"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "hoshiai-no-sora-in-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tbs.co.jp/anime/hoshiai/onair/",
+          "https://www.tbs.co.jp/anime/hoshiai/staffcast/",
+          "https://www.tbs.co.jp/anime/hoshiai/music/",
+          "https://cal.syoboi.jp/tid/5464/time",
+          "https://www.mau2.com/anime/hosiainosora",
+          "https://www.mau2.com/anime/hosiainosora/ep/12",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35308.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-35309.html",
+          "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A021733/VTCL-60543.html",
+          "https://www.jvcmusic.co.jp/-/Discography/A025864/VTCL-60515.html",
+          "https://www.youtube.com/watch?v=rwjb3mTRL_4",
+          "https://cal.syoboi.jp/tid/5464"
+        ],
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "credits": [
+      {
+        "name": "中島愛",
+        "role": "vocals"
+      },
+      {
+        "name": "新藤晴一",
+        "role": "lyrics"
+      },
+      {
+        "name": "矢吹香那",
+        "role": "composition"
+      },
+      {
+        "name": "トオミヨウ",
+        "role": "arrangement"
+      }
+    ],
+    "id": "hoshiai-no-sora-in-1",
+    "usageLabel": "第 2、3、7、11 話插曲。第 7 話依しょぼいカレンダー的逐話記錄，音源待核。",
+    "recordings": [
+      {
+        "id": "hoshiai-no-sora-op-1-song-studio",
+        "title": "水槽",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-op-1-song-inst",
+        "title": "水槽（Instrumental）",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "hoshiai-no-sora-op-1-song-tv",
+        "title": "水槽 TV size ver.",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://music.apple.com/hk/song/1484291286",
+        "platform": "Apple Music",
+        "label": "香港｜水槽",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291286",
+        "platform": "Apple Music",
+        "label": "日本｜水槽",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-studio"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1490793108",
+        "platform": "Apple Music",
+        "label": "香港｜水槽 TV size ver.",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1490793108",
+        "platform": "Apple Music",
+        "label": "日本｜水槽 TV size ver.",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "hoshiai-no-sora-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1484291492",
+        "platform": "Apple Music",
+        "label": "香港｜水槽（本好き盤）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1484291492",
+        "platform": "Apple Music",
+        "label": "日本｜水槽（本好き盤）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1549505844",
+        "platform": "Apple Music",
+        "label": "香港｜水槽（green diary）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1549505844",
+        "platform": "Apple Music",
+        "label": "日本｜水槽（green diary）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "releases": [
+      {
+        "id": "vtcl-35308",
+        "title": "水槽／髪飾りの天使",
+        "type": "single",
+        "artistDisplayName": "中島愛",
+        "region": "JP",
+        "edition": "星合盤",
+        "catalogNumber": "VTCL-35308",
+        "date": {
+          "value": "2019-11-06",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "hoshiai-no-sora-op-1-song-studio"
+          },
+          {
+            "title": "水槽（Instrumental）",
+            "disc": 1,
+            "position": 4,
+            "recordingId": "hoshiai-no-sora-op-1-song-inst"
+          }
+        ]
+      },
+      {
+        "id": "vtcl-35309",
+        "title": "髪飾りの天使／水槽",
+        "type": "single",
+        "artistDisplayName": "中島愛",
+        "region": "JP",
+        "edition": "本好き盤",
+        "catalogNumber": "VTCL-35309",
+        "date": {
+          "value": "2019-11-06",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽",
+            "disc": 1,
+            "position": 2,
+            "recordingId": "hoshiai-no-sora-op-1-song-studio"
+          },
+          {
+            "title": "水槽（Instrumental）",
+            "disc": 1,
+            "position": 5,
+            "recordingId": "hoshiai-no-sora-op-1-song-inst"
+          }
+        ]
+      },
+      {
+        "id": "vtcl-60515",
+        "title": "TVアニメ「星合の空」ORIGINAL SOUNDTRACK",
+        "type": "soundtrack",
+        "artistDisplayName": "jizue",
+        "region": "JP",
+        "edition": "CD",
+        "catalogNumber": "VTCL-60515",
+        "date": {
+          "value": "2019-12-25",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "水槽 TV size ver.",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "hoshiai-no-sora-op-1-song-tv"
+          }
+        ]
+      }
+    ]
+  }
+],
 "seasonIds": [
   "2019-fall"
 ],
@@ -66316,231 +75797,1408 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
     broadcastLabel: "2019年War of Underworld前半日本TV，10月12日週六24:00（實曆10月13日00:00）起，完整00:00–00:30番組槽，非淨長；10月5日總集篇與2020後半獨立處理。",
     officialSiteUrl: "https://sao-alicization.net/",
     themes: [
+  {
+    "type": "OP",
+    "sequence": 1,
+    "titleJa": "Resolution",
+    "artistDisplayName": "戸松遥",
+    "followUp": [
       {
-        type: "OP",
-        sequence: 1,
-        titleJa: "Resolution",
-        artistDisplayName: "戸松遥",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
+        "fields": [
+          "recording_format",
+          "platform_availability"
+        ],
+        "note": "第 1 話 unlasting 的劇情尾段剪輯待原播掛字或製作方資料確認。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
     ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "sword-art-online-alicization-war-of-underworld-op-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "《刀劍神域 Alicization War of Underworld》第一方歌曲資料：OP／ED 用途與演唱者",
-    "url": "https://sao-alicization.net/music/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "公開資料：OP／ED 用途、版本與演唱者交叉核對",
-    "url": "https://anison.online/season?season_id=20",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "Sony Music Japan 官方影片",
-    "url": "https://www.youtube.com/watch?v=bdqfcQE5zek",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "動畫官方網站",
-    "url": "https://sao-alicization.net/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "Sony Music／戸松遥公式サイト：原文歌曲與用途",
-    "url": "https://www.sonymusic.co.jp/artist/harukatomatsu/info/510504",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "歌ネット：原文歌曲與用途",
-    "url": "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "sword-art-online-alicization-war-of-underworld-op-1-song",
-    "fields": [
-      "title",
-      "artist"
+    "songId": "sword-art-online-alicization-war-of-underworld-op-1-song",
+    "seasonIds": [
+      "2019-fall"
     ],
-    "sourceUrls": [
-      "https://www.sonymusic.co.jp/artist/harukatomatsu/info/510504"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "sword-art-online-alicization-war-of-underworld-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.sonymusic.co.jp/artist/harukatomatsu/info/510504"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "sword-art-online-alicization-war-of-underworld-op-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "sword-art-online-alicization-war-of-underworld-op-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+    "sourceMode": "explicit",
+    "sources": [
+      {
+        "label": "《刀劍神域 Alicization War of Underworld》第一方歌曲資料：OP／ED 用途與演唱者",
+        "url": "https://sao-alicization.net/music/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
       },
       {
-        type: "ED",
-        sequence: 1,
-        titleJa: "unlasting",
-        artistDisplayName: "LiSA",
-"followUp": [
-  {
-    "fields": [
-      "use_quarters"
-    ],
-    "checkedAt": "2026-10-31",
-    "note": "已核本版歌曲基本資料；原播期間內的精確用途季度仍待確認。",
-    "resumeWhen": "取得本期完整原播日期範圍，或已確認用曲話數與日本原播日期的直接配對後補上。"
-  }
-],
-"songId": "sword-art-online-alicization-war-of-underworld-ed-1-song",
-"seasonIds": [],
-"sourceMode": "explicit",
-"sources": [
-  {
-    "label": "《刀劍神域 Alicization War of Underworld》第一方歌曲資料：OP／ED 用途與演唱者",
-    "url": "https://sao-alicization.net/music/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "公開資料：OP／ED 用途、版本與演唱者交叉核對",
-    "url": "https://anison.online/season?season_id=20",
-    "language": "multi",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "LiSA - Topic 授權影片",
-    "url": "https://www.youtube.com/watch?v=z9N_5CcYAio",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "動畫官方網站",
-    "url": "https://sao-alicization.net/",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-09-02"
-  },
-  {
-    "label": "Aniplex：原文歌曲與用途",
-    "url": "https://www.aniplex.co.jp/news/detail/?id=51917",
-    "language": "ja",
-    "role": "first_party",
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "label": "歌ネット：原文歌曲與用途",
-    "url": "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383",
-    "language": "ja",
-    "role": "cross_check",
-    "verifiedAt": "2026-10-31"
-  }
-],
-"lastVerifiedAt": "2026-10-31",
-"evidence": [
-  {
-    "target": "song",
-    "targetId": "sword-art-online-alicization-war-of-underworld-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://www.aniplex.co.jp/news/detail/?id=51917"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "sword-art-online-alicization-war-of-underworld-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.aniplex.co.jp/news/detail/?id=51917"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "song",
-    "targetId": "sword-art-online-alicization-war-of-underworld-ed-1-song",
-    "fields": [
-      "title",
-      "artist"
-    ],
-    "sourceUrls": [
-      "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383"
-    ],
-    "verifiedAt": "2026-10-31"
-  },
-  {
-    "target": "anime_use",
-    "targetId": "sword-art-online-alicization-war-of-underworld-ed-1",
-    "fields": [
-      "usage"
-    ],
-    "sourceUrls": [
-      "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383"
-    ],
-    "verifiedAt": "2026-10-31"
-  }
-],
+        "label": "公開資料：OP／ED 用途、版本與演唱者交叉核對",
+        "url": "https://anison.online/season?season_id=20",
+        "language": "multi",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
       },
+      {
+        "url": "https://www.youtube.com/watch?v=bdqfcQE5zek",
+        "label": "Sony Music Japan｜Resolution (Short Ver.) MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "動畫官方網站",
+        "url": "https://sao-alicization.net/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "Sony Music／戸松遥公式サイト：原文歌曲與用途",
+        "url": "https://www.sonymusic.co.jp/artist/harukatomatsu/info/510504",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-10-31"
+      },
+      {
+        "label": "歌ネット：原文歌曲與用途",
+        "url": "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383",
+        "language": "ja",
+        "role": "cross_check",
+        "verifiedAt": "2026-10-31"
+      },
+      {
+        "url": "https://sao-alicization.net/news/?p=20",
+        "label": "SAO アリシゼーション公式｜第 1 話、原版兩首主題曲及播前總集篇",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/swordartonline-4",
+        "label": "アニメ声優情報｜第 1–12 話片頭片尾與總集篇例外",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://ticketjam.jp/magazine/music/anison/13726/4",
+        "label": "チケジャム｜Resolution 第 1–5、6–10、11–12 話用途",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sphere.m-rayn.jp/contents/273531",
+        "label": "MusicRay’n｜Resolution 詞曲編、三種 CD 版別及 TV 尺寸第 4 軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630",
+        "label": "Sony Music｜Resolution 初回盤第 1、3 軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.qobuz.com/jp-ja/album/resolution-haruka-tomatsu/mw4tq7vs0c3pb",
+        "label": "Qobuz｜MusicRay’n 三錄音、署名與標示時長",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sao-alicization.net/news/?article_id=51612",
+        "label": "SAO アリシゼーション公式｜10 月 12 日 24:00 原播及 10 月 5 日總集篇",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1577526178",
+        "label": "アニメイトタイムズ｜第 12 話 12 月 28 日 24:00 及 AbemaTV 同時配信",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sao-alicization.net/staffcast/",
+        "label": "SAO アリシゼーション公式｜A-1 Pictures、SAO-A Project",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537337669",
+        "label": "Apple Music｜香港｜Resolution",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337669",
+        "label": "Apple Music｜日本｜Resolution",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537337671",
+        "label": "Apple Music｜香港｜Resolution (Instrumental)",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337671",
+        "label": "Apple Music｜日本｜Resolution (Instrumental)",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537337672",
+        "label": "Apple Music｜香港｜Resolution TVサイズver.",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337672",
+        "label": "Apple Music｜日本｜Resolution TVサイズver.",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537337448",
+        "label": "Apple Music｜香港｜Resolution（單曲配信）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337448",
+        "label": "Apple Music｜日本｜Resolution（單曲配信）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
     ],
+    "lastVerifiedAt": "2026-12-26",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sao-alicization.net/news/?p=20",
+          "https://www.mau2.com/anime/swordartonline-4",
+          "https://ticketjam.jp/magazine/music/anison/13726/4",
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630",
+          "https://www.qobuz.com/jp-ja/album/resolution-haruka-tomatsu/mw4tq7vs0c3pb",
+          "https://www.youtube.com/watch?v=bdqfcQE5zek",
+          "https://sao-alicization.net/news/?article_id=51612",
+          "https://www.animatetimes.com/news/details.php?id=1577526178",
+          "https://sao-alicization.net/staffcast/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sao-alicization.net/news/?p=20",
+          "https://www.mau2.com/anime/swordartonline-4",
+          "https://ticketjam.jp/magazine/music/anison/13726/4",
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630",
+          "https://www.qobuz.com/jp-ja/album/resolution-haruka-tomatsu/mw4tq7vs0c3pb",
+          "https://www.youtube.com/watch?v=bdqfcQE5zek",
+          "https://sao-alicization.net/news/?article_id=51612",
+          "https://www.animatetimes.com/news/details.php?id=1577526178",
+          "https://sao-alicization.net/staffcast/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sao-alicization.net/news/?p=20",
+          "https://www.mau2.com/anime/swordartonline-4",
+          "https://ticketjam.jp/magazine/music/anison/13726/4",
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630",
+          "https://www.qobuz.com/jp-ja/album/resolution-haruka-tomatsu/mw4tq7vs0c3pb",
+          "https://www.youtube.com/watch?v=bdqfcQE5zek",
+          "https://sao-alicization.net/news/?article_id=51612",
+          "https://www.animatetimes.com/news/details.php?id=1577526178",
+          "https://sao-alicization.net/staffcast/"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.qobuz.com/jp-ja/album/resolution-haruka-tomatsu/mw4tq7vs0c3pb"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-op-1-song-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537337669"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1537337669"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537337669"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537337669"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-op-1-song-instrumental"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537337671"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1537337671"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537337671"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537337671"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.qobuz.com/jp-ja/album/resolution-haruka-tomatsu/mw4tq7vs0c3pb"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-op-1-song-tv"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537337672"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1537337672"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537337672"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537337672"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "smcl-630-631"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "smcl-632"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://sphere.m-rayn.jp/contents/273531",
+          "https://www.sonymusic.co.jp/artist/harukatomatsu/discography/buy/SMCL-630"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "smcl-633-634"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537337448"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1537337448"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537337448"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537337448"
+      }
+    ],
+    "id": "sword-art-online-alicization-war-of-underworld-op-1",
+    "usageLabel": "2019 年秋季第 1–12 話片頭。播前總集篇「リフレクション」另計。",
+    "credits": [
+      {
+        "name": "戸松遥",
+        "role": "vocals"
+      },
+      {
+        "name": "古屋真",
+        "role": "lyrics"
+      },
+      {
+        "name": "渡辺翔",
+        "role": "composition"
+      },
+      {
+        "name": "古川貴浩",
+        "role": "arrangement"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "sword-art-online-alicization-war-of-underworld-op-1-song-original",
+        "title": "Resolution",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "sword-art-online-alicization-war-of-underworld-op-1-song-instrumental",
+        "title": "Resolution (Instrumental)",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "sword-art-online-alicization-war-of-underworld-op-1-song-tv",
+        "title": "Resolution TVサイズver.",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://music.apple.com/hk/song/1537337669",
+        "platform": "Apple Music",
+        "label": "香港｜Resolution",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-original"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337669",
+        "platform": "Apple Music",
+        "label": "日本｜Resolution",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-original"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537337671",
+        "platform": "Apple Music",
+        "label": "香港｜Resolution (Instrumental)",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-instrumental"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337671",
+        "platform": "Apple Music",
+        "label": "日本｜Resolution (Instrumental)",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-instrumental"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537337672",
+        "platform": "Apple Music",
+        "label": "香港｜Resolution TVサイズver.",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337672",
+        "platform": "Apple Music",
+        "label": "日本｜Resolution TVサイズver.",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537337448",
+        "platform": "Apple Music",
+        "label": "香港｜Resolution（單曲配信）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537337448",
+        "platform": "Apple Music",
+        "label": "日本｜Resolution（單曲配信）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "releases": [
+      {
+        "id": "smcl-630-631",
+        "title": "Resolution",
+        "type": "single",
+        "artistDisplayName": "戸松遥",
+        "region": "JP",
+        "edition": "初回生産限定盤（CD＋DVD）",
+        "catalogNumber": "SMCL-630～631",
+        "date": {
+          "value": "2019-11-20",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "Resolution",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-original"
+          },
+          {
+            "title": "Resolution (Instrumental)",
+            "disc": 1,
+            "position": 3,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-instrumental"
+          }
+        ]
+      },
+      {
+        "id": "smcl-632",
+        "title": "Resolution",
+        "type": "single",
+        "artistDisplayName": "戸松遥",
+        "region": "JP",
+        "edition": "通常盤（CD）",
+        "catalogNumber": "SMCL-632",
+        "date": {
+          "value": "2019-11-20",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "Resolution",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-original"
+          },
+          {
+            "title": "Resolution (Instrumental)",
+            "disc": 1,
+            "position": 3,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-instrumental"
+          }
+        ]
+      },
+      {
+        "id": "smcl-633-634",
+        "title": "Resolution",
+        "type": "single",
+        "artistDisplayName": "戸松遥",
+        "region": "JP",
+        "edition": "期間生産限定アニメ盤（CD＋DVD）",
+        "catalogNumber": "SMCL-633～634",
+        "date": {
+          "value": "2019-11-20",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "Resolution",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-original"
+          },
+          {
+            "title": "Resolution (Instrumental)",
+            "disc": 1,
+            "position": 3,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-instrumental"
+          },
+          {
+            "title": "Resolution TVサイズver.",
+            "disc": 1,
+            "position": 4,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-op-1-song-tv"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 1,
+    "titleJa": "unlasting",
+    "artistDisplayName": "LiSA",
+    "followUp": [
+      {
+        "fields": [
+          "recording_format",
+          "platform_availability"
+        ],
+        "note": "第 1 話隨劇情播放的剪輯待原播掛字或製作方曲目表覆核。唱片所列 TV ver. 另行保留。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "songId": "sword-art-online-alicization-war-of-underworld-ed-1-song",
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "sourceMode": "explicit",
+    "sources": [
+      {
+        "label": "《刀劍神域 Alicization War of Underworld》第一方歌曲資料：OP／ED 用途與演唱者",
+        "url": "https://sao-alicization.net/music/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "公開資料：OP／ED 用途、版本與演唱者交叉核對",
+        "url": "https://anison.online/season?season_id=20",
+        "language": "multi",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "LiSA - Topic 授權影片",
+        "url": "https://www.youtube.com/watch?v=z9N_5CcYAio",
+        "language": "ja",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "動畫官方網站",
+        "url": "https://sao-alicization.net/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "Aniplex：原文歌曲與用途",
+        "url": "https://www.aniplex.co.jp/news/detail/?id=51917",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-10-31"
+      },
+      {
+        "label": "歌ネット：原文歌曲與用途",
+        "url": "https://www.uta-net.com/user/search/anime_list_2.html?tno=14383",
+        "language": "ja",
+        "role": "cross_check",
+        "verifiedAt": "2026-10-31"
+      },
+      {
+        "url": "https://sao-alicization.net/news/?p=20",
+        "label": "SAO アリシゼーション公式｜第 1 話、原版兩首主題曲及播前總集篇",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/swordartonline-4",
+        "label": "アニメ声優情報｜第 1–12 話片頭片尾與總集篇例外",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://ckworks.jp/animeradar/matome/5413/503317",
+        "label": "アニメレーダー｜第 2 話原播時對第 1 話歌曲及第 2 話片尾映像的交叉記錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.reddit.com/r/swordartonline/comments/dgvyg1/",
+        "label": "2019 年第 1 話觀看記錄｜unlasting 隨劇情播出",
+        "role": "cross_check",
+        "language": "en",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://comicbook.com/anime/news/sword-art-online-alicization-war-of-underworld-ending-theme-watch-anime/",
+        "label": "ComicBook｜第 2 話首次完整片尾映像",
+        "role": "cross_check",
+        "language": "en",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://ameblo.jp/lxixsxa/entry-12537820379.html",
+        "label": "LiSA 官方部落格｜詞曲編、先行全曲與片尾映像發表",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/lisa/info/511360",
+        "label": "Sony Music｜unlasting 實體三版、先行全曲與曲序",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/lisa/discography/buy/VVCL-1583",
+        "label": "Sony Music｜期間限定盤原唱及電視版曲序",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sao-alicization.net/news/?article_id=51612",
+        "label": "SAO アリシゼーション公式｜10 月 12 日 24:00 原播及 10 月 5 日總集篇",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.animatetimes.com/news/details.php?id=1577526178",
+        "label": "アニメイトタイムズ｜第 12 話 12 月 28 日 24:00 及 AbemaTV 同時配信",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://sao-alicization.net/staffcast/",
+        "label": "SAO アリシゼーション公式｜A-1 Pictures、SAO-A Project",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537910228",
+        "label": "Apple Music｜香港｜unlasting",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537910228",
+        "label": "Apple Music｜日本｜unlasting",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537910232",
+        "label": "Apple Music｜香港｜unlasting -Instrumental-",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537910232",
+        "label": "Apple Music｜日本｜unlasting -Instrumental-",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537910233",
+        "label": "Apple Music｜香港｜unlasting -TV ver.-",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537910233",
+        "label": "Apple Music｜日本｜unlasting -TV ver.-",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1538287091",
+        "label": "Apple Music｜香港｜unlasting（單曲配信）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1538287091",
+        "label": "Apple Music｜日本｜unlasting（單曲配信）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1680143234",
+        "label": "Apple Music｜香港｜unlasting（unlasting shadow Live ver.）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1680143234",
+        "label": "Apple Music｜日本｜unlasting（unlasting shadow Live ver.）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1529543503",
+        "label": "Apple Music｜香港｜unlasting（LEO-NiNE）",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1529543503",
+        "label": "Apple Music｜日本｜unlasting（LEO-NiNE）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://sao-alicization.net/news/?p=20",
+          "https://www.mau2.com/anime/swordartonline-4",
+          "https://ckworks.jp/animeradar/matome/5413/503317",
+          "https://www.reddit.com/r/swordartonline/comments/dgvyg1/",
+          "https://comicbook.com/anime/news/sword-art-online-alicization-war-of-underworld-ending-theme-watch-anime/",
+          "https://ameblo.jp/lxixsxa/entry-12537820379.html",
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360",
+          "https://www.sonymusic.co.jp/artist/lisa/discography/buy/VVCL-1583",
+          "https://sao-alicization.net/news/?article_id=51612",
+          "https://www.animatetimes.com/news/details.php?id=1577526178",
+          "https://sao-alicization.net/staffcast/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://sao-alicization.net/news/?p=20",
+          "https://www.mau2.com/anime/swordartonline-4",
+          "https://ckworks.jp/animeradar/matome/5413/503317",
+          "https://www.reddit.com/r/swordartonline/comments/dgvyg1/",
+          "https://comicbook.com/anime/news/sword-art-online-alicization-war-of-underworld-ending-theme-watch-anime/",
+          "https://ameblo.jp/lxixsxa/entry-12537820379.html",
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360",
+          "https://www.sonymusic.co.jp/artist/lisa/discography/buy/VVCL-1583",
+          "https://sao-alicization.net/news/?article_id=51612",
+          "https://www.animatetimes.com/news/details.php?id=1577526178",
+          "https://sao-alicization.net/staffcast/"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://sao-alicization.net/news/?p=20",
+          "https://www.mau2.com/anime/swordartonline-4",
+          "https://ckworks.jp/animeradar/matome/5413/503317",
+          "https://www.reddit.com/r/swordartonline/comments/dgvyg1/",
+          "https://comicbook.com/anime/news/sword-art-online-alicization-war-of-underworld-ending-theme-watch-anime/",
+          "https://ameblo.jp/lxixsxa/entry-12537820379.html",
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360",
+          "https://www.sonymusic.co.jp/artist/lisa/discography/buy/VVCL-1583",
+          "https://sao-alicization.net/news/?article_id=51612",
+          "https://www.animatetimes.com/news/details.php?id=1577526178",
+          "https://sao-alicization.net/staffcast/"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360",
+          "https://www.sonymusic.co.jp/artist/lisa/discography/buy/VVCL-1583"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-ed-1-song-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537910228"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1537910228"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537910228"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537910228"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-ed-1-song-instrumental"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537910232"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1537910232"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537910232"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537910232"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/lisa/discography/buy/VVCL-1583"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "sword-art-online-alicization-war-of-underworld-ed-1-song-tv"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1537910233"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1537910233"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537910233"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1537910233"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vvcl-1580-1581"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vvcl-1582"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "edition",
+          "tracklist",
+          "date",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/lisa/info/511360",
+          "https://www.sonymusic.co.jp/artist/lisa/discography/buy/VVCL-1583"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "vvcl-1583-1584"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1538287091"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1538287091"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1538287091"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1538287091"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1680143234"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1680143234"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1680143234"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1680143234"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1529543503"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/hk/song/1529543503"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1529543503"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1529543503"
+      }
+    ],
+    "id": "sword-art-online-alicization-war-of-underworld-ed-1",
+    "usageLabel": "2019 年秋季第 1–12 話片尾。第 1 話隨劇情段落播出，常規片尾動畫自第 2 話登場。",
+    "credits": [
+      {
+        "name": "LiSA",
+        "role": "vocals"
+      },
+      {
+        "name": "LiSA",
+        "role": "lyrics"
+      },
+      {
+        "name": "草野華余子",
+        "role": "composition"
+      },
+      {
+        "name": "堀江晶太",
+        "role": "arrangement"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "sword-art-online-alicization-war-of-underworld-ed-1-song-original",
+        "title": "unlasting",
+        "kind": "vocal",
+        "format": "unknown"
+      },
+      {
+        "id": "sword-art-online-alicization-war-of-underworld-ed-1-song-instrumental",
+        "title": "unlasting -Instrumental-",
+        "kind": "instrumental",
+        "format": "unknown"
+      },
+      {
+        "id": "sword-art-online-alicization-war-of-underworld-ed-1-song-tv",
+        "title": "unlasting -TV ver.-",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://music.apple.com/hk/song/1537910228",
+        "platform": "Apple Music",
+        "label": "香港｜unlasting",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-original"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537910228",
+        "platform": "Apple Music",
+        "label": "日本｜unlasting",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-original"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537910232",
+        "platform": "Apple Music",
+        "label": "香港｜unlasting -Instrumental-",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-instrumental"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537910232",
+        "platform": "Apple Music",
+        "label": "日本｜unlasting -Instrumental-",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-instrumental"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1537910233",
+        "platform": "Apple Music",
+        "label": "香港｜unlasting -TV ver.-",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537910233",
+        "platform": "Apple Music",
+        "label": "日本｜unlasting -TV ver.-",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-tv"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1538287091",
+        "platform": "Apple Music",
+        "label": "香港｜unlasting（單曲配信）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1538287091",
+        "platform": "Apple Music",
+        "label": "日本｜unlasting（單曲配信）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1680143234",
+        "platform": "Apple Music",
+        "label": "香港｜unlasting（unlasting shadow Live ver.）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1680143234",
+        "platform": "Apple Music",
+        "label": "日本｜unlasting（unlasting shadow Live ver.）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1529543503",
+        "platform": "Apple Music",
+        "label": "香港｜unlasting（LEO-NiNE）",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1529543503",
+        "platform": "Apple Music",
+        "label": "日本｜unlasting（LEO-NiNE）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "releases": [
+      {
+        "id": "vvcl-1580-1581",
+        "title": "unlasting",
+        "type": "single",
+        "artistDisplayName": "LiSA",
+        "region": "JP",
+        "edition": "初回生産限定盤（CD＋DVD）",
+        "catalogNumber": "VVCL-1580～1581",
+        "date": {
+          "value": "2019-12-11",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "unlasting",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-original"
+          },
+          {
+            "title": "unlasting -Instrumental-",
+            "disc": 1,
+            "position": 4,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-instrumental"
+          }
+        ]
+      },
+      {
+        "id": "vvcl-1582",
+        "title": "unlasting",
+        "type": "single",
+        "artistDisplayName": "LiSA",
+        "region": "JP",
+        "edition": "通常盤（CD）",
+        "catalogNumber": "VVCL-1582",
+        "date": {
+          "value": "2019-12-11",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "unlasting",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-original"
+          },
+          {
+            "title": "unlasting -Instrumental-",
+            "disc": 1,
+            "position": 4,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-instrumental"
+          }
+        ]
+      },
+      {
+        "id": "vvcl-1583-1584",
+        "title": "unlasting",
+        "type": "single",
+        "artistDisplayName": "LiSA",
+        "region": "JP",
+        "edition": "期間生産限定盤（CD＋DVD）",
+        "catalogNumber": "VVCL-1583～1584",
+        "date": {
+          "value": "2019-12-11",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "unlasting",
+            "disc": 1,
+            "position": 1,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-original"
+          },
+          {
+            "title": "unlasting -TV ver.-",
+            "disc": 1,
+            "position": 4,
+            "recordingId": "sword-art-online-alicization-war-of-underworld-ed-1-song-tv"
+          }
+        ]
+      }
+    ]
+  }
+],
 "seasonIds": [
   "2019-fall"
 ],
@@ -74441,4619 +85099,4699 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
   "officialSiteUrl": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
   "animeThemesUrl": "https://animethemes.moe/anime/pokemon_2019",
   "themes": [
-    {
-      "type": "OP",
-      "sequence": 1,
-      "titleJa": "1・2・3",
-      "artistDisplayName": "After the Rain（そらる×まふまふ）",
-      "id": "pocket-monsters-2019-op-1",
-      "songId": "pocket-monsters-2019-op-1-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://uni-mafumafu.jp/discography/76/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
-          "label": "原期逐話 OP 名義與日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501",
-          "label": "原期逐話使用及演唱交叉",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://pocketmonsters.net/episodes/viewep/2383/Music",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1538283995",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1538284116",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://aftertherain.co.jp/discography/20231018/",
-          "label": "權利方曲目與發行音源說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1839170681",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1839170686",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ajjN7eAnyZE",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
-          "label": "東京電視台第19話時段及原播片頭、片尾名義",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
-          "label": "東京電視台第23話復播時段及原播片頭、片尾名義",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "1・2・3（After the Rain・2019原錄音）｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1538284116",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1538283995",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "1・2・3 - 2023 ver. -｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1839170686",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1839170681",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2019-fall",
-        "2020-winter",
-        "2020-spring",
-        "2020-summer"
-      ],
-      "credits": [
-        {
-          "name": "まふまふ",
-          "role": "lyrics"
-        },
-        {
-          "name": "まふまふ",
-          "role": "composition"
-        },
-        {
-          "name": "まふまふ",
-          "role": "arrangement"
-        },
-        {
-          "name": "そらる",
-          "role": "vocals"
-        },
-        {
-          "name": "まふまふ",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第2–31話原TV片頭。2020年冬第19話、春季復播第23話沿用After the Rain版本；首話片尾位置另列。",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
-            "https://cal.syoboi.jp/tid/5501"
-          ],
-          "verifiedAt": "2026-11-07",
-          "targetId": "pocket-monsters-2019-op-1"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://pocketmonsters.net/episodes/viewep/2383/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://pocketmonsters.net/episodes/viewep/2383/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1538284116"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1538284116"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://music.apple.com/hk/album/1538283995"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1538283995"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "srcl-12079"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://aftertherain.co.jp/discography/20231018/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1839170686"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1839170686"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://aftertherain.co.jp/discography/20231018/",
-            "https://music.apple.com/hk/album/1839170681"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1839170681"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=ajjN7eAnyZE",
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "ajjN7eAnyZE"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
-            "https://www.mau2.com/anime/pocketmonster-r2"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "pocket-monsters-2019-op-1"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "2019單曲和2023版分列。首話為片尾，動畫片頭的原播剪輯待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-16",
-      "releaseDate": "2019-12-15",
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-op-1-song-after-the-rain-original",
-          "title": "1・2・3（After the Rain・2019原錄音）",
-          "kind": "vocal",
-          "format": "full"
-        },
-        {
-          "id": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version",
-          "title": "1・2・3 - 2023 ver. -",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1538283995",
-          "title": "1・2・3",
-          "type": "single",
-          "date": {
-            "value": "2019-12-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "After the Rain（そらる×まふまふ）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "1・2・3（After the Rain・2019原錄音）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "srcl-12079",
-          "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
-          "type": "compilation",
-          "date": {
-            "value": "2022-10-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "After the Rain（そらる×まふまふ）",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3",
-              "position": 1,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SRCL-12079"
-        },
-        {
-          "id": "apple-hk-1839170681",
-          "title": "アイムユアヒーロー",
-          "type": "album",
-          "date": {
-            "value": "2023-10-18",
-            "precision": "day"
-          },
-          "artistDisplayName": "After the Rain（そらる×まふまふ）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "1・2・3 - 2023 ver. -",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version"
-            }
-          ],
-          "label": "Sony Music Labels"
-        }
-      ]
-    },
-    {
-      "type": "OP",
-      "sequence": 2,
-      "titleJa": "1・2・3",
-      "artistDisplayName": "西川くんとキリショー",
-      "id": "pocket-monsters-2019-op-2",
-      "songId": "pocket-monsters-2019-op-1-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://uni-mafumafu.jp/discography/334/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1531754044",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1531754529",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=BXu56e-NZj8",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=wy2Z7YbJgdc",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "1・2・3（西川くんとキリショー）｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1531754529",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1531754044",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-summer",
-        "2020-fall"
-      ],
-      "credits": [
-        {
-          "name": "まふまふ",
-          "role": "lyrics"
-        },
-        {
-          "name": "まふまふ",
-          "role": "composition"
-        },
-        {
-          "name": "まふまふ",
-          "role": "arrangement"
-        },
-        {
-          "name": "田中秀和（MONACA）",
-          "role": "arrangement"
-        },
-        {
-          "name": "西川貴教",
-          "role": "vocals"
-        },
-        {
-          "name": "鬼龍院翔",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第32–49話片頭｜第40話改檔後延續",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/334/",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/334/",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-2"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/334/"
-          ],
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://cal.syoboi.jp/tid/5501/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://cal.syoboi.jp/tid/5501/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1531754529"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1531754529"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
-            "https://music.apple.com/hk/album/1531754044"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1531754044"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "srcl-12079"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=BXu56e-NZj8",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "BXu56e-NZj8"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=wy2Z7YbJgdc",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "wy2Z7YbJgdc"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "動畫合作MV及藝人MV均有正式上架說明；原TV片頭剪輯待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "releaseDate": "2020-09-30",
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single",
-          "title": "1・2・3（西川くんとキリショー）",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1531754044",
-          "title": "1・2・3",
-          "type": "single",
-          "date": {
-            "value": "2020-09-30",
-            "precision": "day"
-          },
-          "artistDisplayName": "西川くんとキリショー",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "1・2・3（西川くんとキリショー）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "srcl-12079",
-          "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
-          "type": "compilation",
-          "date": {
-            "value": "2022-10-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "西川くんとキリショー",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3",
-              "position": 2,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SRCL-12079"
-        }
-      ]
-    },
-    {
-      "type": "OP",
-      "sequence": 3,
-      "titleJa": "1・2・3",
-      "artistDisplayName": "からあげ姉妹（生田絵梨花・松村沙友理 from 乃木坂46）",
-      "id": "pocket-monsters-2019-op-3",
-      "songId": "pocket-monsters-2019-op-1-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://uni-mafumafu.jp/discography/329/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://uni-mafumafu.jp/news/34/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2021-winter",
-        "2021-spring",
-        "2021-summer",
-        "2021-fall",
-        "2022-winter"
-      ],
-      "credits": [
-        {
-          "name": "まふまふ",
-          "role": "lyrics"
-        },
-        {
-          "name": "まふまふ",
-          "role": "composition"
-        },
-        {
-          "name": "APAZZI",
-          "role": "arrangement"
-        },
-        {
-          "name": "Akira Sunset",
-          "role": "arrangement"
-        },
-        {
-          "name": "生田絵梨花",
-          "role": "vocals"
-        },
-        {
-          "name": "松村沙友理",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第50～99話OP；2021年1月8日起",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/329/",
-            "https://uni-mafumafu.jp/news/34/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/329/",
-            "https://uni-mafumafu.jp/news/34/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-3"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/329/"
-          ],
-          "verifiedAt": "2026-10-22"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "official_video",
-            "releases",
-            "platform_links",
-            "platform_availability"
-          ],
-          "note": "〈1・2・3〉：原作者2021/1/7公告直接1/8起からあげ姉妹接前兩版，逐曲頁「うた」欄列生田絵梨花・松村沙友理及APAZZI／Akira Sunset編曲；此是本曲實唱不是cast。2021/7/16原TV節目同曲名義確證summer，中文50～99及日本首播日串2021四季至2022冬，不用2/19配信日當TV起點；官方同曲接棒才共原OP1-song。",
-          "resumeWhen": "詳細階段沿本曲已核來源，待第一方逐曲明示尚缺實唱／作者、錄音版本、官方影片形式、發行收錄及正版平台後才補相應欄位；不由cast、團體名冊、MV或同CD推全員歌唱、full／TV錄音或更多用途。2019起播日期、metadata及2023目標是寶可夢大師另頁已核用途保持，後續只在原期逐話證據改變時調整本曲季度。",
-          "checkedAt": "2026-10-22"
-        }
-      ],
-      "lastVerifiedAt": "2026-10-22"
-    },
-    {
-      "type": "OP",
-      "sequence": 4,
-      "titleJa": "1・2・3",
-      "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
-      "id": "pocket-monsters-2019-op-4",
-      "songId": "pocket-monsters-2019-op-1-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://uni-mafumafu.jp/discography/320/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://pocketmonsters.net/episodes/viewep/2919/Music",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/song/1612778394",
-          "label": "Apple Music JP 區曲目",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/album/1612778392",
-          "label": "Apple Music JP 區發行與曲序",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "1・2・3（サトシ＆ゴウ）｜Apple Music JP",
-          "url": "https://music.apple.com/jp/song/1612778394",
-          "linkType": "direct_track",
-          "region": "JP",
-          "releaseId": "apple-jp-1612778392",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2022-winter",
-        "2022-spring",
-        "2022-summer",
-        "2022-fall"
-      ],
-      "credits": [
-        {
-          "name": "まふまふ",
-          "role": "lyrics"
-        },
-        {
-          "name": "まふまふ",
-          "role": "composition"
-        },
-        {
-          "name": "田中秀和",
-          "role": "arrangement"
-        },
-        {
-          "name": "松本梨香（サトシ）",
-          "role": "vocals"
-        },
-        {
-          "name": "山下大輝（ゴウ）",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第100–135話片頭｜第136話同演唱版改作片尾",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/320/",
-            "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/320/",
-            "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-4"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-4"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-4"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-4"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/320/"
-          ],
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
-            "https://pocketmonsters.net/episodes/viewep/2919/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-4"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
-            "https://pocketmonsters.net/episodes/viewep/2919/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/jp/song/1612778394"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394",
-            "https://music.apple.com/jp/album/1612778392",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-jp-1612778392"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "srcl-12079"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "東京電視台第136話的通用片頭、片尾欄沿用一般曲目，末話位置取分集用曲記錄。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "releaseDate": "2022-03-16",
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-op-1-song-satoshi-goh-single",
-          "title": "1・2・3（サトシ＆ゴウ）",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-jp-1612778392",
-          "title": "1・2・3",
-          "type": "single",
-          "date": {
-            "value": "2022-03-16",
-            "precision": "day"
-          },
-          "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
-          "edition": "日本區數位版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3（サトシ＆ゴウ）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "srcl-12079",
-          "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
-          "type": "compilation",
-          "date": {
-            "value": "2022-10-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3",
-              "position": 4,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SRCL-12079"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 1,
-      "titleJa": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
-      "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
-      "id": "pocket-monsters-2019-ed-1",
-      "songId": "pocket-monsters-2019-ed-1-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=pgRfBigHj9c",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.pasoconongaku.club/works/pokemonshiritori1/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2-2",
-          "label": "本期逐話ED版別交叉；只曲名與用途，不從聲優表推artist；ザマゼンダ採FP原字形。",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "只日本原TV逐話日期交叉；版本輪替備註不一致，不作本版正面歌曲身份或用途。",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501",
-          "label": "原期逐話使用及演唱交叉",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
-          "label": "原TV第2話2019-11-24日期；本頁未列ED",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/album/1537779890",
-          "label": "Apple Music JP 區發行與曲序",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/song/1537779893",
-          "label": "Apple Music JP 區曲目",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=uvOfXoQxT2o",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.pasoconongaku.club/works/pokemonshiritori3/",
-          "label": "權利方曲目與發行音源說明",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/album/1537782601",
-          "label": "Apple Music JP 區發行與曲序",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/song/1537782602",
-          "label": "Apple Music JP 區曲目",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
-          "label": "東京電視台第19話時段及原播片頭、片尾名義",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "ポケモンしりとり（ピカチュウ→ミュウVer.）｜Apple Music JP",
-          "url": "https://music.apple.com/jp/song/1537779893",
-          "linkType": "direct_track",
-          "region": "JP",
-          "releaseId": "apple-jp-1537779890",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-ed-1-song-individual-edition"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "ポケモンしりとり（フルサイズVer.）｜Apple Music JP",
-          "url": "https://music.apple.com/jp/song/1537782602",
-          "linkType": "direct_track",
-          "region": "JP",
-          "releaseId": "apple-jp-1537782601",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-ed-1-song-combined-full"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2019-fall",
-        "2020-winter",
-        "2020-fall",
-        "2021-winter",
-        "2021-spring"
-      ],
-      "credits": [
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "lyrics"
-        },
-        {
-          "name": "ポケモンタイプ相性覚え隊",
-          "role": "lyrics"
-        },
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "composition"
-        },
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "arrangement"
-        },
-        {
-          "name": "ポケモン音楽クラブ",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第2–19話及2020秋第40、42、44、46話等原TV片尾；第19話於2020/3/29播出。",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-ed-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/pocketmonster-r2-2"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/pocketmonster-r2-2"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/"
-          ],
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/",
-            "https://cal.syoboi.jp/tid/5501",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html"
-          ],
-          "verifiedAt": "2026-11-07",
-          "targetId": "pocket-monsters-2019-ed-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://cal.syoboi.jp/tid/5501/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://cal.syoboi.jp/tid/5501/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-1"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-1-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-1-song-individual-edition"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1537779893"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/jp/song/1537779893"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/",
-            "https://music.apple.com/jp/album/1537779890"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-jp-1537779890"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=uvOfXoQxT2o",
-            "https://www.pasoconongaku.club/works/pokemonshiritori1/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "uvOfXoQxT2o"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori3/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-1-song-combined-full"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1537782602"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/jp/song/1537782602"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori3/",
-            "https://music.apple.com/jp/album/1537782601"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-jp-1537782601"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "srcl-12079"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=pgRfBigHj9c",
-            "https://www.pasoconongaku.club/works/pokemonshiritori3/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pgRfBigHj9c"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
-            "https://www.mau2.com/anime/pocketmonster-r2"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "pocket-monsters-2019-ed-1"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "個別片尾與合併全長已分辨。第48–54話的原TV與部分後來配信版有曲目差異；香港平台曲目待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-16",
-      "releaseDate": "2019-11-25",
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-ed-1-song-individual-edition",
-          "title": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
-          "kind": "vocal",
-          "format": "tv"
-        },
-        {
-          "id": "pocket-monsters-2019-ed-1-song-combined-full",
-          "title": "ポケモンしりとり（フルサイズVer.）",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-jp-1537779890",
-          "title": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
-          "type": "single",
-          "date": {
-            "value": "2019-11-25",
-            "precision": "day"
-          },
-          "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
-          "edition": "日本區數位版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-ed-1-song-individual-edition"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "apple-jp-1537782601",
-          "title": "ポケモンしりとり（フルサイズVer.）",
-          "type": "single",
-          "date": {
-            "value": "2020-04-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
-          "edition": "日本區數位版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ポケモンしりとり（フルサイズVer.）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-ed-1-song-combined-full"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "srcl-12079",
-          "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
-          "type": "compilation",
-          "date": {
-            "value": "2022-10-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ポケモンしりとり",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SRCL-12079"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 2,
-      "titleJa": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
-      "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
-      "id": "pocket-monsters-2019-ed-2",
-      "songId": "pocket-monsters-2019-ed-2-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.pasoconongaku.club/works/pokemonshiritori2/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2-2",
-          "label": "本期逐話ED版別交叉；只曲名與用途，不從聲優表推artist；ザマゼンダ採FP原字形。",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "只日本原TV逐話日期交叉；版本輪替備註不一致，不作本版正面歌曲身份或用途。",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25680_202009271800.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010161855.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/album/1537782527",
-          "label": "Apple Music JP 區發行與曲序",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/song/1537782530",
-          "label": "Apple Music JP 區曲目",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=avE3-KomeWI",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202004/25680_202004051800.html",
-          "label": "東京電視台第20話首播日期、時間與集名",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.ttmnet.co.jp/theme/2020-4/",
-          "label": "東京電視台音樂出版部2020年4月曲表列本片尾及演唱",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
-          "label": "東京電視台第23話復播時段及原播片頭、片尾名義",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-16"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "ポケモンしりとり（ミュウ→ザマゼンタVer.）｜Apple Music JP",
-          "url": "https://music.apple.com/jp/song/1537782530",
-          "linkType": "direct_track",
-          "region": "JP",
-          "releaseId": "apple-jp-1537782527",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-ed-2-song-individual-edition"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2020-spring",
-        "2020-summer",
-        "2020-fall",
-        "2021-winter",
-        "2021-spring"
-      ],
-      "credits": [
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "lyrics"
-        },
-        {
-          "name": "ポケモンタイプ相性覚え隊",
-          "role": "lyrics"
-        },
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "composition"
-        },
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "arrangement"
-        },
-        {
-          "name": "ポケモン音楽クラブ",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第20–39話及2020秋第41、43、45、47話等原TV片尾。第20話於2020/4/5播出；6/7第23話復播沿用。",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-ed-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-ed-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/pocketmonster-r2-2"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.mau2.com/anime/pocketmonster-r2-2"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-2"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/"
-          ],
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://cal.syoboi.jp/tid/5501/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-2-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25680_202009271800.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010161855.html",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://cal.syoboi.jp/tid/5501/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-2"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-2-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-2-song-individual-edition"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1537782530"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/jp/song/1537782530"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/",
-            "https://music.apple.com/jp/album/1537782527"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-jp-1537782527"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=avE3-KomeWI",
-            "https://www.pasoconongaku.club/works/pokemonshiritori2/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "avE3-KomeWI"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202004/25680_202004051800.html",
-            "https://www.ttmnet.co.jp/theme/2020-4/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
-            "https://www.mau2.com/anime/pocketmonster-r2"
-          ],
-          "verifiedAt": "2026-11-16",
-          "targetId": "pocket-monsters-2019-ed-2"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "個別片尾與合併全長已分辨。第48–54話的原TV與部分後來配信版有曲目差異；香港平台曲目待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-16",
-      "releaseDate": "2020-04-05",
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-ed-2-song-individual-edition",
-          "title": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
-          "kind": "vocal",
-          "format": "tv"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-jp-1537782527",
-          "title": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
-          "type": "single",
-          "date": {
-            "value": "2020-04-05",
-            "precision": "day"
-          },
-          "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
-          "edition": "日本區數位版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-ed-2-song-individual-edition"
-            }
-          ],
-          "label": "Sony Music Labels"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 3,
-      "titleJa": "バツグンタイプ",
-      "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
-      "id": "pocket-monsters-2019-ed-3",
-      "songId": "pocket-monsters-2019-ed-3-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.pasoconongaku.club/works/batsuguntype/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [
-        "2021-spring",
-        "2021-summer",
-        "2021-fall",
-        "2022-winter",
-        "2022-spring",
-        "2022-summer",
-        "2022-fall"
-      ],
-      "credits": [
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "lyrics"
-        },
-        {
-          "name": "ポケモンタイプ相性覚え隊",
-          "role": "lyrics"
-        },
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "composition"
-        },
-        {
-          "name": "パソコン音楽クラブ",
-          "role": "arrangement"
-        },
-        {
-          "name": "ポケモン音楽クラブ",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第71話起TV ED；特殊最終話另核",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/batsuguntype/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/batsuguntype/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-ed-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-3"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-3-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-3"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.pasoconongaku.club/works/batsuguntype/"
-          ],
-          "verifiedAt": "2026-10-22"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "official_video",
-            "releases",
-            "platform_links",
-            "platform_availability"
-          ],
-          "note": "〈バツグンタイプ〉：creator原頁直接明ED、本曲正式名義、共同詞作及曲編；Sony原2022/8月明本期ED，2021/7/16原TV節目亦直接列ED。中文71話6/18起至135的日本TV日期跨2021春夏秋與2022四季，僅本期範圍；每話歌詞／畫面輪替不自動多造song或recording。12/16最終話節目頁的通用ED欄與逐話CC不一致，不用該頁證136話仍用此曲。",
-          "resumeWhen": "詳細階段沿本曲已核來源，待第一方逐曲明示尚缺實唱／作者、錄音版本、官方影片形式、發行收錄及正版平台後才補相應欄位；不由cast、團體名冊、MV或同CD推全員歌唱、full／TV錄音或更多用途。2019起播日期、metadata及2023目標是寶可夢大師另頁已核用途保持，後續只在原期逐話證據改變時調整本曲季度。",
-          "checkedAt": "2026-10-22"
-        }
-      ],
-      "lastVerifiedAt": "2026-10-22"
-    },
-    {
-      "type": "ED",
-      "sequence": 4,
-      "titleJa": "1・2・3",
-      "artistDisplayName": "After the Rain（そらる×まふまふ）",
-      "id": "pocket-monsters-2019-ed-4",
-      "songId": "pocket-monsters-2019-ed-4-song",
-      "sources": [
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://uni-mafumafu.jp/discography/76/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://pocketmonsters.net/episodes/viewep/2383/Music",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911171730.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=adJugo8Z11A",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
-          "label": "原期逐話 OP 名義與日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501",
-          "label": "原期逐話使用及演唱交叉",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1538283995",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1538284116",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ajjN7eAnyZE",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "1・2・3（After the Rain・2019原錄音）｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1538284116",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1538283995",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "credits": [
-        {
-          "name": "まふまふ",
-          "role": "lyrics"
-        },
-        {
-          "name": "まふまふ",
-          "role": "composition"
-        },
-        {
-          "name": "まふまふ",
-          "role": "arrangement"
-        },
-        {
-          "name": "そらる",
-          "role": "vocals"
-        },
-        {
-          "name": "まふまふ",
-          "role": "vocals"
-        }
-      ],
-      "usageLabel": "第1話特別片尾｜After the Rain（2019/11/17原TV）",
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-4-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-ed-4-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-4-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-ed-4-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://pocketmonsters.net/episodes/viewep/2383/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-4-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1538284116"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1538284116"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://music.apple.com/hk/album/1538283995"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1538283995"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "srcl-12079"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "platform_availability",
-            "official_video"
-          ],
-          "note": "本集用歌原唱與第2–31話片頭相同；已確認正式發行，原播剪輯待核。",
-          "resumeWhen": "待可播放的第1話官方片尾或正式逐話音樂說明，核對片尾掛字及剪輯。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-op-1-song-after-the-rain-original",
-          "title": "1・2・3（After the Rain・2019原錄音）",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1538283995",
-          "title": "1・2・3",
-          "type": "single",
-          "date": {
-            "value": "2019-12-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "After the Rain（そらる×まふまふ）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "1・2・3（After the Rain・2019原錄音）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "srcl-12079",
-          "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
-          "type": "compilation",
-          "date": {
-            "value": "2022-10-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "After the Rain（そらる×まふまふ）",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3",
-              "position": 1,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SRCL-12079"
-        }
-      ],
-      "releaseDate": "2019-12-15"
-    },
-    {
-      "id": "pocket-monsters-2019-ed-5",
-      "songId": "pocket-monsters-2019-ed-5-song",
-      "sourceMode": "explicit",
-      "type": "ED",
-      "sequence": 5,
-      "titleJa": "ふしぎなふしぎな生きもの",
-      "artistDisplayName": "トータス松本（ウルフルズ）",
-      "usageLabel": "第48–54話原TV片尾｜同期電影宣傳使用",
-      "seasonIds": [
-        "2020-fall",
-        "2021-winter"
-      ],
-      "credits": [
-        {
-          "name": "トータス松本",
-          "role": "vocals"
-        },
-        {
-          "name": "岡崎体育",
-          "role": "lyrics"
-        },
-        {
-          "name": "岡崎体育",
-          "role": "composition"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "ふしぎなふしぎな生きもの（劇場版主題歌集）｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1542991629",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1542990923",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
-        }
-      ],
-      "sources": [
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
-          "label": "原TV2020-12-04第48話ED曲名與演唱",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
-          "label": "原TV2021-02-05第54話ED曲名與演唱",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.pokemon-movie.jp/song/index.php",
-          "label": "電影官方同曲創作及實唱；非TV用途依據",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501",
-          "label": "原TV#48–54 ED及名義交叉",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://w.atwiki.jp/nitendo/pages/4073.html",
-          "label": "原TV版ED與配信差異交叉",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://yoichironomura.com/works.html",
-          "label": "詞曲與唱片編曲的錄音層級分辨",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1542990923",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1542991629",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=Ga2G1wyI-3o",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
-            "https://cal.syoboi.jp/tid/5501"
-          ],
-          "verifiedAt": "2026-11-07",
-          "targetId": "pocket-monsters-2019-ed-5-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
-            "https://cal.syoboi.jp/tid/5501"
-          ],
-          "verifiedAt": "2026-11-07",
-          "targetId": "pocket-monsters-2019-ed-5"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.pokemon-movie.jp/song/index.php"
-          ],
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
-            "https://www.pokemon-movie.jp/song/index.php",
-            "https://cal.syoboi.jp/tid/5501/subtitle",
-            "https://w.atwiki.jp/nitendo/pages/4073.html"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-5"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.pokemon-movie.jp/song/index.php",
-            "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582",
-            "https://cal.syoboi.jp/tid/5501/subtitle"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-5-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-5-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://yoichironomura.com/works.html",
-            "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "secl-2582"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1542991629"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1542991629"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582",
-            "https://music.apple.com/hk/album/1542990923"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1542990923"
-        },
-        {
-          "target": "video",
-          "fields": [
-            "type"
-          ],
-          "sourceUrls": [
-            "https://www.youtube.com/watch?v=Ga2G1wyI-3o",
-            "https://www.pokemon-movie.jp/song/index.php"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "Ga2G1wyI-3o"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "recordings",
-            "platform_availability",
-            "arrangement"
-          ],
-          "note": "原TV與部分配信版的曲表不同；唱片編曲署名單列，TV剪輯與掛字仍待核。",
-          "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
-          "checkedAt": "2026-11-15"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-15",
-      "releaseDate": "2020-12-23",
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial",
-          "title": "ふしぎなふしぎな生きもの（劇場版主題歌集）",
-          "kind": "vocal",
-          "format": "full",
-          "credits": [
-            {
-              "name": "野村陽一郎",
-              "role": "arrangement"
-            }
-          ]
-        }
-      ],
-      "releases": [
-        {
-          "id": "secl-2582",
-          "title": "劇場版ポケットモンスター ココ テーマソング集",
-          "type": "soundtrack",
-          "date": {
-            "value": "2020-12-23",
-            "precision": "day"
-          },
-          "artistDisplayName": "トータス松本（ウルフルズ）",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "ふしぎなふしぎな生きもの",
-              "position": 5,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SECL-2582"
-        },
-        {
-          "id": "apple-hk-1542990923",
-          "title": "劇場版ポケットモンスター ココ テーマソング集",
-          "type": "soundtrack",
-          "date": {
-            "value": "2020-12-23",
-            "precision": "day"
-          },
-          "artistDisplayName": "トータス松本（ウルフルズ）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "ふしぎなふしぎな生きもの（劇場版主題歌集）",
-              "position": 5,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
-            }
-          ],
-          "label": "Sony Music Labels"
-        }
-      ]
-    },
-    {
-      "id": "pocket-monsters-2019-in-1",
-      "songId": "pocket-monsters-2019-in-1-song",
-      "sourceMode": "explicit",
-      "type": "IN",
-      "sequence": 1,
-      "titleJa": "めざせポケモンマスター",
-      "artistDisplayName": "松本梨香",
-      "usageLabel": "第132話插曲（1997年原演唱版）",
-      "seasonIds": [
-        "2022-fall"
-      ],
-      "credits": [
-        {
-          "name": "松本梨香",
-          "role": "vocals"
-        }
-      ],
-      "links": [],
-      "sources": [
-        {
-          "url": "https://www.oricon.co.jp/news/2256639/full/",
-          "label": "松本梨香本人公開發言：原25年前錄音於本篇播放；ORICON引述載體",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
-          "label": "Sony歷代曲表：原版曲名及松本梨香",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202211/25680_202211111855.html",
-          "label": "原TV第132話2022-11-11播出日期與場景",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.oricon.co.jp/news/2256729/full/",
-          "label": "原TV第132話插曲獨立新聞報導",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://bulbapedia.bulbagarden.net/wiki/JN132",
-          "label": "日語原版第132話1997原版插曲交叉",
-          "role": "cross_check",
-          "language": "en",
-          "verifiedAt": "2026-11-07"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
-            "https://www.oricon.co.jp/news/2256639/full/",
-            "https://www.oricon.co.jp/news/2256729/full/"
-          ],
-          "verifiedAt": "2026-11-07",
-          "targetId": "pocket-monsters-2019-in-1-song"
-        },
-        {
-          "target": "anime_use",
-          "fields": [
-            "usage"
-          ],
-          "sourceUrls": [
-            "https://www.oricon.co.jp/news/2256639/full/",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202211/25680_202211111855.html",
-            "https://www.oricon.co.jp/news/2256729/full/",
-            "https://bulbapedia.bulbagarden.net/wiki/JN132"
-          ],
-          "verifiedAt": "2026-11-07",
-          "targetId": "pocket-monsters-2019-in-1"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.oricon.co.jp/news/2256639/full/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
-          ],
-          "verifiedAt": "2026-11-07"
-        }
-      ],
-      "followUp": [
-        {
-          "fields": [
-            "lyrics",
-            "composition",
-            "arrangement",
-            "recordings",
-            "official_video",
-            "releases",
-            "platform_links",
-            "platform_availability"
-          ],
-          "note": "本人發言由ORICON具名直接引述；原X連結可定位但web未能取回，不虛稱已讀原帖。採本人原錄音回顧、Sony身分及獨立逐話交叉；不是2023 with my friends或2017重錄版。尚未把2023精選CD當作該TV音軌同母帶。",
-          "resumeWhen": "取得原錄音逐曲創作、版本及實體／平台音源明示後再補。",
-          "checkedAt": "2026-11-07"
-        }
-      ],
-      "lastVerifiedAt": "2026-11-07"
-    },
-    {
-      "type": "ED",
-      "sequence": 6,
-      "id": "pocket-monsters-2019-ed-6",
-      "titleJa": "1・2・3",
-      "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
-      "songId": "pocket-monsters-2019-op-1-song",
-      "sources": [
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://pocketmonsters.net/episodes/viewep/2919/Music",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_2.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501/subtitle",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://uni-mafumafu.jp/discography/320/",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://music.apple.com/jp/song/1612778394",
-          "label": "Apple Music JP 區曲目",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/jp/album/1612778392",
-          "label": "Apple Music JP 區發行與曲序",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "1・2・3（サトシ＆ゴウ）｜Apple Music JP",
-          "url": "https://music.apple.com/jp/song/1612778394",
-          "linkType": "direct_track",
-          "region": "JP",
-          "releaseId": "apple-jp-1612778392",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
-            "https://pocketmonsters.net/episodes/viewep/2919/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/320/",
-            "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
-            "https://pocketmonsters.net/episodes/viewep/2919/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/jp/song/1612778394"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/jp/song/1612778394",
-            "https://music.apple.com/jp/album/1612778392",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-jp-1612778392"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "srcl-12079"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "usageLabel": "第136話特別片尾｜サトシ＆ゴウ（2022/12/16原TV）",
-      "lastVerifiedAt": "2026-11-15",
-      "credits": [
-        {
-          "name": "まふまふ",
-          "role": "lyrics"
-        },
-        {
-          "name": "まふまふ",
-          "role": "composition"
-        },
-        {
-          "name": "田中秀和",
-          "role": "arrangement"
-        },
-        {
-          "name": "松本梨香（サトシ）",
-          "role": "vocals"
-        },
-        {
-          "name": "山下大輝（ゴウ）",
-          "role": "vocals"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-op-1-song-satoshi-goh-single",
-          "title": "1・2・3（サトシ＆ゴウ）",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-jp-1612778392",
-          "title": "1・2・3",
-          "type": "single",
-          "date": {
-            "value": "2022-03-16",
-            "precision": "day"
-          },
-          "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
-          "edition": "日本區數位版",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3（サトシ＆ゴウ）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "srcl-12079",
-          "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
-          "type": "compilation",
-          "date": {
-            "value": "2022-10-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3",
-              "position": 4,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SRCL-12079"
-        }
-      ],
-      "releaseDate": "2022-03-16",
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "platform_availability"
-          ],
-          "note": "末話使用サトシ＆ゴウ演唱；分集音樂記錄及公開發行版本可核，剪輯與商業母帶的對應待核。",
-          "resumeWhen": "待可播放第136話片尾或權利方明示末話特殊片尾及剪輯。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    },
-    {
-      "type": "IN",
-      "sequence": 2,
-      "id": "pocket-monsters-2019-in-2",
-      "titleJa": "1・2・3",
-      "artistDisplayName": "After the Rain（そらる×まふまふ）",
-      "songId": "pocket-monsters-2019-op-1-song",
-      "sources": [
-        {
-          "url": "https://uni-mafumafu.jp/discography/76/",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://pocketmonsters.net/episodes/viewep/2482/Music",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2/ep/40",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://ameblo.jp/nanashi0712/entry-12627959380.html",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "label": "動畫官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "language": "ja",
-          "role": "first_party",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "label": "AnimeThemes",
-          "url": "https://animethemes.moe/anime/pokemon_2019",
-          "language": "en",
-          "role": "cross_check",
-          "verifiedAt": "2026-09-02"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-          "label": "第一方本曲原名、演唱名義與已列資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
-          "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-10-22"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
-          "label": "原期逐話 OP 名義與日期",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://cal.syoboi.jp/tid/5501",
-          "label": "原期逐話使用及演唱交叉",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-07"
-        },
-        {
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
-          "label": "作品方、放送方或唱片公司正式資料",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.mau2.com/anime/pocketmonster-r2",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://pocketmonsters.net/episodes/viewep/2383/Music",
-          "label": "原期歌曲、名義與逐話用途交叉核對",
-          "role": "cross_check",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/album/1538283995",
-          "label": "Apple Music HK 區發行與曲序",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://music.apple.com/hk/song/1538284116",
-          "label": "Apple Music HK 區曲目",
-          "role": "cross_check",
-          "language": "zh-Hant",
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=ajjN7eAnyZE",
-          "label": "權利方官方影片及簡介",
-          "role": "first_party",
-          "language": "ja",
-          "verifiedAt": "2026-11-15"
-        }
-      ],
-      "links": [
-        {
-          "platform": "作品官網",
-          "label": "作品官方網站",
-          "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
-          "linkType": "official_landing_page",
-          "region": "JP"
-        },
-        {
-          "platform": "Apple Music",
-          "label": "1・2・3（After the Rain・2019原錄音）｜Apple Music HK",
-          "url": "https://music.apple.com/hk/song/1538284116",
-          "linkType": "direct_track",
-          "region": "HK",
-          "releaseId": "apple-hk-1538283995",
-          "availability": "unknown",
-          "verifiedAt": "2026-11-15",
-          "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-        }
-      ],
-      "evidence": [
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://pocketmonsters.net/episodes/viewep/2482/Music",
-            "https://www.mau2.com/anime/pocketmonster-r2/ep/40"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "credits",
-          "fields": [
-            "credits"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://animethemes.moe/anime/pokemon_2019"
-          ],
-          "verifiedAt": "2026-09-02",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
-          ],
-          "verifiedAt": "2026-10-22",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "title",
-            "artist"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
-            "https://www.mau2.com/anime/pocketmonster-r2",
-            "https://pocketmonsters.net/episodes/viewep/2383/Music"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "song",
-          "fields": [
-            "date"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song"
-        },
-        {
-          "target": "recording",
-          "fields": [
-            "title",
-            "kind",
-            "format"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-        },
-        {
-          "target": "link",
-          "fields": [
-            "url"
-          ],
-          "sourceUrls": [
-            "https://music.apple.com/hk/song/1538284116"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "https://music.apple.com/hk/song/1538284116"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition"
-          ],
-          "sourceUrls": [
-            "https://uni-mafumafu.jp/discography/76/",
-            "https://music.apple.com/hk/album/1538283995"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "apple-hk-1538283995"
-        },
-        {
-          "target": "release",
-          "fields": [
-            "title",
-            "date",
-            "tracklist",
-            "edition",
-            "catalog_number"
-          ],
-          "sourceUrls": [
-            "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
-          ],
-          "verifiedAt": "2026-11-15",
-          "targetId": "srcl-12079"
-        }
-      ],
-      "sourceMode": "explicit",
-      "seasonIds": [],
-      "usageLabel": "第40話閃電鳥對戰插曲｜After the Rain",
-      "lastVerifiedAt": "2026-11-15",
-      "credits": [
-        {
-          "name": "まふまふ",
-          "role": "lyrics"
-        },
-        {
-          "name": "まふまふ",
-          "role": "composition"
-        },
-        {
-          "name": "まふまふ",
-          "role": "arrangement"
-        },
-        {
-          "name": "そらる",
-          "role": "vocals"
-        },
-        {
-          "name": "まふまふ",
-          "role": "vocals"
-        }
-      ],
-      "recordings": [
-        {
-          "id": "pocket-monsters-2019-op-1-song-after-the-rain-original",
-          "title": "1・2・3（After the Rain・2019原錄音）",
-          "kind": "vocal",
-          "format": "full"
-        }
-      ],
-      "releases": [
-        {
-          "id": "apple-hk-1538283995",
-          "title": "1・2・3",
-          "type": "single",
-          "date": {
-            "value": "2019-12-15",
-            "precision": "day"
-          },
-          "artistDisplayName": "After the Rain（そらる×まふまふ）",
-          "edition": "香港區數位版",
-          "region": "HK",
-          "tracks": [
-            {
-              "title": "1・2・3（After the Rain・2019原錄音）",
-              "position": 1,
-              "disc": 1,
-              "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
-            }
-          ],
-          "label": "Sony Music Labels"
-        },
-        {
-          "id": "srcl-12079",
-          "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
-          "type": "compilation",
-          "date": {
-            "value": "2022-10-26",
-            "precision": "day"
-          },
-          "artistDisplayName": "After the Rain（そらる×まふまふ）",
-          "edition": "通常盤CD",
-          "region": "JP",
-          "tracks": [
-            {
-              "title": "1・2・3",
-              "position": 1,
-              "disc": 1
-            }
-          ],
-          "label": "Sony Music Labels",
-          "catalogNumber": "SRCL-12079"
-        }
-      ],
-      "releaseDate": "2019-12-15",
-      "followUp": [
-        {
-          "fields": [
-            "basic_evidence",
-            "use_quarters",
-            "recordings",
-            "platform_availability",
-            "official_video"
-          ],
-          "note": "原TV片頭為西川くんとキリショー版，兩份分集紀錄與同期觀看一致指向對戰段的After the Rain版。",
-          "resumeWhen": "待權利方原播第40話對戰片段、插曲掛字或分集音樂說明。",
-          "checkedAt": "2026-11-15"
-        }
-      ]
-    }
-  ],
+  {
+    "type": "OP",
+    "sequence": 1,
+    "titleJa": "1・2・3",
+    "artistDisplayName": "After the Rain（そらる×まふまふ）",
+    "id": "pocket-monsters-2019-op-1",
+    "songId": "pocket-monsters-2019-op-1-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://uni-mafumafu.jp/discography/76/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
+        "label": "原期逐話 OP 名義與日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501",
+        "label": "原期逐話使用及演唱交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://pocketmonsters.net/episodes/viewep/2383/Music",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1538283995",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1538284116",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://aftertherain.co.jp/discography/20231018/",
+        "label": "權利方曲目與發行音源說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1839170681",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1839170686",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ajjN7eAnyZE",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
+        "label": "東京電視台第19話時段及原播片頭、片尾名義",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
+        "label": "東京電視台第23話復播時段及原播片頭、片尾名義",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "1・2・3（After the Rain・2019原錄音）｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1538284116",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1538283995",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "1・2・3 - 2023 ver. -｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1839170686",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1839170681",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2019-fall",
+      "2020-winter",
+      "2020-spring",
+      "2020-summer"
+    ],
+    "credits": [
+      {
+        "name": "まふまふ",
+        "role": "lyrics"
+      },
+      {
+        "name": "まふまふ",
+        "role": "composition"
+      },
+      {
+        "name": "まふまふ",
+        "role": "arrangement"
+      },
+      {
+        "name": "そらる",
+        "role": "vocals"
+      },
+      {
+        "name": "まふまふ",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第2–31話原TV片頭。2020年冬第19話、春季復播第23話沿用After the Rain版本；首話片尾位置另列。",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/"
+        ],
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
+          "https://cal.syoboi.jp/tid/5501"
+        ],
+        "verifiedAt": "2026-11-07",
+        "targetId": "pocket-monsters-2019-op-1"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://pocketmonsters.net/episodes/viewep/2383/Music"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://pocketmonsters.net/episodes/viewep/2383/Music"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1538284116"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1538284116"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://music.apple.com/hk/album/1538283995"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1538283995"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://aftertherain.co.jp/discography/20231018/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1839170686"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1839170686"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://aftertherain.co.jp/discography/20231018/",
+          "https://music.apple.com/hk/album/1839170681"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1839170681"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE",
+          "https://uni-mafumafu.jp/discography/76/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "ajjN7eAnyZE"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
+          "https://www.mau2.com/anime/pocketmonster-r2"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "pocket-monsters-2019-op-1"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "2019單曲和2023版分列。首話為片尾，動畫片頭的原播剪輯待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-16",
+    "releaseDate": "2019-12-15",
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-op-1-song-after-the-rain-original",
+        "title": "1・2・3（After the Rain・2019原錄音）",
+        "kind": "vocal",
+        "format": "full"
+      },
+      {
+        "id": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version",
+        "title": "1・2・3 - 2023 ver. -",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1538283995",
+        "title": "1・2・3",
+        "type": "single",
+        "date": {
+          "value": "2019-12-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "After the Rain（そらる×まふまふ）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "1・2・3（After the Rain・2019原錄音）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "srcl-12079",
+        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
+        "type": "compilation",
+        "date": {
+          "value": "2022-10-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "After the Rain（そらる×まふまふ）",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3",
+            "position": 1,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SRCL-12079"
+      },
+      {
+        "id": "apple-hk-1839170681",
+        "title": "アイムユアヒーロー",
+        "type": "album",
+        "date": {
+          "value": "2023-10-18",
+          "precision": "day"
+        },
+        "artistDisplayName": "After the Rain（そらる×まふまふ）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "1・2・3 - 2023 ver. -",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-2023-version"
+          }
+        ],
+        "label": "Sony Music Labels"
+      }
+    ]
+  },
+  {
+    "type": "OP",
+    "sequence": 2,
+    "titleJa": "1・2・3",
+    "artistDisplayName": "西川くんとキリショー",
+    "id": "pocket-monsters-2019-op-2",
+    "songId": "pocket-monsters-2019-op-1-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://uni-mafumafu.jp/discography/334/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1531754044",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1531754529",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=BXu56e-NZj8",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=wy2Z7YbJgdc",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "1・2・3（西川くんとキリショー）｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1531754529",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1531754044",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-summer",
+      "2020-fall"
+    ],
+    "credits": [
+      {
+        "name": "まふまふ",
+        "role": "lyrics"
+      },
+      {
+        "name": "まふまふ",
+        "role": "composition"
+      },
+      {
+        "name": "まふまふ",
+        "role": "arrangement"
+      },
+      {
+        "name": "田中秀和（MONACA）",
+        "role": "arrangement"
+      },
+      {
+        "name": "西川貴教",
+        "role": "vocals"
+      },
+      {
+        "name": "鬼龍院翔",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第32–49話片頭｜第40話改檔後延續",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/334/",
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/334/",
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/334/"
+        ],
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://cal.syoboi.jp/tid/5501/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://cal.syoboi.jp/tid/5501/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html"
+        ],
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1531754529"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1531754529"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454",
+          "https://music.apple.com/hk/album/1531754044"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1531754044"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=BXu56e-NZj8",
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "BXu56e-NZj8"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=wy2Z7YbJgdc",
+          "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/522454"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "wy2Z7YbJgdc"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "動畫合作MV及藝人MV均有正式上架說明；原TV片頭剪輯待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "releaseDate": "2020-09-30",
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single",
+        "title": "1・2・3（西川くんとキリショー）",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1531754044",
+        "title": "1・2・3",
+        "type": "single",
+        "date": {
+          "value": "2020-09-30",
+          "precision": "day"
+        },
+        "artistDisplayName": "西川くんとキリショー",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "1・2・3（西川くんとキリショー）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-op-1-song-nishikawa-kirisho-single"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "srcl-12079",
+        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
+        "type": "compilation",
+        "date": {
+          "value": "2022-10-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "西川くんとキリショー",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3",
+            "position": 2,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SRCL-12079"
+      }
+    ]
+  },
+  {
+    "type": "OP",
+    "sequence": 3,
+    "titleJa": "1・2・3",
+    "artistDisplayName": "からあげ姉妹（生田絵梨花・松村沙友理 from 乃木坂46）",
+    "id": "pocket-monsters-2019-op-3",
+    "songId": "pocket-monsters-2019-op-1-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://uni-mafumafu.jp/discography/329/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://uni-mafumafu.jp/news/34/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2021-winter",
+      "2021-spring",
+      "2021-summer",
+      "2021-fall",
+      "2022-winter"
+    ],
+    "credits": [
+      {
+        "name": "まふまふ",
+        "role": "lyrics"
+      },
+      {
+        "name": "まふまふ",
+        "role": "composition"
+      },
+      {
+        "name": "APAZZI",
+        "role": "arrangement"
+      },
+      {
+        "name": "Akira Sunset",
+        "role": "arrangement"
+      },
+      {
+        "name": "生田絵梨花",
+        "role": "vocals"
+      },
+      {
+        "name": "松村沙友理",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第50～99話OP；2021年1月8日起",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/329/",
+          "https://uni-mafumafu.jp/news/34/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/329/",
+          "https://uni-mafumafu.jp/news/34/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/329/"
+        ],
+        "verifiedAt": "2026-10-22"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "official_video",
+          "releases",
+          "platform_links",
+          "platform_availability"
+        ],
+        "note": "〈1・2・3〉：原作者2021/1/7公告直接1/8起からあげ姉妹接前兩版，逐曲頁「うた」欄列生田絵梨花・松村沙友理及APAZZI／Akira Sunset編曲；此是本曲實唱不是cast。2021/7/16原TV節目同曲名義確證summer，中文50～99及日本首播日串2021四季至2022冬，不用2/19配信日當TV起點；官方同曲接棒才共原OP1-song。",
+        "resumeWhen": "詳細階段沿本曲已核來源，待第一方逐曲明示尚缺實唱／作者、錄音版本、官方影片形式、發行收錄及正版平台後才補相應欄位；不由cast、團體名冊、MV或同CD推全員歌唱、full／TV錄音或更多用途。2019起播日期、metadata及2023目標是寶可夢大師另頁已核用途保持，後續只在原期逐話證據改變時調整本曲季度。",
+        "checkedAt": "2026-10-22"
+      }
+    ],
+    "lastVerifiedAt": "2026-10-22"
+  },
+  {
+    "type": "OP",
+    "sequence": 4,
+    "titleJa": "1・2・3",
+    "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
+    "id": "pocket-monsters-2019-op-4",
+    "songId": "pocket-monsters-2019-op-1-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://uni-mafumafu.jp/discography/320/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://pocketmonsters.net/episodes/viewep/2919/Music",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1612778394",
+        "label": "Apple Music JP 區曲目",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/album/1612778392",
+        "label": "Apple Music JP 區發行與曲序",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "1・2・3（サトシ＆ゴウ）｜Apple Music JP",
+        "url": "https://music.apple.com/jp/song/1612778394",
+        "linkType": "direct_track",
+        "region": "JP",
+        "releaseId": "apple-jp-1612778392",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2022-winter",
+      "2022-spring",
+      "2022-summer",
+      "2022-fall"
+    ],
+    "credits": [
+      {
+        "name": "まふまふ",
+        "role": "lyrics"
+      },
+      {
+        "name": "まふまふ",
+        "role": "composition"
+      },
+      {
+        "name": "田中秀和",
+        "role": "arrangement"
+      },
+      {
+        "name": "松本梨香（サトシ）",
+        "role": "vocals"
+      },
+      {
+        "name": "山下大輝（ゴウ）",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第100–135話片頭｜第136話同演唱版改作片尾",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/320/",
+          "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/320/",
+          "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-4"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-op-4"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-4"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-op-4"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/320/"
+        ],
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
+          "https://pocketmonsters.net/episodes/viewep/2919/Music"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-4"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
+          "https://pocketmonsters.net/episodes/viewep/2919/Music"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1612778394"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1612778394",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1612778394"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/jp/song/1612778394"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1612778394",
+          "https://music.apple.com/jp/album/1612778392",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-jp-1612778392"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "srcl-12079"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "東京電視台第136話的通用片頭、片尾欄沿用一般曲目，末話位置取分集用曲記錄。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "releaseDate": "2022-03-16",
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-op-1-song-satoshi-goh-single",
+        "title": "1・2・3（サトシ＆ゴウ）",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-jp-1612778392",
+        "title": "1・2・3",
+        "type": "single",
+        "date": {
+          "value": "2022-03-16",
+          "precision": "day"
+        },
+        "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
+        "edition": "日本區數位版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3（サトシ＆ゴウ）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "srcl-12079",
+        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
+        "type": "compilation",
+        "date": {
+          "value": "2022-10-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3",
+            "position": 4,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SRCL-12079"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 1,
+    "titleJa": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
+    "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
+    "id": "pocket-monsters-2019-ed-1",
+    "songId": "pocket-monsters-2019-ed-1-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=pgRfBigHj9c",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.pasoconongaku.club/works/pokemonshiritori1/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2-2",
+        "label": "本期逐話ED版別交叉；只曲名與用途，不從聲優表推artist；ザマゼンダ採FP原字形。",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "只日本原TV逐話日期交叉；版本輪替備註不一致，不作本版正面歌曲身份或用途。",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501",
+        "label": "原期逐話使用及演唱交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
+        "label": "原TV第2話2019-11-24日期；本頁未列ED",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/album/1537779890",
+        "label": "Apple Music JP 區發行與曲序",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537779893",
+        "label": "Apple Music JP 區曲目",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=uvOfXoQxT2o",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.pasoconongaku.club/works/pokemonshiritori3/",
+        "label": "權利方曲目與發行音源說明",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/album/1537782601",
+        "label": "Apple Music JP 區發行與曲序",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537782602",
+        "label": "Apple Music JP 區曲目",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
+        "label": "東京電視台第19話時段及原播片頭、片尾名義",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "ポケモンしりとり（ピカチュウ→ミュウVer.）｜Apple Music JP",
+        "url": "https://music.apple.com/jp/song/1537779893",
+        "linkType": "direct_track",
+        "region": "JP",
+        "releaseId": "apple-jp-1537779890",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-ed-1-song-individual-edition"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "ポケモンしりとり（フルサイズVer.）｜Apple Music JP",
+        "url": "https://music.apple.com/jp/song/1537782602",
+        "linkType": "direct_track",
+        "region": "JP",
+        "releaseId": "apple-jp-1537782601",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-ed-1-song-combined-full"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2019-fall",
+      "2020-winter",
+      "2020-fall",
+      "2021-winter",
+      "2021-spring"
+    ],
+    "credits": [
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "lyrics"
+      },
+      {
+        "name": "ポケモンタイプ相性覚え隊",
+        "role": "lyrics"
+      },
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "composition"
+      },
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "arrangement"
+      },
+      {
+        "name": "ポケモン音楽クラブ",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第2–19話及2020秋第40、42、44、46話等原TV片尾；第19話於2020/3/29播出。",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/pocketmonster-r2-2"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/pocketmonster-r2-2"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/"
+        ],
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/",
+          "https://cal.syoboi.jp/tid/5501",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html"
+        ],
+        "verifiedAt": "2026-11-07",
+        "targetId": "pocket-monsters-2019-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://cal.syoboi.jp/tid/5501/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://cal.syoboi.jp/tid/5501/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-1"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-1-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-1-song-individual-edition"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537779893"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/jp/song/1537779893"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/",
+          "https://music.apple.com/jp/album/1537779890"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-jp-1537779890"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=uvOfXoQxT2o",
+          "https://www.pasoconongaku.club/works/pokemonshiritori1/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "uvOfXoQxT2o"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori3/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-1-song-combined-full"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537782602"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/jp/song/1537782602"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori3/",
+          "https://music.apple.com/jp/album/1537782601"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-jp-1537782601"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=pgRfBigHj9c",
+          "https://www.pasoconongaku.club/works/pokemonshiritori3/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pgRfBigHj9c"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202003/25680_202003291800.html",
+          "https://www.mau2.com/anime/pocketmonster-r2"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "pocket-monsters-2019-ed-1"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "個別片尾與合併全長已分辨。第48–54話的原TV與部分後來配信版有曲目差異；香港平台曲目待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-16",
+    "releaseDate": "2019-11-25",
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-ed-1-song-individual-edition",
+        "title": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
+        "kind": "vocal",
+        "format": "tv"
+      },
+      {
+        "id": "pocket-monsters-2019-ed-1-song-combined-full",
+        "title": "ポケモンしりとり（フルサイズVer.）",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-jp-1537779890",
+        "title": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
+        "type": "single",
+        "date": {
+          "value": "2019-11-25",
+          "precision": "day"
+        },
+        "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
+        "edition": "日本區數位版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ポケモンしりとり（ピカチュウ→ミュウVer.）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-ed-1-song-individual-edition"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "apple-jp-1537782601",
+        "title": "ポケモンしりとり（フルサイズVer.）",
+        "type": "single",
+        "date": {
+          "value": "2020-04-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
+        "edition": "日本區數位版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ポケモンしりとり（フルサイズVer.）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-ed-1-song-combined-full"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "srcl-12079",
+        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
+        "type": "compilation",
+        "date": {
+          "value": "2022-10-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ポケモンしりとり",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SRCL-12079"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 2,
+    "titleJa": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
+    "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
+    "id": "pocket-monsters-2019-ed-2",
+    "songId": "pocket-monsters-2019-ed-2-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.pasoconongaku.club/works/pokemonshiritori2/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2-2",
+        "label": "本期逐話ED版別交叉；只曲名與用途，不從聲優表推artist；ザマゼンダ採FP原字形。",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "只日本原TV逐話日期交叉；版本輪替備註不一致，不作本版正面歌曲身份或用途。",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25680_202009271800.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010161855.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/album/1537782527",
+        "label": "Apple Music JP 區發行與曲序",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1537782530",
+        "label": "Apple Music JP 區曲目",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=avE3-KomeWI",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202004/25680_202004051800.html",
+        "label": "東京電視台第20話首播日期、時間與集名",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.ttmnet.co.jp/theme/2020-4/",
+        "label": "東京電視台音樂出版部2020年4月曲表列本片尾及演唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
+        "label": "東京電視台第23話復播時段及原播片頭、片尾名義",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-16"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "ポケモンしりとり（ミュウ→ザマゼンタVer.）｜Apple Music JP",
+        "url": "https://music.apple.com/jp/song/1537782530",
+        "linkType": "direct_track",
+        "region": "JP",
+        "releaseId": "apple-jp-1537782527",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-ed-2-song-individual-edition"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-spring",
+      "2020-summer",
+      "2020-fall",
+      "2021-winter",
+      "2021-spring"
+    ],
+    "credits": [
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "lyrics"
+      },
+      {
+        "name": "ポケモンタイプ相性覚え隊",
+        "role": "lyrics"
+      },
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "composition"
+      },
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "arrangement"
+      },
+      {
+        "name": "ポケモン音楽クラブ",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第20–39話及2020秋第41、43、45、47話等原TV片尾。第20話於2020/4/5播出；6/7第23話復播沿用。",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-ed-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/pocketmonster-r2-2"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.mau2.com/anime/pocketmonster-r2-2"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/"
+        ],
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://cal.syoboi.jp/tid/5501/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-2-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202008/25680_202008091800.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202009/25680_202009271800.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010161855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://cal.syoboi.jp/tid/5501/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-2"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-2-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-2-song-individual-edition"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1537782530"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/jp/song/1537782530"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/",
+          "https://music.apple.com/jp/album/1537782527"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-jp-1537782527"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=avE3-KomeWI",
+          "https://www.pasoconongaku.club/works/pokemonshiritori2/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "avE3-KomeWI"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202004/25680_202004051800.html",
+          "https://www.ttmnet.co.jp/theme/2020-4/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202006/25680_202006071800.html",
+          "https://www.mau2.com/anime/pocketmonster-r2"
+        ],
+        "verifiedAt": "2026-11-16",
+        "targetId": "pocket-monsters-2019-ed-2"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability"
+        ],
+        "note": "個別片尾與合併全長已分辨。第48–54話的原TV與部分後來配信版有曲目差異；香港平台曲目待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-16",
+    "releaseDate": "2020-04-05",
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-ed-2-song-individual-edition",
+        "title": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
+        "kind": "vocal",
+        "format": "tv"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-jp-1537782527",
+        "title": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
+        "type": "single",
+        "date": {
+          "value": "2020-04-05",
+          "precision": "day"
+        },
+        "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
+        "edition": "日本區數位版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ポケモンしりとり（ミュウ→ザマゼンタVer.）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-ed-2-song-individual-edition"
+          }
+        ],
+        "label": "Sony Music Labels"
+      }
+    ]
+  },
+  {
+    "type": "ED",
+    "sequence": 3,
+    "titleJa": "バツグンタイプ",
+    "artistDisplayName": "ポケモン音楽クラブ（増田順一／パソコン音楽クラブ／ポケモンキッズ2019）",
+    "id": "pocket-monsters-2019-ed-3",
+    "songId": "pocket-monsters-2019-ed-3-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.pasoconongaku.club/works/batsuguntype/",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2021-spring",
+      "2021-summer",
+      "2021-fall",
+      "2022-winter",
+      "2022-spring",
+      "2022-summer",
+      "2022-fall"
+    ],
+    "credits": [
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "lyrics"
+      },
+      {
+        "name": "ポケモンタイプ相性覚え隊",
+        "role": "lyrics"
+      },
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "composition"
+      },
+      {
+        "name": "パソコン音楽クラブ",
+        "role": "arrangement"
+      },
+      {
+        "name": "ポケモン音楽クラブ",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第71話起TV ED；特殊最終話另核",
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/batsuguntype/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/batsuguntype/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202107/25680_202107161855.html"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://animethemes.moe/anime/pokemon_2019"
+        ],
+        "verifiedAt": "2026-09-02",
+        "targetId": "pocket-monsters-2019-ed-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-3"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-3-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94"
+        ],
+        "verifiedAt": "2026-10-22",
+        "targetId": "pocket-monsters-2019-ed-3"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.pasoconongaku.club/works/batsuguntype/"
+        ],
+        "verifiedAt": "2026-10-22"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "official_video",
+          "releases",
+          "platform_links",
+          "platform_availability"
+        ],
+        "note": "〈バツグンタイプ〉：creator原頁直接明ED、本曲正式名義、共同詞作及曲編；Sony原2022/8月明本期ED，2021/7/16原TV節目亦直接列ED。中文71話6/18起至135的日本TV日期跨2021春夏秋與2022四季，僅本期範圍；每話歌詞／畫面輪替不自動多造song或recording。12/16最終話節目頁的通用ED欄與逐話CC不一致，不用該頁證136話仍用此曲。",
+        "resumeWhen": "詳細階段沿本曲已核來源，待第一方逐曲明示尚缺實唱／作者、錄音版本、官方影片形式、發行收錄及正版平台後才補相應欄位；不由cast、團體名冊、MV或同CD推全員歌唱、full／TV錄音或更多用途。2019起播日期、metadata及2023目標是寶可夢大師另頁已核用途保持，後續只在原期逐話證據改變時調整本曲季度。",
+        "checkedAt": "2026-10-22"
+      }
+    ],
+    "lastVerifiedAt": "2026-10-22"
+  },
+  {
+    "type": "ED",
+    "sequence": 4,
+    "titleJa": "1・2・3",
+    "artistDisplayName": "After the Rain（そらる×まふまふ）",
+    "id": "pocket-monsters-2019-ed-4",
+    "songId": "pocket-monsters-2019-ed-4-song",
+    "sources": [
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://uni-mafumafu.jp/discography/76/",
+        "label": "まふまふ官網｜After the Rain唱片版本、詞曲編及先行配信",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "Sony Music｜三套CD版別 Disc 1第1與4軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2",
+        "label": "まうまう｜第1話無片頭、1・2・3片尾及第40話插曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://pocketmonsters.net/episodes/viewep/2383/Music",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911171730.html",
+        "label": "東京電視台｜第1話首播17:30、音樂欄After the Rain",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=adJugo8Z11A",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
+        "label": "原期逐話 OP 名義與日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501",
+        "label": "原期逐話使用及演唱交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1538283995",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1538284116",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ajjN7eAnyZE",
+        "label": "まふまふちゃんねる｜After the Rain〈1・2・3〉官方MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/JN001",
+        "label": "Bulbapedia｜第1話日本首播與After the Rain片尾",
+        "role": "cross_check",
+        "language": "en",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1-2-3/1538284116",
+        "label": "Apple Music香港｜After the Rain 2019單曲曲目4:59，目錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1538284116",
+        "label": "Apple Music｜日本｜1・2・3（After the Rain・2019原錄音）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "1・2・3（After the Rain・2019原錄音）｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1538284116",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1538283995",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1538284116",
+        "platform": "Apple Music",
+        "label": "日本｜1・2・3（After the Rain・2019原錄音）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2019-fall"
+    ],
+    "credits": [
+      {
+        "name": "まふまふ",
+        "role": "lyrics"
+      },
+      {
+        "name": "まふまふ",
+        "role": "composition"
+      },
+      {
+        "name": "まふまふ",
+        "role": "arrangement"
+      },
+      {
+        "name": "そらる",
+        "role": "vocals"
+      },
+      {
+        "name": "まふまふ",
+        "role": "vocals"
+      }
+    ],
+    "usageLabel": "第 1 話特別片尾（2019-11-17）。",
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1538284116"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1538284116"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://music.apple.com/hk/album/1538283995"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1538283995"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911171730.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://bulbapedia.bulbagarden.net/wiki/JN001",
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/hk/song/1-2-3/1538284116",
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-ed-4-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911171730.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://bulbapedia.bulbagarden.net/wiki/JN001",
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/hk/song/1-2-3/1538284116",
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-ed-4"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911171730.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://bulbapedia.bulbagarden.net/wiki/JN001",
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/hk/song/1-2-3/1538284116",
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1538284116"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1538284116"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "ajjN7eAnyZE"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "platform_availability"
+        ],
+        "note": "After the Rain 的原版與再錄分開。待原播尾段掛字及剪輯，舊歌曲識別碼沿用。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ],
+    "lastVerifiedAt": "2026-12-26",
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-op-1-song-after-the-rain-original",
+        "title": "1・2・3（After the Rain・2019原錄音）",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1538283995",
+        "title": "1・2・3",
+        "type": "single",
+        "date": {
+          "value": "2019-12-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "After the Rain（そらる×まふまふ）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "1・2・3（After the Rain・2019原錄音）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "srcl-12079",
+        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
+        "type": "compilation",
+        "date": {
+          "value": "2022-10-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "After the Rain（そらる×まふまふ）",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3",
+            "position": 1,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SRCL-12079"
+      }
+    ],
+    "releaseDate": "2019-12-15"
+  },
+  {
+    "id": "pocket-monsters-2019-ed-5",
+    "songId": "pocket-monsters-2019-ed-5-song",
+    "sourceMode": "explicit",
+    "type": "ED",
+    "sequence": 5,
+    "titleJa": "ふしぎなふしぎな生きもの",
+    "artistDisplayName": "トータス松本（ウルフルズ）",
+    "usageLabel": "第48–54話原TV片尾｜同期電影宣傳使用",
+    "seasonIds": [
+      "2020-fall",
+      "2021-winter"
+    ],
+    "credits": [
+      {
+        "name": "トータス松本",
+        "role": "vocals"
+      },
+      {
+        "name": "岡崎体育",
+        "role": "lyrics"
+      },
+      {
+        "name": "岡崎体育",
+        "role": "composition"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "ふしぎなふしぎな生きもの（劇場版主題歌集）｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1542991629",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1542990923",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
+        "label": "原TV2020-12-04第48話ED曲名與演唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
+        "label": "原TV2021-02-05第54話ED曲名與演唱",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.pokemon-movie.jp/song/index.php",
+        "label": "電影官方同曲創作及實唱；非TV用途依據",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501",
+        "label": "原TV#48–54 ED及名義交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://w.atwiki.jp/nitendo/pages/4073.html",
+        "label": "原TV版ED與配信差異交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://yoichironomura.com/works.html",
+        "label": "詞曲與唱片編曲的錄音層級分辨",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1542990923",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1542991629",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Ga2G1wyI-3o",
+        "label": "權利方官方影片及簡介",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
+          "https://cal.syoboi.jp/tid/5501"
+        ],
+        "verifiedAt": "2026-11-07",
+        "targetId": "pocket-monsters-2019-ed-5-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
+          "https://cal.syoboi.jp/tid/5501"
+        ],
+        "verifiedAt": "2026-11-07",
+        "targetId": "pocket-monsters-2019-ed-5"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.pokemon-movie.jp/song/index.php"
+        ],
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202012/25680_202012041855.html",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202102/25680_202102051855.html",
+          "https://www.pokemon-movie.jp/song/index.php",
+          "https://cal.syoboi.jp/tid/5501/subtitle",
+          "https://w.atwiki.jp/nitendo/pages/4073.html"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-5"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.pokemon-movie.jp/song/index.php",
+          "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582",
+          "https://cal.syoboi.jp/tid/5501/subtitle"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-5-song"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "date"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-5-song"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://yoichironomura.com/works.html",
+          "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "secl-2582"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1542991629"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1542991629"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/artist/okazakitaiiku/discography/SECL-2582",
+          "https://music.apple.com/hk/album/1542990923"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1542990923"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=Ga2G1wyI-3o",
+          "https://www.pokemon-movie.jp/song/index.php"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "Ga2G1wyI-3o"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "recordings",
+          "platform_availability",
+          "arrangement"
+        ],
+        "note": "原TV與部分配信版的曲表不同；唱片編曲署名單列，TV剪輯與掛字仍待核。",
+        "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
+        "checkedAt": "2026-11-15"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-15",
+    "releaseDate": "2020-12-23",
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial",
+        "title": "ふしぎなふしぎな生きもの（劇場版主題歌集）",
+        "kind": "vocal",
+        "format": "full",
+        "credits": [
+          {
+            "name": "野村陽一郎",
+            "role": "arrangement"
+          }
+        ]
+      }
+    ],
+    "releases": [
+      {
+        "id": "secl-2582",
+        "title": "劇場版ポケットモンスター ココ テーマソング集",
+        "type": "soundtrack",
+        "date": {
+          "value": "2020-12-23",
+          "precision": "day"
+        },
+        "artistDisplayName": "トータス松本（ウルフルズ）",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "ふしぎなふしぎな生きもの",
+            "position": 5,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SECL-2582"
+      },
+      {
+        "id": "apple-hk-1542990923",
+        "title": "劇場版ポケットモンスター ココ テーマソング集",
+        "type": "soundtrack",
+        "date": {
+          "value": "2020-12-23",
+          "precision": "day"
+        },
+        "artistDisplayName": "トータス松本（ウルフルズ）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "ふしぎなふしぎな生きもの（劇場版主題歌集）",
+            "position": 5,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-ed-5-song-pokemon-coco-commercial"
+          }
+        ],
+        "label": "Sony Music Labels"
+      }
+    ]
+  },
+  {
+    "id": "pocket-monsters-2019-in-1",
+    "songId": "pocket-monsters-2019-in-1-song",
+    "sourceMode": "explicit",
+    "type": "IN",
+    "sequence": 1,
+    "titleJa": "めざせポケモンマスター",
+    "artistDisplayName": "松本梨香",
+    "usageLabel": "第132話插曲（1997年原演唱版）",
+    "seasonIds": [
+      "2022-fall"
+    ],
+    "credits": [
+      {
+        "name": "松本梨香",
+        "role": "vocals"
+      }
+    ],
+    "links": [],
+    "sources": [
+      {
+        "url": "https://www.oricon.co.jp/news/2256639/full/",
+        "label": "松本梨香本人公開發言：原25年前錄音於本篇播放；ORICON引述載體",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+        "label": "Sony歷代曲表：原版曲名及松本梨香",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202211/25680_202211111855.html",
+        "label": "原TV第132話2022-11-11播出日期與場景",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.oricon.co.jp/news/2256729/full/",
+        "label": "原TV第132話插曲獨立新聞報導",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/JN132",
+        "label": "日語原版第132話1997原版插曲交叉",
+        "role": "cross_check",
+        "language": "en",
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/546687",
+          "https://www.oricon.co.jp/news/2256639/full/",
+          "https://www.oricon.co.jp/news/2256729/full/"
+        ],
+        "verifiedAt": "2026-11-07",
+        "targetId": "pocket-monsters-2019-in-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.oricon.co.jp/news/2256639/full/",
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202211/25680_202211111855.html",
+          "https://www.oricon.co.jp/news/2256729/full/",
+          "https://bulbapedia.bulbagarden.net/wiki/JN132"
+        ],
+        "verifiedAt": "2026-11-07",
+        "targetId": "pocket-monsters-2019-in-1"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.oricon.co.jp/news/2256639/full/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/546687"
+        ],
+        "verifiedAt": "2026-11-07"
+      }
+    ],
+    "followUp": [
+      {
+        "fields": [
+          "lyrics",
+          "composition",
+          "arrangement",
+          "recordings",
+          "official_video",
+          "releases",
+          "platform_links",
+          "platform_availability"
+        ],
+        "note": "本人發言由ORICON具名直接引述；原X連結可定位但web未能取回，不虛稱已讀原帖。採本人原錄音回顧、Sony身分及獨立逐話交叉；不是2023 with my friends或2017重錄版。尚未把2023精選CD當作該TV音軌同母帶。",
+        "resumeWhen": "取得原錄音逐曲創作、版本及實體／平台音源明示後再補。",
+        "checkedAt": "2026-11-07"
+      }
+    ],
+    "lastVerifiedAt": "2026-11-07"
+  },
+  {
+    "type": "ED",
+    "sequence": 6,
+    "id": "pocket-monsters-2019-ed-6",
+    "titleJa": "1・2・3",
+    "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
+    "songId": "pocket-monsters-2019-op-1-song",
+    "sources": [
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "Sony Music｜三套CD版別 Disc 1第1與4軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
+        "label": "まうまう｜第136話無片頭、1・2・3片尾",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://pocketmonsters.net/episodes/viewep/2919/Music",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_2.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501/subtitle",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202203/25680_202203041855.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://uni-mafumafu.jp/discography/320/",
+        "label": "まふまふ官網｜サトシとゴウ角色版、田中秀和編曲、2022-03-16與原版片頭影片",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/news/index_8.html",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1612778394",
+        "label": "Apple Music JP 區曲目",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/jp/album/1612778392",
+        "label": "Apple Music JP 區發行與曲序",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202212/25680_202212161855.html",
+        "label": "東京電視台｜第136話首播日期、角色聲優及節目表常規音樂欄",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://bulbapedia.bulbagarden.net/wiki/JN136",
+        "label": "Bulbapedia｜第136話日本首播、サトシ＆ゴウ片尾",
+        "role": "cross_check",
+        "language": "en",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1-2-3/1612778394",
+        "label": "Apple Music日本｜サトシ＆ゴウ單曲曲目4:58，目錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Iepb3R9kW3s",
+        "label": "Sony Music (Japan)｜【公式】サトシ＆ゴウ「１・２・３」テレビアニメ「ポケットモンスター」オープニングテーマ",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "1・2・3（サトシ＆ゴウ）｜Apple Music JP",
+        "url": "https://music.apple.com/jp/song/1612778394",
+        "linkType": "direct_track",
+        "region": "JP",
+        "releaseId": "apple-jp-1612778392",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1612778394",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1612778394"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/jp/song/1612778394"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1612778394",
+          "https://music.apple.com/jp/album/1612778392",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-jp-1612778392"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202212/25680_202212161855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
+          "https://bulbapedia.bulbagarden.net/wiki/JN136",
+          "https://uni-mafumafu.jp/discography/320/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/jp/song/1-2-3/1612778394"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202212/25680_202212161855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
+          "https://bulbapedia.bulbagarden.net/wiki/JN136",
+          "https://uni-mafumafu.jp/discography/320/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/jp/song/1-2-3/1612778394"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-ed-6"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202212/25680_202212161855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2-3?cast=cv",
+          "https://bulbapedia.bulbagarden.net/wiki/JN136",
+          "https://uni-mafumafu.jp/discography/320/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/jp/song/1-2-3/1612778394"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/320/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=Iepb3R9kW3s"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "Iepb3R9kW3s"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2022-fall"
+    ],
+    "usageLabel": "第 136 話特別片尾（2022-12-16）。本話無常規片頭。",
+    "lastVerifiedAt": "2026-12-26",
+    "credits": [
+      {
+        "name": "まふまふ",
+        "role": "lyrics"
+      },
+      {
+        "name": "まふまふ",
+        "role": "composition"
+      },
+      {
+        "name": "田中秀和",
+        "role": "arrangement"
+      },
+      {
+        "name": "松本梨香（サトシ）",
+        "role": "vocals"
+      },
+      {
+        "name": "山下大輝（ゴウ）",
+        "role": "vocals"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-op-1-song-satoshi-goh-single",
+        "title": "1・2・3（サトシ＆ゴウ）",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-jp-1612778392",
+        "title": "1・2・3",
+        "type": "single",
+        "date": {
+          "value": "2022-03-16",
+          "precision": "day"
+        },
+        "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
+        "edition": "日本區數位版",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3（サトシ＆ゴウ）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-op-1-song-satoshi-goh-single"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "srcl-12079",
+        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
+        "type": "compilation",
+        "date": {
+          "value": "2022-10-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "サトシ＆ゴウ（CV：松本梨香＆山下大輝）",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3",
+            "position": 4,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SRCL-12079"
+      }
+    ],
+    "releaseDate": "2022-03-16",
+    "followUp": [
+      {
+        "fields": [
+          "platform_availability"
+        ],
+        "note": "節目表音樂欄列系列常規曲，按分話表記載首尾例外。Sony Music 影片介紹此錄音的片頭用途，待原播片尾掛字及剪輯。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ]
+  },
+  {
+    "type": "IN",
+    "sequence": 2,
+    "id": "pocket-monsters-2019-in-2",
+    "titleJa": "1・2・3",
+    "artistDisplayName": "After the Rain（そらる×まふまふ）",
+    "songId": "pocket-monsters-2019-op-1-song",
+    "sources": [
+      {
+        "url": "https://uni-mafumafu.jp/discography/76/",
+        "label": "まふまふ官網｜After the Rain唱片版本、詞曲編及先行配信",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://pocketmonsters.net/episodes/viewep/2482/Music",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2/ep/40",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+        "label": "東京電視台｜第40話日期、閃電鳥劇情、西川くんとキリショー常規片頭及日方製作",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://ameblo.jp/nanashi0712/entry-12627959380.html",
+        "label": "同期觀看記錄｜第40話火焰踢段落的After the Rain版",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "label": "動畫官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "language": "ja",
+        "role": "first_party",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "label": "AnimeThemes",
+        "url": "https://animethemes.moe/anime/pokemon_2019",
+        "language": "en",
+        "role": "cross_check",
+        "verifiedAt": "2026-09-02"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/artist/takanorinishikawa/info/520649",
+        "label": "第一方本曲原名、演唱名義與已列資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+        "label": "Sony Music｜三套CD版別 Disc 1第1與4軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://zh.wikipedia.org/wiki/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://wiki.52poke.com/zh-hant/%E5%AF%B6%E5%8F%AF%E5%A4%A2_%E6%97%85%E9%80%94",
+        "label": "本期原名、名義與OP／ED／插曲用途交叉核對",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-10-22"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201911/25680_201911241800.html",
+        "label": "原期逐話 OP 名義與日期",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://cal.syoboi.jp/tid/5501",
+        "label": "原期逐話使用及演唱交叉",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-07"
+      },
+      {
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/episodes/index_16.html",
+        "label": "作品方、放送方或唱片公司正式資料",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.mau2.com/anime/pocketmonster-r2",
+        "label": "まうまう｜第1話無片頭、1・2・3片尾及第40話插曲",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://pocketmonsters.net/episodes/viewep/2383/Music",
+        "label": "原期歌曲、名義與逐話用途交叉核對",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/album/1538283995",
+        "label": "Apple Music HK 區發行與曲序",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1538284116",
+        "label": "Apple Music HK 區曲目",
+        "role": "cross_check",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ajjN7eAnyZE",
+        "label": "まふまふちゃんねる｜After the Rain〈1・2・3〉官方MV",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1-2-3/1538284116",
+        "label": "Apple Music香港｜After the Rain 2019單曲曲目4:59，目錄",
+        "role": "cross_check",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1538284116",
+        "label": "Apple Music｜日本｜1・2・3（After the Rain・2019原錄音）",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-26"
+      }
+    ],
+    "links": [
+      {
+        "platform": "作品官網",
+        "label": "作品官方網站",
+        "url": "https://www.tv-tokyo.co.jp/anime/pocketmonster/",
+        "linkType": "official_landing_page",
+        "region": "JP"
+      },
+      {
+        "platform": "Apple Music",
+        "label": "1・2・3（After the Rain・2019原錄音）｜Apple Music HK",
+        "url": "https://music.apple.com/hk/song/1538284116",
+        "linkType": "direct_track",
+        "region": "HK",
+        "releaseId": "apple-hk-1538283995",
+        "availability": "unknown",
+        "verifiedAt": "2026-11-15",
+        "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1538284116",
+        "platform": "Apple Music",
+        "label": "日本｜1・2・3（After the Rain・2019原錄音）",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-26",
+        "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      }
+    ],
+    "evidence": [
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind",
+          "format"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1538284116"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "https://music.apple.com/hk/song/1538284116"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://music.apple.com/hk/album/1538283995"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "apple-hk-1538283995"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "date",
+          "tracklist",
+          "edition",
+          "catalog_number"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-11-15",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "song",
+        "fields": [
+          "title",
+          "artist"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://ameblo.jp/nanashi0712/entry-12627959380.html",
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/hk/song/1-2-3/1538284116",
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-op-1-song"
+      },
+      {
+        "target": "anime_use",
+        "fields": [
+          "usage"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://ameblo.jp/nanashi0712/entry-12627959380.html",
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/hk/song/1-2-3/1538284116",
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-in-2"
+      },
+      {
+        "target": "credits",
+        "fields": [
+          "credits"
+        ],
+        "sourceUrls": [
+          "https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/202010/25680_202010091855.html",
+          "https://www.mau2.com/anime/pocketmonster-r2",
+          "https://ameblo.jp/nanashi0712/entry-12627959380.html",
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028",
+          "https://music.apple.com/hk/song/1-2-3/1538284116",
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1538284116"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "https://music.apple.com/jp/song/1538284116"
+      },
+      {
+        "target": "recording",
+        "fields": [
+          "title",
+          "kind"
+        ],
+        "sourceUrls": [
+          "https://uni-mafumafu.jp/discography/76/",
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+      },
+      {
+        "target": "release",
+        "fields": [
+          "title",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://www.sonymusic.co.jp/PR/pokemon/info/544028"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "srcl-12079"
+      },
+      {
+        "target": "video",
+        "fields": [
+          "title",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://www.youtube.com/watch?v=ajjN7eAnyZE"
+        ],
+        "verifiedAt": "2026-12-26",
+        "targetId": "ajjN7eAnyZE"
+      }
+    ],
+    "sourceMode": "explicit",
+    "seasonIds": [
+      "2020-fall"
+    ],
+    "usageLabel": "第 40 話閃電鳥對戰中火焰踢段落插曲（2020-10-09）。",
+    "lastVerifiedAt": "2026-12-26",
+    "credits": [
+      {
+        "name": "まふまふ",
+        "role": "lyrics"
+      },
+      {
+        "name": "まふまふ",
+        "role": "composition"
+      },
+      {
+        "name": "まふまふ",
+        "role": "arrangement"
+      },
+      {
+        "name": "そらる",
+        "role": "vocals"
+      },
+      {
+        "name": "まふまふ",
+        "role": "vocals"
+      }
+    ],
+    "recordings": [
+      {
+        "id": "pocket-monsters-2019-op-1-song-after-the-rain-original",
+        "title": "1・2・3（After the Rain・2019原錄音）",
+        "kind": "vocal",
+        "format": "full"
+      }
+    ],
+    "releases": [
+      {
+        "id": "apple-hk-1538283995",
+        "title": "1・2・3",
+        "type": "single",
+        "date": {
+          "value": "2019-12-15",
+          "precision": "day"
+        },
+        "artistDisplayName": "After the Rain（そらる×まふまふ）",
+        "edition": "香港區數位版",
+        "region": "HK",
+        "tracks": [
+          {
+            "title": "1・2・3（After the Rain・2019原錄音）",
+            "position": 1,
+            "disc": 1,
+            "recordingId": "pocket-monsters-2019-op-1-song-after-the-rain-original"
+          }
+        ],
+        "label": "Sony Music Labels"
+      },
+      {
+        "id": "srcl-12079",
+        "title": "ポケモンTVアニメ主題歌 BEST 2019-2022",
+        "type": "compilation",
+        "date": {
+          "value": "2022-10-26",
+          "precision": "day"
+        },
+        "artistDisplayName": "After the Rain（そらる×まふまふ）",
+        "edition": "通常盤CD",
+        "region": "JP",
+        "tracks": [
+          {
+            "title": "1・2・3",
+            "position": 1,
+            "disc": 1
+          }
+        ],
+        "label": "Sony Music Labels",
+        "catalogNumber": "SRCL-12079"
+      }
+    ],
+    "releaseDate": "2019-12-15",
+    "followUp": [
+      {
+        "fields": [
+          "platform_availability"
+        ],
+        "note": "依分話表及觀映記錄定位，待核對原播劇中剪輯與原版錄音的關係。",
+        "checkedAt": "2026-12-26",
+        "resumeWhen": "取得原播分話表、完整演職員掛字、發行方曲序或正式音源版本說明後再核。"
+      }
+    ]
+  }
+],
   "metadataVerifiedAt": "2026-11-16",
   "seasonIds": [
     "2019-fall",
@@ -79104,57 +89842,23 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
   {
   "anilistId": 108598,
   "slug": "levius",
-  "startDate": "2019-11-28",
+  "startDate": "2021-01-09",
   "titleJa": "レビウス",
   "titleZhHant": "列比烏斯",
   "titleRomaji": "Levius",
   "posterUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx108598-RGcBgF8J7fec.png",
   "bannerUrl": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/108598-JNOQkmj0zBHI.jpg",
-  "broadcastLabel": "原2019 Netflix配信入口保持；2021日本TV：TOKYO MX／BS11自1/9星期六25:00（實曆1/10週日01:00）起。BS11原2021/1/23表已核25:00–25:30完整常規槽，非淨長；TV與配信版採不同主題曲。",
+  "broadcastLabel": "2019/11/28先於Netflix配信。2021年日本電視版由TOKYO MX、BS11於1/9–3/27週六25:00–25:30 JST播出全12話（實曆1/10–3/28）；片頭及片尾另用新曲。",
   "officialSiteUrl": "https://levius.net/",
   "animeThemesUrl": "https://animethemes.moe/anime/levius",
   "themes": [
-    {
-      "type": "OP",
-      "sequence": 1,
-      "titleJa": "wit and love",
-      "artistDisplayName": "謎女",
-      "seasonIds": [],
-      "followUp": [
-        {
-          "fields": [
-            "use_quarters"
-          ],
-          "note": "原2019配信用途、ID與來源日期保留；新增TV會員前，舊缺省季度不能當作逐曲已核季度，也不能自動擴張至後TV。本輪沒有補出原用途的第一方季度／用途證據，暫列全站及動畫頁，不加入季度歌單。",
-          "resumeWhen": "取得原配信版本本曲的精確用途及原公開日期／季度證據後恢復相應季度；後TV歌曲另存，不套入原用途。",
-          "checkedAt": "2026-11-05"
-        }
-      ]
-    },
-    {
-      "type": "ED",
-      "sequence": 1,
-      "titleJa": "child dancer",
-      "artistDisplayName": "謎女",
-      "seasonIds": [],
-      "followUp": [
-        {
-          "fields": [
-            "use_quarters"
-          ],
-          "note": "原2019配信用途、ID與來源日期保留；新增TV會員前，舊缺省季度不能當作逐曲已核季度，也不能自動擴張至後TV。本輪沒有補出原用途的第一方季度／用途證據，暫列全站及動畫頁，不加入季度歌單。",
-          "resumeWhen": "取得原配信版本本曲的精確用途及原公開日期／季度證據後恢復相應季度；後TV歌曲另存，不套入原用途。",
-          "checkedAt": "2026-11-05"
-        }
-      ]
-    },
     {
       "id": "levius-op-2",
       "type": "OP",
       "sequence": 2,
       "titleJa": "Link or Chains",
       "artistDisplayName": "水樹奈々",
-      "usageLabel": "2021年日本TV放送版",
+      "usageLabel": "2021年日本電視版片頭。",
       "seasonIds": [
         "2021-winter"
       ],
@@ -79162,17 +89866,73 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "sources": [
         {
           "url": "https://levius.net/music/",
-          "label": "作品官方MUSIC：TV版及Netflix版分列、曲名／演唱／用途／創作名單",
+          "label": "作品官方：Netflix版與2021年日本電視版曲目分列",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-05"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://anime.eiga.com/news/112144/",
-          "label": "Anime Hack 2020公告：新TV OP／ED曲名與演唱交叉",
+          "label": "Anime Hack：電視版新片頭、片尾及歌手",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-05"
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://levius.net/news/131",
+          "label": "作品官方：日本電視版新片頭、片尾與播出電視台",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/5903/time",
+          "label": "TOKYO MX與BS11首末話時段交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3YP_fRtNhS8",
+          "label": "作品官方電視版第12話日期與兩首片頭／片尾名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.mizukinana.jp/discography/digital07.html",
+          "label": "水樹奈々官方：片頭發行日期及詞曲編",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=j7fk281wDKQ",
+          "label": "King Records提供的Link or Chains Art Track",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://store.kingrecords.co.jp/shop/g/gKICS-94071/",
+          "label": "King Records：DELIGHTED REVIVER初回限定盤第9軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.mizukinana.jp/special/2022_delighted_reviver/",
+          "label": "水樹奈々官方：專輯發行、版別與曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/KICS-4071",
+          "label": "CDJapan：DELIGHTED REVIVER通常盤發行與第9軌",
+          "role": "cross_check",
+          "language": "en",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
@@ -79250,22 +90010,217 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "https://levius.net/music/"
           ],
           "verifiedAt": "2026-11-05"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://levius.net/music/",
+            "https://anime.eiga.com/news/112144/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-op-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://levius.net/news/131",
+            "https://anime.eiga.com/news/112144/",
+            "https://cal.syoboi.jp/tid/5903/time",
+            "https://www.youtube.com/watch?v=3YP_fRtNhS8"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-op-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://levius.net/music/",
+            "https://www.mizukinana.jp/discography/digital07.html"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.mizukinana.jp/discography/digital07.html",
+            "https://www.youtube.com/watch?v=j7fk281wDKQ"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-op-2-song-digital-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://www.mizukinana.jp/discography/digital07.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "nana-mizuki-link-or-chains-digital"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "edition",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://store.kingrecords.co.jp/shop/g/gKICS-94071/",
+            "https://www.mizukinana.jp/special/2022_delighted_reviver/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kics-94071"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "edition",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.mizukinana.jp/special/2022_delighted_reviver/",
+            "https://www.cdjapan.co.jp/product/KICS-4071"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kics-4071"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "date"
+          ],
+          "sourceUrls": [
+            "https://www.mizukinana.jp/discography/digital07.html"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-op-2-song"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=j7fk281wDKQ"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "j7fk281wDKQ"
         }
       ],
       "followUp": [
         {
           "fields": [
             "recordings",
-            "official_video",
-            "releases",
-            "platform_links",
-            "platform_availability"
+            "platform_links"
           ],
-          "note": "本TV版曲名、演唱、OP／ED、創作名單及冬季已核；配信版原曲另存。不從TV用途或未讀商品目的頁推定錄音長度、影片形式、完整收錄或地區可用性。",
-          "resumeWhen": "詳細階段有明確本曲音源／影片形式、正式發行品曲序及正版平台目的頁後補入，與原Netflix歌曲分開。",
-          "checkedAt": "2026-11-05"
+          "note": "已核電視版片頭及數位／CD收錄。",
+          "resumeWhen": "待辨別電視剪輯錄音、逐話例外及香港確切曲目。",
+          "checkedAt": "2026-12-27"
         }
-      ]
+      ],
+      "lastVerifiedAt": "2026-12-27",
+      "recordings": [
+        {
+          "id": "levius-op-2-song-digital-vocal",
+          "title": "Link or Chains",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "nana-mizuki-link-or-chains-digital",
+          "title": "Link or Chains",
+          "type": "single",
+          "artistDisplayName": "水樹奈々",
+          "label": "King Records",
+          "date": {
+            "value": "2021-01-10",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Link or Chains",
+              "position": 1,
+              "disc": 1,
+              "recordingId": "levius-op-2-song-digital-vocal"
+            }
+          ]
+        },
+        {
+          "id": "kics-94071",
+          "title": "DELIGHTED REVIVER",
+          "type": "album",
+          "artistDisplayName": "水樹奈々",
+          "catalogNumber": "KICS-94071",
+          "edition": "初回限定盤",
+          "label": "KING RECORDS",
+          "date": {
+            "value": "2022-07-06",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Link or Chains",
+              "position": 9,
+              "disc": 1,
+              "recordingId": "levius-op-2-song-digital-vocal"
+            }
+          ]
+        },
+        {
+          "id": "kics-4071",
+          "title": "DELIGHTED REVIVER",
+          "type": "album",
+          "artistDisplayName": "水樹奈々",
+          "catalogNumber": "KICS-4071",
+          "edition": "通常盤",
+          "label": "KING RECORDS",
+          "date": {
+            "value": "2022-07-06",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Link or Chains",
+              "position": 9,
+              "disc": 1,
+              "recordingId": "levius-op-2-song-digital-vocal"
+            }
+          ]
+        }
+      ],
+      "releaseDate": "2021-01-10"
     },
     {
       "id": "levius-ed-2",
@@ -79273,7 +90228,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "sequence": 2,
       "titleJa": "Beautiful Doll",
       "artistDisplayName": "宮野真守",
-      "usageLabel": "2021年日本TV放送版",
+      "usageLabel": "2021年日本電視版片尾。",
       "seasonIds": [
         "2021-winter"
       ],
@@ -79281,17 +90236,59 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
       "sources": [
         {
           "url": "https://levius.net/music/",
-          "label": "作品官方MUSIC：TV版及Netflix版分列、曲名／演唱／用途／創作名單",
+          "label": "作品官方：Netflix版與2021年日本電視版曲目分列",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-11-05"
+          "verifiedAt": "2026-12-27"
         },
         {
           "url": "https://anime.eiga.com/news/112144/",
-          "label": "Anime Hack 2020公告：新TV OP／ED曲名與演唱交叉",
+          "label": "Anime Hack：電視版新片頭、片尾及歌手",
           "role": "cross_check",
           "language": "ja",
-          "verifiedAt": "2026-11-05"
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://levius.net/news/131",
+          "label": "作品官方：日本電視版新片頭、片尾與播出電視台",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://cal.syoboi.jp/tid/5903/time",
+          "label": "TOKYO MX與BS11首末話時段交叉核對",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3YP_fRtNhS8",
+          "label": "作品官方電視版第12話日期與兩首片頭／片尾名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://miyanomamoru.com/s/mm0608/discography/KICM-2068?ima=2444",
+          "label": "宮野真守官方：KICM-2068曲序及片尾詞曲編",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.kingrecords.co.jp/cs/g/gKICM-2068/",
+          "label": "King Records：ZERO to INFINITY單曲與第2曲",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VMqa2DIwpI8",
+          "label": "King Records提供的Beautiful Doll Art Track",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-27"
         }
       ],
       "credits": [
@@ -79373,26 +90370,149 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "https://levius.net/music/"
           ],
           "verifiedAt": "2026-11-05"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "title",
+            "artist"
+          ],
+          "sourceUrls": [
+            "https://levius.net/music/",
+            "https://anime.eiga.com/news/112144/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-ed-2-song"
+        },
+        {
+          "target": "anime_use",
+          "fields": [
+            "usage"
+          ],
+          "sourceUrls": [
+            "https://levius.net/news/131",
+            "https://anime.eiga.com/news/112144/",
+            "https://cal.syoboi.jp/tid/5903/time",
+            "https://www.youtube.com/watch?v=3YP_fRtNhS8"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-ed-2"
+        },
+        {
+          "target": "credits",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://levius.net/music/",
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-2068?ima=2444",
+            "https://www.kingrecords.co.jp/cs/g/gKICM-2068/"
+          ],
+          "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.kingrecords.co.jp/cs/g/gKICM-2068/",
+            "https://www.youtube.com/watch?v=VMqa2DIwpI8"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-ed-2-song-single-vocal"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "type",
+            "artist",
+            "date",
+            "tracklist",
+            "edition",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-2068?ima=2444",
+            "https://www.kingrecords.co.jp/cs/g/gKICM-2068/"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "kicm-2068"
+        },
+        {
+          "target": "song",
+          "fields": [
+            "date"
+          ],
+          "sourceUrls": [
+            "https://miyanomamoru.com/s/mm0608/discography/KICM-2068?ima=2444"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "levius-ed-2-song"
+        },
+        {
+          "target": "video",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=VMqa2DIwpI8"
+          ],
+          "verifiedAt": "2026-12-27",
+          "targetId": "VMqa2DIwpI8"
         }
       ],
       "followUp": [
         {
           "fields": [
             "recordings",
-            "official_video",
-            "releases",
-            "platform_links",
-            "platform_availability"
+            "platform_links"
           ],
-          "note": "本TV版曲名、演唱、OP／ED、創作名單及冬季已核；配信版原曲另存。不從TV用途或未讀商品目的頁推定錄音長度、影片形式、完整收錄或地區可用性。",
-          "resumeWhen": "詳細階段有明確本曲音源／影片形式、正式發行品曲序及正版平台目的頁後補入，與原Netflix歌曲分開。",
-          "checkedAt": "2026-11-05"
+          "note": "已核電視版片尾及先於播出的CD收錄。",
+          "resumeWhen": "待辨別電視剪輯錄音、逐話例外及香港確切曲目。",
+          "checkedAt": "2026-12-27"
         }
-      ]
+      ],
+      "lastVerifiedAt": "2026-12-27",
+      "recordings": [
+        {
+          "id": "levius-ed-2-song-single-vocal",
+          "title": "Beautiful Doll",
+          "kind": "vocal",
+          "format": "unknown"
+        }
+      ],
+      "releases": [
+        {
+          "id": "kicm-2068",
+          "title": "ZERO to INFINITY",
+          "type": "single",
+          "artistDisplayName": "宮野真守",
+          "catalogNumber": "KICM-2068",
+          "edition": "日本 CD",
+          "label": "King Records",
+          "region": "JP",
+          "date": {
+            "value": "2020-12-09",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Beautiful Doll",
+              "position": 2,
+              "disc": 1,
+              "recordingId": "levius-ed-2-song-single-vocal"
+            }
+          ]
+        }
+      ],
+      "releaseDate": "2020-12-09"
     }
   ],
   "seasonIds": [
-    "2019-fall",
     "2021-winter"
   ],
   "editorialWeekday": 6,
@@ -79442,10 +90562,10 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
     },
     {
       "url": "https://levius.net/onair/",
-      "label": "作品官方：2021日本TV首日／時刻與配信並列",
-      "language": "ja",
+      "label": "作品官方：日本電視播出與串流入口",
       "role": "first_party",
-      "verifiedAt": "2026-10-31"
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
     },
     {
       "url": "https://www.bs11.jp/anime/levius/",
@@ -79463,10 +90583,24 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
     },
     {
       "url": "https://www.ppi.co.jp/news/news20201014/",
-      "label": "製作方官方：2021年TV版與新主題曲公告",
-      "language": "en",
+      "label": "日本製作方：電視版及全新兩首曲目",
       "role": "first_party",
-      "verifiedAt": "2026-11-05"
+      "language": "en",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "url": "https://cal.syoboi.jp/tid/5903/time",
+      "label": "TOKYO MX與BS11首末話時段交叉核對",
+      "role": "broadcast_cross_check",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3YP_fRtNhS8",
+      "label": "作品官方電視版第12話日期與兩首片頭／片尾名義",
+      "role": "first_party",
+      "language": "ja",
+      "verifiedAt": "2026-12-27"
     }
   ],
   "broadcastTimeJst": "25:00"
@@ -84502,184 +95636,6 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
         ]
       },
       {
-        "id": "pocket-monsters-sun-and-moon-op-5",
-        "type": "OP",
-        "sequence": 5,
-        "titleJa": "The Challenge of Life",
-        "artistDisplayName": "Dani Marcus and The Sad Truth",
-        "songId": "pokemon-the-challenge-of-life",
-        "seasonIds": [],
-        "usageLabel": "美國英語版第22季第1–53話常規片頭，對應日版第93–145話。第54話直接進劇情，沒有常規片頭。",
-        "credits": [
-          {
-            "name": "Dani Marcus",
-            "role": "vocals"
-          },
-          {
-            "name": "The Sad Truth",
-            "role": "vocals"
-          },
-          {
-            "name": "Ed Goldfarb",
-            "role": "lyrics"
-          },
-          {
-            "name": "Ed Goldfarb",
-            "role": "composition"
-          }
-        ],
-        "sourceMode": "explicit",
-        "sources": [
-          {
-            "url": "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-            "label": "The Pokémon Company 美國第22季首播公告與DisneyNOW",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-            "label": "The Pokémon Company 正式英語片頭片段與第22季說明",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=2iOtBloqwK0",
-            "label": "The Pokémon Company 英語終回劇情片段",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-            "label": "英語主題曲、歌唱、創作與片頭逐話範圍交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-            "label": "第22季播出季度與常規英語片尾交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://bulbapedia.bulbagarden.net/wiki/EP1085",
-            "label": "第54話美日首播日期及無常規片頭交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          }
-        ],
-        "evidence": [
-          {
-            "target": "song",
-            "fields": [
-              "title",
-              "artist"
-            ],
-            "sourceUrls": [
-              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://www.youtube.com/watch?v=2iOtBloqwK0",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pokemon-the-challenge-of-life"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "title",
-              "artist",
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://www.youtube.com/watch?v=2iOtBloqwK0",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pocket-monsters-sun-and-moon-op-5"
-          },
-          {
-            "target": "credits",
-            "fields": [
-              "credits"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life"
-            ],
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "target": "recording",
-            "fields": [
-              "title",
-              "artist",
-              "format",
-              "kind"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pokemon-the-challenge-of-life-en-tv-vocal"
-          },
-          {
-            "target": "video",
-            "fields": [
-              "title",
-              "url",
-              "type"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "LEZCmwCdn2w"
-          }
-        ],
-        "versionLabel": "英語版歌唱",
-        "recordings": [
-          {
-            "id": "pokemon-the-challenge-of-life-en-tv-vocal",
-            "title": "The Challenge of Life",
-            "format": "tv",
-            "kind": "vocal"
-          }
-        ],
-        "followUp": [
-          {
-            "fields": [
-              "releases",
-              "platform_links"
-            ],
-            "note": "終回伴奏報告對精確音軌的記述不同。未核到此英語歌曲的正式商業單曲。",
-            "resumeWhen": "取得美國第54話附原片尾的授權版本、原始曲表及英語原錄音正式發行後核對。",
-            "checkedAt": "2026-11-19"
-          },
-          {
-            "fields": [
-              "use_quarters"
-            ],
-            "note": "此用途屬美國英語版，按該版本保存錄音與平台資料。",
-            "resumeWhen": "取得日本電視台節目表或日本版原片掛字證明亦曾使用此英語版本時，補記對應的日本季度。",
-            "checkedAt": "2026-11-19"
-          }
-        ]
-      },
-      {
         "id": "pocket-monsters-sun-and-moon-ed-1",
         "type": "ED",
         "sequence": 1,
@@ -87586,159 +98542,6 @@ export const curated2019FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-11-19",
             "availability": "available",
             "recordingId": "pokemon-type-wild-nakagawa-2019-instrumental"
-          }
-        ]
-      },
-      {
-        "id": "pocket-monsters-sun-and-moon-ed-6",
-        "type": "ED",
-        "sequence": 6,
-        "titleJa": "The Challenge of Life",
-        "artistDisplayName": "Ed Goldfarb",
-        "songId": "pokemon-the-challenge-of-life",
-        "seasonIds": [],
-        "usageLabel": "美國英語版第22季第1–53話常規伴奏片尾。2020/3/7第54話片頭省略，終話片尾版本留待核。",
-        "credits": [
-          {
-            "name": "Ed Goldfarb",
-            "role": "composition"
-          }
-        ],
-        "sourceMode": "explicit",
-        "sources": [
-          {
-            "url": "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-            "label": "The Pokémon Company 美國第22季首播公告與DisneyNOW",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-            "label": "The Pokémon Company 正式英語片頭片段與第22季說明",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://www.youtube.com/watch?v=2iOtBloqwK0",
-            "label": "The Pokémon Company 英語終回劇情片段",
-            "role": "first_party",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-            "label": "英語主題曲、歌唱、創作與片頭逐話範圍交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-            "label": "第22季播出季度與常規英語片尾交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "url": "https://bulbapedia.bulbagarden.net/wiki/EP1085",
-            "label": "第54話美日首播日期及無常規片頭交叉核對",
-            "role": "cross_check",
-            "language": "en",
-            "verifiedAt": "2026-11-19"
-          }
-        ],
-        "evidence": [
-          {
-            "target": "song",
-            "fields": [
-              "title",
-              "artist"
-            ],
-            "sourceUrls": [
-              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://www.youtube.com/watch?v=2iOtBloqwK0",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pokemon-the-challenge-of-life"
-          },
-          {
-            "target": "anime_use",
-            "fields": [
-              "title",
-              "artist",
-              "usage"
-            ],
-            "sourceUrls": [
-              "https://press.pokemon.com/en-AU/Pokemon-the-Series-Sun-MoonUltra-Legends-Coming-to-Disney-XD-USNew-Tra",
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://www.youtube.com/watch?v=2iOtBloqwK0",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/",
-              "https://bulbapedia.bulbagarden.net/wiki/EP1085"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pocket-monsters-sun-and-moon-ed-6"
-          },
-          {
-            "target": "credits",
-            "fields": [
-              "credits"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life"
-            ],
-            "verifiedAt": "2026-11-19"
-          },
-          {
-            "target": "recording",
-            "fields": [
-              "title",
-              "artist",
-              "format",
-              "kind"
-            ],
-            "sourceUrls": [
-              "https://www.youtube.com/watch?v=LEZCmwCdn2w",
-              "https://bulbapedia.bulbagarden.net/wiki/The_Challenge_of_Life",
-              "https://pokemondungeon.com/pokemon-s22-sun-and-moon-ultra-legends/"
-            ],
-            "verifiedAt": "2026-11-19",
-            "targetId": "pokemon-the-challenge-of-life-en-tv-instrumental"
-          }
-        ],
-        "versionLabel": "英語版片尾伴奏",
-        "recordings": [
-          {
-            "id": "pokemon-the-challenge-of-life-en-tv-instrumental",
-            "title": "The Challenge of Life (Instrumental)",
-            "format": "tv",
-            "kind": "instrumental"
-          }
-        ],
-        "followUp": [
-          {
-            "fields": [
-              "releases",
-              "platform_links"
-            ],
-            "note": "終回伴奏報告對精確音軌的記述不同。未核到此英語歌曲的正式商業單曲。",
-            "resumeWhen": "取得美國第54話附原片尾的授權版本、原始曲表及英語原錄音正式發行後核對。",
-            "checkedAt": "2026-11-19"
-          },
-          {
-            "fields": [
-              "use_quarters"
-            ],
-            "note": "此用途屬美國英語版，按該版本保存錄音與平台資料。",
-            "resumeWhen": "取得日本電視台節目表或日本版原片掛字證明亦曾使用此英語版本時，補記對應的日本季度。",
-            "checkedAt": "2026-11-19"
           }
         ]
       },

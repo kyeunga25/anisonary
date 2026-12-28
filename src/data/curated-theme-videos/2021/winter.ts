@@ -1,6 +1,62 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2021WinterThemeVideos = {
+  "112686:ED:2": [
+    {
+      "youtubeVideoId": "Rkkp398hHqU",
+      "title": "生きてゆく",
+      "channelName": "Release - Topic",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "7seeds-2-ed-2-song-soundtrack-vocal"
+    }
+  ],
+  "112686:ED:1": [
+    {
+      "youtubeVideoId": "XpYFmO5RT5k",
+      "title": "Synchro",
+      "channelName": "サイダーガール",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "7seeds-2-ed-1-song-album-vocal"
+    }
+  ],
+  "112686:OP:1": [
+    {
+      "youtubeVideoId": "6d74CgjbeC8",
+      "title": "上白石萌音 - 「From The Seeds」（Full Ver.）",
+      "channelName": "MONEofficialVEVO",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "VoNZeFRDT3o",
+      "title": "アニメ『7SEEDS』 第2期PV",
+      "channelName": "TVアニメ『7SEEDS』公式",
+      "type": "pv",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "7Ez8esnP31U",
+      "title": "From The Seeds",
+      "channelName": "上白石萌音",
+      "type": "art_track",
+      "officialStatus": "licensed",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "7seeds-2-op-1-song-single-vocal"
+    }
+  ],
+  "108598:ED:2": [{"youtubeVideoId":"VMqa2DIwpI8","title":"宮野真守〈Beautiful Doll〉Art Track","type":"art_track","channelName":"宮野真守","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "108598:OP:2": [{"youtubeVideoId":"j7fk281wDKQ","title":"水樹奈々〈Link or Chains〉Art Track","type":"art_track","channelName":"水樹奈々","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "112443:OP:1": [
     {
       youtubeVideoId: "HkdlCumLSpg",
