@@ -2370,7 +2370,7 @@ export const anime21115: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2421,6 +2421,48 @@ export const anime21115: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-35112.html",
+          "label": "FlyingDog｜2011 年創聖のアクエリオン單曲兩軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-60002.html",
+          "label": "FlyingDog｜Lost in Time 發行及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-60540.html",
+          "label": "FlyingDog｜your ears, our years 通常盤碟1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTZL-181.html",
+          "label": "FlyingDog｜your ears, our years 初回盤碟1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=W6DOkcLlIgE",
+          "label": "YouTube｜FlyingDog｜AKINO「創聖のアクエリオン」Music Video",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://akino-music.jp/content/0e103063-cc5f-4434-85e8-2d83c30f74a2",
+          "label": "AKINO｜日語官方音樂影片及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2564,6 +2606,79 @@ export const anime21115: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "vicl-35792"
+        },
+        {
+          "target": "release",
+          "targetId": "vtcl-35112",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-35112.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "vtcl-60002",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-60002.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "vtcl-60540-2",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-60540.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "vtzl-181",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTZL-181.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "W6DOkcLlIgE",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=W6DOkcLlIgE",
+            "https://akino-music.jp/content/0e103063-cc5f-4434-85e8-2d83c30f74a2"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -2641,6 +2756,90 @@ export const anime21115: CuratedAnimeSeed = {
             "value": "2005-04-27",
             "precision": "day"
           }
+        },
+        {
+          "id": "vtcl-35112",
+          "title": "創聖のアクエリオン",
+          "type": "single",
+          "artistDisplayName": "AKINO",
+          "region": "JP",
+          "edition": "CD 再版",
+          "catalogNumber": "VTCL-35112",
+          "date": {
+            "value": "2011-08-24",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "創聖のアクエリオン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "aquarion-logos-in-4-song-single"
+            }
+          ]
+        },
+        {
+          "id": "vtcl-60002",
+          "title": "Lost in Time",
+          "type": "album",
+          "artistDisplayName": "AKINO from bless4",
+          "region": "JP",
+          "edition": "CD",
+          "catalogNumber": "VTCL-60002",
+          "date": {
+            "value": "2007-11-07",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "創聖のアクエリオン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "aquarion-logos-in-4-song-single"
+            }
+          ]
+        },
+        {
+          "id": "vtcl-60540-2",
+          "title": "your ears, our years",
+          "type": "compilation",
+          "artistDisplayName": "AKINO from bless4",
+          "region": "JP",
+          "edition": "通常盤 3CD",
+          "catalogNumber": "VTCL-60540～2",
+          "date": {
+            "value": "2021-03-24",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "創聖のアクエリオン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "aquarion-logos-in-4-song-single"
+            }
+          ]
+        },
+        {
+          "id": "vtzl-181",
+          "title": "your ears, our years",
+          "type": "compilation",
+          "artistDisplayName": "AKINO from bless4",
+          "region": "JP",
+          "edition": "初回限定盤 3CD＋Blu-ray",
+          "catalogNumber": "VTZL-181",
+          "date": {
+            "value": "2021-03-24",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "創聖のアクエリオン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "aquarion-logos-in-4-song-single"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -2684,7 +2883,7 @@ export const anime21115: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2692,7 +2891,7 @@ export const anime21115: CuratedAnimeSeed = {
           "label": "FlyingDog｜VTCL-35125 曲目及版別",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-20"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3806",
@@ -2721,6 +2920,34 @@ export const anime21115: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A008451/VTCL-60298.html",
+          "label": "FlyingDog｜イヴの詩篇發行與 CD 曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-60540.html",
+          "label": "FlyingDog｜your ears, our years 通常盤碟1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTZL-181.html",
+          "label": "FlyingDog｜your ears, our years 初回盤碟1",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=VfIsQr_XT20",
+          "label": "YouTube｜AKINO from bless4 - Topic｜君の神話～アクエリオン第二章",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2838,6 +3065,63 @@ export const anime21115: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "vtcl-35125"
+        },
+        {
+          "target": "release",
+          "targetId": "vtcl-60298",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A008451/VTCL-60298.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "vtcl-60540-2",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTCL-60540.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "vtzl-181",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019681/VTZL-181.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "VfIsQr_XT20",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=VfIsQr_XT20"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -2903,6 +3187,69 @@ export const anime21115: CuratedAnimeSeed = {
             "value": "2012-02-15",
             "precision": "day"
           }
+        },
+        {
+          "id": "vtcl-60298",
+          "title": "イヴの詩篇",
+          "type": "soundtrack",
+          "artistDisplayName": "菅野よう子",
+          "region": "JP",
+          "edition": "CD",
+          "catalogNumber": "VTCL-60298",
+          "date": {
+            "value": "2012-05-23",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "君の神話～アクエリオン第二章",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "aquarion-logos-in-5-song-single"
+            }
+          ]
+        },
+        {
+          "id": "vtcl-60540-2",
+          "title": "your ears, our years",
+          "type": "compilation",
+          "artistDisplayName": "AKINO from bless4",
+          "region": "JP",
+          "edition": "通常盤 3CD",
+          "catalogNumber": "VTCL-60540～2",
+          "date": {
+            "value": "2021-03-24",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "君の神話～アクエリオン第二章",
+              "disc": 1,
+              "position": 11,
+              "recordingId": "aquarion-logos-in-5-song-single"
+            }
+          ]
+        },
+        {
+          "id": "vtzl-181",
+          "title": "your ears, our years",
+          "type": "compilation",
+          "artistDisplayName": "AKINO from bless4",
+          "region": "JP",
+          "edition": "初回限定盤 3CD＋Blu-ray",
+          "catalogNumber": "VTZL-181",
+          "date": {
+            "value": "2021-03-24",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "君の神話～アクエリオン第二章",
+              "disc": 1,
+              "position": 11,
+              "recordingId": "aquarion-logos-in-5-song-single"
+            }
+          ]
         }
       ],
       "followUp": [

@@ -105434,7 +105434,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "name": "磯江俊道"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-29",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -105442,7 +105442,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "AniTone Music｜系列主題曲曲序與署名",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://music.ani-tone.com/release/FVCG-1179/",
@@ -105583,6 +105583,41 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://music.ani-tone.com/release/FVCG-1100/",
+            "label": "AniTone｜原作遊戲主題歌單曲 FVCG-1100",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.billboard-japan.com/goods/detail/49378",
+            "label": "Billboard JAPAN｜原作遊戲主題歌單曲與發售資料",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.ani-tone.com/release/FVCG-1104/",
+            "label": "AniTone｜ChaosAttractor 初回限定盤曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.ani-tone.com/release/FVCG-1105/",
+            "label": "AniTone｜ChaosAttractor 通常盤曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=k2LDC0sTsEQ",
+            "label": "YouTube｜Ito Kanako - Topic｜スカイクラッドの観測者",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "evidence": [
@@ -106226,6 +106261,92 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "steins-gate-0-in-1-song-symphonic"
+          },
+          {
+            "target": "recording",
+            "targetId": "steins-gate-0-in-1-song-inst",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1100/",
+              "https://www.billboard-japan.com/goods/detail/49378"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "fvcg-1100",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1100/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "fvcg-1104",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1104/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "fvcg-1105",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1105/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "fvcg-1246",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1246/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "video",
+            "targetId": "k2LDC0sTsEQ",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=k2LDC0sTsEQ"
+            ],
+            "verifiedAt": "2026-12-29"
           }
         ],
         "recordings": [
@@ -106257,6 +106378,12 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "id": "steins-gate-0-in-1-song-symphonic-inst",
             "title": "スカイクラッドの観測者 (Instrumental symphonic ver.)",
             "kind": "rearrangement",
+            "format": "full"
+          },
+          {
+            "id": "steins-gate-0-in-1-song-inst",
+            "title": "スカイクラッドの観測者 (off Vocal)",
+            "kind": "instrumental",
             "format": "full"
           }
         ],
@@ -106518,6 +106645,96 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
                 "recordingId": "steins-gate-0-in-1-song-symphonic-inst"
               }
             ]
+          },
+          {
+            "id": "fvcg-1100",
+            "title": "スカイクラッドの観測者",
+            "type": "single",
+            "artistDisplayName": "いとうかなこ",
+            "region": "JP",
+            "edition": "日本通常盤 CD",
+            "catalogNumber": "FVCG-1100",
+            "date": {
+              "value": "2009-10-28",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "スカイクラッドの観測者",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "steins-gate-0-in-1-song-vocal"
+              },
+              {
+                "title": "スカイクラッドの観測者 (off Vocal)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "steins-gate-0-in-1-song-inst"
+              }
+            ]
+          },
+          {
+            "id": "fvcg-1104",
+            "title": "ChaosAttractor",
+            "type": "album",
+            "artistDisplayName": "いとうかなこ",
+            "region": "JP",
+            "edition": "日本初回限定 CD＋DVD",
+            "catalogNumber": "FVCG-1104",
+            "date": {
+              "value": "2010-01-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "スカイクラッドの観測者",
+                "disc": 1,
+                "position": 12,
+                "recordingId": "steins-gate-0-in-1-song-vocal"
+              }
+            ]
+          },
+          {
+            "id": "fvcg-1105",
+            "title": "ChaosAttractor",
+            "type": "album",
+            "artistDisplayName": "いとうかなこ",
+            "region": "JP",
+            "edition": "日本通常盤 CD",
+            "catalogNumber": "FVCG-1105",
+            "date": {
+              "value": "2010-01-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "スカイクラッドの観測者",
+                "disc": 1,
+                "position": 12,
+                "recordingId": "steins-gate-0-in-1-song-vocal"
+              }
+            ]
+          },
+          {
+            "id": "fvcg-1246",
+            "title": "STEINS;GATE VOCAL BEST",
+            "type": "compilation",
+            "artistDisplayName": "Various Artists",
+            "region": "JP",
+            "edition": "日本通常盤 2CD",
+            "catalogNumber": "FVCG-1246",
+            "date": {
+              "value": "2013-06-26",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "スカイクラッドの観測者",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "steins-gate-0-in-1-song-vocal"
+              }
+            ]
           }
         ],
         "links": [
@@ -106727,7 +106944,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "name": "磯江俊道"
           }
         ],
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-29",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -106735,7 +106952,7 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "label": "AniTone Music｜系列主題曲曲序與署名",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-20"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://zh.wikipedia.org/wiki/%E5%91%BD%E9%81%8B%E7%9F%B3%E4%B9%8B%E9%96%800",
@@ -106841,6 +107058,41 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://music.ani-tone.com/release/FVCG-1179/",
+            "label": "AniTone｜VECTOR 初回限定盤音軌及特典",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.ani-tone.com/release/FVCG-1180/",
+            "label": "AniTone｜VECTOR 通常盤音軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.fwinc.co.jp/cd/32970/",
+            "label": "Frontier Works｜片頭單曲初回限定及詞曲編",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.fwinc.co.jp/cd/32971/",
+            "label": "Frontier Works｜片頭單曲通常盤及音軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=3TADlbgAXHY",
+            "label": "YouTube｜Ito Kanako - Topic｜Hacking to the Gate",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "evidence": [
@@ -107439,6 +107691,93 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "steins-gate-0-in-2-song-symphonic"
+          },
+          {
+            "target": "release",
+            "targetId": "fvcg-1179",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1179/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "fvcg-1180",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1180/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "fvcg-1246",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://music.ani-tone.com/release/FVCG-1246/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "mfcz-1005",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.fwinc.co.jp/cd/32970/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "mfcz-1006",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.fwinc.co.jp/cd/32971/"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "video",
+            "targetId": "3TADlbgAXHY",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=3TADlbgAXHY"
+            ],
+            "verifiedAt": "2026-12-29"
           }
         ],
         "recordings": [
@@ -107687,6 +108026,123 @@ export const curated2018SpringSeeds: CuratedAnimeSeed[] = [
                 "position": 15,
                 "disc": 1,
                 "recordingId": "steins-gate-0-in-2-song-samfree-remix"
+              }
+            ]
+          },
+          {
+            "id": "fvcg-1179",
+            "title": "VECTOR",
+            "type": "album",
+            "artistDisplayName": "いとうかなこ",
+            "region": "JP",
+            "edition": "日本初回限定 CD＋DVD",
+            "catalogNumber": "FVCG-1179",
+            "date": {
+              "value": "2011-10-26",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Hacking to the Gate",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "steins-gate-0-in-2-song-vocal"
+              }
+            ]
+          },
+          {
+            "id": "fvcg-1180",
+            "title": "VECTOR",
+            "type": "album",
+            "artistDisplayName": "いとうかなこ",
+            "region": "JP",
+            "edition": "日本通常盤 CD",
+            "catalogNumber": "FVCG-1180",
+            "date": {
+              "value": "2011-10-26",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Hacking to the Gate",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "steins-gate-0-in-2-song-vocal"
+              }
+            ]
+          },
+          {
+            "id": "fvcg-1246",
+            "title": "STEINS;GATE VOCAL BEST",
+            "type": "compilation",
+            "artistDisplayName": "Various Artists",
+            "region": "JP",
+            "edition": "日本通常盤 2CD",
+            "catalogNumber": "FVCG-1246",
+            "date": {
+              "value": "2013-06-26",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Hacking to the Gate",
+                "disc": 1,
+                "position": 7,
+                "recordingId": "steins-gate-0-in-2-song-vocal"
+              }
+            ]
+          },
+          {
+            "id": "mfcz-1005",
+            "title": "Hacking to the Gate",
+            "type": "single",
+            "artistDisplayName": "いとうかなこ",
+            "region": "JP",
+            "edition": "日本初回限定 CD＋DVD",
+            "catalogNumber": "MFCZ-1005",
+            "date": {
+              "value": "2011-04-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Hacking to the Gate",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "steins-gate-0-in-2-song-vocal"
+              },
+              {
+                "title": "Hacking to the Gate (Off Vocal)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "steins-gate-0-in-2-song-inst"
+              }
+            ]
+          },
+          {
+            "id": "mfcz-1006",
+            "title": "Hacking to the Gate",
+            "type": "single",
+            "artistDisplayName": "いとうかなこ",
+            "region": "JP",
+            "edition": "日本通常盤 CD",
+            "catalogNumber": "MFCZ-1006",
+            "date": {
+              "value": "2011-04-27",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "Hacking to the Gate",
+                "disc": 1,
+                "position": 1,
+                "recordingId": "steins-gate-0-in-2-song-vocal"
+              },
+              {
+                "title": "Hacking to the Gate (Off Vocal)",
+                "disc": 1,
+                "position": 3,
+                "recordingId": "steins-gate-0-in-2-song-inst"
               }
             ]
           }

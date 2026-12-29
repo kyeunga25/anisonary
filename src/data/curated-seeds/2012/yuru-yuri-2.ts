@@ -4722,7 +4722,7 @@ export const anime12403: CuratedAnimeSeed = {
           "groupName": "七森中☆ごらく部"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "recordings": [
         {
@@ -4730,6 +4730,12 @@ export const anime12403: CuratedAnimeSeed = {
           "title": "ゆりゆららららゆるゆり大事件",
           "kind": "vocal",
           "format": "full"
+        },
+        {
+          "id": "yuru-yuri-op-1-song-karaoke",
+          "title": "ゆりゆららららゆるゆり大事件［からおけ］",
+          "kind": "instrumental",
+          "format": "unknown"
         }
       ],
       "releases": [
@@ -4743,6 +4749,75 @@ export const anime12403: CuratedAnimeSeed = {
           "catalogNumber": "PCCG-70119",
           "date": {
             "value": "2011-07-20",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "ゆりゆららららゆるゆり大事件",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yuru-yuri-op-1-song-original"
+            }
+          ]
+        },
+        {
+          "id": "pccg-01197",
+          "title": "ゆりゆららららゆるゆり大事件",
+          "type": "single",
+          "artistDisplayName": "七森中☆ごらく部",
+          "region": "JP",
+          "edition": "初回限定盤 CD+DVD",
+          "catalogNumber": "PCCG-01197",
+          "date": {
+            "value": "2011-07-20",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "ゆりゆららららゆるゆり大事件",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yuru-yuri-op-1-song-original"
+            },
+            {
+              "title": "ゆりゆららららゆるゆり大事件［からおけ］",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "yuru-yuri-op-1-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "pccg-01339",
+          "title": "YURUYURI♪1st.Series Best Album「ゆるゆりずむ♪」",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "初回限定盤 3CD",
+          "catalogNumber": "PCCG-01339",
+          "date": {
+            "value": "2013-06-05",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "ゆりゆららららゆるゆり大事件",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "yuru-yuri-op-1-song-original"
+            }
+          ]
+        },
+        {
+          "id": "pccg-01340",
+          "title": "YURUYURI♪1st.Series Best Album「ゆるゆりずむ♪」",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "通常盤 2CD",
+          "catalogNumber": "PCCG-01340",
+          "date": {
+            "value": "2013-06-05",
             "precision": "day"
           },
           "tracks": [
@@ -4796,7 +4871,7 @@ export const anime12403: CuratedAnimeSeed = {
           "label": "動畫官網｜首季主題歌、曲作者及原始單曲",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/448652959",
@@ -4811,6 +4886,27 @@ export const anime12403: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://yuruyuri.com/2nd/music/bestalbum.php",
+          "label": "動畫官網｜首季精選通常版及限定版曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://cdinfo-master.com/albums/49880133576620/",
+          "label": "CD Info Master｜首季精選限定版 PCCG-01339",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://cdinfo-master.com/albums/49880133577610/",
+          "label": "CD Info Master｜首季精選通常版 PCCG-01340",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -4903,6 +4999,65 @@ export const anime12403: CuratedAnimeSeed = {
             "https://music.apple.com/jp/song/448652959"
           ],
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "recording",
+          "targetId": "yuru-yuri-op-1-song-karaoke",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://yuruyuri.com/1st/music/index.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "pccg-01197",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://yuruyuri.com/1st/music/index.html"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "pccg-01339",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://yuruyuri.com/2nd/music/bestalbum.php",
+            "https://cdinfo-master.com/albums/49880133576620/"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "targetId": "pccg-01340",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://yuruyuri.com/2nd/music/bestalbum.php",
+            "https://cdinfo-master.com/albums/49880133577610/"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "followUp": [
@@ -4916,6 +5071,14 @@ export const anime12403: CuratedAnimeSeed = {
             "official_video"
           ],
           "checkedAt": "2026-12-27"
+        },
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "原唱與卡拉 OK 分列，伴奏長度與電視剪輯待核。",
+          "resumeWhen": "取得初回盤內頁或權利方標明伴奏版本的曲目資料後再核。",
+          "checkedAt": "2026-12-29"
         }
       ],
       "links": [

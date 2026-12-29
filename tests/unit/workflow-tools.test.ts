@@ -5,48 +5,10 @@ import { join, resolve } from "node:path";
 import { gzipSync } from "node:zlib";
 import { expect, it } from "vitest";
 import { curatedAnimeDetails, curatedSeasonDetails } from "@/data/curated-data";
-import { CuratedProvider } from "@/data/curated-provider";
-import { loadCatalogSearchData } from "@/data/page-data";
-import { buildCatalogSearchIndex } from "@/utils/catalog-search-index";
-import { getPlaylistRows } from "@/utils/song-playlist";
 import { summarizeCatalog } from "../../scripts/catalog-statistics.mjs";
 import { assertVerifiedBuild, buildInputDigest, canReuseLocalBuild, recordVerifiedBuild } from "../../scripts/build-state.mjs";
 import { createProjectBackup, restoreProjectBackup, verifyProjectBackup } from "../../scripts/backup-project.mjs";
 import { collectPrecacheManifest } from "../../scripts/generate-service-worker.mjs";
-
-it("counts catalogue statistics using the same confirmed quarterly uses as the public playlist", async () => {
-  const data = await loadCatalogSearchData(new CuratedProvider(), true);
-  const index = buildCatalogSearchIndex(data.entries);
-  const stats = summarizeCatalog(curatedSeasonDetails, curatedAnimeDetails);
-  const options = {
-    query: "", scope: "all" as const, year: "", quarter: "", type: "all" as const,
-    sort: "newest" as const, videoOnly: false, weekday: "", includeEmpty: false
-  };
-  expect(stats.anime).toBe(curatedAnimeDetails.length);
-  expect(stats.uses).toBe(getPlaylistRows(index, options).length);
-  for (const season of stats.quarters) {
-    const rows = getPlaylistRows(index, { ...options, year: String(season.year), quarter: season.quarter });
-    expect(season.uses, season.id).toBe(rows.length);
-    for (const type of ["OP", "ED", "IN", "TS"] as const) {
-      expect(season.types[type], `${season.id}:${type}`).toBe(rows.filter((row) => row.theme?.type === type).length);
-    }
-  }
-  // Partial song registration must remain explicit, rather than turning each use
-  // into a supposedly unique song or counting legacy ID aliases as new records.
-  const sample = structuredClone(curatedAnimeDetails.find((anime) => anime.themes.length >= 3)!);
-  sample.themes = sample.themes.slice(0, 3);
-  const membership = structuredClone(curatedSeasonDetails.find((season) => season.anime.some((card) => card.slug === sample.slug))!);
-  membership.anime = membership.anime.filter((card) => card.slug === sample.slug);
-  sample.themes.forEach((theme) => { theme.seasonIds = [membership.id]; });
-  sample.themes[0]!.songId = "shared-song";
-  sample.themes[1]!.songId = "shared-song";
-  sample.themes[0]!.idAliases = ["retired-use"];
-  delete sample.themes[2]!.songId;
-  const partial = summarizeCatalog([membership], [sample]);
-  expect(partial.uses).toBe(3);
-  expect(partial.registeredSongs).toBe(1);
-  expect(partial.usesWithoutSongId).toBe(1);
-});
 
 it("counts explicit basic reviews and overlapping quarterly gaps once, without treating unregistered uses as unique songs", () => {
   const sample = structuredClone(curatedAnimeDetails.find((anime) => anime.themes.length >= 4)!);

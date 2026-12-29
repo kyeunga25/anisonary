@@ -91,7 +91,7 @@ export const anime15809: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -177,6 +177,62 @@ export const anime15809: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+          "label": "Lantis｜Memories 發行日、兩碟品番及全輯次序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://akihata.jp/works/music/25226/",
+          "label": "畑亜貴公式｜Memories CD1／CD2 曲位與署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/LACA-9655",
+          "label": "CDJapan｜Memories 實體 2 CD 與分碟曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/598909",
+          "label": "Billboard JAPAN｜Memories 實體套裝品番及發行日",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1439166226",
+          "label": "Apple Music｜日本｜ZERO!!｜第 2 碟第 12 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4sYektOHKgE",
+          "label": "YouTube｜Lantis Global Channel｜[Official Video] Kuribayashi Minami - ZERO!! - 栗林みな実",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=se4VTu6SK4E",
+          "label": "YouTube｜Minami Kuribayashi - Topic｜ZERO!!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aWZkTCXXSj0",
+          "label": "YouTube｜Minami Kuribayashi - Topic｜ZERO!!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -389,6 +445,72 @@ export const anime15809: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "J72C4P9TCtM"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+            "https://akihata.jp/works/music/25226/",
+            "https://www.cdjapan.co.jp/product/LACA-9655",
+            "https://www.billboard-japan.com/goods/detail/598909"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "laca-9655"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1439166226"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1439166226"
+        },
+        {
+          "target": "video",
+          "targetId": "4sYektOHKgE",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=4sYektOHKgE"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "se4VTu6SK4E",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=se4VTu6SK4E"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "aWZkTCXXSj0",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=aWZkTCXXSj0"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -421,6 +543,15 @@ export const anime15809: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
           "recordingId": "hataraku-maou-sama-2013-op-1-song-acoustic"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1439166226",
+          "label": "日本｜ZERO!!｜第 2 碟第 12 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "recordings": [
@@ -528,6 +659,26 @@ export const anime15809: CuratedAnimeSeed = {
               "disc": 2,
               "position": 8,
               "recordingId": "hataraku-maou-sama-2013-op-1-song-acoustic"
+            }
+          ]
+        },
+        {
+          "id": "laca-9655",
+          "title": "アニソンベストコレクション「Memories」",
+          "type": "compilation",
+          "artistDisplayName": "Minami",
+          "region": "JP",
+          "edition": "2CD",
+          "catalogNumber": "LACA-9655～9656",
+          "date": {
+            "value": "2018-10-29",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "ZERO!!",
+              "disc": 2,
+              "position": 12
             }
           ]
         }
@@ -1201,7 +1352,7 @@ export const anime15809: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1280,6 +1431,69 @@ export const anime15809: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+          "label": "Lantis｜Memories 發行日、兩碟品番及全輯次序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://akihata.jp/works/music/25226/",
+          "label": "畑亜貴公式｜Memories CD1／CD2 曲位與署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/LACA-9655",
+          "label": "CDJapan｜Memories 實體 2 CD 與分碟曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/598909",
+          "label": "Billboard JAPAN｜Memories 實體套裝品番及發行日",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1439166226",
+          "label": "Apple Music｜日本｜ZERO!!｜第 2 碟第 12 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4sYektOHKgE",
+          "label": "YouTube｜Lantis Global Channel｜[Official Video] Kuribayashi Minami - ZERO!! - 栗林みな実",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=se4VTu6SK4E",
+          "label": "YouTube｜Minami Kuribayashi - Topic｜ZERO!!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=J72C4P9TCtM",
+          "label": "YouTube｜Minami Kuribayashi - Topic｜ZERO!! (Short Size)",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=aWZkTCXXSj0",
+          "label": "YouTube｜Minami Kuribayashi - Topic｜ZERO!!",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -1480,6 +1694,84 @@ export const anime15809: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "laca-9295-9296"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+            "https://akihata.jp/works/music/25226/",
+            "https://www.cdjapan.co.jp/product/LACA-9655",
+            "https://www.billboard-japan.com/goods/detail/598909"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "laca-9655"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1439166226"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1439166226"
+        },
+        {
+          "target": "video",
+          "targetId": "4sYektOHKgE",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=4sYektOHKgE"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "se4VTu6SK4E",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=se4VTu6SK4E"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "J72C4P9TCtM",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=J72C4P9TCtM"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "aWZkTCXXSj0",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=aWZkTCXXSj0"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -1512,6 +1804,15 @@ export const anime15809: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
           "recordingId": "hataraku-maou-sama-2013-op-1-song-acoustic"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1439166226",
+          "label": "日本｜ZERO!!｜第 2 碟第 12 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "recordings": [
@@ -1619,6 +1920,26 @@ export const anime15809: CuratedAnimeSeed = {
               "disc": 2,
               "position": 8,
               "recordingId": "hataraku-maou-sama-2013-op-1-song-acoustic"
+            }
+          ]
+        },
+        {
+          "id": "laca-9655",
+          "title": "アニソンベストコレクション「Memories」",
+          "type": "compilation",
+          "artistDisplayName": "Minami",
+          "region": "JP",
+          "edition": "2CD",
+          "catalogNumber": "LACA-9655～9656",
+          "date": {
+            "value": "2018-10-29",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "ZERO!!",
+              "disc": 2,
+              "position": 12
             }
           ]
         }

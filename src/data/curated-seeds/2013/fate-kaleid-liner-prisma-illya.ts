@@ -2744,7 +2744,7 @@ export const anime14829: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2809,6 +2809,13 @@ export const anime14829: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4hnn9BywgTQ",
+          "label": "YouTube｜Lantis Global Channel｜ChouCho - starlog [Official Video]",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2949,6 +2956,18 @@ export const anime14829: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "laca-9309"
+        },
+        {
+          "target": "video",
+          "targetId": "4hnn9BywgTQ",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=4hnn9BywgTQ"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [

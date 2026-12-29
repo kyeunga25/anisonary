@@ -55,4 +55,5 @@ export const curated2013SummerThemeVideos: CuratedThemeVideoOverrideMap = {
   "17074:ED:1": [{"youtubeVideoId": "yNyK9txJstE", "title": "春奈るな「アイヲウタエ」Music Video", "channelName": "春奈るな Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "17074:ED:2": [{"youtubeVideoId": "X55QEsB64O8", "title": "君の知らない物語", "channelName": "supercell - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "17074:ED:4": [{"youtubeVideoId": "w1pNdP5RjI4", "title": "春奈るな「snowdrop」Music Video", "channelName": "春奈るな Official YouTube Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "14829:IN:2": [{"youtubeVideoId": "4hnn9BywgTQ", "title": "ChouCho - starlog｜Official Video", "channelName": "Lantis Global Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 };

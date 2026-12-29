@@ -1557,7 +1557,7 @@ export const anime20845: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1587,6 +1587,13 @@ export const anime20845: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4hnn9BywgTQ",
+          "label": "YouTube｜Lantis Global Channel｜ChouCho - starlog [Official Video]",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -1703,6 +1710,18 @@ export const anime20845: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "lacm-14116"
+        },
+        {
+          "target": "video",
+          "targetId": "4hnn9BywgTQ",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=4hnn9BywgTQ"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -1801,7 +1820,7 @@ export const anime20845: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1908,6 +1927,69 @@ export const anime20845: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+          "label": "Lantis｜Memories 發行日、兩碟品番及全輯次序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://akihata.jp/works/music/25226/",
+          "label": "畑亜貴公式｜Memories CD1／CD2 曲位與署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/LACA-9655",
+          "label": "CDJapan｜Memories 實體 2 CD 與分碟曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/598909",
+          "label": "Billboard JAPAN｜Memories 實體套裝品番及發行日",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1439166228",
+          "label": "Apple Music｜日本｜moving soul｜第 2 碟第 14 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=q1VitXjuNgk",
+          "label": "YouTube｜Lantis Channel｜栗林みな実「moving soul」MUSIC CLIP",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rwj7GVmMkh0",
+          "label": "YouTube｜Minami Kuribayashi - Topic｜moving soul",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CVdkP0WvOxk",
+          "label": "YouTube｜Lantis Channel｜栗林みな実「moving soul」 TVアニメ『プリズマ☆イリヤ ツヴァイ！』OP主題歌 MV Short ver",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=KqN9VM9iUQs",
+          "label": "YouTube｜Minami Kuribayashi - Topic｜moving soul",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2200,6 +2282,84 @@ export const anime20845: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "apple-jp-1579873937"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+            "https://akihata.jp/works/music/25226/",
+            "https://www.cdjapan.co.jp/product/LACA-9655",
+            "https://www.billboard-japan.com/goods/detail/598909"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "laca-9655"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1439166228"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1439166228"
+        },
+        {
+          "target": "video",
+          "targetId": "q1VitXjuNgk",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=q1VitXjuNgk"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "rwj7GVmMkh0",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=rwj7GVmMkh0"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "CVdkP0WvOxk",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=CVdkP0WvOxk"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "KqN9VM9iUQs",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=KqN9VM9iUQs"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -2246,6 +2406,15 @@ export const anime20845: CuratedAnimeSeed = {
           "availability": "unknown",
           "releaseId": "apple-jp-1045898879",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1439166228",
+          "label": "日本｜moving soul｜第 2 碟第 14 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "recordings": [
@@ -2423,6 +2592,26 @@ export const anime20845: CuratedAnimeSeed = {
               "position": 1
             }
           ]
+        },
+        {
+          "id": "laca-9655",
+          "title": "アニソンベストコレクション「Memories」",
+          "type": "compilation",
+          "artistDisplayName": "Minami",
+          "region": "JP",
+          "edition": "2CD",
+          "catalogNumber": "LACA-9655～9656",
+          "date": {
+            "value": "2018-10-29",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "moving soul",
+              "disc": 2,
+              "position": 14
+            }
+          ]
         }
       ],
       "followUp": [
@@ -2466,7 +2655,7 @@ export const anime20845: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2524,6 +2713,20 @@ export const anime20845: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=eM8SHpFagEg",
+          "label": "YouTube｜Lantis Global Channel｜[Official Video] StylipS - Prism Sympathy -",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=UinfsTMOGW0",
+          "label": "YouTube｜StylipS - Topic｜Prism Sympathy",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2715,6 +2918,30 @@ export const anime20845: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "lacm-34112"
+        },
+        {
+          "target": "video",
+          "targetId": "eM8SHpFagEg",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=eM8SHpFagEg"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "UinfsTMOGW0",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=UinfsTMOGW0"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -3299,7 +3526,7 @@ export const anime20845: CuratedAnimeSeed = {
           "name": "川本新（弦樂編曲）"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3385,6 +3612,20 @@ export const anime20845: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rHpzTO_P9xw",
+          "label": "YouTube｜fhána Official Channel｜fhána「ワンダーステラ」MUSIC VIDEO",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yvmegySOZIM",
+          "label": "YouTube｜fhana - Topic｜ワンダーステラ",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -3674,6 +3915,30 @@ export const anime20845: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-5"
+        },
+        {
+          "target": "video",
+          "targetId": "rHpzTO_P9xw",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=rHpzTO_P9xw"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "video",
+          "targetId": "yvmegySOZIM",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.youtube.com/watch?v=yvmegySOZIM"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [

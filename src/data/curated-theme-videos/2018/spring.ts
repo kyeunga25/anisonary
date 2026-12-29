@@ -352,4 +352,6 @@ export const curated2018SpringThemeVideos: CuratedThemeVideoOverrideMap = {
   "100341:ED:1": [{"youtubeVideoId": "uFDGkmwapy8", "title": "BUMP OF CHICKEN「Spica」リリックビデオ", "channelName": "BUMP OF CHICKEN", "type": "lyric_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "100341:IN:1": [{"youtubeVideoId": "paqozP4Z0TU", "title": "西沢幸奏「Meteor/New Generation」", "channelName": "FlyingDog", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "100341:IN:2": [{"youtubeVideoId": "paqozP4Z0TU", "title": "西沢幸奏「Meteor/New Generation」", "channelName": "FlyingDog", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21127:IN:1": [{"youtubeVideoId": "k2LDC0sTsEQ", "title": "スカイクラッドの観測者", "channelName": "Ito Kanako - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "21127:IN:2": [{"youtubeVideoId": "3TADlbgAXHY", "title": "Hacking to the Gate", "channelName": "Ito Kanako - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 };
