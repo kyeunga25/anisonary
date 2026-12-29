@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1097 批起接續 2009 年秋季及跨季標準電視動畫，逐季倒序至 2007 年。並行核對長篇續播、共用錄音及歷年地區曲目。 |
-| 下批位置 | 第 1097 批續查 2009 年秋季《夏のあらし！～春夏冬中～》《青い文学シリーズ》《ご姉弟物語》及同季長篇，核對跨作翻唱和共用歌曲。 |
+| 下批位置 | 第 1101 批接續 2009 年夏季《狼と香辛料II》《宙のまにまに》《青い花》《大正野球娘。》及其他長篇、跨季作品。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1096 批。已登記 69 季，基本資料或用途季度待核 1,327 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1100 批，正式站已驗收到第 1096 批。本機已登記 70 季，基本資料或用途季度待核 1,345 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `da7b1052692c0b9d3b449fec063964b7f5045c6c`／[batch1096-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1096-japanese-tv)。 |
 | 發布提交 | [PR #382](https://github.com/kyeunga25/anisonary/pull/382) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52576851843)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52579540517)及正式網站均通過。資料部署版本 `dfa55d29` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1094–1096 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1097–1100 批待集中發布。相對正式基線新增 111 個用途 ID、實質更新 0 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24676,6 +24676,54 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 4 個既有用途，保留原 ID。
 - 新增 4 部作品、29 個用途、19 個歌曲 ID、68 個錄音 ID、27 個發行品 ID、15 個影片 ID 及 94 個外連。Apple Music 香港、日本、台灣目錄分別新增 28、57、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,567 頁建置、公開 JSON、既有 ID、曲序、搜尋、33 個錨點及 6 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1097 批｜補收《夏のあらし！ ～春夏冬中～》《青い文学シリーズ》及《ご姉弟物語》
+
+- 《夏のあらし！ ～春夏冬中～》按[テレビ東京節目資料](https://www.tv-tokyo.co.jp/contents/natsunoarashi2/staff/index.html)分開第二期。第 10 話片尾為〈ひと夏の経験〉，第 11 話電視用〈乙女の順序〉，影碟替換曲另註。四首翻唱沿用原有歌曲 ID，角色錄音分開。[日本數位 EP](https://music.apple.com/jp/album/338808928) 另列兩首伴奏。
+- 《青い文学シリーズ》12 話在 10 個時段播出。第 7–8、11–12 話各為一組合播，按合播末尾記錄片尾。[Manami 專輯](https://www.toysfactory.co.jp/sp/artist/manami/disco/412)第 9 軌及彰子的三首歌分列。第 6 話另一段歌唱仍缺原播掛字，暫未列入。
+- 《ご姉弟物語》依[シンエイ動画](https://shin-ei-animation.jp/50th/works/91.html)核實全 32 話，跨 2009 秋、2010 冬春。〈マウンテン〉的單曲、專輯及精選輯分列香港和日本曲目。第 24 話起的片尾剪輯待原播核實。
+- `curated-6712`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-14、in-15、in-16、in-17、in-18、in-19、in-20、in-21、in-22`）[夏のあらし！ ～春夏冬中～](https://www.tv-tokyo.co.jp/contents/natsunoarashi2/staff/index.html)。已知日本 TV 角色用曲按分話列出。待原播版掛字、權利方音軌表和發行資料，補查未發行或無法識別的剪輯及地區入口。
+- `curated-7193`（`op-1、ed-1、in-1、in-2`）[青い文学シリーズ](https://madhouse.co.jp/works/tv_aoibungaku/)。第 6 話另一首插曲的原播演出名義與正式曲名仍待片方掛字。兩段合播與後來各話獨立剪輯的片尾待核。
+- `curated-7177`（`op-1、ed-1`）[ご姉弟物語](https://shin-ei-animation.jp/50th/works/91.html)。第 24 話起的片尾剪輯變更有二手記錄。劇中演奏與歌唱片段須待原播片方逐曲證據。
+- 新增 3 部作品、31 個用途、27 個歌曲 ID、36 個錄音 ID、16 個發行品 ID、3 個影片 ID 及 35 個外連。Apple Music 香港、日本、台灣目錄分別新增 4、24、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,570 頁建置、公開 JSON、既有 ID、曲序、搜尋、31 個錨點及 3 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1098 批｜補收《キディ・ガーランド》《スティッチ！》《冬のソナタ》與《しゅごキャラ！パーティー！》
+
+- 《キディ・ガーランド》按[播出公告](https://kiddygirl-and.com/news_i.html)與分台節目表核對第 17 話起的首播台變更。第 3、6 話採不同片尾，第 15 話插曲位置和第 24 話片頭仍待原播確認。
+- 《スティッチ！～いたずらエイリアンの大冒険～》依[日本迪士尼](https://sp-magazine.disney.co.jp/p/56925)核實日本製作，按テレビ朝日第二期播出處理。第 9–10、28–29 話分別合播。原聲帶、精選和 2025 年兩版的碟曲位分列。
+- 《冬のソナタ》依[日韓共同製作及日本衛星電視首播公告](https://www.segatoys.co.jp/company/press_release/pdf/20090924.pdf#page=1)與節目表核實。[作詞人](https://morichiyo.com/archives/2009/469)確認 DATV 片尾及詞曲編。片頭實際使用季度待核，真人劇曲目沒有移作動畫錄音。
+- 《しゅごキャラ！パーティー！》依[テレビ東京逐曲表](https://www.tv-tokyo.co.jp/contents/shugo-chara-party/music/index.html)分開節目及動畫正篇片頭，真人單元另註。第 25 話只列一次收尾用途，與合輯第 13 軌三團版分開。第 24、25 話正篇片頭與末話收尾剪輯待核。
+- `curated-3349`（`op-1、ed-1、ed-2、ed-3、ed-4、in-1、in-2、in-3`）[キディ・ガーランド](https://kiddygirl-and.com/)。仍待核實電視音源與實體發行錄音的關聯，以及地區授權。
+- `curated-6899`（`op-1、ed-1`）[スティッチ！～いたずらエイリアンの大冒険～](https://sp-magazine.disney.co.jp/p/56925)。第 9–10、28–29 話為一小時特別編排。各段實際片頭、片尾、插曲及電視剪輯待核。
+- `curated-4189`（`op-1、ed-1`）[冬のソナタ](https://www.segatoys.co.jp/company/press_release/pdf/20090924.pdf#page=1)。日本首播各話的片頭、片尾及插曲待電視版掛字。影碟及後續日語配音版不作首播版的依據。
+- `curated-7082`（`op-1、op-2、op-3、op-4、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-14、in-15、in-16`）[しゅごキャラ！パーティー！](https://www.tv-tokyo.co.jp/contents/shugo-chara-party/)。末話片尾與真人收尾、角色歌逐話例外、原播對應錄音和香港優先地區目錄待查。
+- 新增 4 部作品、35 個用途、30 個歌曲 ID、55 個錄音 ID、27 個發行品 ID、4 個影片 ID 及 45 個外連。Apple Music 香港、日本、台灣目錄分別新增 2、39、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,574 頁建置、公開 JSON、既有 ID、曲序、搜尋、35 個錨點及 3 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1099 批｜開放 2009 年夏季入口並補收《少年激覇ダン》《玉座を継ぐ者》及《寵物反斗星》
+
+- 新增 2009 年夏季入口，從 9 月首播的標準電視動畫接續。《バトルスピリッツ 少年激覇ダン》核對[製作及署名](https://www.bn-pictures.co.jp/battlespirits/Shonen-Gekiha-DAN/staff_cast/index.html)和[後期片尾公告](https://www.sunrise-inc.co.jp/work/news.php?id=3076)。第 34 話換片尾，第 50 話復用前期片尾。港日原聲帶三首電視版均核到曲位。
+- 《クイーンズブレイド 玉座を継ぐ者》按 [AT-X](https://www.at-x.com/program/detail/?id=2453) 及[同期播出資料](https://news.mynavi.jp/article/20090916-a001/)分開 9 月首播、10 月地上波與網播。首末話的特別片尾曲名待核，目前核實的歌曲均從 10 月起使用。第 7 話復用片頭曲作片尾，錄音待核。
+- 《たまごっち！》依[香港電視節目表](https://www.coms-auth.hk/filemanager/en/content_1270/TVB_Positive_Programmes_2013.pdf#page=4)標《寵物反斗星》。從 2009 秋至[2012 年 9 月 3 日末回](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201209/20731_201209031900.html)跨 12 季，核對 143 回。分列月替角色錄音。第 49 回換曲有不同記載，9 月 27 日的使用範圍待原播確認。
+- `curated-6901`（`op-1、ed-1、ed-2`）[バトルスピリッツ 少年激覇ダン](https://www.bn-pictures.co.jp/battlespirits/Shonen-Gekiha-DAN/staff_cast/index.html)。片頭畫面更新與末話電視剪輯的母帶仍待分話資料。
+- `curated-6633`（`op-1、ed-1、ed-2、ed-3、ed-4`）[クイーンズブレイド 玉座を継ぐ者](https://queensblade.net/goods/anime.html)。按日本電視正篇標示。剪輯版、兩個首末例外片尾構成及影碟附錄仍待證據對齊。
+- `curated-6900`（`op-1、op-2、op-3、op-4、op-5、op-6、op-7、op-8、op-9、op-10、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、in-1、in-2、in-3`）[たまごっち！](https://www.bandainamco.co.jp/files/091006tamagotchiID.pdf#page=4)。TV 剪輯、個別話例外、發行母帶對照與地區曲頁仍按公開證據補核。
+- 新增 3 部作品、28 個用途、17 個歌曲 ID、62 個錄音 ID、30 個發行品 ID、6 個影片 ID 及 45 個外連。Apple Music 香港、日本、台灣目錄分別新增 17、25、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,579 頁建置、公開 JSON、既有 ID、曲序、搜尋、28 個錨點及 13 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1100 批｜補收《化物語》《東京地震8.0》《うみねこのなく頃に》及《CANAAN》
+
+- 《化物語》把 2009 年 TOKYO MX 原播及[其後的 WOWOW 電視版](https://www.monogatari-series.com/bakemonogatari/info/)分開。首輪第 1、3、5、9 話沒有片頭曲，第 13–15 話先網播。〈君の知らない物語〉沿用既有歌曲識別碼，另列原聲帶、合輯與分地區曲序。後來地上波各台剪輯待核。
+- 《東京マグニチュード8.0》依[フジテレビ](https://www.fujitv.co.jp/b_hp/tokyo-m8/)及[公視+](https://www.ptsplus.tv/zh/programs/8130bfba-1cc0-4613-ad3a-cee8d6402f0f)登記《東京地震8.0》與原播 11 話。專輯收錄位置及電視實際錄音分列。
+- 《うみねこのなく頃に》核對[志方あきこ單曲表](https://www.vagrancy.jp/disco/music2.html)、[JIMANG 訪問](https://www.animatetimes.com/news/details.php?id=1251946711)及[末話曲目](https://www.mau2.com/anime/uminekononakukoroni/ep/26)。第 26 話無片頭曲。片尾實體與配信第 3 軌的伴奏標示不同，母帶同異未明。
+- 《CANAAN》依[製作公司](https://www.pa-works.jp/works/canaan/)、[片頭作詞人](https://akihata.jp/works/music/15654/)、[原聲帶](https://catalog.bandainamcomusiclive.co.jp/release/62766/)及[分話表](https://cal.syoboi.jp/tid/1683)比對。〈mind as Judgment〉第 13 話改作片尾，保留同曲關係。〈いのちなんだよ〉有[第 6 話記錄](https://www.mau2.com/anime/canaan/ep/6)，第 8 話仍待原播證據。
+- `curated-5081`（`op-1、op-2、op-3、op-4、op-5、ed-1、ed-2`）[化物語](https://www.monogatari-series.com/bakemonogatari/outline/)。續查 2009 特別篇逐首片位，及 2011 首地上波第 13–15 話使用的影像版別、實際剪輯。
+- `curated-6211`（`op-1、ed-1`）[東京マグニチュード8.0](https://tokyo-m8.com/)。未找到有逐話可核實的其他插曲。開播前特番、後製總集篇及海外剪輯版與原播正篇分開。
+- `curated-4896`（`op-1、ed-1`）[うみねこのなく頃に](https://www.b-ch.com/titles/2387/)。電視片頭及片尾的實際剪輯、原播錄音和其他用曲待核。
+- `curated-5356`（`op-1、ed-1、ed-2、in-1、in-2、in-3`）[CANAAN](https://www.pa-works.jp/works/canaan/)。電視剪輯的實際錄音、版本差異與其他用曲仍待原播掛字或官方分話資料。
+- 新增 4 部作品、17 個用途、14 個歌曲 ID、34 個錄音 ID、23 個發行品 ID、10 個影片 ID 及 42 個外連。Apple Music 香港、日本、台灣目錄分別新增 10、28、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,583 頁建置、公開 JSON、既有 ID、曲序、搜尋、17 個錨點及 3 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>
