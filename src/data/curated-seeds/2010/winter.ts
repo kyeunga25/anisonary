@@ -1,3 +1,4 @@
+import { anime5337 } from "@/data/curated-seeds/2010/bakugan-battle-brawlers-new-vestroia";
 import { anime5032 } from "@/data/curated-seeds/2010/cobra-the-animation";
 import { anime6645 } from "@/data/curated-seeds/2010/chuu-bra";
 import { anime7148 } from "@/data/curated-seeds/2010/ladies-versus-butlers";
@@ -31,4 +32,5 @@ export const curated2010WinterSeeds: readonly CuratedAnimeSeed[] = [
   anime7148,
   anime6645,
   anime5032,
+  anime5337,
 ];

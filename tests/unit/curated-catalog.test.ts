@@ -1,3 +1,4 @@
+import { buildRelatedUses, previousRecordingAnchor } from "@/data/related-uses";
 import { expect, it } from "vitest";
 import { ApiProvider } from "@/data/api-provider";
 import { smokePublicApi } from "@/data/api-smoke";
@@ -249,4 +250,23 @@ it("filters confirmed use quarters independently from release dates and work mem
   expect(getPlaylistRows(makeIndex(), { ...options, year: "2025" })).toHaveLength(1);
   expect(getPlaylistRows(makeIndex(), { ...options, quarter: "summer" })).toHaveLength(0);
   expect(getPlaylistRows(makeIndex(), { ...options, quarter: "fall" })).toHaveLength(1);
+});
+
+it("groups verified song uses without matching titles or repeating season memberships", () => {
+  const source = anime.get("aikatsu")!;
+  const first = source.themes.find((t) => t.id === "aikatsu-in-27")!;
+  const next = source.themes.find((t) => t.id === "aikatsu-in-39")!;
+  const unconfirmed = { ...first, id: "unconfirmed" };
+  delete unconfirmed.songId;
+  const themes = [
+    first, next, { ...first, id: "same-title", songId: "separate-song" },
+    unconfirmed
+  ];
+  const entry = { anime: { ...source, themes } };
+  const grouped = buildRelatedUses([entry, entry]);
+  expect([...grouped.keys()]).toEqual([first.id, next.id]);
+  expect(grouped.get(next.id)?.map((use) => use.id)).toEqual([first.id, next.id]);
+  expect(previousRecordingAnchor(next.id, "aikatsu-in-27-song-masquerade-cd"))
+    .toBe("aikatsu-in-39-recording-aikatsu-in-27-song-original-cd");
+  expect(previousRecordingAnchor(first.id, "aikatsu-in-27-song-masquerade-cd")).toBeUndefined();
 });

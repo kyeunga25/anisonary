@@ -1247,7 +1247,7 @@ export const anime12487: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1311,77 +1311,105 @@ export const anime12487: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜通し道歌",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/1720467561",
           "label": "Apple Music｜香港｜通し道歌・インストバージョン",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1720488251",
           "label": "Apple Music｜日本｜通し道歌・インストバージョン",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/1720467575",
           "label": "Apple Music｜香港｜通し道歌・ダンスインストバージョン",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1720488605",
           "label": "Apple Music｜日本｜通し道歌・ダンスインストバージョン",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/1720467829",
           "label": "Apple Music｜香港｜通し道歌・小声バージョン",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1720488614",
           "label": "Apple Music｜日本｜通し道歌・小声バージョン",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/1720467842",
           "label": "Apple Music｜香港｜通し道歌・ピアノソロバージョン",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1720488781",
           "label": "Apple Music｜日本｜通し道歌・ピアノソロバージョン",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1720459323",
           "label": "Apple Music｜日本｜通し道歌・ボーカルバージョン",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1720459457",
           "label": "Apple Music｜日本｜通し道歌・ダンスバージョン",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1720428638",
+          "label": "Apple Music｜香港｜Toshidoka｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1720433175",
+          "label": "Apple Music｜香港｜Toshidoka (Vocal Version)｜第 2 碟第 20 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1720433516",
+          "label": "Apple Music｜香港｜Toshidoka (Dance Version)｜第 2 碟第 21 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/63060/",
+          "label": "Lantis｜兩期精選曲序及角色演唱名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -1697,6 +1725,103 @@ export const anime12487: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "laca-9250-9251"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1720428638"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/1720428638"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1720455465"
+          ],
+          "targetId": "kyoukaisenjou-no-horizon-ii-in-1-song-studio",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1720433175"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/1720433175"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1720459323",
+            "https://catalog.bandainamcomusiclive.co.jp/release/63060/"
+          ],
+          "targetId": "kyoukaisenjou-no-horizon-ii-in-1-song-vocal",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1720433516"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/1720433516"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1720459457",
+            "https://catalog.bandainamcomusiclive.co.jp/release/63060/"
+          ],
+          "targetId": "kyoukaisenjou-no-horizon-ii-in-1-song-dance",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "credits"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1720488614"
+          ],
+          "targetId": "kyoukaisenjou-no-horizon-ii-in-1-song-whisper",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/63060/"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "laca-15279"
         }
       ],
       "links": [
@@ -1707,7 +1832,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-studio"
         },
         {
@@ -1717,7 +1842,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-inst"
         },
         {
@@ -1727,7 +1852,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-inst"
         },
         {
@@ -1737,7 +1862,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-dance-inst"
         },
         {
@@ -1747,7 +1872,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-dance-inst"
         },
         {
@@ -1757,7 +1882,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-whisper"
         },
         {
@@ -1767,7 +1892,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-whisper"
         },
         {
@@ -1777,7 +1902,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-piano"
         },
         {
@@ -1787,7 +1912,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-piano"
         },
         {
@@ -1797,7 +1922,7 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-vocal"
         },
         {
@@ -1807,7 +1932,37 @@ export const anime12487: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-dance"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1720428638",
+          "label": "香港｜Toshidoka｜第 1 碟第 3 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-studio"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1720433175",
+          "label": "香港｜Toshidoka (Vocal Version)｜第 2 碟第 20 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1720433516",
+          "label": "香港｜Toshidoka (Dance Version)｜第 2 碟第 21 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-dance"
         }
       ],
@@ -1816,7 +1971,13 @@ export const anime12487: CuratedAnimeSeed = {
           "id": "kyoukaisenjou-no-horizon-ii-in-1-song-studio",
           "title": "通し道歌",
           "kind": "character",
-          "format": "unknown"
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "ホライゾン・アリアダスト（CV：茅原実里）",
+              "role": "other"
+            }
+          ]
         },
         {
           "id": "kyoukaisenjou-no-horizon-ii-in-1-song-inst",
@@ -1834,7 +1995,13 @@ export const anime12487: CuratedAnimeSeed = {
           "id": "kyoukaisenjou-no-horizon-ii-in-1-song-whisper",
           "title": "通し道歌・小声バージョン",
           "kind": "character",
-          "format": "unknown"
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "ホライゾン・アリアダスト（CV：茅原実里）",
+              "role": "other"
+            }
+          ]
         },
         {
           "id": "kyoukaisenjou-no-horizon-ii-in-1-song-piano",
@@ -1846,13 +2013,25 @@ export const anime12487: CuratedAnimeSeed = {
           "id": "kyoukaisenjou-no-horizon-ii-in-1-song-vocal",
           "title": "通し道歌・ボーカルバージョン",
           "kind": "character",
-          "format": "unknown"
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "P-01s（CV：茅原実里）",
+              "role": "vocals"
+            }
+          ]
         },
         {
           "id": "kyoukaisenjou-no-horizon-ii-in-1-song-dance",
           "title": "通し道歌・ダンスバージョン",
           "kind": "character",
-          "format": "unknown"
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "葵・喜美（CV：斎藤千和）",
+              "role": "vocals"
+            }
+          ]
         }
       ],
       "releases": [
@@ -1927,11 +2106,38 @@ export const anime12487: CuratedAnimeSeed = {
               "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-piano"
             }
           ]
+        },
+        {
+          "id": "laca-15279",
+          "title": "『境界線上のホライゾン』テーマ曲集 Theme of HORIZON",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "通常盤",
+          "catalogNumber": "LACA-15279",
+          "date": {
+            "value": "2013-03-20",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "通し道歌・ボーカルバージョン",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-vocal"
+            },
+            {
+              "title": "通し道歌・ダンスバージョン",
+              "disc": 1,
+              "position": 15,
+              "recordingId": "kyoukaisenjou-no-horizon-ii-in-1-song-dance"
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "第一期第 1 卷初回版特典 CD 另列「通し道歌・ボーカルバージョン」，名義為 P-01s（茅原実里）。第一期原聲帶第 2 碟第 20 軌由 P-01s（茅原実里）演唱，第 21 軌的舞曲版由葵・喜美（斎藤千和）演唱。第二期原聲帶另有小聲版和器樂版本，第 13 話採用的剪輯待核。",
+          "note": "第一期第 1 卷初回版特典 CD 另列「通し道歌・ボーカルバージョン」，名義為 P-01s（茅原実里）。第一期原聲帶第 2 碟第 20 軌由 P-01s（茅原実里）演唱，第 21 軌的舞曲版由葵・喜美（斎藤千和）演唱。第二期原聲帶另有小聲版和器樂版本，第 13 話採用的剪輯待核。 原聲帶基本版和小聲版的名義依日本曲頁，未推定實際演出片段。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",

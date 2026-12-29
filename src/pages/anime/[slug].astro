@@ -1,4 +1,5 @@
 ---
+import { buildRelatedUses, type RelatedUses } from "@/data/related-uses";
 import AnimeHero from "@/components/anime/AnimeHero.astro";
 import AnimeThemes from "@/components/anime/AnimeThemes.astro";
 import SourceList from "@/components/anime/SourceList.astro";
@@ -11,6 +12,7 @@ import { buildAnimeJsonLd } from "@/utils/seo";
 import { compareSeasonsNewestFirst } from "@/utils/season";
 
 interface AnimePageProps {
+  related: RelatedUses;
   anime: PublicAnimeDetail;
   season: PublicSeasonSummary;
   seasons: PublicSeasonSummary[];
@@ -26,9 +28,10 @@ export async function getStaticPaths() {
       return [];
     }
 
+    const related = buildRelatedUses(data.entries);
     return data.entries.map(({ anime, season, seasons, isMockData }) => {
       const memberships = [...seasons].sort(compareSeasonsNewestFirst);
-      return { params: { slug: anime.slug }, props: { anime, season: memberships[0] ?? season, seasons: memberships, isMockData } };
+      return { params: { slug: anime.slug }, props: { related, anime, season: memberships[0] ?? season, seasons: memberships, isMockData } };
     });
   } catch (error) {
     if (shouldRequireApiData()) throw error;
@@ -37,7 +40,7 @@ export async function getStaticPaths() {
   }
 }
 
-const { anime, season, seasons, isMockData } = Astro.props as AnimePageProps;
+const { anime, season, seasons, isMockData, related } = Astro.props as AnimePageProps;
 const seasonLabel = `${season.year} ${season.titleZhHant}`;
 const pageDescription = anime.themeAvailability === "not_used"
   ? `${anime.titleJa} 經官方正片與製作資料核對，不設獨立 OP／ED；可查看作品資料與驗證來源。`
@@ -62,7 +65,7 @@ catalogCorrectionUrl.searchParams.set("title", `資料修正：${anime.titleJa}`
 
     <AnimeHero anime={anime} seasons={seasons} isMockData={isMockData} />
 
-    <AnimeThemes anime={anime} seasonId={season.id} seasonLabel={seasonLabel} />
+    <AnimeThemes anime={anime} related={related} seasonId={season.id} seasonLabel={seasonLabel} />
 
     <section class="detail-section" aria-labelledby="sources-title">
       <div class="detail-section__heading">

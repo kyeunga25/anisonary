@@ -1,10 +1,12 @@
 ---
+import RelatedUses from "@/components/theme/RelatedUses.astro";
+import type { RelatedUses as SongUseIndex } from "@/data/related-uses";
 import ThemeCard from "@/components/theme/ThemeCard.astro";
 import ThemeEmptyState from "@/components/theme/ThemeEmptyState.astro";
 import type { PublicAnimeDetail } from "@/types/public-api";
 import { themeTypeLabel } from "@/utils/theme";
-interface Props { anime: PublicAnimeDetail; seasonId: string; seasonLabel: string; }
-const { anime, seasonId, seasonLabel } = Astro.props;
+interface Props { related: SongUseIndex; anime: PublicAnimeDetail; seasonId: string; seasonLabel: string; }
+const { anime, seasonId, seasonLabel, related } = Astro.props;
 ---
     <section class="detail-section" aria-labelledby="themes-title" data-anime-themes>
       <div class="detail-section__heading"><h2 id="themes-title">全部主題曲 <small lang="en">All themes</small></h2><span>{anime.themes.length} 筆歌曲用途</span></div>
@@ -21,7 +23,13 @@ const { anime, seasonId, seasonLabel } = Astro.props;
           )}
           <p class="state-message" data-theme-filter-empty hidden>找不到符合的歌曲。可改用其他名稱，或重設篩選。</p>
           <nav class="theme-jump-list" aria-label="這部動畫的全部歌曲">{anime.themes.map((theme) => <a href={`#theme-${theme.id}`} data-theme-jump={theme.id}><span>{themeTypeLabel(theme)}</span>{theme.titleJa}</a>)}</nav>
-          <div>{anime.themes.map((theme) => <ThemeCard theme={theme} />)}</div>
+          <div>
+            {anime.themes.map((theme) => (
+              <ThemeCard theme={theme}>
+                {related.has(theme.id) && <RelatedUses themeId={theme.id} title={theme.titleJa} slug={anime.slug} related={related} />}
+              </ThemeCard>
+            ))}
+          </div>
         </>
       ) : (
         <ThemeEmptyState

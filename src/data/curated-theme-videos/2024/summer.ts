@@ -155,4 +155,5 @@ export const curated2024SummerThemeVideos = {
   "180923:OP:1": [{"youtubeVideoId":"UMncgW1YLaI","title":"LUCID DREAM - SG(Official Music Video)","type":"full_music_video","channelName":"SG Official","officialStatus":"official","embeddable":true}],
   "184812:OP:1": [{"youtubeVideoId":"JtX-KnQMgGQ","title":"アニメ『現代誤訳』ノンクレジットOP｜宮野真守「The Battle」｜毎週土曜25時～放送中","type":"creditless_op","channelName":"KING AMUSEMENT CREATIVE official channel","officialStatus":"official","embeddable":true}],
   "139095:IN:1": [{"youtubeVideoId":"QoHRorlssf8","title":"TVアニメ『FAIRY TAIL 100年クエスト』「Beyond the Quest」SPECIAL PV","type":"pv","channelName":"TVアニメ FAIRY TAIL 100年クエスト 公式","officialStatus":"official","embeddable":false}],
+  "166531:IN:1": [{"youtubeVideoId":"c7E-tgmFuzw","title":"【推しの子】B小町 / POP IN 2【MV short】","type":"music_video","channelName":"TVアニメ【推しの子】公式チャンネル","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;

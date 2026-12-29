@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1091 批起接續 2009 年秋季標準電視動畫，補查 2010 年冬季起播的跨年作品及長篇續播，逐季倒序至 2007 年。同步覆核近年名冊、共用錄音及地區曲目。 |
-| 下批位置 | 第 1091 批補查 2010 冬季長篇《爆丸 バトルブローラーズ ニューヴェストロイア》，接續 2009 秋季《君に届け》《テガミバチ》《とある科学の超電磁砲》等作品。 |
+| 下批位置 | 第 1094 批核對《FAIRY TAIL》第一期 175 話跨季用曲及《【推しの子】》第二期末話。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1090 批。已登記 68 季，基本資料或用途季度待核 1,305 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1093 批，正式站已驗收到第 1090 批。本機已登記 69 季，基本資料或用途季度待核 1,312 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `a21321a6ed6ac173132deb520753ff88f4ccc2df`／[batch1090-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1090-japanese-tv)。 |
 | 發布提交 | [PR #378](https://github.com/kyeunga25/anisonary/pull/378) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52547821570)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52550621471)及正式網站均通過。資料部署版本 `607188d1` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1088–1090 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1091–1093 批待集中發布。相對正式基線新增 84 個用途 ID、實質更新 22 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24580,6 +24580,55 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 7 個既有用途，保留原 ID。
 - 新增 6 部作品、27 個用途、20 個歌曲 ID、79 個錄音 ID、43 個發行品 ID、11 個影片 ID 及 102 個外連。Apple Music 香港、日本、台灣目錄分別新增 17、40、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、10 項 E2E、3,539 頁建置、公開 JSON、既有 ID、曲序、搜尋、150 個錨點及 12 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1091 批｜接通 2009 年秋季與跨季用曲，核對錄音及地區曲目
+
+- 依 [Annict 秋季名冊](https://annict.com/works/2009-autumn?display=list_detailed)與 [Bangumi 十月動畫名冊](https://api.bgm.tv/v0/subjects?type=2&year=2009&month=10&sort=date&limit=50&offset=0)交叉定位 2009 年秋季作品。逐部核對製作與日本電視首播，電影、影碟附錄、短篇及長篇續播分開處理。新季度尚未完成盤點。
+- 《君に届け》第 16 話總集編保留日本首播編號。《テガミバチ》第 14 話起更換片頭及片尾，第一首片頭在[東京電視台](https://www.tv-tokyo.co.jp/contents/tegamibachi/about/staff/index.html)與單曲的演出署名分開。《科學超電磁砲》第 19 話[官方故事](https://toaru-project.com/railgun/story/19.html)載明御坂美琴登台，小提琴曲名據同期觀播，實際樂手及錄音待核。
+- 《奇蹟少女Kobato》香港名稱依[《TVB 周刊》附刊封面](https://img.tvb.com/p/weekly/file/640/640_28.09.2009.pdf#page=8)。[末話片尾與原聲帶曲序](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60186.html)分開處理，劇中彈奏及歌唱版本仍待核。《DARKER THAN BLACK》依[第 3 卷特典資料](https://www.aniplex.co.jp/lineup/darkerryusei/products/detail/?id=1292)核第 6 話插曲。第 12 話剪輯待核，另有三段原聲曲缺少可核的逐話表，暫未收錄。
+- 補入 [TMS 合製](https://www.tms-e.co.jp/archives/pdf/release/2008/081216bakugan.pdf#page=1)的《爆丸 バトルブローラーズ ニューヴェストロイア》，依日本原播第 31 話起的週六時段登記，第 52 話片尾仍待核。《境界線上のホライゾン》兩期〈通し道歌〉補核[歌曲合輯](https://catalog.bandainamcomusiclive.co.jp/release/63060/)曲序及各錄音的港日曲頁。
+- 作品頁可展開同曲用途，按作品、集數及錄音說明跳到對應歌曲。只連結共用歌曲識別碼或已核對的同一創作。[《月がきれい》](https://tsukigakirei.jp/goods/cd/)和[《ガンバレ！中村くん!!》](https://nakamura-kun.love/music/?id=ed)的〈初恋〉保留各自既有識別碼。修復《アイカツ！》第 47–48 話的舊錄音錨點。比對全部作品頁，保留前版 111,303 個頁內錨點，逐一核對 7,538 條同曲連結。
+- `curated-5337`（`op-1、ed-1、ed-2`）[爆丸 バトルブローラーズ ニューヴェストロイア](https://www.tms-e.co.jp/alltitles/2010s/624102.html)。續查日本原播第 52 話片尾及正篇外特別節目用曲。比對商業錄音與電視剪輯，並核對各地播放權限。
+- `curated-6045`（`op-1、ed-1`）[君に届け](https://www.ntv.co.jp/kiminitodoke_1st/)。續核首播與原聲帶剪輯、劇中卡拉 OK 曲名及地區播放權利。第 16 話為日本電視台正式編號，另發行的漫畫附錄 DVD 分開處理。
+- `curated-6444`（`op-1、op-2、ed-1、ed-2`）[テガミバチ](https://www.tv-tokyo.co.jp/contents/tegamibachi/backnumber/backnumber01/index.html)。續核電視版本母帶、具體劇中演奏曲名、個別官方影片和香港地區播放。2008 Jump 活動版、2009 預告特番及《テガミバチ学園》另計。
+- `curated-6213`（`op-1、op-2、ed-1、ed-2、ed-3、ed-4、in-1、in-2、in-3`）[とある科学の超電磁砲](https://toaru-project.com/railgun/)。日本電視首話與最終話另有異版線索。需要版別明確的掛字或授權檔和發行方證據，才補電視剪輯、配信或影碟差異。
+- `curated-6573`（`op-1、ed-1、in-1、in-2`）[DARKER THAN BLACK -流星の双子-](https://www.d-black.net/2nd/index.html)。石井妥師原聲曲的逐話掛字、分曲表演及詞編、正式片位與港日精確音訊待核。
+- `curated-5678`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4、in-5`）[こばと。](https://madhouse.co.jp/works/tv_kobato/)。獨立分話的用歌母帶、末話劇中鋼琴及唱段、未明兒童合唱者與港日精確音訊待核。
+- `curated-10456`（`in-2、in-3`）[境界線上のホライゾン](https://www.sunrise-world.net/titles/pickup_322.php)。〈通し道歌〉七種錄音核對兩地曲序。區分 P-01s 演唱、葵・喜美舞曲、小聲版及三種器樂編排，各場景剪輯待核。
+- `curated-12487`（`in-1`）[境界線上のホライゾンII](https://www.sunrise-world.net/titles/pickup_345.php)。補兩期歌曲合輯首尾曲與香港曲頁。第 13 話的原播剪輯及版本另查。
+- 更新 3 個既有用途，保留原 ID。
+- 新增 6 部作品、31 個用途、22 個歌曲 ID、93 個錄音 ID、84 個發行品 ID、30 個影片 ID 及 173 個外連。Apple Music 香港、日本、台灣目錄分別新增 73、79、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,548 頁建置、公開 JSON、既有 ID、曲序、搜尋、42 個錨點及 8 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1092 批｜整理 2009 年秋季逐話片尾、插曲及跨作共用歌曲
+
+- 《そらのおとしもの》[第 5 話演唱名義](https://columbia.jp/soraoto/info_091105.html)與[第 11 話片頭](https://columbia.jp/soraoto/info_091217.html)分開登記。第 9 話〈初恋〉連回同一創作的其他翻唱。第 14 話影碟附錄不列入電視正篇。
+- 《生徒会の一存》逐話分列 12 個片尾，保留第 5、7 話短版及第 11 話的不同錄音。第 7 話編曲署名有兩種寫法，待原播掛字或唱片內頁確認。另核對授權數碼版的碟號曲序及地區曲目。
+- [《けんぷファー》](https://www.tbscontents.com/en/program/kampfer)核對第 4 話的三首卡拉 OK 插曲及[角色歌唱片](https://www.lantis.jp/release-item/LACA-5988.html)。第 11 話疑似用曲未有充分證據，續查片尾掛字。2011 年特別篇分開處理。
+- 《これはゾンビですか？》兩期的共用歌曲分開核對[數碼版](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html)、[實體版](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60310.html)與[原聲帶](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60246.html)。無法證明相同母帶的地區曲目只掛在歌曲層。
+- `curated-5958`（`op-1、op-2、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、ed-12、ed-13、in-1、in-2`）[そらのおとしもの](https://columbia.jp/soraoto/)。待核原播母帶、各話翻唱編曲和合法無字幕片段及香港正版入口。電視播出編號為第 1–13 話。
+- `curated-5909`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、ed-12`）[生徒会の一存](https://www.deen.co.jp/works-archives/seitokai)。逐話精確原播剪輯、個別片尾編曲署名、未證實角色曲片位及港日正版曲目待核。
+- `curated-6205`（`op-1、ed-1、in-1、in-2、in-3`）[けんぷファー](https://www.tbs.co.jp/anime/kenpu/staffcast/staffcast.html)。第 11 話疑似片中演唱的原播署名、決戦版實際片位、各台版剪輯及港日正版曲目待核。
+- `curated-8841`（`op-1、in-1、in-2、in-3`）[これはゾンビですか？](https://www.jvcmusic.co.jp/zombie/)。核對第一期原聲曲位和第二期指南的數位曲頁。第 12 話合唱和第二期セラ獨唱分列，兩版〈そりゃ魔装でしょ！Rock’nRoll〉的母帶仍待確認。
+- `curated-10790`（`in-3、in-4、in-5、in-7`）[これはゾンビですか？ OF THE DEAD](https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0346.html)。區分第二期指南的獨唱、第一期原聲帶合唱及伴奏。補齊曲頁及數位版第 4 軌錄音對應，保留原播剪輯待核。
+- 更新 8 個既有用途，保留原 ID。
+- 新增 3 部作品、35 個用途、22 個歌曲 ID、71 個錄音 ID、30 個發行品 ID、32 個影片 ID 及 137 個外連。Apple Music 香港、日本、台灣目錄分別新增 30、47、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,551 頁建置、公開 JSON、既有 ID、曲序、搜尋、52 個錨點及 3 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1093 批｜補核 2009 年秋季與《【推しの子】》逐話用途及角色錄音
+
+- 《にゃんこい！》依 [TBS 節目表](https://tbscontents.com/en/program/nyankoi)採用「貓願三角戀!」。第三卷附錄的角色歌保留已知發行資訊，未確認的碟號、曲序留空。《聖剣の刀鍛冶》末話片尾與片頭共用歌曲識別碼。
+- 《犬夜叉 完結篇》比對[讀賣電視台製作人換曲說明](https://www.ytv.co.jp/anime/suwa_wp/478.html)與[同期分話觀記](https://www.inu-papa.com/inuyashagoya/ent-anime.html)。第 26 話尾聲及正式片尾分列，第 8 話器樂演奏與早期弦樂版不直接視為相同母帶。《11eyes》只收電視正篇，保留第 2–7 話分話掛字缺口。
+- 《【推しの子】》依 [YOASOBI 談電視首播](https://www.lisani.jp/0000231392/?show_more=1)及[分話索引](https://cal.syoboi.jp/tid/6676)另列第 1 話片尾〈アイドル〉。核對〈アイドル〉及〈メフィスト〉創作名義。按[第一期角色歌曲](https://ichigoproduction.com/Season1/music/)分開愛獨唱及新編曲版，保留第 11 話兩條舊錄音連結。[第二期〈POP IN 2〉](https://ichigoproduction.com/Season2/music/index.html)的實體唱片、伴奏、三個角色獨唱和短版影片分列。
+- `curated-6512`（`op-1、ed-1、in-1、in-2、in-3、in-4`）[にゃんこい！](https://www.tbs.co.jp/anime/nyankoi/)。第 3、4 話尾段及第 11 話演唱剪輯、附錄 CD 曲序仍待原播掛字或唱片內頁核實。
+- `curated-5940`（`op-1、ed-1、ed-2`）[聖剣の刀鍛冶（ブラックスミス）](https://columbia.jp/blasmi/)。第 12 話片尾沿用片頭曲。待核實原播剪輯、其餘地區曲目及播放權限。
+- `curated-6811`（`op-1、ed-1、ed-2、ed-3、in-1、in-2`）[犬夜叉 完結編](https://www.sunrise-inc.co.jp/yasya-kanketsu/index.html)。第 8 話器樂演奏名義及第 26 話日本電視版的尾聲用段、掛字仍待權利方記錄。
+- `curated-6682`（`op-1、ed-1`）[11eyes](https://marv.jp/special/11eyes/index.html?cat=music)。第 2–7 話逐話用曲與電視正篇其他插曲待補證。第 13 話影碟番外不列入電視正篇。
+- `curated-150672`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8`）[【推しの子】](https://ichigoproduction.com/Season1/)。第 1 話末段的〈アイドル〉與常規片頭分開。第 1、11 話的兩首同曲各自保留歌曲識別碼，分開愛獨唱與新編曲錄音，另核對角色歌 Vol.1–3。
+- `curated-166531`（`in-1`）[【推しの子】第2期](https://ichigoproduction.com/Season2/)。〈POP IN 2〉短片與商品分列。Vol.4.5 的角色獨唱只列作錄音，不據此推定實際播放版本。
+- 更新 11 個既有用途，保留原 ID。
+- 新增 4 部作品、18 個用途、15 個歌曲 ID、64 個錄音 ID、53 個發行品 ID、13 個影片 ID 及 152 個外連。Apple Music 香港、日本、台灣目錄分別新增 69、77、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,555 頁建置、公開 JSON、既有 ID、曲序、搜尋、31 個錨點及 5 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

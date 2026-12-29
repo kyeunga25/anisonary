@@ -91,7 +91,7 @@ export const anime8841: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -141,14 +141,14 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜魔・カ・セ・テ Tonight",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/536410564",
           "label": "Apple Music｜日本｜魔・カ・セ・テ Tonight",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A006723/VTCL-60243.html",
@@ -190,7 +190,14 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "FlyingDog｜續作指南合輯及同曲異版",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html",
+          "label": "FlyingDog｜數位指南盤曲序及角色名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -281,7 +288,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/536410564"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/536410564"
         },
         {
@@ -293,7 +300,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/536410564"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/536410564"
         },
         {
@@ -394,9 +401,9 @@ export const anime8841: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60310.html"
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "veatp-26053"
         },
         {
@@ -458,8 +465,9 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "kore-wa-zombie-desu-ka-op-1-song-original"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kore-wa-zombie-desu-ka-op-1-song-original",
+          "releaseId": "veatp-26053"
         },
         {
           "url": "https://music.apple.com/jp/song/536410564",
@@ -468,8 +476,9 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "kore-wa-zombie-desu-ka-op-1-song-original"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kore-wa-zombie-desu-ka-op-1-song-original",
+          "releaseId": "veatp-26053"
         },
         {
           "url": "https://music.apple.com/hk/song/420617814",
@@ -568,7 +577,8 @@ export const anime8841: CuratedAnimeSeed = {
             {
               "title": "魔・カ・セ・テ Tonight",
               "disc": 1,
-              "position": 4
+              "position": 4,
+              "recordingId": "kore-wa-zombie-desu-ka-op-1-song-original"
             }
           ]
         },
@@ -630,7 +640,7 @@ export const anime8841: CuratedAnimeSeed = {
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-27"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -1146,7 +1156,7 @@ export const anime8841: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1175,7 +1185,7 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "FlyingDog｜第一期劇中歌曲原聲帶",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://www.animatetimes.com/news/details.php?id=1302144581",
@@ -1196,35 +1206,56 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "FlyingDog｜續作指南合輯及同曲異版",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/430303277",
           "label": "Apple Music｜香港｜吸血ヴィーナス",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/430303277",
           "label": "Apple Music｜日本｜吸血ヴィーナス",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/430303316",
           "label": "Apple Music｜香港｜吸血ヴィーナス -KARAOKE MIX-",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/430303316",
           "label": "Apple Music｜日本｜吸血ヴィーナス -KARAOKE MIX-",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html",
+          "label": "FlyingDog｜數位指南盤曲序及角色名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/536410589",
+          "label": "Apple Music｜香港｜Kyuketsu Venus - Sera Version｜第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/536410589",
+          "label": "Apple Music｜日本｜吸血ヴィーナス ~セラversion｜第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -1315,7 +1346,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/430303277"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/430303277"
         },
         {
@@ -1327,7 +1358,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/430303277"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/430303277"
         },
         {
@@ -1354,7 +1385,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/430303316"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/430303316"
         },
         {
@@ -1366,7 +1397,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/430303316"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/430303316"
         },
         {
@@ -1394,9 +1425,9 @@ export const anime8841: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60310.html"
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "veatp-26053"
         },
         {
@@ -1415,6 +1446,30 @@ export const anime8841: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "vtcl-60246"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/536410589"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/536410589"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/536410589"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/536410589"
         }
       ],
       "links": [
@@ -1425,7 +1480,7 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-3-song-duet"
         },
         {
@@ -1435,7 +1490,7 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-3-song-duet"
         },
         {
@@ -1445,7 +1500,7 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-3-song-karaoke"
         },
         {
@@ -1455,8 +1510,30 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-3-song-karaoke"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/536410589",
+          "label": "香港｜Kyuketsu Venus - Sera Version｜第 1 碟第 11 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-3-song-sera",
+          "releaseId": "veatp-26053"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/536410589",
+          "label": "日本｜吸血ヴィーナス ~セラversion｜第 1 碟第 11 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-3-song-sera",
+          "releaseId": "veatp-26053"
         }
       ],
       "recordings": [
@@ -1559,7 +1636,7 @@ export const anime8841: CuratedAnimeSeed = {
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-27"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -1592,7 +1669,7 @@ export const anime8841: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1621,7 +1698,7 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "FlyingDog｜第一期劇中歌曲原聲帶",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://www.animatetimes.com/news/details.php?id=1302144581",
@@ -1642,7 +1719,7 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "FlyingDog｜續作指南合輯及同曲異版",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/430303273",
@@ -1677,14 +1754,21 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜そりゃ魔装でしょ！Rock'nRoll（歌曲合輯）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/536410593",
           "label": "Apple Music｜日本｜そりゃ魔装でしょ！Rock'nRoll（歌曲合輯）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html",
+          "label": "FlyingDog｜數位指南盤曲序及角色名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -1823,7 +1907,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/536410593"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/536410593"
         },
         {
@@ -1835,7 +1919,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/536410593"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/536410593"
         },
         {
@@ -1863,9 +1947,9 @@ export const anime8841: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60310.html"
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "veatp-26053"
         },
         {
@@ -1934,7 +2018,8 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "releaseId": "veatp-26053"
         },
         {
           "url": "https://music.apple.com/jp/song/536410593",
@@ -1943,7 +2028,8 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "releaseId": "veatp-26053"
         }
       ],
       "recordings": [
@@ -2032,14 +2118,14 @@ export const anime8841: CuratedAnimeSeed = {
       ],
       "followUp": [
         {
-          "note": "第 11 話無片尾曲。第 12 話有四首劇中演唱，母帶與同曲後期獨唱等版本分開。各台首播的日期差異與原播編成一併保留。",
-          "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
+          "note": "第一期原聲帶第 1 軌與第二期指南第 12 軌均署名ハルナ（野水伊織）。分開列出兩張唱片的曲頁，第 25 軌是原聲帶伴奏。兩版母帶與原播剪輯的關係待核。",
+          "resumeWhen": "取得發行方的錄音識別碼、再收錄說明或原播掛字後，核對兩張唱片和播出片段。",
           "fields": [
             "platform_availability",
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-27"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -2072,7 +2158,7 @@ export const anime8841: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2101,7 +2187,7 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "FlyingDog｜第一期劇中歌曲原聲帶",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://www.animatetimes.com/news/details.php?id=1302144581",
@@ -2122,35 +2208,56 @@ export const anime8841: CuratedAnimeSeed = {
           "label": "FlyingDog｜續作指南合輯及同曲異版",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/430303284",
           "label": "Apple Music｜香港｜キラキラダイアモンド",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/430303284",
           "label": "Apple Music｜日本｜キラキラダイアモンド",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/430303317",
           "label": "Apple Music｜香港｜キラキラダイアモンド -KARAOKE MIX-",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/430303317",
           "label": "Apple Music｜日本｜キラキラダイアモンド -KARAOKE MIX-",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html",
+          "label": "FlyingDog｜數位指南盤曲序及角色名義",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/536410573",
+          "label": "Apple Music｜香港｜Kirakira Diamond｜第 1 碟第 7 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/536410573",
+          "label": "Apple Music｜日本｜キラキラダイアモンド｜第 1 碟第 7 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2226,7 +2333,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/430303284"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/430303284"
         },
         {
@@ -2238,7 +2345,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/430303284"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/430303284"
         },
         {
@@ -2265,7 +2372,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/430303317"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/430303317"
         },
         {
@@ -2277,7 +2384,7 @@ export const anime8841: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/430303317"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/430303317"
         },
         {
@@ -2305,9 +2412,9 @@ export const anime8841: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VTCL-60310.html"
+            "https://www.jvcmusic.co.jp/flyingdog/-/Discography/A010090/VEATP-26053.html"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "veatp-26053"
         },
         {
@@ -2326,6 +2433,30 @@ export const anime8841: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "vtcl-60246"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/536410573"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/536410573"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/536410573"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/536410573"
         }
       ],
       "links": [
@@ -2336,7 +2467,7 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-5-song-original"
         },
         {
@@ -2346,7 +2477,7 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-5-song-original"
         },
         {
@@ -2356,7 +2487,7 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-5-song-karaoke"
         },
         {
@@ -2366,8 +2497,30 @@ export const anime8841: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-5-song-karaoke"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/536410573",
+          "label": "香港｜Kirakira Diamond｜第 1 碟第 7 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-5-song-original",
+          "releaseId": "veatp-26053"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/536410573",
+          "label": "日本｜キラキラダイアモンド｜第 1 碟第 7 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kore-wa-zombie-desu-ka-of-the-dead-in-5-song-original",
+          "releaseId": "veatp-26053"
         }
       ],
       "recordings": [
@@ -2464,7 +2617,7 @@ export const anime8841: CuratedAnimeSeed = {
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-27"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
