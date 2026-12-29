@@ -718,3 +718,30 @@ test("season poster walls preserve the latest catalogue, filters and native navi
     await expect(native.locator("iframe")).toHaveCount(0);
   } finally { await nativeContext.close(); }
 });
+
+test("same-song links work with the keyboard across titles and within a show", async ({ browser, page }) => {
+  const compact = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } });
+  try {
+    const reader = await compact.newPage();
+    await reader.goto(`${origin}/anime/ganbare-nakamura-kun/#theme-ganbare-nakamura-kun-ed-1`);
+    const related = reader.locator("#theme-ganbare-nakamura-kun-ed-1 .related-uses");
+    await related.locator("summary").press("Enter");
+    const other = related.locator('a[href="/anime/tsuki-ga-kirei/#theme-tsuki-ga-kirei-in-1"]');
+    await expect(other).toBeVisible();
+    await expect(related.locator('a[href*="douse-koishite-shimaunda"]')).toHaveCount(0);
+    expect(await reader.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await other.press("Enter");
+    await expect(reader).toHaveURL(`${origin}/anime/tsuki-ga-kirei/#theme-tsuki-ga-kirei-in-1`);
+    await expect(reader.locator("#theme-tsuki-ga-kirei-in-1")).toBeInViewport();
+  } finally {
+    await compact.close();
+  }
+
+  const old = "aikatsu-in-39-recording-aikatsu-in-27-song-original-cd";
+  await page.goto(`${origin}/anime/aikatsu/#${old}`);
+  await expect(page.locator(`#${old}`).locator("..")).toBeInViewport();
+  const group = page.locator("#theme-aikatsu-in-27 .related-uses");
+  await group.locator("summary").click();
+  await group.locator('a[href="#theme-aikatsu-in-39"]').click();
+  await expect(page.locator("#theme-aikatsu-in-39")).toBeInViewport();
+});

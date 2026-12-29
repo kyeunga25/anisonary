@@ -24,7 +24,7 @@ export const curated2023SpringThemeVideos = {
     channelName: "YOASOBI",
     officialStatus: "official",
     embeddable: true
-  }],
+  }, {"youtubeVideoId":"RkjSfZ30GM4","title":"YOASOBI / Idol (「アイドル」English Ver. )","type":"music_video","channelName":"YOASOBI","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "150672:ED:1": [{
     youtubeVideoId: "0saw1cGIl1A",
     title: "【推しの子】ノンクレジットエンディング｜女王蜂「メフィスト」",
@@ -32,7 +32,7 @@ export const curated2023SpringThemeVideos = {
     channelName: "TVアニメ【推しの子】公式チャンネル",
     officialStatus: "official",
     embeddable: true
-  }],
+  }, {"youtubeVideoId":"k3dEP2Ll3ng","title":"メフィスト","type":"art_track","channelName":"QUEEN BEE - Topic","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"55h54ALQOdU","title":"メフィスト (anime size edit)","type":"art_track","channelName":"QUEEN BEE - Topic","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "158871:ED:13": [{"youtubeVideoId":"Pq3RedHvV-A","title":"【公式】アニメ「ポケットモンスター　テラスタルデビュー」エンディングテーマ「Let me battle」","type":"creditless_ed","channelName":"ポケモン公式YouTubeチャンネル","officialStatus":"official","embeddable":true},{"youtubeVideoId":"whTcBozYrOo","title":"Let me battle 官方MV","channelName":"9Lana","type":"music_video","officialStatus":"official","embeddable":false}],
   "158871:ED:14": [{
     youtubeVideoId: "iKuLBnTU1dE",
@@ -110,4 +110,5 @@ export const curated2023SpringThemeVideos = {
   "140754:OP:1": [{"youtubeVideoId":"z4NS2yqor-o","title":"TVアニメ『異世界召喚は二度目です』ノンクレジットOP【秘密結社ニルヴァージュ∀「Continue Distortion」】","channelName":"ABC Animation Channel","type":"creditless_op","officialStatus":"official","embeddable":false}],
   "148098:ED:1": [{"youtubeVideoId":"sHFXbXDH83M","title":"TVアニメ「おとなりに銀河」ノンクレジットED / 五色しおり(CV.和久井優)「Near Stella」","channelName":"「KING AMUSEMENT CREATIVE」公式チャンネル","type":"creditless_ed","officialStatus":"official","embeddable":false}],
   "144188:ED:2": [{"youtubeVideoId":"LY00DakGH5U","title":"中野慕情 (カラオケver.)","channelName":"アリス・ギア・アイギス 公式","type":"other","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "150672:ED:2": [{"youtubeVideoId":"ZRtdQ81jPUQ","title":"YOASOBI「アイドル」 Official Music Video","type":"full_music_video","channelName":"YOASOBI","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"RkjSfZ30GM4","title":"YOASOBI / Idol (「アイドル」English Ver. )","type":"music_video","channelName":"YOASOBI","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
 } satisfies CuratedThemeVideoOverrideMap;

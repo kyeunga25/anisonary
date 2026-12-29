@@ -45,4 +45,6 @@ export const curated2010WinterThemeVideos: CuratedThemeVideoOverrideMap = {
   "6500:ED:1": [{"youtubeVideoId": "LQz9DR3RuCY", "title": "TVアニメ『聖痕のクェイサー』ED主題歌　CM", "channelName": "Lantis Channel", "type": "pv", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "7148:OP:1": [{"youtubeVideoId": "4GkGI7VfoZw", "title": "TVアニメ「れでぃ×ばと!」OP映像（LOVE × HEAVEN）", "channelName": "NBCUniversal Anime/Music", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
   "7148:ED:1": [{"youtubeVideoId": "bT9Xgd_QBls", "title": "TVアニメ「れでぃ×ばと!」ED映像（my starry boy／中原麻衣）", "channelName": "NBCUniversal Anime/Music", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "5337:OP:1": [{"youtubeVideoId": "0yaeiGRos2U", "title": "超!最強!ウォーリアーズ", "channelName": "Saikic Lover - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "5337:ED:1": [{"youtubeVideoId": "4Vc6j_PtAg4", "title": "Bang! Bang! Bakugan（EARTH WIND）", "channelName": "YOSHIFUMI USHIMA - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
 };

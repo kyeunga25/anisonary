@@ -1,5 +1,6 @@
 ---
 import type { PublicFieldEvidence, PublicTheme } from "@/types/public-api";
+import { previousRecordingAnchor } from "@/data/related-uses";
 import { creditRoleLabel } from "@/utils/theme";
 import { themeVideoAnchor } from "@/utils/youtube";
 
@@ -35,6 +36,9 @@ const targetName = (evidence: PublicFieldEvidence) => {
       <ul class="recording-list">
         {theme.recordings.map((recording) => (
           <li id={`${anchorBase}-recording-${recording.id}`}>
+            {previousRecordingAnchor(anchorBase, recording.id) && (
+              <span aria-hidden="true" class="recording-alias" id={previousRecordingAnchor(anchorBase, recording.id)}></span>
+            )}
             <strong lang="ja">{recording.title}</strong>
             <span>{kinds[recording.kind]} · {formats[recording.format]}</span>
             {recording.credits && <p>{recording.credits.map((credit) => `${creditRoleLabel(credit.role)}：${credit.name}`).join(" · ")}</p>}
@@ -99,6 +103,7 @@ const targetName = (evidence: PublicFieldEvidence) => {
   strong { font-size: 0.85rem; overflow-wrap: anywhere; }
   .recording-list span, p, .release-list ul { color: var(--color-muted); font-size: 0.76rem; line-height: 1.7; margin: 0.2rem 0; overflow-wrap: anywhere; }
   .recording-list span { display: block; }
+  .recording-list .recording-alias { margin: 0; scroll-margin-top: 5rem; }
   .release-list ul { padding-left: 1rem; }
   a { color: var(--color-accent); font-size: 0.76rem; overflow-wrap: anywhere; text-underline-offset: 0.2em; }
   .relation-links { display: flex; flex-wrap: wrap; gap: 0.35rem 0.8rem; }
