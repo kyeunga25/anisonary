@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1085 批起續核 2010 春季標準電視動畫、跨季選集及早年長篇續播，接續 2010 冬季並倒序至 2007 年。同步補查 2026–2020 年名冊與共用錄音。 |
-| 下批位置 | 第 1085 批續核《ジュエルペット てぃんくる☆》《リルぷりっ》《HEROMAN》《メタルファイト ベイブレード 爆》《極上!!めちゃモテ委員長 セカンドコレクション》《最強武将伝 三国演義》的跨季及末話用曲。 |
+| 下批位置 | 第 1088 批核對 2010 冬季《ハートキャッチプリキュア！》《ソ・ラ・ノ・ヲ・ト》《ひだまりスケッチ×☆☆☆》及特別篇，並補查跨年與最終話用曲。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1084 批。已登記 67 季，基本資料或用途季度待核 1,310 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1087 批，正式站已驗收到第 1084 批。本機已登記 68 季，基本資料或用途季度待核 1,313 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `722d04d53b158214b7a5cbfdd123d0de409459e8`／[batch1084-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1084-japanese-tv)。 |
 | 發布提交 | [PR #374](https://github.com/kyeunga25/anisonary/pull/374) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52520548085)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52522618821)及正式網站均通過。資料部署版本 `8d54c0cb` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1081–1084 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1085–1087 批待集中發布。相對正式基線新增 82 個用途 ID、實質更新 25 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24468,6 +24468,65 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 5 個既有用途，保留原 ID。
 - 新增 8 部作品、28 個用途、24 個歌曲 ID、72 個錄音 ID、66 個發行品 ID、21 個影片 ID 及 111 個外連。Apple Music 香港、日本、台灣目錄分別新增 42、50、2 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、10 項 E2E、3,509 頁建置、公開 JSON、既有 ID、曲序、搜尋、97 個錨點及 19 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1085 批｜核對六部春季正篇的跨季用曲與五個既有用途的發行版本
+
+- 《ジュエルペット てぃんくる☆》依[東京電視台公告](https://www.tv-tokyo.co.jp/contents/jewelpet2/news/index.html)標示第 27 話改詞。第 52 話片頭及片尾各沿用原曲 ID，合唱名單待核。《リルぷりっ》將第 51 話舞台用歌連回首支片頭。
+- 《HEROMAN》片頭及片尾於 6 月 24 日第 13 話換曲，第二組自春季起列。《メタルファイト ベイブレード 爆》記錄 Noa 於系列第 70–76 話的片頭用曲。[第 77 話當日觀播記錄](https://kadukikagayaki.blog129.fc2.com/blog-entry-367.html)指已換回 YU+KI，另存異說。
+- 《めちゃモテ委員長》MMTV 第 51 話回顧特輯以第一首片頭作片尾。《最強武将伝 三国演義》按日本播出版列歌，另核 May'n 的[電視剪輯數位發行](https://www.animatetimes.com/news/details.php?id=1271064494)及[日本曲目頁](https://music.apple.com/jp/song/368708682)。
+- 既有五個用途比對共用錄音和實體曲序，另補三個官方音訊連結與一支日語 MV。影片未用於認定電視剪輯或嵌入權限。
+- `curated-8217`（`op-1、op-2、ed-1、ed-2、in-1`）[ジュエルペット てぃんくる☆](https://www.tv-tokyo.co.jp/contents/jewelpet2/staff/index.html)。對照原播音軌或分話用曲表核對所有歌詞版本、獨立錄音、次要插曲和正版分區曲目。
+- `curated-8206`（`op-1、op-2、ed-1、ed-2、in-1、in-2`）[ひめチェン！おとぎちっくアイドル リルぷりっ](https://www.tv-tokyo.co.jp/contents/lilpri/staff/index.html)。原播剪輯、真人舞蹈特典、未發行的原期錄音與各地區實際播放仍待來源。
+- `curated-4334`（`op-1、op-2、ed-1、ed-2、in-1`）[HEROMAN](https://www.tv-tokyo.co.jp/contents/heroman/staff/index.html)。原播與後續配信、影碟採用的個別剪輯仍待權利方同版對照。另追查第 22 話插曲及原聲帶其他曲的確切片位。
+- `curated-8410`（`op-1、op-2、ed-1`）[メタルファイト ベイブレード 爆](https://www.tv-tokyo.co.jp/contents/mf-beyblade/staff/index.html)。系列第 77 話的片頭有同期觀播文字，分話索引仍有歧異。待權利方逐話表或原播掛字比對。劇場版、海外、影碟及串流剪輯分開核對。
+- `curated-8538`（`op-1、op-2、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6`）[極上!!めちゃモテ委員長 セカンドコレクション](https://www.tv-tokyo.co.jp/contents/mechamote/)。原播各話掛字、DVD動畫版與原播剪輯和唱片母帶的關係，以及香港等地確切曲目仍待核。
+- `curated-6902`（`op-1、ed-1、ed-2`）[最強武将伝 三国演義](https://www.tv-osaka.co.jp/sangokuengi/song.html)。日本原播逐話特例、可能插曲、TV剪輯母帶與香港等地正版曲目入口待核。中國播出版不共用日本主題歌資料。
+- `curated-21127`（`in-1、in-2`）[シュタインズ・ゲート ゼロ](https://steinsgate0-anime.com/)。兩首插曲補原唱單曲、伴奏與合輯軌次。FVCG-1246 的第 1、7 軌屬不同歌曲，遊戲短版及交響版分列。 兩首原唱各補官方音訊曲頁。
+- `curated-21115`（`in-4、in-5`）[アクエリオンロゴス](https://www.satelight.co.jp/works/%E3%82%A2%E3%82%AF%E3%82%A8%E3%83%AA%E3%82%AA%E3%83%B3%E3%83%AD%E3%82%B4%E3%82%B9/)。兩首插曲補單曲與專輯曲位，兩款《your ears, our years》均為第 1 碟第 1、11 軌，未把第 7 軌的另一首歌併入。 補 AKINO 的日語官方 MV 及 AKINO with bless4 的正式音訊曲頁。
+- `curated-12403`（`in-9`）[ゆるゆり♪♪](https://www.tv-tokyo.co.jp/anime/yuruyuri2/sp/onair/index.html)。第 11 話重用第一期片頭歌，補初回盤原唱及伴奏、兩種合輯的第 1 碟第 1 軌。片頭或劇中位置的索引歧異仍待原播掛字核對。
+- 更新 5 個既有用途，保留原 ID。
+- 新增 6 部作品、30 個用途、26 個歌曲 ID、76 個錄音 ID、68 個發行品 ID、17 個影片 ID 及 131 個外連。Apple Music 香港、日本、台灣目錄分別新增 47、69、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、10 項 E2E、3,515 頁建置、公開 JSON、既有 ID、曲序、搜尋、62 個錨點及 10 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1086 批｜核對春季四月新番及長篇續播與選集的換曲
+
+- 《真・恋姫†無双 ～乙女大乱～》分列 [AT-X 3 月 26 日先播第 1 話與 4 月 1 日常規播出](https://www.marv.jp/special/shinkoihime/news/)。《一騎当千 XTREME XECUTOR》按[播出表](https://ikkitousen.com/xx/onair.html)區分 AT-X 先行版和地上波版，千葉首話延至 25:05。《リングにかけろ1 影道編》依 4 月 2 日起的六話付費編成登記，保留 3 月檔期的異說。
+- 《うちの3姉妹》沿用 2008 年開播日，從第 103 話改題後追查第 108、111 話的換曲及[第 128 話的三首繪圖歌](https://www.tv-tokyo.co.jp/contents/3shimai/episodes/episodes10/index.html)。《ケロロ軍曹》分列週六短版和週日深夜《乙》，按[修訂公告](https://www.sunrise-world.net/news/news.php?id=3726)記錄第 357、358 話的播映差別。第 358 話插曲仍待核對原播掛字。
+- 《よりぬき銀魂さん》獨立列為 2010 年選集。〈WAVE〉依[第 10 回當日觀播紀錄](https://plaza.rakuten.co.jp/hamutare/diary/201006070000/)及[分話索引](https://cal.syoboi.jp/tid/853)記錄起點，同時保留[發行頁](https://www.bn-pictures.co.jp/gintama/cd/pickup.php)所列第 20–26 回的差異。
+- 《プリティーリズム・ディアマイフューチャー》四首插曲補實體版與日本數位版曲序，分清原唱和伴奏。
+- `curated-8057`（`op-1、ed-1`）[真・恋姫†無双 ～乙女大乱～](https://www.marv.jp/special/shinkoihime/)。插曲〈YUME 蝶ひらり〉及〈今を信じて〉的第 5 話電視版演唱者和實際錄音仍待核實。
+- `curated-7580`（`op-1、ed-1、in-1`）[一騎当千 XTREME XECUTOR](https://ikkitousen.com/xx/staff/index.html)。AT-X 先行版與地上波各台的實際剪輯、電視版與合輯各軌間的錄音關係待核。
+- `curated-7793`（`op-1、ed-1`）[リングにかけろ1 影道編](https://lineup.toei-anim.co.jp/ja/ppv/ppv_rin-kake1_shadow/story/)。CS 原播逐話掛字、片頭片尾實際剪輯及可核區域平台曲目待補。公共曲表可證兩首系列主題曲，未發現足以判定個別話次例外或插曲的資料。
+- `curated-3975`（`op-3、op-4、ed-2、ed-3、in-1、in-2、in-3`）[うちの3姉妹](https://lineup.toei-anim.co.jp/ja/tv/3shimai/story/)。改題前第 1–102 話的季度和原播用曲待查。個別片段的電視剪輯、其他地區曲目及實際播放權限仍待核實。
+- `curated-516`（`op-11、ed-17、ed-18、in-1、ts-1`）[ケロロ軍曹](https://www.sunrise-inc.co.jp/work/detail.php?cid=310)。第 1–307 話用曲與其他播出季度仍待核實。另須區分《ケロロ軍曹アンコール！》重播、配信、影碟及海外配音。
+- `curated-tv-tokyo-yorinuki-gintama-san`（`op-1、op-2、op-3、op-4、ed-1、ed-2、ed-3、ed-4`）[よりぬき銀魂さん](https://www.bn-pictures.co.jp/gintama/cd/pickup.php)。第 51 回另剪回顧特輯，片頭片尾實際片位待核。各版本剪輯、母帶與地區播放權限仍待查明。
+- `curated-12863`（`in-6、in-9、in-13、in-14`）[プリティーリズム・ディアマイフューチャー](https://www.tv-tokyo.co.jp/anime/prettyrhythm2012/index2.html)。四首插曲補五種實體版的原唱及伴奏曲序。兩張角色單曲的實體版第 3、6 軌在日本數位版為第 4、8 軌，分開標示。電視剪輯及其他再錄版本待核。
+- 更新 4 個既有用途，保留原 ID。
+- 新增 6 部作品、27 個用途、25 個歌曲 ID、68 個錄音 ID、47 個發行品 ID、11 個影片 ID 及 125 個外連。Apple Music 香港、日本、台灣目錄分別新增 54、65、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、10 項 E2E、3,521 頁建置、公開 JSON、既有 ID、曲序、搜尋、57 個錨點及 9 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1087 批｜分列 2010 冬季三作原播與重播用曲，補核同曲影片及雙碟曲序
+
+- 《デュラララ!!》按[第一期公告](https://www.durarara.com/1st/news/index.html)分列 1 月 6 日限時網路先行和 1 月 7 日 MBS 原播。第 6 話列〈rain tears〉，第 13 話更換片頭及片尾。[第 24 話](https://www.aniplex.co.jp/lineup/durarara/news/detail/?id=10262)未沿用常規片尾，末段配樂仍待核實。
+- 《刀語》分列 [2010 年原播每月換用的十二首片尾](https://www.katanagatari.com/music/music.html)和 [2013 年重播版](https://www.aniplex.co.jp/lineup/katanagatari/news/detail/?id=17389)。〈言ノ葉〉保留同曲 ID，[末話抒情版](https://www.aniplex.co.jp/lineup/katanagatari/news/detail/?id=18187)與前十一話分列，另核數位 EP 和實體動畫盤的曲序差別。
+- 《バカとテストと召喚獣》依[東京電視台](https://www.tv-tokyo.co.jp/contents/bakatest/onair/index.html)節目日登記。第 7–9 話改用〈晴れときどき笑顔〉，第 10 話恢復原片尾。角色合唱另對照[原聲帶](https://catalog.bandainamcomusiclive.co.jp/release/62849/)第 46 軌。
+- 栗林みな実[《Memories》雙碟版](https://akihata.jp/works/music/25226/)按第 2 碟曲序連回《刀語》等作品的 13 個用途。另核〈ZERO!!〉和《プリズマ☆イリヤ》系列四首歌的官方影片連結，未據此指定電視剪輯或開放嵌入。
+- `curated-6746`（`op-1、op-2、ed-1、ed-2、in-1`）[デュラララ!!](https://www.mbs.jp/durarara/)。網路先行、電視原播與影碟特別篇的音軌差異、片末用曲及個別發行版本的母帶仍待核實。
+- `curated-6594`（`op-1、op-2、op-3、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、ed-12、ed-13、ed-14`）[刀語](https://www.katanagatari.com/)。電視版與完整音源、無字幕影碟及其後配信的逐項對照仍待核。原聲帶部分聲樂有劇中曲線索，待權利方用曲表或可確定版別的授權原片對照定位。續核香港等地的精確正版曲頁。
+- `curated-6347`（`op-1、ed-1、ed-2`）[バカとテストと召喚獣](https://www.tv-tokyo.co.jp/contents/bakatest/staff/index.html)。末話第 13 話安排在 3 月 31 日深夜。第 7–9 話改用角色合唱，第 10 話換回第一首片尾。待核劇中插曲的掛字、錄音與電視版片位。
+- `curated-9041`（`op-1、in-1`）[IS〈インフィニット・ストラトス〉](https://www.tbs.co.jp/anime/is/)。補核《Memories》雙碟版第 2 碟第 5 軌及日本曲目頁。電視用段與合輯的錄音關係待核。
+- `curated-10808`（`ed-1`）[機動戦士ガンダムAGE](https://www.mbs.jp/age/sp/)。補核《Memories》雙碟版第 2 碟第 7 軌及日本曲目頁。電視用段與合輯的錄音關係待核。
+- `curated-11761`（`op-1`）[めだかボックス](https://www.tv-tokyo.co.jp/anime/medakabox/sp/staff/index.html)。補核《Memories》雙碟版第 2 碟第 8 軌及日本曲目頁。電視用段與合輯的錄音關係待核。
+- `curated-11021`（`op-2、ed-1`）[トータル・イクリプス](https://muv-luv-te-anime.com/sp/cast_staff/)。補核《Memories》雙碟版第 2 碟第 9、11 軌及日本曲目頁。電視用段與合輯的錄音關係待核。
+- `curated-14527`（`op-1`）[めだかボックス アブノーマル](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201210/22145_201210102535.html)。補核《Memories》雙碟版第 2 碟第 10 軌及日本曲目頁。電視用段與合輯的錄音關係待核。
+- `curated-15809`（`op-1、ed-2`）[はたらく魔王さま！](https://maousama.jp/1st/news.html)。補核《Memories》雙碟版第 2 碟第 12 軌及日本曲目頁。電視用段與合輯的錄音關係待核。 同曲另列官方 MV 和音訊曲頁，未指定為劇中音源。
+- `curated-18247`（`op-1`）[IS〈インフィニット・ストラトス〉2](https://www.tbs.co.jp/anime/is2/staffcast/)。補核《Memories》雙碟版第 2 碟第 13 軌及日本曲目頁。電視用段與合輯的錄音關係待核。
+- `curated-20845`（`in-1、in-2、in-3、in-5`）[Fate/kaleid liner プリズマ☆イリヤ ツヴァイ ヘルツ！](https://anime.prisma-illya.jp/2weihelz/staff/)。補核《Memories》雙碟版第 2 碟第 14 軌及日本曲目頁。電視用段與合輯的錄音關係待核。 第 4 話園內音樂及第 10 話插曲分別列同曲影片，電視用段未指定為影片音軌。
+- `curated-20467`（`op-1`）[Fate/kaleid liner プリズマ☆イリヤ ツヴァイ！](https://prisma-illya.jp/portal/archives/1255)。補核《Memories》雙碟版第 2 碟第 14 軌及日本曲目頁。電視用段與合輯的錄音關係待核。
+- `curated-14829`（`in-2`）[Fate/kaleid liner プリズマ☆イリヤ](https://www.silverlink.co.jp/works/)。第 10 話插曲沿用同曲片頭的官方 MV 連結，實際用段仍待核。
+- 更新 16 個既有用途，保留原 ID。
+- 新增 3 部作品、25 個用途、24 個歌曲 ID、55 個錄音 ID、79 個發行品 ID、14 個影片 ID 及 73 個外連。Apple Music 香港、日本、台灣目錄分別新增 26、41、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、10 項 E2E、3,526 頁建置、公開 JSON、既有 ID、曲序、搜尋、83 個錨點及 15 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

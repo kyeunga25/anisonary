@@ -91,7 +91,7 @@ export const anime11761: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -135,6 +135,41 @@ export const anime11761: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+          "label": "Lantis｜Memories 發行日、兩碟品番及全輯次序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://akihata.jp/works/music/25226/",
+          "label": "畑亜貴公式｜Memories CD1／CD2 曲位與署名",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/LACA-9655",
+          "label": "CDJapan｜Memories 實體 2 CD 與分碟曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/598909",
+          "label": "Billboard JAPAN｜Memories 實體套裝品番及發行日",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1439166222",
+          "label": "Apple Music｜日本｜HAPPY CRAZY BOX｜第 2 碟第 8 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -270,6 +305,36 @@ export const anime11761: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "laca-9241-9242"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://lantis.jp/artist/kuribayashiminami/news_1537866000.html",
+            "https://akihata.jp/works/music/25226/",
+            "https://www.cdjapan.co.jp/product/LACA-9655",
+            "https://www.billboard-japan.com/goods/detail/598909"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "laca-9655"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1439166222"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1439166222"
         }
       ],
       "recordings": [
@@ -367,18 +432,49 @@ export const anime11761: CuratedAnimeSeed = {
               "recordingId": "medaka-box-op-1-song-tv"
             }
           ]
+        },
+        {
+          "id": "laca-9655",
+          "title": "アニソンベストコレクション「Memories」",
+          "type": "compilation",
+          "artistDisplayName": "Minami",
+          "region": "JP",
+          "edition": "2CD",
+          "catalogNumber": "LACA-9655～9656",
+          "date": {
+            "value": "2018-10-29",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "HAPPY CRAZY BOX",
+              "disc": 2,
+              "position": 8
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "末話逐話資料確認省略片頭。其他劇中歌唱或樂團演出待日本 TV 分話用曲表或原播掛字核對，尤其第 9 話樂團場景。",
+          "note": "末話逐話資料確認省略片頭。其他劇中歌唱或樂團演出待日本 TV 分話用曲表或原播掛字核對，尤其第 9 話樂團場景。 日本精選盤曲目已列，實際播放權限待核。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
-            "platform_links",
+            "platform_availability",
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2026-12-29"
+        }
+      ],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1439166222",
+          "label": "日本｜HAPPY CRAZY BOX｜第 2 碟第 8 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29"
         }
       ]
     },

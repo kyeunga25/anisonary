@@ -5877,7 +5877,7 @@ export const anime12863: CuratedAnimeSeed = {
           "groupName": "LISP"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5935,6 +5935,41 @@ export const anime12863: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+          "label": "avex｜原聲帶 CD 盤及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+          "label": "東京電視台｜兩版原聲帶與雙主題歌單曲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/AVCA-49490",
+          "label": "CDJapan｜2 CD 通常盤及演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/520010676",
+          "label": "Apple Music｜香港｜You May Dream｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/520010676",
+          "label": "Apple Music｜日本｜You May Dream｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -6076,6 +6111,47 @@ export const anime12863: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "avca-29968"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+            "https://www.cdjapan.co.jp/product/AVCA-49490"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-49490"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/520010676"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/520010676"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/520010676"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/520010676"
         }
       ],
       "links": [
@@ -6097,6 +6173,26 @@ export const anime12863: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-26",
+          "recordingId": "pretty-rhythm-aurora-dream-op-1-song-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/520010676",
+          "label": "香港｜You May Dream｜第 1 碟第 1 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "pretty-rhythm-aurora-dream-op-1-song-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/520010676",
+          "label": "日本｜You May Dream｜第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
           "recordingId": "pretty-rhythm-aurora-dream-op-1-song-original"
         }
       ],
@@ -6183,18 +6279,39 @@ export const anime12863: CuratedAnimeSeed = {
               "recordingId": "pretty-rhythm-aurora-dream-op-1-song-inst"
             }
           ]
+        },
+        {
+          "id": "avca-49490",
+          "title": "プリティーリズム・オーロラドリーム プリズム☆ミュージックコレクション",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "2 CD",
+          "catalogNumber": "AVCA-49490",
+          "date": {
+            "value": "2012-03-16",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "You May Dream",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "pretty-rhythm-aurora-dream-op-1-song-original"
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "列日本原播有分話證據的歌曲。角色舞台呈現與歌唱原盤分開核對；來源對個別早期表演段、重播及《プリティーリズムSTUDIO》真人環節的歌曲和剪輯記錄有出入。第15話「1/1000永遠の美学」及第19話「Dear My Future」「my Transform」暫留待原播掛字、舞台用曲表或授權正篇覆核。",
+          "note": "一般版與「オーロラライジング Ver.」分開核對。實體及數位合輯收錄一般版，實際電視剪輯及各區播放權限仍待核。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -6760,7 +6877,7 @@ export const anime12863: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6796,7 +6913,7 @@ export const anime12863: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜Dream Goes On（角色 CD 數位曲目；與已列合輯錄音的對應待核）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://avex.jp/prettyrhythm/discography/detail_prr.php?id=1009430",
@@ -6804,6 +6921,76 @@ export const anime12863: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=38193&categ_id=1061703",
+          "label": "avex mu-mo｜春音あいら角色單曲及發行日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/AVCA-29996",
+          "label": "CDJapan｜春音あいら角色單曲成品六軌",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://artist.cdjournal.com/d/dream-goes-on/4111050130",
+          "label": "CDJournal｜AVCA-29996 成品曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+          "label": "avex｜原聲帶 CD 盤及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+          "label": "東京電視台｜兩版原聲帶與雙主題歌單曲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/AVCA-49490",
+          "label": "CDJapan｜2 CD 通常盤及演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/news/index.html",
+          "label": "東京電視台｜日本電視首播及週六時段",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/326710",
+          "label": "Billboard JAPAN｜春音あいら角色單曲及伴奏",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/520010775",
+          "label": "Apple Music｜日本｜Dream Goes On｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/448298473",
+          "label": "Apple Music｜日本｜Dream Goes On (インストゥルメンタル)｜第 1 碟第 8 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -6870,7 +7057,7 @@ export const anime12863: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/448298471"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/448298471"
         },
         {
@@ -6902,6 +7089,77 @@ export const anime12863: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "eyca-10142-51"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/news/index.html",
+            "https://www.billboard-japan.com/goods/detail/326710"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "pretty-rhythm-dear-my-future-in-9-song-inst"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=38193&categ_id=1061703",
+            "https://www.cdjapan.co.jp/product/AVCA-29996",
+            "https://artist.cdjournal.com/d/dream-goes-on/4111050130"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-29996"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+            "https://www.cdjapan.co.jp/product/AVCA-49490"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-49490"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/520010775"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/520010775"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/448298473"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/448298473"
         }
       ],
       "links": [
@@ -6912,7 +7170,28 @@ export const anime12863: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-26",
+          "recordingId": "pretty-rhythm-dear-my-future-in-9-song-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/520010775",
+          "label": "日本｜Dream Goes On｜第 1 碟第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "pretty-rhythm-dear-my-future-in-9-song-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/448298473",
+          "label": "日本｜Dream Goes On (インストゥルメンタル)｜第 1 碟第 8 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "pretty-rhythm-dear-my-future-in-9-song-inst"
         }
       ],
       "recordings": [
@@ -6920,6 +7199,12 @@ export const anime12863: CuratedAnimeSeed = {
           "id": "pretty-rhythm-dear-my-future-in-9-song-original",
           "title": "Dream Goes On",
           "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "pretty-rhythm-dear-my-future-in-9-song-inst",
+          "title": "Dream Goes On <instrumental>",
+          "kind": "instrumental",
           "format": "unknown"
         }
       ],
@@ -6965,18 +7250,66 @@ export const anime12863: CuratedAnimeSeed = {
               "recordingId": "pretty-rhythm-dear-my-future-in-9-song-original"
             }
           ]
+        },
+        {
+          "id": "avca-29996",
+          "title": "プリティーリズム・オーロラドリーム ライブチック・キャラクターソングCD act.1 Dream Goes On",
+          "type": "single",
+          "artistDisplayName": "春音あいら（阿澄佳奈）",
+          "region": "JP",
+          "edition": "CD",
+          "catalogNumber": "AVCA-29996",
+          "date": {
+            "value": "2011-07-20",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Dream Goes On",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "pretty-rhythm-dear-my-future-in-9-song-original"
+            },
+            {
+              "title": "Dream Goes On <instrumental>",
+              "disc": 1,
+              "position": 6,
+              "recordingId": "pretty-rhythm-dear-my-future-in-9-song-inst"
+            }
+          ]
+        },
+        {
+          "id": "avca-49490",
+          "title": "プリティーリズム・オーロラドリーム プリズム☆ミュージックコレクション",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "2 CD",
+          "catalogNumber": "AVCA-49490",
+          "date": {
+            "value": "2012-03-16",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "Dream Goes On",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "pretty-rhythm-dear-my-future-in-9-song-original"
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "日本目錄可核對到角色 CD 的聲樂曲目；待權利方對應原錄音與合輯版本。 列日本原播有分話證據的歌曲。角色舞台呈現與歌唱原盤分開核對；來源對個別早期表演段、重播及《プリティーリズムSTUDIO》真人環節的歌曲和剪輯記錄有出入。第15話「1/1000永遠の美学」及第19話「Dear My Future」「my Transform」暫留待原播掛字、舞台用曲表或授權正篇覆核。",
+          "note": "原唱與伴奏、實體版及數位曲序分開列示。原播片段與唱片的實際剪輯、其他現場演出及各區播放權限待核。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -8318,7 +8651,7 @@ export const anime12863: CuratedAnimeSeed = {
           "groupName": "プリティーリズム☆オールスターズ"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -8361,7 +8694,7 @@ export const anime12863: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜1000％ キュン キュンさせてよ♡（數位單曲；與已列合輯錄音的對應待核）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://avex.jp/prettyrhythm/discography/detail_prr.php?id=1009430",
@@ -8369,6 +8702,69 @@ export const anime12863: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=47273&categ_id=1061703",
+          "label": "avex mu-mo｜AVCA-49128 CD＋DVD 版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+          "label": "東京電視台｜兩版原聲帶與雙主題歌單曲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.neowing.co.jp/product/AVCA-49128",
+          "label": "Neowing｜CD＋DVD 雙碟曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://artist.cdjournal.com/d/-/4111100523",
+          "label": "CDJournal｜CD＋DVD 套裝品番",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=47276&categ_id=1061703",
+          "label": "avex mu-mo｜AVCA-49129 CD 版",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/330263",
+          "label": "Billboard JAPAN｜AVCA-49129 CD 版成品曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+          "label": "avex｜原聲帶 CD 盤及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/AVCA-49490",
+          "label": "CDJapan｜2 CD 通常盤及演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/520010786",
+          "label": "Apple Music｜日本｜1000% キュン キュンさせてよ｜第 1 碟第 10 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -8438,7 +8834,7 @@ export const anime12863: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/484883194"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/484883194"
         },
         {
@@ -8470,6 +8866,84 @@ export const anime12863: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "eyca-10142-51"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+            "https://artist.cdjournal.com/d/-/4111100523",
+            "https://www.billboard-japan.com/goods/detail/330263"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "pretty-rhythm-dear-my-future-in-13-song-inst"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=47273&categ_id=1061703",
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+            "https://www.neowing.co.jp/product/AVCA-49128",
+            "https://artist.cdjournal.com/d/-/4111100523"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-49128-b"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=47276&categ_id=1061703",
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+            "https://www.billboard-japan.com/goods/detail/330263"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-49129"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+            "https://www.cdjapan.co.jp/product/AVCA-49490"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-49490"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/520010786"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/520010786"
         }
       ],
       "links": [
@@ -8480,7 +8954,18 @@ export const anime12863: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-26",
+          "recordingId": "pretty-rhythm-dear-my-future-in-13-song-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/520010786",
+          "label": "日本｜1000% キュン キュンさせてよ｜第 1 碟第 10 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "pretty-rhythm-dear-my-future-in-13-song-original"
         }
       ],
       "recordings": [
@@ -8488,6 +8973,12 @@ export const anime12863: CuratedAnimeSeed = {
           "id": "pretty-rhythm-dear-my-future-in-13-song-original",
           "title": "1000％ キュン キュンさせてよ♡",
           "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "pretty-rhythm-dear-my-future-in-13-song-inst",
+          "title": "1000％ キュン キュンさせてよ♡ (instrumental)",
+          "kind": "instrumental",
           "format": "unknown"
         }
       ],
@@ -8533,18 +9024,93 @@ export const anime12863: CuratedAnimeSeed = {
               "recordingId": "pretty-rhythm-dear-my-future-in-13-song-original"
             }
           ]
+        },
+        {
+          "id": "avca-49128-b",
+          "title": "プリティーリズム・オーロラドリーム 1000%キュンキュンさせてよ♡／プリティーリズムでGo！",
+          "type": "single",
+          "artistDisplayName": "プリティーリズム☆オールスターズ、MARs",
+          "region": "JP",
+          "edition": "CD＋DVD",
+          "catalogNumber": "AVCA-49128/B",
+          "date": {
+            "value": "2011-12-16",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "1000％ キュン キュンさせてよ♡",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "pretty-rhythm-dear-my-future-in-13-song-original"
+            },
+            {
+              "title": "1000％ キュン キュンさせてよ♡ (instrumental)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "pretty-rhythm-dear-my-future-in-13-song-inst"
+            }
+          ]
+        },
+        {
+          "id": "avca-49129",
+          "title": "プリティーリズム・オーロラドリーム 1000%キュンキュンさせてよ♡／プリティーリズムでGo！",
+          "type": "single",
+          "artistDisplayName": "プリティーリズム☆オールスターズ、MARs",
+          "region": "JP",
+          "edition": "CD",
+          "catalogNumber": "AVCA-49129",
+          "date": {
+            "value": "2011-12-16",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "1000％ キュン キュンさせてよ♡",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "pretty-rhythm-dear-my-future-in-13-song-original"
+            },
+            {
+              "title": "1000％ キュン キュンさせてよ♡ (instrumental)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "pretty-rhythm-dear-my-future-in-13-song-inst"
+            }
+          ]
+        },
+        {
+          "id": "avca-49490",
+          "title": "プリティーリズム・オーロラドリーム プリズム☆ミュージックコレクション",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "2 CD",
+          "catalogNumber": "AVCA-49490",
+          "date": {
+            "value": "2012-03-16",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "1000％ キュン キュンさせてよ♡",
+              "disc": 1,
+              "position": 12,
+              "recordingId": "pretty-rhythm-dear-my-future-in-13-song-original"
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "日本數位單曲可辨識原演唱名義；待權利方對應原錄音與合輯版本。 列日本原播有分話證據的歌曲。角色舞台呈現與歌唱原盤分開核對；來源對個別早期表演段、重播及《プリティーリズムSTUDIO》真人環節的歌曲和剪輯記錄有出入。第15話「1/1000永遠の美学」及第19話「Dear My Future」「my Transform」暫留待原播掛字、舞台用曲表或授權正篇覆核。",
+          "note": "原唱與伴奏、實體版及數位曲序分開列示。原播片段與唱片的實際剪輯、其他現場演出及各區播放權限待核。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -8597,7 +9163,7 @@ export const anime12863: CuratedAnimeSeed = {
           "groupName": "Callings"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -8640,7 +9206,7 @@ export const anime12863: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜1/1000永遠の美学（角色 CD 數位曲目；與已列合輯錄音的對應待核）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/1831882784",
@@ -8662,6 +9228,69 @@ export const anime12863: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=38191&categ_id=1061703",
+          "label": "avex mu-mo｜Callings 角色單曲及發行日",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/AVCA-29999",
+          "label": "CDJapan｜Callings 角色單曲成品六軌",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.billboard-japan.com/goods/detail/326713",
+          "label": "Billboard JAPAN｜AVCA-29999 成品曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+          "label": "avex｜原聲帶 CD 盤及曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+          "label": "東京電視台｜兩版原聲帶與雙主題歌單曲曲序",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.cdjapan.co.jp/product/AVCA-49490",
+          "label": "CDJapan｜2 CD 通常盤及演出名義",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/news/index.html",
+          "label": "東京電視台｜日本電視首播及週六時段",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/520010778",
+          "label": "Apple Music｜日本｜1/1000永遠の美学｜第 1 碟第 6 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/448298698",
+          "label": "Apple Music｜日本｜1/1000永遠の美学 (インストゥルメンタル)｜第 1 碟第 8 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -8731,7 +9360,7 @@ export const anime12863: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/448298694"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/448298694"
         },
         {
@@ -8787,6 +9416,77 @@ export const anime12863: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "eyca-10142-51"
+        },
+        {
+          "target": "recording",
+          "fields": [
+            "title",
+            "kind"
+          ],
+          "sourceUrls": [
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/news/index.html",
+            "https://www.billboard-japan.com/goods/detail/326713"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "pretty-rhythm-dear-my-future-in-14-song-inst"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://shop.mu-mo.net/avx/sv/item1?jsiteid=mumo&seq_exhibit_id=38191&categ_id=1061703",
+            "https://www.cdjapan.co.jp/product/AVCA-29999",
+            "https://www.billboard-japan.com/goods/detail/326713"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-29999"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://avex.jp/prettyrhythm/discography/detail_pra.php?id=1006668",
+            "https://www.tv-tokyo.co.jp/anime/prettyrhythm2011/music/index.html",
+            "https://www.cdjapan.co.jp/product/AVCA-49490"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "avca-49490"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/520010778"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/520010778"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/448298698"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/448298698"
         }
       ],
       "links": [
@@ -8797,7 +9497,8 @@ export const anime12863: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-26",
+          "recordingId": "pretty-rhythm-dear-my-future-in-14-song-original"
         },
         {
           "url": "https://music.apple.com/hk/song/1831882784",
@@ -8816,6 +9517,26 @@ export const anime12863: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/520010778",
+          "label": "日本｜1/1000永遠の美学｜第 1 碟第 6 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "pretty-rhythm-dear-my-future-in-14-song-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/448298698",
+          "label": "日本｜1/1000永遠の美学 (インストゥルメンタル)｜第 1 碟第 8 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "pretty-rhythm-dear-my-future-in-14-song-inst"
         }
       ],
       "recordings": [
@@ -8823,6 +9544,12 @@ export const anime12863: CuratedAnimeSeed = {
           "id": "pretty-rhythm-dear-my-future-in-14-song-original",
           "title": "1/1000永遠の美学",
           "kind": "character",
+          "format": "unknown"
+        },
+        {
+          "id": "pretty-rhythm-dear-my-future-in-14-song-inst",
+          "title": "1/1000永遠の美学 <instrumental>",
+          "kind": "instrumental",
           "format": "unknown"
         }
       ],
@@ -8868,18 +9595,66 @@ export const anime12863: CuratedAnimeSeed = {
               "recordingId": "pretty-rhythm-dear-my-future-in-14-song-original"
             }
           ]
+        },
+        {
+          "id": "avca-29999",
+          "title": "プリティーリズム・オーロラドリーム ライブチック・キャラクターソングCD act.4 1/1000永遠の美学",
+          "type": "single",
+          "artistDisplayName": "Callings",
+          "region": "JP",
+          "edition": "CD",
+          "catalogNumber": "AVCA-29999",
+          "date": {
+            "value": "2011-07-20",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "1/1000永遠の美学",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "pretty-rhythm-dear-my-future-in-14-song-original"
+            },
+            {
+              "title": "1/1000永遠の美学 <instrumental>",
+              "disc": 1,
+              "position": 6,
+              "recordingId": "pretty-rhythm-dear-my-future-in-14-song-inst"
+            }
+          ]
+        },
+        {
+          "id": "avca-49490",
+          "title": "プリティーリズム・オーロラドリーム プリズム☆ミュージックコレクション",
+          "type": "soundtrack",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "2 CD",
+          "catalogNumber": "AVCA-49490",
+          "date": {
+            "value": "2012-03-16",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "1/1000永遠の美学",
+              "disc": 1,
+              "position": 7,
+              "recordingId": "pretty-rhythm-dear-my-future-in-14-song-original"
+            }
+          ]
         }
       ],
       "followUp": [
         {
-          "note": "日本角色 CD 和日港後期劇場版合輯均有 Callings 曲目，待發行方確認與原版的錄音對應。 列日本原播有分話證據的歌曲。角色舞台呈現與歌唱原盤分開核對；來源對個別早期表演段、重播及《プリティーリズムSTUDIO》真人環節的歌曲和剪輯記錄有出入。第15話「1/1000永遠の美学」及第19話「Dear My Future」「my Transform」暫留待原播掛字、舞台用曲表或授權正篇覆核。",
+          "note": "原唱與伴奏、實體版及數位曲序分開列示。原播片段與唱片的實際剪輯、其他現場演出及各區播放權限待核。",
           "resumeWhen": "取得電視版原片掛字或分話用曲表、發行方錄音及版別資料或地區平台授權更新後再核。",
           "fields": [
             "platform_availability",
             "recording_format",
             "official_video"
           ],
-          "checkedAt": "2026-12-26"
+          "checkedAt": "2026-12-29"
         }
       ]
     },
