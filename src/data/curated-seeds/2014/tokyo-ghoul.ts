@@ -91,7 +91,7 @@ export const anime20605: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -296,6 +296,13 @@ export const anime20605: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1535535911",
+          "label": "Apple Music｜台灣｜unravel｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -766,6 +773,18 @@ export const anime20605: CuratedAnimeSeed = {
             "https://music.apple.com/tw/song/1535618658"
           ],
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1535535911"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "https://music.apple.com/tw/song/1535535911"
         }
       ],
       "links": [
@@ -881,6 +900,16 @@ export const anime20605: CuratedAnimeSeed = {
           "verifiedAt": "2026-12-27",
           "recordingId": "tokyo-ghoul-op-1-song-acoustic",
           "releaseId": "apple-tw-1535618656"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1535535911",
+          "label": "台灣｜unravel｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-30",
+          "recordingId": "tokyo-ghoul-op-1-song-studio"
         }
       ],
       "recordings": [

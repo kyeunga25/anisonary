@@ -1819,6 +1819,14 @@ export const anime11751: CuratedAnimeSeed = {
             "recording_format"
           ],
           "checkedAt": "2026-12-26"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈Synchrogazer〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -2226,6 +2234,14 @@ export const anime11751: CuratedAnimeSeed = {
             "recording_format"
           ],
           "checkedAt": "2026-12-26"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈撃槍・ガングニール〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -2677,6 +2693,14 @@ export const anime11751: CuratedAnimeSeed = {
             "recording_format"
           ],
           "checkedAt": "2026-12-26"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈逆光のフリューゲル〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -4136,7 +4160,7 @@ export const anime11751: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4193,14 +4217,14 @@ export const anime11751: CuratedAnimeSeed = {
           "label": "Apple Music｜香港｜絶刀・天羽々斬（角色歌專輯）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://music.apple.com/jp/song/1645272642",
           "label": "Apple Music｜日本｜絶刀・天羽々斬（角色歌專輯）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://portal.symphogear.com/news_220121_completeBOX.php?s=09",
@@ -4229,6 +4253,13 @@ export const anime11751: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1645272642",
+          "label": "Apple Music｜台灣｜Ame no Habakiri, the Fatal Blade｜第 1 碟第 5 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -4331,7 +4362,7 @@ export const anime11751: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1645272642"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-30",
           "targetId": "https://music.apple.com/hk/song/1645272642"
         },
         {
@@ -4343,7 +4374,7 @@ export const anime11751: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1645272642"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-30",
           "targetId": "https://music.apple.com/jp/song/1645272642"
         },
         {
@@ -4404,6 +4435,18 @@ export const anime11751: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "5MXO7D6X2iU"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1645272642"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "https://music.apple.com/tw/song/1645272642"
         }
       ],
       "links": [
@@ -4434,7 +4477,8 @@ export const anime11751: CuratedAnimeSeed = {
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-30",
+          "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
         },
         {
           "url": "https://music.apple.com/jp/song/1645272642",
@@ -4443,7 +4487,18 @@ export const anime11751: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-30",
+          "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1645272642",
+          "label": "台灣｜Ame no Habakiri, the Fatal Blade｜第 1 碟第 5 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-30",
+          "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
         }
       ],
       "recordings": [
@@ -8637,6 +8692,14 @@ export const anime11751: CuratedAnimeSeed = {
             "recording_format"
           ],
           "checkedAt": "2026-12-26"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈Synchrogazer〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     }
