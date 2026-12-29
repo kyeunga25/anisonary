@@ -1,3 +1,7 @@
+import { anime8964 } from "@/data/curated-seeds/2010/stitch-zutto-saikou-no-tomodachi";
+import { anime9346 } from "@/data/curated-seeds/2010/battle-spirits-brave";
+import { anime8624 } from "@/data/curated-seeds/2010/digimon-xros-wars";
+import { anime9107 } from "@/data/curated-seeds/2010/pocket-monsters-best-wishes";
 import { anime6634 } from "@/data/curated-seeds/2010/sengoku-basara-ni";
 import { anime6979 } from "@/data/curated-seeds/2010/shukufuku-no-campanella";
 import { anime6166 } from "@/data/curated-seeds/2010/asobi-ni-iku-yo";
@@ -31,4 +35,8 @@ export const curated2010SummerSeeds: readonly CuratedAnimeSeed[] = [
   anime6166,
   anime6979,
   anime6634,
+  anime9107,
+  anime8624,
+  anime9346,
+  anime8964,
 ];

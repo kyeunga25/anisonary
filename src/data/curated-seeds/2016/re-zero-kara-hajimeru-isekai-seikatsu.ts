@@ -124,7 +124,7 @@ export const anime21355: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -189,6 +189,20 @@ export const anime21355: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1107861535",
+          "label": "Apple Music｜台灣｜Redo｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1107861538",
+          "label": "Apple Music｜台灣｜Redo (instrumental)｜第 1 碟第 4 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "evidence": [
@@ -359,6 +373,30 @@ export const anime21355: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "0L02Zsr9Quc"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1107861535"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1107861535"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1107861538"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1107861538"
         }
       ],
       "links": [
@@ -400,6 +438,26 @@ export const anime21355: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
+          "recordingId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1107861535",
+          "label": "台灣｜Redo｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "re-zero-season-1-directors-cut-op-1-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1107861538",
+          "label": "台灣｜Redo (instrumental)｜第 1 碟第 4 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
           "recordingId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
         }
       ],
@@ -529,7 +587,7 @@ export const anime21355: CuratedAnimeSeed = {
           "groupName": "MYTH & ROID"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -657,6 +715,20 @@ export const anime21355: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1140022697",
+          "label": "Apple Music｜台灣｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1140022700",
+          "label": "Apple Music｜台灣｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "evidence": [
@@ -931,6 +1003,30 @@ export const anime21355: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "Yc8pu8TC7IM"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1140022697"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1140022697"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1140022700"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1140022700"
         }
       ],
       "links": [
@@ -1009,6 +1105,26 @@ export const anime21355: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1140022697",
+          "label": "台灣｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "re-zero-season-1-directors-cut-op-2-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1140022700",
+          "label": "台灣｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "re-zero-season-1-directors-cut-op-2-song-instrumental"
         }
       ],
       "recordings": [
@@ -1193,7 +1309,7 @@ export const anime21355: CuratedAnimeSeed = {
           "groupName": "MYTH & ROID"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1321,6 +1437,20 @@ export const anime21355: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1112374651",
+          "label": "Apple Music｜台灣｜Styx Helix｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1112374653",
+          "label": "Apple Music｜台灣｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "evidence": [
@@ -1579,6 +1709,30 @@ export const anime21355: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "tIhL2KHVdgE"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1112374651"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1112374651"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1112374653"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1112374653"
         }
       ],
       "links": [
@@ -1657,6 +1811,26 @@ export const anime21355: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1112374651",
+          "label": "台灣｜Styx Helix｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "re-zero-season-1-directors-cut-ed-1-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1112374653",
+          "label": "台灣｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "re-zero-season-1-directors-cut-ed-1-song-instrumental"
         }
       ],
       "recordings": [
@@ -1805,7 +1979,7 @@ export const anime21355: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1898,6 +2072,20 @@ export const anime21355: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1140032113",
+          "label": "Apple Music｜台灣｜Stay Alive｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1140032308",
+          "label": "Apple Music｜台灣｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "evidence": [
@@ -2111,6 +2299,30 @@ export const anime21355: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "KqEBM3BFCWI"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1140032113"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1140032113"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1140032308"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1140032308"
         }
       ],
       "links": [
@@ -2171,6 +2383,26 @@ export const anime21355: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1140032113",
+          "label": "台灣｜Stay Alive｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "re-zero-season-1-directors-cut-ed-2-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1140032308",
+          "label": "台灣｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "re-zero-season-1-directors-cut-ed-2-song-instrumental"
         }
       ],
       "recordings": [

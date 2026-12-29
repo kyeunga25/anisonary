@@ -1923,7 +1923,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "香澄夜空"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2065,6 +2065,13 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480630016",
+          "label": "Apple Music｜台灣｜episode Solo｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "evidence": [
@@ -2263,6 +2270,18 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "7kUcUetEGrU"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480630016"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1480630016"
         }
       ],
       "links": [
@@ -2305,6 +2324,16 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-on-parade-ed-15-song-tv-size"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480630016",
+          "label": "台灣｜episode Solo｜第 1 碟第 2 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "aikatsu-on-parade-ed-15-song-original-series-cd"
         }
       ],
       "recordings": [
@@ -2464,7 +2493,7 @@ export const anime21648: CuratedAnimeSeed = {
           "groupName": "虹野ゆめ"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-28",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2613,6 +2642,13 @@ export const anime21648: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1480633761",
+          "label": "Apple Music｜台灣｜So Beautiful Story｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "evidence": [
@@ -2812,6 +2848,18 @@ export const anime21648: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "Knl4STE8es0"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1480633761"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1480633761"
         }
       ],
       "links": [
@@ -2854,6 +2902,16 @@ export const anime21648: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "aikatsu-on-parade-ed-2-song-tv-size"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1480633761",
+          "label": "台灣｜So Beautiful Story｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "aikatsu-on-parade-ed-2-song-original-series-cd"
         }
       ],
       "recordings": [

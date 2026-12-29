@@ -73652,7 +73652,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "name": "富貴晴美"
           }
         ],
-        "lastVerifiedAt": "2026-12-27",
+        "lastVerifiedAt": "2026-12-29",
         "sourceMode": "explicit",
         "sources": [
           {
@@ -73730,14 +73730,14 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "label": "Apple Music 日本｜Piano Selection Vol.V 第 1 碟第 1 軌",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://music.apple.com/jp/song/1394367316",
             "label": "Apple Music 日本｜Piano Best Collection I 第 1 碟第 1 軌",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://music.apple.com/jp/album/1370310932",
@@ -73751,7 +73751,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "label": "日本哥倫比亞｜Piano Selection Vol.V 標準與高音質配信",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://music.apple.com/jp/album/1394367315",
@@ -73765,14 +73765,14 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "label": "日本哥倫比亞｜Piano Best Collection I 發行與第 1 軌",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://columbia.jp/prod-info/COKM-42010/",
             "label": "日本哥倫比亞｜Vol.V 單曲曲目與片頭編曲",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           }
         ],
         "evidence": [
@@ -73997,7 +73997,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://music.apple.com/jp/song/1370310939"
             ],
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "target": "link",
@@ -74009,7 +74009,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://music.apple.com/jp/song/1394367316"
             ],
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "target": "release",
@@ -74056,7 +74056,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "sourceUrls": [
               "https://columbia.jp/prod-info/COCQ-85420/"
             ],
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "target": "release",
@@ -74072,7 +74072,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               "https://columbia.jp/pianonomori/pianoselection.html",
               "https://columbia.jp/prod-info/COKM-42010/"
             ],
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
           },
           {
             "target": "release",
@@ -74088,7 +74088,29 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               "https://columbia.jp/pianonomori/pianoselection.html",
               "https://columbia.jp/prod-info/COKM-42010/"
             ],
-            "verifiedAt": "2026-12-27"
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-jp-1370310932",
+            "fields": [
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1370310939"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "apple-jp-1394367315",
+            "fields": [
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1394367316"
+            ],
+            "verifiedAt": "2026-12-29"
           }
         ],
         "recordings": [
@@ -74244,7 +74266,8 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               {
                 "title": "TVアニメ「ピアノの森」 Piano Selection V 海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
                 "position": 1,
-                "disc": 1
+                "disc": 1,
+                "recordingId": "piano-no-mori-2-op-1-song-original"
               }
             ]
           },
@@ -74263,7 +74286,8 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               {
                 "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
                 "position": 1,
-                "disc": 1
+                "disc": 1,
+                "recordingId": "piano-no-mori-2-op-1-song-original"
               }
             ]
           },
@@ -74282,7 +74306,8 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               {
                 "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
                 "position": 1,
-                "disc": 1
+                "disc": 1,
+                "recordingId": "piano-no-mori-2-op-1-song-original"
               }
             ],
             "catalogNumber": "COCQ-85420"
@@ -74302,7 +74327,8 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               {
                 "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
                 "position": 1,
-                "disc": 1
+                "disc": 1,
+                "recordingId": "piano-no-mori-2-op-1-song-original"
               }
             ],
             "catalogNumber": "COKM-42010"
@@ -74322,7 +74348,8 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
               {
                 "title": "海ヘ (TVアニメ「ピアノの森」オープニングテーマ)",
                 "position": 1,
-                "disc": 1
+                "disc": 1,
+                "recordingId": "piano-no-mori-2-op-1-song-original"
               }
             ],
             "catalogNumber": "COKM-42011"
@@ -74369,8 +74396,9 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "region": "JP",
             "linkType": "direct_track",
             "availability": "unknown",
-            "verifiedAt": "2026-12-27",
-            "releaseId": "apple-jp-1370310932"
+            "verifiedAt": "2026-12-29",
+            "releaseId": "apple-jp-1370310932",
+            "recordingId": "piano-no-mori-2-op-1-song-original"
           },
           {
             "platform": "Apple Music",
@@ -74379,8 +74407,9 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "region": "JP",
             "linkType": "direct_track",
             "availability": "unknown",
-            "verifiedAt": "2026-12-27",
-            "releaseId": "apple-jp-1394367315"
+            "verifiedAt": "2026-12-29",
+            "releaseId": "apple-jp-1394367315",
+            "recordingId": "piano-no-mori-2-op-1-song-original"
           }
         ],
         "followUp": [
@@ -74391,6 +74420,17 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "note": "第13話蕭邦練習曲作品25-10、第18話莫札特〈Lacrimosa〉與第24話夜曲作品27-2，逐話曲表已列名，指定錄音的演奏署名仍待確認。其餘場景中的演奏者與同曲異奏也逐軌續核。",
             "resumeWhen": "取得分集演奏掛字、授權版節目手冊或唱片方列出角色與相應樂章時補錄。",
             "checkedAt": "2026-11-20"
+          },
+          {
+            "note": "器樂曲沒有已核署名的歌詞，其他劇中演奏、官方影片與剪輯對應仍待查。",
+            "fields": [
+              "lyrics",
+              "official_video",
+              "platform_availability",
+              "recording_format"
+            ],
+            "resumeWhen": "取得權利方分話用曲表、明示版本的正式影音或平台授權資料後再核。",
+            "checkedAt": "2026-12-29"
           }
         ]
       },
@@ -117415,7 +117455,7 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
           "2019-winter"
         ],
         "sourceMode": "explicit",
-        "lastVerifiedAt": "2026-11-20",
+        "lastVerifiedAt": "2026-12-28",
         "sources": [
           {
             "url": "https://bang-dream.com/discographies/634/",
@@ -117500,6 +117540,34 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-11-20"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1799895764",
+            "label": "Apple Music｜香港｜UNSTOPPABLE｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1799895764",
+            "label": "Apple Music｜日本｜UNSTOPPABLE｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1799663028",
+            "label": "Apple Music｜台灣｜UNSTOPPABLE｜第 1 碟第 2 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1799895764",
+            "label": "Apple Music｜台灣｜UNSTOPPABLE｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -117750,6 +117818,54 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-20",
             "targetId": "https://music.apple.com/jp/song/1799663028"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1799895764"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1799895764"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1799895764"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1799895764"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1799663028"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1799663028"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1799895764"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1799895764"
           }
         ],
         "links": [
@@ -117796,6 +117912,46 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-11-20",
             "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal",
             "releaseId": "apple-jp-1799663021"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1799895764",
+            "label": "香港｜UNSTOPPABLE｜第 1 碟第 4 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1799895764",
+            "label": "日本｜UNSTOPPABLE｜第 1 碟第 4 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1799663028",
+            "label": "台灣｜UNSTOPPABLE｜第 1 碟第 2 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1799895764",
+            "label": "台灣｜UNSTOPPABLE｜第 1 碟第 4 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
           }
         ],
         "credits": [
@@ -117984,6 +118140,18 @@ export const curated2019WinterSeeds: CuratedCatalogAnimeSeed[] = [
                 "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
               }
             ]
+          }
+        ],
+        "followUp": [
+          {
+            "fields": [
+              "recording_format",
+              "platform_availability",
+              "official_video"
+            ],
+            "note": "已核對地區曲目。實際播放權限、原播剪輯及影片的適用範圍分開審查。",
+            "resumeWhen": "待平台確認地區播放資格或權利方公開錄音長度、逐話版本及對應影片資料。",
+            "checkedAt": "2026-12-28"
           }
         ]
       },
