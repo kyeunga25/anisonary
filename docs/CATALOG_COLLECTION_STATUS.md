@@ -11,13 +11,13 @@
 | 長期目標 | 逐季核對日本 TV 動畫歌曲。在同一首歌下匯集逐話用途、演唱與創作者、欄位來源、音源版本、官方影片、發行版別和曲序、各地區正版串流及購買入口，優先核對香港。 |
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
-| 後續範圍 | 第 1091 批起接續 2009 年秋季標準電視動畫，補查 2010 年冬季起播的跨年作品及長篇續播，逐季倒序至 2007 年。同步覆核近年名冊、共用錄音及地區曲目。 |
+| 後續範圍 | 第 1094 批起接續 2009 年秋季標準電視動畫，核對長篇跨季、換曲及例外話，繼續逐季倒序至 2007 年。同步覆核近年名冊、共用錄音及地區曲目。 |
 | 下批位置 | 第 1094 批核對《FAIRY TAIL》第一期 175 話跨季用曲及《【推しの子】》第二期末話。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機已驗收到第 1093 批，正式站已驗收到第 1090 批。本機已登記 69 季，基本資料或用途季度待核 1,312 項。整體目標未完成。 |
-| 接續位置 | 已驗收正式基線為 `a21321a6ed6ac173132deb520753ff88f4ccc2df`／[batch1090-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1090-japanese-tv)。 |
-| 發布提交 | [PR #378](https://github.com/kyeunga25/anisonary/pull/378) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52547821570)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52550621471)及正式網站均通過。資料部署版本 `607188d1` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1091–1093 批待集中發布。相對正式基線新增 84 個用途 ID、實質更新 22 個既有用途 ID。 |
+| 執行狀態 | 本機與正式站已驗收到第 1093 批。已登記 69 季，基本資料或用途季度待核 1,312 項。逐季盤點和詳細核對仍在進行。 |
+| 接續位置 | 已驗收正式基線為 `f91f2ddfca5c1818706669b41a599440f1776d5c`／[batch1093-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1093-japanese-tv)。 |
+| 發布提交 | [PR #380](https://github.com/kyeunga25/anisonary/pull/380) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52563443198)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52566191933)及正式網站均通過。資料部署版本 `541b8185` 驗收時接收 100% 流量。 |
+| 本機提交 | 第 1091–1093 批已備份。已驗收的目錄資料與公開主線一致。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24657,3 +24657,10 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - [歌曲目錄](https://anisonary.k-y.cc/songs/)累計 3,378 部作品、14,511 個用途、11,749 個歌曲 ID、23,444 個錄音、20,875 個發行品及 8,054 個影片 ID。本次 Apple Music 曲頁按地區及網址去重新增 323 個，其中香港 143 個。曲頁僅證明目錄收錄。
 - 本機通過 `npm run verify:full`。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52547821570) 與[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52550621471) 的 7,105 份檔案均與本機內容一致。Workers 預覽及正式網站各比對 7,103 個公開檔案，含 3,447 份公開 JSON 和 3,538 個 HTML 入口。另各確認 3 個不存在的網址回傳 404。
 - 兩個環境均通過 244 個歌曲錨點、68 季歌單及無 JavaScript 海報牆、搜尋、手機操作、影片載入同意和離線提示檢查。正式 API 通過 `npm run api:smoke`。驗收涵蓋 [PR #378](https://github.com/kyeunga25/anisonary/pull/378) 的變更，尚未完成 80 季名冊及全部逐話用曲核實。
+
+## 第 1091–1093 批正式驗收
+
+- [本次發布](https://github.com/kyeunga25/anisonary/releases/tag/batch1093-japanese-tv)對照[第 1090 批](https://github.com/kyeunga25/anisonary/releases/tag/batch1090-japanese-tv)，新增 84 個歌曲用途，實質修訂 22 個既有用途，撤回 0 個。共涉及 19 部作品。
+- [歌曲目錄](https://anisonary.k-y.cc/songs/)累計 3,391 部作品、14,595 個用途、11,808 個歌曲 ID、23,672 個錄音、21,042 個發行品及 8,129 個影片 ID。本次 Apple Music 曲頁按地區及網址去重新增 375 個，其中香港 172 個。曲頁僅證明目錄收錄。
+- 本機通過 `npm run verify:full`。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52563443198) 與[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52566191933) 的 7,136 份檔案均與本機內容一致。Workers 預覽及正式網站各比對 7,134 個公開檔案，含 3,461 份公開 JSON 和 3,554 個 HTML 入口。另各確認 3 個不存在的網址回傳 404。
+- 兩個環境均通過 125 個歌曲錨點、69 季歌單及無 JavaScript 海報牆、搜尋、手機操作、影片載入同意和離線提示檢查。正式 API 通過 `npm run api:smoke`。驗收涵蓋 [PR #380](https://github.com/kyeunga25/anisonary/pull/380) 的變更，尚未完成 80 季名冊及全部逐話用曲核實。
