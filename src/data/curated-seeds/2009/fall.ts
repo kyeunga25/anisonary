@@ -1,3 +1,15 @@
+import { anime6112 } from "@/data/curated-seeds/2009/shin-koihime-musou";
+import { anime7103 } from "@/data/curated-seeds/2009/miracle-train-oedo-sen-e-youkoso";
+import { anime7152 } from "@/data/curated-seeds/2009/anyamaru-tantei-kiruminzoo";
+import { anime6165 } from "@/data/curated-seeds/2009/white-album-second-season";
+import { anime6023 } from "@/data/curated-seeds/2009/nogizaka-haruka-no-himitsu-purezza";
+import { anime6758 } from "@/data/curated-seeds/2009/tatakau-shisho-the-book-of-bantorra";
+import { anime6676 } from "@/data/curated-seeds/2009/asura-cryin-2";
+import { anime6980 } from "@/data/curated-seeds/2009/kaidan-restaurant";
+import { anime6586 } from "@/data/curated-seeds/2009/yumeiro-patissiere";
+import { anime6774 } from "@/data/curated-seeds/2009/kuuchuu-buranko";
+import { anime6203 } from "@/data/curated-seeds/2009/sasameki-koto";
+import { anime6702 } from "@/data/curated-seeds/2009/fairy-tail";
 import { anime6682 } from "@/data/curated-seeds/2009/11eyes";
 import { anime6811 } from "@/data/curated-seeds/2009/inuyasha-kanketsu-hen";
 import { anime5940 } from "@/data/curated-seeds/2009/seiken-no-blacksmith";
@@ -25,4 +37,16 @@ export const curated2009FallSeeds: readonly CuratedAnimeSeed[] = [
   anime5940,
   anime6811,
   anime6682,
+  anime6702,
+  anime6203,
+  anime6774,
+  anime6586,
+  anime6980,
+  anime6676,
+  anime6758,
+  anime6023,
+  anime6165,
+  anime7152,
+  anime7103,
+  anime6112,
 ];

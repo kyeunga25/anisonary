@@ -1444,6 +1444,16 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           ],
           "catalogNumber": "MJSA-01266/01267"
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "〈asphyxia〉尚缺錄音版本標示。",
+          "resumeWhen": "待發行方明列此錄音的全長版、電視剪輯或其他版本。",
+          "checkedAt": "2026-12-30"
+        }
       ]
     },
     {
@@ -2373,6 +2383,16 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           ],
           "catalogNumber": "MJSA-01266/01267"
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "〈HALF〉尚缺錄音版本標示。",
+          "resumeWhen": "待發行方明列此錄音的全長版、電視剪輯或其他版本。",
+          "checkedAt": "2026-12-30"
+        }
       ]
     },
     {
@@ -2565,6 +2585,14 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "note": "已確認原聲帶兩碟CD及作曲者官方AMV，仍未取得香港同版音源串流或劇中使用剪輯的對應資料。",
           "resumeWhen": "正式唱片平台公布確切曲目或可比對日本原始正片時續查。",
           "checkedAt": "2026-12-03"
+        },
+        {
+          "fields": [
+            "platform_links"
+          ],
+          "note": "〈Remembering〉尚缺正版曲目入口。",
+          "resumeWhen": "以曲名、演唱及唱片曲序核對香港與日本的正版曲目頁。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -2597,7 +2625,7 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "name": "TK"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2605,14 +2633,14 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "label": "Marvelous｜2014原曲與TV edit CD",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-03"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://www.marv.jp/special/tokyoghoul/music_compilation.html",
           "label": "Marvelous｜石田スイ監修2019主題曲合輯",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4863/subtitle",
@@ -2725,6 +2753,20 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/lingtositesigure/info/441121",
+          "label": "Sony Music｜2014 年單曲第 1 軌，期間盤第 4 軌另收 TV edit",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/AICL-3680",
+          "label": "Sony Music｜初回 AICL-3680～3681 曲目及發行日",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -3109,6 +3151,54 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
             "https://music.apple.com/jp/song/1535544497"
           ],
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://marv.jp/special/tokyoghoul/first/music_1st.html",
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/441121"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "aicl-2704"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://marv.jp/special/tokyoghoul/first/music_1st.html",
+            "https://www.sonymusic.co.jp/artist/lingtositesigure/info/441121"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "aicl-2707"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.marv.jp/special/tokyoghoul/music_compilation.html",
+            "https://www.sonymusic.co.jp/artist/Compilation/discography/buy/AICL-3680"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "aicl-3680-3681"
         }
       ],
       "links": [
@@ -3374,10 +3464,16 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "edition": "日本期間限定CD，收錄TV edit",
           "tracks": [
             {
+              "title": "unravel",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "tokyo-ghoul-op-1-song-studio"
+            },
+            {
               "title": "unravel (TV edit)",
-              "recordingId": "tokyo-ghoul-op-1-song-tv",
+              "disc": 1,
               "position": 4,
-              "disc": 1
+              "recordingId": "tokyo-ghoul-op-1-song-tv"
             }
           ],
           "catalogNumber": "AICL-2707"
@@ -3460,6 +3556,12 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "edition": "初回生產限定 2CD",
           "tracks": [
             {
+              "title": "unravel",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "tokyo-ghoul-op-1-song-studio"
+            },
+            {
               "title": "unravel (acoustic version)",
               "disc": 1,
               "position": 9,
@@ -3491,6 +3593,27 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
             "value": "2015-05-20",
             "precision": "day"
           }
+        },
+        {
+          "id": "aicl-2704",
+          "title": "unravel",
+          "type": "single",
+          "artistDisplayName": "TK from 凛として時雨",
+          "region": "JP",
+          "edition": "初回生産限定盤 CD＋DVD",
+          "catalogNumber": "AICL-2704",
+          "date": {
+            "value": "2014-07-23",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "unravel",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "tokyo-ghoul-op-1-song-studio"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -3501,6 +3624,15 @@ export const tokyoGhoulRe: CuratedAnimeSeed = {
           "note": "第6話使用本曲已有逐話來源；2014原版、TV剪輯與《√A》聲學版各有發行依據，第6話使用的具體版本仍待比對。",
           "resumeWhen": "取得日本原TV第6話正片的掛字與可辨音軌，並和已知官方錄音比對。",
           "checkedAt": "2026-12-03"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈unravel〉尚缺官方影片及地區播放條件。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。待平台提供可核對的地區播放或購買條件。",
+          "checkedAt": "2026-12-30"
         }
       ]
     }

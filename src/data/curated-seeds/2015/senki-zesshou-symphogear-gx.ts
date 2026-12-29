@@ -1000,6 +1000,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈Rebirth-day〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -1314,6 +1322,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "recordings"
+          ],
+          "note": "〈Glorious Break〉尚缺錄音資料。",
+          "resumeWhen": "待唱片方公開收錄版本、演唱名義及曲序。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -2176,6 +2192,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈BAYONET CHARGE〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -2232,7 +2256,7 @@ export const anime20560: CuratedAnimeSeed = {
           "name": "菊田大介"
         }
       ],
-      "lastVerifiedAt": "2026-12-20",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2304,6 +2328,13 @@ export const anime20560: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-20"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1645274388",
+          "label": "Apple Music｜台灣｜Rainbow Wings｜第 2 碟第 7 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -2463,6 +2494,18 @@ export const anime20560: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-20",
           "targetId": "kiba-92045"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1645274388"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "https://music.apple.com/tw/song/1645274388"
         }
       ],
       "links": [
@@ -2484,6 +2527,16 @@ export const anime20560: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-20",
+          "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1645274388",
+          "label": "台灣｜Rainbow Wings｜第 2 碟第 7 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-30",
           "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original"
         }
       ],
@@ -2599,6 +2652,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈虹色のフリューゲル〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -3768,6 +3829,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈限界突破 G-beat〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -4190,6 +4259,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈リトルミラクル −Grip it tight−〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -4837,6 +4914,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈Beyond the BLADE〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -5484,6 +5569,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈TRUST HEART〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -5906,6 +5999,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈オーバーキルサイズ・ヘル〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -6328,6 +6429,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈ジェノサイドソウ・ヘヴン〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -6966,6 +7075,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈銀腕・アガートラーム〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -7388,6 +7505,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈殲琴・ダウルダブラ〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -7989,6 +8114,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈RADIANT FORCE〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -8594,6 +8727,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈Just Loving X-Edge〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -8976,6 +9117,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈BAYONET CHARGE〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -9354,6 +9503,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈「ありがとう」を唄いながら〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -10183,6 +10340,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈始まりの歌（バベル）〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -10796,6 +10961,15 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "recordings",
+            "official_video"
+          ],
+          "note": "〈Glorious Break〉尚缺錄音資料及官方影片。",
+          "resumeWhen": "待唱片方公開收錄版本、演唱名義及曲序。待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -11238,6 +11412,14 @@ export const anime20560: CuratedAnimeSeed = {
             "platform_availability"
           ],
           "checkedAt": "2026-12-20"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈Exterminate〉尚缺官方影片。",
+          "resumeWhen": "待權利方公布可核對的同曲影片與演出名義。",
+          "checkedAt": "2026-12-30"
         }
       ]
     }

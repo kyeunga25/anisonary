@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1094 批起接續 2009 年秋季標準電視動畫，核對長篇跨季、換曲及例外話，繼續逐季倒序至 2007 年。同步覆核近年名冊、共用錄音及地區曲目。 |
-| 下批位置 | 第 1094 批核對《FAIRY TAIL》第一期 175 話跨季用曲及《【推しの子】》第二期末話。 |
+| 下批位置 | 第 1097 批續查 2009 年秋季《夏のあらし！～春夏冬中～》《青い文学シリーズ》《ご姉弟物語》及同季長篇，核對跨作翻唱和共用歌曲。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1093 批。已登記 69 季，基本資料或用途季度待核 1,312 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1096 批，正式站已驗收到第 1093 批。本機已登記 69 季，基本資料或用途季度待核 1,327 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `f91f2ddfca5c1818706669b41a599440f1776d5c`／[batch1093-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1093-japanese-tv)。 |
 | 發布提交 | [PR #380](https://github.com/kyeunga25/anisonary/pull/380) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52563443198)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52566191933)及正式網站均通過。資料部署版本 `541b8185` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1091–1093 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1094–1096 批待集中發布。相對正式基線新增 93 個用途 ID、實質更新 17 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24629,6 +24629,53 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 11 個既有用途，保留原 ID。
 - 新增 4 部作品、18 個用途、15 個歌曲 ID、64 個錄音 ID、53 個發行品 ID、13 個影片 ID 及 152 個外連。Apple Music 香港、日本、台灣目錄分別新增 69、77、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,555 頁建置、公開 JSON、既有 ID、曲序、搜尋、31 個錨點及 5 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1094 批｜補核《FAIRY TAIL》第一期 14 季用曲及《【推しの子】》第二期最終話
+
+- 《FAIRY TAIL》第一期依 [A-1 Pictures](https://a1p.jp/works/fairytail/)、[電視東京末話節目表](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201303/20728_201303301030.html)及[分話索引](https://cal.syoboi.jp/tid/1755)列第 1–175 話、14 季的片頭及片尾。繁中名稱「魔導少年」依[台視](https://www.ttv.com.tw/drama15/fairytail/plot.asp?epi=1)。第 125–137 話片尾依[製作人資料](https://starvingtrancer.com/archives/discography_list/discography_list)區分〈Glitter〉的 Starving Trancer Remix 和原版。第 12、41、129、175 話列出可定位的插曲，兩個用途仍待原播掛字或演出明細。第 153 話未確認曲名，未另建用途。
+- 《【推しの子】》第二期依[最終話播出公告](https://ichigoproduction.com/Season2/news/index01070000.html)、[逐話曲目](https://www.mau2.com/anime/osinoko-2/ep/24)及同期觀播記述確認第 24 話沿用〈ファタール〉和〈Burning〉，兩用途補列 2024 秋。核實詞曲編，未據此推定原播剪輯。
+- `curated-6702`（`op-1、op-2、op-3、op-4、op-5、op-6、op-7、op-8、op-9、op-10、op-11、op-12、op-13、op-14、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、ed-12、ed-13、ed-14、in-1、in-2、in-3、in-4`）[FAIRY TAIL](https://a1p.jp/works/fairytail/)。原播用途據分話與發行資料整理。尚待版別掛字或音軌明細核實實際母帶、未指明插曲、發行或香港及其他地區正版曲目。
+- `curated-166531`（`op-1、ed-1`）[【推しの子】第2期](https://ichigoproduction.com/Season2/)。第 24 話於 2024 年 10 月 6 日播出。片頭〈ファタール〉及片尾〈Burning〉補列秋季，後者補塩塚モエカ詞曲及羊文学編曲。原播剪輯仍待核實。
+- 更新 2 個既有用途，保留原 ID。
+- 新增 1 部作品、32 個用途、32 個歌曲 ID、61 個錄音 ID、88 個發行品 ID、33 個影片 ID 及 79 個外連。Apple Music 香港、日本、台灣目錄分別新增 39、39、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,556 頁建置、公開 JSON、既有 ID、曲序、搜尋、35 個錨點及 16 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1095 批｜補收 2009 年秋季七作、跨季片位及《NINJA KAMUI》插曲
+
+- 《ささめきこと》保留第 11 話泳池及第 13 話祭典用曲與常規片頭的差別，末話片位分類仍待原播掛字。《空中ブランコ》補三首劇中用曲，〈Shangri-La〉區分原版與 Y.Sunahara 2009 Remodel。《夢色パティシエール》第一期第 50 話及《怪談レストラン》第 16–23 話不沿用原片尾歌。
+- 《アスラクライン2》第 23 話改用片頭曲作插曲，末話另用〈Spiral〉。《戦う司書》核對[第 27 話播出季](https://animeanime.jp/article/2010/03/31/6256.html)，[實體原聲帶](https://www.neowing.co.jp/product/LHCA-9007)和[數位版](https://music.apple.com/jp/album/361379890)分列兩碟及 47 軌連續曲序。《乃木坂春香の秘密 ぴゅあれっつぁ♪》補主題歌及劇中歌，部分話次與場景須再以原播核對。
+- 《NINJA KAMUI》核對[逐話表](https://www.mau2.com/anime/ninjakamui)、[首播期間插曲報導](https://www.gamepressure.com/newsroom/ninja-kamuis-opening-and-ending-heres-the-soundtrack-of-the-new-a/zc6967)與[末話同期記述](https://anitubu.com/archives/post-84339.html)。第 10、13 話片尾演唱仍待證，〈Chain Reaction〉和原聲帶〈Chaine Reaction〉保留不同寫法。另核〈unravel〉及《戦姫絶唱シンフォギア》系列共用錄音、版本曲位與地區曲目。
+- 《NINJA KAMUI》首兩話的劇中用曲依美國播出期間記述及逐話索引，與日本電視原播剪輯分開。三筆插曲保留片位補核。另為 26 個既有用途補列錄音、影片或平台的續查條件，未計入實質修訂。
+- `curated-6203`（`op-1、ed-1、in-1、in-2、in-3`）[ささめきこと](https://www.tv-tokyo.co.jp/anime/main/favorite_after.html)。原播音軌與剪輯、各地區精確曲目及播放權限待核。
+- `curated-6774`（`op-1、ed-1、in-1、in-2、in-3`）[空中ブランコ](https://www.fujitv.co.jp/b_hp/kuchu-buranko/)。實際使用音樂剪輯、地區曲目及播放權限待核。
+- `curated-6586`（`op-1、ed-1`）[夢色パティシエール](https://pierrot.jp/archive/2005/tv00_29.html)。第一期原播剪輯及地區曲目尚待核對。
+- `curated-6980`（`ed-1`）[怪談レストラン](https://www.toei-anim.co.jp/tv/kaidan_restaurant/index.html)。電視原播片尾剪輯、收錄母帶及正版地區播放待核。
+- `curated-6676`（`op-1、ed-1、ed-2、in-1、in-2`）[アスラクライン2](https://king-cr.jp/special/asura/story.html)。末段劇中用曲的電視實際剪輯、各錄音的區域曲目和額外原播證據仍逐項核對。
+- `curated-6758`（`op-1、op-2、ed-1、ed-2`）[戦う司書 The Book of Bantorra](https://www.bs11.jp/anime/-the-book-of-bantorra/)。待日本正片其他已證分話的插曲及權利方區域頁。無獨立用曲定位的配樂未列入。
+- `curated-6023`（`op-1、ed-1、in-1、in-2、in-3、in-4、in-5`）[乃木坂春香の秘密 ぴゅあれっつぁ♪](https://nbcuni.co.jp/anime/nogizaka-haruka/goods/cd/index.html)。第 2 期逐話其他插曲及實際錄音剪輯尚待權利方分話表。前作與 2012 年 OVA 各自獨立。
+- `curated-100240`（`op-1、ed-1、in-1、in-2`）[東京喰種トーキョーグール:re](https://www.marv.jp/special/tokyoghoul/)。第 6 話插曲〈unravel〉補初回及期間盤和合輯第 1 軌，保留 TV edit 與 acoustic version。
+- `curated-20605`（`op-1`）[東京喰種トーキョーグール](https://marv.jp/special/tokyoghoul/first/onair_1st.html)。〈unravel〉補台灣 Apple Music 的單曲原版曲目。
+- `curated-151639`（`op-1、ed-1、ed-2、ed-3、ed-4、in-1、in-2、in-3`）[Ninja Kamui](https://www.adultswim.com/videos/ninja-kamui)。〈VENGEANCE〉另列日本電視第 13 話插曲。補首兩話插曲、原聲帶分碟曲位及地區曲目。第 10、13 話片尾的播出版及個別署名待核。
+- `curated-15793`（`ed-5、in-1、in-17`）[戦姫絶唱シンフォギアＧ](https://www.symphogear-g.com/staff_cast.php)。補〈絶刀・天羽々斬〉單曲伴奏、套裝和分輯曲序，另核〈虹色のフリューゲル〉台灣曲目。
+- `curated-11751`（`ed-2、ed-3、ed-4、in-4、in-13`）[戦姫絶唱シンフォギア](https://www.symphogear.com/)。〈絶刀・天羽々斬〉補三地角色歌專輯第 5 軌與原唱錄音的關聯。
+- `curated-20560`（`op-2、ed-1、ed-3、ed-4、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-15、in-17、in-18`）[戦姫絶唱シンフォギアＧＸ](https://www.symphogear-gx.com/staff_cast.php)。〈虹色のフリューゲル〉補系列原唱的台灣曲目，與其他演出分開。
+- 更新 11 個既有用途，保留原 ID。
+- 新增 7 部作品、32 個用途、28 個歌曲 ID、73 個錄音 ID、52 個發行品 ID、15 個影片 ID 及 147 個外連。Apple Music 香港、日本、台灣目錄分別新增 45、87、2 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,563 頁建置、公開 JSON、既有 ID、曲序、搜尋、112 個錨點及 12 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1096 批｜補收《WHITE ALBUM》後半等四作及《神無き世界のカミサマ活動》末話用曲
+
+- 《WHITE ALBUM》後半以連續話數標記第 14–26 話，最後一話以〈夢幻〉收尾。依 [KING RECORDS 原聲帶](https://www.kingrecords.co.jp/cs/g/gKICA-2505/)分開〈POWDER SNOW〉舞台、合唱與獨唱錄音。同名遊戲或後續動畫的不同錄音不合併。前半 13 話留待冬季名冊核對。
+- 《あにゃまる探偵キルミンずぅ》依[日韓合製訪談](https://zdnet.co.kr/view/?no=20100416114301)與電視節目表分開日間及深夜重播版。〈ラッキー探偵〉有 OA 版，實際話數和季度未定。《ミラクル☆トレイン》東京和大阪末話播期分列。《真・恋姫†無双》按[角色單曲](https://www.marv.jp/special/shinkoihime/goods/index01.html)區別三人合唱與無伴奏演出。
+- 《神無き世界のカミサマ活動》依[最終話公告](https://kamikatsu-anime.jp/newsinfo/news230629/)、[第 12 話曲目](https://www.mau2.com/anime/kaminakisekainokamisamakatudou/ep/12)及[原聲帶](https://catalog.bandainamcomusiclive.co.jp/release/70824/)核對春夏兩季、兩首 TV Size、香港及日本目錄。第 8 話片位與先行版剪輯仍待核實。
+- `curated-6165`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5`）[WHITE ALBUM 後期](https://aquaplus.jp/animation/)。部分分話唱段和原播剪輯尚待片方用曲表、播出掛字或錄音明細。另核香港優先的正版曲目及實際地區權限。
+- `curated-7152`（`op-1、ed-1、ed-2、ed-3、in-1`）[あにゃまる探偵 キルミンずぅ](https://www.tv-tokyo.co.jp/contents/kirumin/)。日間及深夜剪輯、原聲母帶和分話劇中歌曲仍按來源區分後核對。韓國版另行使用歌曲。
+- `curated-7103`（`op-1、ed-1`）[ミラクル☆トレイン～大江戸線へようこそ～](https://www.miracle-train.tv/staff/)。日本 TV 的逐話片位和官方歌曲影片仍待補核。中央線企劃、舞台及廣播 CD 另屬其他用途。
+- `curated-6112`（`op-1、op-2、ed-1、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8`）[真・恋姫†無双](https://www.marv.jp/titles/av/3350/)。待原播版掛字或分話 cue sheet 核對第 12 話特殊片頭、劇中剪輯、合唱署名和正式錄音。只收 2009 年日本 TV 正篇，另期、OVA、廣播及遊戲用曲按各自用途。
+- `curated-148048`（`op-1、ed-1、in-1、in-2、ed-2、in-3、in-4`）[神無き世界のカミサマ活動](https://kamikatsu-anime.jp/)。補核第 12 話播出時間，四項用途補登夏季。第 1 話特別片尾及兩組插曲分用途沿用原歌曲 ID。原聲帶第 42–44 軌與兩張單曲的曲序分列。
+- 更新 4 個既有用途，保留原 ID。
+- 新增 4 部作品、29 個用途、19 個歌曲 ID、68 個錄音 ID、27 個發行品 ID、15 個影片 ID 及 94 個外連。Apple Music 香港、日本、台灣目錄分別新增 28、57、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,567 頁建置、公開 JSON、既有 ID、曲序、搜尋、33 個錨點及 6 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

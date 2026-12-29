@@ -2201,7 +2201,7 @@ export const anime15793: CuratedAnimeSeed = {
           "name": "菊田大介"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2294,6 +2294,13 @@ export const anime15793: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1645274388",
+          "label": "Apple Music｜台灣｜Rainbow Wings｜第 2 碟第 7 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -2449,6 +2456,18 @@ export const anime15793: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "senki-zesshou-symphogear-g-ed-5"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1645274388"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "https://music.apple.com/tw/song/1645274388"
         }
       ],
       "links": [
@@ -2470,6 +2489,16 @@ export const anime15793: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-20",
+          "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1645274388",
+          "label": "台灣｜Rainbow Wings｜第 2 碟第 7 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-30",
           "recordingId": "senki-zesshou-symphogear-axz-ed-5-song-series-original"
         }
       ],
@@ -2814,6 +2843,14 @@ export const anime15793: CuratedAnimeSeed = {
             "recordings"
           ],
           "checkedAt": "2026-12-22"
+        },
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "〈Apple〉尚缺錄音版本標示。",
+          "resumeWhen": "待發行方明列此錄音的全長版、電視剪輯或其他版本。",
+          "checkedAt": "2026-12-30"
         }
       ]
     },
@@ -7116,7 +7153,7 @@ export const anime15793: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7131,7 +7168,7 @@ export const anime15793: CuratedAnimeSeed = {
           "label": "KING RECORDS｜風鳴翼單曲及伴奏",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-22"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://cal.syoboi.jp/tid/3013",
@@ -7153,6 +7190,48 @@ export const anime15793: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "zh-Hant",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://portal.symphogear.com/products/chsong_albums.php",
+          "label": "系列官網｜各期角色歌專輯內容與套裝相同",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://portal.symphogear.com/news_220121_completeBOX.php?s=09",
+          "label": "系列官網｜角色歌全套第 1 碟第 5 軌",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.kingrecords.co.jp/cs/g/gKICA-2595/",
+          "label": "KING RECORDS｜第一期角色歌專輯第 5 軌",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/504749249",
+          "label": "Apple Music｜日本｜絶刀・天羽々斬｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1645272642",
+          "label": "Apple Music｜台灣｜Ame no Habakiri, the Fatal Blade｜第 1 碟第 5 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/504749251",
+          "label": "Apple Music｜日本｜絶刀・天羽々斬 off vocal｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -7260,6 +7339,74 @@ export const anime15793: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "kicm-3244"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://portal.symphogear.com/news_220121_completeBOX.php?s=09",
+            "https://portal.symphogear.com/products/chsong_albums.php"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "kica-92595-603"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.kingrecords.co.jp/cs/g/gKICA-2595/",
+            "https://portal.symphogear.com/products/chsong_albums.php"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "kica-2595"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/504749249"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "https://music.apple.com/jp/song/504749249"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1645272642"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "https://music.apple.com/tw/song/1645272642"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/504749251"
+          ],
+          "verifiedAt": "2026-12-30",
+          "targetId": "https://music.apple.com/jp/song/504749251"
         }
       ],
       "links": [
@@ -7282,6 +7429,36 @@ export const anime15793: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
           "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/504749249",
+          "label": "日本｜絶刀・天羽々斬｜第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-30",
+          "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1645272642",
+          "label": "台灣｜Ame no Habakiri, the Fatal Blade｜第 1 碟第 5 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-30",
+          "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/504749251",
+          "label": "日本｜絶刀・天羽々斬 off vocal｜第 1 碟第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-30",
+          "recordingId": "senki-zesshou-symphogear-g-in-17-song-off"
         }
       ],
       "recordings": [
@@ -7323,6 +7500,48 @@ export const anime15793: CuratedAnimeSeed = {
               "disc": 1,
               "position": 3,
               "recordingId": "senki-zesshou-symphogear-g-in-17-song-off"
+            }
+          ]
+        },
+        {
+          "id": "kica-92595-603",
+          "title": "戦姫絶唱シンフォギア キャラクターソングコンプリートBOX",
+          "type": "compilation",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "9CD BOX",
+          "catalogNumber": "KICA-92595-603",
+          "date": {
+            "value": "2022-03-23",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "絶刀・天羽々斬",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
+            }
+          ]
+        },
+        {
+          "id": "kica-2595",
+          "title": "戦姫絶唱シンフォギア キャラクターソングアルバム",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "edition": "日本 CD",
+          "catalogNumber": "KICA-2595",
+          "date": {
+            "value": "2022-11-16",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "絶刀・天羽々斬",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "senki-zesshou-symphogear-g-in-17-song-single"
             }
           ]
         }
