@@ -311,7 +311,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleZhHant: "秋季動畫",
     titleJa: "2024年秋アニメ",
     seeds: [...curated2024FallSeeds, ...curated2022FallSeeds.filter((seed) => curatedAnimeKey(seed) === 148970)],
-    animeIds: [2406, 1960, ...curated2024FallAnimeIds, 160181, 158871, 21, 235, 148970]
+    animeIds: [2406, 1960, ...curated2024FallAnimeIds, 160181, 158871, 21, 235, 148970, 158898]
   },
   {
     id: "2024-summer",
@@ -857,7 +857,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2011年冬アニメ",
     coverageNote: "已收錄部分日本電視動畫及其分話用曲，首播、續播與跨季資料仍在核對。",
     seeds: curated2011WinterSeeds,
-    animeIds: [...curated2010SpringSeeds.filter((seed) => seed.seasonIds.includes("2011-winter")).map(curatedAnimeKey), ...curated2010SummerSeeds.filter((seed) => seed.seasonIds.includes("2011-winter")).map(curatedAnimeKey), ...curated2010FallSeeds.filter((seed) => seed.seasonIds.includes("2011-winter")).map(curatedAnimeKey), ...curated2011WinterSeeds.map(curatedAnimeKey)]
+    animeIds: [...curated2010WinterSeeds.filter((seed) => seed.seasonIds.includes("2011-winter")).map(curatedAnimeKey), ...curated2010SpringSeeds.filter((seed) => seed.seasonIds.includes("2011-winter")).map(curatedAnimeKey), ...curated2010SummerSeeds.filter((seed) => seed.seasonIds.includes("2011-winter")).map(curatedAnimeKey), ...curated2010FallSeeds.filter((seed) => seed.seasonIds.includes("2011-winter")).map(curatedAnimeKey), ...curated2011WinterSeeds.map(curatedAnimeKey)]
   },
   {
     id: "2010-fall",

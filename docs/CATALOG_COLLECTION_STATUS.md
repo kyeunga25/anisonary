@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1088 批起續核 2010 年冬季標準電視動畫、同期特別篇與長篇續播，逐季倒序至 2007 年。同步補查 2026–2020 年名冊、跨季用曲及共用錄音。 |
-| 下批位置 | 第 1088 批核對 2010 冬季《ハートキャッチプリキュア！》《ソ・ラ・ノ・ヲ・ト》《ひだまりスケッチ×☆☆☆》及特別篇，並補查跨年與最終話用曲。 |
+| 下批位置 | 第 1091 批補查 2010 冬季長篇《爆丸 バトルブローラーズ ニューヴェストロイア》，接續 2009 秋季《君に届け》《テガミバチ》《とある科学の超電磁砲》等作品。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1087 批。已登記 68 季，基本資料或用途季度待核 1,313 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1090 批，正式站已驗收到第 1087 批。本機已登記 68 季，基本資料或用途季度待核 1,305 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `aa9bb12386dab8234bc7c09c42682ba14bef2202`／[batch1087-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1087-japanese-tv)。 |
 | 發布提交 | [PR #376](https://github.com/kyeunga25/anisonary/pull/376) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52533298098)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52535743647)及正式網站均通過。資料部署版本 `98af1e0c` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1085–1087 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1088–1090 批待集中發布。相對正式基線新增 77 個用途 ID、實質更新 24 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24527,6 +24527,59 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 16 個既有用途，保留原 ID。
 - 新增 3 部作品、25 個用途、24 個歌曲 ID、55 個錄音 ID、79 個發行品 ID、14 個影片 ID 及 73 個外連。Apple Music 香港、日本、台灣目錄分別新增 26、41、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、10 項 E2E、3,526 頁建置、公開 JSON、既有 ID、曲序、搜尋、83 個錨點及 15 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1088 批｜核對四部冬季與特別篇及跨年原播場景和最終話用曲
+
+- 《ハートキャッチプリキュア！》[第 41 話人形劇](https://lineup.toei-anim.co.jp/ja/tv/hc_precure/episode/41/)將片頭和後期片尾另作劇中用曲。[第 49 話](https://lineup.toei-anim.co.jp/ja/tv/hc_precure/episode/49/)旁白下的吉他版另列，參照[音樂選輯解說](https://animestyle.jp/2021/10/26/20808/)。實際樂手及原播母帶待核。
+- 《ソ・ラ・ノ・ヲ・ト》分開東京電視台 12 話和其後另行播出的影碟番外。〈Amazing Grace〉按出現場景及器樂演出區分。第 7.5、13 話實際用曲仍待核實。
+- 《ひだまりスケッチ×☆☆☆》分列 [TBS 正篇](https://www.tbs.co.jp/anime/hidamari/3rd/story/story.html)和 [BS-TBS 秋季特別篇](https://mantan-web.jp/article/20100910dog00m200022000c.html)，另記前編片頭使用第二段，與 2011 年《×SP》分開。
+- 依[富士電視台](https://www.fujitv.co.jp/b_hp/nigewaka_run2/)補登《逃げ上手の若君》第二期末話跨季使用。《夜桜さんちの大作戦》補齊首話片尾及[第 22 話兩首插曲](https://mission-yozakura-family.com/news/list00010005.html)，分清[末話](https://mission-yozakura-family.com/news/index01910000.html)劇中使用和另行發行的特別版。
+- 《キミとアイドルプリキュア♪》五個插曲用途補登跨年播出季度，核對[雙碟曲目](https://www.marv.jp/titles/mc/11005/)和地區曲頁。〈Plastic Love〉按第 6 話更新季度與同曲關係，演唱名義待權利方逐話資料佐證。
+- `curated-7645`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8`）[ハートキャッチプリキュア！](https://www.toei-anim.co.jp/tv/hc_precure/)。第 49 話旁白下的吉他編曲與演奏名義、個別插曲混音、電視用段和各區播放權限待核。劇場剪輯與 2021 年重新母帶的版本分開記錄。
+- `curated-6802`（`op-1、ed-1、in-1、in-2、in-3、in-4、in-5、in-6`）[ソ・ラ・ノ・ヲ・ト](https://www.sorawoto.com/cast/index.html)。東京電視台原播 12 話。第 7.5、13 話起初為影碟番外。AT-X 的節目索引分別列於 2019 年 2 月 28 日、4 月 11 日。第 7.5 話亦列於 2020 年 3 月官方節目表。番外用曲、實際樂手及各集剪輯與原聲帶的關係仍待核。
+- `curated-7062`（`op-1、ed-1`）[ひだまりスケッチ×☆☆☆](https://www.tbs.co.jp/anime/hidamari/3rd/)。早期原播的片頭片尾畫面已有換版記錄，實際音軌與商業母帶對照、已證實插曲及各地合法播放權仍待核。
+- `curated-9563`（`op-1、ed-1`）[ひだまりスケッチ×☆☆☆ 特別編](https://www.aniplex.co.jp/lineup/hidamarisketchhoshimittsu/products/detail/?id=1914)。前編片頭另剪第二段歌詞。後編原播片頭片尾剪輯、獨立版本發行與各地合法播放權仍待核。2011 年《×SP》由另一條目處理。
+- `curated-182616`（`op-1、ed-1`）[逃げ上手の若君 第二期](https://nigewaka.run/)。第 24 話於 10 月 2 日原播，兩首歌均補秋季用途。區分數位先行、實體版及後續數位版，實際剪輯仍待核。
+- `curated-199588`（`ed-2`）[オタクに優しいギャルはいない!?](https://otagal.jp/)。第 6 話片尾列伊地知琴子（CV：芹澤優）的角色翻唱。保留原用途及英文名義，正式逐曲掛字和此版單獨發行待核。
+- `curated-158898`（`op-1、op-2、ed-1、ed-2、ed-3、in-1、in-2、in-3`）[夜桜さんちの大作戦](https://mission-yozakura-family.com/)。第 1、27 話另列同歌片尾與插曲，第 22 話列四怨及辛三的兩首角色歌。秋季補第 27 話。最終話特別版與原播剪輯關係待核。
+- `curated-185073`（`in-2、in-3、in-7、in-9、in-10`）[キミとアイドルプリキュア♪](https://www.toei-anim.co.jp/tv/you-and-idol_precure/)。五個插曲用途補 2026 年冬季。按第 46、48、49 話演出分列。實體精選、舞台短版和伴奏分開核對，播放及母帶關係待查。
+- 更新 12 個既有用途，保留原 ID。
+- 新增 4 部作品、27 個用途、16 個歌曲 ID、79 個錄音 ID、54 個發行品 ID、13 個影片 ID 及 231 個外連。Apple Music 香港、日本、台灣目錄分別新增 93、107、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、10 項 E2E、3,530 頁建置、公開 JSON、既有 ID、曲序、搜尋、52 個錨點及 16 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1089 批｜核對幼稚園輪替片尾、吸血鬼同盟換曲及鋼琴協奏曲場景
+
+- 《はなまる幼稚園》按[東京電視台分話表](https://www.tv-tokyo.co.jp/contents/hanamaru/episodes/)分列十二首片尾，另記第 9 話體操和[第 12 話插曲〈優しい陽だまり〉](https://www.tv-tokyo.co.jp/contents/anime/topics110420back/mobile_news.html)。雙碟第 2 碟第 23、35、36 軌對應連續曲序第 38、50、51 軌。
+- 《[吸血鬼同盟](https://gnn.gamer.com.tw/detail.php?sn=48526)》第 7、12 話以〈フレンズ〉作片尾，4 月 1 日末話另以〈爪痕〉作片頭。依 [FlyingDog](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A023012/VTCL-35081.html)區分中野愛子的翻唱、原唱與伴奏。第 4、5 話片尾及總集篇另待核對。
+- 《のだめカンタービレ フィナーレ》對照富士電視台的[拉威爾](https://www.fujitv.co.jp/b_hp/nodame3-anime/backnumber/510000001-6.html)及[蕭邦](https://www.fujitv.co.jp/b_hp/nodame3-anime/backnumber/510000001-10.html)劇情簡介與逐話觀播記錄。第 6 話談及曲目及第 10 話回顧演出，均未單憑簡介加算用曲。兩首協奏曲只列已核實的作曲者，實際演奏人員及原播錄音待核。
+- 《カードファイト!! ヴァンガード》和《ハヤテのごとく！ CAN’T TAKE MY EYES OFF YOU》五個用途按 [JAM Project 精選輯](https://jamjamsite.com/contents/55545)和[《福音》](https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=19174&CNo=4)曲序，將十個既有香港及日本曲頁對應至各自的錄音。只確認地區目錄收錄。
+- `curated-6574`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、ed-12、in-1、in-2`）[はなまる幼稚園](https://www.tv-tokyo.co.jp/contents/hanamaru/episodes/)。待核第 10 話卡拉 OK 場面的確切曲名、其他劇中用曲的逐話與錄音版本，以及地區正版入口的播放權限。
+- `curated-5690`（`op-1、ed-1、in-1、in-2`）[のだめカンタービレ フィナーレ](https://www.fujitv.co.jp/b_hp/nodame3-anime/index.html)。第 5–8 話拉威爾與第 9 話蕭邦協奏曲的演奏人員、錄音及電視剪輯待核。沙龍音樂會、其餘競賽及末話等片段仍待分話音樂表或原片掛字確認。前導節目、真人影視及影碟特典分開處理。
+- `curated-6747`（`op-1、op-2、ed-1、ed-2`）[ダンス イン ザ ヴァンパイアバンド](https://www.shaft-web.co.jp/portfolio/1u7ockdcf/)。總集篇在第 7、8 話之間播出，用曲另待核對。正篇第 4、5 話片尾音樂、末話剪輯、影碟與原播版本對照仍待核。
+- `curated-9539`（`op-1、op-2、in-3`）[カードファイト!! ヴァンガード](https://tv-aichi.co.jp/cf-vanguard/2011/cast/index.html)。〈Vanguard〉及〈Believe in my existence〉按 JAM Project 精選輯第 4、11 軌對齊港日曲頁與日文演唱錄音，並連回同曲插曲。僅確認收錄，原播剪輯另查。
+- `curated-14653`（`in-2、in-3`）[ハヤテのごとく！CAN’T TAKE MY EYES OFF YOU](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201210/22344_201210032605.html)。水蓮寺ルカ兩首插曲將《福音》第 2、5 軌的港日曲頁連回各自的演唱錄音。僅確認收錄，原播剪輯另查。
+- 更新 5 個既有用途，保留原 ID。
+- 新增 3 部作品、23 個用途、20 個歌曲 ID、36 個錄音 ID、12 個發行品 ID、27 個影片 ID 及 90 個外連。Apple Music 香港、日本、台灣目錄分別新增 33、33、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、10 項 E2E、3,533 頁建置、公開 JSON、既有 ID、曲序、搜尋、42 個錨點及 8 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1090 批｜補六部冬季電視動畫及偶像演唱版本與共用碟軌
+
+- 《おおかみかくし》依 [TBS 製作訪談](https://www.tbs.co.jp/anime/okami/special/staff_comments.html)分開嫦娥町的劇中宣傳歌和次回預告數歌。《おまもりひまり》第 1 話把通常片頭用於片尾，第 2–6 話用五人版〈BEAM my BEAM〉，第 7–11 話改為[各角色獨唱](https://columbia.jp/omahima/info.html)，末話另換〈坂道の果て〉。
+- 《聖痕鍊金士》第 5 話片尾和第 14 話插曲的演唱名義分別核對 [Lantis 單曲](https://catalog.bandainamcomusiclive.co.jp/release/63853/)與[角色歌曲](https://catalog.bandainamcomusiclive.co.jp/release/63883/)。署名不同的數碼頁只連至歌曲。末話以〈Errand〉作片尾。
+- 《れでぃ×ばと！》歲末先行版與冬季正篇分開。核對[《ちゅーぶら!!》](https://king-cr.jp/special/chuubra/onair.html)及 [BS11《COBRA THE ANIMATION》](https://www.bs11.jp/anime/cobra-the-animation/)播出資料，前者末話片位及後者首話的聖誕曲目仍待分話資料。
+- 《アイカツ！》〈Wake up my music〉兩個用途共用歌曲。依[原作唱片](https://www.lantis.jp/release-item/LACA-15306.html)及[角色專輯](https://www.aikatsu.net/aikatsustars_02/cd/album/02.html)分開わか・えいみ和りさ・えいみ的錄音。另核[合輯碟軌](https://catalog.bandainamcomusiclive.co.jp/release/67273/)及兩地曲頁，第 146 話補列同曲官方影片，未以影片判定原播剪輯。
+- `curated-7079`（`op-1、ed-1、in-1、ts-1`）[おおかみかくし](https://www.tbs.co.jp/anime/okami/staffcast/staffcast.html)。劇中歌曲各話與次回預告範圍、不同發行原盤及地區正版曲目與播放權限待核。
+- `curated-6324`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、in-1`）[おまもりひまり](https://www.zexcs.co.jp/work/?pageno=5)。第 12 話片尾已核。當話其他劇中用曲仍待原播掛字或製作方分話表。另查角色獨唱版與電視剪輯、正式音樂影片及地區播放權限。
+- `curated-6500`（`op-1、op-2、ed-1、ed-2、ed-3、ed-4、in-1`）[聖痕のクェイサー](https://www.jvcmusic.co.jp/flyingdog/-/Animedata/Z0324.html)。第 5、14、24 話實際用段及與發行剪輯的關係待原播掛字、分話音樂表或錄音資料。網路導演版另有聲音混錄，未將其音軌套入電視版。
+- `curated-7148`（`op-1、ed-1`）[れでぃ×ばと！](https://www.nbcuni.co.jp/anime/lineup/past/index01110000.html)。續核電視剪輯與 CD 的對應母帶、香港數位錄音入口，以及第 7 話中段劇中劇的音樂。BD 特典、歲末特番及廣播劇另計。
+- `curated-6645`（`op-1、ed-1`）[ちゅーぶら!!](https://king-cr.jp/special/chuubra/)。第 12 話用曲的片尾或劇中位置仍待 AT-X 原播片尾掛字與製作方分話資料核對。網上試播、角色唱片及廣播劇分列。
+- `curated-5032`（`op-1、ed-1`）[COBRA THE ANIMATION](https://www.bs11.jp/anime/cobra-the-animation/)。第 1 話聖誕夜場景的歌唱與器樂用段待原播掛字或分話音樂表確認。原聲帶第 16–19 軌有不同錄音，未指定實際播放版本。另核網上官方影片和地區曲頁。
+- `curated-15061`（`ed-2、in-25、in-27、in-39`）[アイカツ！](https://www.tv-tokyo.co.jp/anime/aikatsu2013/sp/staff/index.html)。〈Wake up my music〉第 31 話與第 47–48 話的演唱錄音改按兩組歌手分列，保留同曲關係。〈アイドル活動！〉另補完整合輯第 5 碟第 15 軌。
+- `curated-111082`（`ed-9、ed-11`）[アイカツオンパレード！](https://www.tv-tokyo.co.jp/anime/aikatsuonparade/)。分列兩首片尾的電視長度與其他錄音，補上原作唱片、合輯實體曲序和香港及日本曲頁。
+- `curated-20794`（`in-34`）[アイカツ！ 3](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201410/22343_201410161800.html)。第 146 話〈アイドル活動！〉依三人演唱名義補上《First Live!》及《Calendar Girls》實體版曲序與港日曲頁。 另列同曲官方音樂影片，與第 146 話原播錄音分開。
+- 更新 7 個既有用途，保留原 ID。
+- 新增 6 部作品、27 個用途、20 個歌曲 ID、79 個錄音 ID、43 個發行品 ID、11 個影片 ID 及 102 個外連。Apple Music 香港、日本、台灣目錄分別新增 17、40、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、10 項 E2E、3,539 頁建置、公開 JSON、既有 ID、曲序、搜尋、150 個錨點及 12 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

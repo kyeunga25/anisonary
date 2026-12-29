@@ -14732,7 +14732,7 @@ export const anime20794: CuratedAnimeSeed = {
           "groupName": "STAR☆ANIS"
         }
       ],
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -14790,6 +14790,62 @@ export const anime20794: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-21"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6834300417",
+          "label": "Apple Music｜香港｜アイドル活動!｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6834300417",
+          "label": "Apple Music｜日本｜アイドル活動!｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6834308581",
+          "label": "Apple Music｜香港｜アイドル活動!｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6834308581",
+          "label": "Apple Music｜日本｜アイドル活動!｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.aikatsu.net/aikatsustars_02/cd/single/02.html",
+          "role": "first_party",
+          "label": "アイカツ！公式｜First Live! 品番、曲序及演唱",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/02.html",
+          "role": "first_party",
+          "label": "アイカツ！公式｜Calendar Girls 品番、版本與雙碟曲目",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.aikatsu.net/portal/music/",
+          "label": "アイカツ！公式ポータル｜歌曲署名與官方影片",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=Pzcy_683rH4",
+          "label": "アイカツ ! アンコール 公式｜アイドル活動！",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -14956,6 +15012,97 @@ export const anime20794: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-21",
           "targetId": "laca-39500-11"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6834300417"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/6834300417"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6834300417"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/6834300417"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6834308581"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/6834308581"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6834308581"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/6834308581"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.aikatsu.net/aikatsustars_02/cd/single/02.html"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "lacm-14042"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "edition",
+            "tracklist",
+            "date",
+            "catalog_number"
+          ],
+          "sourceUrls": [
+            "https://www.aikatsu.net/aikatsustars_02/cd/album/02.html"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "laca-9350-9351"
+        },
+        {
+          "target": "video",
+          "targetId": "Pzcy_683rH4",
+          "fields": [
+            "title",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://www.aikatsu.net/portal/music/",
+            "https://www.youtube.com/watch?v=Pzcy_683rH4"
+          ],
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -14997,6 +15144,46 @@ export const anime20794: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-21",
+          "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6834300417",
+          "label": "香港｜アイドル活動!｜第 1 碟第 1 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6834300417",
+          "label": "日本｜アイドル活動!｜第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6834308581",
+          "label": "香港｜アイドル活動!｜第 1 碟第 3 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6834308581",
+          "label": "日本｜アイドル活動!｜第 1 碟第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
           "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
         }
       ],
@@ -15053,6 +15240,48 @@ export const anime20794: CuratedAnimeSeed = {
             "value": "2017-06-28",
             "precision": "day"
           }
+        },
+        {
+          "id": "lacm-14042",
+          "title": "First Live!",
+          "type": "single",
+          "artistDisplayName": "STAR☆ANIS",
+          "region": "JP",
+          "edition": "CD",
+          "catalogNumber": "LACM-14042",
+          "date": {
+            "value": "2012-12-26",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "アイドル活動!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
+            }
+          ]
+        },
+        {
+          "id": "laca-9350-9351",
+          "title": "Calendar Girls",
+          "type": "album",
+          "artistDisplayName": "STAR☆ANIS",
+          "region": "JP",
+          "edition": "2 CD",
+          "catalogNumber": "LACA-9350～9351",
+          "date": {
+            "value": "2014-04-09",
+            "precision": "day"
+          },
+          "tracks": [
+            {
+              "title": "アイドル活動!",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
+            }
+          ]
         }
       ],
       "followUp": [
