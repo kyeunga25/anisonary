@@ -7690,7 +7690,7 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "name": "大谷和夫"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7769,6 +7769,27 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1609208259",
+          "label": "Apple Music｜香港｜ANPANMANNO MAACHI｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1609208259",
+          "label": "Apple Music｜日本｜アンパンマンのマーチ｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1609208259",
+          "label": "Apple Music｜台灣｜ANPANMANNO MAACHI｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -7981,6 +8002,42 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "sore-ike-anpanman-in-3"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1609208259"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/1609208259"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1609208259"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1609208259"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1609208259"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/tw/song/1609208259"
         }
       ],
       "recordings": [
@@ -8107,6 +8164,36 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "releaseId": "apple-jp-1321741605",
           "availability": "available",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1609208259",
+          "label": "香港｜ANPANMANNO MAACHI｜第 1 碟第 1 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "sore-ike-anpanman-op-1-song-best-hits-20-hk-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1609208259",
+          "label": "日本｜アンパンマンのマーチ｜第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "sore-ike-anpanman-op-1-song-best-hits-20-hk-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1609208259",
+          "label": "台灣｜ANPANMANNO MAACHI｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "sore-ike-anpanman-op-1-song-best-hits-20-hk-vocal"
         }
       ],
       "followUp": [
@@ -8118,6 +8205,14 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "note": "已記電視使用及已查到的其他發行。商品曲位為ドリーミング演唱，兩話的劇中混音待比對。",
           "resumeWhen": "取得該話日本原播、正版DVD或權利方逐曲記錄時，核對精確音軌、編曲與各平台的發行對應。",
           "checkedAt": "2026-11-20"
+        },
+        {
+          "note": "演出片段、版本資料及其他正式影音仍有未確定項目。",
+          "resumeWhen": "發行方列明電視剪輯、編曲署名或公布對應話次的正式影片時再核。",
+          "fields": [
+            "official_video"
+          ],
+          "checkedAt": "2026-12-29"
         }
       ]
     },
@@ -8623,7 +8718,7 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "name": "TSUKASA"
         }
       ],
-      "lastVerifiedAt": "2026-11-20",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -8674,6 +8769,27 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1609208277",
+          "label": "Apple Music｜香港｜DOREMIFA ANPANMAN｜第 1 碟第 18 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1609208277",
+          "label": "Apple Music｜日本｜ドレミファ アンパンマン｜第 1 碟第 18 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1609208277",
+          "label": "Apple Music｜台灣｜DOREMIFA ANPANMAN｜第 1 碟第 18 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -8939,6 +9055,42 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-11-20",
           "targetId": "https://music.apple.com/jp/song/1321741632"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1609208277"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/1609208277"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1609208277"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1609208277"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1609208277"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/tw/song/1609208277"
         }
       ],
       "recordings": [
@@ -9105,6 +9257,36 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "releaseId": "apple-jp-1321741605",
           "availability": "available",
           "verifiedAt": "2026-11-20"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1609208277",
+          "label": "香港｜DOREMIFA ANPANMAN｜第 1 碟第 18 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "sore-ike-anpanman-ed-4-song-best-hits-20-hk-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1609208277",
+          "label": "日本｜ドレミファ アンパンマン｜第 1 碟第 18 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "sore-ike-anpanman-ed-4-song-best-hits-20-hk-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1609208277",
+          "label": "台灣｜DOREMIFA ANPANMAN｜第 1 碟第 18 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "sore-ike-anpanman-ed-4-song-best-hits-20-hk-vocal"
         }
       ],
       "followUp": [
@@ -9116,6 +9298,15 @@ export const soreIkeAnpanmanSeed: CuratedCatalogAnimeSeed = {
           "note": "已記電視使用及已查到的其他發行。角色獨唱與合唱尚無獨立曲位，三個片段與市售錄音的關係待比對。",
           "resumeWhen": "取得該話日本原播、正版DVD或權利方逐曲記錄時，核對精確音軌、編曲與各平台的發行對應。",
           "checkedAt": "2026-11-20"
+        },
+        {
+          "note": "演出片段、版本資料及其他正式影音仍有未確定項目。",
+          "resumeWhen": "發行方列明電視剪輯、編曲署名或公布對應話次的正式影片時再核。",
+          "fields": [
+            "arrangement",
+            "official_video"
+          ],
+          "checkedAt": "2026-12-29"
         }
       ]
     },

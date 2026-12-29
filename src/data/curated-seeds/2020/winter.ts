@@ -101198,6 +101198,41 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-16"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/6797447722",
+          "label": "Apple Music｜香港｜Determination Symphony｜第 2 碟第 4 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1800386273",
+          "label": "Apple Music｜日本｜Determination Symphony｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/6797447722",
+          "label": "Apple Music｜日本｜Determination Symphony｜第 2 碟第 4 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1800386273",
+          "label": "Apple Music｜台灣｜Determination Symphony｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/6797447722",
+          "label": "Apple Music｜台灣｜Determination Symphony｜第 2 碟第 4 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "links": [
@@ -101222,6 +101257,56 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "availability": "unknown",
           "verifiedAt": "2026-11-16",
           "recordingId": "bang-dream-3rd-season-in-1-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/6797447722",
+          "label": "香港｜Determination Symphony｜第 2 碟第 4 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-1-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1800386273",
+          "label": "日本｜Determination Symphony｜第 1 碟第 2 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-1-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/6797447722",
+          "label": "日本｜Determination Symphony｜第 2 碟第 4 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-1-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1800386273",
+          "label": "台灣｜Determination Symphony｜第 1 碟第 2 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-1-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/6797447722",
+          "label": "台灣｜Determination Symphony｜第 2 碟第 4 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-1-song-commercial-vocal"
         }
       ],
       "evidence": [
@@ -101386,6 +101471,66 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-16",
           "targetId": "_9tiKp5SjI8"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/6797447722"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/hk/song/6797447722"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1800386273"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/jp/song/1800386273"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/6797447722"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/jp/song/6797447722"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1800386273"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1800386273"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/6797447722"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/6797447722"
         }
       ],
       "sourceMode": "explicit",
@@ -101393,7 +101538,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         "2020-winter"
       ],
       "usageLabel": "第1話劇中歌。",
-      "lastVerifiedAt": "2026-11-16",
+      "lastVerifiedAt": "2026-12-28",
       "credits": [
         {
           "name": "Roselia",
@@ -101521,6 +101666,14 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "note": "已核劇中位置與對應正式發行曲目。",
           "resumeWhen": "待可讀之原播音樂署名或製作方說明，辨認劇中剪輯與發行母帶。",
           "checkedAt": "2026-11-16"
+        },
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "已核對地區曲目。實際播放權限、原播剪輯及影片的適用範圍分開審查。",
+          "resumeWhen": "待平台確認地區播放資格或權利方公開錄音長度、逐話版本及對應影片資料。",
+          "checkedAt": "2026-12-28"
         }
       ]
     },
@@ -104611,7 +104764,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "label": "Apple Music HK 區曲目",
           "role": "cross_check",
           "language": "zh-Hant",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-28"
         },
         {
           "url": "https://www.youtube.com/watch?v=O47jN5jzU1w",
@@ -104619,6 +104772,55 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-16"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1799663028",
+          "label": "Apple Music｜日本｜UNSTOPPABLE｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1799895764",
+          "label": "Apple Music｜日本｜UNSTOPPABLE｜第 1 碟第 4 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1799663028",
+          "label": "Apple Music｜台灣｜UNSTOPPABLE｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1799895764",
+          "label": "Apple Music｜台灣｜UNSTOPPABLE｜第 1 碟第 4 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1800456875",
+          "label": "Apple Music｜香港｜UNSTOPPABLE (instrumental)｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1800456875",
+          "label": "Apple Music｜日本｜UNSTOPPABLE (instrumental)｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1800456875",
+          "label": "Apple Music｜台灣｜UNSTOPPABLE (instrumental)｜第 1 碟第 2 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
       "links": [
@@ -104641,7 +104843,78 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "region": "HK",
           "releaseId": "apple-hk-1799895758",
           "availability": "unknown",
-          "verifiedAt": "2026-11-16"
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1799663028",
+          "label": "日本｜UNSTOPPABLE｜第 1 碟第 2 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1799895764",
+          "label": "日本｜UNSTOPPABLE｜第 1 碟第 4 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1799663028",
+          "label": "台灣｜UNSTOPPABLE｜第 1 碟第 2 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1799895764",
+          "label": "台灣｜UNSTOPPABLE｜第 1 碟第 4 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1800456875",
+          "label": "香港｜UNSTOPPABLE (instrumental)｜第 1 碟第 2 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1800456875",
+          "label": "日本｜UNSTOPPABLE (instrumental)｜第 1 碟第 2 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1800456875",
+          "label": "台灣｜UNSTOPPABLE (instrumental)｜第 1 碟第 2 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "bang-dream-3rd-season-in-9-song-instrumental"
         }
       ],
       "evidence": [
@@ -104817,12 +105090,13 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         {
           "target": "link",
           "fields": [
-            "url"
+            "url",
+            "type"
           ],
           "sourceUrls": [
             "https://music.apple.com/hk/song/1799895764"
           ],
-          "verifiedAt": "2026-11-16",
+          "verifiedAt": "2026-12-28",
           "targetId": "https://music.apple.com/hk/song/1799895764"
         },
         {
@@ -104851,6 +105125,90 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-16",
           "targetId": "O47jN5jzU1w"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1799663028"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/jp/song/1799663028"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1799895764"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/jp/song/1799895764"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1799663028"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1799663028"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1799895764"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1799895764"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1800456875"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/hk/song/1800456875"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1800456875"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/jp/song/1800456875"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1800456875"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1800456875"
         }
       ],
       "sourceMode": "explicit",
@@ -104858,7 +105216,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
         "2020-winter"
       ],
       "usageLabel": "第6話劇中歌。",
-      "lastVerifiedAt": "2026-11-16",
+      "lastVerifiedAt": "2026-12-28",
       "credits": [
         {
           "name": "RAISE A SUILEN",
@@ -105026,7 +105384,8 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             {
               "title": "UNSTOPPABLE",
               "position": 4,
-              "disc": 1
+              "disc": 1,
+              "recordingId": "bang-dream-3rd-season-in-9-song-commercial-vocal"
             }
           ],
           "label": "Bushiroad Music"
@@ -105042,6 +105401,14 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
           "note": "已核劇中位置與對應正式發行曲目。",
           "resumeWhen": "待可讀之原播音樂署名或製作方說明，辨認劇中剪輯與發行母帶。",
           "checkedAt": "2026-11-16"
+        },
+        {
+          "fields": [
+            "recording_format"
+          ],
+          "note": "已核對地區曲目。實際播放權限、原播剪輯及影片的適用範圍分開審查。",
+          "resumeWhen": "待平台確認地區播放資格或權利方公開錄音長度、逐話版本及對應影片資料。",
+          "checkedAt": "2026-12-28"
         }
       ]
     },
@@ -150256,7 +150623,7 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "label": "官方音樂頁：詞曲編、原發行及已列曲序",
             "role": "first_party",
             "language": "ja",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-28"
           },
           {
             "url": "https://zh.wikipedia.org/wiki/Re:%E5%BE%9E%E9%9B%B6%E9%96%8B%E5%A7%8B%E7%9A%84%E7%95%B0%E4%B8%96%E7%95%8C%E7%94%9F%E6%B4%BB_(%E5%8B%95%E7%95%AB)",
@@ -150271,9 +150638,79 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.konomi-suzuki.net/posts/discography/xdgafx",
+            "label": "鈴木このみ｜Redo 初回限定盤及伴奏曲序",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.neowing.co.jp/product/ZMCZ-10604",
+            "label": "Neowing｜Redo 通常盤 4、5 軌",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.lisani.jp/0000013660/",
+            "label": "リスアニ！｜Redo 初回限定盤、通常盤及各自曲序",
+            "role": "cross_check",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1107861535",
+            "label": "Apple Music｜香港｜Redo｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1107861535",
+            "label": "Apple Music｜日本｜Redo｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1107861535",
+            "label": "Apple Music｜台灣｜Redo｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1107861538",
+            "label": "Apple Music｜香港｜Redo (instrumental)｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1107861538",
+            "label": "Apple Music｜日本｜Redo (instrumental)｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1107861538",
+            "label": "Apple Music｜台灣｜Redo (instrumental)｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=0L02Zsr9Quc",
+            "label": "KADOKAWAanime｜鈴木このみ「Redo」",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "credits": [
           {
             "name": "ミズノゲンキ",
@@ -150298,6 +150735,12 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "title": "Redo",
             "kind": "vocal",
             "format": "unknown"
+          },
+          {
+            "id": "re-zero-season-1-directors-cut-op-1-song-instrumental",
+            "title": "Redo (instrumental)",
+            "kind": "instrumental",
+            "format": "unknown"
           }
         ],
         "releases": [
@@ -150316,8 +150759,15 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "Redo",
+                "disc": 1,
                 "position": 1,
                 "recordingId": "re-zero-season-1-directors-cut-op-1-song-single"
+              },
+              {
+                "title": "Redo (instrumental)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
               }
             ]
           },
@@ -150336,8 +150786,15 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "tracks": [
               {
                 "title": "Redo",
+                "disc": 1,
                 "position": 1,
                 "recordingId": "re-zero-season-1-directors-cut-op-1-song-single"
+              },
+              {
+                "title": "Redo (instrumental)",
+                "disc": 1,
+                "position": 4,
+                "recordingId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
               }
             ]
           }
@@ -150448,6 +150905,132 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-19",
             "targetId": "https://music.apple.com/hk/song/redo/1208934587"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind"
+            ],
+            "sourceUrls": [
+              "https://re-zero-anime.jp/tv/music/tv1r.html",
+              "https://www.konomi-suzuki.net/posts/discography/xdgafx",
+              "https://www.lisani.jp/0000013660/"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://re-zero-anime.jp/tv/music/tv1r.html",
+              "https://www.konomi-suzuki.net/posts/discography/xdgafx",
+              "https://www.lisani.jp/0000013660/"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "zmcz-10603"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://re-zero-anime.jp/tv/music/tv1r.html",
+              "https://www.neowing.co.jp/product/ZMCZ-10604",
+              "https://www.lisani.jp/0000013660/"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "zmcz-10604"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1107861535"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1107861535"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1107861535"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1107861535"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1107861535"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1107861535"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1107861538"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1107861538"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1107861538"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1107861538"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1107861538"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1107861538"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=0L02Zsr9Quc"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "0L02Zsr9Quc"
           }
         ],
         "followUp": [
@@ -150470,6 +151053,66 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "region": "HK",
             "verifiedAt": "2026-11-19",
             "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1107861535",
+            "label": "香港｜Redo｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-1-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1107861535",
+            "label": "日本｜Redo｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-1-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1107861535",
+            "label": "台灣｜Redo｜第 1 碟第 1 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-1-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1107861538",
+            "label": "香港｜Redo (instrumental)｜第 1 碟第 4 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1107861538",
+            "label": "日本｜Redo (instrumental)｜第 1 碟第 4 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1107861538",
+            "label": "台灣｜Redo (instrumental)｜第 1 碟第 4 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-1-song-instrumental"
           }
         ]
       },
@@ -150513,9 +151156,58 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1112374651",
+            "label": "Apple Music｜香港｜Styx Helix｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1112374651",
+            "label": "Apple Music｜日本｜Styx Helix｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1112374651",
+            "label": "Apple Music｜台灣｜Styx Helix｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1112374653",
+            "label": "Apple Music｜香港｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1112374653",
+            "label": "Apple Music｜日本｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1112374653",
+            "label": "Apple Music｜台灣｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=tIhL2KHVdgE",
+            "label": "KADOKAWAanime｜MYTH & ROID - STYX HELIX (OFFICIAL)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "credits": [
           {
             "name": "MYTH & ROID",
@@ -150674,6 +151366,90 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-19",
             "targetId": "https://music.apple.com/hk/song/styx-helix/1500537678"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1112374651"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1112374651"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1112374651"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1112374651"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1112374651"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1112374651"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1112374653"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1112374653"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1112374653"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1112374653"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1112374653"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1112374653"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=tIhL2KHVdgE"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "tIhL2KHVdgE"
           }
         ],
         "followUp": [
@@ -150696,6 +151472,66 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "region": "HK",
             "verifiedAt": "2026-11-19",
             "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1112374651",
+            "label": "香港｜Styx Helix｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-1-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1112374651",
+            "label": "日本｜Styx Helix｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-1-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1112374651",
+            "label": "台灣｜Styx Helix｜第 1 碟第 1 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-1-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1112374653",
+            "label": "香港｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-1-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1112374653",
+            "label": "日本｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-1-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1112374653",
+            "label": "台灣｜Styx Helix (Instrumental)｜第 1 碟第 3 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-1-song-instrumental"
           }
         ]
       },
@@ -150739,9 +151575,58 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1140022697",
+            "label": "Apple Music｜香港｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1140022697",
+            "label": "Apple Music｜日本｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1140022697",
+            "label": "Apple Music｜台灣｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1140022700",
+            "label": "Apple Music｜香港｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1140022700",
+            "label": "Apple Music｜日本｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1140022700",
+            "label": "Apple Music｜台灣｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=Yc8pu8TC7IM",
+            "label": "KADOKAWAanime｜MYTH & ROID - Paradisus-Paradoxum (OFFICIAL)",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "credits": [
           {
             "name": "MYTH & ROID",
@@ -150900,6 +151785,90 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-19",
             "targetId": "https://music.apple.com/hk/song/paradisus-paradoxum/1500537680"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1140022697"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1140022697"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1140022697"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1140022697"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1140022697"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1140022697"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1140022700"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1140022700"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1140022700"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1140022700"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1140022700"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1140022700"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=Yc8pu8TC7IM"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "Yc8pu8TC7IM"
           }
         ],
         "followUp": [
@@ -150930,6 +151899,66 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "region": "HK",
             "verifiedAt": "2026-11-19",
             "availability": "unknown"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1140022697",
+            "label": "香港｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1140022697",
+            "label": "日本｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1140022697",
+            "label": "台灣｜Paradisus-Paradoxum｜第 1 碟第 1 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1140022700",
+            "label": "香港｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-2-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1140022700",
+            "label": "日本｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-2-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1140022700",
+            "label": "台灣｜Paradisus-Paradoxum(instrumental)｜第 1 碟第 3 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-op-2-song-instrumental"
           }
         ]
       },
@@ -150966,9 +151995,65 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1140032113",
+            "label": "Apple Music｜香港｜Stay Alive｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1140032113",
+            "label": "Apple Music｜日本｜Stay Alive｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1140032113",
+            "label": "Apple Music｜台灣｜Stay Alive｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/1140032308",
+            "label": "Apple Music｜香港｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1140032308",
+            "label": "Apple Music｜日本｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1140032308",
+            "label": "Apple Music｜台灣｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=84YBqfpCGW8",
+            "label": "エミリア（CV：高橋李依） - Topic｜Stay Alive",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=KqEBM3BFCWI",
+            "label": "エミリア（CV：高橋李依） - Topic｜Stay Alive",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
           }
         ],
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "credits": [
           {
             "name": "Heart’s Cry",
@@ -151120,6 +152205,102 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             ],
             "verifiedAt": "2026-11-19",
             "targetId": "zmcz-10784"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1140032113"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1140032113"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1140032113"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1140032113"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1140032113"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1140032113"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/1140032308"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/hk/song/1140032308"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1140032308"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1140032308"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1140032308"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1140032308"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=84YBqfpCGW8"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "84YBqfpCGW8"
+          },
+          {
+            "target": "video",
+            "fields": [
+              "title",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.youtube.com/watch?v=KqEBM3BFCWI"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "KqEBM3BFCWI"
           }
         ],
         "followUp": [
@@ -151138,6 +152319,76 @@ const curated2020WinterSeedRows: CuratedCatalogAnimeSeed[] = [
             "note": "2020/4/1末回包含第24、25話；官方宣傳的後期編排未逐項交代末回的實播用曲。",
             "resumeWhen": "取得AT-X末回音畫或可核對同一剪輯的正版第13回及其掛字。",
             "checkedAt": "2026-11-19"
+          },
+          {
+            "fields": [
+              "platform_availability"
+            ],
+            "note": "港、日、台曲目只核到目錄。",
+            "resumeWhen": "待各地服務可確認實際播放資格，再核驗主唱版及伴奏版。",
+            "checkedAt": "2026-12-28"
+          }
+        ],
+        "links": [
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1140032113",
+            "label": "香港｜Stay Alive｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1140032113",
+            "label": "日本｜Stay Alive｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1140032113",
+            "label": "台灣｜Stay Alive｜第 1 碟第 1 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-2-song-single"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/1140032308",
+            "label": "香港｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-2-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1140032308",
+            "label": "日本｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-2-song-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1140032308",
+            "label": "台灣｜Stay Alive(instrumental)｜第 1 碟第 4 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "re-zero-season-1-directors-cut-ed-2-song-instrumental"
           }
         ]
       }

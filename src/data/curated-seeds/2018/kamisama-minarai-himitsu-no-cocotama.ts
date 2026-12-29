@@ -2067,7 +2067,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "name": "酒井陽一"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2265,6 +2265,48 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+          "label": "バンダイナムコミュージックライブ｜LACA-9477 曲序、歌唱及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1122432595",
+          "label": "Apple Music｜日本｜ころころここたま!(TVサイズ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1165274832",
+          "label": "Apple Music｜日本｜ころころここたま!(TVサイズ)｜第 2 碟第 40 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1410728208",
+          "label": "Apple Music｜日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1543863209",
+          "label": "Apple Music｜日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1543865649",
+          "label": "Apple Music｜日本｜ころころここたま! (テレビサイズ)｜第 2 碟第 40 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -3157,6 +3199,80 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "lacm-14492"
+        },
+        {
+          "target": "release",
+          "targetId": "laca-9477",
+          "fields": [
+            "title",
+            "date",
+            "catalog_number",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1122432595"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1122432595"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1165274832"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1165274832"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1410728208"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1410728208"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1543863209"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1543863209"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1543865649"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1543865649"
         }
       ],
       "recordings": [
@@ -3614,6 +3730,27 @@ export const anime21237: CuratedCatalogAnimeSeed = {
               "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-columbia-cover"
             }
           ]
+        },
+        {
+          "id": "laca-9477",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』オリジナルサウンドトラック 1",
+          "type": "soundtrack",
+          "artistDisplayName": "中西亮輔",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ころころここたま！（テレビサイズ）",
+              "disc": 2,
+              "position": 40,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+            }
+          ],
+          "catalogNumber": "LACA-9477",
+          "date": {
+            "value": "2016-10-26",
+            "precision": "day"
+          }
         }
       ],
       "links": [
@@ -3757,6 +3894,56 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1122432595",
+          "label": "日本｜ころころここたま!(TVサイズ)｜第 1 碟第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1165274832",
+          "label": "日本｜ころころここたま!(TVサイズ)｜第 2 碟第 40 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1410728208",
+          "label": "日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1543863209",
+          "label": "日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1543865649",
+          "label": "日本｜ころころここたま! (テレビサイズ)｜第 2 碟第 40 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
         }
       ],
       "followUp": [
@@ -5643,7 +5830,7 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "name": "酒井陽一"
         }
       ],
-      "lastVerifiedAt": "2026-12-12",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5855,6 +6042,48 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-12"
+        },
+        {
+          "url": "https://catalog.bandainamcomusiclive.co.jp/release/67010/",
+          "label": "バンダイナムコミュージックライブ｜LACA-9477 曲序、歌唱及發行資料",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1122432595",
+          "label": "Apple Music｜日本｜ころころここたま!(TVサイズ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1165274832",
+          "label": "Apple Music｜日本｜ころころここたま!(TVサイズ)｜第 2 碟第 40 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1410728208",
+          "label": "Apple Music｜日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1543863209",
+          "label": "Apple Music｜日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1543865649",
+          "label": "Apple Music｜日本｜ころころここたま! (テレビサイズ)｜第 2 碟第 40 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -6747,6 +6976,80 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           ],
           "verifiedAt": "2026-12-12",
           "targetId": "lacm-14492"
+        },
+        {
+          "target": "release",
+          "targetId": "laca-9477",
+          "fields": [
+            "title",
+            "date",
+            "catalog_number",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://catalog.bandainamcomusiclive.co.jp/release/67010/"
+          ],
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1122432595"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1122432595"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1165274832"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1165274832"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1410728208"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1410728208"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1543863209"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1543863209"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1543865649"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1543865649"
         }
       ],
       "recordings": [
@@ -7204,6 +7507,27 @@ export const anime21237: CuratedCatalogAnimeSeed = {
               "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-columbia-cover"
             }
           ]
+        },
+        {
+          "id": "laca-9477",
+          "title": "TVアニメ『かみさまみならい ヒミツのここたま』オリジナルサウンドトラック 1",
+          "type": "soundtrack",
+          "artistDisplayName": "中西亮輔",
+          "region": "JP",
+          "edition": "日本 CD",
+          "tracks": [
+            {
+              "title": "ころころここたま！（テレビサイズ）",
+              "disc": 2,
+              "position": 40,
+              "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+            }
+          ],
+          "catalogNumber": "LACA-9477",
+          "date": {
+            "value": "2016-10-26",
+            "precision": "day"
+          }
         }
       ],
       "links": [
@@ -7347,6 +7671,56 @@ export const anime21237: CuratedCatalogAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-12",
           "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1122432595",
+          "label": "日本｜ころころここたま!(TVサイズ)｜第 1 碟第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1165274832",
+          "label": "日本｜ころころここたま!(TVサイズ)｜第 2 碟第 40 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1410728208",
+          "label": "日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1543863209",
+          "label": "日本｜ころころここたま! (テレビサイズ)｜第 1 碟第 3 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1543865649",
+          "label": "日本｜ころころここたま! (テレビサイズ)｜第 2 碟第 40 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "kamisama-minarai-himitsu-no-cocotama-korokoro-cocotama-song-erika-tv"
         }
       ],
       "followUp": [

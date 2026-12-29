@@ -44781,6 +44781,48 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
         "role": "cross_check",
         "language": "zh-Hant",
         "verifiedAt": "2026-11-15"
+      },
+      {
+        "url": "https://idolish7.lantis.jp/discography/laca-35922/",
+        "label": "Lantis Opus 初回限定盤 A LACA-35922｜2022-01-12 碟 1 曲 15",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-29"
+      },
+      {
+        "url": "https://music.apple.com/hk/song/1818790705",
+        "label": "Apple Music｜香港｜DiSCOVER THE FUTURE｜第 1 碟第 15 軌",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-29"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818790705",
+        "label": "Apple Music｜日本｜DiSCOVER THE FUTURE｜第 1 碟第 15 軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-29"
+      },
+      {
+        "url": "https://music.apple.com/jp/song/1818946129",
+        "label": "Apple Music｜日本｜DiSCOVER THE FUTURE｜第 1 碟第 1 軌",
+        "role": "first_party",
+        "language": "ja",
+        "verifiedAt": "2026-12-29"
+      },
+      {
+        "url": "https://music.apple.com/tw/song/1818790705",
+        "label": "Apple Music｜台灣｜DiSCOVER THE FUTURE｜第 1 碟第 15 軌",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-29"
+      },
+      {
+        "url": "https://music.apple.com/tw/song/1818946129",
+        "label": "Apple Music｜台灣｜DiSCOVER THE FUTURE｜第 1 碟第 1 軌",
+        "role": "first_party",
+        "language": "zh-Hant",
+        "verifiedAt": "2026-12-29"
       }
     ],
     "credits": [
@@ -45065,6 +45107,80 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
         ],
         "verifiedAt": "2026-11-15",
         "targetId": "apple-hk-1818959003"
+      },
+      {
+        "target": "release",
+        "targetId": "laca-35922",
+        "fields": [
+          "title",
+          "date",
+          "catalog_number",
+          "tracklist"
+        ],
+        "sourceUrls": [
+          "https://idolish7.lantis.jp/discography/laca-35922/"
+        ],
+        "verifiedAt": "2026-12-29"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/hk/song/1818790705"
+        ],
+        "verifiedAt": "2026-12-29",
+        "targetId": "https://music.apple.com/hk/song/1818790705"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818790705"
+        ],
+        "verifiedAt": "2026-12-29",
+        "targetId": "https://music.apple.com/jp/song/1818790705"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/jp/song/1818946129"
+        ],
+        "verifiedAt": "2026-12-29",
+        "targetId": "https://music.apple.com/jp/song/1818946129"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/tw/song/1818790705"
+        ],
+        "verifiedAt": "2026-12-29",
+        "targetId": "https://music.apple.com/tw/song/1818790705"
+      },
+      {
+        "target": "link",
+        "fields": [
+          "url",
+          "type"
+        ],
+        "sourceUrls": [
+          "https://music.apple.com/tw/song/1818946129"
+        ],
+        "verifiedAt": "2026-12-29",
+        "targetId": "https://music.apple.com/tw/song/1818946129"
       }
     ],
     "followUp": [
@@ -45076,9 +45192,17 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
         "note": "已核日本原期使用位置及正式發行；原播使用音軌與商業版本的精確對應待驗。",
         "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
         "checkedAt": "2026-11-15"
+      },
+      {
+        "note": "各區播放權與相應動畫剪輯的正式影片待核。",
+        "fields": [
+          "official_video"
+        ],
+        "resumeWhen": "取得權利方分話用曲表、明示版本的正式影音或平台授權資料後再核。",
+        "checkedAt": "2026-12-29"
       }
     ],
-    "lastVerifiedAt": "2026-11-15",
+    "lastVerifiedAt": "2026-12-29",
     "usageLabel": "第2–10、12–13話片頭；第15話改作片尾",
     "recordings": [
       {
@@ -45179,6 +45303,27 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           }
         ],
         "label": "Lantis"
+      },
+      {
+        "id": "laca-35922",
+        "title": "Opus",
+        "type": "album",
+        "artistDisplayName": "IDOLiSH7",
+        "region": "JP",
+        "edition": "初回限定盤A",
+        "catalogNumber": "LACA-35922",
+        "date": {
+          "value": "2022-01-12",
+          "precision": "day"
+        },
+        "tracks": [
+          {
+            "title": "DiSCOVER THE FUTURE",
+            "disc": 1,
+            "position": 15,
+            "recordingId": "idolish7-second-beat-op-1-song-single-full"
+          }
+        ]
       }
     ],
     "links": [
@@ -45203,6 +45348,56 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
         "availability": "unknown",
         "verifiedAt": "2026-11-15",
         "recordingId": "idolish7-second-beat-op-1-song-anime-size"
+      },
+      {
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/hk/song/1818790705",
+        "label": "香港｜DiSCOVER THE FUTURE｜第 1 碟第 15 軌",
+        "region": "HK",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-29",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/jp/song/1818790705",
+        "label": "日本｜DiSCOVER THE FUTURE｜第 1 碟第 15 軌",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-29",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/jp/song/1818946129",
+        "label": "日本｜DiSCOVER THE FUTURE｜第 1 碟第 1 軌",
+        "region": "JP",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-29",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/tw/song/1818790705",
+        "label": "台灣｜DiSCOVER THE FUTURE｜第 1 碟第 15 軌",
+        "region": "TW",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-29",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
+      },
+      {
+        "platform": "Apple Music",
+        "url": "https://music.apple.com/tw/song/1818946129",
+        "label": "台灣｜DiSCOVER THE FUTURE｜第 1 碟第 1 軌",
+        "region": "TW",
+        "linkType": "direct_track",
+        "availability": "unknown",
+        "verifiedAt": "2026-12-29",
+        "recordingId": "idolish7-second-beat-op-1-song-single-full"
       }
     ]
   },
@@ -89190,9 +89385,61 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1421786016",
+          "label": "Apple Music｜香港｜miraidrive｜第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1421786016",
+          "label": "Apple Music｜日本｜ミライドライブ｜第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-28"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1421786016",
+          "label": "Apple Music｜台灣｜miraidrive｜第 1 碟第 11 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-28"
         }
       ],
-      "links": [],
+      "links": [
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1421786016",
+          "label": "香港｜miraidrive｜第 1 碟第 11 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "jashin-chan-dropkick-dash-mirai-drive-song-original-full"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1421786016",
+          "label": "日本｜ミライドライブ｜第 1 碟第 11 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "jashin-chan-dropkick-dash-mirai-drive-song-original-full"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1421786016",
+          "label": "台灣｜miraidrive｜第 1 碟第 11 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-28",
+          "recordingId": "jashin-chan-dropkick-dash-mirai-drive-song-original-full"
+        }
+      ],
       "evidence": [
         {
           "target": "anime_use",
@@ -89272,6 +89519,42 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-15",
           "targetId": "jashin-chan-dropkick-dash-mirai-drive-song"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1421786016"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/hk/song/1421786016"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1421786016"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/jp/song/1421786016"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1421786016"
+          ],
+          "verifiedAt": "2026-12-28",
+          "targetId": "https://music.apple.com/tw/song/1421786016"
         }
       ],
       "sourceMode": "explicit",
@@ -89279,7 +89562,7 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
         "2020-spring"
       ],
       "usageLabel": "第6話插曲，沿用第一期已發布的歌曲。",
-      "lastVerifiedAt": "2026-11-15",
+      "lastVerifiedAt": "2026-12-28",
       "credits": [
         {
           "name": "佐々木李子",
@@ -89340,6 +89623,14 @@ const curated2020SpringSeedRows: CuratedAnimeSeed[] = [
           "note": "第6話用途由逐話紀錄核對；實際剪輯、原播掛字及早於專輯的獨立發行待核。",
           "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
           "checkedAt": "2026-11-15"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "已核對地區曲目。實際播放權限、原播剪輯及影片的適用範圍分開審查。",
+          "resumeWhen": "待平台確認地區播放資格或權利方公開錄音長度、逐話版本及對應影片資料。",
+          "checkedAt": "2026-12-28"
         }
       ]
     },

@@ -21857,6 +21857,14 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "note": "已核原系列載有對應唱名的發行版。原播片尾剪輯與該載體的母帶對應未明。",
             "resumeWhen": "待權利方公布正片音源與商業版的母帶／剪輯關係，並按香港地區實際播放核驗。",
             "checkedAt": "2026-11-16"
+          },
+          {
+            "fields": [
+              "recording_format"
+            ],
+            "note": "原系列唱名與別版錄音分列，配信曲序依各區的數位版。",
+            "resumeWhen": "取得唱片公司明列各版長度或剪輯說明，再核對實際片尾。",
+            "checkedAt": "2026-12-28"
           }
         ],
         "seasonIds": [
@@ -21920,6 +21928,20 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1480633761",
+            "label": "Apple Music｜日本｜So Beautiful Story｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1480633761",
+            "label": "Apple Music｜台灣｜So Beautiful Story｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "links": [
@@ -21932,6 +21954,24 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "availability": "unknown",
             "verifiedAt": "2026-11-19",
             "releaseId": "apple-hk-1480633749"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1480633761",
+            "label": "日本｜So Beautiful Story｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1480633761",
+            "label": "台灣｜So Beautiful Story｜第 1 碟第 1 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "evidence": [
@@ -22051,11 +22091,35 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "https://music.apple.com/hk/song/1480633761"
             ],
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1480633761"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1480633761"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1480633761"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1480633761"
           }
         ],
         "sourceMode": "explicit",
         "usageLabel": "日本TV正篇第2話回用片尾。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "credits": [
           {
             "name": "こだまさおり",
@@ -27817,6 +27881,14 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "note": "已核原系列載有對應唱名的發行版。原播片尾剪輯與該載體的母帶對應未明。",
             "resumeWhen": "待權利方公布正片音源與商業版的母帶／剪輯關係，並按香港地區實際播放核驗。",
             "checkedAt": "2026-11-16"
+          },
+          {
+            "fields": [
+              "recording_format"
+            ],
+            "note": "原系列唱名與別版錄音分列，配信曲序依各區的數位版。",
+            "resumeWhen": "取得唱片公司明列各版長度或剪輯說明，再核對實際片尾。",
+            "checkedAt": "2026-12-28"
           }
         ],
         "seasonIds": [
@@ -27894,6 +27966,34 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1480640036",
+            "label": "Apple Music｜日本｜Bon Bon Voyage!｜第 1 碟第 5 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1480638009",
+            "label": "Apple Music｜日本｜Bon Bon Voyage! 〜エルザ & きらら & レイ & アリア ver.〜｜第 1 碟第 9 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1480640036",
+            "label": "Apple Music｜台灣｜Bon Bon Voyage!｜第 1 碟第 5 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1480638009",
+            "label": "Apple Music｜台灣｜Bon Bon Voyage! 〜エルザ & きらら & レイ & アリア ver.〜｜第 1 碟第 9 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "links": [
@@ -27916,6 +28016,44 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "availability": "unknown",
             "verifiedAt": "2026-11-19",
             "releaseId": "apple-hk-1480637785",
+            "recordingId": "aikatsu-on-parade-ed-14-song-apple-1480638009"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1480640036",
+            "label": "日本｜Bon Bon Voyage!｜第 1 碟第 5 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1480638009",
+            "label": "日本｜Bon Bon Voyage! 〜エルザ & きらら & レイ & アリア ver.〜｜第 1 碟第 9 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "aikatsu-on-parade-ed-14-song-apple-1480638009"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1480640036",
+            "label": "台灣｜Bon Bon Voyage!｜第 1 碟第 5 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1480638009",
+            "label": "台灣｜Bon Bon Voyage! 〜エルザ & きらら & レイ & アリア ver.〜｜第 1 碟第 9 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
             "recordingId": "aikatsu-on-parade-ed-14-song-apple-1480638009"
           }
         ],
@@ -28075,11 +28213,59 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "https://music.apple.com/hk/song/1480638009"
             ],
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1480640036"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1480640036"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1480638009"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1480638009"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1480640036"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1480640036"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1480638009"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1480638009"
           }
         ],
         "sourceMode": "explicit",
         "usageLabel": "日本TV正篇第20話回用片尾。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "credits": [
           {
             "name": "辻純更",
@@ -28195,6 +28381,14 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "note": "已核原系列載有對應唱名的發行版。原播片尾剪輯與該載體的母帶對應未明。",
             "resumeWhen": "待權利方公布正片音源與商業版的母帶／剪輯關係，並按香港地區實際播放核驗。",
             "checkedAt": "2026-11-16"
+          },
+          {
+            "fields": [
+              "recording_format"
+            ],
+            "note": "原系列唱名與別版錄音分列，配信曲序依各區的數位版。",
+            "resumeWhen": "取得唱片公司明列各版長度或剪輯說明，再核對實際片尾。",
+            "checkedAt": "2026-12-28"
           }
         ],
         "seasonIds": [
@@ -28272,6 +28466,34 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1480630016",
+            "label": "Apple Music｜日本｜episode Solo｜第 1 碟第 2 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1480637829",
+            "label": "Apple Music｜日本｜episode Solo 〜ゆめ & あこ & 真昼 & ゆず ver.〜｜第 1 碟第 2 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1480630016",
+            "label": "Apple Music｜台灣｜episode Solo｜第 1 碟第 2 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/1480637829",
+            "label": "Apple Music｜台灣｜episode Solo 〜ゆめ & あこ & 真昼 & ゆず ver.〜｜第 1 碟第 2 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-28"
           }
         ],
         "links": [
@@ -28294,6 +28516,44 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "availability": "unknown",
             "verifiedAt": "2026-11-19",
             "releaseId": "apple-hk-1480637785",
+            "recordingId": "aikatsu-on-parade-ed-15-song-apple-1480637829"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1480630016",
+            "label": "日本｜episode Solo｜第 1 碟第 2 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1480637829",
+            "label": "日本｜episode Solo 〜ゆめ & あこ & 真昼 & ゆず ver.〜｜第 1 碟第 2 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
+            "recordingId": "aikatsu-on-parade-ed-15-song-apple-1480637829"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1480630016",
+            "label": "台灣｜episode Solo｜第 1 碟第 2 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/1480637829",
+            "label": "台灣｜episode Solo 〜ゆめ & あこ & 真昼 & ゆず ver.〜｜第 1 碟第 2 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-28",
             "recordingId": "aikatsu-on-parade-ed-15-song-apple-1480637829"
           }
         ],
@@ -28453,11 +28713,59 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "https://music.apple.com/hk/song/1480637829"
             ],
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1480630016"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1480630016"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1480637829"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/jp/song/1480637829"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1480630016"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1480630016"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/1480637829"
+            ],
+            "verifiedAt": "2026-12-28",
+            "targetId": "https://music.apple.com/tw/song/1480637829"
           }
         ],
         "sourceMode": "explicit",
         "usageLabel": "日本TV正篇第23話回用片尾。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-28",
         "credits": [
           {
             "name": "只野菜摘",

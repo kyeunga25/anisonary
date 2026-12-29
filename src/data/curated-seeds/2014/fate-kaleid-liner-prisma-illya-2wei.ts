@@ -861,7 +861,7 @@ export const anime20467: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-22",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -940,6 +940,20 @@ export const anime20467: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-22"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1579648228",
+          "label": "Apple Music｜日本｜TWO BY TWO｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1579875555",
+          "label": "Apple Music｜日本｜TWO BY TWO (Short Ver.)｜第 1 碟第 21 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -1105,6 +1119,30 @@ export const anime20467: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-22",
           "targetId": "0otZ6ETm4dw"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1579648228"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1579648228"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1579875555"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1579875555"
         }
       ],
       "links": [
@@ -1126,6 +1164,26 @@ export const anime20467: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-22",
+          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-4-song-short"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1579648228",
+          "label": "日本｜TWO BY TWO｜第 1 碟第 1 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-4-song-single"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1579875555",
+          "label": "日本｜TWO BY TWO (Short Ver.)｜第 1 碟第 21 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
           "recordingId": "fate-kaleid-liner-prisma-illya-2wei-herz-in-4-song-short"
         }
       ],

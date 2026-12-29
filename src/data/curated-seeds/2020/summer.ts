@@ -34285,6 +34285,20 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-11-15"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1535636848",
+          "label": "Apple Music｜日本｜longing｜第 1 碟第 52 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/1535636848",
+          "label": "Apple Music｜台灣｜longing｜第 1 碟第 52 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "links": [
@@ -34297,6 +34311,26 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "releaseId": "apple-hk-1535636405",
           "availability": "unknown",
           "verifiedAt": "2026-11-15",
+          "recordingId": "sword-art-online-alicization-war-of-underworld-part-2-longing-song-ordinal-scale-original-soundtrack"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1535636848",
+          "label": "日本｜longing｜第 1 碟第 52 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "sword-art-online-alicization-war-of-underworld-part-2-longing-song-ordinal-scale-original-soundtrack"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/1535636848",
+          "label": "台灣｜longing｜第 1 碟第 52 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
           "recordingId": "sword-art-online-alicization-war-of-underworld-part-2-longing-song-ordinal-scale-original-soundtrack"
         }
       ],
@@ -34442,6 +34476,30 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           ],
           "verifiedAt": "2026-11-15",
           "targetId": "Eppci-N4UOs"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1535636848"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1535636848"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/1535636848"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/tw/song/1535636848"
         }
       ],
       "sourceMode": "explicit",
@@ -34449,7 +34507,7 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
         "2020-summer"
       ],
       "usageLabel": "WoU第17話（最終章第5話，2020/8/9）劇中插曲",
-      "lastVerifiedAt": "2026-11-15",
+      "lastVerifiedAt": "2026-12-29",
       "credits": [
         {
           "name": "神田沙也加",
@@ -34559,6 +34617,14 @@ const curated2020SummerSeedRows: CuratedAnimeSeed[] = [
           "note": "原電影OST與影碟movie ver.分列；WoU第17話實際混音未確認。",
           "resumeWhen": "待可辨識原播音軌或權利方版別說明，並按地區核對完整播放。",
           "checkedAt": "2026-11-15"
+        },
+        {
+          "note": "演出片段、版本資料及其他正式影音仍有未確定項目。",
+          "resumeWhen": "發行方列明電視剪輯、編曲署名或公布對應話次的正式影片時再核。",
+          "fields": [
+            "recording_format"
+          ],
+          "checkedAt": "2026-12-29"
         }
       ]
     },

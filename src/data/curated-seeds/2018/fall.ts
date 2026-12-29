@@ -8517,7 +8517,7 @@ export const curated2018FallSeeds: CuratedCatalogAnimeSeed[] = [
         ],
         "usageLabel": "2019年6月29日最終第50話〈つなげ！未来への絆〉的特別片尾，與先前各話的插曲共用同一首歌。",
         "sourceMode": "explicit",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-29",
         "sources": [
           {
             "url": "https://www.takaratomy.co.jp/products/anime-zoidswild/music_1st.html",
@@ -8581,6 +8581,34 @@ export const curated2018FallSeeds: CuratedCatalogAnimeSeed[] = [
             "role": "first_party",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/penguinresearch/info/497372",
+            "label": "Sony Music｜三版WILD BLUE／少年の僕へ、動畫版伴奏和DVD",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6765581492",
+            "label": "Apple Music｜香港｜WILD BLUE｜第 1 碟第 30 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6765581492",
+            "label": "Apple Music｜日本｜WILD BLUE｜第 1 碟第 30 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/tw/song/6765581492",
+            "label": "Apple Music｜台灣｜WILD BLUE｜第 1 碟第 30 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "evidence": [
@@ -8701,6 +8729,97 @@ export const curated2018FallSeeds: CuratedCatalogAnimeSeed[] = [
               "https://music.apple.com/hk/song/1538286163"
             ],
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "recording",
+            "targetId": "zoids-wild-in-1-song-inst",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/penguinresearch/info/497372"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "vvcl-1290-1291",
+            "fields": [
+              "title",
+              "date",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/penguinresearch/info/497372"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "vvcl-1292",
+            "fields": [
+              "title",
+              "date",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/penguinresearch/info/497372"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "release",
+            "targetId": "vvcl-1293-1295",
+            "fields": [
+              "title",
+              "date",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/penguinresearch/info/497372"
+            ],
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6765581492"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6765581492"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6765581492"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6765581492"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/tw/song/6765581492"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/tw/song/6765581492"
           }
         ],
         "links": [
@@ -8725,6 +8844,36 @@ export const curated2018FallSeeds: CuratedCatalogAnimeSeed[] = [
             "verifiedAt": "2026-11-19",
             "recordingId": "zoids-wild-in-1-song-apple-1715776352",
             "releaseId": "apple-hk-1715776342"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6765581492",
+            "label": "香港｜WILD BLUE｜第 1 碟第 30 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "zoids-wild-in-1-song-apple-1538286163"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6765581492",
+            "label": "日本｜WILD BLUE｜第 1 碟第 30 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "zoids-wild-in-1-song-apple-1538286163"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/tw/song/6765581492",
+            "label": "台灣｜WILD BLUE｜第 1 碟第 30 軌",
+            "region": "TW",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "zoids-wild-in-1-song-apple-1538286163"
           }
         ],
         "credits": [
@@ -8766,6 +8915,12 @@ export const curated2018FallSeeds: CuratedCatalogAnimeSeed[] = [
             "title": "WILD BLUE(\"横浜決闘\" Live at 横浜文化体育館 2019.08.10)",
             "kind": "live",
             "format": "unknown"
+          },
+          {
+            "id": "zoids-wild-in-1-song-inst",
+            "title": "WILD BLUE (Instrumental)",
+            "kind": "instrumental",
+            "format": "full"
           }
         ],
         "releases": [
@@ -8808,6 +8963,87 @@ export const curated2018FallSeeds: CuratedCatalogAnimeSeed[] = [
                 "recordingId": "zoids-wild-in-1-song-apple-1715776352"
               }
             ]
+          },
+          {
+            "id": "vvcl-1290-1291",
+            "title": "WILD BLUE / 少年の僕へ",
+            "artistDisplayName": "PENGUIN RESEARCH",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2018-09-12",
+              "precision": "day"
+            },
+            "edition": "日本初回CD＋DVD",
+            "tracks": [
+              {
+                "title": "WILD BLUE",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "zoids-wild-in-1-song-apple-1538286163"
+              }
+            ],
+            "catalogNumber": "VVCL-1290-1291"
+          },
+          {
+            "id": "vvcl-1292",
+            "title": "WILD BLUE / 少年の僕へ",
+            "artistDisplayName": "PENGUIN RESEARCH",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2018-09-12",
+              "precision": "day"
+            },
+            "edition": "日本通常CD",
+            "tracks": [
+              {
+                "title": "WILD BLUE",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "zoids-wild-in-1-song-apple-1538286163"
+              }
+            ],
+            "catalogNumber": "VVCL-1292"
+          },
+          {
+            "id": "vvcl-1293-1295",
+            "title": "WILD BLUE / 少年の僕へ",
+            "artistDisplayName": "PENGUIN RESEARCH",
+            "type": "single",
+            "region": "JP",
+            "date": {
+              "value": "2018-09-12",
+              "precision": "day"
+            },
+            "edition": "日本完全生產限定CD＋DVD及特典",
+            "tracks": [
+              {
+                "title": "WILD BLUE",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "zoids-wild-in-1-song-apple-1538286163"
+              },
+              {
+                "title": "WILD BLUE (Instrumental)",
+                "position": 3,
+                "disc": 1,
+                "recordingId": "zoids-wild-in-1-song-inst"
+              }
+            ],
+            "catalogNumber": "VVCL-1293-1295"
+          }
+        ],
+        "followUp": [
+          {
+            "note": "原播音源的實際剪輯、影片與各地播放權仍待核。",
+            "fields": [
+              "official_video",
+              "platform_availability",
+              "recording_format"
+            ],
+            "resumeWhen": "取得權利方分話用曲表、明示版本的正式影音或平台授權資料後再核。",
+            "checkedAt": "2026-12-29"
           }
         ]
       }
