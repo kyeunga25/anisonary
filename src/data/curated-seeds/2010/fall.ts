@@ -1,3 +1,4 @@
+import { anime9563 } from "@/data/curated-seeds/2010/hidamari-sketch-hoshimittsu-specials";
 import { anime9181 } from "@/data/curated-seeds/2010/motto-to-love-ru";
 import { anime9441 } from "@/data/curated-seeds/2010/yumeiro-patissiere-sp-professional";
 import { anime9241 } from "@/data/curated-seeds/2010/super-robot-taisen-og-the-inspector";
@@ -49,4 +50,5 @@ export const curated2010FallSeeds: readonly CuratedAnimeSeed[] = [
   anime9241,
   anime9441,
   anime9181,
+  anime9563,
 ];

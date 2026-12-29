@@ -2619,7 +2619,7 @@ export const anime14653: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2648,14 +2648,14 @@ export const anime14653: CuratedAnimeSeed = {
           "label": "NBCUniversal｜福音通常盤曲序與用曲說明",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=19175&CNo=4",
           "label": "NBCUniversal｜福音初回限定盤及特典 CD 曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://repotama.com/2012/12/42794/",
@@ -2708,17 +2708,17 @@ export const anime14653: CuratedAnimeSeed = {
         },
         {
           "url": "https://music.apple.com/hk/song/1804622600",
-          "label": "Apple Music｜香港｜Precious Nativity（福音）",
+          "label": "Apple Music｜香港｜Precious Nativity（福音，第 1 碟第 2 軌）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1804622600",
-          "label": "Apple Music｜日本｜Precious Nativity（福音）",
+          "label": "Apple Music｜日本｜Precious Nativity（福音，第 1 碟第 2 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2891,7 +2891,7 @@ export const anime14653: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804622600"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/1804622600"
         },
         {
@@ -2903,7 +2903,7 @@ export const anime14653: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1804622600"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/1804622600"
         },
         {
@@ -3019,20 +3019,22 @@ export const anime14653: CuratedAnimeSeed = {
         {
           "url": "https://music.apple.com/hk/song/1804622600",
           "platform": "Apple Music",
-          "label": "香港｜Precious Nativity（福音）",
+          "label": "香港｜Precious Nativity（福音，第 1 碟第 2 軌）",
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "hayate-no-gotoku-cuties-in-2-song-studio"
         },
         {
           "url": "https://music.apple.com/jp/song/1804622600",
           "platform": "Apple Music",
-          "label": "日本｜Precious Nativity（福音）",
+          "label": "日本｜Precious Nativity（福音，第 1 碟第 2 軌）",
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "hayate-no-gotoku-cuties-in-2-song-studio"
         }
       ],
       "recordings": [
@@ -3174,7 +3176,7 @@ export const anime14653: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3196,14 +3198,14 @@ export const anime14653: CuratedAnimeSeed = {
           "label": "NBCUniversal｜福音通常盤曲序與用曲說明",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://db2.nbcuni.co.jp/contents/hp0004/list.php?AgentProCon=19175&CNo=4",
           "label": "NBCUniversal｜福音初回限定盤及特典 CD 曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://repotama.com/2012/12/42794/",
@@ -3256,17 +3258,17 @@ export const anime14653: CuratedAnimeSeed = {
         },
         {
           "url": "https://music.apple.com/hk/song/1804622616",
-          "label": "Apple Music｜香港｜僕ら、駆け行く空へ（福音）",
+          "label": "Apple Music｜香港｜僕ら、駆け行く空へ（福音，第 1 碟第 5 軌）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/1804622616",
-          "label": "Apple Music｜日本｜僕ら、駆け行く空へ（福音）",
+          "label": "Apple Music｜日本｜僕ら、駆け行く空へ（福音，第 1 碟第 5 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -3405,7 +3407,7 @@ export const anime14653: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/1804622616"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/1804622616"
         },
         {
@@ -3417,7 +3419,7 @@ export const anime14653: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1804622616"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/1804622616"
         },
         {
@@ -3513,20 +3515,22 @@ export const anime14653: CuratedAnimeSeed = {
         {
           "url": "https://music.apple.com/hk/song/1804622616",
           "platform": "Apple Music",
-          "label": "香港｜僕ら、駆け行く空へ（福音）",
+          "label": "香港｜僕ら、駆け行く空へ（福音，第 1 碟第 5 軌）",
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "hayate-no-gotoku-cuties-in-3-song-studio"
         },
         {
           "url": "https://music.apple.com/jp/song/1804622616",
           "platform": "Apple Music",
-          "label": "日本｜僕ら、駆け行く空へ（福音）",
+          "label": "日本｜僕ら、駆け行く空へ（福音，第 1 碟第 5 軌）",
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "hayate-no-gotoku-cuties-in-3-song-studio"
         }
       ],
       "recordings": [

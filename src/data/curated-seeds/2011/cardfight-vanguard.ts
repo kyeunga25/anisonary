@@ -105,7 +105,7 @@ export const anime9539: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -141,7 +141,7 @@ export const anime9539: CuratedAnimeSeed = {
           "label": "JAM Project｜GOING 精選的原版曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://catalog.bandainamcomusiclive.co.jp/release/63056/",
@@ -187,17 +187,17 @@ export const anime9539: CuratedAnimeSeed = {
         },
         {
           "url": "https://music.apple.com/hk/song/6817592420",
-          "label": "Apple Music｜香港｜Vanguard（JAM Project BEST COLLECTION）",
+          "label": "Apple Music｜香港｜Vanguard（JAM Project BEST COLLECTION Ⅷ GOING，第 1 碟第 4 軌）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/6817592420",
-          "label": "Apple Music｜日本｜Vanguard（JAM Project BEST COLLECTION）",
+          "label": "Apple Music｜日本｜Vanguard（JAM Project BEST COLLECTION Ⅷ GOING，第 1 碟第 4 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -354,7 +354,7 @@ export const anime9539: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/6817592420"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/6817592420"
         },
         {
@@ -366,7 +366,7 @@ export const anime9539: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/6817592420"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/6817592420"
         },
         {
@@ -467,20 +467,22 @@ export const anime9539: CuratedAnimeSeed = {
         {
           "url": "https://music.apple.com/hk/song/6817592420",
           "platform": "Apple Music",
-          "label": "香港｜Vanguard（JAM Project BEST COLLECTION）",
+          "label": "香港｜Vanguard（JAM Project BEST COLLECTION Ⅷ GOING，第 1 碟第 4 軌）",
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "cardfight-vanguard-op-1-song-original"
         },
         {
           "url": "https://music.apple.com/jp/song/6817592420",
           "platform": "Apple Music",
-          "label": "日本｜Vanguard（JAM Project BEST COLLECTION）",
+          "label": "日本｜Vanguard（JAM Project BEST COLLECTION Ⅷ GOING，第 1 碟第 4 軌）",
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "cardfight-vanguard-op-1-song-original"
         }
       ],
       "recordings": [
@@ -628,7 +630,7 @@ export const anime9539: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -664,7 +666,7 @@ export const anime9539: CuratedAnimeSeed = {
           "label": "JAM Project｜THE MONSTERS 精選的原版曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://catalog.bandainamcomusiclive.co.jp/release/63056/",
@@ -731,17 +733,17 @@ export const anime9539: CuratedAnimeSeed = {
         },
         {
           "url": "https://music.apple.com/hk/song/6820977684",
-          "label": "Apple Music｜香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "Apple Music｜香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/6820977684",
-          "label": "Apple Music｜日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "Apple Music｜日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://www.youtube.com/watch?v=Lnb8ISixGCw",
@@ -905,7 +907,7 @@ export const anime9539: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/6820977684"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/6820977684"
         },
         {
@@ -917,7 +919,7 @@ export const anime9539: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/6820977684"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/6820977684"
         },
         {
@@ -1022,20 +1024,22 @@ export const anime9539: CuratedAnimeSeed = {
         {
           "url": "https://music.apple.com/hk/song/6820977684",
           "platform": "Apple Music",
-          "label": "香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "cardfight-vanguard-op-2-song-original"
         },
         {
           "url": "https://music.apple.com/jp/song/6820977684",
           "platform": "Apple Music",
-          "label": "日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "cardfight-vanguard-op-2-song-original"
         }
       ],
       "recordings": [
@@ -3712,7 +3716,7 @@ export const anime9539: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3748,7 +3752,7 @@ export const anime9539: CuratedAnimeSeed = {
           "label": "JAM Project｜THE MONSTERS 精選的原版曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://catalog.bandainamcomusiclive.co.jp/release/63056/",
@@ -3815,17 +3819,17 @@ export const anime9539: CuratedAnimeSeed = {
         },
         {
           "url": "https://music.apple.com/hk/song/6820977684",
-          "label": "Apple Music｜香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "Apple Music｜香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "role": "first_party",
           "language": "zh-Hant",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/jp/song/6820977684",
-          "label": "Apple Music｜日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "Apple Music｜日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -3982,7 +3986,7 @@ export const anime9539: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/hk/song/6820977684"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/hk/song/6820977684"
         },
         {
@@ -3994,7 +3998,7 @@ export const anime9539: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/6820977684"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2026-12-29",
           "targetId": "https://music.apple.com/jp/song/6820977684"
         },
         {
@@ -4087,20 +4091,22 @@ export const anime9539: CuratedAnimeSeed = {
         {
           "url": "https://music.apple.com/hk/song/6820977684",
           "platform": "Apple Music",
-          "label": "香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "香港｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "region": "HK",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "cardfight-vanguard-op-2-song-original"
         },
         {
           "url": "https://music.apple.com/jp/song/6820977684",
           "platform": "Apple Music",
-          "label": "日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ）",
+          "label": "日本｜Believe in my existence（JAM Project BEST COLLECTION Ⅸ THE MONSTERS，第 1 碟第 11 軌）",
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2026-12-29",
+          "recordingId": "cardfight-vanguard-op-2-song-original"
         }
       ],
       "recordings": [

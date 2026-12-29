@@ -25780,12 +25780,12 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
         "followUp": [
           {
             "fields": [
-              "recordings",
+              "recording_format",
               "platform_availability"
             ],
-            "note": "已核原系列載有對應唱名的發行版。原播片尾剪輯與該載體的母帶對應未明。",
+            "note": "已查原作唱片、合輯及電視長度版本。原播片尾與各版錄音的對應、完整長度及地區播放權限尚待確認。",
             "resumeWhen": "待權利方公布正片音源與商業版的母帶／剪輯關係，並按香港地區實際播放核驗。",
-            "checkedAt": "2026-11-16"
+            "checkedAt": "2026-12-29"
           }
         ],
         "seasonIds": [
@@ -25841,7 +25841,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "label": "Apple Music 香港區曲目及演唱名義",
             "role": "cross_check",
             "language": "zh-Hant",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://music.apple.com/hk/album/1481299287",
@@ -25898,6 +25898,34 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1481300746",
+            "label": "Apple Music｜日本｜lucky train!(TV-size)｜第 1 碟第 14 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://catalog.bandainamcomusiclive.co.jp/release/67273/",
+            "role": "first_party",
+            "label": "Bandai Namco Music Live｜COMPLETE CD-BOX 曲序及演唱名義",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.aikatsu.net/aikatsustars_02/cd/soundtrack/04.html",
+            "role": "first_party",
+            "label": "アイカツ！｜soundtrack 4 曲序、演唱與創作名單",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1481299298",
+            "label": "Apple Music｜日本｜lucky train!｜第 1 碟第 11 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "links": [
@@ -25908,8 +25936,9 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "region": "HK",
             "linkType": "direct_track",
             "availability": "unknown",
-            "verifiedAt": "2026-11-19",
-            "releaseId": "apple-hk-1481299287"
+            "verifiedAt": "2026-12-29",
+            "releaseId": "apple-hk-1481299287",
+            "recordingId": "aikatsu-on-parade-ed-9-song-original-series-cd"
           },
           {
             "platform": "Apple Music",
@@ -25954,6 +25983,26 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "verifiedAt": "2026-11-19",
             "releaseId": "apple-hk-1481304429",
             "recordingId": "aikatsu-on-parade-ed-9-song-apple-1481304444"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1481300746",
+            "label": "日本｜lucky train!(TV-size)｜第 1 碟第 14 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "aikatsu-on-parade-ed-9-song-apple-1481300746"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1481299298",
+            "label": "日本｜lucky train!｜第 1 碟第 11 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "aikatsu-on-parade-ed-9-song-original-series-cd"
           }
         ],
         "evidence": [
@@ -26218,11 +26267,65 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
               "https://music.apple.com/hk/song/1481304444"
             ],
             "verifiedAt": "2026-11-19"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1481300746"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/1481300746"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://catalog.bandainamcomusiclive.co.jp/release/67273/"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "laca-39500-11"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.aikatsu.net/aikatsustars_02/cd/soundtrack/04.html"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "laca-9458-9"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1481299298"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/1481299298"
           }
         ],
         "sourceMode": "explicit",
         "usageLabel": "日本TV正篇第12話回用片尾。",
-        "lastVerifiedAt": "2026-11-19",
+        "lastVerifiedAt": "2026-12-29",
         "credits": [
           {
             "name": "只野菜摘",
@@ -26339,7 +26442,8 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "tracks": [
               {
                 "title": "lucky train!",
-                "position": 11
+                "position": 11,
+                "recordingId": "aikatsu-on-parade-ed-9-song-original-series-cd"
               }
             ]
           },
@@ -26392,6 +26496,48 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
                 "recordingId": "aikatsu-on-parade-ed-9-song-apple-1481304444"
               }
             ]
+          },
+          {
+            "id": "laca-39500-11",
+            "title": "TVアニメ/データカードダス『アイカツ！』COMPLETE CD-BOX",
+            "type": "album",
+            "artistDisplayName": "Various Artists",
+            "region": "JP",
+            "edition": "12 CD BOX",
+            "tracks": [
+              {
+                "title": "lucky train!(TV-size)",
+                "disc": 5,
+                "position": 14,
+                "recordingId": "aikatsu-on-parade-ed-9-song-apple-1481300746"
+              }
+            ],
+            "catalogNumber": "LACA-39500～11",
+            "date": {
+              "value": "2017-06-28",
+              "precision": "day"
+            }
+          },
+          {
+            "id": "laca-9458-9",
+            "title": "アイカツ！の音楽!! 04",
+            "type": "soundtrack",
+            "artistDisplayName": "Various Artists",
+            "region": "JP",
+            "edition": "2 CD",
+            "tracks": [
+              {
+                "title": "lucky train!（TV-size）",
+                "disc": 2,
+                "position": 2,
+                "recordingId": "aikatsu-on-parade-ed-9-song-apple-1481300746"
+              }
+            ],
+            "catalogNumber": "LACA-9458～9",
+            "date": {
+              "value": "2016-09-14",
+              "precision": "day"
+            }
           }
         ]
       },
@@ -26623,12 +26769,12 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
         "followUp": [
           {
             "fields": [
-              "recordings",
+              "recording_format",
               "platform_availability"
             ],
-            "note": "已核原系列載有對應唱名的發行版。原播片尾剪輯與該載體的母帶對應未明。",
+            "note": "已查原作唱片、合輯及電視長度版本。原播片尾與各版錄音的對應、完整長度及地區播放權限尚待確認。",
             "resumeWhen": "待權利方公布正片音源與商業版的母帶／剪輯關係，並按香港地區實際播放核驗。",
-            "checkedAt": "2026-11-16"
+            "checkedAt": "2026-12-29"
           }
         ],
         "seasonIds": [
@@ -26684,7 +26830,7 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "label": "Apple Music 香港區曲目及演唱名義",
             "role": "cross_check",
             "language": "zh-Hant",
-            "verifiedAt": "2026-11-19"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://music.apple.com/hk/album/1481299287",
@@ -26748,6 +26894,55 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "role": "first_party",
             "language": "ja",
             "verifiedAt": "2026-12-26"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6834308589",
+            "label": "Apple Music｜香港｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 11 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6834308589",
+            "label": "Apple Music｜日本｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 11 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://catalog.bandainamcomusiclive.co.jp/release/67273/",
+            "role": "first_party",
+            "label": "Bandai Namco Music Live｜COMPLETE CD-BOX 曲序及演唱名義",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.aikatsu.net/aikatsustars_02/cd/album/02.html",
+            "role": "first_party",
+            "label": "アイカツ！公式｜Calendar Girls 品番、版本與雙碟曲目",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1481300733",
+            "label": "Apple Music｜日本｜ヒラリ/ヒトリ/キラリ(TV-size)｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.lantis.jp/release-item/LACA-15342.html",
+            "role": "first_party",
+            "label": "Lantis｜アイカツ！の音楽!! 01 品番、曲序及 TV-size",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/1481299302",
+            "label": "Apple Music｜日本｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 13 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "links": [
@@ -26758,8 +26953,9 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "region": "HK",
             "linkType": "direct_track",
             "availability": "unknown",
-            "verifiedAt": "2026-11-19",
-            "releaseId": "apple-hk-1481299287"
+            "verifiedAt": "2026-12-29",
+            "releaseId": "apple-hk-1481299287",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
           },
           {
             "platform": "Apple Music",
@@ -26822,6 +27018,46 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "availability": "unknown",
             "verifiedAt": "2026-12-26",
             "recordingId": "aikatsu-on-parade-ed-11-song-original-series-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6834308589",
+            "label": "香港｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 11 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6834308589",
+            "label": "日本｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 11 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1481300733",
+            "label": "日本｜ヒラリ/ヒトリ/キラリ(TV-size)｜第 1 碟第 4 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "aikatsu-on-parade-ed-11-song-apple-1481300733"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/1481299302",
+            "label": "日本｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 13 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
           }
         ],
         "evidence": [
@@ -27069,11 +27305,104 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             ],
             "verifiedAt": "2026-12-26",
             "targetId": "https://music.apple.com/jp/song/6835283034"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6834308589"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6834308589"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6834308589"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6834308589"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://catalog.bandainamcomusiclive.co.jp/release/67273/"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "laca-39500-11"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.aikatsu.net/aikatsustars_02/cd/album/02.html"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "laca-9350-9351"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1481300733"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/1481300733"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "edition",
+              "tracklist",
+              "date",
+              "catalog_number"
+            ],
+            "sourceUrls": [
+              "https://www.lantis.jp/release-item/LACA-15342.html"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "laca-15342"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/1481299302"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/1481299302"
           }
         ],
         "sourceMode": "explicit",
         "usageLabel": "日本TV正篇第15話回用片尾。",
-        "lastVerifiedAt": "2026-12-26",
+        "lastVerifiedAt": "2026-12-29",
         "credits": [
           {
             "name": "只野菜摘",
@@ -27166,7 +27495,8 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
             "tracks": [
               {
                 "title": "ヒラリ/ヒトリ/キラリ",
-                "position": 13
+                "position": 13,
+                "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
               }
             ]
           },
@@ -27197,6 +27527,75 @@ const curated2019FallSeedRows: Fall2019SeedInput[] = [
                 "title": "ヒラリ/ヒトリ/キラリ(Short Size)",
                 "position": 38,
                 "recordingId": "aikatsu-on-parade-ed-11-song-apple-1481297265"
+              }
+            ]
+          },
+          {
+            "id": "laca-39500-11",
+            "title": "TVアニメ/データカードダス『アイカツ！』COMPLETE CD-BOX",
+            "type": "album",
+            "artistDisplayName": "Various Artists",
+            "region": "JP",
+            "edition": "12 CD BOX",
+            "catalogNumber": "LACA-39500～11",
+            "date": {
+              "value": "2017-06-28",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "ヒラリ/ヒトリ/キラリ(TV-size)",
+                "disc": 5,
+                "position": 4,
+                "recordingId": "aikatsu-on-parade-ed-11-song-apple-1481300733"
+              },
+              {
+                "title": "ヒラリ／ヒトリ／キラリ",
+                "disc": 12,
+                "position": 13,
+                "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
+              }
+            ]
+          },
+          {
+            "id": "laca-9350-9351",
+            "title": "Calendar Girls",
+            "type": "album",
+            "artistDisplayName": "STAR☆ANIS",
+            "region": "JP",
+            "edition": "2 CD",
+            "catalogNumber": "LACA-9350～9351",
+            "date": {
+              "value": "2014-04-09",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "ヒラリ／ヒトリ／キラリ",
+                "disc": 1,
+                "position": 11,
+                "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
+              }
+            ]
+          },
+          {
+            "id": "laca-15342",
+            "title": "アイカツ！の音楽!! 01",
+            "type": "soundtrack",
+            "artistDisplayName": "STAR☆ANIS, MONACA",
+            "region": "JP",
+            "edition": "CD",
+            "catalogNumber": "LACA-15342",
+            "date": {
+              "value": "2013-09-25",
+              "precision": "day"
+            },
+            "tracks": [
+              {
+                "title": "ヒラリ/ヒトリ/キラリ(TV-size)",
+                "disc": 1,
+                "position": 33,
+                "recordingId": "aikatsu-on-parade-ed-11-song-apple-1481300733"
               }
             ]
           }

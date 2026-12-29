@@ -27954,7 +27954,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網第二期 MUSIC：鬼事／ロマンティックがほしいなら、創作、歌唱及 CD／TV 曲目",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://www.youtube.com/watch?v=1FsGLiEPgu8",
@@ -27976,6 +27976,111 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "role": "cross_check",
             "language": "zh-Hant",
             "verifiedAt": "2026-10-31"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/nigewaka_run2/",
+            "label": "富士電視台｜原播最終第24話「時代」與10月2日播畢",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.mau2.com/anime/nigejouzunowakagimi-2/ep/24",
+            "label": "まうまう☆｜第24話片頭片尾逐話曲名及名義",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7953/time",
+            "label": "しょぼいカレンダー｜9月25日第23話、10月2日第24話富士原播時段",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/KentoNakajima/info/585155",
+            "label": "Sony Music｜7月17日單曲先行配信及全長串流入口",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/KentoNakajima/info/584745",
+            "label": "Sony Music｜8月19日發行、動畫盤與電影盤各自碟曲序",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.youtube.com/watch?v=7H2QVZlyhPk",
+            "label": "Sony Music Labels｜鬼事官方 Art Track 及發行日",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3927423",
+            "label": "OTOTOY 日本｜SEXX03240B00Z 單軌 D1T1 3:00",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/4038540",
+            "label": "OTOTOY 日本｜SEXX03276B00Z 的 Special Edition D1T1 3:02",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://artist.cdjournal.com/d/onigoto-fiction-love/4126070702",
+            "label": "CDJournal｜六種實體版編號與電影盤第4軌",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.sonymusic.co.jp/artist/KentoNakajima/discography/SECN-50",
+            "label": "Sony Music｜SECN-50～51 D1T1、3、4 及 D2T1",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://open.spotify.com/track/4P0BIgJzLRQXooTDJFakwU",
+            "label": "Spotify｜鬼事獨立單曲首軌",
+            "language": "en",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6789482626",
+            "label": "Apple Music｜香港｜鬼事 - Single｜鬼事｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6789482626",
+            "label": "Apple Music｜日本｜鬼事 - Single｜鬼事｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6795931635",
+            "label": "Apple Music｜香港｜鬼事 / Fiction Love (Special Edition) - EP｜鬼事｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6795931635",
+            "label": "Apple Music｜日本｜鬼事 / Fiction Love (Special Edition) - EP｜鬼事｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "songId": "nige-jouzu-no-wakagimi-2nd-season-op-1-song",
@@ -28153,6 +28258,222 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://zh.wikipedia.org/wiki/%E6%93%85%E9%95%B7%E9%80%83%E8%B7%91%E7%9A%84%E6%AE%BF%E4%B8%8B"
             ],
             "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.fujitv.co.jp/b_hp/nigewaka_run2/",
+              "https://nigewaka.run/music/2nd.html",
+              "https://www.mau2.com/anime/nigejouzunowakagimi-2/ep/24",
+              "https://cal.syoboi.jp/tid/7953/time"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nige-jouzu-no-wakagimi-2nd-season-op-1"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/585155",
+              "https://www.youtube.com/watch?v=7H2QVZlyhPk",
+              "https://ototoy.jp/_/default/p/3927423"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nakajima-onigoto-digital-full"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "date"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/585155",
+              "https://ototoy.jp/_/default/p/3927423"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nige-jouzu-no-wakagimi-2nd-season-op-1-song"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/585155",
+              "https://www.youtube.com/watch?v=7H2QVZlyhPk",
+              "https://ototoy.jp/_/default/p/3927423"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nakajima-onigoto-digital"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/4038540",
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/584745"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nakajima-onigoto-special-digital"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/585155",
+              "https://open.spotify.com/track/4P0BIgJzLRQXooTDJFakwU"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://open.spotify.com/track/4P0BIgJzLRQXooTDJFakwU"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/584745",
+              "https://artist.cdjournal.com/d/onigoto-fiction-love/4126070702"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "secn-41-42"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/584745",
+              "https://artist.cdjournal.com/d/onigoto-fiction-love/4126070702"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "secn-43-44"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/584745",
+              "https://artist.cdjournal.com/d/onigoto-fiction-love/4126070702"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "secn-45-46"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/info/584745",
+              "https://artist.cdjournal.com/d/onigoto-fiction-love/4126070702"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "secn-47-48"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/KentoNakajima/discography/SECN-50"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nakajima-onigoto-anime"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6789482626"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6789482626"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6789482626"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6789482626"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6795931635"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6795931635"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6795931635"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6795931635"
           }
         ],
         "links": [
@@ -28181,6 +28502,54 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "region": "GLOBAL",
             "verifiedAt": "2026-10-14",
             "availability": "unknown"
+          },
+          {
+            "url": "https://open.spotify.com/track/4P0BIgJzLRQXooTDJFakwU",
+            "platform": "Spotify",
+            "label": "鬼事｜7月17日先行單曲",
+            "region": "UNKNOWN",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "nakajima-onigoto-digital-full"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6789482626",
+            "label": "香港｜鬼事 - Single｜鬼事｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "nakajima-onigoto-digital-full"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6789482626",
+            "label": "日本｜鬼事 - Single｜鬼事｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "nakajima-onigoto-digital-full"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6795931635",
+            "label": "香港｜鬼事 / Fiction Love (Special Edition) - EP｜鬼事｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6795931635",
+            "label": "日本｜鬼事 / Fiction Love (Special Edition) - EP｜鬼事｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "recordings": [
@@ -28207,6 +28576,12 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
                 "role": "vocals"
               }
             ]
+          },
+          {
+            "id": "nakajima-onigoto-digital-full",
+            "title": "鬼事",
+            "kind": "vocal",
+            "format": "full"
           }
         ],
         "releases": [
@@ -28251,6 +28626,11 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
                 "disc": 1,
                 "position": 4,
                 "recordingId": "nakajima-onigoto-instrumental"
+              },
+              {
+                "title": "鬼事（第二期ノンクレジットオープニングムービー）",
+                "position": 1,
+                "disc": 2
               }
             ],
             "date": {
@@ -28259,22 +28639,180 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             },
             "edition": "期間生産限定盤：「逃げ上手の若君」アニメジャケット盤（CD＋BD）",
             "catalogNumber": "SECN50-51"
+          },
+          {
+            "id": "nakajima-onigoto-digital",
+            "title": "鬼事",
+            "type": "single",
+            "artistDisplayName": "中島健人",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-07-17",
+              "precision": "day"
+            },
+            "edition": "先行配信シングル",
+            "catalogNumber": "SEXX03240B00Z",
+            "tracks": [
+              {
+                "title": "鬼事",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "nakajima-onigoto-digital-full"
+              }
+            ]
+          },
+          {
+            "id": "nakajima-onigoto-special-digital",
+            "title": "鬼事 / Fiction Love (Special Edition)",
+            "type": "ep",
+            "artistDisplayName": "中島健人",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-08-19",
+              "precision": "day"
+            },
+            "edition": "デジタル Special Edition",
+            "catalogNumber": "SEXX03276B00Z",
+            "tracks": [
+              {
+                "title": "鬼事",
+                "position": 1,
+                "disc": 1
+              }
+            ]
+          },
+          {
+            "id": "secn-41-42",
+            "title": "鬼事 / Fiction Love",
+            "type": "single",
+            "artistDisplayName": "中島健人",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-08-19",
+              "precision": "day"
+            },
+            "edition": "初回限定盤A（CD＋BD）",
+            "catalogNumber": "SECN-41～42",
+            "tracks": [
+              {
+                "title": "鬼事",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "鬼事（Music Video）",
+                "position": 1,
+                "disc": 2
+              },
+              {
+                "title": "鬼事（Making Scene）",
+                "position": 2,
+                "disc": 2
+              }
+            ],
+            "region": "JP"
+          },
+          {
+            "id": "secn-43-44",
+            "title": "鬼事 / Fiction Love",
+            "type": "single",
+            "artistDisplayName": "中島健人",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-08-19",
+              "precision": "day"
+            },
+            "edition": "初回限定盤A（CD＋DVD）",
+            "catalogNumber": "SECN-43～44",
+            "tracks": [
+              {
+                "title": "鬼事",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "鬼事（Music Video）",
+                "position": 1,
+                "disc": 2
+              },
+              {
+                "title": "鬼事（Making Scene）",
+                "position": 2,
+                "disc": 2
+              }
+            ],
+            "region": "JP"
+          },
+          {
+            "id": "secn-45-46",
+            "title": "鬼事 / Fiction Love",
+            "type": "single",
+            "artistDisplayName": "中島健人",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-08-19",
+              "precision": "day"
+            },
+            "edition": "初回限定盤B（CD＋BD）",
+            "catalogNumber": "SECN-45～46",
+            "tracks": [
+              {
+                "title": "鬼事",
+                "position": 4,
+                "disc": 1
+              }
+            ],
+            "region": "JP"
+          },
+          {
+            "id": "secn-47-48",
+            "title": "鬼事 / Fiction Love",
+            "type": "single",
+            "artistDisplayName": "中島健人",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-08-19",
+              "precision": "day"
+            },
+            "edition": "初回限定盤B（CD＋DVD）",
+            "catalogNumber": "SECN-47～48",
+            "tracks": [
+              {
+                "title": "鬼事",
+                "position": 4,
+                "disc": 1
+              }
+            ],
+            "region": "JP"
           }
         ],
         "sourceMode": "explicit",
         "seasonIds": [
-          "2026-summer"
+          "2026-summer",
+          "2026-fall"
         ],
         "followUp": [
           {
             "fields": [
-              "use_quarters"
+              "recording_format",
+              "video_metadata"
             ],
-            "note": "富士電視台確認第24話於2026年10月2日播畢，該話實際使用此曲仍待核。",
-            "resumeWhen": "取得第24話日本TV版逐曲音樂欄或原片字幕後再核秋季用途。",
-            "checkedAt": "2026-11-06"
+            "note": "先行單曲為3:00。Special Edition 的同名首軌列3:02。實體各盤與實際電視剪輯的母帶關係，以及現場版完整時長仍待核。",
+            "resumeWhen": "取得各版錄音識別碼、剪輯或廠方具體的母帶對照後核實。",
+            "checkedAt": "2026-12-29"
+          },
+          {
+            "fields": [
+              "platform_availability"
+            ],
+            "note": "已核香港與日本 Apple Music 曲目。其他平台、地區播放權和電視用段仍待核實。",
+            "resumeWhen": "取得各商店逐曲資料或地區授權確認後核實。地區授權或發行資料更新後再核實各版播放權。",
+            "checkedAt": "2026-12-29"
           }
-        ]
+        ],
+        "usageLabel": "日本富士電視台系原播第二期片頭。第24話「時代」（10月2日 23:30）亦使用。",
+        "lastVerifiedAt": "2026-12-29",
+        "releaseDate": "2026-07-17"
       },
       {
         "type": "ED",
@@ -28354,7 +28892,7 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "動畫官網第二期 MUSIC：鬼事／ロマンティックがほしいなら、創作、歌唱及 CD／TV 曲目",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://www.fujitv.co.jp/fujitv/news/20260767.html",
@@ -28375,14 +28913,119 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "label": "Sony Music 官方公告：ED 個別演唱、配信與 CD 品番／曲目",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-29"
           },
           {
             "url": "https://www.youtube.com/watch?v=DJkY7YtXaCk",
             "label": "ぼっちぼろまる官方藝人頻道：本曲歌曲影片（公開索引；形式待確認）",
             "language": "ja",
             "role": "first_party",
-            "verifiedAt": "2026-10-14"
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.fujitv.co.jp/b_hp/nigewaka_run2/",
+            "label": "富士電視台｜原播最終第24話「時代」與10月2日播畢",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.mau2.com/anime/nigejouzunowakagimi-2/ep/24",
+            "label": "まうまう☆｜第24話片頭片尾逐話曲名及名義",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://cal.syoboi.jp/tid/7953/time",
+            "label": "しょぼいカレンダー｜9月25日第23話、10月2日第24話富士原播時段",
+            "language": "ja",
+            "role": "cross_check",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/3905463",
+            "label": "OTOTOY 日本｜AIXX02948B00Z 先行單軌 D1T1",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://ototoy.jp/_/default/p/4022836",
+            "label": "OTOTOY 日本｜AIXX02969B00Z 數碼四軌 D1T1、3、4",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru/cmwrgew9cw4dl",
+            "label": "Qobuz 日本｜8月19日獨立數位商品四軌及各版分軌名義",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru-feat-nao-kosaka-yoko-shogenji-kaho-fujishima-hinatazaka46/ntu6orrlyyky4",
+            "label": "Qobuz 日本｜7月18日先行正曲3:12",
+            "language": "ja",
+            "role": "first_party",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6786673161",
+            "label": "Apple Music｜香港｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩) - Single｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩)｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6786673161",
+            "label": "Apple Music｜日本｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩) - Single｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩)｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6796222158",
+            "label": "Apple Music｜香港｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima)｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6796222158",
+            "label": "Apple Music｜日本｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima)｜第 1 碟第 1 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6796222165",
+            "label": "Apple Music｜香港｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Anime Edit]｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6796222165",
+            "label": "Apple Music｜日本｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Anime Edit]｜第 1 碟第 3 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/hk/song/6796222169",
+            "label": "Apple Music｜香港｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Instrumental]｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "zh-Hant",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "url": "https://music.apple.com/jp/song/6796222169",
+            "label": "Apple Music｜日本｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Instrumental]｜第 1 碟第 4 軌",
+            "role": "first_party",
+            "language": "ja",
+            "verifiedAt": "2026-12-29"
           }
         ],
         "songId": "nige-jouzu-no-wakagimi-2nd-season-ed-1-song",
@@ -28553,6 +29196,204 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
               "https://realsound.jp/2026/07/post-2464426.html"
             ],
             "verifiedAt": "2026-10-31"
+          },
+          {
+            "target": "anime_use",
+            "fields": [
+              "usage"
+            ],
+            "sourceUrls": [
+              "https://www.fujitv.co.jp/b_hp/nigewaka_run2/",
+              "https://nigewaka.run/music/2nd.html",
+              "https://www.mau2.com/anime/nigejouzunowakagimi-2/ep/24",
+              "https://cal.syoboi.jp/tid/7953/time"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nige-jouzu-no-wakagimi-2nd-season-ed-1"
+          },
+          {
+            "target": "recording",
+            "fields": [
+              "title",
+              "kind",
+              "format"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/BotchiBoromaru/info/585124",
+              "https://www.youtube.com/watch?v=DJkY7YtXaCk",
+              "https://ototoy.jp/_/default/p/3905463",
+              "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru-feat-nao-kosaka-yoko-shogenji-kaho-fujishima-hinatazaka46/ntu6orrlyyky4"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "boromaru-romantic-digital-full"
+          },
+          {
+            "target": "song",
+            "fields": [
+              "date"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/BotchiBoromaru/info/585124",
+              "https://ototoy.jp/_/default/p/3905463"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "nige-jouzu-no-wakagimi-2nd-season-ed-1-song"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://www.sonymusic.co.jp/artist/BotchiBoromaru/info/585124",
+              "https://www.youtube.com/watch?v=DJkY7YtXaCk",
+              "https://ototoy.jp/_/default/p/3905463"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "boromaru-romantic-digital-single"
+          },
+          {
+            "target": "release",
+            "fields": [
+              "title",
+              "artist",
+              "date",
+              "edition",
+              "catalog_number",
+              "tracklist"
+            ],
+            "sourceUrls": [
+              "https://ototoy.jp/_/default/p/4022836",
+              "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru/cmwrgew9cw4dl",
+              "https://www.sonymusic.co.jp/artist/BotchiBoromaru/info/585124"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "boromaru-romantic-digital-ep"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru-feat-nao-kosaka-yoko-shogenji-kaho-fujishima-hinatazaka46/ntu6orrlyyky4"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru-feat-nao-kosaka-yoko-shogenji-kaho-fujishima-hinatazaka46/ntu6orrlyyky4"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru/cmwrgew9cw4dl"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru/cmwrgew9cw4dl"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6786673161"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6786673161"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6786673161"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6786673161"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6796222158"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6796222158"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6796222158"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6796222158"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6796222165"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6796222165"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6796222165"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6796222165"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/hk/song/6796222169"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/hk/song/6796222169"
+          },
+          {
+            "target": "link",
+            "fields": [
+              "url",
+              "type"
+            ],
+            "sourceUrls": [
+              "https://music.apple.com/jp/song/6796222169"
+            ],
+            "verifiedAt": "2026-12-29",
+            "targetId": "https://music.apple.com/jp/song/6796222169"
           }
         ],
         "links": [
@@ -28592,6 +29433,105 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "region": "GLOBAL",
             "verifiedAt": "2026-10-14",
             "availability": "unknown"
+          },
+          {
+            "url": "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru-feat-nao-kosaka-yoko-shogenji-kaho-fujishima-hinatazaka46/ntu6orrlyyky4",
+            "platform": "Qobuz",
+            "label": "日本｜7月18日先行單曲 D1T1",
+            "region": "JP",
+            "linkType": "digital_purchase",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "boromaru-romantic-digital-full",
+            "releaseId": "boromaru-romantic-digital-single"
+          },
+          {
+            "url": "https://www.qobuz.com/jp-ja/album/if-you-want-romantic-botchiboromaru/cmwrgew9cw4dl",
+            "platform": "Qobuz",
+            "label": "日本｜8月19日數碼四軌版 D1T1／3／4",
+            "region": "JP",
+            "linkType": "digital_purchase",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "releaseId": "boromaru-romantic-digital-ep"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6786673161",
+            "label": "香港｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩) - Single｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩)｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "boromaru-romantic-digital-full"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6786673161",
+            "label": "日本｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩) - Single｜ロマンティックがほしいなら (feat. 小坂菜緒, 正源司陽子 & 藤嶌果歩)｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "boromaru-romantic-digital-full"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6796222158",
+            "label": "香港｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima)｜第 1 碟第 1 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6796222158",
+            "label": "日本｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima)｜第 1 碟第 1 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6796222165",
+            "label": "香港｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Anime Edit]｜第 1 碟第 3 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "boromaru-romantic-anime"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6796222165",
+            "label": "日本｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Anime Edit]｜第 1 碟第 3 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "boromaru-romantic-anime"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/hk/song/6796222169",
+            "label": "香港｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Instrumental]｜第 1 碟第 4 軌",
+            "region": "HK",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "boromaru-romantic-instrumental"
+          },
+          {
+            "platform": "Apple Music",
+            "url": "https://music.apple.com/jp/song/6796222169",
+            "label": "日本｜ロマンティックがほしいなら - EP｜ロマンティックがほしいなら (feat. Nao Kosaka, Yoko Shogenji & Kaho Fujishima) [Instrumental]｜第 1 碟第 4 軌",
+            "region": "JP",
+            "linkType": "direct_track",
+            "availability": "unknown",
+            "verifiedAt": "2026-12-29",
+            "recordingId": "boromaru-romantic-instrumental"
           }
         ],
         "recordings": [
@@ -28606,6 +29546,12 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             "title": "ロマンティックがほしいなら (Instrumental)",
             "format": "unknown",
             "kind": "instrumental"
+          },
+          {
+            "id": "boromaru-romantic-digital-full",
+            "title": "ロマンティックがほしいなら",
+            "kind": "vocal",
+            "format": "full"
           }
         ],
         "releases": [
@@ -28639,22 +29585,88 @@ export const curated2026SummerSeeds: CuratedAnimeSeed[] = [
             },
             "edition": "初回仕様＆期間生産限定盤",
             "catalogNumber": "AICL-4932"
+          },
+          {
+            "id": "boromaru-romantic-digital-single",
+            "title": "ロマンティックがほしいなら",
+            "type": "single",
+            "artistDisplayName": "ぼっちぼろまる",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-07-18",
+              "precision": "day"
+            },
+            "edition": "先行配信シングル",
+            "catalogNumber": "AIXX02948B00Z",
+            "tracks": [
+              {
+                "title": "ロマンティックがほしいなら",
+                "position": 1,
+                "disc": 1,
+                "recordingId": "boromaru-romantic-digital-full"
+              }
+            ]
+          },
+          {
+            "id": "boromaru-romantic-digital-ep",
+            "title": "ロマンティックがほしいなら",
+            "type": "ep",
+            "artistDisplayName": "ぼっちぼろまる",
+            "label": "Sony Music Labels Inc.",
+            "date": {
+              "value": "2026-08-19",
+              "precision": "day"
+            },
+            "edition": "デジタル4曲版",
+            "catalogNumber": "AIXX02969B00Z",
+            "tracks": [
+              {
+                "title": "ロマンティックがほしいなら",
+                "position": 1,
+                "disc": 1
+              },
+              {
+                "title": "ロマンティックがほしいなら (Anime Edit)",
+                "position": 3,
+                "disc": 1,
+                "recordingId": "boromaru-romantic-anime"
+              },
+              {
+                "title": "ロマンティックがほしいなら (Instrumental)",
+                "position": 4,
+                "disc": 1,
+                "recordingId": "boromaru-romantic-instrumental"
+              }
+            ]
           }
         ],
         "sourceMode": "explicit",
         "seasonIds": [
-          "2026-summer"
+          "2026-summer",
+          "2026-fall"
         ],
         "followUp": [
           {
             "fields": [
-              "use_quarters"
+              "recording_format",
+              "video_metadata"
             ],
-            "note": "富士電視台確認第24話於2026年10月2日播畢，該話實際使用此曲仍待核。",
-            "resumeWhen": "取得第24話日本TV版逐曲音樂欄或原片字幕後再核秋季用途。",
-            "checkedAt": "2026-11-06"
+            "note": "無字幕片尾及第24話確切剪輯、實體 CD 和數碼正曲的母帶關係仍待核。",
+            "resumeWhen": "取得實際電視剪輯或各錄音發行的識別碼與版本說明後核實。",
+            "checkedAt": "2026-12-29"
+          },
+          {
+            "fields": [
+              "platform_availability"
+            ],
+            "note": "已核香港與日本 Apple Music 曲目。其他平台、地區播放權和電視用段仍待核實。",
+            "resumeWhen": "取得各商店逐曲資料或地區授權確認後核實。地區授權或發行資料更新後再核實各版播放權。",
+            "checkedAt": "2026-12-29"
           }
-        ]
+        ],
+        "usageLabel": "日本富士電視台系原播第二期片尾。第24話「時代」（10月2日 23:30）亦使用。",
+        "lastVerifiedAt": "2026-12-29",
+        "releaseDate": "2026-07-18"
       },
       {
         "id": "nige-jouzu-no-wakagimi-2nd-season-in-1",

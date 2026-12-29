@@ -11,8 +11,7 @@ function runNode(script, args = [], nodeOptions = []) {
 try {
   const inputs = await buildInputDigest();
   const astro = "node_modules/astro/bin/astro.mjs";
-  // Keep the catalogue check below the 8 GB Workers build limit, with room for native memory.
-  runNode(astro, ["check"], ["--max-old-space-size=6144"]);
+  runNode("scripts/check-types.mjs");
   runNode(astro, ["build"]);
   const policy = await generateSecurityHeaders("dist");
   console.log(`Generated CSP for ${policy.htmlFiles} HTML files.`);

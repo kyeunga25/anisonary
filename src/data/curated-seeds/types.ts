@@ -1,5 +1,6 @@
-import type { PublicAnimeDetail, PublicTheme, PublicThemeFollowUp, Quarter } from "@/types/public-api";
-import type { CuratedThemeSourceSeed } from "@/data/curated-theme-sources/types";
+import type { PublicAnimeDetail, PublicTheme, PublicThemeFollowUp, PublicThemeSource, Quarter } from "@/types/public-api";
+
+export type CuratedThemeSourceSeed = Omit<PublicThemeSource, "verifiedAt"> & Partial<Pick<PublicThemeSource, "verifiedAt">>;
 
 export type CuratedSeasonId = `${number}-${Quarter}`;
 

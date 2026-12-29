@@ -2209,7 +2209,7 @@ export const anime15061: CuratedAnimeSeed = {
           "groupName": "わか・ふうり・すなお・れみ・もえ・えり・ゆな・りすこ from STAR☆ANIS"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2351,6 +2351,20 @@ export const anime15061: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1481299302",
+          "label": "Apple Music｜香港｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 13 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1481299302",
+          "label": "Apple Music｜日本｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 13 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -2612,6 +2626,30 @@ export const anime15061: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "MLmXS5pCKoM"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1481299302"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/1481299302"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1481299302"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1481299302"
         }
       ],
       "links": [
@@ -2694,6 +2732,26 @@ export const anime15061: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-26",
           "recordingId": "aikatsu-on-parade-ed-11-song-apple-1481300733"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1481299302",
+          "label": "香港｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 13 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1481299302",
+          "label": "日本｜ヒラリ/ヒトリ/キラリ｜第 1 碟第 13 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "aikatsu-on-parade-ed-11-song-original-series-cd"
         }
       ],
       "recordings": [
@@ -12681,7 +12739,7 @@ export const anime15061: CuratedAnimeSeed = {
           "groupName": "わか・ふうり・すなお from STAR☆ANIS"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -12724,7 +12782,7 @@ export const anime15061: CuratedAnimeSeed = {
           "label": "バンダイナムコミュージックライブ｜COMPLETE CD-BOX 品番及分碟曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/1481297148",
@@ -12802,6 +12860,20 @@ export const anime15061: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-26"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/1481300747",
+          "label": "Apple Music｜香港｜アイドル活動!｜第 1 碟第 15 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2026-12-29"
+        },
+        {
+          "url": "https://music.apple.com/jp/song/1481300747",
+          "label": "Apple Music｜日本｜アイドル活動!｜第 1 碟第 15 軌",
+          "role": "first_party",
+          "language": "ja",
+          "verifiedAt": "2026-12-29"
         }
       ],
       "evidence": [
@@ -12998,7 +13070,7 @@ export const anime15061: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://catalog.bandainamcomusiclive.co.jp/release/67273/"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "laca-39500-11"
         },
         {
@@ -13042,6 +13114,30 @@ export const anime15061: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-26",
           "targetId": "Pzcy_683rH4"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/1481300747"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/hk/song/1481300747"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/song/1481300747"
+          ],
+          "verifiedAt": "2026-12-29",
+          "targetId": "https://music.apple.com/jp/song/1481300747"
         }
       ],
       "links": [
@@ -13124,6 +13220,26 @@ export const anime15061: CuratedAnimeSeed = {
           "availability": "unknown",
           "verifiedAt": "2026-12-26",
           "recordingId": "aikatsu-4-in-17-song-instrumental"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/1481300747",
+          "label": "香港｜アイドル活動!｜第 1 碟第 15 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/jp/song/1481300747",
+          "label": "日本｜アイドル活動!｜第 1 碟第 15 軌",
+          "region": "JP",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2026-12-29",
+          "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
         }
       ],
       "recordings": [
@@ -13165,6 +13281,12 @@ export const anime15061: CuratedAnimeSeed = {
               "disc": 1,
               "position": 26,
               "recordingId": "aikatsu-4-in-17-song-apple-1481297148"
+            },
+            {
+              "title": "アイドル活動!",
+              "disc": 5,
+              "position": 15,
+              "recordingId": "aikatsu-4-in-17-song-apple-1481300747"
             }
           ]
         },
@@ -13524,7 +13646,7 @@ export const anime15061: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -13595,7 +13717,7 @@ export const anime15061: CuratedAnimeSeed = {
           "label": "アイカツ！公式｜Calendar Girls 品番、版本與雙碟曲目",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/6834308838",
@@ -13705,12 +13827,13 @@ export const anime15061: CuratedAnimeSeed = {
           "target": "recording",
           "fields": [
             "title",
-            "kind"
+            "kind",
+            "credits"
           ],
           "sourceUrls": [
             "https://www.aikatsu.net/aikatsustars_02/cd/album/02.html"
           ],
-          "verifiedAt": "2026-12-26",
+          "verifiedAt": "2026-12-29",
           "targetId": "aikatsu-in-27-song-original-cd"
         },
         {
@@ -13821,7 +13944,17 @@ export const anime15061: CuratedAnimeSeed = {
           "id": "aikatsu-in-27-song-original-cd",
           "title": "Wake up my music ～いちご&りんご Ver.～",
           "kind": "vocal",
-          "format": "unknown"
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "わか",
+              "role": "vocals"
+            },
+            {
+              "name": "えいみ",
+              "role": "vocals"
+            }
+          ]
         }
       ],
       "releases": [
@@ -17568,7 +17701,7 @@ export const anime15061: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-29",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -17618,7 +17751,7 @@ export const anime15061: CuratedAnimeSeed = {
           "label": "Lantis｜Fourth Party! 品番、曲序、演唱及詞曲編",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-26"
+          "verifiedAt": "2026-12-29"
         },
         {
           "url": "https://music.apple.com/hk/song/6834307695",
@@ -17726,13 +17859,14 @@ export const anime15061: CuratedAnimeSeed = {
           "target": "recording",
           "fields": [
             "title",
-            "kind"
+            "kind",
+            "credits"
           ],
           "sourceUrls": [
             "https://www.lantis.jp/release-item/LACA-15306.html"
           ],
-          "verifiedAt": "2026-12-26",
-          "targetId": "aikatsu-in-27-song-original-cd"
+          "verifiedAt": "2026-12-29",
+          "targetId": "aikatsu-in-27-song-masquerade-cd"
         },
         {
           "target": "link",
@@ -17830,7 +17964,7 @@ export const anime15061: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-26",
-          "recordingId": "aikatsu-in-27-song-original-cd"
+          "recordingId": "aikatsu-in-27-song-masquerade-cd"
         },
         {
           "url": "https://music.apple.com/jp/song/6834307695",
@@ -17840,7 +17974,7 @@ export const anime15061: CuratedAnimeSeed = {
           "linkType": "direct_track",
           "availability": "unknown",
           "verifiedAt": "2026-12-26",
-          "recordingId": "aikatsu-in-27-song-original-cd"
+          "recordingId": "aikatsu-in-27-song-masquerade-cd"
         }
       ],
       "recordings": [
@@ -17851,10 +17985,20 @@ export const anime15061: CuratedAnimeSeed = {
           "format": "short"
         },
         {
-          "id": "aikatsu-in-27-song-original-cd",
+          "id": "aikatsu-in-27-song-masquerade-cd",
           "title": "Wake up my music",
           "kind": "vocal",
-          "format": "unknown"
+          "format": "unknown",
+          "credits": [
+            {
+              "name": "りさ",
+              "role": "vocals"
+            },
+            {
+              "name": "えいみ",
+              "role": "vocals"
+            }
+          ]
         }
       ],
       "releases": [
@@ -17896,7 +18040,7 @@ export const anime15061: CuratedAnimeSeed = {
               "title": "Wake up my music",
               "disc": 1,
               "position": 7,
-              "recordingId": "aikatsu-in-27-song-original-cd"
+              "recordingId": "aikatsu-in-27-song-masquerade-cd"
             }
           ]
         }
