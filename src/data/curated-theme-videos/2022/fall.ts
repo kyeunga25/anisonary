@@ -1,6 +1,8 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2022FallThemeVideos = {
+  "137341:OP:1": [{"youtubeVideoId":"WZ_RXjCJ6Ks","title":"「うちの師匠はしっぽがない」ノンクレジットOP｜GARNiDELiA「幻愛遊戯」","channelName":"ぽにきゃん-Anime PONY CANYON","type":"creditless_op","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"AQnht4bWmxw","title":"【MV】GARNiDELiA「幻愛遊戯」","channelName":"GARNiDELiA Official","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"CvFxKlt7JlY","title":"「幻愛遊戯」大黒亭文狐ver. 試聴動画 ［うちの師匠はしっぽがないBD BOXきゃにめ限定版特典］","type":"other","channelName":"ぽにきゃん-Anime PONY CANYON","officialStatus":"official","embeddable":false,"embedAvailability":"unknown","recordingId":"uchi-no-shishou-wa-shippo-ga-nai-op-1-song-bunko-cover"}],
+  "137341:ED:1": [{"youtubeVideoId":"fRvQrC5t8Tw","title":"「うちの師匠はしっぽがない」ノンクレジットED｜Hinano「ヴァージニア」","channelName":"ぽにきゃん-Anime PONY CANYON","type":"creditless_ed","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"8DILEODeMyk","title":"Hinano「ヴァージニア 」Music Video","channelName":"Hinano Official Channel","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "146722:OP:1": [
     {
       "youtubeVideoId": "mgxDyrEnnoE",
