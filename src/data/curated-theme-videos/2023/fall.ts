@@ -1,6 +1,7 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2023FallThemeVideos = {
+  "155527:OP:1": [{"youtubeVideoId":"TpSAgX8JtHs","title":"【お嬢と番犬くん】ノンクレジットオープニング｜オーイシマサヨシ「好きになっちゃダメな人」","channelName":"ぽにきゃん-Anime PONY CANYON","type":"creditless_op","officialStatus":"official","embeddable":false},{"youtubeVideoId":"zc1h3ne_sb0","title":"オーイシマサヨシ - 好きになっちゃダメな人 [Official Video]","channelName":"オーイシマサヨシ","type":"music_video","officialStatus":"official","embeddable":false},{"youtubeVideoId":"1taQCcuyikM","title":"好きになっちゃダメな人 (TV edit.)","channelName":"オーイシマサヨシ","type":"tv_size","officialStatus":"official","embeddable":false,"recordingId":"ojou-to-banken-kun-op-1-song-tv"}],
   "162147:ED:1": [{
     youtubeVideoId: "pQR4xBEM11Q",
     title: "竹内まりやさんが歌う、ポケモンコンシェルジュ主題歌『君の居場所（Have a Good Time Here）』スペシャルリリックムービーを公開！ | Netflix Japan",
@@ -18,7 +19,7 @@ export const curated2023FallThemeVideos = {
   "154587:ED:1": [{"youtubeVideoId":"r105CzDvoo0","title":"Anytime Anywhere 官方MV","channelName":"milet Official YouTube Channel","type":"music_video","officialStatus":"official","embeddable":false}],
   "154587:OP:1": [{"youtubeVideoId":"OIBODIPC_8Y","title":"勇者 官方MV","channelName":"Ayase / YOASOBI","type":"music_video","officialStatus":"official","embeddable":false}],
   "154587:OP:2": [{"youtubeVideoId":"CkvWJNt77mU","title":"晴る 官方MV","channelName":"ヨルシカ / n-buna Official","type":"music_video","officialStatus":"official","embeddable":false}],
-  "155527:ED:1": [{"youtubeVideoId":"uh1bCtneq54","title":"Magie×Magie 官方全長MV","channelName":"鬼頭明里 Official Channel","type":"music_video","officialStatus":"official","embeddable":false}],
+  "155527:ED:1": [{"youtubeVideoId":"uh1bCtneq54","title":"Magie×Magie 官方全長MV","channelName":"鬼頭明里 Official Channel","type":"music_video","officialStatus":"official","embeddable":false},{"youtubeVideoId":"bRNM8meYK60","title":"【お嬢と番犬くん】ノンクレジットエンディング｜鬼頭明里「Magie×Magie」","channelName":"ぽにきゃん-Anime PONY CANYON","type":"creditless_ed","officialStatus":"official","embeddable":false},{"youtubeVideoId":"dww9aT24dhc","title":"【お嬢と番犬くん】放送直前PV【先行上映会コメント】","channelName":"ぽにきゃん-Anime PONY CANYON","type":"pv","officialStatus":"official","embeddable":false}],
   "156184:ED:1": [{"youtubeVideoId":"mRhsHcJLUSA","title":"homeward journey 官方MV","channelName":"やなぎなぎ","type":"music_video","officialStatus":"official","embeddable":false}],
   "156184:OP:1": [{"youtubeVideoId":"PScnCWe6QGI","title":"閃 -Sen- 官方全長MV","channelName":"南條愛乃","type":"music_video","officialStatus":"official","embeddable":false}],
   "158791:ED:1": [{"youtubeVideoId":"yg_erVIg0Ho","title":"Perfect World 官方MV","channelName":"LMYK","type":"music_video","officialStatus":"official","embeddable":false},{"youtubeVideoId":"RrZqvv_tbNw","title":"Perfect World 官方動畫版MV","channelName":"LMYK","type":"music_video","officialStatus":"official","embeddable":false}],

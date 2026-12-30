@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1107 批起核對 2009 年春季餘下名冊、跨季長篇及特殊用曲，逐季倒序至 2007 年。並行補核既有作品的集數、發行版本和香港曲目。 |
-| 下批位置 | 第 1107 批接續 2009 年春季《バスカッシュ！》《ハヤテのごとく!!》《戦国BASARA》《タユタマ -Kiss on my Deity-》，核對角色錄音、跨季終話和各版曲序。 |
+| 下批位置 | 第 1110 批接續《ドラゴンボール改》《極上!!めちゃモテ委員長》《メタルファイト ベイブレード》《ジュエルペット》的跨季播出，並核對《クラシカロイド》兩季歌曲共用及實體版曲序。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1106 批。已登記 71 季，基本資料或用途季度待核 1,359 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1109 批，正式站已驗收到第 1106 批。本機已登記 71 季，基本資料或用途季度待核 1,375 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `0420594f5cf87d561f7febb9bdd38800ca676adf`／[batch1106-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1106-japanese-tv)。 |
 | 發布提交 | [PR #388](https://github.com/kyeunga25/anisonary/pull/388) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52743636435)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52745699515)及正式網站均通過。資料部署版本 `2a4c5e36` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1104–1106 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1107–1109 批待集中發布。相對正式基線新增 84 個用途 ID、實質更新 20 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24824,6 +24824,52 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 6 個既有用途，保留原 ID。
 - 新增 6 部作品、28 個用途、25 個歌曲 ID、65 個錄音 ID、101 個發行品 ID、24 個影片 ID 及 142 個外連。Apple Music 香港、日本、台灣目錄分別新增 51、85、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,615 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 10 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1107 批｜核對 2009 年春季四作的角色分唱、特殊片尾及插曲
+
+- 《バスカッシュ！》按 [MBS 播出時間](https://cal.syoboi.jp/tid/1600/time)及[逐話資料](https://www.mau2.com/anime/basquash)將第 26 話片頭、片尾和〈After The Heart Rain〉列入秋季。第 12 話前後段的〈nO limiT〉分別是 Citron 獨唱與三人版。[專輯第 7 軌](https://mamegu.me/mo/amp?date=2009-09-07)的〈二人の約束〉由 Rouge 獨唱，與播出名義分列。
+- 《ハヤテのごとく!!》[第 12 話](https://www.tv-tokyo.co.jp/contents/hayate2/episodes/episodes1/index.html)的兩段祭典翻唱和第 19 話マリア的哼唱有同期記錄，逐曲掛字待核。伊藤静於[另一次現場活動](https://websunday.net/6154/)的演唱見[現場曲序](https://news.mynavi.jp/article/20090312-a001/)，與角色翻唱盤分開。第 24 話摩天輪唱段所據歌曲有分歧，暫不列曲名。
+- 《戦国BASARA》依[唱片資料](https://www.production-ig.co.jp/works/basara/goods/cd.html)與[逐話資料](https://www.mau2.com/anime/sengokubasara)，另列第 6 話兩首插曲和〈JAP〉的第 12 話片尾用途。《タユタマ -Kiss on my Deity-》[第 1 話](https://www.mau2.com/anime/tayutama/ep/1)將〈The fine every day〉用作片尾，〈キズナノ唄〉作插曲，末話另有〈永久の恋〉。
+- `curated-5675`（`op-1、op-2、op-3、op-4、op-5、ed-1、ed-2、ed-3、ed-4、ed-5、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8`）[バスカッシュ！](https://www.mbs.jp/basquash/)。首播剪輯、發行錄音、地區目錄與授權另核。正篇其他曲目待官方分話音樂表或原播掛字。
+- `curated-4192`（`op-1、op-2、ed-1、ed-2、ed-3、in-1、in-2、in-3`）[ハヤテのごとく!!](https://www.tv-tokyo.co.jp/contents/hayate2/)。第 12 話兩段祭典翻唱與第 19 話哼唱待核原播掛字。另查電視剪輯與唱片版本的關係。
+- `curated-5355`（`op-1、ed-1、ed-2、in-1、in-2`）[戦国BASARA](https://www.production-ig.co.jp/works/basara/)。TV 正篇第 1–12 話已分列。另發 OVA 第 13 話〈dear sunshine〉、影碟小篇及後續總集篇的用曲分開核計。
+- `curated-5734`（`op-1、ed-1、ed-2、in-1、in-2`）[タユタマ -Kiss on my Deity-](https://www.youtube.com/watch?v=1YR22W4Yi6A)。電視版第 1–12 話已分列，六話的影碟短篇、原作遊戲、移植版及網路廣播各自辨識。
+- 新增 4 部作品、36 個用途、23 個歌曲 ID、69 個錄音 ID、47 個發行品 ID、11 個影片 ID 及 90 個外連。Apple Music 香港、日本、台灣目錄分別新增 33、53、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,619 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 3 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1108 批｜補收《夏のあらし！》首季並核對〈祝福〉的三個用途與既有曲目
+
+- 《夏のあらし！》第一季按[東京電視台分話表](https://www.tv-tokyo.co.jp/contents/natsunoarashi/episodes/episodes1/index.html)與[原聲帶曲序](https://books.rakuten.co.jp/rb/6075928/)分列 13 個電視片頭版本。第 2 話是否有通常片尾待核。第 11 話片尾〈喝采〉的[同期評論](https://teleani.blog62.fc2.com/blog-entry-459.html)與[另一份記錄](https://shirubania.hatenablog.jp/entry/2009/06/15/200700)列出不同演唱名義。[角色唱片第 8 軌](https://news.mynavi.jp/article/20090602-a042/)由加奈子（堀江由衣）演唱，原播片尾的演出與剪輯待核。
+- 《機動戦士ガンダム 水星の魔女》依[首播公告](https://gundam-official.com/witch-from-mercury/news/detail.php?id=20120&offset=30)、[分段記錄](https://kawaiiya.jp/witch-from-mercury-episode-1/)及[最終話報導](https://times.abema.tv/articles/-/10040420)，連起〈祝福〉第 1 話片尾、第 2–12 話片頭和第 24 話片尾。兩季既有歌曲及錄音識別碼沿用。第 24 話另列[插曲〈宝石の日々〉](https://gundam-official.com/news/i/news/video-music/01_11882)。
+- 《まちカドまぞく 2丁目》按 [TBS 末話](https://www.tbs.co.jp/anime/machikado/story/story12.html)的[深夜播出時間](https://cal.syoboi.jp/tid/6283/time)補夏季，依[兩款 EP](https://www.tbs.co.jp/anime/machikado/goods/cd.html)分列相反曲序。《魔法使い黎明期》區分[單曲](https://nbcuni-music.com/fripside/discography/single/index00410000.html)、伴奏、專輯及現場錄音。第 1、12 話片頭片尾的實際位置仍待原播證據。
+- `curated-5597`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-14、in-15、in-16`）[夏のあらし！](https://www.tv-tokyo.co.jp/contents/natsunoarashi/)。第 1 期另查個別電視剪輯、演出掛字及正版曲目，第 2 期和 DVD 副標題翻唱分列。
+- `curated-139274`（`op-1、ed-1、ed-2`）[機動戦士ガンダム 水星の魔女](https://g-witch.net/)。補第 1 話特殊片尾及第 12 話跨入冬季的用途。第 12 話的鋼琴段落待分話配樂表或原片掛字。
+- `curated-155158`（`op-1、ed-1、ed-2、in-1`）[機動戦士ガンダム 水星の魔女 Season2](https://g-witch.net/)。第 24 話〈slash〉片頭、〈宝石の日々〉插曲及〈祝福〉片尾分開。保留兩季的既有識別碼與連結，唱片與電視版母帶另核。
+- `curated-123330`（`op-1、ed-1`）[まちカドまぞく 2丁目](https://www.tbs.co.jp/anime/machikado/)。依 TBS 深夜實際時間及分話用曲補第 12 話夏季。兩款 EP 曲序相反，第 6 話插曲待原播掛字。
+- `curated-133175`（`op-1、ed-1`）[魔法使い黎明期](https://www.tbs.co.jp/anime/reimeiki/)。分列原唱、伴奏、現場及英文錄音。第 1、12 話兩首曲的實播位置待核。
+- 更新 10 個既有用途，保留原 ID。
+- 新增 1 部作品、21 個用途、12 個歌曲 ID、37 個錄音 ID、53 個發行品 ID、14 個影片 ID 及 94 個外連。Apple Music 香港、日本、台灣目錄分別新增 27、66、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,620 頁建置、公開 JSON、既有 ID、曲序、搜尋、31 個錨點及 7 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1109 批｜補收 2009 年春季六作及核對片尾例外、重錄版與舊連結
+
+- 《こんにちは アン》依[製作方音樂資料](https://www.nippon-animation.co.jp/before_GG/special01.html)及[BS フジ首播表](https://cal.syoboi.jp/tid/1576/time)分列 39 話。依[《うみものがたり》節目頁](https://cinemaplus.shochiku.co.jp/titles/detail/808/)及[逐話索引](https://www.mau2.com/anime/umimonogatari)區分 TV 全 12 話與影碟第 13 話。島唄已定位第 1、5、10 話，第 6 話待核。
+- 《真マジンガー 衝撃！Z編》[末話紀錄](https://korohiti.hatenablog.com/entry/20090929/p2)有三段插曲，另見[歌曲資料](https://www.shin-mazinger.com/music/)。《アラド戦記》對照[播出方名單](https://www.tv-tokyo.co.jp/contents/arad/staff/index.html)與[逐話索引](https://www.mau2.com/anime/aradsenki)標出第 18 話 8BIT 版及第 26 話片尾。另按 [AT-X](https://www.at-x.com/program/detail/?id=2373) 與[地上波換曲報導](https://news.mynavi.jp/article/20091121-akibahobby/)分辨《クイーンズブレイド》片尾例外及《充電ちゃん!!》不同編成。
+- 《僕のヒーローアカデミア》第 2 期[第 38 話](https://heroaca.com/episodes/2nd/ep38/)按[製作人同期說明](https://anitubu.com/archives/25780456.html)和[播出索引](https://cal.syoboi.jp/tid/4515)列出商場插曲。依[唱片公司曲目表](https://www.sonymusic.co.jp/artist/LittleGleeMonster/info/560623)核對《UNLOCK!》所收兩首動畫歌的重錄版，第 2 碟第 3 軌與第 8 軌分列。無字幕片頭的新、舊影片錨點指向同一位置。
+- `curated-5494`（`op-1、ed-1`）[こんにちは アン ～Before Green Gables](https://www.nippon-animation.co.jp/work/1893/)。原播兩首主題歌已核。未見可證實的其他插曲曲名與掛字，待合法分話用曲表。
+- `curated-6129`（`op-1、ed-1、in-1、in-2、in-3`）[うみものがたり ～あなたがいてくれたコト～](https://cinemaplus.shochiku.co.jp/titles/detail/808/)。CBC 原播正篇收錄至第 12 話。DVD 第 13 話主題〈宝石〉及二人版島唄另篇處理。
+- `curated-5485`（`op-1、op-2、ed-1、ed-2、in-1、in-2、in-3`）[真マジンガー 衝撃！Z編 on television](https://www.shin-mazinger.com/)。日本原播的逐場景曲目、配信及影碟完全版的剪輯差異，待具日期的版次掛字與授權曲目表對照。
+- `curated-4657`（`op-1、op-2、ed-1、ed-2、ed-3`）[アラド戦記 ～スラップアップパーティー～](https://www.tv-tokyo.co.jp/contents/arad/)。其他插曲及片尾實際剪輯待取得日版原播掛字。日本再配信、韓語版與日本電視版須按各自正片核對。
+- `curated-3247`（`op-1、ed-1`）[クイーンズブレイド 流浪の戦士](https://queensblade.net/goods/anime.html)。全 12 話的片位和演出錄音需對照 AT-X／地上波原播。影碟附加短篇、網路改版和第二期各自區分。
+- `curated-5973`（`op-1、op-2、ed-1、ed-2、ed-3`）[ファイト一発！充電ちゃん!!](https://www.wani.co.jp/event.php?id=2203)。AT-X CS、地上波、網路與影碟各有版本。地上波確切替換邊界、個別播放剪輯及角色單曲是否入劇，需對照原播掛字與用曲時間碼。
+- `curated-144932`（`op-1、ed-1`）[EDENS ZERO 第2期](https://edens-zero.net/anime/)。核第 26–38 話兩首主題曲及第 31 話省略片尾。第 39 話換曲，既有後段用途保留。
+- `curated-135136`（`op-1、ed-1`）[ヴァニタスの手記 2クール](https://vanitas-anime.com/)。核第 13–23 話片頭、片尾與實體及數位曲序。第 24 話的〈Your Name〉片位有異說，待核原播片尾。
+- `curated-155527`（`op-1、ed-1`）[お嬢と番犬くん](https://ojoutobankenkun.com/)。首播深夜時段按實曆補 9 月 29 日夏季。分列現場、單曲、伴奏、TV 及地區目錄。
+- `curated-21856`（`op-1、op-2、ed-1、ed-2、in-1`）[僕のヒーローアカデミア 第2期](https://www.heroaca.com/news/6247/)。按日本通常盤及港、台、日數位專輯校正第一首片尾的重錄版，另核實完整官方音樂影片。第 38 話保留〈空に歌えば〉片頭，〈だってアタシのヒーロー。〉由常規片尾改作商場插曲。原播母帶及〈ピースサイン〉TV edit. 現行港日曲目仍待核實。
+- 更新 10 個既有用途，保留原 ID。
+- 已撤回 3 個錯指〈Ready to go〉的 Apple Music 連結，港、台、日改列〈だから、ひとりじゃない -2024ver.-〉。原歌曲、用途、專輯及錄音 ID 均保留。另修正〈ピースサイン〉無字幕片頭的影片 ID 大小寫。下列新增數包括 3 個替換網址及 1 個替換影片 ID。
+- 新增 6 部作品、27 個用途、21 個歌曲 ID、86 個錄音 ID、95 個發行品 ID、25 個影片 ID 及 131 個外連。Apple Music 香港、日本、台灣目錄分別新增 40、73、2 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,626 頁建置、公開 JSON、既有 ID、曲序、搜尋、39 個錨點及 10 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

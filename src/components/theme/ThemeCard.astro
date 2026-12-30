@@ -1,6 +1,7 @@
 ---
 import type { PublicTheme } from "@/types/public-api";
 import { creditRoleLabel, themeTypeLabel } from "@/utils/theme";
+import { previousVideoAnchors } from "@/data/related-uses";
 import { themeVideoAnchor } from "@/utils/youtube";
 import { seasonIdLabel } from "@/utils/season";
 import { buildThemeSearchText } from "@/utils/catalog-search";
@@ -11,11 +12,6 @@ import ThemeDataStatus from "@/components/theme/ThemeDataStatus.astro";
 
 interface Props { theme: PublicTheme; }
 const { theme } = Astro.props;
-const originalUse = theme.id.match(/-(op|ed|in|ts)-([1-9]\d*)$/);
-const previousVideoAnchor = (videoId: string) => originalUse &&
-  (originalUse[1] !== theme.type.toLowerCase() || Number(originalUse[2]) !== theme.sequence)
-  ? `video-${originalUse[1]}-${originalUse[2]}-${videoId}`
-  : undefined;
 const credits = theme.credits.filter((credit) =>
   credit.role !== "vocals" || credit.name !== theme.artistDisplayName
 );
@@ -94,7 +90,9 @@ const sourceRoleLabels = {
     <div class="theme-card__media">
       {theme.videos.map((video) => (
         <div id={themeVideoAnchor(theme, video.youtubeVideoId)} class="theme-card__video">
-          {previousVideoAnchor(video.youtubeVideoId) && <span class="theme-card__alias" id={previousVideoAnchor(video.youtubeVideoId)} aria-hidden="true"></span>}
+          {previousVideoAnchors(theme, video.youtubeVideoId).map((anchor) => (
+            <span class="theme-card__alias" id={anchor} aria-hidden="true"></span>
+          ))}
           <LazyYouTube video={video} />
         </div>
       ))}

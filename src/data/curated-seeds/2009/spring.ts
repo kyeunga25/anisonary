@@ -1,3 +1,14 @@
+import { anime5973 } from "@/data/curated-seeds/2009/fight-ippatsu-juuden-chan";
+import { anime3247 } from "@/data/curated-seeds/2009/queens-blade-rurou-no-senshi";
+import { anime4657 } from "@/data/curated-seeds/2009/arad-senki-slap-up-party";
+import { anime5485 } from "@/data/curated-seeds/2009/shin-mazinger-shougeki-z-hen";
+import { anime6129 } from "@/data/curated-seeds/2009/umi-monogatari";
+import { anime5494 } from "@/data/curated-seeds/2009/konnichiwa-anne-before-green-gables";
+import { anime5597 } from "@/data/curated-seeds/2009/natsu-no-arashi";
+import { anime5734 } from "@/data/curated-seeds/2009/tayutama-kiss-on-my-deity";
+import { anime5355 } from "@/data/curated-seeds/2009/sengoku-basara";
+import { anime4192 } from "@/data/curated-seeds/2009/hayate-no-gotoku-2";
+import { anime5675 } from "@/data/curated-seeds/2009/basquash";
 import { anime3594 } from "@/data/curated-seeds/2009/tears-to-tiara";
 import { anime5226 } from "@/data/curated-seeds/2009/souten-kouro";
 import { anime5504 } from "@/data/curated-seeds/2009/shinkyoku-soukai-polyphonica-crimson-s";
@@ -39,4 +50,15 @@ export const curated2009SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime5504,
   anime5226,
   anime3594,
+  anime5675,
+  anime4192,
+  anime5355,
+  anime5734,
+  anime5597,
+  anime5494,
+  anime6129,
+  anime5485,
+  anime4657,
+  anime3247,
+  anime5973,
 ];
