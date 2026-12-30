@@ -72,7 +72,7 @@ export const curated2023FallThemeVideos = {
   "161964:OP:1": [{"youtubeVideoId":"LQRbFCAHDUU","title":"grayscale dominator 無字幕片頭","channelName":"KADOKAWAanime","type":"creditless_op","officialStatus":"official","embeddable":false}],
   "166523:IN:9": [{"youtubeVideoId":"C9aG5CkSiLA","title":"Kizuna AI「Linx」官方MV","channelName":"Alleles Project / アリルズプロジェクト","type":"music_video","officialStatus":"official","embeddable":false}],
   "142599:ED:1": [{"youtubeVideoId":"s76cCcwCTjc","title":"ひとりじゃないよ 無字幕片尾","channelName":"アニプレックス チャンネル","type":"creditless_ed","officialStatus":"official","embeddable":false}],
-  "142599:OP:1": [{"youtubeVideoId":"h6OKTTE3w3A","title":"私が笑う理由は 無字幕片頭","channelName":"アニプレックス チャンネル","type":"creditless_op","officialStatus":"official","embeddable":false}],
+  "142599:OP:1": [{"youtubeVideoId":"h6OKTTE3w3A","title":"私が笑う理由は 無字幕片頭","channelName":"アニプレックス チャンネル","type":"creditless_op","officialStatus":"official","embeddable":false},{"youtubeVideoId":"O_Th1vCb2UM","title":"ASCA「私が笑う理由は」Music Video","type":"music_video","channelName":"ASCA Official YouTube Channel","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "143085:ED:1": [{"youtubeVideoId":"VlqbechwOo8","title":"パズル 官方歌詞影片","channelName":"KOTOKO Official YouTube Channel","type":"lyric_video","officialStatus":"official","embeddable":false}],
   "143085:OP:1": [{"youtubeVideoId":"H0JMZAfdA7E","title":"命火 官方完整MV","channelName":"やなぎなぎ Official YouTube Channel","type":"full_music_video","officialStatus":"official","embeddable":false}],
   "158895:ED:1": [{"youtubeVideoId":"c0r6H89FWrs","title":"R.I.P. 官方MV","channelName":"ReoNa official YouTube channel","type":"music_video","officialStatus":"official","embeddable":false}],

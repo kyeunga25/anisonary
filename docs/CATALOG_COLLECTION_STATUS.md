@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1101 批起接續 2009 年夏季及跨季標準電視動畫，依季度倒序至 2007 年。並行核對既有作品的逐話例外、長篇續播及香港曲目。 |
-| 下批位置 | 第 1101 批接續 2009 年夏季《狼と香辛料II》《宙のまにまに》《青い花》《大正野球娘。》及其他長篇、跨季作品。 |
+| 下批位置 | 第 1104 批接續 2009 年春季《鋼の錬金術師 FULLMETAL ALCHEMIST》《咲-Saki-》《初恋限定。》《東のエデン》《リストランテ・パラディーゾ》，分查長篇續播與海外版差異。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1100 批。已登記 70 季，基本資料或用途季度待核 1,345 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1103 批，正式站已驗收到第 1100 批。本機已登記 71 季，基本資料或用途季度待核 1,360 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `0d9d2e2019f0b0f59b544572e8f128fd5bafc962`／[batch1100-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1100-japanese-tv)。 |
 | 發布提交 | [PR #384](https://github.com/kyeunga25/anisonary/pull/384) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52621564694)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52623778859)及正式網站均通過。資料部署版本 `fe5533a6` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1097–1100 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1101–1103 批待集中發布。相對正式基線新增 99 個用途 ID、實質更新 8 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24724,6 +24724,55 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - `curated-5356`（`op-1、ed-1、ed-2、in-1、in-2、in-3`）[CANAAN](https://www.pa-works.jp/works/canaan/)。電視剪輯的實際錄音、版本差異與其他用曲仍待原播掛字或官方分話資料。
 - 新增 4 部作品、17 個用途、14 個歌曲 ID、34 個錄音 ID、23 個發行品 ID、10 個影片 ID 及 42 個外連。Apple Music 香港、日本、台灣目錄分別新增 10、28、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,583 頁建置、公開 JSON、既有 ID、曲序、搜尋、17 個錨點及 3 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1101 批｜補收 2009 年夏季歌曲及跨季特別片尾
+
+- 《狼と香辛料II》按[日本電視台時段](https://spicy-wolf.com/anime/onair.html)及[本期唱片資料](https://spicy-wolf.com/disc/cd.html)分列單曲、伴奏及原聲帶的電視版。未把另行發行的第 0 話列入原播話數。
+- 《宙のまにまに》第 4 話換曲以[Lantis 單曲表](https://www.lantis.jp/special/coorie/hoshikuzu/)為據。第 9 話〈星のしずく〉作插曲。第 12 話片尾與插曲沿用原歌曲 ID。[創作者解說](https://www.lantis.jp/special/coorie/heavenlydays/)確認〈煌めきHarmonics〉用作插曲，話數待核。
+- 《青い花》第 11 話〈悲しみ知らん顔〉對照[空気公団](https://www.kukikodan.com/sfa/%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8E%E9%9D%92%E3%81%84%E8%8A%B1%E3%80%8F%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E7%99%BA%E5%A3%B2/)與[山崎ゆかり訪問](https://note.com/fine_duck222/n/n8d064d216176)。空気公団兩首歌的詞曲編按逐曲署名。末話片頭及片尾是否播出仍待核。
+- 《大正野球娘。》依[TBS 的製作記事](https://www.tbs.co.jp/anime/taisho/text/text0907.html)與[Lantis 曲目表](https://www.lantis.jp/artist/marble/news_1565233201.html)將第 1 話夢境中的〈パイノパイノパイ（東京節）〉另列插曲。LACM-4628 的發售資料相差一天，日期暫記至月份。
+- 《GA 芸術科アートデザインクラス》核對五組輪替片尾與[末話歌曲](https://www.marv.jp/titles/av/3437/)。《かなめも》分列[第 4 話](https://king-cr.jp/special/kanamemo/story.html)的歌唱段落和末話特別版。第 12 話〈椰子の実〉的原播演唱掛字待核。
+- 《豚のレバーは加熱しろ》對照[逐話曲表](https://www.mau2.com/anime/butanoliverhakanetusiro)與[末話延期公告](https://www.aniplex.co.jp/lineup/butaliver/news/detail/?id=64647)。首末話片尾用〈私が笑う理由は〉，實際錄音待核。保留原唱與角色合唱分別，沒有把[動畫盤第 5 軌](https://www.sonymusic.co.jp/artist/asca/info/555812)配到同曲序的其他歌曲。
+- `curated-5341`（`op-1、ed-1`）[狼と香辛料II](https://spicy-wolf.com/anime/onair.html)。原播剪輯及各版錄音對應仍待逐話掛字或唱片內頁核對。地區曲目只確認目錄。
+- `curated-6098`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3`）[宙のまにまに](https://www.marv.jp/special/soramani/index.html)。原播剪輯及各版錄音對應仍待逐話掛字或唱片內頁核對。地區曲目只確認目錄。
+- `curated-6164`（`op-1、ed-1、in-1`）[青い花](https://www.fujitv.co.jp/b_hp/aoihana/)。原播剪輯及各版錄音對應仍待逐話掛字或唱片內頁核對。地區曲目只確認目錄。
+- `curated-5141`（`op-1、ed-1、in-1`）[大正野球娘。](https://www.tbs.co.jp/anime/taisho/staffcast/staffcast.html)。原播剪輯及各版錄音對應仍待逐話掛字或唱片內頁核對。地區曲目只確認目錄。
+- `curated-5670`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6`）[GA 芸術科アートデザインクラス](https://www.marv.jp/titles/av/3903/)。依授權原片或分話用曲表補查劇中實際用曲、主題原播的剪輯與影碟特典。
+- `curated-5914`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5、in-6、in-7`）[かなめも](https://www.tv-tokyo.co.jp/contents/kanamemo/episodes/index.html)。原播掛字、實際剪輯、發行品及地區平台的對應待核。
+- `curated-142599`（`op-1、ed-1、ed-2`）[豚のレバーは加熱しろ](https://butaliver-anime.com/)。首末話片尾共用 ASCA 原歌曲識別碼，常規片頭與 Myuk 片尾為第 2–11 話。補詞曲編、兩張專輯的分碟曲位及港日曲目。終話實際剪輯待核。
+- 更新 2 個既有用途，保留原 ID。
+- 新增 6 部作品、33 個用途、29 個歌曲 ID、53 個錄音 ID、34 個發行品 ID、4 個影片 ID 及 108 個外連。Apple Music 香港、日本、台灣目錄分別新增 31、63、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,589 頁建置、公開 JSON、既有 ID、曲序、搜尋、35 個錨點及 3 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1102 批｜核對 2009 年夏季輪替片尾、繪圖歌及劇中演唱
+
+- 《懺・さよなら絶望先生》按[電視台原播表](https://king-cr.jp/special/zetsubou3/sch.html)、[逐話表](https://www.mau2.com/anime/sayonarazetubousensei-3)及[分段曲目](https://s.awa.fm/playlist/specific.thumb.sayonarazetsubousensei.20200617)保留第 13 話的一般片尾和 D 段片尾。第 12 話 C 段卡拉 OK 與片尾共用歌曲，演唱錄音待核。13 話繪圖歌各列當話演出，沒有套用前作音源。
+- 《よくわかる現代魔法》核對 [BS11 片頭片尾](https://www.bs11.jp/anime/post-29/)及[填詞者所屬公司](https://globe-eb.com/song2009.html)所列兩首如月ミオ插曲。第 2 話有演唱場面，未據此指定兩首的實際位置。
+- 《プリンセスラバー！》依[電視版資料](https://www.fwinc.co.jp/bd_dvd/32897/)及[第 12 話紀錄](https://www.mau2.com/anime/princesslover)分列兩首插曲，保留通常片尾的末話片位缺口。〈プリンセスラバー！〉在[實體專輯](https://akihata.jp/works/music/1469/)排第 3 軌，[香港數位版](https://music.apple.com/hk/song/6819544289)排第 2 軌。
+- 《NEEDLESS》依[逐話曲表](https://cal.syoboi.jp/tid/1678)及[樂隊專輯](https://firstcell.net/gargoyle/discographies/full-album/263.html)核對插曲。第 24 話片尾與前期片頭共用歌曲，當話片頭待核。後期片尾按[畑亜貴逐曲署名](https://akihata.jp/works/music/5451/)列成員，[廠牌介紹](https://www.lantis.jp/release-item/LASM-4029.html)與[配信名單](https://music.apple.com/jp/song/339140403)各有缺列，留待電視掛字與唱片內頁覆核。
+- `curated-6377`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-14、in-15、in-16`）[懺・さよなら絶望先生](https://king-cr.jp/special/zetsubou3/sch.html)。第 12 話卡拉 OK 的聲音來源、各話繪圖歌的個別錄音與掛字、地區播放權限仍待核。
+- `curated-5454`（`op-1、ed-1、in-1、in-2`）[よくわかる現代魔法](https://www.bs11.jp/anime/post-29/)。通常主題歌原播逐話、兩首如月ミオ插曲片位及各剪輯仍待核。秋季 Kids Station 為後續播出。
+- `curated-6201`（`op-1、ed-1、in-1、in-2`）[プリンセスラバー！](https://www.b-ch.com/titles/2445/)。末話片尾位置、第 8、10 話插曲說法與電視剪輯尚待原播核實。影碟附錄及另作 OVA 不列入。
+- `curated-6030`（`op-1、op-2、ed-1、ed-2、ed-3、in-1、in-2、in-3`）[NEEDLESS](https://madhouse.co.jp/works/tv_needless/)。第 24 話片頭索引互有差異，末話片尾及 Gargoyle 原播母帶待核。另發的聖リリィ学園短篇排除。
+- 新增 4 部作品、36 個用途、22 個歌曲 ID、54 個錄音 ID、24 個發行品 ID、8 個影片 ID 及 87 個外連。Apple Music 香港、日本、台灣目錄分別新增 32、51、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,593 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 2 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1103 批｜新增 2009 年春季入口並核對跨季歌曲及發行版別
+
+- 新增 2009 年春季入口。夏季開播的《エレメントハンター》按[共同製作資料](https://worldcontentmarket.com/wp-content/uploads/2020/09/NHK-Enterprises-Data-AnimeOthers.pdf#page=4)及[日本播出表](https://cal.syoboi.jp/tid/1675/time)分列三季。〈とにかく笑って！みらいオレンジ〉有[插曲及角色名義](https://victor-store.jp/item/7763)，仍欠分話證據，未把節目季度直接套給歌曲。
+- 《けいおん！》按 [TBS 節目](https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story00.html)區分首輪電視番外《冬の日！》與影碟首發後另播的番外。[唱片曲目](https://www.tbs.co.jp/anime/k-on/k-on_tv/disc/cd_2.html)分列四人、五人、錄音室、現場及練習版本。第 13 話〈ふわふわ時間〉和第 1 話〈一週間〉演出者待核。繁中名稱依[台灣授權目錄](https://hamivideo.hinet.net/product/292149.do?cs=2)。
+- 《涼宮ハルヒの憂鬱》依[京都動畫](https://www.kyotoanimation.co.jp/works/haruhi04/)與[電視台的 28 話說明](https://tv-aichi.co.jp/press_release/pdf/2020/press_20201210_2.pdf#page=1)採用 2009 年播序。第 6 話片尾與片頭共用歌曲，實際剪輯待核。第 25 話片頭和第 26 話兩首演出依該年話次定位。
+- 《ドッグシグナル》補冬季續播，[第 17 話](https://fugaku-inc.co.jp/news/dogsignal/ed17/)與[下一話](https://fugaku-inc.co.jp/news/dogsignal/ed18/)的公開片尾署名有別。〈雪月風花〉分列[實體專輯第 8 軌](https://wmg.jp/takahashiyu/discography/30262/)與[香港數位版第 7 軌](https://music.apple.com/hk/song/1784755717)。〈シュガースポット〉另核[早期預約卡帶 B 面](https://nishina247.jp/news/1929/)。
+- 《Buddy Daddies》首末話〈SHOCK!〉另列片尾，[末話節目日 3 月 31 日 24:00](https://www.pa-works.jp/information/10705/)對應 4 月 1 日。〈My Plan〉依[製作訪問](https://buddy-animeproject.com/special/interview/12.html)分開放送結尾與 CD 版。《ノケモノたちの夜》按[片桐訪談](https://www.vanitymix.jp/music/hakubi/)記首話片尾，補末話春季及[原聲帶](https://ototoy.jp/_/default/p/1701677)第 2、41 軌。第 6 話片頭及兩作片尾實際剪輯待核。
+- `curated-5945`（`op-1、ed-1、in-1`）[エレメントハンター](https://www2.nhk.or.jp/archives/movies/?id=D0009042765_00000)。原播音軌、播出版本與配信的個別錄音關係，以及插曲各話和季度仍待核。
+- `curated-5680`（`op-1、op-2、ed-1、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13`）[けいおん！](https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story00.html)。第一期標準原播與首輪電視番外用曲已盤點。部分劇中摘段的母帶、版本、剪輯及地區授權待查。影碟首發而其後另播的《ライブハウス！》另行盤點。
+- `curated-4382`（`op-1、op-2、op-3、ed-1、ed-2、ed-3、in-1、in-2、in-3`）[涼宮ハルヒの憂鬱（2009年版）](https://www.kyotoanimation.co.jp/works/haruhi04/)。集數以 2009 日本 TV 28 話編排為準。第 6 話特殊片尾之剪輯、未具一手分話證據的其他原曲和版本續查。
+- `curated-160514`（`op-1、ed-1`）[DOG SIGNAL](https://www.nhk.jp/p/ts/L5K8YJ2GK2/)。補第 11–20 話的冬季續播。第 17 話未列通常片尾。兩首補詞曲編、不同唱片版次、演唱會錄音及港日曲頁。
+- `curated-155907`（`op-1、ed-1、ed-2`）[Buddy Daddies](https://buddy-animeproject.com/)。首末話〈SHOCK!〉另記片尾，末話在春季首播。正篇第 2–11 話用一般片頭、片尾。補放送版及角色混音、DURDN 名義、港日曲頁與官方影片。
+- `curated-151679`（`op-1、ed-1、ed-2`）[ノケモノたちの夜](https://nokemono-anime.com/)。首話片尾用片頭歌，〈Rewrite〉自第 2 話起。補 4 月 2 日末話的春季、片尾署名、原聲帶第 2、41 軌、港日曲頁及官方影片。第 6 話片頭待核。
+- 更新 6 個既有用途，保留原 ID。
+- 新增 3 部作品、30 個用途、17 個歌曲 ID、94 個錄音 ID、39 個發行品 ID、30 個影片 ID 及 177 個外連。Apple Music 香港、日本、台灣目錄分別新增 84、88、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,598 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 8 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

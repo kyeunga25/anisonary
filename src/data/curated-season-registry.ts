@@ -1,3 +1,4 @@
+import { curated2009SpringSeeds } from "@/data/curated-seeds/2009/spring";
 import { curated2009SummerSeeds } from "@/data/curated-seeds/2009/summer";
 import { curated2009FallSeeds } from "@/data/curated-seeds/2009/fall";
 import { curated2010WinterSeeds } from "@/data/curated-seeds/2010/winter";
@@ -909,7 +910,7 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2009年秋アニメ",
     coverageNote: "已收錄部分日本電視動畫及其分話用曲，首播、續播與跨季資料仍在核對。",
     seeds: curated2009FallSeeds,
-    animeIds: [...curated2009SummerSeeds.filter((seed) => seed.seasonIds.includes("2009-fall")).map(curatedAnimeKey), ...curated2009FallSeeds.map(curatedAnimeKey)]
+    animeIds: [...curated2009SpringSeeds.filter((seed) => seed.seasonIds.includes("2009-fall")).map(curatedAnimeKey), ...curated2009SummerSeeds.filter((seed) => seed.seasonIds.includes("2009-fall")).map(curatedAnimeKey), ...curated2009FallSeeds.map(curatedAnimeKey)]
   },
   {
     id: "2009-summer",
@@ -919,7 +920,17 @@ export const curatedSeasonRegistry = validateCuratedSeasonRegistry([
     titleJa: "2009年夏アニメ",
     coverageNote: "已收錄部分日本電視動畫及其分話用曲，首播、續播與跨季資料仍在核對。",
     seeds: curated2009SummerSeeds,
-    animeIds: curated2009SummerSeeds.map(curatedAnimeKey)
+    animeIds: [...curated2009SpringSeeds.filter((seed) => seed.seasonIds.includes("2009-summer")).map(curatedAnimeKey), ...curated2009SummerSeeds.map(curatedAnimeKey)]
+  },
+  {
+    id: "2009-spring",
+    year: 2009,
+    quarter: "spring",
+    titleZhHant: "春季動畫",
+    titleJa: "2009年春アニメ",
+    coverageNote: "已收錄部分日本電視動畫及其分話用曲，首播、續播與跨季資料仍在核對。",
+    seeds: curated2009SpringSeeds,
+    animeIds: curated2009SpringSeeds.map(curatedAnimeKey)
   }
 ] as const);
 
