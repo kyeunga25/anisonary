@@ -1,9 +1,13 @@
 import type { PublicAnimeDetail, PublicTheme } from "@/types/public-api";
 
-// Both published IDs refer to 村下孝蔵's 初恋. Preserve each API identity.
-// https://tsukigakirei.jp/goods/cd/ and https://nakamura-kun.love/music/?id=ed
+// Preserve published identifiers for uses confirmed to share a composition.
 const sharedCompositions = new Map([
-  ["tsuki-ga-kirei-in-1-song", "ganbare-nakamura-kun-ed-1-song"]
+  // 村下孝蔵 初恋. https://tsukigakirei.jp/goods/cd/ and https://nakamura-kun.love/music/?id=ed
+  ["tsuki-ga-kirei-in-1-song", "ganbare-nakamura-kun-ed-1-song"],
+  // YOASOBI 祝福 in S1 and S2. Keep each published song and recording ID.
+  // https://gundam-official.com/witch-from-mercury/music/opening/ and https://times.abema.tv/articles/-/10040420
+  ["mobile-suit-gundam-the-witch-from-mercury-season-2-ed-2-song",
+    "mobile-suit-gundam-the-witch-from-mercury-op-1-song"]
 ]);
 
 type SongUse = Pick<PublicTheme, "id" | "type" | "sequence" | "titleJa" | "artistDisplayName"> & {
@@ -49,4 +53,20 @@ const recordingAliases = new Map([
 
 export function previousRecordingAnchor(anchorBase: string, recordingId: string) {
   return recordingAliases.get(`${anchorBase}-recording-${recordingId}`);
+}
+
+// A corrected YouTube ID must still accept the old fragment on its original page.
+const videoAliases = new Map([
+  ["boku-no-hero-academia-2-op-1:iQGAPewPH1s", "video-op-1-iqgapewph1s"]
+]);
+
+export function previousVideoAnchors(theme: Pick<PublicTheme, "id" | "type" | "sequence">, videoId: string) {
+  const aliases: string[] = [];
+  const originalUse = theme.id.match(/-(op|ed|in|ts)-([1-9]\d*)$/);
+  if (originalUse && (originalUse[1] !== theme.type.toLowerCase() || Number(originalUse[2]) !== theme.sequence)) {
+    aliases.push(`video-${originalUse[1]}-${originalUse[2]}-${videoId}`);
+  }
+  const corrected = videoAliases.get(`${theme.id}:${videoId}`);
+  if (corrected) aliases.push(corrected);
+  return aliases;
 }

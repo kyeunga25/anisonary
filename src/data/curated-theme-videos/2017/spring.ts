@@ -1,6 +1,7 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2017SpringThemeVideos = {
+  "21856:ED:1": [{"youtubeVideoId":"yzf6Gn5p-4g","title":"『だから、ひとりじゃない』 - Little Glee Monster","channelName":"Little Glee Monster","type":"full_music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "97903:OP:2": [
     {
       "youtubeVideoId": "1psLE9BzMRc",
@@ -195,7 +196,7 @@ export const curated2017SpringThemeVideos = {
       "embedAvailability": "unknown"
     },
     {
-      "youtubeVideoId": "iqgapewph1s",
+      "youtubeVideoId": "iQGAPewPH1s",
       "title": "ピースサイン｜TOHO 無字幕原播片頭",
       "channelName": "TOHO animation",
       "type": "creditless_op",
@@ -213,6 +214,25 @@ export const curated2017SpringThemeVideos = {
       "officialStatus": "official",
       "embeddable": false,
       "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "MJeqcGPtTqQ",
+      "title": "空に歌えば｜amazarashi 官方 MV",
+      "channelName": "amazarashi Official YouTube Channel",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
+    },
+    {
+      "youtubeVideoId": "MdWpNZYf6xM",
+      "title": "空に歌えば (TV edit.)｜唱片公司正式音源",
+      "channelName": "amazarashi - Topic",
+      "type": "art_track",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown",
+      "recordingId": "boku-no-hero-academia-2-op-2-song-tv-edit"
     }
   ],
   "21856:ED:2": [
@@ -234,6 +254,15 @@ export const curated2017SpringThemeVideos = {
       "embeddable": false,
       "embedAvailability": "unknown",
       "recordingId": "boku-no-hero-academia-2-ed-2-song-original"
+    },
+    {
+      "youtubeVideoId": "sGIzJPyeGwg",
+      "title": "だってアタシのヒーロー。｜LiSA 官方 MV",
+      "channelName": "LiSA Official YouTube",
+      "type": "music_video",
+      "officialStatus": "official",
+      "embeddable": false,
+      "embedAvailability": "unknown"
     }
   ],
   "97670:OP:1": [
