@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1104 批起接續 2009 年春季及跨季標準電視動畫，逐季倒序至 2007 年。並行核對既有作品的季別、逐話用曲、發行版本及香港曲目。 |
-| 下批位置 | 第 1104 批接續 2009 年春季《鋼の錬金術師 FULLMETAL ALCHEMIST》《咲-Saki-》《初恋限定。》《東のエデン》《リストランテ・パラディーゾ》，分查長篇續播與海外版差異。 |
+| 下批位置 | 第 1107 批接續 2009 年春季《バスカッシュ！》《ハヤテのごとく!!》《戦国BASARA》《タユタマ -Kiss on my Deity-》，核對角色錄音、跨季終話和各版曲序。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1103 批。已登記 71 季，基本資料或用途季度待核 1,360 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1106 批，正式站已驗收到第 1103 批。本機已登記 71 季，基本資料或用途季度待核 1,359 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `4f4997f5e53a6577b477c71812b8e632959fd60b`／[batch1103-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1103-japanese-tv)。 |
 | 發布提交 | [PR #386](https://github.com/kyeunga25/anisonary/pull/386) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52730701198)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52732686180)及正式網站均通過。資料部署版本 `ba76e6b8` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1101–1103 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1104–1106 批待集中發布。相對正式基線新增 98 個用途 ID、實質更新 12 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24773,6 +24773,57 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 6 個既有用途，保留原 ID。
 - 新增 3 部作品、30 個用途、17 個歌曲 ID、94 個錄音 ID、39 個發行品 ID、30 個影片 ID 及 177 個外連。Apple Music 香港、日本、台灣目錄分別新增 84、88、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,598 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 8 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1104 批｜核對鋼之鍊金術師FA等五作的跨季歌曲與例外演出
+
+- 《鋼の錬金術師 FULLMETAL ALCHEMIST》按[原作動畫官網的主題曲](https://www.hagaren.jp/fa/about/artist.html)與[逐話資料](https://www.mau2.com/anime/haganenorenkinjutusi-r2/ep/64)分列 6 季。末話〈RAY OF LIGHT〉作插曲，〈ホログラム〉作片尾。[小提琴演奏資料](https://www.aniplex.co.jp/lineup/hagarenfa/news/detail/?id=9761)與逐話索引分列，〈Sorrowful Stone〉第 57 話及〈Crime and Punishment〉第 54 話仍待核。
+- 《咲-Saki-》按[片方唱片目錄](https://saki-anime.com/1st/goods_cd.html)及[各局名單](https://www.mau2.com/anime/saki)區分〈Glossy:MMM〉的片頭、首末局片尾及[第 24 局](https://saki-anime.com/1st/story_24.html)吉他編曲。演奏者及與原聲帶的錄音關係未明。《初恋限定。》分列[第 6、9 話特別片尾](https://www.mau2.com/anime/hatukoilimited)及[原聲帶曲序](https://www.oricon.co.jp/prof/183/products/820390/1/)。
+- 《東のエデン》採[日本原播片頭](https://www.sonymusic.co.jp/artist/Oasis/info/291452)，另記[北美版本差異](https://animesuperhero.com/otakon2010-industry-panel-reports/)。〈Reveal the World〉列[第 11 話](https://www.mau2.com/anime/higasinoeden/ep/11)，第 1、6 話仍待逐場資料。《リストランテ・パラディーゾ》分列[第 10 話片尾](https://iroha48.com/ra/ristorante_paradiso/dt_ristorante_paradiso.html)的演出名義與一般片尾，另對照[原聲帶](https://www.jvcmusic.co.jp/flyingdog/-/Discography/-/VTCL-60134.html)核對兩首插曲。
+- `curated-5114`（`op-1、op-2、op-3、op-4、op-5、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、in-1、in-2、in-3、in-4`）[鋼の錬金術師 FULLMETAL ALCHEMIST](https://www.aniplex.co.jp/lineup/hagarenfa/)。正式 TV 尺寸、實體單曲、原聲帶及精選集已核。少數劇中用段的實際剪輯、授權線上版本及其他具名原聲素材待再核。
+- `curated-5671`（`op-1、op-2、ed-1、ed-2、ed-3、ed-4、in-1、in-2`）[咲-Saki-](https://saki-anime.com/1st/)。獨立逐話表已核。播出剪輯與單曲錄音關係、地區正版供應待進一步錄音資料或平台頁。 台灣 DVD 的中文名稱可見於零售目錄，待取得發行商的節目資料後再核。
+- `curated-5150`（`op-1、ed-1、ed-2、ed-3`）[初恋限定。](https://www.jcstaff.co.jp/sakuhin/nenpyo/2009/04_hatsukoi/hatsukoi.htm)。首末及兩首特別片尾已核。正版地區曲目、實播母帶與個別剪輯待進一步資料。
+- `curated-5630`（`op-1、ed-1、in-1`）[東のエデン](https://www.production-ig.co.jp/works/juiz/)。日本原播的各用途片位、錄音剪輯及具體地區入口依來源查核。
+- `curated-5984`（`op-1、ed-1、ed-2、in-1、in-2`）[リストランテ・パラディーゾ](https://davidproduction.jp/works/detail/?id=1&page=1)。不同弾き語り錄音與日本實際播出剪輯的關係待核。
+- 新增 5 部作品、36 個用途、27 個歌曲 ID、68 個錄音 ID、54 個發行品 ID、25 個影片 ID 及 156 個外連。Apple Music 香港、日本、台灣目錄分別新增 69、82、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,603 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 6 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1105 批｜補收 2009 年春季六作並核對 2023 年先播及跨季歌曲
+
+- 《PandoraHearts》分列懷錶與鋼琴旋律，以及[第 25 話人聲插曲](https://fictionjunction.com/discography/3575/)。《First Smile》兩首片尾的[實體版第 13、14 軌](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A019251/VTCL-70005.html)和[數位版第 12、13 軌](https://music.apple.com/hk/song/1526082456)分開記錄。《07-GHOST》依[製作方解說](https://07-ghost.net/blog/entry/20091030_205.html)分列兩種片尾前奏，逐話分配待核。
+- 《戦場のヴァルキュリア》依[音樂製作人訪談](https://www.valkyria-anime.com/special/dvdcomment/staff.html)把第 16 話市場場景的管弦樂與第 18 話ロージー演唱連為同曲。樂手和編曲待核。《アスラクライン》依[逐話表](https://www.mau2.com/anime/asuracryin)分列〈Spiral〉的片頭及第 13 話著陸插曲，沿用第二期同曲的歌曲識別碼。
+- 《グイン・サーガ》按[官方唱片說明](https://www.guinsaga.net/dvdcd/cd03.html)把〈マリウスの歌〉的角色演唱與カノン翻唱分開，劇中歌唱人員待核。《シャングリ・ラ》的 midori 原片尾與 [Hitomi 專輯版](https://www.jvcmusic.co.jp/flyingdog/-/Discography/A018097/VTCL-60285.html)分列，兩首插曲的播出集數仍未確認，包括 [May'n 確認曾用於正篇的抒情版](https://ameblo.jp/mayn-blog/entry-10734013222.html)。
+- 《冒険者になりたいと都に出て行った娘がSランクになってた》依[9 月 28 日 AT-X 先播](https://prtimes.jp/main/html/rd/p/000007165.000014827.html)補夏季。《シャドウバースＦ》[第 64 話](https://www.tv-tokyo.co.jp/anime/shadowverse-f/episodes/index_4.html)和《カードファイト!! ヴァンガード will+Dress Season3》[第 13 話](https://www.tvguide.or.jp/db/anime/cf_vanguard/willdress_season3/episode13/)補秋季。〈BLUE BUD〉分列香港目錄的 [TV Size](https://music.apple.com/hk/song/1805783841) 與[完整版](https://music.apple.com/hk/song/1795905514)，第 1 話特殊片尾另待逐話證據。
+- `curated-5530`（`op-1、ed-1、ed-2、in-1、in-2`）[PandoraHearts](https://www.tbs.co.jp/anime/ph/introduction/introduction.html)。正篇片位已交叉核對，實播及發行母帶、其他有名配樂的逐話位置和地區正版目錄待核。
+- `curated-5525`（`op-1、ed-1、in-1`）[07-GHOST](https://07-ghost.net/)。實播和商品音源已分列，尚待原片對照剪輯差異、官方網上影片及地區曲目。
+- `curated-5507`（`op-1、op-2、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4`）[戦場のヴァルキュリア](https://a1p.jp/works/valkyria-anime/)。原播用剪輯與發行曲母帶、未公開官方影片及地區播放授權待核。
+- `curated-5342`（`op-1、ed-1、in-1`）[アスラクライン](https://king-cr.jp/special/asura/)。各話實際剪輯與 CD 母帶關係、地區播放及官方無字幕片頭尾入口待核。
+- `curated-5041`（`op-1、ed-1、in-1、in-2`）[グイン・サーガ](https://www.guinsaga.net/)。續查原播或唱片原冊的各剪輯、精確製作者名義、官方影片與正版地區供應。
+- `curated-5220`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4、in-5、in-6`）[シャングリ・ラ](https://www.gonzo.co.jp/works/shangri-la/index.html)。續查電視版實際剪輯與母帶對照、官方無字幕片尾及公開地區曲目。
+- `curated-163136`（`op-1、ed-1`）[シャドウバースF セブンシャドウズ編](https://anime.shadowverse.jp/)。補 10 月 7 日第 64 話的秋季用途，核對〈シェケナーレ〉八版單曲和三版專輯。特殊話另待核。
+- `curated-150970`（`op-1、ed-1`）[カードファイト!! ヴァンガード will+Dress Season3](https://anime.cf-vanguard.com/vgd/archive/)。補第 13 話秋季用途、兩個官方影片和〈BLUE BUD〉的電視版及完整版曲目。第 1 話片尾待第一方逐話資料。
+- `curated-156184`（`op-1、ed-1`）[冒険者になりたいと都に出て行った娘がＳランクになってた](https://s-rank-musume.com/)。9 月 28 日 AT-X 有電視先播，兩曲補夏季用途。另核實專輯版別、伴奏及港日曲序。
+- 更新 6 個既有用途，保留原 ID。
+- 新增 6 部作品、34 個用途、29 個歌曲 ID、74 個錄音 ID、45 個發行品 ID、21 個影片 ID 及 128 個外連。Apple Music 香港、日本、台灣目錄分別新增 56、66、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,609 頁建置、公開 JSON、既有 ID、曲序、搜尋、40 個錨點及 4 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1106 批｜核實春季六作、懷錶旋律及跨季歌曲的版別與曲序
+
+- 《クロスゲーム》沿[東京電視台公告](https://www.tv-tokyo.co.jp/contents/crossgame/news/index.html)分列五首片尾、繪畫歌與其聖誕版播出預告。〈恋焦がれて見た夢〉第 1 話有[放送用長版](https://www.youtube.com/watch?v=9XsldRCVQEg)，第 30、31 話另作插曲。〈Summer rain〉[數位專輯混音](https://music.apple.com/hk/song/345139628)與單曲分列。《花咲ける青少年》依[唱片目錄](https://shop.mu-mo.net/avx/sv/item1?categ_id=100&jsiteid=mumo&seq_exhibit_id=17067)列兩曲及伴奏，港日逐曲入口待核。
+- 《Phantom ～Requiem for the Phantom～》第 9 話車內電台復用[片頭曲](https://www.nitroplus.co.jp/news/2009/658.php)。第 15、20 話懷錶奏〈Jesus Is Calling〉，[遊戲原聲帶](https://www.nitroplus.co.jp/goods/dvdcd/543.php)僅證唱片曲位，電視演出名義仍待查。《神曲奏界ポリフォニカ クリムゾンS》末話以〈phosphorus〉作片尾。《蒼天航路》兩首電視版見 [VAP 原聲帶](https://store.vap.co.jp/syousai.asp?item=VPCG-84898)第 1、23 軌。
+- 《ティアーズ・トゥ・ティアラ》[終話片尾](https://t3blog.seesaa.net/article/129591521.html)由 Suara 演唱〈memory〉。英語版是遊戲片尾，分列[實體第 12 軌](https://fixrecords.com/kiga9/)與[數位第 10 軌](https://music.apple.com/hk/song/543838518)。終話的語言和剪輯、兩段合唱的逐軌名義及先行網播版本仍待查。
+- 《うちの師匠はしっぽがない》按 [9 月 30 日首播](https://shippona-anime.com/onair/)補夏季。《あやかしトライアングル》按[重播及後續新話](https://ayakashitriangle-anime.com/onair/)補夏季。《EDENS ZERO 第 2 期》[第 50 話](https://cal.syoboi.jp/tid/6634/time)節目日 9 月 30 日 25:10，實際播出是 10 月 1 日，後期兩曲補秋季。
+- `curated-5941`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、in-1、in-2`）[クロスゲーム](https://www.tv-tokyo.co.jp/contents/crossgame/)。已核正篇片頭、五次片尾及有證的插入歌曲。其餘逐話片位、另版錄音及地區播放待核。
+- `curated-5835`（`op-1、ed-1`）[花咲ける青少年](https://kenmedia.jp/distribution/private-list/%E8%8A%B1%E5%92%B2%E3%81%91%E3%82%8B%E9%9D%92%E5%B0%91%E5%B9%B4-vol-1/)。主題歌已核。無編號特輯用曲、個別話數剪輯與《立人のテーマ》演唱版是否入正篇，待原播掛字或製作方逐話曲表。
+- `curated-5682`（`op-1、op-2、ed-1、ed-2、in-1、in-2`）[Phantom ～Requiem for the Phantom～](https://www.tv-tokyo.co.jp/contents/phantom/)。原播剪輯與物理唱片的音源關係、未核官方影片及地區曲目待追查。
+- `curated-5504`（`op-1、ed-1、ed-2`）[神曲奏界ポリフォニカ クリムゾンS](https://www.ponycanyon.co.jp/kattoku_anime/other.html)。各話原播剪輯與實體音源的對應、角色歌是否入劇、官方影片和地區曲目待核。
+- `curated-5226`（`op-1、ed-1`）[蒼天航路](https://www.ntv.co.jp/souten/)。片頭及片尾已按日本電視版確認。集內其他演唱、剪輯和各地播放待核。
+- `curated-3594`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3`）[ティアーズ・トゥ・ティアラ](https://t3blog.seesaa.net/)。TV 正篇片頭、片尾和已證插入曲已分列。4 月 3 日先行網播剪輯與其他未標名唱段待取得可對照的原播資料。
+- `curated-137341`（`op-1、ed-1`）[うちの師匠はしっぽがない](https://shippona-anime.com/)。按 TOKYO MX 9 月 30 日 22:30 首播補夏季，另列角色翻唱、〈幻愛遊戯〉英語重錄及 Hinano 伴奏曲位。
+- `curated-142849`（`op-1、ed-1`）[あやかしトライアングル](https://ayakashitriangle-anime.com/)。分清 7 月重播與第 7 話起的夏季首播。補八曲單曲、WONK 混音、現場版、片尾曲 TV 版與數位伴奏。片尾曲編曲待核。
+- `curated-144932`（`op-2、ed-2`）[EDENS ZERO 第2期](https://edens-zero.net/anime/)。日本電視台第 50 話節目日 9 月 30 日 25:10，實際 10 月 1 日。後期兩曲補秋季，〈my star〉的 7 月先行及 8 月雙曲版分列。
+- 更新 6 個既有用途，保留原 ID。
+- 新增 6 部作品、28 個用途、25 個歌曲 ID、65 個錄音 ID、101 個發行品 ID、24 個影片 ID 及 142 個外連。Apple Music 香港、日本、台灣目錄分別新增 51、85、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,615 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 10 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

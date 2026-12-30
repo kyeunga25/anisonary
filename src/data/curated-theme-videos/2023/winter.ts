@@ -1,6 +1,8 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2023WinterThemeVideos = {
+  "142849:OP:1": [{"youtubeVideoId":"SilkptdYBAE","title":"TV アニメ「あやかしトライアングル」ノンクレジットOP映像｜フィロソフィーのダンス「熱風は流転する」","channelName":"アニプレックス チャンネル","type":"creditless_op","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"AmWqt4tWE4w","title":"フィロソフィーのダンス「熱風は流転する」MV","channelName":"フィロソフィーのダンス Official YouTube Channel","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "142849:ED:1": [{"youtubeVideoId":"1Ay0isUi9qQ","title":"TV アニメ「あやかしトライアングル」ノンクレジットED映像｜MIMiNARI「厭わない feat. 富田美憂,市ノ瀬加那」","channelName":"アニプレックス チャンネル","type":"creditless_ed","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"},{"youtubeVideoId":"sYtqSTqyNQw","title":"TVアニメ「あやかしトライアングル」✖ MIMiNARI「厭わない feat. 富田美憂,市ノ瀬加那」コラボレーションミュージックビデオ","channelName":"アニプレックス チャンネル","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "154982:OP:1": [{
     youtubeVideoId: "wGliHwjmSxc",
     title: "ノンクレジットOP - 打首獄門同好会「シュフノミチ」 | 極主夫道 | Netflix Japan",

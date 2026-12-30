@@ -1,3 +1,4 @@
+import assert from "node:assert/strict";
 import { buildRelatedUses, previousRecordingAnchor } from "@/data/related-uses";
 import { expect, it } from "vitest";
 import { ApiProvider } from "@/data/api-provider";
@@ -42,8 +43,9 @@ it("serves consistent public JSON for every reviewed season and work", async () 
 
 it("keeps reviewed uses and sources consistent across search and playlists", async () => {
   const animeById = new Map(curatedAnimeDetails.map((detail) => [detail.id, detail]));
+  // Use lightweight assertions inside full-catalogue loops and keep the failing ID in diagnostics.
   for (const seed of curatedAnimeSeeds) {
-    expect(animeById.has(seed.id), `Missing reviewed work: ${seed.id}`).toBe(true);
+    assert.ok(animeById.has(seed.id), `Missing reviewed work: ${seed.id}`);
     if (seed.anilistId === undefined) {
       const detail = animeById.get(seed.id)!;
       expect(detail.anilistUrl).toBeUndefined();
@@ -51,7 +53,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
     }
   }
   for (const detail of curatedAnimeDetails) {
-    expect(JSON.stringify(detail), detail.slug).not.toMatch(/example\.(?:com|test)|mock-posters/);
+    assert.doesNotMatch(JSON.stringify(detail), /example\.(?:com|test)|mock-posters/, detail.slug);
   }
 
   const search = await loadCatalogSearchData(reviewedApiProvider(), true);
@@ -69,7 +71,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
   for (const entry of search.entries) {
     const slug = entry.anime.slug;
     expect(entry.anime, slug).toEqual(anime.get(slug));
-    expect(entry.seasons.map((season) => season.id).sort(), slug).toEqual(seasonsBySlug.get(slug)?.sort());
+    assert.deepEqual(entry.seasons.map((season) => season.id).sort(), seasonsBySlug.get(slug)?.sort(), slug);
   }
   const index = buildCatalogSearchIndex(search.entries);
   // A season directory counts confirmed uses in that quarter, rather than all
@@ -90,8 +92,8 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
   expect(rows).toHaveLength(themeCount);
   expect(new Set(rows.map((row) => `${row.anime.slug}:${row.theme?.id}`)).size).toBe(themeCount);
   for (const row of rows) {
-    expect(row.anime.seasons.some((season) => season.id === row.season.id)).toBe(true);
-    expect(playlistRowHref(row)).toBe(`/anime/${row.anime.slug}/#theme-${encodeURIComponent(row.theme!.id)}`);
+    assert.ok(row.anime.seasons.some((season) => season.id === row.season.id), row.anime.slug);
+    assert.equal(playlistRowHref(row), `/anime/${row.anime.slug}/#theme-${encodeURIComponent(row.theme!.id)}`);
   }
   // Corrected insert and general theme songs keep their IDs without becoming OP/ED.
   const filterOptions = {
@@ -107,7 +109,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
   expect(getPlaylistRows(index, { ...filterOptions, type: "ED" }).every((row) => row.theme!.type === "ED")).toBe(true);
   for (const seed of curatedAnimeSeeds) {
     for (const authored of seed.themes.filter((theme) => theme.id)) {
-      expect(animeById.get(seed.id)!.themes.some((theme) => theme.id === authored.id && theme.type === authored.type)).toBe(true);
+      assert.ok(animeById.get(seed.id)!.themes.some((theme) => theme.id === authored.id && theme.type === authored.type), authored.id ?? seed.id);
     }
   }
   // Official external videos remain discoverable before embedding metadata is
@@ -139,7 +141,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
     const work = index[position]!;
     const memberships = entry.seasons.map(({ id }) => id);
     const useSeasons = (theme: { seasonIds?: string[] }) => [...(theme.seasonIds ?? memberships)].sort();
-    expect(work.themes.map(useSeasons), work.slug).toEqual(entry.anime.themes.map(useSeasons));
+    assert.deepEqual(work.themes.map(useSeasons), entry.anime.themes.map(useSeasons), work.slug);
     const originalFields = [
       entry.seasons.map((season) => buildAnimeSearchText(entry.anime, season)).join(" "),
       ...entry.anime.themes.map(buildThemeSearchText),
@@ -162,7 +164,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
       const indexed = indexedFields[field]!;
       const dropped = original.split(" ").find((word) => !indexed.includes(word));
       const introduced = indexed.split(" ").find((word) => !original.includes(word));
-      expect(dropped ?? introduced, work.slug).toBeUndefined();
+      assert.equal(dropped ?? introduced, undefined, `${work.slug} search field ${field}`);
     }
   }
   const serialized = serializeCompactSearchIndex(index.map(compactSearchAnime));
@@ -179,12 +181,12 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
   for (const seed of curatedAnimeSeeds.filter((seed) => seed.metadataVerifiedAt && seed.themes.some((theme) => theme.evidence))) {
     const detail = animeById.get(seed.id)!;
     const updates = new Map(seed.metadataSources?.map((source) => [source.url, source.verifiedAt]));
-    expect(detail.verifiedAt).toBe([seed.metadataVerifiedAt!, ...updates.values()].sort().at(-1));
+    assert.equal(detail.verifiedAt, [seed.metadataVerifiedAt!, ...updates.values()].sort().at(-1), seed.id);
     for (const source of detail.sources) {
-      expect(source.verifiedAt, `${seed.id}: ${source.url}`).toBe(updates.get(source.url) ?? seed.metadataVerifiedAt);
+      assert.equal(source.verifiedAt, updates.get(source.url) ?? seed.metadataVerifiedAt, `${seed.id}: ${source.url}`);
     }
     for (const source of seed.metadataSources ?? []) {
-      expect(detail.sources.find((published) => published.url === source.url)).toEqual(source);
+      assert.deepEqual(detail.sources.find((published) => published.url === source.url), source, `${seed.id}: ${source.url}`);
     }
   }
   // Newly announced uses can opt out of inheriting evidence reviewed for older songs.
@@ -194,9 +196,11 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
       const published = animeById.get(seed.id)!.themes.find((theme) => authored.id
         ? theme.id === authored.id
         : theme.type === authored.type && theme.sequence === authored.sequence)!;
-      expect(published, seed.id + ': ' + (authored.id ?? authored.type + ':' + authored.sequence)).toBeDefined();
-      expect(published.sources.map((source) => source.url).sort()).toEqual(
-        [...new Set(authored.sources!.map((source) => source.url))].sort()
+      assert.ok(published, seed.id + ': ' + (authored.id ?? authored.type + ':' + authored.sequence));
+      assert.deepEqual(
+        published.sources.map((source) => source.url).sort(),
+        [...new Set(authored.sources!.map((source) => source.url))].sort(),
+        published.id
       );
       if (!published.sources.some((source) => source.role === "first_party")) {
         expect(published.seasonIds).toEqual([]);
@@ -206,7 +210,7 @@ it("keeps reviewed uses and sources consistent across search and playlists", asy
         expect(published.dataStatus?.followUp?.some((gap) => gap.fields.includes("basic_evidence") && gap.fields.includes("use_quarters"))).toBe(true);
         expect(published.evidence?.some((evidence) => evidence.target === "anime_use")).not.toBe(true);
       }
-      expect(published.sources.some((source) => source.role === "cross_check")).toBe(true);
+      assert.ok(published.sources.some((source) => source.role === "cross_check"), published.id);
     }
   }
 }, 20_000);
