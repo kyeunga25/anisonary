@@ -334,6 +334,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "兩期片頭使用同曲，第一期原聲帶有明示 TV Size。",
           "resumeWhen": "比對第二期授權片頭與第一期原聲帶，確認片頭聲軌有無另製。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "lyrics",
+            "platform_links"
+          ],
+          "note": "〈ClassicaLoid ～クラシカロイドのテーマ～〉的以下資料仍待核實。",
+          "resumeWhen": "查閱片頭的原播掛字或唱片內頁，確認是否有歌詞及填詞署名。按發行品和曲序查核香港等地的正版曲目頁。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -1000,6 +1009,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈出発進行!!伝説へ ～新世界から第4楽章より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -1664,6 +1685,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈無敵のソナタ ～交響曲第7番より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -2337,6 +2370,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈ラブゲーム大作戦 ～フィガロの結婚より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -3100,6 +3145,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "platform_availability"
+          ],
+          "note": "〈小犬のカーニバル ～小犬のワルツより～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -3505,6 +3561,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈Life is beautiful ～ザ・グレートより～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -3536,15 +3603,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "つんく♂クラシカロイド楽団 with 鈴木俊介"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.classicaloid.net/cd/series1.html",
-          "label": "Sunrise Music、MOVIC｜第一期專輯與原聲帶完整曲序",
+          "label": "動畫官網｜第一期發行頁及 Vol.2／Vol.3 發售前曲目公告",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://www.classicaloid.net/musik/series1.html",
@@ -3590,10 +3657,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.2 全長及曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.2 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://itunes.apple.com/lookup?id=1655557423&country=tw",
@@ -3643,6 +3710,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.netoff.co.jp/detail/0012499490/",
+          "label": "ネットオフ｜GBCL-2017 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -3713,9 +3787,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.classicaloid.net/cd/series1.html"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.netoff.co.jp/detail/0012499490/"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2017"
         },
         {
@@ -4018,13 +4093,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "How to Win! ～トッカータとフーガより～",
               "recordingId": "classicaloid-how-to-win-song-original",
-              "position": 5,
+              "position": 2,
               "disc": 1
             },
             {
               "title": "How to Win! ～トッカータとフーガより～（Inst）",
               "recordingId": "classicaloid-how-to-win-song-instrumental",
-              "position": 14,
+              "position": 10,
               "disc": 1
             }
           ],
@@ -4107,6 +4182,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈How to Win! ～トッカータとフーガより～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -4711,6 +4798,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈愛の矢の夢〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -5313,6 +5412,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈アイネクライネ・夜のムジーク〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -5979,6 +6090,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈Song for the moon ～月光より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -6644,6 +6767,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈愛の鐘 ～ラ・カンパネラより～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -7056,6 +7191,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈ソルティソルティ〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -7722,6 +7868,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈make the revolution ～ワルキューレの騎行より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -7753,15 +7911,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "布袋寅泰"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.classicaloid.net/cd/series1.html",
-          "label": "Sunrise Music、MOVIC｜第一期專輯與原聲帶完整曲序",
+          "label": "動畫官網｜第一期發行頁及 Vol.2／Vol.3 發售前曲目公告",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://www.classicaloid.net/musik/series1.html",
@@ -7807,10 +7965,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=143",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.3 全長及曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.3 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://itunes.apple.com/lookup?id=1654139900&country=tw",
@@ -7860,6 +8018,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.suruga-ya.jp/product/detail/120099459",
+          "label": "駿河屋｜GBCL-2018 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -7930,9 +8095,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.classicaloid.net/cd/series1.html"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=143",
+            "https://www.suruga-ya.jp/product/detail/120099459"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2018"
         },
         {
@@ -8324,6 +8490,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈大宇宙音楽讃歌No.9 ～交響曲第9番より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -8990,6 +9168,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈GOING SWEET HOME ～新世界から第2楽章より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -9021,15 +9211,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "布袋寅泰"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.classicaloid.net/cd/series1.html",
-          "label": "Sunrise Music、MOVIC｜第一期專輯與原聲帶完整曲序",
+          "label": "動畫官網｜第一期發行頁及 Vol.2／Vol.3 發售前曲目公告",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://www.classicaloid.net/musik/series1.html",
@@ -9075,10 +9265,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=143",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.3 全長及曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.3 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://itunes.apple.com/lookup?id=1654139706&country=tw",
@@ -9107,6 +9297,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.suruga-ya.jp/product/detail/120099459",
+          "label": "駿河屋｜GBCL-2018 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -9177,9 +9374,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.classicaloid.net/cd/series1.html"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=143",
+            "https://www.suruga-ya.jp/product/detail/120099459"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2018"
         },
         {
@@ -9350,7 +9548,7 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "豊穣の夢 ～エリーゼのためにより～",
               "recordingId": "classicaloid-houjou-no-yume-song-original",
-              "position": 4,
+              "position": 5,
               "disc": 1
             }
           ],
@@ -9415,6 +9613,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈豊穣の夢 ～エリーゼのためにより～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -10018,6 +10227,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈情熱について語るべき2、3の真実 ～田園より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -10684,6 +10905,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈Mephisto Sheriff ～メフィスト・ワルツより～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -11348,6 +11581,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈革命賛歌 ～ニュルンベルクのマイスタージンガーより～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -12014,6 +12259,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈HAVE A NICE DAY! ～オーボエ協奏曲より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -12679,6 +12936,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈GOING SWEET HOME ～新世界から第2楽章より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -13333,6 +13602,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈ジャパニメーション英雄ポロネーズ〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -13745,6 +14026,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈愛だけがすべてじゃない！〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -14410,6 +14702,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈闇を切り裂く光 ～ジークフリートの葬送行進曲より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -15083,6 +15387,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈運命、崩れ落ちる。 ～交響曲第5番より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -15759,6 +16075,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈出発進行!!伝説へ ～新世界から第4楽章より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -16435,6 +16760,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈無敵のソナタ ～交響曲第7番より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -17119,6 +17453,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈ラブゲーム大作戦 ～フィガロの結婚より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -17879,6 +18222,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈小犬のカーニバル ～小犬のワルツより～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -18303,6 +18655,14 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈Life is beautiful ～ザ・グレートより～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -18336,15 +18696,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "つんく♂クラシカロイド楽団 with 鈴木俊介"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.classicaloid.net/cd/series1.html",
-          "label": "Sunrise Music、MOVIC｜第一期專輯與原聲帶完整曲序",
+          "label": "動畫官網｜第一期發行頁及 Vol.2／Vol.3 發售前曲目公告",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://www.classicaloid.net/musik/series1.html",
@@ -18369,10 +18729,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
         },
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.2 全長及曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.2 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://itunes.apple.com/lookup?id=1655557423&country=tw",
@@ -18443,6 +18803,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.netoff.co.jp/detail/0012499490/",
+          "label": "ネットオフ｜GBCL-2017 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -18499,9 +18866,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.classicaloid.net/cd/series1.html"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.netoff.co.jp/detail/0012499490/"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2017"
         },
         {
@@ -18820,13 +19188,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "How to Win! ～トッカータとフーガより～",
               "recordingId": "classicaloid-how-to-win-song-original",
-              "position": 5,
+              "position": 2,
               "disc": 1
             },
             {
               "title": "How to Win! ～トッカータとフーガより～（Inst）",
               "recordingId": "classicaloid-how-to-win-song-instrumental",
-              "position": 14,
+              "position": 10,
               "disc": 1
             }
           ],
@@ -18916,9 +19284,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "fields": [
             "recording_format"
           ],
-          "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
-          "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
-          "checkedAt": "2026-12-04"
+          "note": "第 12 話的逐話索引記有劇中用曲，第 13、23 話的索引記法不一。各段的正唱、伴奏及剪輯尚待比對。",
+          "resumeWhen": "取得第 12、13、23 話的日本 TV 版或相符正版發行，逐段核對掛字及聲軌，對照全長、伴奏與 TV 剪輯。",
+          "checkedAt": "2026-12-30"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈How to Win! ～トッカータとフーガより～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -19595,6 +19972,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈愛の鐘 ～ラ・カンパネラより～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -20012,6 +20398,14 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈ソルティソルティ〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -20698,6 +21092,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈make the revolution ～ワルキューレの騎行より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -21305,6 +21708,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈情熱について語るべき2、3の真実 ～田園より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -21981,6 +22393,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈革命賛歌 ～ニュルンベルクのマイスタージンガーより～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -22649,6 +23070,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "同一歌曲連到有來源的發行音源，逐話重用段落的剪輯及聲軌尚待區分。",
           "resumeWhen": "取得日語正版正片與掛字後，逐段比對首播聲軌、TV Size、全長與伴奏。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video",
+            "platform_availability"
+          ],
+          "note": "〈闇を切り裂く光 ～ジークフリートの葬送行進曲より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。核對各地正式曲目頁列明的播放或購買條件。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -22681,15 +23111,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "tofubeats"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.2 全長曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.2 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4715",
@@ -22753,6 +23183,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.netoff.co.jp/detail/0012499490/",
+          "label": "ネットオフ｜GBCL-2017 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -22820,9 +23257,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.netoff.co.jp/detail/0012499490/"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2017"
         },
         {
@@ -23104,13 +23542,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "みかんゾンビマーチ ～トルコ行進曲より～",
               "recordingId": "classicaloid-mikan-zombi-march-song-original",
-              "position": 7,
+              "position": 3,
               "disc": 1
             },
             {
               "title": "みかんゾンビマーチ ～トルコ行進曲より～（Inst）",
               "recordingId": "classicaloid-mikan-zombi-march-song-instrumental",
-              "position": 16,
+              "position": 11,
               "disc": 1
             }
           ],
@@ -23193,6 +23631,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈みかんゾンビマーチ ～トルコ行進曲より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -23735,6 +24184,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈雨だれと憂事(うれいごと)〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -23774,15 +24234,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "U.M.E.D.Y."
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.2 全長曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.2 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4715",
@@ -23846,6 +24306,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.netoff.co.jp/detail/0012499490/",
+          "label": "ネットオフ｜GBCL-2017 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -23913,9 +24380,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.netoff.co.jp/detail/0012499490/"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2017"
         },
         {
@@ -24217,7 +24685,7 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "魔力のアリア（Inst）",
               "recordingId": "classicaloid-maryoku-song-instrumental",
-              "position": 17,
+              "position": 16,
               "disc": 1
             }
           ],
@@ -24301,6 +24769,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈魔力のアリア〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -24341,15 +24820,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "つんく♂クラシカロイド楽団 with 鈴木俊介"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=143",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.3 全長曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.3 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4715",
@@ -24420,6 +24899,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.suruga-ya.jp/product/detail/120099459",
+          "label": "駿河屋｜GBCL-2018 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -24488,9 +24974,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.sunrise-music.co.jp/list/detail.php?id=143"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=143",
+            "https://www.suruga-ya.jp/product/detail/120099459"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2018"
         },
         {
@@ -24780,7 +25267,7 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "Funk稲妻っ！ ～無伴奏チェロ組曲より～",
               "recordingId": "classicaloid-funk-inazuma-song-original",
-              "position": 5,
+              "position": 4,
               "disc": 1
             },
             {
@@ -24869,6 +25356,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈Funk稲妻っ！ ～無伴奏チェロ組曲より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -25080,6 +25578,18 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video",
+            "platform_links"
+          ],
+          "note": "〈ぼくフツウ〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。按發行品和曲序查核香港等地的正版曲目頁。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -25649,6 +26159,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈SHALALA 悩んでても解決せん ～くるみ割り人形より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -25681,15 +26202,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "つんく♂クラシカロイド楽団 with 平田祥一郎"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=143",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.3 全長曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.3 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4715",
@@ -25753,6 +26274,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.suruga-ya.jp/product/detail/120099459",
+          "label": "駿河屋｜GBCL-2018 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -25820,9 +26348,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.sunrise-music.co.jp/list/detail.php?id=143"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=143",
+            "https://www.suruga-ya.jp/product/detail/120099459"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2018"
         },
         {
@@ -26104,13 +26633,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "白鳥ROCK ～白鳥の湖より～",
               "recordingId": "classicaloid-hakucho-rock-song-original",
-              "position": 1,
+              "position": 2,
               "disc": 1
             },
             {
               "title": "白鳥ROCK ～白鳥の湖より～（Inst）",
               "recordingId": "classicaloid-hakucho-rock-song-instrumental",
-              "position": 9,
+              "position": 10,
               "disc": 1
             }
           ],
@@ -26194,6 +26723,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈白鳥ROCK ～白鳥の湖より～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -26225,15 +26765,15 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "name": "つんく♂クラシカロイド楽団 with 溝口雅大"
         }
       ],
-      "lastVerifiedAt": "2026-12-04",
+      "lastVerifiedAt": "2026-12-30",
       "sourceMode": "explicit",
       "sources": [
         {
           "url": "https://www.sunrise-music.co.jp/list/detail.php?id=159",
-          "label": "SUNRISE Music｜MUSIK Collection Vol.2 全長曲序",
+          "label": "Sunrise Music｜MUSIK Collection Vol.2 日本 CD 正式曲序",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-04"
+          "verifiedAt": "2026-12-30"
         },
         {
           "url": "https://cal.syoboi.jp/tid/4715",
@@ -26297,6 +26837,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "role": "first_party",
           "language": "ja",
           "verifiedAt": "2026-12-04"
+        },
+        {
+          "url": "https://www.netoff.co.jp/detail/0012499490/",
+          "label": "ネットオフ｜GBCL-2017 日本實體 CD 曲序",
+          "role": "cross_check",
+          "language": "ja",
+          "verifiedAt": "2026-12-30"
         }
       ],
       "evidence": [
@@ -26364,9 +26911,10 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             "catalog_number"
           ],
           "sourceUrls": [
-            "https://www.sunrise-music.co.jp/list/detail.php?id=159"
+            "https://www.sunrise-music.co.jp/list/detail.php?id=159",
+            "https://www.netoff.co.jp/detail/0012499490/"
           ],
-          "verifiedAt": "2026-12-04",
+          "verifiedAt": "2026-12-30",
           "targetId": "gbcl-2017"
         },
         {
@@ -26648,13 +27196,13 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             {
               "title": "嗚呼 えんどれすどりいむ ～乙女の祈りより～",
               "recordingId": "classicaloid-endless-dream-song-original",
-              "position": 6,
+              "position": 5,
               "disc": 1
             },
             {
               "title": "嗚呼 えんどれすどりいむ ～乙女の祈りより～（Inst）",
               "recordingId": "classicaloid-endless-dream-song-instrumental",
-              "position": 15,
+              "position": 13,
               "disc": 1
             }
           ],
@@ -26737,6 +27285,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈嗚呼 えんどれすどりいむ ～乙女の祈りより～〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -27282,6 +27841,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
             }
           ]
         }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈炎のレクイエム〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
+        }
       ]
     },
     {
@@ -27711,6 +28281,17 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
               "disc": 1
             }
           ]
+        }
+      ],
+      "followUp": [
+        {
+          "fields": [
+            "recording_format",
+            "official_video"
+          ],
+          "note": "〈やってらんない気分♪〉的以下資料仍待核實。",
+          "resumeWhen": "以唱片內頁或發行方明列的長度版本核實錄音，分開全長、電視剪輯與伴奏。核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -28345,6 +28926,14 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "作品官網及版權方均標示第 24 話。逐話整理另記第 23 話，可能屬另一段使用。",
           "resumeWhen": "以正版第 23、24 話聲軌確認各話是否另有重複，以及實際播出剪輯。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈光の旅人 ～交響曲第40番より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     },
@@ -28995,6 +29584,14 @@ export const classicaloidSecondSeries: CuratedAnimeSeed = {
           "note": "作品官網及版權方均標示第 24 話。逐話整理另記第 23 話，可能屬另一段使用。",
           "resumeWhen": "以正版第 23、24 話聲軌確認各話是否另有重複，以及實際播出剪輯。",
           "checkedAt": "2026-12-04"
+        },
+        {
+          "fields": [
+            "official_video"
+          ],
+          "note": "〈But I still love you forever ～マタイ受難曲より～〉的以下資料仍待核實。",
+          "resumeWhen": "核對權利方公開影片標題、演出名義與這首歌的對應段落。",
+          "checkedAt": "2026-12-31"
         }
       ]
     }
