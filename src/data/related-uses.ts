@@ -7,7 +7,17 @@ const sharedCompositions = new Map([
   // YOASOBI 祝福 in S1 and S2. Keep each published song and recording ID.
   // https://gundam-official.com/witch-from-mercury/music/opening/ and https://times.abema.tv/articles/-/10040420
   ["mobile-suit-gundam-the-witch-from-mercury-season-2-ed-2-song",
-    "mobile-suit-gundam-the-witch-from-mercury-op-1-song"]
+    "mobile-suit-gundam-the-witch-from-mercury-op-1-song"],
+  // クラシカロイド MUSIK Collection Vol.2 and Vol.3 (GBCL-2017, GBCL-2018).
+  // https://www.sunrise-music.co.jp/list/detail.php?id=159 and https://www.sunrise-music.co.jp/list/detail.php?id=143
+  ["classicaloid-ed-12-song", "classicaloid-how-to-win-song"],
+  ["classicaloid-ed-17-song", "classicaloid-mikan-zombi-march-song"],
+  ["classicaloid-ed-18-song", "classicaloid-maryoku-song"],
+  ["classicaloid-ed-14-song", "classicaloid-endless-dream-song"],
+  ["classicaloid-in-26-song", "classicaloid-daiuchuu-no-9-song"],
+  ["classicaloid-ed-22-song", "classicaloid-houjou-no-yume-song"],
+  ["classicaloid-ed-23-song", "classicaloid-funk-inazuma-song"],
+  ["classicaloid-ed-19-song", "classicaloid-hakucho-rock-song"]
 ]);
 
 type SongUse = Pick<PublicTheme, "id" | "type" | "sequence" | "titleJa" | "artistDisplayName"> & {

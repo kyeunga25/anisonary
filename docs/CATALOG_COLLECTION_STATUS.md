@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1110 批起覆核 2009 年春季長篇與跨季歌曲，接續冬季作品及上一年續播，逐季倒序至 2007 年。並行補核既有曲目、原播例外及發行版本。 |
-| 下批位置 | 第 1110 批接續《ドラゴンボール改》《極上!!めちゃモテ委員長》《メタルファイト ベイブレード》《ジュエルペット》的跨季播出，並核對《クラシカロイド》兩季歌曲共用及實體版曲序。 |
+| 下批位置 | 第 1113 批接續《空を見上げる少女の瞳に映る世界》《はじめの一歩 New Challenger》《黒神 The Animation》《鋼殻のレギオス》與其他跨季播映作品，另核 2008 年續播。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1109 批。已登記 71 季，基本資料或用途季度待核 1,375 項。本輪已驗收並暫停，逐季盤點及詳細核對尚未完成。 |
+| 執行狀態 | 本機已驗收到第 1112 批，正式站已驗收到第 1109 批。本機已登記 72 季，基本資料或用途季度待核 1,384 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `aba10f1fac2f1d18a9f6f84a57f80671b3ca5cda`／[batch1109-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1109-japanese-tv)。 |
 | 發布提交 | [PR #390](https://github.com/kyeunga25/anisonary/pull/390) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/52754867413)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/52757312117)及正式網站均通過。資料部署版本 `6a9692fa` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1107–1109 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1110–1112 批待集中發布。相對正式基線新增 90 個用途 ID、實質更新 12 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24870,6 +24870,59 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 已撤回 3 個錯指〈Ready to go〉的 Apple Music 連結，港、台、日改列〈だから、ひとりじゃない -2024ver.-〉。原歌曲、用途、專輯及錄音 ID 均保留。另修正〈ピースサイン〉無字幕片頭的影片 ID 大小寫。下列新增數包括 3 個替換網址及 1 個替換影片 ID。
 - 新增 6 部作品、27 個用途、21 個歌曲 ID、86 個錄音 ID、95 個發行品 ID、25 個影片 ID 及 131 個外連。Apple Music 香港、日本、台灣目錄分別新增 40、73、2 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,626 頁建置、公開 JSON、既有 ID、曲序、搜尋、39 個錨點及 10 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1110 批｜2009 年春季長篇的輪替與插曲、兩期《クラシカロイド》實體版曲序
+
+- 《ドラゴンボール改》按[東映歌曲表](https://lineup.toei-anim.co.jp/ja/tv/dragon_kai/song/)與[原播分話](https://cal.syoboi.jp/tid/1604/subtitle)分開第 54、55 話的片尾。第 97 話末段的〈Dragon Soul〉另列插曲。[富士電視台 CS](https://otn.fujitv.co.jp/b_hp/911200040l.html)另列第 98 話的初播日，未以影碟版推定該次播出用曲。
+- 《極上!!めちゃモテ委員長》[第 27 話文化祭](https://www.tv-tokyo.co.jp/contents/mechamote/episodes/episodes03/)的兩首歌從第 28 話起用作片頭和片尾。〈元気になれっ！〉由片尾轉作片頭，第 43 話的伸展操與隨後的片尾分列。三個集內用途仍待原播聲畫覆核。《メタルファイト ベイブレード》常規片尾列至第 50 話。《ジュエルペット》補[第 37 話](https://www.tv-osaka.co.jp/ip4/jewelpet/next/archive%2C1%2Clist1%2C3.html)的三人演出。
+- 《クラシカロイド》依 [GBCL-2017](https://www.sunrise-music.co.jp/list/detail.php?id=159) 和 [GBCL-2018](https://www.sunrise-music.co.jp/list/detail.php?id=143) 的編號曲目表核對正唱與伴奏。兩期共用的 8 首歌可互查 24 個用途，保留原歌曲和錄音識別碼。
+- `curated-6033`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9`）[ドラゴンボール改](https://www.toei-anim.co.jp/tv/dragon_kai_2009/)。第 98 話的 2015 年 7 月 5 日富士電視台 CS 播出已核。待取得可識別日期及版次的播出掛字或分話用曲表，分別核對片頭、片尾、正篇收音機及片末回顧的實際用曲，並與 2011 年影碟比對。前 97 話的首播、配樂改換後再播與串流用段亦分開。
+- `curated-6117`（`op-1、op-2、op-3、ed-1、ed-2、ed-3、ed-4、ed-5、in-1、in-2、in-3`）[極上!!めちゃモテ委員長](https://www.tv-tokyo.co.jp/contents/mechamote/episodes/episodes01/)。真人モテコレ環節、電視版剪輯與尚待原片核對的集內曲保留後續查證。
+- `curated-5962`（`op-1、ed-1`）[メタルファイト ベイブレード](https://www.adkem.jp/works/page/2/?sortcompany=drights)。全 51 話按日本地上波編成核對。最終話未列通常片尾歌，其他劇伴或插曲須有原播用曲或製作方逐話聲軌資料後再登記。
+- `curated-6008`（`op-1、ed-1、in-1`）[ジュエルペット](https://www.tv-osaka.co.jp/ip4/jewelpet/)。首季原版與香港等海外配唱分列。普通主題歌的後半段逐話不同畫面、最終回實際剪輯及錄音對應待原播逐碼覆核。
+- `curated-98546`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、ed-12、ed-13、ed-14、ed-15、ed-16、ed-17、ed-18、ed-19、ed-20、ed-21、ed-22、ed-23、ed-24、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-14、in-15、in-16、in-17、in-18、in-19、in-20、in-21、in-22、in-23、in-24`）[クラシカロイド 第2シリーズ](https://www.classicaloid.net/)。按唱片公司及實體版目錄修正 ed-6、ed-15、in-6、in-13、in-15、in-16、in-19、in-20 的 13 個曲序欄位。ed-13 只補發行證據。49 項的未決欄位均附續查條件，純維護不計入實質更新。〈How to Win!〉在第 12、13、23 話的片段與歌唱版本仍待原播掛字或授權影像對照。
+- 更新 8 個既有用途，保留原 ID。
+- 新增 4 部作品、28 個用途、22 個歌曲 ID、62 個錄音 ID、42 個發行品 ID、10 個影片 ID 及 74 個外連。Apple Music 香港、日本、台灣目錄分別新增 28、42、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,630 頁建置、公開 JSON、既有 ID、曲序、搜尋、77 個錨點及 10 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1111 批｜2009 年冬季首輪、長篇輪替與日本原播深夜跨季
+
+- 2009 年冬季按 [Annict](https://annict.com/works/2009-winter) 與 [Bangumi](https://bgm.tv/anime/browser/airtime/2009-1) 定位，再查各作原播及製作資料。首輪納入六部冬季電視作品。純網路先行、影碟版、劇場版、短篇、特番及續播分開核對，名冊仍未閉合。
+- 《毎日かあさん》[東京電視台最終回](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201203/20551_201203251730.html)與 [DVD 第 36 卷](https://marv.jp/titles/av/3869/)末三段標題相同，分屬電視第 142 話與影碟第 143 話。第 63、97 話換片頭及片尾，按原播日核對 12 季。
+- 《WHITE ALBUM》前半第 13 話的〈深愛〉另列[特別片尾](https://anime.ragnet.co.jp/winter-anime-songs?disp=more)。[由綺演出](https://www.b-ch.com/titles/2367/013)與理奈的[登場前奏](https://yunqara.hatenablog.com/entry/20090318/1238939712)分列。後者在[開唱前切走](https://mike-neko-3.hatenadiary.org/entry/20090330/1238408737)，不指定歌手或原聲帶的前奏長版。另保留片頭集數分歧和三個插曲用途的補審。
+- 《アキカン！》按[片尾原單](https://catalog.bandainamcomusiclive.co.jp/release/65472/)與分話資料分開 12 個版本。正篇第 7–12 話用第 8–13 軌，第 7 軌為實寫特番。《みなみけ おかえり》第 2 話的〈カレーのうた〉分清劇中兩段獨唱、合唱錄音及背景音樂。
+- 《マッシュル》[末話](https://mashle.pw/episode/1st/?id=12)按日本曆日為 7 月 1 日。〈シュークリーム・ファンク〉的[伴奏和 minus one](https://danceforphilosophy.com/news/2023/05/15/4170)為兩軌。[現場曲目表](https://danceforphilosophy.com/news/2023/09/06/4410)另列開場音效，未把數位第 12 軌回填至現場 CD。《メタリックルージュ》[第 1 話](https://metallicrouge.jp/episodes/episodes01.html)的片頭動畫在故事結束後播放，常規片尾自第 2 話起。兩作四個跨季用途已補。
+- `curated-6116`（`op-1、op-2、op-3、ed-1、ed-2、ed-3`）[毎日かあさん](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201109/20551_201109041730.html)。地上波用曲採播出話次，製作與 DVD 另有第 143 話編號。原聲帶所列精靈歌與バッタマン仮歌須以原播聲軌或逐話用曲表釐清實際用途與歌手。
+- `curated-4720`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4`）[WHITE ALBUM](https://aquaplus.jp/animation/)。第 13 話片頭與特別片尾所用錄音、部分插曲話數和各角色錄音的地區配信待核。
+- `curated-5300`（`op-1、ed-1`）[続 夏目友人帳](https://www.natsume-anime.jp/introduction/series2)。角色歌〈歩み寄る勇気〉見唱片目錄，節目用曲待合法逐話證據。聲音剪輯仍待核。
+- `curated-5162`（`op-1、ed-1、in-1`）[みなみけ おかえり](https://king-cr.jp/special/minami-ke/3/news.html)。べつばら為獨立 OAD，1.5–13.5 是影碟附屬迷你廣播劇。仍需原播掛字補核其餘分話的聲音剪輯。
+- `curated-5030`（`op-1、ed-1`）[まりあ†ほりっく](https://www.shaft-web.co.jp/portfolio/mzbyudvad/)。2008 年 AT-X 先行版、網路先行版及正式電視版的第 1 話應按版核對。未證實的劇中歌曲須有逐話掛字、權利方 cue sheet 或可核對的授權版本資料。
+- `curated-3750`（`op-1、ed-1`）[マリア様がみてる 4thシーズン](https://www.b-ch.com/titles/7435/)。已核 13 話日本原播編成和同季通常主題曲。逐話特殊剪輯或插曲，須核 AT-X 原播掛字或山百合会3 用曲資料。
+- `curated-5112`（`op-1、op-2、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、ed-12`）[アキカン！](https://catalog.bandainamcomusiclive.co.jp/release/62618/)。正篇第 1–12 話已核兩段片頭及逐話片尾。插曲、先行試映版及原播錄音剪輯待核。實寫特番及獨立 OVA 另列查證。
+- `curated-151801`（`op-1、ed-1`）[マッシュル-MASHLE-](https://mashle.pw/)。第 12 話於 6 月 30 日 24 時播出，按日本實曆補夏季。區分〈Knock Out〉的 Remix 和 Album Mix、〈シュークリーム・ファンク〉的伴奏及 minus one，另核現場演出、With ensemble 與三款精選輯。總集篇及現場 CD 的開場段落編號待核。
+- `curated-162985`（`op-1、ed-1、ed-2`）[メタリックルージュ](https://metallicrouge.jp/)。第 1 話以〈Rouge〉片頭動畫作片尾，另列 ed-2。兩首常規主題曲由第 2 話至第 13 話，末話跨入 4 月。原播音軌剪輯及劇中用曲另查。
+- 更新 4 個既有用途，保留原 ID。
+- 新增 7 部作品、37 個用途、21 個歌曲 ID、94 個錄音 ID、69 個發行品 ID、39 個影片 ID 及 135 個外連。Apple Music 香港、日本、台灣目錄分別新增 56、70、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,639 頁建置、公開 JSON、既有 ID、曲序、搜尋、41 個錨點及 17 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1112 批｜2009 年冬季八作、跨季末話與舞台插曲
+
+- 2009 年冬季補登八部日本電視動畫。《明日のよいち！》按 [TBS 節目資料](https://www.tbs.co.jp/anime/yoichi/)分開正篇與廣播附錄。《源氏物語千年紀 Genji》收〈日和姫〉與〈恋〉，劇伴另待逐話對照。
+- 《RIDEBACK》第 1、12 話均見[〈キエフの大門〉鋼琴段](https://photomusicmovie.blogspot.com/2015/06/rideback.html)。[首卷特典](https://www.neowing.co.jp/product/GNXA-7011)同曲有三個曲位，保留曲序，演奏者及正篇所用母帶待查。《VIPER'S CREED》將片尾英語版與日語原版分開。
+- 《スレイヤーズEVOLUTION-R》按[原播時段](https://cal.syoboi.jp/tid/1534/time)分季。[第 13 話](https://www.mau2.com/anime/slayers-5/ep/13)於 4 月 6 日改在 08:30 播出，片尾〈JUST BEGUN〉與插曲〈Give a reason〉列春季。《屍姫 玄》收連號第 14–25 話，第 26 話為[影碟附加篇](https://king-cr.jp/special/shikabanehime/release_dvd.html)。[King](https://www.kingrecords.co.jp/cs/g/gKIXM-397/) 與[逐話索引](https://www.mau2.com/anime/sikabanehime-2)對第 23、24 話片尾有異說，〈Beginning〉和〈光、探せなくとも〉的片位留待原播掛字核對。
+- 《鉄腕バーディー DECODE:02》在[原聲帶](https://www.sonymusicshop.jp/m/item/itemShw.php?cd=SVWC000007621)第 2、20 軌收錄兩首電視版。最終話片頭仍待確認。《ドルアーガの塔 ～the Sword of URUK～》[第 12 話片尾](https://ameblo.jp/adam/entry-10232185676.html)使用[第一期片頭曲〈SWINGING〉](https://www.gonzo.co.jp/archives/druaga_anime_2nd/goods_cd.html)。
+- 《メタリックルージュ》[第 1 話](https://metallicrouge.jp/episodes/episodes01.html)新增 Celeina Ann 的舞台歌和 Toft Willingham 的[戰鬥插曲](https://www.animeindependent.net/articles/Metallic_Rouge_First_Thoughts)。[日本版](https://ototoy.jp/_/default/p/1969433)第二碟第 1、10 軌分別對應香港數位版第 22、31 軌。第 4、5 話的片段仍待查。
+- `curated-4999`（`op-1、ed-1`）[明日のよいち！](https://www.tbs.co.jp/anime/yoichi/)。角色單曲與網路廣播主題歌另發。原聲帶附與一父親相關音軌，節目分話使用和演出掛名待循原播掛字。
+- `curated-5155`（`op-1、ed-1`）[源氏物語千年紀 Genji](https://www.tms-e.co.jp/alltitles/2000s/636101.html)。兩首主題歌已核。S.E.N.S. Project 的劇伴主題另有唱片資料，正篇逐話器樂曲位待節目音樂表。
+- `curated-4618`（`op-1、ed-1、in-1`）[RIDEBACK](https://madhouse.co.jp/works/tv_rideback/)。正篇原播 12 話已核日期。2008 年 12 月活動先行的剪輯、未辨識的劇中歌曲和主題曲首末話片位待製作方用曲表或授權原播掛字。
+- `curated-5505`（`op-1、ed-1`）[VIPER'S CREED](https://www.sonypictures.jp/he/919179)。已核 Animax 和 BS11 原播日期。暫未見角色演唱或插曲與例外話的可靠音樂掛字。2008 年先行內容、播前特番和正篇版本各自查核。
+- `curated-5233`（`op-1、ed-1、ed-2、in-1`）[スレイヤーズEVOLUTION-R](https://king-cr.jp/special/slayers_revolution/er/)。最終話的片尾及插曲之母帶、剪輯待製作方核實。
+- `curated-5034`（`op-1、ed-1、ed-2、ed-3、in-1`）[屍姫 玄](https://king-cr.jp/special/shikabanehime/)。兩首片尾在第 23、24 話的實際位置、已報導插曲的分話及錄音仍待核。
+- `curated-5074`（`op-1、ed-1`）[鉄腕バーディー DECODE:02](https://www.birdy-tv.com/oa/)。第 12 話未使用常規片尾歌。片尾段落的器樂掛名與正篇插曲仍待同版原播掛字或台方用曲表。1 月序章及 2011 年 TOKYO MX 的 Between You And Me 分開追。
+- `curated-4726`（`op-1、ed-1、ed-2`）[ドルアーガの塔 ～the Sword of URUK～](https://gonzo.co.jp/works/druaga-sword/index.html)。首話及末話的網路節目、第一期、遊戲原聲與本期十二話分開。正篇未見可獨立確認的新插曲，場景器樂與特殊用曲仍待同版逐話掛字或台方用曲表。
+- `curated-162985`（`in-1、in-2`）[メタリックルージュ](https://metallicrouge.jp/)。第 1 話兩首插曲分清舞台和戰鬥場景。原聲帶日本版分兩碟，國際數位版連續編號。第 4、5 話的回憶與幻影段落尚待原播掛字或製作方用曲表。
+- 新增 8 部作品、25 個用途、24 個歌曲 ID、58 個錄音 ID、73 個發行品 ID、25 個影片 ID 及 164 個外連。Apple Music 香港、日本、台灣目錄分別新增 74、82、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,647 頁建置、公開 JSON、既有 ID、曲序、搜尋、28 個錨點及 4 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

@@ -1,3 +1,8 @@
+import { anime6116 } from "@/data/curated-seeds/2009/mainichi-kaasan";
+import { anime6008 } from "@/data/curated-seeds/2009/jewelpet";
+import { anime5962 } from "@/data/curated-seeds/2009/metal-fight-beyblade";
+import { anime6117 } from "@/data/curated-seeds/2009/gokujou-mecha-mote-iinchou";
+import { anime6033 } from "@/data/curated-seeds/2009/dragon-ball-kai";
 import { anime5973 } from "@/data/curated-seeds/2009/fight-ippatsu-juuden-chan";
 import { anime3247 } from "@/data/curated-seeds/2009/queens-blade-rurou-no-senshi";
 import { anime4657 } from "@/data/curated-seeds/2009/arad-senki-slap-up-party";
@@ -61,4 +66,9 @@ export const curated2009SpringSeeds: readonly CuratedAnimeSeed[] = [
   anime4657,
   anime3247,
   anime5973,
+  anime6033,
+  anime6117,
+  anime5962,
+  anime6008,
+  anime6116,
 ];
