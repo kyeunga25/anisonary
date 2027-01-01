@@ -1,3 +1,11 @@
+import { anime5684 } from "@/data/curated-seeds/2009/fresh-precure";
+import { anime5028 } from "@/data/curated-seeds/2009/major-season-5";
+import { anime5420 } from "@/data/curated-seeds/2009/kemono-no-souja-erin";
+import { anime4186 } from "@/data/curated-seeds/2009/koukaku-no-regios";
+import { anime5307 } from "@/data/curated-seeds/2009/sora-wo-kakeru-shoujo";
+import { anime5079 } from "@/data/curated-seeds/2009/kurokami-the-animation";
+import { anime5258 } from "@/data/curated-seeds/2009/hajime-no-ippo-new-challenger";
+import { anime3583 } from "@/data/curated-seeds/2009/sora-wo-miageru-shoujo-no-hitomi-ni-utsuru-sekai";
 import { anime4726 } from "@/data/curated-seeds/2009/druaga-no-tou-the-sword-of-uruk";
 import { anime5074 } from "@/data/curated-seeds/2009/tetsuwan-birdy-decode-02";
 import { anime5034 } from "@/data/curated-seeds/2009/shikabane-hime-kuro";
@@ -29,4 +37,12 @@ export const curated2009WinterSeeds: readonly CuratedAnimeSeed[] = [
   anime5034,
   anime5074,
   anime4726,
+  anime3583,
+  anime5258,
+  anime5079,
+  anime5307,
+  anime4186,
+  anime5420,
+  anime5028,
+  anime5684,
 ];

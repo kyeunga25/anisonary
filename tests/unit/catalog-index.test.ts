@@ -403,3 +403,47 @@ it("preserves literal overrides and bounds decoded expansion before accepting a 
   expect(() => decodeCatalogSearchChunk(incomplete, 1, Buffer.byteLength(legacy))).toThrow("Invalid packed search chunk");
   expect(() => decodeCompactSearchChunk(incomplete, 1, Buffer.byteLength(serializeCompactSearchIndex([compactSearchAnime(sample)])))).toThrow("Invalid packed search chunk");
 });
+
+it("round-trips shared wire strings and rejects invalid or unbounded references", async () => {
+  const { index } = await fixture;
+  const sample = structuredClone(index.find((anime) => anime.themes.length)!);
+  const title = "繁體中文・日本語 & <Title>";
+  const rows = Array.from({ length: 4 }, (_, position) => {
+    const slug = `dictionary-${position}`;
+    const anime = { ...sample, slug, searchText: "追放されました", titleJa: title };
+    const theme = { ...sample.themes[0]!, id: `${slug}-op-1`, type: "OP" as const, sequence: 1,
+      titleJa: title, artistDisplayName: "同一の歌手", terms: ["追加搜尋文字", "別名", "創作者"] as [string, string, string] };
+    return { ...anime, themes: [theme] };
+  });
+  const compact = rows.map(compactSearchAnime);
+  const smallSource = encodeCatalogSearchChunk(rows.slice(0, 1));
+  expect(JSON.parse(smallSource).version).toBe(2);
+  expect(decodeCompactSearchChunk(smallSource, 1, Buffer.byteLength(serializeCompactSearchIndex(compact.slice(0, 1)))))
+    .toEqual(compact.slice(0, 1));
+  const decodedBytes = Buffer.byteLength(serializeCompactSearchIndex(compact));
+  const source = encodeCatalogSearchChunk(rows);
+  const packed = JSON.parse(source);
+  expect(packed.version).toBe(3);
+  expect(packed.strings).toContain(title);
+  expect(typeof packed.anime[0][1]).toBe("number");
+  expect(typeof packed.anime[0][8][0][0]).toBe("number");
+  expect(typeof packed.anime[0][8][0][7][0]).toBe("number");
+  expect(decodeCompactSearchChunk(source, rows.length, decodedBytes)).toEqual(compact);
+  const legacy = serializeCatalogSearchIndex(rows);
+  expect(serializeCatalogSearchIndex(decodeCatalogSearchChunk(source, rows.length, Buffer.byteLength(legacy)))).toBe(legacy);
+
+  const decode = (candidate: unknown) => decodeCompactSearchChunk(JSON.stringify(candidate), rows.length, decodedBytes);
+  expect(() => decode({ ...packed, version: 2 })).toThrow("Invalid packed search chunk");
+  expect(() => decode({ ...packed, strings: [] })).toThrow("Invalid packed search chunk");
+  expect(() => decode({ ...packed, strings: [0] })).toThrow("Invalid packed search chunk");
+  expect(() => decode({ ...packed, strings: [...packed.strings, title] })).toThrow("Invalid packed search chunk");
+  expect(() => decode({ ...packed, strings: [...packed.strings, "未使用"] })).toThrow("Invalid packed search chunk");
+  for (const invalidReference of [-1, 0.5, packed.strings.length]) {
+    const invalid = structuredClone(packed);
+    invalid.anime[0][8][0][7][0] = invalidReference;
+    expect(() => decode(invalid)).toThrow("Invalid packed search chunk");
+  }
+  const expansion = structuredClone(packed);
+  expansion.strings[packed.anime[0][1]] = "あ".repeat(decodedBytes);
+  expect(() => decode(expansion)).toThrow("Search decoding budget exceeded");
+});
