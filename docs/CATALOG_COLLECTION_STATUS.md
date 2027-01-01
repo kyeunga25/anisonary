@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1117–1120 批接續 2008 年秋季日本電視動畫，逐話核實長篇續播、換曲、同曲演出與地區發行，並覆核共用錄音的既有用途。 |
-| 下批位置 | 第 1117 批接續 2008 年秋季《今日の5の2》《あかね色に染まる坂》《夜桜四重奏》《地獄少女 三鼎》《テイルズ オブ ジ アビス》，核對跨季例外及共用發行。 |
+| 下批位置 | 第 1121 批接續 2008 年秋季《ヒャッコ》《ケメコデラックス！》《まかでみ・WAっしょい！》《純情ロマンチカ2》《黒塚 KUROZUKA》《ミチコとハッチン》《のらみみ2》《ねぎぼうずのあさたろう》，核對原播、角色演唱、特別片尾與發行版本。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1116 批。已登記 73 季，基本資料或用途季度待核 1,405 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1120 批，正式站已驗收到第 1116 批。本機已登記 73 季，基本資料或用途季度待核 1,456 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `9e414a72521216e24e5bc530eeeb3a73973dfde6`／[batch1116-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1116-japanese-tv)。 |
 | 發布提交 | [PR #394](https://github.com/kyeunga25/anisonary/pull/394) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/53104192871)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/53105928133)及正式網站均通過。資料部署版本 `05c09e9f` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1113–1116 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1117–1120 批待集中發布。相對正式基線新增 126 個用途 ID、實質更新 23 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -24980,6 +24980,63 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - `curated-4975`（`op-1、ed-1、in-1、in-2`）[CHAOS;HEAD](https://madhouse.co.jp/works/tv_chaoshead/)。第 11 話所用聲軌仍待原播掛字或用曲表釐清。影碟另版片尾不併入電視原播。
 - 新增 4 部作品、24 個用途、19 個歌曲 ID、71 個錄音 ID、33 個發行品 ID、24 個影片 ID 及 105 個外連。Apple Music 香港、日本、台灣目錄分別新增 51、51、0 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,667 頁建置、公開 JSON、既有 ID、曲序、搜尋、24 個錨點及 2 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1117 批｜補核跨季首播、片尾改用與劇中角色演唱
+
+- 《今日の5の2》的〈ニセモノ〉按[分話曲表](https://cal.syoboi.jp/tid/1457)分為第 1–12 話片頭與第 13 話片尾，保留同一歌曲 ID。《夜桜四重奏》同樣分列〈桜新町町歌〉的[第 4 話](https://animehistory.wordpress.com/2008/10/26/yozakura-quartet-episode-4-gin-enjin-desuu/)及[第 6 話](https://www.asahi-net.or.jp/~wf9r-tngc/nikko2008111.html)演唱。三項分話用途仍欠原播掛字或製作方曲表，保留在作品頁，尚未歸入季度歌單。
+- 《あかね色に染まる坂》[先行版略去片頭片尾](https://gigazine.net/news/20081001_akaneiro_niconico/)，另按[千葉電視台編成](https://cal.syoboi.jp/tid/1492/time)記週四深夜 25 時及翌日首播日期。AT-X 的 10 月節目表可核對另台首話，舊 PDF 網址已失效。
+- 《地獄少女 三鼎》依[金巻兼一的製作記錄](https://gingami.com/charlie_diary/charlie_diary_08.html)區分第 3 話兩個劇中唱段與森山ジュン名義的手機配信。《テイルズ オブ ジ アビス》另列〈譜歌〉各段，含[第 26 話](https://www.tv-toa.jp/story/26.html)大譜歌。
+- 《イナズマイレブン オリオンの刻印》分列實體版、日台數位曲目和短版 MV，沿用與前作共用的發行品 ID。無 JavaScript 的手機鍵盤實測 6 首共用歌曲及 12 次跳轉。搜尋傳輸及解碼後分別餘 810,482 及 1,372,804 位元組。
+- `curated-4903`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6`）[今日の5の2](https://www.tv-tokyo.co.jp/contents/5no2/)。第 12 話〈メリクリ〉的原播插曲及 DVD 的可能替換曲待原播掛字或製作方用曲表核實。第 13 話片尾剪輯待核。
+- `curated-4744`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10`）[あかね色に染まる坂](https://www.marv.jp/special/akasaka/index.html)。第 7 話文化祭開場有角色唱歌的同期記述，曲名及掛名待原播或製作方用曲表。片尾電視剪輯與發行母帶待核。
+- `curated-4548`（`op-1、ed-1、in-1、in-2`）[夜桜四重奏 〜ヨザクラカルテット〜](https://www.tbs.co.jp/anime/yozakura/)。2009 年冬季 MBS、RKB、BS-i 屬區域延播。町歌第 6 話的配唱、第 5、12 話町內廣播的用曲及電視剪輯仍待核。重製版與漫畫附錄動畫另查。
+- `curated-3713`（`op-1、ed-1、in-1、in-2`）[地獄少女 三鼎](https://www.aniplex.co.jp/lineup/jigokushojo3/)。第 3 話有兩首角色插曲，其歷史配信與 TV 用段分開核對。DVD 附件《地獄少女 ザ・ゲキメーション》的曲目與正篇分開。
+- `curated-4884`（`op-1、ed-1、in-1`）[テイルズ オブ ジ アビス](https://www.tv-toa.jp/onair/)。相同電視集數在 TOKYO MX 與 MBS 的播出日期可不同。2009 年 TV 原聲帶與原作遊戲原聲帶分開。仍待核實各段剪輯及原唱聲軌。
+- `curated-104077`（`op-1、op-2、ed-1、ed-2、ed-3、in-1、in-2`）[イナズマイレブン オリオンの刻印](https://www.tv-tokyo.co.jp/anime/inazuma2018/)。核對兩首片頭、兩個同曲劇中用途及三首片尾的日本與台灣曲頁、實體版別和短版 MV。第 1、49 話的片頭與劇中片位仍待原播掛字。數位伴奏與 CD 卡拉 OK 版未憑曲序推定相同錄音。
+- 更新 7 個既有用途，保留原 ID。
+- 新增 5 部作品、29 個用途、25 個歌曲 ID、58 個錄音 ID、53 個發行品 ID、10 個影片 ID 及 73 個外連。Apple Music 香港、日本、台灣目錄分別新增 19、35、12 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,672 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 7 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1118 批｜分列長篇跨季換曲、回顧段、手機鈴聲及演唱會用途
+
+- 《イナズマイレブン》按[初代全 127 話](https://www.inazuma.jp/18th/)與[東京電視台分話編成](https://cal.syoboi.jp/tid/1508/time?Filter=7)核對 11 季，涵蓋 6 首片頭與 7 首片尾。第 51、52 話於 2009 年 9 月 30 日連播，第 88、89 話於 2010 年 6 月 30 日連播。〈マジで感謝！〉的 KMC 獨唱版及其他版本按[單曲曲序及署名](https://www.kinokuniya.co.jp/f/dsg-10-4942463622619)分列，電視末話的片段仍待原播資料核實。
+- 《しゅごキャラ！！どきっ》從系列第 52 話到第 102 話。〈Heartful Song〉分列[第 55 話手機鈴聲](https://tv.apple.com/us/episode/put-the-heart-of-the-song-on-wings/umc.cmc.5rt8wjur9bj09tn7ytf87aya0?showId=umc.cmc.38jxuffsj5jfvelytokpncwyu)與[第 59 話演唱會](https://tv.apple.com/us/episode/utau-hoshina-new-beginning/umc.cmc.55421aa2n4jvi0mcst7ozwkhs?showId=umc.cmc.38jxuffsj5jfvelytokpncwyu)。前者尚待確認演奏者。第 86 話代唱的曲名見同期觀記，暫未擴列用途季度。
+- 兩作共 13 個插曲及 2 個特別片尾的分話資料仍欠第一方直接用途證據，在作品頁標示並保留季度待核。手機無腳本鍵盤實測 7 首共用歌曲，其中 5 首跨作品，14 次往返跳轉通過。搜尋傳輸及解碼後分別餘 787,983 及 1,350,839 位元組。
+- `curated-5231`（`op-1、op-2、op-3、op-4、op-5、op-6、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、in-1、in-2、in-3、in-4`）[イナズマイレブン](https://www.inazuma.jp/18th/)。部分特別編成兩話同播。原播片位、再放送剪輯與地區配信授權仍有待核對。
+- `curated-5262`（`op-1、op-2、op-3、op-4、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11`）[しゅごキャラ！！どきっ](https://www.tv-tokyo.co.jp/contents/shugo-chara-doki/)。第 58 話掛字所記劇中曲的人員、第 85 話的伴奏、部分插曲用段及原播剪輯待原片或唱片內頁核實。
+- 新增 2 部作品、38 個用途、29 個歌曲 ID、94 個錄音 ID、66 個發行品 ID、25 個影片 ID 及 185 個外連。Apple Music 香港、日本、台灣目錄分別新增 42、134、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,674 頁建置、公開 JSON、既有 ID、曲序、搜尋、38 個錨點及 11 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1119 批｜核對首末話片尾、劇中用曲及深夜編成日
+
+- 《ロザリオとバンパイア CAPU2》將[水樹奈々的〈DISCOTHEQUE〉](https://www.mizukinana.jp/discography/single18.html)列為第 2–12 話片頭。[首話](https://www.mau2.com/anime/rosariotovampire-2/ep/1)及[末話](https://www.mau2.com/anime/rosariotovampire-2/ep/13)片尾共用同一歌曲 ID。片尾改用及 16 個劇中用途待原播掛字或製作方曲表核實，先保留在作品頁。第 11 話〈COSMIC LOVE〉見[同期背景音樂記錄](https://yunqara.hatenablog.com/entry/20081212/1229120061)，實際人聲及錄音尚未確認。
+- 《のだめカンタービレ 巴里編》首話為 10 月 10 日凌晨，《ONE OUTS》《魍魎の匣》首話均為 10 月 8 日凌晨。另保留前一日的電視台編成。《ONE OUTS》末話編於 3 月 31 日深夜，實際為 4 月 1 日。第 20–25 話的片頭尾位置待核。《魍魎の匣》按 [VAP 動畫原聲帶](https://store.vap.co.jp/syousai.asp?item=VPCG-84889)分列第 1、30 軌。
+- 《あかね色に染まる坂》的失效節目表網址改為 [AV Watch 同期播出報道](https://av.watch.impress.co.jp/docs/20080926/nico.htm)。逐一比對 11 個用途均無變更。手機無腳本鍵盤往返〈DISCOTHEQUE〉兩個用途通過。搜尋傳輸及解碼後分別餘 775,531 及 1,338,813 位元組。
+- `curated-4214`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-14、in-15、in-16`）[ロザリオとバンパイア CAPU2](https://www.gonzo.co.jp/works/rozavan-capu2/index.html)。如有權利方的原播分話用曲資料、錄音版本或地區平台曲頁，可再核對。
+- `curated-4477`（`op-1、ed-1`）[のだめカンタービレ 巴里編](https://www.fujitv.co.jp/b_hp/nodame2-anime/index.html)。取得日本電視版已授權完整原片或逐話用曲清單，核對曲名、實際片位及錄音人員。
+- `curated-5040`（`op-1、ed-1`）[ONE OUTS -ワンナウツ-](https://store.vap.co.jp/syousai.asp?item=VPBY-13939)。取得日本電視版已授權完整原片或逐話用曲清單，核對曲名、實際片位及錄音人員。
+- `curated-4879`（`op-1、ed-1`）[魍魎の匣](https://www.ntv.co.jp/mouryou/)。取得日本電視版已授權完整原片或逐話用曲清單，核對曲名、實際片位及錄音人員。
+- 新增 4 部作品、25 個用途、24 個歌曲 ID、55 個錄音 ID、41 個發行品 ID、16 個影片 ID 及 59 個外連。Apple Music 香港、日本、台灣目錄分別新增 25、25、0 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,678 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 2 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1120 批｜補核 2008 年秋季跨年用曲及閃電十一人 GO 系列地區曲序
+
+- 《屍姫 赫》按[唱片方數位曲名](https://music.apple.com/jp/song/296484239)及[實體曲序](https://www.netoff.co.jp/detail/0010774463/)分列〈眠れる星の蒼い砂〉第 4 話插曲及片尾，兩個用途共用歌曲 ID。第 12 軌鋼琴版和第 13 軌歌曲分開。
+- 《スキップ・ビート！》按[原播台消息](https://www.tv-tokyo.co.jp/contents/s-beat/news/index.html)核實兩首插曲。第 25 話的片尾記錄有分歧，仍待日本原播掛字。《キャシャーン Sins》按[製作方唱片資料](https://tatsunoko.co.jp/pastworks/casshern-sins/merchandise.html)區分歌唱版及器樂版，末話片尾位置待核。
+- 《イナズマイレブンGO》及《クロノ・ストーン》補核 16 個既有用途的港、日、台數位版別及曲序。分開 [KMC MIX](https://music.apple.com/jp/song/604985709) 和兩首 TPK 版本。日本目錄顯示日期和實體發售日分列。9 首共用歌曲的 18 條手機無腳本鍵盤路徑通過，當中 4 首跨作品。搜尋傳輸及解碼後分別餘 757,596 及 1,321,155 位元組。
+- `curated-3653`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4`）[鉄のラインバレル](https://gonzo.co.jp/works/kurogane/index.html)。第 20、23、24 話管弦插曲的實際影音剪輯及末話片尾長度待核。兩話影碟番外、活動先行上映和之後的網路版預告另查。
+- `curated-4581`（`op-1、ed-1、ed-2、ed-3、in-1`）[屍姫 赫](https://king-cr.jp/special/shikabanehime/story.html)。第 4 話演唱、鋼琴與片尾剪輯的各段落，以及其餘原播主題曲剪輯與母帶有待核對。
+- `curated-4752`（`op-1、ed-1`）[ヴァンパイア騎士 Guilty](https://www.aniplex.co.jp/lineup/vampireknight2/)。第 13 夜日本原播逐段片位及未列名劇中曲待原播掛字或製作方分話用曲表核實。
+- `curated-4722`（`op-1、op-2、ed-1、ed-2、in-1、in-2`）[スキップ・ビート！](https://www.tv-tokyo.co.jp/contents/s-beat/)。第 25 話原播片尾、未列名歌曲及數位錄音版本待日本原播掛字、製作方分話表及唱片方曲目核實。
+- `curated-4551`（`op-1、ed-1`）[伯爵と妖精](https://www.ponycanyon.co.jp/kattoku_anime/part3.html)。先行放送及正規首、末話的片位差異、角色唱片是否入劇、地區數位錄音及同品番曲序待核。
+- `curated-4981`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3`）[キャシャーン Sins](https://tatsunoko.co.jp/works/casshern-sins/)。第 24 話各版本的片位及插曲剪輯仍有相異記錄，待核原播紀錄和影碟用曲。
+- `curated-4066`（`op-1、ed-1、in-1`）[TYTANIA -タイタニア-](https://www.b-ch.com/titles/2036/)。PRAYER 的原播集數、最終話末段配樂和影碟用曲仍待原播片目核對。
+- `curated-4549`（`op-1、ed-1`）[北斗の拳 ラオウ外伝 天の覇王](https://www.satelight.co.jp/works/%E5%8C%97%E6%96%97%E3%81%AE%E6%8B%B3-%E3%83%A9%E3%82%AA%E3%82%A6%E5%A4%96%E4%BC%9D%E3%80%80%E5%A4%A9%E3%81%AE%E8%A6%87%E7%8E%8B/)。最終話原播片尾聲軌、單獨發行的 TV 剪輯及尚未確認的地區曲目待核。
+- `curated-10507`（`op-1、op-2、op-3、op-4、ed-1、ed-2、ed-3、ed-4`）[イナズマイレブンGO](https://www.inazuma.jp/inazuma-walker/besthits/about.html)。分列片頭與片尾各四個用途的日本數位曲序，補香港、台灣曲目。兩個曲序不同的數位版依 Apple Music 標示記錄日期，日本實體單曲另列。
+- `curated-13261`（`op-1、op-2、op-3、op-4、ed-1、ed-2、ed-3、ed-4`）[イナズマイレブンGO クロノ・ストーン](https://www.inazuma.jp/inazuma-walker/besthits/about.html)。按原用途補列香港、日本、台灣的地區曲序，分開角色版、電視尺寸、TPK 版和 KMC 混音。電視實際選段及播放權限另待核。
+- 更新 16 個既有用途，保留原 ID。
+- 新增 8 部作品、34 個用途、27 個歌曲 ID、76 個錄音 ID、109 個發行品 ID、8 個影片 ID 及 98 個外連。Apple Music 香港、日本、台灣目錄分別新增 22、39、19 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,686 頁建置、公開 JSON、既有 ID、曲序、搜尋、50 個錨點及 11 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>
