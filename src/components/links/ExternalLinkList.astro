@@ -1,8 +1,7 @@
 ---
-import type { PublicExternalLink } from "@/types/public-api";
-import { externalLinkTypeLabel } from "@/utils/links";
+import { externalLinkTypeLabel, type SongLinkDisplay } from "@/utils/links";
 
-interface Props { links: PublicExternalLink[]; }
+interface Props { links: SongLinkDisplay["links"]; }
 const { links } = Astro.props;
 
 function platformKey(platform: string): "apple" | "spotify" | "youtube" | "disc" | "generic" {
@@ -18,7 +17,7 @@ function platformKey(platform: string): "apple" | "spotify" | "youtube" | "disc"
 <ul class="external-links" aria-label="音樂平台與購買連結">
   {links.map((link) => (
     <li>
-      <a href={link.url} target="_blank" rel="noopener noreferrer external">
+      <a id={link.anchor} href={link.url} target="_blank" rel="noopener noreferrer external">
         <svg viewBox="0 0 24 24" aria-hidden="true">
           {platformKey(link.platform) === "apple" && <><path d="M9 18V7l10-2v11" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="16.5" cy="16" r="2.5" /></>}
           {platformKey(link.platform) === "spotify" && <><circle cx="12" cy="12" r="9" /><path d="M7 9.5c3.5-1 7.2-.7 10.5.8M7.8 13c3-0.7 6.2-.4 9 .8M8.8 16.1c2.3-.5 4.8-.2 6.9.7" /></>}
@@ -27,16 +26,19 @@ function platformKey(platform: string): "apple" | "spotify" | "youtube" | "disc"
           {platformKey(link.platform) === "generic" && <><path d="M10 14 20 4M13 4h7v7" /><path d="M18 13v6H5V6h6" /></>}
         </svg>
         <span class="external-links__text">
-          <span class="external-links__label">{link.label}</span>
-          <small>{link.platform} · {externalLinkTypeLabel(link.linkType)}</small>
+          <span class="external-links__label">{link.platform}</span>
+          <small>{externalLinkTypeLabel(link.linkType)}{link.title && link.title !== link.platform && ` · ${link.title}`}</small>
         </span>
         <span class="sr-only">（在新分頁開啟外部網站）</span>
         <svg class="external-links__arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4h9v9M16 4 4 16" /></svg>
       </a>
-      {link.verifiedAt && <p class="external-links__verification">連結核對：{link.verifiedAt}{link.availability === "unknown" && " · 地區播放／購買可用性未核對"}{link.availability === "unavailable" && " · 目前不可用"}</p>}
+      {link.source && <p class="external-links__verification">{link.source.role === "first_party" ? "第一方" : "交叉核對"} · {link.source.verifiedAt}</p>}
+      {link.verifiedAt && link.verifiedAt !== link.source?.verifiedAt && <p class="external-links__verification">連結核對：{link.verifiedAt}</p>}
     </li>
   ))}
 </ul>
+{links.some((link) => !link.availability || link.availability === "unknown") &&
+  <p class="external-links__note">實際播放及購買權限以平台為準。</p>}
 
 <style>
   .external-links { border: 1px solid var(--color-border-strong); border-radius: var(--radius-control); display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); list-style: none; margin: 0; padding: 0; }
@@ -45,7 +47,10 @@ function platformKey(platform: string): "apple" | "spotify" | "youtube" | "disc"
   .external-links a:hover { color: var(--color-accent); }
   .external-links__text { display: grid; gap: 0.2rem; min-width: 0; }
   .external-links__label { overflow-wrap: anywhere; }
-  .external-links small { color: var(--color-muted); font-size: 0.7rem; font-weight: 400; }
+  .external-links small { color: var(--color-muted); font-size: 0.7rem; font-weight: 400; overflow-wrap: anywhere; }
+  .external-links a[id] { scroll-margin-top: 5rem; }
+  .external-links a:target { outline: 2px solid var(--color-accent); outline-offset: -2px; }
+  .external-links__note { color: var(--color-muted); font-size: 0.72rem; margin: 0.4rem 0 0; }
   .external-links svg { fill: none; flex: 0 0 auto; height: 1.3rem; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.55; width: 1.3rem; }
   .external-links__arrow { height: 0.9rem !important; width: 0.9rem !important; }
   .external-links__verification { color: var(--color-muted); font-size: 0.68rem; line-height: 1.5; margin: 0; padding: 0 1rem 0.75rem; }

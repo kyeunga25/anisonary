@@ -5,6 +5,7 @@ import { previousVideoAnchors } from "@/data/related-uses";
 import { themeVideoAnchor } from "@/utils/youtube";
 import { seasonIdLabel } from "@/utils/season";
 import { buildThemeSearchText } from "@/utils/catalog-search";
+import { songLinkDisplay } from "@/utils/links";
 import ExternalLinkList from "@/components/links/ExternalLinkList.astro";
 import LazyYouTube from "@/components/youtube/LazyYouTube.astro";
 import SongRelations from "@/components/theme/SongRelations.astro";
@@ -12,6 +13,7 @@ import ThemeDataStatus from "@/components/theme/ThemeDataStatus.astro";
 
 interface Props { theme: PublicTheme; }
 const { theme } = Astro.props;
+const display = songLinkDisplay(theme);
 const credits = theme.credits.filter((credit) =>
   credit.role !== "vocals" || credit.name !== theme.artistDisplayName
 );
@@ -65,8 +67,8 @@ const sourceRoleLabels = {
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v6l4 2" /></svg>
         <span>最後驗證：{lastVerifiedAt ?? "待確認"}</span>
       </p>
-      <ul aria-label="歌曲核對來源">
-        {theme.sources.map((source) => (
+      {display.sources.length > 0 && <ul aria-label="歌曲核對來源">
+        {display.sources.map((source) => (
           <li>
             <a href={source.url} target="_blank" rel="noopener noreferrer external">
               {source.label}
@@ -78,15 +80,15 @@ const sourceRoleLabels = {
             </span>
           </li>
         ))}
-      </ul>
+      </ul>}
     </div>
   </div>
 
   {theme.dataStatus && <ThemeDataStatus status={theme.dataStatus} />}
 
-  {(theme.recordings || theme.releases || theme.evidence) && <SongRelations theme={theme} />}
+  {(theme.recordings || theme.releases || theme.evidence) && <SongRelations theme={theme} display={display} />}
 
-  {(theme.videos.length > 0 || theme.links.length > 0) && (
+  {(theme.videos.length > 0 || display.links.length > 0) && (
     <div class="theme-card__media">
       {theme.videos.map((video) => (
         <div id={themeVideoAnchor(theme, video.youtubeVideoId)} class="theme-card__video">
@@ -96,7 +98,7 @@ const sourceRoleLabels = {
           <LazyYouTube video={video} />
         </div>
       ))}
-      {theme.links.length > 0 && <div class="theme-card__links"><ExternalLinkList links={theme.links} /></div>}
+      {display.links.length > 0 && <div class="theme-card__links"><ExternalLinkList links={display.links} /></div>}
     </div>
   )}
 </article>

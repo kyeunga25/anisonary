@@ -140,6 +140,10 @@ test("playlist browsing opens all anime songs and preserves sources, media conse
   await opening.click();
   await expect(page).toHaveURL(/\/anime\/youjo-senki-2\/#theme-youjo-senki-2-op-1$/);
   await expect(page.locator("#theme-youjo-senki-2-op-1")).toBeInViewport();
+  const platform = page.locator('#theme-youjo-senki-2-op-1 a[href^="https://music.apple.com/"]');
+  await expect(platform).toHaveCount(1);
+  await expect(platform).toHaveAttribute("href", /^https:\/\/music\.apple\.com\/jp\//);
+  await expect(platform).not.toContainText(/日本|香港|台灣|\b(JP|HK|TW)\b/);
   await expect(page.getByRole("heading", { name: /全部主題曲/ })).toBeVisible();
   await expect(page.locator(".theme-card__details")).toHaveCount(0);
   await expect(page.getByRole("list", { name: "歌曲核對來源" }).first()).toBeVisible();
@@ -319,15 +323,17 @@ test("song library and local search combine quarters, sorting, multilingual inpu
   await enrichedCard.locator(".field-evidence summary").click();
   await expect(enrichedCard.locator(".field-evidence")).toHaveAttribute("open", "");
   await expect(enrichedCard.locator(".field-evidence")).toContainText(enrichedTheme.evidence![0]!.verifiedAt);
-  const albumLink = enrichedTheme.links.find((link) => link.platform === "Apple Music")!;
-  const platformLink = enrichedCard.locator(".external-links a").filter({
-    has: page.getByText(albumLink.label, { exact: true })
-  });
-  await expect(platformLink).toHaveAttribute("href", albumLink.url);
+  const platformLink = enrichedCard.locator(".external-links a").filter({ has: page.getByText("Apple Music", { exact: true }) });
+  await expect(platformLink).toHaveCount(1);
+  const selectedUrl = await platformLink.getAttribute("href");
+  const albumLink = enrichedTheme.links.find((link) => link.platform === "Apple Music" && link.url === selectedUrl)!;
+  expect(albumLink).toBeDefined();
+  const targetId = await platformLink.getAttribute("id");
+  expect(targetId).toBeTruthy();
   for (const [kind, id] of [["recording", albumLink.recordingId], ["release", albumLink.releaseId]] as const) {
     if (!id) continue;
     const relation = enrichedCard.locator(`li[id$="-${kind}-${id}"] .relation-links`);
-    await expect(relation.getByRole("link", { name: albumLink.label, exact: true })).toHaveAttribute("href", albumLink.url);
+    await expect(relation.getByRole("link", { name: "Apple Music", exact: true })).toHaveAttribute("href", `#${targetId}`);
   }
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({ path: testInfo.outputPath("recording-release-mobile.png") });
@@ -348,9 +354,14 @@ test("song library and local search combine quarters, sorting, multilingual inpu
   const namedTheme = namedAnime.themes.find(hasNamedVideos)!;
   await page.goto(`/anime/${namedAnime.slug}/`);
   const platformLinks = page.locator(`[id="theme-${namedTheme.id}"]`).getByRole("list", { name: "音樂平台與購買連結" });
-  for (const link of namedTheme.links.filter((link) => link.platform === "YouTube" && link.verifiedAt)) {
-    await expect(platformLinks.locator(`a[href="${link.url}"]`)).toContainText(link.label);
-  }
+  const videoLink = platformLinks.locator("a").filter({ has: page.getByText("YouTube", { exact: true }) });
+  await expect(videoLink).toHaveCount(1);
+  const videoUrl = await videoLink.getAttribute("href");
+  const namedLink = namedTheme.links.find((link) => link.platform === "YouTube" && link.url === videoUrl)!;
+  await expect(videoLink).toContainText(namedLink.label);
+  const raw = await page.request.get(`/api/v1/anime/${namedAnime.slug}.json`);
+  const original = (await raw.json()).themes.find((item: { id: string }) => item.id === namedTheme.id);
+  expect(original.links).toEqual(namedTheme.links);
   await expect(page.locator("iframe")).toHaveCount(0);
 
   const longAnime = curatedAnimeDetails.find((anime) => anime.themes.length > 6 && anime.themes.some((theme) => theme.type === "ED"))!;
