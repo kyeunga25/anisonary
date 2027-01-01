@@ -12,12 +12,12 @@
 | 固定範圍 | 2007–2026 年非成人日本 TV 動畫。截止 2026-10-14 已公告的 OP、ED 及已證實的插曲。其他歌曲標示實際用途。 |
 | 本次資料任務 | 先審核既有製作地、TV 編成與跨季用途。按 2026 至 2020、各年秋夏春冬倒序完成標準季度日本 TV 名冊，再由 2019 補至 2007。日本 TV 長篇與 13／26 話作品一併盤點。 |
 | 後續範圍 | 第 1121 批起接續 2008 年秋季及夏季日本電視動畫，核對跨季續播、片尾例外與劇中用曲，並覆核既有歌曲的錄音、碟號曲序和地區目錄。 |
-| 下批位置 | 第 1121 批接續 2008 年秋季《ヒャッコ》《ケメコデラックス！》《まかでみ・WAっしょい！》《純情ロマンチカ2》《黒塚 KUROZUKA》《ミチコとハッチン》《のらみみ2》《ねぎぼうずのあさたろう》，核對原播、角色演唱、特別片尾與發行版本。 |
+| 下批位置 | 第 1125 批接續 2008 年夏季《スレイヤーズREVOLUTION》《西洋骨董洋菓子店 〜アンティーク〜》等電視動畫，核對原播和地區曲序。 |
 | 完成條件 | 80 季逐季對帳製作地、電視編成、作品聯集及已公告用途，包含續播、跨季、分割季度、輪替及例外話。必需缺口清零，所有已核實且適用的資料在正式頁面和公開 JSON 可查，搜尋、錨點與季度入口驗收通過。可選未知欄位保留具體續查條件。批次、季度首輪、詳細補查及整體完成分開記錄。截止日後新公告另記差異。 |
-| 執行狀態 | 本機與正式站已驗收到第 1120 批。已登記 73 季，基本資料或用途季度待核 1,456 項。逐季盤點和詳細核對仍在進行。 |
+| 執行狀態 | 本機已驗收到第 1124 批，正式站已驗收到第 1120 批。本機已登記 74 季，基本資料或用途季度待核 1,472 項。整體目標未完成。 |
 | 接續位置 | 已驗收正式基線為 `8fe69b4c2e52ec87d425d265f13b20e0aea7edc1`／[batch1120-japanese-tv](https://github.com/kyeunga25/anisonary/releases/tag/batch1120-japanese-tv)。 |
 | 發布提交 | [PR #396](https://github.com/kyeunga25/anisonary/pull/396) 已合併。[候選 CI](https://github.com/kyeunga25/anisonary/actions/runs/53114159237)、Workers 預覽、[主線 CI](https://github.com/kyeunga25/anisonary/actions/runs/53115770145)及正式網站均通過。資料部署版本 `56998c8d` 驗收時接收 100% 流量。 |
-| 本機提交 | 第 1117–1120 批已備份。已驗收的目錄資料與公開主線一致。 |
+| 本機提交 | 第 1121–1124 批待集中發布。相對正式基線新增 99 個用途 ID、實質更新 23 個既有用途 ID。 |
 | 開始／停止 | 明確要求執行或繼續才開始；暫停／停止保存位置後等待指令；取消保留成果並記錄取消狀態 |
 
 執行狀態使用「未開始／執行中／已暫停／已完成／已取消」；無法繼續時另記具體阻礙及仍未完成部分，不自動標記完成。長期目標與本次工作量分開，未指定本次工作量時先完成下一批。
@@ -25037,6 +25037,68 @@ Node 22通過27項單元、2,150頁建置、統計及公開邊界。Firefox核�
 - 更新 16 個既有用途，保留原 ID。
 - 新增 8 部作品、34 個用途、27 個歌曲 ID、76 個錄音 ID、109 個發行品 ID、8 個影片 ID 及 98 個外連。Apple Music 香港、日本、台灣目錄分別新增 22、39、19 個不同曲目網址，播放權限另待核實。
 - 本機 `verify:batch`、11 項 E2E、3,686 頁建置、公開 JSON、既有 ID、曲序、搜尋、50 個錨點及 11 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1121 批｜核對 2008 年秋季原播和片尾例外、插曲與錄音版本
+
+- 《ケメコデラックス！》第 5 話的〈ケメ子の唄〉按[官方唱片資料](https://www.nbcuni.co.jp/rondorobe/anime/kemeko/goods/cd/index.html)和[第 6 軌曲表](https://www.billboard-japan.com/goods/detail/757265)列ケメコ（斎藤千和）演唱，舊版的編曲署名另行區分。
+- 《まかでみ・WAっしょい！》按[唱片方單曲](https://music.ani-tone.com/release/FVCG-1072/)列 MIKA 演唱的〈魅惑のラヴィアンローズ〉為第 5 話特別片尾，原聲帶的插曲分類另註。常規片尾〈パステル〉的詞曲署名仍待原盤或原播掛字覆核。
+- 《ミチコとハッチン》對照[音樂統籌的第 7 話記錄](https://artenia.livedoor.blog/archives/51559968.html)與[演唱者的第 15 話記錄](https://www.ritchie.com.br/radar_radar/000557.html)，分列〈Desencanto〉和〈Ao seu lado〉。第 19、22 話保留原播位置及用途季度待核。
+- 核對 Apple Music 香港 14 個數位發行及 22 個曲位，其中 17 個可對應至錄音。另有 7 個台灣曲頁的演出名義與日版有異，保留待核。搜尋索引傳輸和解碼後分別餘 738,050 及 1,304,174 位元組。
+- `curated-4550`（`op-1、ed-1、in-1`）[ヒャッコ](https://www.tv-tokyo.co.jp/contents/hyakko/)。部分原播播出剪輯、合唱錄音及地域目錄待核。
+- `curated-3464`（`op-1、ed-1、in-1`）[ケメコデラックス！](https://www.kemeko.jp/)。原播、TV size、實體附錄混音和原曲翻唱的錄音分開。末話剪輯及部分曲目授權待核。
+- `curated-3654`（`op-1、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4`）[まかでみ・WAっしょい！](https://www.zexcs.co.jp/work/index.php?genre=1&pageno=3)。原播掛字與原聲帶 TV 尺寸的逐段對應、部分正版地區曲目及官方歌曲影片待核。
+- `curated-4814`（`op-1、ed-1`）[純情ロマンチカ2](https://suzukisan.info/romantica/staff_cast.html)。收錄日本電視版。最終話的片位變動、鋼琴編曲是否入劇及影碟剪輯差異待原播掛字或製作方分話表核實。
+- `curated-5039`（`op-1、ed-1`）[黒塚-KUROZUKA-](https://madhouse.co.jp/works/tv_kurozuka/)。最終話開場謠曲的曲目及演出、全套原播片位與剪輯未明。待日本原播掛字或製作方分話用曲表核實。
+- `curated-4087`（`op-1、ed-1、ed-2、in-1、in-2、in-3`）[ミチコとハッチン](https://www.fujitv.co.jp/b_hp/michikotohatchin/)。續查日本原播逐話用曲、未發行劇中唱段、錄音版別、官方影音和地區平台。
+- `curated-5089`（`op-1、ed-1、ed-2、in-1、in-2、in-3`）[のらみみ2](https://www.tms-e.co.jp/alltitles/2000s/632102.html)。取得日本電視版已授權完整原片或逐話用曲清單，核對曲名、實際片位及錄音人員。
+- `curated-5184`（`op-1、ed-1、ed-2、ed-3`）[ねぎぼうずのあさたろう](https://lineup.toei-anim.co.jp/ja/tv/negibozu/)。取得日本電視版已授權完整原片或逐話用曲清單，核對曲名、實際片位及錄音人員。
+- 新增 8 部作品、34 個用途、32 個歌曲 ID、82 個錄音 ID、62 個發行品 ID、10 個影片 ID 及 87 個外連。Apple Music 香港、日本、台灣目錄分別新增 22、32、22 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,694 頁建置、公開 JSON、既有 ID、曲序、搜尋、34 個錨點及 4 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1122 批｜補錄閃電十一人 GO 銀河篇跨季換曲及守護甜心派對數位曲序
+
+- 《イナズマイレブンGO ギャラクシー》按[製作方歷代曲表](https://www.inazuma.jp/inazuma-walker/besthits/about.html)及分話記錄列末話片尾〈本当にありがとう〉。[東京電視台第 43 話簡介](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201403/21732_201403191927.html)仍列前一首片尾，實際剪輯待原播掛字覆核。
+- [T-Pistonz+KMC 精選](https://avex.jp/t-pistonz/news/detail.php?id=1007983)兩種實體版本分別核對第 1 碟第 12–14 軌。第 14 軌採 TPK 版，與角色演唱錄音分列。
+- 《しゅごキャラ！パーティー！》為 23 個既有用途的 35 筆 Apple Music 連結補上 9 個日本數位發行及其碟號曲序。連結對應 26 個不同曲目，其中有 26 筆連結可對應至錄音。[日版合輯](https://music.apple.com/jp/album/359815763)第 1 軌及第 13 軌由不同演唱組合演繹，末話舞蹈課及片尾是否同段仍待原播版核對。
+- 核對 Apple Music 香港 7 個數位發行及 7 個曲位，全部可對應至錄音。搜尋索引傳輸和解碼後分別餘 732,674 及 1,298,677 位元組。
+- `curated-18097`（`op-1、op-2、op-3、ed-1、ed-2、ed-3、ed-4`）[イナズマイレブンGO ギャラクシー](https://www.tv-tokyo.co.jp/broad_tvtokyo/program/detail/201305/21732_201305081900.html)。合編期間與最終話的個別原播剪輯仍待掛字或用曲表核對。角色唱片其他曲目尚缺特定場次證據。
+- `curated-7082`（`op-1、op-2、op-3、op-4、ed-1、ed-2、ed-3、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9、in-10、in-11、in-12、in-13、in-14、in-15、in-16`）[しゅごキャラ！パーティー！](https://www.tv-tokyo.co.jp/contents/shugo-chara-party/)。日區數位單曲、角色歌集及合輯分列碟號曲序。〈ありがとう～大きくカンシャ！～〉獨立演唱與三組合唱分別列在合輯第 1、13 軌。末話分段及香港曲頁待核。
+- 更新 23 個既有用途，保留原 ID。
+- 新增 1 部作品、7 個用途、7 個歌曲 ID、19 個錄音 ID、31 個發行品 ID、6 個影片 ID 及 22 個外連。Apple Music 香港、日本、台灣目錄分別新增 7、7、7 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,695 頁建置、公開 JSON、既有 ID、曲序、搜尋、30 個錨點及 6 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1123 批｜核對 2008 年夏秋跨季原播、特別片尾及劇中用曲
+
+- 新增 2008 年夏季入口。夏季逐月比對 40 筆電視條目及另一份 79 筆跨媒體名冊，初步配對 26 項。續播、特番、短篇與各名冊獨有條目仍待逐一核對。
+- 《スティッチ！》按[東京電視台分話表](https://www.tv-tokyo.co.jp/contents/stitch/episodes/episodes2/)分列第 14 話起的新片尾。[影碟第 26 話](https://www.disney.co.jp/studio/animation/0940/products)標明地上波未播，未併入 25 話電視用途。《バトルスピリッツ 少年突破バシン》的[分話插曲記錄](https://www.mau2.com/anime/battlespiritsshounentoppabasin)仍待原播掛字覆核。
+- 《鉄腕バーディー DECODE》第 7 話的廣播及電視歌聲，對照[演唱者資料](https://kocho.net/works_anime.html)、[授權分話簡介](https://www.b-ch.com/titles/2081/)及[劇伴專欄](https://animestyle.jp/2014/01/07/6749/)，記錄 KOCHO 演唱的〈マリオネットの子守唄〉。簡介未列正式曲名，確切剪輯及錄音關係待核。
+- 《ゼロの使い魔 ～三美姫の輪舞～》第 12 話尾聲與片頭共用歌曲 ID，保留演奏者及版本待核。[電視及番外篇資料](https://ssl.jcstaff.co.jp/sakuhin/nenpyo/2008/04_zero3/zero3.htm)分列。
+- 在 320 像素寬、停用 JavaScript 的手機畫面，已用鍵盤從 2008 年目錄開啟海報牆，核對夏季 5 張作品卡，來回切換夏秋海報牆，並從歌單直達《夏目友人帳》片頭。
+- 核對 Apple Music 香港 10 個數位發行及 12 個曲位，9 個可對應至錄音。搜尋索引傳輸和解碼後分別餘 717,671 及 1,285,476 位元組。
+- `curated-5027`（`op-1、ed-1、ed-2、in-1`）[スティッチ！](https://www.tv-tokyo.co.jp/contents/stitch/)。待核東京電視台播出掛字與雙話剪輯。DVD 另收地上波未播第 26 話。
+- `curated-5235`（`op-1、ed-1`）[ライブオン CARDLIVER 翔](https://www.tv-tokyo.co.jp/contents/cardliver/)。日播首末話及例外剪輯仍可核對授權原片，尚待確認港日區個別正版音樂曲頁。
+- `curated-5082`（`op-1、ed-1、ed-2、in-1、in-2`）[バトルスピリッツ 少年突破バシン](https://www.bn-pictures.co.jp/battlespirits/Shonen-Toppa-BASHIN/)。部分插曲的精確片段、初期片尾演出掛字與電視剪輯、後期片尾的港日正版平台曲頁待核。
+- `curated-4081`（`op-1、ed-1`）[夏目友人帳](https://www.natsume-anime.jp/introduction/series1)。第 10 話的琴段及原聲帶的角色歌另待有掛字或分話用曲表時確認。
+- `curated-3974`（`op-1、ed-1、in-1`）[鉄腕バーディー DECODE](https://a1p.jp/works/birdy-tv/)。第 7 話已核有劇中演唱，其他話數及原聲帶錄音關係待查原播掛字。
+- `curated-3604`（`op-1、ed-1、in-1`）[ひだまりスケッチ×365](https://www.tbs.co.jp/anime/hidamari/2nd/)。第 5、11 話插曲剪輯與後續特別話用曲待核。
+- `curated-3712`（`op-1、ed-1、ed-2`）[ゼロの使い魔 ～三美姫の輪舞～](https://ssl.jcstaff.co.jp/sakuhin/nenpyo/2008/04_zero3/zero3.htm)。第 12 話尾聲版本、DVD 回用與 OVA 後續電視版的歌曲均待核。
+- 新增 7 部作品、22 個用途、21 個歌曲 ID、55 個錄音 ID、49 個發行品 ID、9 個影片 ID 及 73 個外連。Apple Music 香港、日本、台灣目錄分別新增 12、39、12 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,704 頁建置、公開 JSON、既有 ID、曲序、搜尋、22 個錨點及 5 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
+
+## 第 1124 批｜補核 2008 年夏季逐話片尾演唱名義及版別
+
+- 《ストライクウィッチーズ》按[片尾合輯](https://columbia.jp/prod-info/COCX-35207/)核對 12 話的 11 種片尾演唱組合，保留同一歌曲 ID。第 12 話的 11 名演唱者依原版唱片逐人列出，[後續合輯](https://columbia.jp/prod-info/COCX-42065-6/)另列團體名義。第 8 話插曲由ミーナ（田中理恵）演唱，合輯第 13 軌與[劇伴合輯](https://columbia.jp/prod-info/COZX-1224-7/)第 1 碟第 36 軌分列。
+- 《乃木坂春香の秘密》第 4 話〈緋色の空〉沿用《灼眼のシャナIII-FINAL-》的歌曲 ID，兩個香港及兩個日本曲頁由兩作共用，新增網址統計已去重。實際播出版及用途季度待核。[日版第 2 卷](https://ndlsearch.ndl.go.jp/books/R100000002-I000009761613)收第 3、4 話，可用於比對影碟版。
+- 《魔法遣いに大切なこと 〜夏のソラ〜》按[製作方用曲表](https://www.nbcuni.co.jp/rondorobe/anime/sora-mahou/edcd.html)核對 9 首插曲及詞曲編，按[製作日誌](https://www.nbcuni.co.jp/rondorobe/anime/sora-mahou/blog_200809.html)區分 YASUKO 角色名及 micc 演出名義。
+- 以 320 像素寬、停用 JavaScript 的手機畫面對照夏季海報牆 10 張作品卡和公開 JSON，測試夏秋兩季雙向鍵盤切換，並從歌單直達《強襲魔女》第 12 話片尾。
+- 核對 Apple Music 香港 19 個數位發行及 41 個曲位，35 個可對應至錄音。搜尋索引傳輸和解碼後分別餘 695,631 及 1,262,929 位元組。
+- `curated-3667`（`op-1、ed-1、ed-2、ed-3、ed-4、ed-5、ed-6、ed-7、ed-8、ed-9、ed-10、ed-11、in-1`）[ストライクウィッチーズ](https://www.gonzo.co.jp/works/strike2/index.html)。第 6 話哼唱及鋼琴段落與同名發行錄音的對應，待日本原播掛字、製作方用曲表或原版剪輯證據。
+- `curated-4063`（`op-1、ed-1、ed-2、in-1`）[セキレイ](https://www.aniplex.co.jp/lineup/sekirei/)。原播相關唱片已定位。首播聲軌對應、現行港日精確曲頁及官方歌曲影片待核。
+- `curated-3467`（`op-1、ed-1、in-1、in-2`）[乃木坂春香の秘密](https://www.ytv.co.jp/nogizaka/)。末話片尾及劇中歌的原播剪輯、角色歌候選的使用話次、部分地區播放權限待核。
+- `curated-4262`（`op-1、ed-1、ed-2`）[恋姫†無双](https://www.marv.jp/special/koihime/goods/index.html)。第 12 話片尾的第一方播出版證據及實際剪輯待補。影碟 OVA 及原作遊戲用曲獨立處理。
+- `curated-4483`（`op-1、ed-1、ed-2、in-1、in-2、in-3、in-4、in-5、in-6、in-7、in-8、in-9`）[魔法遣いに大切なこと 〜夏のソラ〜](https://yumeta.co.jp/works/works_2008-03/)。末話片尾的一手用曲表、各插曲與唱片剪輯對應及其餘逐話插曲線索待核。
+- 新增 5 部作品、36 個用途、23 個歌曲 ID、79 個錄音 ID、53 個發行品 ID、4 個影片 ID 及 127 個外連。Apple Music 香港、日本、台灣目錄分別新增 39、42、41 個不同曲目網址，播放權限另待核實。
+- 本機 `verify:batch`、11 項 E2E、3,709 頁建置、公開 JSON、既有 ID、曲序、搜尋、36 個錨點及 1 季手機無腳本鍵盤入口通過。尚未推送，未做本批 CI、預覽及正式驗收。
 
 <details>
 <summary>第 514–580 批歷史提交對照</summary>

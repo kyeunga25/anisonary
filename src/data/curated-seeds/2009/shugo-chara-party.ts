@@ -144,7 +144,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "ガーディアンズ4"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -208,14 +208,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜PARTY TIME",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815776",
           "label": "Apple Music｜日本｜PARTY TIME｜しゅごキャラ!ソング♪ベスト（第 1 碟第 4 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://helloproject.com/release/1742/",
@@ -237,6 +237,20 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/337698910",
+          "label": "Apple Music 日本｜PARTY TIME/わたしのたまご - Single，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/359815763",
+          "label": "Apple Music 日本｜しゅごキャラ!ソング♪ベスト，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -318,7 +332,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/337699069"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/337699069"
         },
         {
@@ -345,7 +359,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815776"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815776"
         },
         {
@@ -427,6 +441,36 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "R3dlLjXZNvI"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/337698910",
+            "https://music.apple.com/jp/song/337699069"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-337698910"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/359815763",
+            "https://music.apple.com/jp/song/359815776"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-359815763"
         }
       ],
       "links": [
@@ -437,8 +481,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-1-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-1-song-full",
+          "releaseId": "apple-jp-337698910"
         },
         {
           "url": "https://music.apple.com/jp/song/359815776",
@@ -447,7 +492,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-359815763"
         }
       ],
       "recordings": [
@@ -558,6 +604,45 @@ export const anime7082: CuratedAnimeSeed = {
               "position": 4
             }
           ]
+        },
+        {
+          "id": "apple-jp-337698910",
+          "title": "PARTY TIME/わたしのたまご - Single",
+          "type": "single",
+          "artistDisplayName": "ガーディアンズ4 & しゅごキャラエッグ!",
+          "region": "JP",
+          "date": {
+            "value": "2009-11-18",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "PARTY TIME",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "shugo-chara-party-op-1-song-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-359815763",
+          "title": "しゅごキャラ!ソング♪ベスト",
+          "type": "compilation",
+          "artistDisplayName": "ガーディアンズ4, しゅごキャラエッグ! & Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-03-10",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "PARTY TIME",
+              "disc": 1,
+              "position": 4
+            }
+          ]
         }
       ],
       "followUp": [
@@ -624,7 +709,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "ガーディアンズ4"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -688,14 +773,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜Going On!",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815771",
           "label": "Apple Music｜日本｜Going On!｜しゅごキャラ!ソング♪ベスト（第 1 碟第 2 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://helloproject.com/release/1742/",
@@ -717,6 +802,20 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/349283233",
+          "label": "Apple Music 日本｜Going On!/ありがとう〜大きくカンシャ!〜 - Single，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/359815763",
+          "label": "Apple Music 日本｜しゅごキャラ!ソング♪ベスト，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -798,7 +897,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/349283234"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/349283234"
         },
         {
@@ -824,7 +923,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815771"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815771"
         },
         {
@@ -894,6 +993,36 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pcca-03110"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/349283233",
+            "https://music.apple.com/jp/song/349283234"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-349283233"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/359815763",
+            "https://music.apple.com/jp/song/359815771"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-359815763"
         }
       ],
       "links": [
@@ -904,8 +1033,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-2-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-2-song-full",
+          "releaseId": "apple-jp-349283233"
         },
         {
           "url": "https://music.apple.com/jp/song/359815771",
@@ -914,7 +1044,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-359815763"
         }
       ],
       "recordings": [
@@ -1031,6 +1162,45 @@ export const anime7082: CuratedAnimeSeed = {
               "position": 2
             }
           ]
+        },
+        {
+          "id": "apple-jp-349283233",
+          "title": "Going On!/ありがとう〜大きくカンシャ!〜 - Single",
+          "type": "single",
+          "artistDisplayName": "ガーディアンズ4 & しゅごキャラエッグ!",
+          "region": "JP",
+          "date": {
+            "value": "2010-01-20",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "Going On!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "shugo-chara-party-op-2-song-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-359815763",
+          "title": "しゅごキャラ!ソング♪ベスト",
+          "type": "compilation",
+          "artistDisplayName": "ガーディアンズ4, しゅごキャラエッグ! & Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-03-10",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "Going On!",
+              "disc": 1,
+              "position": 2
+            }
+          ]
         }
       ],
       "followUp": [
@@ -1089,7 +1259,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "しゅごキャラエッグ！"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1167,14 +1337,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜わたしのたまご",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815774",
           "label": "Apple Music｜日本｜わたしのたまご｜しゅごキャラ!ソング♪ベスト（第 1 碟第 3 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://shugo-chara.com/goods/cd_dvd.html",
@@ -1189,6 +1359,20 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-30"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/337698910",
+          "label": "Apple Music 日本｜PARTY TIME/わたしのたまご - Single，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/359815763",
+          "label": "Apple Music 日本｜しゅごキャラ!ソング♪ベスト，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -1276,7 +1460,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/337699070"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/337699070"
         },
         {
@@ -1302,7 +1486,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815774"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815774"
         },
         {
@@ -1372,6 +1556,36 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pcca-03110"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/337698910",
+            "https://music.apple.com/jp/song/337699070"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-337698910"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/359815763",
+            "https://music.apple.com/jp/song/359815774"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-359815763"
         }
       ],
       "links": [
@@ -1382,8 +1596,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-3-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-3-song-full",
+          "releaseId": "apple-jp-337698910"
         },
         {
           "url": "https://music.apple.com/jp/song/359815774",
@@ -1392,7 +1607,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-359815763"
         }
       ],
       "recordings": [
@@ -1503,6 +1719,45 @@ export const anime7082: CuratedAnimeSeed = {
               "position": 3
             }
           ]
+        },
+        {
+          "id": "apple-jp-337698910",
+          "title": "PARTY TIME/わたしのたまご - Single",
+          "type": "single",
+          "artistDisplayName": "ガーディアンズ4 & しゅごキャラエッグ!",
+          "region": "JP",
+          "date": {
+            "value": "2009-11-18",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "わたしのたまご",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "shugo-chara-party-op-3-song-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-359815763",
+          "title": "しゅごキャラ!ソング♪ベスト",
+          "type": "compilation",
+          "artistDisplayName": "ガーディアンズ4, しゅごキャラエッグ! & Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-03-10",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "わたしのたまご",
+              "disc": 1,
+              "position": 3
+            }
+          ]
         }
       ],
       "followUp": [
@@ -1566,7 +1821,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "しゅごキャラエッグ！"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1686,21 +1941,35 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815770",
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815813",
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～（ガーディアンズ4・しゅごキャラエッグ！・Buono!）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/349283233",
+          "label": "Apple Music 日本｜Going On!/ありがとう〜大きくカンシャ!〜 - Single，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/359815763",
+          "label": "Apple Music 日本｜しゅごキャラ!ソング♪ベスト，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -1807,7 +2076,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/349283235"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/349283235"
         },
         {
@@ -1819,7 +2088,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815770"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815770"
         },
         {
@@ -1860,7 +2129,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815813"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815813"
         },
         {
@@ -1930,6 +2199,37 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pcca-03110"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/349283233",
+            "https://music.apple.com/jp/song/349283235"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-349283233"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/359815763",
+            "https://music.apple.com/jp/song/359815770",
+            "https://music.apple.com/jp/song/359815813"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-359815763"
         }
       ],
       "links": [
@@ -1940,8 +2240,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-full",
+          "releaseId": "apple-jp-349283233"
         },
         {
           "url": "https://music.apple.com/jp/song/359815770",
@@ -1950,8 +2251,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-full",
+          "releaseId": "apple-jp-359815763"
         },
         {
           "url": "https://music.apple.com/jp/song/359815813",
@@ -1960,8 +2262,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-combined-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-combined-full",
+          "releaseId": "apple-jp-359815763"
         }
       ],
       "recordings": [
@@ -2092,6 +2395,52 @@ export const anime7082: CuratedAnimeSeed = {
               "recordingId": "shugo-chara-party-op-4-song-combined-full"
             }
           ]
+        },
+        {
+          "id": "apple-jp-349283233",
+          "title": "Going On!/ありがとう〜大きくカンシャ!〜 - Single",
+          "type": "single",
+          "artistDisplayName": "ガーディアンズ4 & しゅごキャラエッグ!",
+          "region": "JP",
+          "date": {
+            "value": "2010-01-20",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ありがとう〜大きくカンシャ!〜",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "shugo-chara-party-op-4-song-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-359815763",
+          "title": "しゅごキャラ!ソング♪ベスト",
+          "type": "compilation",
+          "artistDisplayName": "ガーディアンズ4, しゅごキャラエッグ! & Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-03-10",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ありがとう〜大きくカンシャ!〜",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "shugo-chara-party-op-4-song-full"
+            },
+            {
+              "title": "ありがとう〜大きくカンシャ!〜 (ガーディアンズ4・しゅごキャラエッグ!・Buono! ver.)",
+              "disc": 1,
+              "position": 13,
+              "recordingId": "shugo-chara-party-op-4-song-combined-full"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -2151,7 +2500,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "Buono!"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2222,14 +2571,28 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜Bravo☆Bravo｜Buono! COMPLETE（第 2 碟第 16 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/386268390",
           "label": "Apple Music｜日本｜Bravo☆Bravo｜The Best Buono!（第 1 碟第 3 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1511117750",
+          "label": "Apple Music 日本｜Buono! COMPLETE，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/386268379",
+          "label": "Apple Music 日本｜The Best Buono!，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -2325,7 +2688,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1511117814"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/1511117814"
         },
         {
@@ -2337,7 +2700,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/386268390"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/386268390"
         },
         {
@@ -2411,6 +2774,36 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "3U_3D9emRUg"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1511117750",
+            "https://music.apple.com/jp/song/1511117814"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-1511117750"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/386268379",
+            "https://music.apple.com/jp/song/386268390"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-386268379"
         }
       ],
       "links": [
@@ -2421,7 +2814,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-1511117750"
         },
         {
           "url": "https://music.apple.com/jp/song/386268390",
@@ -2430,7 +2824,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-386268379"
         }
       ],
       "recordings": [
@@ -2541,6 +2936,44 @@ export const anime7082: CuratedAnimeSeed = {
               "position": 7
             }
           ]
+        },
+        {
+          "id": "apple-jp-1511117750",
+          "title": "Buono! COMPLETE",
+          "type": "compilation",
+          "artistDisplayName": "Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2017-09-13",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "Bravo☆Bravo",
+              "disc": 2,
+              "position": 16
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-386268379",
+          "title": "The Best Buono!",
+          "type": "compilation",
+          "artistDisplayName": "Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-08-18",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "Bravo☆Bravo",
+              "disc": 1,
+              "position": 3
+            }
+          ]
         }
       ],
       "followUp": [
@@ -2598,7 +3031,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "Buono!"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2662,21 +3095,42 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜Our Songs｜Buono! COMPLETE（第 2 碟第 18 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/386268410",
           "label": "Apple Music｜日本｜Our Songs｜The Best Buono!（第 1 碟第 15 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/1891679805",
           "label": "Apple Music｜日本｜Our Songs｜プッチベスト11（第 1 碟第 7 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1511117750",
+          "label": "Apple Music 日本｜Buono! COMPLETE，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/1891679798",
+          "label": "Apple Music 日本｜プッチベスト11，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/386268379",
+          "label": "Apple Music 日本｜The Best Buono!，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -2769,7 +3223,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1511117816"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/1511117816"
         },
         {
@@ -2781,7 +3235,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/386268410"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/386268410"
         },
         {
@@ -2793,7 +3247,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/1891679805"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/1891679805"
         },
         {
@@ -2867,6 +3321,51 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "ptdJYBDxMxg"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1511117750",
+            "https://music.apple.com/jp/song/1511117816"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-1511117750"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/1891679798",
+            "https://music.apple.com/jp/song/1891679805"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-1891679798"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/386268379",
+            "https://music.apple.com/jp/song/386268410"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-386268379"
         }
       ],
       "links": [
@@ -2877,7 +3376,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-1511117750"
         },
         {
           "url": "https://music.apple.com/jp/song/386268410",
@@ -2886,7 +3386,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-386268379"
         },
         {
           "url": "https://music.apple.com/jp/song/1891679805",
@@ -2895,7 +3396,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-1891679798"
         }
       ],
       "recordings": [
@@ -3006,6 +3508,63 @@ export const anime7082: CuratedAnimeSeed = {
               "position": 2
             }
           ]
+        },
+        {
+          "id": "apple-jp-1511117750",
+          "title": "Buono! COMPLETE",
+          "type": "compilation",
+          "artistDisplayName": "Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2017-09-13",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "Our Songs",
+              "disc": 2,
+              "position": 18
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-1891679798",
+          "title": "プッチベスト11",
+          "type": "compilation",
+          "artistDisplayName": "VARIOUS ARTISTS",
+          "region": "JP",
+          "date": {
+            "value": "2010-12-15",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "Our Songs",
+              "disc": 1,
+              "position": 7
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-386268379",
+          "title": "The Best Buono!",
+          "type": "compilation",
+          "artistDisplayName": "Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-08-18",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "Our Songs",
+              "disc": 1,
+              "position": 15
+            }
+          ]
         }
       ],
       "followUp": [
@@ -3068,7 +3627,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "しゅごキャラエッグ！"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3188,21 +3747,35 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815770",
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815813",
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～（ガーディアンズ4・しゅごキャラエッグ！・Buono!）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/349283233",
+          "label": "Apple Music 日本｜Going On!/ありがとう〜大きくカンシャ!〜 - Single，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/359815763",
+          "label": "Apple Music 日本｜しゅごキャラ!ソング♪ベスト，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -3309,7 +3882,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/349283235"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/349283235"
         },
         {
@@ -3321,7 +3894,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815770"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815770"
         },
         {
@@ -3362,7 +3935,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815813"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815813"
         },
         {
@@ -3432,6 +4005,37 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pcca-03110"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/349283233",
+            "https://music.apple.com/jp/song/349283235"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-349283233"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/359815763",
+            "https://music.apple.com/jp/song/359815770",
+            "https://music.apple.com/jp/song/359815813"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-359815763"
         }
       ],
       "links": [
@@ -3442,8 +4046,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-full",
+          "releaseId": "apple-jp-349283233"
         },
         {
           "url": "https://music.apple.com/jp/song/359815770",
@@ -3452,8 +4057,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-full",
+          "releaseId": "apple-jp-359815763"
         },
         {
           "url": "https://music.apple.com/jp/song/359815813",
@@ -3462,8 +4068,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-combined-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-combined-full",
+          "releaseId": "apple-jp-359815763"
         }
       ],
       "recordings": [
@@ -3594,6 +4201,52 @@ export const anime7082: CuratedAnimeSeed = {
               "recordingId": "shugo-chara-party-op-4-song-combined-full"
             }
           ]
+        },
+        {
+          "id": "apple-jp-349283233",
+          "title": "Going On!/ありがとう〜大きくカンシャ!〜 - Single",
+          "type": "single",
+          "artistDisplayName": "ガーディアンズ4 & しゅごキャラエッグ!",
+          "region": "JP",
+          "date": {
+            "value": "2010-01-20",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ありがとう〜大きくカンシャ!〜",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "shugo-chara-party-op-4-song-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-359815763",
+          "title": "しゅごキャラ!ソング♪ベスト",
+          "type": "compilation",
+          "artistDisplayName": "ガーディアンズ4, しゅごキャラエッグ! & Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-03-10",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ありがとう〜大きくカンシャ!〜",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "shugo-chara-party-op-4-song-full"
+            },
+            {
+              "title": "ありがとう〜大きくカンシャ!〜 (ガーディアンズ4・しゅごキャラエッグ!・Buono! ver.)",
+              "disc": 1,
+              "position": 13,
+              "recordingId": "shugo-chara-party-op-4-song-combined-full"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -3638,7 +4291,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3709,7 +4362,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜太陽が似合うよ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -3793,7 +4453,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838628"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838628"
         },
         {
@@ -3811,6 +4471,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838628"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -3821,8 +4496,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-1-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-1-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -3846,6 +4522,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2009-08-05",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "太陽が似合うよ",
+              "disc": 1,
+              "position": 8,
+              "recordingId": "shugo-chara-party-in-1-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "太陽が似合うよ",
@@ -3897,7 +4593,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3961,7 +4657,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜大きくなぁれ！",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -4042,7 +4745,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838561"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838561"
         },
         {
@@ -4060,6 +4763,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838561"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -4070,8 +4788,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-2-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-2-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -4098,6 +4817,26 @@ export const anime7082: CuratedAnimeSeed = {
           "tracks": [
             {
               "title": "大きくなぁれ！",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "shugo-chara-party-in-2-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "大きくなぁれ!",
               "disc": 1,
               "position": 5,
               "recordingId": "shugo-chara-party-in-2-song-character-full"
@@ -4146,7 +4885,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4210,7 +4949,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜花手紙",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -4291,7 +5037,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838573"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838573"
         },
         {
@@ -4309,6 +5055,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838573"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -4319,8 +5080,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-3-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-3-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -4344,6 +5106,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2009-08-05",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "花手紙",
+              "disc": 1,
+              "position": 6,
+              "recordingId": "shugo-chara-party-in-3-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "花手紙",
@@ -4395,7 +5177,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4473,7 +5255,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜茜色の空",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/354137640",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション3 - EP，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -4560,7 +5349,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/354137836"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/354137836"
         },
         {
@@ -4578,6 +5367,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-01029"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/354137640",
+            "https://music.apple.com/jp/song/354137836"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-354137640"
         }
       ],
       "links": [
@@ -4588,8 +5392,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-4-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-4-song-character-full",
+          "releaseId": "apple-jp-354137640"
         }
       ],
       "recordings": [
@@ -4613,6 +5418,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2010-02-17",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "茜色の空",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "shugo-chara-party-in-4-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-354137640",
+          "title": "しゅごキャラ! キャラクターソングコレクション3 - EP",
+          "type": "ep",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2010-02-17",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "茜色の空",
@@ -4664,7 +5489,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4735,7 +5560,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜夢追いRACER",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/354137640",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション3 - EP，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -4819,7 +5651,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/354137848"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/354137848"
         },
         {
@@ -4837,6 +5669,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-01029"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/354137640",
+            "https://music.apple.com/jp/song/354137848"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-354137640"
         }
       ],
       "links": [
@@ -4847,8 +5694,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-5-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-5-song-character-full",
+          "releaseId": "apple-jp-354137640"
         }
       ],
       "recordings": [
@@ -4872,6 +5720,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2010-02-17",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "夢追いRACER",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "shugo-chara-party-in-5-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-354137640",
+          "title": "しゅごキャラ! キャラクターソングコレクション3 - EP",
+          "type": "ep",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2010-02-17",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "夢追いRACER",
@@ -4923,7 +5791,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -4994,7 +5862,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜はんぶんこのハート",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/354137640",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション3 - EP，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -5078,7 +5953,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/354137758"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/354137758"
         },
         {
@@ -5096,6 +5971,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-01029"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/354137640",
+            "https://music.apple.com/jp/song/354137758"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-354137640"
         }
       ],
       "links": [
@@ -5106,8 +5996,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-6-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-6-song-character-full",
+          "releaseId": "apple-jp-354137640"
         }
       ],
       "recordings": [
@@ -5131,6 +6022,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2010-02-17",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "はんぶんこのハート",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "shugo-chara-party-in-6-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-354137640",
+          "title": "しゅごキャラ! キャラクターソングコレクション3 - EP",
+          "type": "ep",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2010-02-17",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "はんぶんこのハート",
@@ -5198,7 +6109,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5276,7 +6187,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜たまご戦士しゅごボンバー",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/354137640",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション3 - EP，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -5363,7 +6281,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/354137763"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/354137763"
         },
         {
@@ -5381,6 +6299,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-01029"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/354137640",
+            "https://music.apple.com/jp/song/354137763"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-354137640"
         }
       ],
       "links": [
@@ -5391,8 +6324,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-7-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-7-song-character-full",
+          "releaseId": "apple-jp-354137640"
         }
       ],
       "recordings": [
@@ -5416,6 +6350,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2010-02-17",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "たまご戦士しゅごボンバー",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "shugo-chara-party-in-7-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-354137640",
+          "title": "しゅごキャラ! キャラクターソングコレクション3 - EP",
+          "type": "ep",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2010-02-17",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "たまご戦士しゅごボンバー",
@@ -5467,7 +6421,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5538,7 +6492,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜合い言葉はオープンハート",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/354137640",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション3 - EP，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -5622,7 +6583,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/354137726"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/354137726"
         },
         {
@@ -5640,6 +6601,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-01029"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/354137640",
+            "https://music.apple.com/jp/song/354137726"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-354137640"
         }
       ],
       "links": [
@@ -5650,8 +6626,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-8-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-8-song-character-full",
+          "releaseId": "apple-jp-354137640"
         }
       ],
       "recordings": [
@@ -5675,6 +6652,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2010-02-17",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "合い言葉はオープンハート",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "shugo-chara-party-in-8-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-354137640",
+          "title": "しゅごキャラ! キャラクターソングコレクション3 - EP",
+          "type": "ep",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2010-02-17",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "合い言葉はオープンハート",
@@ -5726,7 +6723,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -5776,7 +6773,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜シークレットプリンセス",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -5851,7 +6855,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838510"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838510"
         },
         {
@@ -5869,6 +6873,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838510"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -5879,8 +6898,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-9-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-9-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -5904,6 +6924,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2009-08-05",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "シークレットプリンセス",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "shugo-chara-party-in-9-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "シークレットプリンセス",
@@ -5955,7 +6995,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6005,7 +7045,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜ちいさな星～The Little Prince～",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -6080,7 +7127,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838535"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838535"
         },
         {
@@ -6098,6 +7145,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838535"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -6108,8 +7170,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-10-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-10-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -6136,6 +7199,26 @@ export const anime7082: CuratedAnimeSeed = {
           "tracks": [
             {
               "title": "ちいさな星～The Little Prince～",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "shugo-chara-party-in-10-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ちいさな星~The Little Prince~",
               "disc": 1,
               "position": 3,
               "recordingId": "shugo-chara-party-in-10-song-character-full"
@@ -6184,7 +7267,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6255,7 +7338,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜太陽が似合うよ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -6339,7 +7429,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838628"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838628"
         },
         {
@@ -6357,6 +7447,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838628"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -6367,8 +7472,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-1-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-1-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -6392,6 +7498,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2009-08-05",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "太陽が似合うよ",
+              "disc": 1,
+              "position": 8,
+              "recordingId": "shugo-chara-party-in-1-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "太陽が似合うよ",
@@ -6443,7 +7569,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6507,7 +7633,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜花手紙",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -6588,7 +7721,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838573"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838573"
         },
         {
@@ -6606,6 +7739,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838573"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -6616,8 +7764,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-3-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-3-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -6641,6 +7790,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2009-08-05",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "花手紙",
+              "disc": 1,
+              "position": 6,
+              "recordingId": "shugo-chara-party-in-3-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "花手紙",
@@ -6692,7 +7861,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -6770,7 +7939,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜茜色の空",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/354137640",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション3 - EP，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -6857,7 +8033,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/354137836"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/354137836"
         },
         {
@@ -6875,6 +8051,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-01029"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/354137640",
+            "https://music.apple.com/jp/song/354137836"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-354137640"
         }
       ],
       "links": [
@@ -6885,8 +8076,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-4-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-4-song-character-full",
+          "releaseId": "apple-jp-354137640"
         }
       ],
       "recordings": [
@@ -6910,6 +8102,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2010-02-17",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "茜色の空",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "shugo-chara-party-in-4-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-354137640",
+          "title": "しゅごキャラ! キャラクターソングコレクション3 - EP",
+          "type": "ep",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2010-02-17",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "茜色の空",
@@ -6965,7 +8177,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7015,7 +8227,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜迷宮バタフライ｜しゅごキャラ! キャラクターソングコレクション（第 1 碟第 2 軌）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/307304713",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -7104,7 +8323,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/307304888"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/307304888"
         },
         {
@@ -7138,6 +8357,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-70021"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/307304713",
+            "https://music.apple.com/jp/song/307304888"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-307304713"
         }
       ],
       "links": [
@@ -7148,7 +8382,8 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-307304713"
         }
       ],
       "recordings": [
@@ -7219,6 +8454,25 @@ export const anime7082: CuratedAnimeSeed = {
               "recordingId": "shugo-chara-party-in-14-song-instrumental"
             }
           ]
+        },
+        {
+          "id": "apple-jp-307304713",
+          "title": "しゅごキャラ! キャラクターソングコレクション",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-03-18",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "迷宮バタフライ",
+              "disc": 1,
+              "position": 2
+            }
+          ]
         }
       ],
       "followUp": [
@@ -7262,7 +8516,7 @@ export const anime7082: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7312,7 +8566,14 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜いつかはロマンス",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/324838402",
+          "label": "Apple Music 日本｜しゅごキャラ! キャラクターソングコレクション2，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -7387,7 +8648,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/324838543"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/324838543"
         },
         {
@@ -7405,6 +8666,21 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pccg-00977"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/324838402",
+            "https://music.apple.com/jp/song/324838543"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-324838402"
         }
       ],
       "links": [
@@ -7415,8 +8691,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-in-15-song-character-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-in-15-song-character-full",
+          "releaseId": "apple-jp-324838402"
         }
       ],
       "recordings": [
@@ -7440,6 +8717,26 @@ export const anime7082: CuratedAnimeSeed = {
             "value": "2009-08-05",
             "precision": "day"
           },
+          "tracks": [
+            {
+              "title": "いつかはロマンス",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "shugo-chara-party-in-15-song-character-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-324838402",
+          "title": "しゅごキャラ! キャラクターソングコレクション2",
+          "type": "album",
+          "artistDisplayName": "Various Artists",
+          "region": "JP",
+          "date": {
+            "value": "2009-08-05",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
           "tracks": [
             {
               "title": "いつかはロマンス",
@@ -7511,7 +8808,7 @@ export const anime7082: CuratedAnimeSeed = {
           "groupName": "しゅごキャラエッグ！"
         }
       ],
-      "lastVerifiedAt": "2026-12-30",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -7631,21 +8928,35 @@ export const anime7082: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815770",
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/359815813",
           "label": "Apple Music｜日本｜ありがとう～大きくカンシャ！～（ガーディアンズ4・しゅごキャラエッグ！・Buono!）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-30"
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/349283233",
+          "label": "Apple Music 日本｜Going On!/ありがとう〜大きくカンシャ!〜 - Single，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/359815763",
+          "label": "Apple Music 日本｜しゅごキャラ!ソング♪ベスト，發行日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -7752,7 +9063,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/349283235"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/349283235"
         },
         {
@@ -7764,7 +9075,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815770"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815770"
         },
         {
@@ -7805,7 +9116,7 @@ export const anime7082: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/359815813"
           ],
-          "verifiedAt": "2026-12-30",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/359815813"
         },
         {
@@ -7875,6 +9186,37 @@ export const anime7082: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-30",
           "targetId": "pcca-03110"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/349283233",
+            "https://music.apple.com/jp/song/349283235"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-349283233"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/359815763",
+            "https://music.apple.com/jp/song/359815770",
+            "https://music.apple.com/jp/song/359815813"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-359815763"
         }
       ],
       "links": [
@@ -7885,8 +9227,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-full",
+          "releaseId": "apple-jp-349283233"
         },
         {
           "url": "https://music.apple.com/jp/song/359815770",
@@ -7895,8 +9238,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-full",
+          "releaseId": "apple-jp-359815763"
         },
         {
           "url": "https://music.apple.com/jp/song/359815813",
@@ -7905,8 +9249,9 @@ export const anime7082: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-30",
-          "recordingId": "shugo-chara-party-op-4-song-combined-full"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "shugo-chara-party-op-4-song-combined-full",
+          "releaseId": "apple-jp-359815763"
         }
       ],
       "recordings": [
@@ -8032,6 +9377,52 @@ export const anime7082: CuratedAnimeSeed = {
             },
             {
               "title": "ありがとう～大きくカンシャ！～ ガーディアンズ4・しゅごキャラエッグ！(Buono!ver.)",
+              "disc": 1,
+              "position": 13,
+              "recordingId": "shugo-chara-party-op-4-song-combined-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-349283233",
+          "title": "Going On!/ありがとう〜大きくカンシャ!〜 - Single",
+          "type": "single",
+          "artistDisplayName": "ガーディアンズ4 & しゅごキャラエッグ!",
+          "region": "JP",
+          "date": {
+            "value": "2010-01-20",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ありがとう〜大きくカンシャ!〜",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "shugo-chara-party-op-4-song-full"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-359815763",
+          "title": "しゅごキャラ!ソング♪ベスト",
+          "type": "compilation",
+          "artistDisplayName": "ガーディアンズ4, しゅごキャラエッグ! & Buono!",
+          "region": "JP",
+          "date": {
+            "value": "2010-03-10",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "ありがとう〜大きくカンシャ!〜",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "shugo-chara-party-op-4-song-full"
+            },
+            {
+              "title": "ありがとう〜大きくカンシャ!〜 (ガーディアンズ4・しゅごキャラエッグ!・Buono! ver.)",
               "disc": 1,
               "position": 13,
               "recordingId": "shugo-chara-party-op-4-song-combined-full"
