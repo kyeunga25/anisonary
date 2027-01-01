@@ -30,7 +30,7 @@ export function buildCatalogSearchAssets(index: CatalogSearchIndex) {
     bytes = 2;
   };
   for (const anime of index) {
-    // Preserve the conservative original split and stable v2 content addresses.
+    // Preserve the legacy split so wire packing does not change routing positions.
     const entryBytes = Buffer.byteLength(serializeCatalogSearchIndex([anime])) - 2;
     if (entryBytes + 2 > MAX_SEARCH_CHUNK_BYTES) throw new Error("Search entry exceeds the chunk byte limit");
     const nextYear = Math.max(...anime.seasons.map((season) => season.year));

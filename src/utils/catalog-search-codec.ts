@@ -3,10 +3,12 @@ import type { PublicSeasonSummary } from "@/types/public-api";
 import { serializeCatalogSearchIndex, serializeCompactSearchIndex, type CatalogSearchIndex } from "@/utils/catalog-search-index";
 import { expandCompactAnime, type CompactSearchIndex, type CompactSearchAnime, type CompactSearchTheme } from "@/utils/catalog-search-compact";
 
-// A string stores a suffix of a known prefix; [string] stores a literal override.
-type Suffix = string | [string];
-type PackedTheme = [Suffix, number, number, string, string, number, string, Suffix, Suffix, Suffix, Array<number | string>?];
-type PackedAnime = [string, string, string | null, string | null, string, number | null, number, number[], PackedTheme[], string?];
+// Version 3 accepts dictionary references in the same text fields as version 2.
+// A bare value stores a suffix of a known prefix; a singleton stores a literal override.
+type PackedText = string | number;
+type Suffix = PackedText | [PackedText];
+type PackedTheme = [Suffix, number, number, PackedText, PackedText, number, PackedText, Suffix, Suffix, Suffix, Array<number | string>?];
+type PackedAnime = [PackedText, PackedText, PackedText | null, PackedText | null, PackedText, number | null, number, number[], PackedTheme[], PackedText?];
 const types = ["OP", "ED", "IN", "TS"] as const;
 const encoder = new TextEncoder();
 const byteLength = (value: string) => encoder.encode(value).byteLength;
@@ -19,6 +21,47 @@ const animePart = (anime: Pick<CatalogSearchIndex[number], "titleJa" | "titleZhH
   anime.titleJa, anime.titleZhHant, anime.titleRomaji, `${season.year} ${season.titleZhHant}`, season.titleJa
 ].filter(Boolean).join(" "));
 const animeSearchText = (anime: CatalogSearchIndex[number]) => prefixText(anime.seasons.map((season) => animePart(anime, season)).join(" "));
+
+function mapPackedText(anime: PackedAnime[], map: (value: PackedText) => PackedText): void {
+  const mapSuffix = (value: Suffix): Suffix => Array.isArray(value) ? [map(value[0])] : map(value);
+  for (const row of anime) {
+    for (const field of [0, 1, 4] as const) row[field] = map(row[field]);
+    for (const field of [2, 3] as const) {
+      if (row[field] !== null) row[field] = map(row[field]);
+    }
+    if (row[9] !== undefined) row[9] = map(row[9]);
+    for (const theme of row[8]) {
+      for (const field of [3, 4, 6] as const) theme[field] = map(theme[field]);
+      for (const field of [0, 7, 8, 9] as const) theme[field] = mapSuffix(theme[field]);
+    }
+  }
+}
+
+function packRepeatedText(anime: PackedAnime[]): string[] {
+  const counts = new Map<string, number>();
+  mapPackedText(anime, (value) => {
+    if (typeof value === "string") counts.set(value, (counts.get(value) ?? 0) + 1);
+    return value;
+  });
+  const strings: string[] = [];
+  const references = new Map<string, number>();
+  let savings = 0;
+  // Keep occasional repetitions in place for HTTP compression.
+  const repeated = [...counts].filter(([, count]) => count >= 4).sort((left, right) => right[1] - left[1]);
+  for (const [value, count] of repeated) {
+    if (strings.length === MAX_CATALOG_REFERENCES) break;
+    const length = byteLength(JSON.stringify(value));
+    const saving = count * (length - String(strings.length).length) - length - 1;
+    if (saving > 0) {
+      savings += saving;
+      references.set(value, strings.length);
+      strings.push(value);
+    }
+  }
+  if (savings <= ',"strings":[]'.length) return [];
+  mapPackedText(anime, (value) => typeof value === "string" ? references.get(value) ?? value : value);
+  return strings;
+}
 
 export function encodeCatalogSearchChunk(index: CatalogSearchIndex): string {
   const seasons: PublicSeasonSummary[] = [];
@@ -57,7 +100,8 @@ export function encodeCatalogSearchChunk(index: CatalogSearchIndex): string {
     if (entry.searchText !== derived) row.push(entry.searchText);
     return row;
   });
-  const source = JSON.stringify({ version: 2, seasons, anime });
+  const strings = packRepeatedText(anime);
+  const source = JSON.stringify(strings.length ? { version: 3, seasons, strings, anime } : { version: 2, seasons, anime });
   if (byteLength(source) > MAX_SEARCH_CHUNK_BYTES) throw new Error("Packed search chunk byte limit exceeded");
   return source;
 }
@@ -77,7 +121,7 @@ export function decodeCompactSearchChunk(source: string, entries: number, decode
 function readCompactSearchChunk(source: string, entries: number, decodedBytes: number, internStrings = false): CompactSearchIndex {
   if (byteLength(source) > MAX_SEARCH_CHUNK_BYTES || !Number.isInteger(decodedBytes) || decodedBytes < 2 || decodedBytes > MAX_SEARCH_CHUNK_BYTES
     || !Number.isInteger(entries) || entries < 0 || entries > MAX_CATALOG_ANIME) throw new Error("Search decoding budget exceeded");
-  const value = JSON.parse(source) as { version?: unknown; seasons?: unknown; anime?: unknown };
+  const value = JSON.parse(source) as { version?: unknown; seasons?: unknown; strings?: unknown; anime?: unknown } | null;
   const invalid = () => new Error("Invalid packed search chunk");
   const list = (value: unknown): unknown[] => {
     if (!Array.isArray(value) || value.length > MAX_CATALOG_REFERENCES) throw invalid();
@@ -89,7 +133,16 @@ function readCompactSearchChunk(source: string, entries: number, decodedBytes: n
     if (row.length !== required && row.length !== required + 1) throw invalid();
     return row;
   };
-  if (!value || value.version !== 2) throw invalid();
+  if (!value || (value.version !== 2 && value.version !== 3)) throw invalid();
+  const dictionary = value.version === 3 ? list(value.strings).map(plain) : [];
+  if (value.version === 3 && (!dictionary.length || new Set(dictionary).size !== dictionary.length)) throw invalid();
+  const usedStrings = new Set<number>();
+  const resolveText = (value: unknown): string => {
+    if (typeof value !== "number") return plain(value);
+    if (!Number.isInteger(value) || value < 0 || value >= dictionary.length) throw invalid();
+    usedStrings.add(value);
+    return dictionary[value]!;
+  };
   const seasons = list(value.seasons).map((item) => {
     const season = item as PublicSeasonSummary;
     if (!season || !/^\d{4}-(winter|spring|summer|fall)$/.test(plain(season.id))
@@ -111,12 +164,15 @@ function readCompactSearchChunk(source: string, entries: number, decodedBytes: n
     if (strings.size < MAX_CATALOG_REFERENCES) strings.set(value, value);
     return value;
   };
-  const text = (value: unknown) => { const result = plain(value); consume(byteLength(result)); return intern(result); };
-  const joined = (prefix: string, tail: string) => { consume(byteLength(prefix) + byteLength(tail)); return intern(prefix + tail); };
+  const text = (value: unknown) => { const result = resolveText(value); consume(byteLength(result)); return intern(result); };
   const expand = (value: unknown, prefix: string) => {
-    if (typeof value === "string") return joined(prefix, value);
-    if (!Array.isArray(value) || value.length !== 1) throw invalid();
-    return text(value[0]);
+    if (Array.isArray(value)) {
+      if (value.length !== 1) throw invalid();
+      return text(value[0]);
+    }
+    const tail = resolveText(value);
+    consume(byteLength(prefix) + byteLength(tail));
+    return intern(prefix + tail);
   };
   const lookupSeason = (value: unknown): PublicSeasonSummary => {
     if (typeof value !== "number" || !Number.isInteger(value) || !seasons[value]) throw invalid();
@@ -130,7 +186,7 @@ function readCompactSearchChunk(source: string, entries: number, decodedBytes: n
   };
   const rows = list(value.anime);
   if (rows.length !== entries) throw invalid();
-  return rows.map<CompactSearchAnime>((item) => {
+  const index = rows.map<CompactSearchAnime>((item) => {
     const row = tuple(item, 9);
     const slug = text(row[0]);
     const titleJa = text(row[1]);
@@ -182,4 +238,6 @@ function readCompactSearchChunk(source: string, entries: number, decodedBytes: n
       availability as CatalogSearchIndex[number]["availability"], weekday as number | null,
       seasonId, memberships, searchText, themes];
   });
+  if (usedStrings.size !== dictionary.length) throw invalid();
+  return index;
 }
