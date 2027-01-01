@@ -14,7 +14,9 @@
 
 ## 來源並行查核
 
-依各工具的可用容量與待核工作彈性分派。GPT 子代理與 Vibe 可同時分查原播逐話、唱片創作名單及地區平台曲目，亦可處理不同作品的編修、驗證及交收。分派或轉交前核對任務清單，按公開 ID 共用已核來源，避免重複取得。
+依各工具的可用容量與待核工作彈性分派。GPT 子代理與 Vibe 可同時分查原播逐話、唱片創作名單及正版平台曲目，亦可處理不同作品的編修、驗證及交收。分派或轉交前核對任務清單，按公開 ID 共用已核來源，避免重複取得。
+
+所有分工及預備資料在匯入前套用[平台入口規則](./SONG_COLLECTION_WORKFLOW.md)。先查創作者、藝人、動畫官方或唱片公司的原始資料，不限地區。每首歌每個平台只選一個對應版本的入口及來源，官方有明確依據的曲頁優先，同條件先選日本，再選港台或其他授權地區。已有合適入口就不再補其他區，勿將區域鏡像列為研究待辦。保留原始核對資料與獨立版本證據。
 
 各負責者先比對當前公開資料與既有 override，保留已核名義、用途標籤及歷史關係。可直接修改分配的內容及測試，同一檔案的平行修改以獨立副本交收。交付需附精確來源、核對日期、欄位支持範圍、可重現差異、驗證結果及缺口觸發條件。整合前比對最新基線，核對共用歌曲與跨季關係，協調 checkpoint、建置、備份、提交及既有發布流程。動態網頁須確認正常渲染的正文，只有網頁框架、搜尋摘要或訪問失敗時仍待查。
 
@@ -26,6 +28,6 @@
 
 ## English handoff
 
-Resume the Japanese TV catalogue from the last verified checkpoint. Check the pending release and draft separately. Reconcile seasonal rosters, episode exceptions and exact regional tracks. Preserve the fixed scope, evidence cutoff, stable identities and existing work. Verify song identity and anime use before enriching creators, recordings, releases and official platform appearances. Reuse valid sources, retain actual review dates and save unresolved gaps after two targeted search rounds. Run the applicable checks once and record the public changes and next position. Commit reviewed batches locally with recoverable backups. Push and publish an aggregate only after at least 100 distinct anime-song uses have verified substantive updates against the last verified production baseline; date-only, form-note and follow-up-text changes do not count. Reuse the existing draft PR and verify its new pinned head. Commit and publish only the reviewed, authorised scope; exclude credentials, private information, raw responses, logs and local test artifacts. Pause on request, save progress and resume only with explicit instruction. Keep batch completion and overall completion separate, and verify deployment independently from local builds.
+Resume the Japanese TV catalogue from the last verified checkpoint. Check the pending release and draft separately. Reconcile seasonal rosters, episode exceptions and exact tracks. Select one original link per song and platform, prioritizing exact destinations supported by creators, artists, the anime or the label regardless of country. Prefer Japan for equivalent options, then other licensed regions. Do not assign regional duplicates. Preserve the fixed scope, evidence cutoff, stable identities and existing work. Verify song identity and anime use before enriching creators, recordings, releases and official platform appearances. Reuse valid sources, retain actual review dates and save unresolved gaps after two targeted search rounds. Run the applicable checks once and record the public changes and next position. Commit reviewed batches locally with recoverable backups. Push and publish an aggregate only after at least 100 distinct anime-song uses have verified substantive updates against the last verified production baseline; date-only, form-note and follow-up-text changes do not count. Reuse the existing draft PR and verify its new pinned head. Commit and publish only the reviewed, authorised scope; exclude credentials, private information, raw responses, logs and local test artifacts. Pause on request, save progress and resume only with explicit instruction. Keep batch completion and overall completion separate, and verify deployment independently from local builds.
 
 Delegate research, edits and tests according to each tool’s capacity. Track ownership by public ID and field, use separate copies for overlapping edits, and verify changes against the latest baseline before integration.

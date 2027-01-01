@@ -10,6 +10,8 @@ import { publicJsonResponse } from "@/data/public-api-assets";
 import { allThemeSearchText, animeSearchText, buildCatalogSearchIndex, creatorSearchText, serializeCompactSearchIndex, songSearchText } from "@/utils/catalog-search-index";
 import { compactSearchAnime } from "@/utils/catalog-search-compact";
 import { creditRoleLabel } from "@/utils/theme";
+import { songLinkDisplay } from "@/utils/links";
+import type { PublicExternalLink } from "@/types/public-api";
 import { buildAnimeSearchText, buildThemeSearchText, normalizeCatalogSearchText } from "@/utils/catalog-search";
 import { groupAnimeForBrowse } from "@/utils/anime-browse";
 import { groupCatalogYears } from "@/utils/catalog-directory";
@@ -17,6 +19,33 @@ import { getPlaylistRows, playlistRowHref, playlistSeasonLabel } from "@/utils/s
 
 const seasons = new Map(curatedSeasonDetails.map((season) => [season.id, season]));
 const anime = new Map(curatedAnimeDetails.map((detail) => [detail.slug, detail]));
+
+it("selects one original destination per platform without rewriting regional evidence", () => {
+  const song = anime.get("11eyes")!.themes.find((item) => item.id === "11eyes-ed-1")!;
+  const apple = song.links.filter((link) => link.platform === "Apple Music");
+  const jp = apple.find((link) => link.region === "JP" && link.recordingId)!;
+  const hk = apple.find((link) => link.region === "HK" && link.recordingId === jp.recordingId)!;
+  const select = (links: PublicExternalLink[]) => songLinkDisplay({ ...song, links });
+  const original = structuredClone(song);
+  const result = select([{ ...hk, platform: "Apple Music 香港" }, jp, ...apple]);
+  expect(result.links).toHaveLength(1);
+  expect(result.links[0]).toMatchObject(jp);
+  expect(result.sources.some((s) => new URL(s.url).hostname.endsWith(".apple.com"))).toBe(false);
+  expect(select([{ ...jp, availability: "unavailable" }, hk]).links[0]?.url).toBe(hk.url);
+  expect(select([{ ...jp, linkType: "direct_album" }, hk]).links[0]?.url).toBe(hk.url);
+  const referral = (source: string, role: "first_party" | "cross_check") => songLinkDisplay({
+    ...song, links: [jp, hk],
+    sources: [{ url: source, label: "Music", language: "en", role, verifiedAt: "2026-10-14" }],
+    evidence: [{ target: "link", targetId: hk.url, fields: ["url"], sourceUrls: [source], verifiedAt: "2026-10-14" }]
+  }).links[0]?.url;
+  expect(referral("https://artist.example/music", "first_party")).toBe(hk.url);
+  expect(referral("https://artist.example/music", "cross_check")).toBe(jp.url);
+  expect(referral("https://itunes.apple.com/lookup?country=hk", "first_party")).toBe(jp.url);
+  expect(referral(hk.url, "first_party")).toBe(jp.url);
+  const instrumental = song.recordings!.find((r) => r.kind === "instrumental")!;
+  expect(select([{ ...jp, recordingId: instrumental.id }, hk]).links[0]?.url).toBe(hk.url);
+  expect(song).toEqual(original);
+});
 
 function reviewedApiProvider() {
   // Exercise the public JSON contract, rather than copying catalogue content into snapshots.

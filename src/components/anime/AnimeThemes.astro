@@ -12,7 +12,7 @@ const { anime, seasonId, seasonLabel, related } = Astro.props;
       <div class="detail-section__heading"><h2 id="themes-title">全部主題曲 <small lang="en">All themes</small></h2><span>{anime.themes.length} 筆歌曲用途</span></div>
       {anime.themes.length > 0 ? (
         <>
-          <p class="themes-intro">歌曲、演唱者、創作名單、音源與來源直接展開；可從曲目導覽跳到指定歌曲。</p>
+          <p class="themes-intro">每首歌在同一平台只列一個入口。<a href={`/api/v1/anime/${anime.slug}.json`}>完整資料與來源（JSON）</a></p>
           {anime.themes.length > 6 && (
             <form class="theme-filter" role="search" aria-label="這部動畫的歌曲" data-theme-filter hidden>
               <label>找這部動畫的歌曲<input type="search" maxlength="80" autocomplete="off" placeholder="歌名、演唱者、創作者…" data-theme-query /></label>
