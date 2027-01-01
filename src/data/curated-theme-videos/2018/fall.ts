@@ -1,6 +1,12 @@
 import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
 
 export const curated2018FallThemeVideos = {
+  "104077:OP:1": [{"youtubeVideoId":"iQ4qeBNQtAM","title":"pugcat's / 舞台はデッカイほうがいい！ MUSIC VIDEO (short ver.)","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "104077:OP:2": [{"youtubeVideoId":"mjqNH2UvQeY","title":"pugcat's / 地球をキック！ MUSIC VIDEO (short ver.)","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "104077:ED:1": [{"youtubeVideoId":"aoUtXq3AHzo","title":"alom / 彗星ガールズ MUSIC VIDEO (short ver.)","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "104077:ED:2": [{"youtubeVideoId":"Uf1QgPbG-ks","title":"alom / サマーゾンビ MUSIC VIDEO (short ver.)","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "104077:IN:1": [{"youtubeVideoId":"iQ4qeBNQtAM","title":"pugcat's / 舞台はデッカイほうがいい！ MUSIC VIDEO (short ver.)","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
+  "104077:IN:2": [{"youtubeVideoId":"mjqNH2UvQeY","title":"pugcat's / 地球をキック！ MUSIC VIDEO (short ver.)","channelName":"avex","type":"music_video","officialStatus":"official","embeddable":false,"embedAvailability":"unknown"}],
   "102883:IN:1": [{"youtubeVideoId": "K2wKBYrDxew", "title": "canzoni preferite", "type": "art_track", "channelName": "Yugo Kanno - Topic", "officialStatus": "official", "embeddable": false, "recordingId": "jojo-no-kimyou-na-bouken-ougon-no-kaze-in-1-song-vocal"}],
   "101336:OP:2": [{"youtubeVideoId": "OT9fgIdo6Ow", "type": "music_video", "title": "KANA-BOON 『ハグルマ』Music Video(short ver.)", "channelName": "KANA-BOON Official YouTube Channel", "embeddable": false, "officialStatus": "official", "embedAvailability": "unknown"}],
   "101336:ED:2": [{"youtubeVideoId": "8NIn_tFNcBM", "type": "creditless_ed", "title": "TVアニメ「からくりサーカス」第２クールエンディング・テーマ「夕立ち／眩暈SIREN」EDノンクレジット映像", "channelName": "TWIN ENGINE", "embeddable": false, "officialStatus": "official", "embedAvailability": "unknown"}],

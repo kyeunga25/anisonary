@@ -128,7 +128,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -192,21 +192,21 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜天までとどけっ！",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/479461271",
           "label": "Apple Music｜日本｜天までとどけっ！",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/444066304",
           "label": "Apple Music｜日本｜天までとどけっ！ (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/87950",
@@ -227,7 +227,7 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜天までとどけっ！（ストーリーヨ!）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.kinokuniya.co.jp/f/dsg-10-4942463623036",
@@ -242,6 +242,69 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/444066301",
+          "label": "Apple Music 香港｜天までとどけっ!/みんなあつまリーヨ!，目錄日期及曲序",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/444066302",
+          "label": "Apple Music｜香港｜天までとどけっ!｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/444066304",
+          "label": "Apple Music｜香港｜天までとどけっ! (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/444066301",
+          "label": "Apple Music 日本｜天までとどけっ!/みんなあつまリーヨ!，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/479461121",
+          "label": "Apple Music 日本｜ゴリラビートはラッキィ7，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/501922856",
+          "label": "Apple Music 日本｜T-Pistonz+KMC ストーリーヨ!~はじめてのべすと~，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/444066301",
+          "label": "Apple Music 台灣｜天までとどけっ!/みんなあつまリーヨ!，目錄日期及曲序",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/444066302",
+          "label": "Apple Music｜台灣｜天までとどけっ!｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/444066304",
+          "label": "Apple Music｜台灣｜天までとどけっ! (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -318,7 +381,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/444066302"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/444066302"
         },
         {
@@ -330,7 +393,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/479461271"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/479461271"
         },
         {
@@ -355,7 +418,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/444066304"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/444066304"
         },
         {
@@ -382,7 +445,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/501922893"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/501922893"
         },
         {
@@ -462,6 +525,132 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "0ZYL2MbjElo"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/444066302"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/hk/song/444066302"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/444066304"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/hk/song/444066304"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/444066301",
+            "https://music.apple.com/hk/song/444066302",
+            "https://music.apple.com/hk/song/444066304"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-hk-444066301"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/444066301",
+            "https://music.apple.com/jp/song/444066302",
+            "https://music.apple.com/jp/song/444066304"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-444066301"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/479461121",
+            "https://music.apple.com/jp/song/479461271"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-479461121"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/501922856",
+            "https://music.apple.com/jp/song/501922893"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-501922856"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/444066302"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/tw/song/444066302"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/444066304"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/tw/song/444066304"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/444066301",
+            "https://music.apple.com/tw/song/444066302",
+            "https://music.apple.com/tw/song/444066304"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-tw-444066301"
         }
       ],
       "links": [
@@ -472,8 +661,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-1-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-1-song-studio",
+          "releaseId": "apple-jp-444066301"
         },
         {
           "url": "https://music.apple.com/jp/song/479461271",
@@ -482,8 +672,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-1-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-1-song-studio",
+          "releaseId": "apple-jp-479461121"
         },
         {
           "url": "https://music.apple.com/jp/song/444066304",
@@ -492,8 +683,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-1-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-1-song-karaoke",
+          "releaseId": "apple-jp-444066301"
         },
         {
           "url": "https://music.apple.com/jp/song/501922893",
@@ -502,7 +694,52 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-501922856"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/444066302",
+          "label": "香港｜天までとどけっ!｜第 1 碟第 1 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-1-song-studio",
+          "releaseId": "apple-hk-444066301"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/444066304",
+          "label": "香港｜天までとどけっ! (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-1-song-karaoke",
+          "releaseId": "apple-hk-444066301"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/444066302",
+          "label": "台灣｜天までとどけっ!｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-1-song-studio",
+          "releaseId": "apple-tw-444066301"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/444066304",
+          "label": "台灣｜天までとどけっ! (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-1-song-karaoke",
+          "releaseId": "apple-tw-444066301"
         }
       ],
       "recordings": [
@@ -621,6 +858,123 @@ export const anime10507: CuratedAnimeSeed = {
               "recordingId": "inazuma-eleven-go-op-1-song-studio"
             }
           ]
+        },
+        {
+          "id": "apple-hk-444066301",
+          "title": "天までとどけっ!/みんなあつまリーヨ!",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "HK",
+          "date": {
+            "value": "2011-07-06",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "天までとどけっ!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-1-song-studio"
+            },
+            {
+              "title": "天までとどけっ! (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-op-1-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-444066301",
+          "title": "天までとどけっ!/みんなあつまリーヨ!",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2011-07-06",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "天までとどけっ!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-1-song-studio"
+            },
+            {
+              "title": "天までとどけっ! (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-op-1-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-479461121",
+          "title": "ゴリラビートはラッキィ7",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2011-11-30",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "天までとどけっ!",
+              "disc": 1,
+              "position": 10,
+              "recordingId": "inazuma-eleven-go-op-1-song-studio"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-501922856",
+          "title": "T-Pistonz+KMC ストーリーヨ!~はじめてのべすと~",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2012-02-22",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "天までとどけっ!",
+              "disc": 1,
+              "position": 12
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-444066301",
+          "title": "天までとどけっ!/みんなあつまリーヨ!",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "TW",
+          "date": {
+            "value": "2011-07-06",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "天までとどけっ!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-1-song-studio"
+            },
+            {
+              "title": "天までとどけっ! (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-op-1-song-karaoke"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -669,7 +1023,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -733,14 +1087,14 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜成せば成るのさ 七色卵",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/472907457",
           "label": "Apple Music｜日本｜成せば成るのさ 七色卵 (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/87950",
@@ -761,14 +1115,14 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜成せば成るのさ 七色卵（ストーリーヨ!）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/479461269",
           "label": "Apple Music｜日本｜成せば成るのさ 七色卵（ゴリラビートはラッキィ7）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://books.rakuten.co.jp/rb/11334112/",
@@ -790,6 +1144,69 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/hk/album/472907348",
+          "label": "Apple Music 香港｜成せば成るのさ 七色卵 - EP，目錄日期及曲序",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/472907453",
+          "label": "Apple Music｜香港｜成せば成るのさ 七色卵｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/hk/song/472907457",
+          "label": "Apple Music｜香港｜成せば成るのさ 七色卵 (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/472907348",
+          "label": "Apple Music 日本｜成せば成るのさ 七色卵 - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/479461121",
+          "label": "Apple Music 日本｜ゴリラビートはラッキィ7，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/501922856",
+          "label": "Apple Music 日本｜T-Pistonz+KMC ストーリーヨ!~はじめてのべすと~，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/tw/album/472907348",
+          "label": "Apple Music 台灣｜成せば成るのさ 七色卵 - EP，目錄日期及曲序",
+          "language": "zh-Hant",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/472907453",
+          "label": "Apple Music｜台灣｜成せば成るのさ 七色卵｜第 1 碟第 1 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/tw/song/472907457",
+          "label": "Apple Music｜台灣｜成せば成るのさ 七色卵 (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "role": "first_party",
+          "language": "zh-Hant",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -869,7 +1286,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/472907453"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/472907453"
         },
         {
@@ -894,7 +1311,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/472907457"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/472907457"
         },
         {
@@ -921,7 +1338,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/501922894"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/501922894"
         },
         {
@@ -933,7 +1350,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/479461269"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/479461269"
         },
         {
@@ -1013,6 +1430,132 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "0whPtuBoivo"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/472907453"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/hk/song/472907453"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/song/472907457"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/hk/song/472907457"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/hk/album/472907348",
+            "https://music.apple.com/hk/song/472907453",
+            "https://music.apple.com/hk/song/472907457"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-hk-472907348"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/472907348",
+            "https://music.apple.com/jp/song/472907453",
+            "https://music.apple.com/jp/song/472907457"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-472907348"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/479461121",
+            "https://music.apple.com/jp/song/479461269"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-479461121"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/501922856",
+            "https://music.apple.com/jp/song/501922894"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-501922856"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/472907453"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/tw/song/472907453"
+        },
+        {
+          "target": "link",
+          "fields": [
+            "url",
+            "type"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/song/472907457"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "https://music.apple.com/tw/song/472907457"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/tw/album/472907348",
+            "https://music.apple.com/tw/song/472907453",
+            "https://music.apple.com/tw/song/472907457"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-tw-472907348"
         }
       ],
       "links": [
@@ -1023,8 +1566,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-2-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-2-song-studio",
+          "releaseId": "apple-jp-472907348"
         },
         {
           "url": "https://music.apple.com/jp/song/472907457",
@@ -1033,8 +1577,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-2-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-2-song-karaoke",
+          "releaseId": "apple-jp-472907348"
         },
         {
           "url": "https://music.apple.com/jp/song/501922894",
@@ -1043,7 +1588,8 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-501922856"
         },
         {
           "url": "https://music.apple.com/jp/song/479461269",
@@ -1052,7 +1598,52 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-479461121"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/472907453",
+          "label": "香港｜成せば成るのさ 七色卵｜第 1 碟第 1 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-2-song-studio",
+          "releaseId": "apple-hk-472907348"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/hk/song/472907457",
+          "label": "香港｜成せば成るのさ 七色卵 (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "region": "HK",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-2-song-karaoke",
+          "releaseId": "apple-hk-472907348"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/472907453",
+          "label": "台灣｜成せば成るのさ 七色卵｜第 1 碟第 1 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-2-song-studio",
+          "releaseId": "apple-tw-472907348"
+        },
+        {
+          "platform": "Apple Music",
+          "url": "https://music.apple.com/tw/song/472907457",
+          "label": "台灣｜成せば成るのさ 七色卵 (オリジナル・カラオケ)｜第 1 碟第 3 軌",
+          "region": "TW",
+          "linkType": "direct_track",
+          "availability": "unknown",
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-2-song-karaoke",
+          "releaseId": "apple-tw-472907348"
         }
       ],
       "recordings": [
@@ -1177,6 +1768,122 @@ export const anime10507: CuratedAnimeSeed = {
               "recordingId": "inazuma-eleven-go-op-2-song-studio"
             }
           ]
+        },
+        {
+          "id": "apple-hk-472907348",
+          "title": "成せば成るのさ 七色卵 - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "HK",
+          "date": {
+            "value": "2011-10-26",
+            "precision": "day"
+          },
+          "edition": "香港數位版",
+          "tracks": [
+            {
+              "title": "成せば成るのさ 七色卵",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-2-song-studio"
+            },
+            {
+              "title": "成せば成るのさ 七色卵 (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-op-2-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-472907348",
+          "title": "成せば成るのさ 七色卵 - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-10-26",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "成せば成るのさ 七色卵",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-2-song-studio"
+            },
+            {
+              "title": "成せば成るのさ 七色卵 (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-op-2-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-479461121",
+          "title": "ゴリラビートはラッキィ7",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2011-11-30",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "成せば成るのさ 七色卵",
+              "disc": 1,
+              "position": 8
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-501922856",
+          "title": "T-Pistonz+KMC ストーリーヨ!~はじめてのべすと~",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "compilation",
+          "region": "JP",
+          "date": {
+            "value": "2012-02-22",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "成せば成るのさ 七色卵",
+              "disc": 1,
+              "position": 13
+            }
+          ]
+        },
+        {
+          "id": "apple-tw-472907348",
+          "title": "成せば成るのさ 七色卵 - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "TW",
+          "date": {
+            "value": "2011-10-26",
+            "precision": "day"
+          },
+          "edition": "台灣數位版",
+          "tracks": [
+            {
+              "title": "成せば成るのさ 七色卵",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-2-song-studio"
+            },
+            {
+              "title": "成せば成るのさ 七色卵 (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-op-2-song-karaoke"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -1224,7 +1931,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1288,28 +1995,28 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496154558",
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496153517",
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496154561",
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/87950",
@@ -1330,7 +2037,7 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ（発覚!?ティリティリ7）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://mdb.tower.jp/release/11745845/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%21-%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%87%E3%82%A4---%E6%89%93%E3%81%A1%E7%A0%95%E3%83%BC%E3%81%8F%E3%81%A3%21-%EF%BC%BBCD%2BDVD%EF%BC%BD%EF%BC%9C%E5%88%9D%E5%9B%9E%E7%94%9F%E7%94%A3%E9%99%90%E5%AE%9A-%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E7%9B%A4%EF%BC%9E",
@@ -1352,6 +2059,27 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/496153513",
+          "label": "Apple Music 日本｜おはよう!シャイニング・デイ/打ち砕ーくっ! - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/496154556",
+          "label": "Apple Music 日本｜打ち砕ーくっ!/おはよう!シャイニング・デイ - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/562218133",
+          "label": "Apple Music 日本｜発覚!?ティリティリ7，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -1431,7 +2159,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496153514"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496153514"
         },
         {
@@ -1443,7 +2171,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496154558"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496154558"
         },
         {
@@ -1468,7 +2196,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496153517"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496153517"
         },
         {
@@ -1480,7 +2208,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496154561"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496154561"
         },
         {
@@ -1507,7 +2235,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/562218142"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/562218142"
         },
         {
@@ -1587,6 +2315,53 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "rQPvbNymmEw"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/496153513",
+            "https://music.apple.com/jp/song/496153514",
+            "https://music.apple.com/jp/song/496153517"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-496153513"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/496154556",
+            "https://music.apple.com/jp/song/496154558",
+            "https://music.apple.com/jp/song/496154561"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-496154556"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/562218133",
+            "https://music.apple.com/jp/song/562218142"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-562218133"
         }
       ],
       "links": [
@@ -1597,8 +2372,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-studio",
+          "releaseId": "apple-jp-496153513"
         },
         {
           "url": "https://music.apple.com/jp/song/496154558",
@@ -1607,8 +2383,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-studio",
+          "releaseId": "apple-jp-496154556"
         },
         {
           "url": "https://music.apple.com/jp/song/496153517",
@@ -1617,8 +2394,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-karaoke",
+          "releaseId": "apple-jp-496153513"
         },
         {
           "url": "https://music.apple.com/jp/song/496154561",
@@ -1627,8 +2405,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-karaoke",
+          "releaseId": "apple-jp-496154556"
         },
         {
           "url": "https://music.apple.com/jp/song/562218142",
@@ -1637,7 +2416,8 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-562218133"
         }
       ],
       "recordings": [
@@ -1768,6 +2548,77 @@ export const anime10507: CuratedAnimeSeed = {
               "recordingId": "inazuma-eleven-go-op-3-song-tv"
             }
           ]
+        },
+        {
+          "id": "apple-jp-496153513",
+          "title": "おはよう!シャイニング・デイ/打ち砕ーくっ! - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-02-15",
+            "precision": "day"
+          },
+          "edition": "日本數位版（平台列 2011-02-15，℗ 2012。日本實體單曲發行於 2012-02-15）",
+          "tracks": [
+            {
+              "title": "おはよう!シャイニング・デイ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-3-song-studio"
+            },
+            {
+              "title": "おはよう!シャイニング・デイ (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-496154556",
+          "title": "打ち砕ーくっ!/おはよう!シャイニング・デイ - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-02-15",
+            "precision": "day"
+          },
+          "edition": "日本數位版（平台列 2011-02-15，℗ 2012。日本實體單曲發行於 2012-02-15）",
+          "tracks": [
+            {
+              "title": "おはよう!シャイニング・デイ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "inazuma-eleven-go-op-3-song-studio"
+            },
+            {
+              "title": "おはよう!シャイニング・デイ (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-562218133",
+          "title": "発覚!?ティリティリ7",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2012-09-26",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "おはよう!シャイニング・デイ",
+              "disc": 1,
+              "position": 6
+            }
+          ]
         }
       ],
       "followUp": [
@@ -1815,7 +2666,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -1879,35 +2730,35 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜打ち砕ーくっ！",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496153515",
           "label": "Apple Music｜日本｜打ち砕ーくっ！",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496154560",
           "label": "Apple Music｜日本｜打ち砕ーくっ！ (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496153518",
           "label": "Apple Music｜日本｜打ち砕ーくっ！ (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/562218136",
           "label": "Apple Music｜日本｜打ち砕ーくっ！（発覚!?ティリティリ7）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://mdb.tower.jp/release/11745845/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%21-%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%87%E3%82%A4---%E6%89%93%E3%81%A1%E7%A0%95%E3%83%BC%E3%81%8F%E3%81%A3%21-%EF%BC%BBCD%2BDVD%EF%BC%BD%EF%BC%9C%E5%88%9D%E5%9B%9E%E7%94%9F%E7%94%A3%E9%99%90%E5%AE%9A-%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E7%9B%A4%EF%BC%9E",
@@ -1922,6 +2773,27 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/496153513",
+          "label": "Apple Music 日本｜おはよう!シャイニング・デイ/打ち砕ーくっ! - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/496154556",
+          "label": "Apple Music 日本｜打ち砕ーくっ!/おはよう!シャイニング・デイ - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/562218133",
+          "label": "Apple Music 日本｜発覚!?ティリティリ7，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -2001,7 +2873,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496154557"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496154557"
         },
         {
@@ -2013,7 +2885,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496153515"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496153515"
         },
         {
@@ -2038,7 +2910,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496154560"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496154560"
         },
         {
@@ -2050,7 +2922,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496153518"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496153518"
         },
         {
@@ -2062,7 +2934,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/562218136"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/562218136"
         },
         {
@@ -2112,6 +2984,53 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "pkcf-1071-1072"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/496153513",
+            "https://music.apple.com/jp/song/496153515",
+            "https://music.apple.com/jp/song/496153518"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-496153513"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/496154556",
+            "https://music.apple.com/jp/song/496154557",
+            "https://music.apple.com/jp/song/496154560"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-496154556"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/562218133",
+            "https://music.apple.com/jp/song/562218136"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-562218133"
         }
       ],
       "links": [
@@ -2122,8 +3041,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-4-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-4-song-studio",
+          "releaseId": "apple-jp-496154556"
         },
         {
           "url": "https://music.apple.com/jp/song/496153515",
@@ -2132,8 +3052,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-4-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-4-song-studio",
+          "releaseId": "apple-jp-496153513"
         },
         {
           "url": "https://music.apple.com/jp/song/496154560",
@@ -2142,8 +3063,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-4-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-4-song-karaoke",
+          "releaseId": "apple-jp-496154556"
         },
         {
           "url": "https://music.apple.com/jp/song/496153518",
@@ -2152,8 +3074,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-4-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-4-song-karaoke",
+          "releaseId": "apple-jp-496153513"
         },
         {
           "url": "https://music.apple.com/jp/song/562218136",
@@ -2162,7 +3085,8 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-562218133"
         }
       ],
       "recordings": [
@@ -2260,6 +3184,77 @@ export const anime10507: CuratedAnimeSeed = {
               "recordingId": "inazuma-eleven-go-op-4-song-karaoke"
             }
           ]
+        },
+        {
+          "id": "apple-jp-496153513",
+          "title": "おはよう!シャイニング・デイ/打ち砕ーくっ! - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-02-15",
+            "precision": "day"
+          },
+          "edition": "日本數位版（平台列 2011-02-15，℗ 2012。日本實體單曲發行於 2012-02-15）",
+          "tracks": [
+            {
+              "title": "打ち砕ーくっ!",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "inazuma-eleven-go-op-4-song-studio"
+            },
+            {
+              "title": "打ち砕ーくっ! (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "inazuma-eleven-go-op-4-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-496154556",
+          "title": "打ち砕ーくっ!/おはよう!シャイニング・デイ - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-02-15",
+            "precision": "day"
+          },
+          "edition": "日本數位版（平台列 2011-02-15，℗ 2012。日本實體單曲發行於 2012-02-15）",
+          "tracks": [
+            {
+              "title": "打ち砕ーくっ!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-4-song-studio"
+            },
+            {
+              "title": "打ち砕ーくっ! (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "inazuma-eleven-go-op-4-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-562218133",
+          "title": "発覚!?ティリティリ7",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2012-09-26",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "打ち砕ーくっ!",
+              "disc": 1,
+              "position": 1
+            }
+          ]
         }
       ],
       "followUp": [
@@ -2305,7 +3300,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2362,14 +3357,14 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜やっぱ青春",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/442618832",
           "label": "Apple Music｜日本｜やっぱ青春 (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/87950",
@@ -2398,6 +3393,13 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/442618820",
+          "label": "Apple Music 日本｜やっぱ青春 - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -2471,7 +3473,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/442618827"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/442618827"
         },
         {
@@ -2496,7 +3498,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/442618832"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/442618832"
         },
         {
@@ -2575,6 +3577,22 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "Ro8QCl_TwAQ"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/442618820",
+            "https://music.apple.com/jp/song/442618827",
+            "https://music.apple.com/jp/song/442618832"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-442618820"
         }
       ],
       "links": [
@@ -2585,8 +3603,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-ed-1-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-ed-1-song-studio",
+          "releaseId": "apple-jp-442618820"
         },
         {
           "url": "https://music.apple.com/jp/song/442618832",
@@ -2595,8 +3614,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-ed-1-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-ed-1-song-karaoke",
+          "releaseId": "apple-jp-442618820"
         }
       ],
       "recordings": [
@@ -2694,6 +3714,32 @@ export const anime10507: CuratedAnimeSeed = {
               "recordingId": "inazuma-eleven-go-ed-1-song-tv"
             }
           ]
+        },
+        {
+          "id": "apple-jp-442618820",
+          "title": "やっぱ青春 - EP",
+          "artistDisplayName": "空野葵(CV:北原沙弥香)",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-06-22",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "やっぱ青春",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-ed-1-song-studio"
+            },
+            {
+              "title": "やっぱ青春 (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-ed-1-song-karaoke"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -2738,7 +3784,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -2802,14 +3848,14 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜かなり純情",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/475706328",
           "label": "Apple Music｜日本｜かなり純情 (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/87950",
@@ -2838,6 +3884,13 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/475706325",
+          "label": "Apple Music 日本｜かなり純情 - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -2912,7 +3965,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/475706326"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/475706326"
         },
         {
@@ -2949,7 +4002,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/475706328"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/475706328"
         },
         {
@@ -3016,6 +4069,22 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "pkcf-1075-1076"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/475706325",
+            "https://music.apple.com/jp/song/475706326",
+            "https://music.apple.com/jp/song/475706328"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-475706325"
         }
       ],
       "links": [
@@ -3026,8 +4095,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-ed-2-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-ed-2-song-studio",
+          "releaseId": "apple-jp-475706325"
         },
         {
           "url": "https://open.spotify.com/track/7aSJMkBK6odyE5acyRF6Tw",
@@ -3046,8 +4116,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-ed-2-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-ed-2-song-karaoke",
+          "releaseId": "apple-jp-475706325"
         }
       ],
       "recordings": [
@@ -3145,6 +4216,32 @@ export const anime10507: CuratedAnimeSeed = {
               "recordingId": "inazuma-eleven-go-ed-2-song-tv"
             }
           ]
+        },
+        {
+          "id": "apple-jp-475706325",
+          "title": "かなり純情 - EP",
+          "artistDisplayName": "空野葵(CV:北原沙弥香)",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-11-09",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "かなり純情",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-ed-2-song-studio"
+            },
+            {
+              "title": "かなり純情 (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 3,
+              "recordingId": "inazuma-eleven-go-ed-2-song-karaoke"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -3189,7 +4286,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3253,14 +4350,14 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜HAJIKE-YO!!",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496152483",
           "label": "Apple Music｜日本｜HAJIKE-YO!! (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/87950",
@@ -3289,6 +4386,13 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/496152476",
+          "label": "Apple Music 日本｜HAJIKE-YO!! - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -3365,7 +4469,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496152480"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496152480"
         },
         {
@@ -3390,7 +4494,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496152483"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496152483"
         },
         {
@@ -3457,6 +4561,22 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "pkcf-1075-1076"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/496152476",
+            "https://music.apple.com/jp/song/496152480",
+            "https://music.apple.com/jp/song/496152483"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-496152476"
         }
       ],
       "links": [
@@ -3467,8 +4587,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-ed-3-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-ed-3-song-studio",
+          "releaseId": "apple-jp-496152476"
         },
         {
           "url": "https://music.apple.com/jp/song/496152483",
@@ -3477,8 +4598,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-ed-3-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-ed-3-song-karaoke",
+          "releaseId": "apple-jp-496152476"
         }
       ],
       "recordings": [
@@ -3576,6 +4698,32 @@ export const anime10507: CuratedAnimeSeed = {
               "recordingId": "inazuma-eleven-go-ed-3-song-tv"
             }
           ]
+        },
+        {
+          "id": "apple-jp-496152476",
+          "title": "HAJIKE-YO!! - EP",
+          "artistDisplayName": "空野葵(CV:北原沙弥香)",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2012-02-08",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "HAJIKE-YO!!",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-ed-3-song-studio"
+            },
+            {
+              "title": "HAJIKE-YO!! (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "inazuma-eleven-go-ed-3-song-karaoke"
+            }
+          ]
         }
       ],
       "followUp": [
@@ -3624,7 +4772,7 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "arrangement"
         }
       ],
-      "lastVerifiedAt": "2026-12-27",
+      "lastVerifiedAt": "2027-01-01",
       "sourceMode": "explicit",
       "sources": [
         {
@@ -3688,28 +4836,28 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496154558",
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496153517",
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://music.apple.com/jp/song/496154561",
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ (オリジナル・カラオケ)",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://www.billboard-japan.com/goods/detail/87950",
@@ -3730,7 +4878,7 @@ export const anime10507: CuratedAnimeSeed = {
           "label": "Apple Music｜日本｜おはよう！シャイニング・デイ（発覚!?ティリティリ7）",
           "role": "first_party",
           "language": "ja",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01"
         },
         {
           "url": "https://mdb.tower.jp/release/11745845/%E3%81%8A%E3%81%AF%E3%82%88%E3%81%86%21-%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%87%E3%82%A4---%E6%89%93%E3%81%A1%E7%A0%95%E3%83%BC%E3%81%8F%E3%81%A3%21-%EF%BC%BBCD%2BDVD%EF%BC%BD%EF%BC%9C%E5%88%9D%E5%9B%9E%E7%94%9F%E7%94%A3%E9%99%90%E5%AE%9A-%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%E7%9B%A4%EF%BC%9E",
@@ -3752,6 +4900,27 @@ export const anime10507: CuratedAnimeSeed = {
           "role": "cross_check",
           "language": "ja",
           "verifiedAt": "2026-12-27"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/496153513",
+          "label": "Apple Music 日本｜おはよう!シャイニング・デイ/打ち砕ーくっ! - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/496154556",
+          "label": "Apple Music 日本｜打ち砕ーくっ!/おはよう!シャイニング・デイ - EP，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
+        },
+        {
+          "url": "https://music.apple.com/jp/album/562218133",
+          "label": "Apple Music 日本｜発覚!?ティリティリ7，目錄日期及曲序",
+          "language": "ja",
+          "role": "first_party",
+          "verifiedAt": "2027-01-01"
         }
       ],
       "evidence": [
@@ -3831,7 +5000,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496153514"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496153514"
         },
         {
@@ -3843,7 +5012,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496154558"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496154558"
         },
         {
@@ -3868,7 +5037,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496153517"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496153517"
         },
         {
@@ -3880,7 +5049,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/496154561"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/496154561"
         },
         {
@@ -3907,7 +5076,7 @@ export const anime10507: CuratedAnimeSeed = {
           "sourceUrls": [
             "https://music.apple.com/jp/song/562218142"
           ],
-          "verifiedAt": "2026-12-27",
+          "verifiedAt": "2027-01-01",
           "targetId": "https://music.apple.com/jp/song/562218142"
         },
         {
@@ -3975,6 +5144,53 @@ export const anime10507: CuratedAnimeSeed = {
           ],
           "verifiedAt": "2026-12-27",
           "targetId": "pkcf-1075-1076"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/496153513",
+            "https://music.apple.com/jp/song/496153514",
+            "https://music.apple.com/jp/song/496153517"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-496153513"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/496154556",
+            "https://music.apple.com/jp/song/496154558",
+            "https://music.apple.com/jp/song/496154561"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-496154556"
+        },
+        {
+          "target": "release",
+          "fields": [
+            "title",
+            "date",
+            "edition",
+            "tracklist"
+          ],
+          "sourceUrls": [
+            "https://music.apple.com/jp/album/562218133",
+            "https://music.apple.com/jp/song/562218142"
+          ],
+          "verifiedAt": "2027-01-01",
+          "targetId": "apple-jp-562218133"
         }
       ],
       "links": [
@@ -3985,8 +5201,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-studio",
+          "releaseId": "apple-jp-496153513"
         },
         {
           "url": "https://music.apple.com/jp/song/496154558",
@@ -3995,8 +5212,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-studio"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-studio",
+          "releaseId": "apple-jp-496154556"
         },
         {
           "url": "https://music.apple.com/jp/song/496153517",
@@ -4005,8 +5223,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-karaoke",
+          "releaseId": "apple-jp-496153513"
         },
         {
           "url": "https://music.apple.com/jp/song/496154561",
@@ -4015,8 +5234,9 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27",
-          "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+          "verifiedAt": "2027-01-01",
+          "recordingId": "inazuma-eleven-go-op-3-song-karaoke",
+          "releaseId": "apple-jp-496154556"
         },
         {
           "url": "https://music.apple.com/jp/song/562218142",
@@ -4025,7 +5245,8 @@ export const anime10507: CuratedAnimeSeed = {
           "region": "JP",
           "linkType": "direct_track",
           "availability": "unknown",
-          "verifiedAt": "2026-12-27"
+          "verifiedAt": "2027-01-01",
+          "releaseId": "apple-jp-562218133"
         }
       ],
       "recordings": [
@@ -4154,6 +5375,77 @@ export const anime10507: CuratedAnimeSeed = {
               "disc": 1,
               "position": 5,
               "recordingId": "inazuma-eleven-go-op-3-song-tv"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-496153513",
+          "title": "おはよう!シャイニング・デイ/打ち砕ーくっ! - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-02-15",
+            "precision": "day"
+          },
+          "edition": "日本數位版（平台列 2011-02-15，℗ 2012。日本實體單曲發行於 2012-02-15）",
+          "tracks": [
+            {
+              "title": "おはよう!シャイニング・デイ",
+              "disc": 1,
+              "position": 1,
+              "recordingId": "inazuma-eleven-go-op-3-song-studio"
+            },
+            {
+              "title": "おはよう!シャイニング・デイ (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 4,
+              "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-496154556",
+          "title": "打ち砕ーくっ!/おはよう!シャイニング・デイ - EP",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "ep",
+          "region": "JP",
+          "date": {
+            "value": "2011-02-15",
+            "precision": "day"
+          },
+          "edition": "日本數位版（平台列 2011-02-15，℗ 2012。日本實體單曲發行於 2012-02-15）",
+          "tracks": [
+            {
+              "title": "おはよう!シャイニング・デイ",
+              "disc": 1,
+              "position": 2,
+              "recordingId": "inazuma-eleven-go-op-3-song-studio"
+            },
+            {
+              "title": "おはよう!シャイニング・デイ (オリジナル・カラオケ)",
+              "disc": 1,
+              "position": 5,
+              "recordingId": "inazuma-eleven-go-op-3-song-karaoke"
+            }
+          ]
+        },
+        {
+          "id": "apple-jp-562218133",
+          "title": "発覚!?ティリティリ7",
+          "artistDisplayName": "T-Pistonz+KMC",
+          "type": "album",
+          "region": "JP",
+          "date": {
+            "value": "2012-09-26",
+            "precision": "day"
+          },
+          "edition": "日本數位版",
+          "tracks": [
+            {
+              "title": "おはよう!シャイニング・デイ",
+              "disc": 1,
+              "position": 6
             }
           ]
         }
