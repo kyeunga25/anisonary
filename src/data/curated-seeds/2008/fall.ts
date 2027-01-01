@@ -1,3 +1,13 @@
+import { anime5235 } from "@/data/curated-seeds/2008/live-on-cardliver-kakeru";
+import { anime5027 } from "@/data/curated-seeds/2008/stitch";
+import { anime5184 } from "@/data/curated-seeds/2008/negibouzu-no-asatarou";
+import { anime5089 } from "@/data/curated-seeds/2008/noramimi-2";
+import { anime4087 } from "@/data/curated-seeds/2008/michiko-to-hatchin";
+import { anime5039 } from "@/data/curated-seeds/2008/kurozuka";
+import { anime4814 } from "@/data/curated-seeds/2008/junjou-romantica-2";
+import { anime3654 } from "@/data/curated-seeds/2008/macademi-wasshoi";
+import { anime3464 } from "@/data/curated-seeds/2008/kemeko-deluxe";
+import { anime4550 } from "@/data/curated-seeds/2008/hyakko";
 import { anime4549 } from "@/data/curated-seeds/2008/hokuto-no-ken-raoh-gaiden-ten-no-haoh";
 import { anime4066 } from "@/data/curated-seeds/2008/tytania";
 import { anime4981 } from "@/data/curated-seeds/2008/casshern-sins";
@@ -57,4 +67,14 @@ export const curated2008FallSeeds: readonly CuratedAnimeSeed[] = [
   anime4981,
   anime4066,
   anime4549,
+  anime4550,
+  anime3464,
+  anime3654,
+  anime4814,
+  anime5039,
+  anime4087,
+  anime5089,
+  anime5184,
+  anime5027,
+  anime5235,
 ];

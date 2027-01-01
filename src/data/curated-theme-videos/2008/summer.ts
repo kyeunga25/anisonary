@@ -1,0 +1,13 @@
+import type { CuratedThemeVideoOverrideMap } from "@/data/curated-theme-videos/types";
+
+export const curated2008SummerThemeVideos: CuratedThemeVideoOverrideMap = {
+  "5082:OP:1": [{"youtubeVideoId": "HAjTqnd95go", "title": "GO AHEAD!!", "channelName": "Mitsuhiro Oikawa - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "4081:OP:1": [{"youtubeVideoId": "ESKG2hFerIk", "title": "一斉の声（TV spot）", "channelName": "喜多修平 Official Channel", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "4081:ED:1": [{"youtubeVideoId": "WzZinjm_9k0", "title": "夏夕空（絆／夏夕空）", "channelName": "Kousuke Atari - Topic", "type": "official_audio", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "3OeuINldfiE", "title": "夏夕空（絆歌）", "channelName": "Kousuke Atari - Topic", "type": "official_audio", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "3604:OP:1": [{"youtubeVideoId": "xoy-msXibOE", "title": "?でわっしょい", "channelName": "ゆの (CV.阿澄佳奈) - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "3604:ED:1": [{"youtubeVideoId": "EmhUJ0ANdvE", "title": "流星レコード", "channelName": "marble - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}, {"youtubeVideoId": "73s4RDR-MHw", "title": "marble「流星レコード」 (Acoustic Version)", "channelName": "marble official channel", "type": "other", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "3667:OP:1": [{"youtubeVideoId": "NunTnaEfxkE", "title": "STRIKE WITCHES ～わたしにできること～", "channelName": "Yoko Ishida - Topic", "type": "art_track", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "3467:OP:1": [{"youtubeVideoId": "Xeu1OHrTXbI", "title": "とまどいビターチューン｜第一期片頭影像", "channelName": "NBCUniversal Anime/Music", "type": "creditless_op", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "3467:ED:1": [{"youtubeVideoId": "bME5--moY9s", "title": "ひとさしゆびクワイエット！｜第一期片尾影像", "channelName": "NBCUniversal Anime/Music", "type": "creditless_ed", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+  "4483:OP:1": [{"youtubeVideoId": "JThfUYE7WqE", "title": "Fly Away（Official Music Video）", "channelName": "NBCUniversal Music Channel", "type": "music_video", "officialStatus": "official", "embeddable": false, "embedAvailability": "unknown"}],
+};
